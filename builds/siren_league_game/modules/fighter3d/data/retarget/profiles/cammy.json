@@ -1,0 +1,1315 @@
+{
+ "bone_count": 375,
+ "bones": {
+  "Anus": {
+   "class": "rest"
+  },
+  "C_Braid_Start": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "C_FrontHair_Start": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "C_Hair": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "C_HairBob_00_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "C_HairBob_00_01": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "C_HairBob_00_end": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "C_HairFlayway_A_00_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "C_HairFlayway_A_00_end": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "C_HairFlayway_B_00_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "C_HairFlayway_B_00_end": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "C_Head": {
+   "class": "rest"
+  },
+  "C_Jacket_00_00": {
+   "chain": "C_Jacket_HJ",
+   "class": "cloth"
+  },
+  "C_Jacket_00_01": {
+   "chain": "C_Jacket_HJ",
+   "class": "cloth"
+  },
+  "C_Jacket_00_02": {
+   "chain": "C_Jacket_HJ",
+   "class": "cloth"
+  },
+  "C_Jacket_00_end": {
+   "chain": "C_Jacket_HJ",
+   "class": "cloth"
+  },
+  "C_Jacket_HJ": {
+   "chain": "C_Jacket_HJ",
+   "class": "cloth"
+  },
+  "DEF-f_index.01.L": {
+   "role": "index_01_l"
+  },
+  "DEF-f_index.01.R": {
+   "role": "index_01_r"
+  },
+  "DEF-f_index.02.L": {
+   "role": "index_02_l"
+  },
+  "DEF-f_index.02.R": {
+   "role": "index_02_r"
+  },
+  "DEF-f_index.03.L": {
+   "role": "index_03_l"
+  },
+  "DEF-f_index.03.R": {
+   "role": "index_03_r"
+  },
+  "DEF-f_middle.01.L": {
+   "role": "middle_01_l"
+  },
+  "DEF-f_middle.01.R": {
+   "role": "middle_01_r"
+  },
+  "DEF-f_middle.02.L": {
+   "role": "middle_02_l"
+  },
+  "DEF-f_middle.02.R": {
+   "role": "middle_02_r"
+  },
+  "DEF-f_middle.03.L": {
+   "role": "middle_03_l"
+  },
+  "DEF-f_middle.03.R": {
+   "role": "middle_03_r"
+  },
+  "DEF-f_pinky.01.L": {
+   "role": "pinky_01_l"
+  },
+  "DEF-f_pinky.01.R": {
+   "role": "pinky_01_r"
+  },
+  "DEF-f_pinky.02.L": {
+   "role": "pinky_02_l"
+  },
+  "DEF-f_pinky.02.R": {
+   "role": "pinky_02_r"
+  },
+  "DEF-f_pinky.03.L": {
+   "role": "pinky_03_l"
+  },
+  "DEF-f_pinky.03.R": {
+   "role": "pinky_03_r"
+  },
+  "DEF-f_ring.01.L": {
+   "role": "ring_01_l"
+  },
+  "DEF-f_ring.01.R": {
+   "role": "ring_01_r"
+  },
+  "DEF-f_ring.02.L": {
+   "role": "ring_02_l"
+  },
+  "DEF-f_ring.02.R": {
+   "role": "ring_02_r"
+  },
+  "DEF-f_ring.03.L": {
+   "role": "ring_03_l"
+  },
+  "DEF-f_ring.03.R": {
+   "role": "ring_03_r"
+  },
+  "DEF-forearm.L.001": {
+   "class": "helper"
+  },
+  "DEF-forearm.R.001": {
+   "class": "helper"
+  },
+  "DEF-palm.01.L": {
+   "class": "rest"
+  },
+  "DEF-palm.01.R": {
+   "class": "rest"
+  },
+  "DEF-palm.02.L": {
+   "class": "rest"
+  },
+  "DEF-palm.02.R": {
+   "class": "rest"
+  },
+  "DEF-palm.03.L": {
+   "class": "rest"
+  },
+  "DEF-palm.03.R": {
+   "class": "rest"
+  },
+  "DEF-palm.04.L": {
+   "class": "rest"
+  },
+  "DEF-palm.04.R": {
+   "class": "rest"
+  },
+  "DEF-pelvis.L": {
+   "class": "rest"
+  },
+  "DEF-pelvis.R": {
+   "class": "rest"
+  },
+  "DEF-shin.L.001": {
+   "class": "helper"
+  },
+  "DEF-shin.R.001": {
+   "class": "helper"
+  },
+  "DEF-shoulder.L": {
+   "role": "clavicle_l"
+  },
+  "DEF-shoulder.R": {
+   "role": "clavicle_r"
+  },
+  "DEF-spine": {
+   "role": "spine_02"
+  },
+  "DEF-spine.002": {
+   "class": "rest",
+   "note": "role spine_02 also claimed by DEF-spine"
+  },
+  "DEF-spine.006": {
+   "class": "rest"
+  },
+  "DEF-spine.007": {
+   "class": "rest"
+  },
+  "DEF-thigh.L.001": {
+   "class": "helper"
+  },
+  "DEF-thigh.R.001": {
+   "class": "helper"
+  },
+  "DEF-thumb.01.L": {
+   "role": "thumb_01_l"
+  },
+  "DEF-thumb.01.R": {
+   "role": "thumb_01_r"
+  },
+  "DEF-thumb.02.L": {
+   "role": "thumb_02_l"
+  },
+  "DEF-thumb.02.R": {
+   "role": "thumb_02_r"
+  },
+  "DEF-thumb.03.L": {
+   "role": "thumb_03_l"
+  },
+  "DEF-thumb.03.R": {
+   "role": "thumb_03_r"
+  },
+  "DEF-toe.L": {
+   "role": "ball_l"
+  },
+  "DEF-toe.R": {
+   "role": "ball_r"
+  },
+  "DEF-upper_arm.L.001": {
+   "class": "helper"
+  },
+  "DEF-upper_arm.R.001": {
+   "class": "helper"
+  },
+  "Genitals": {
+   "class": "rest"
+  },
+  "Head": {
+   "role": "Head"
+  },
+  "Jacket_Pin": {
+   "chain": "R_JacketB_Start",
+   "class": "cloth"
+  },
+  "LH_Hair_A_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "LH_Hair_A_01": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "LH_Hair_A_02": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "LH_Hair_A_Start": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "LH_Hair_B_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "LH_Hair_B_01": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "LH_Hair_B_02": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "LH_Hair_B_Start": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_Belt_00_00": {
+   "chain": "L_Jacket_HJ",
+   "class": "cloth"
+  },
+  "L_Belt_00_01": {
+   "chain": "L_Jacket_HJ",
+   "class": "cloth"
+  },
+  "L_Belt_00_02": {
+   "chain": "L_Jacket_HJ",
+   "class": "cloth"
+  },
+  "L_Belt_00_03": {
+   "chain": "L_Jacket_HJ",
+   "class": "cloth"
+  },
+  "L_Belt_00_04": {
+   "chain": "L_Jacket_HJ",
+   "class": "cloth"
+  },
+  "L_Belt_00_05": {
+   "chain": "L_Jacket_HJ",
+   "class": "cloth"
+  },
+  "L_Belt_00_06": {
+   "chain": "L_Jacket_HJ",
+   "class": "cloth"
+  },
+  "L_Belt_00_end": {
+   "chain": "L_Jacket_HJ",
+   "class": "cloth"
+  },
+  "L_Braid_J_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_Braid_J_01": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_Braid_J_02": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_Braid_J_03": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_Braid_J_04": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_Braid_J_05": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_Braid_J_06": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_Braid_J_07": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_Braid_J_08": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_Braid_J_Start": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_HairBob_A_00_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_HairBob_A_00_01": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_HairBob_A_00_end": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_HairBob_B_00_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_HairBob_B_00_01": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_HairBob_B_00_end": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_HairFlayway_A_00_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_HairFlayway_A_00_end": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_HairFlayway_B_00_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_HairFlayway_B_00_end": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_HairFlayway_C_00_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_HairFlayway_C_00_end": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_JacketA_00_00": {
+   "chain": "L_JacketA_HJ",
+   "class": "cloth"
+  },
+  "L_JacketA_00_01": {
+   "chain": "L_JacketA_HJ",
+   "class": "cloth"
+  },
+  "L_JacketA_00_end": {
+   "chain": "L_JacketA_HJ",
+   "class": "cloth"
+  },
+  "L_JacketA_HJ": {
+   "chain": "L_JacketA_HJ",
+   "class": "cloth"
+  },
+  "L_JacketB_00_00": {
+   "chain": "L_JacketB_Start",
+   "class": "cloth"
+  },
+  "L_JacketB_00_01": {
+   "chain": "L_JacketB_Start",
+   "class": "cloth"
+  },
+  "L_JacketB_00_02": {
+   "chain": "L_JacketB_Start",
+   "class": "cloth"
+  },
+  "L_JacketB_00_03": {
+   "chain": "L_JacketB_Start",
+   "class": "cloth"
+  },
+  "L_JacketB_00_end": {
+   "chain": "L_JacketB_Start",
+   "class": "cloth"
+  },
+  "L_JacketB_Start": {
+   "chain": "L_JacketB_Start",
+   "class": "cloth"
+  },
+  "L_JacketC_00_00": {
+   "chain": "L_JacketB_Start",
+   "class": "cloth"
+  },
+  "L_JacketC_00_01": {
+   "chain": "L_JacketB_Start",
+   "class": "cloth"
+  },
+  "L_JacketC_00_02": {
+   "chain": "L_JacketB_Start",
+   "class": "cloth"
+  },
+  "L_JacketC_00_03": {
+   "chain": "L_JacketB_Start",
+   "class": "cloth"
+  },
+  "L_JacketC_Eri_00_00": {
+   "chain": "L_JacketB_Start",
+   "class": "cloth"
+  },
+  "L_JacketC_Eri_00_end": {
+   "chain": "L_JacketB_Start",
+   "class": "cloth"
+  },
+  "L_JacketZipper_00_00": {
+   "chain": "L_JacketB_Start",
+   "class": "cloth"
+  },
+  "L_JacketZipper_HJ": {
+   "chain": "L_JacketB_Start",
+   "class": "cloth"
+  },
+  "L_Jacket_00_00": {
+   "chain": "L_Jacket_HJ",
+   "class": "cloth"
+  },
+  "L_Jacket_00_01": {
+   "chain": "L_Jacket_HJ",
+   "class": "cloth"
+  },
+  "L_Jacket_00_02": {
+   "chain": "L_Jacket_HJ",
+   "class": "cloth"
+  },
+  "L_Jacket_00_end": {
+   "chain": "L_Jacket_HJ",
+   "class": "cloth"
+  },
+  "L_Jacket_EriA_00_00": {
+   "chain": "L_Jacket_EriA_HJ",
+   "class": "cloth"
+  },
+  "L_Jacket_EriA_00_end": {
+   "chain": "L_Jacket_EriA_HJ",
+   "class": "cloth"
+  },
+  "L_Jacket_EriA_HJ": {
+   "chain": "L_Jacket_EriA_HJ",
+   "class": "cloth"
+  },
+  "L_Jacket_EriB_00_00": {
+   "chain": "L_Jacket_EriB_HJ",
+   "class": "cloth"
+  },
+  "L_Jacket_EriB_HJ": {
+   "chain": "L_Jacket_EriB_HJ",
+   "class": "cloth"
+  },
+  "L_Jacket_EriC_00_00": {
+   "chain": "L_Jacket_EriC_HJ",
+   "class": "cloth"
+  },
+  "L_Jacket_EriC_00_end": {
+   "chain": "L_Jacket_EriC_HJ",
+   "class": "cloth"
+  },
+  "L_Jacket_EriC_HJ": {
+   "chain": "L_Jacket_EriC_HJ",
+   "class": "cloth"
+  },
+  "L_Jacket_HJ": {
+   "chain": "L_Jacket_HJ",
+   "class": "cloth"
+  },
+  "L_LH_Hair_00_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_LH_Hair_00_01": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_LH_Hair_00_02": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_LH_Hair_00_03": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_LH_Hair_00_end": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_SH_Hair_00_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_SH_Hair_00_01": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_SH_Hair_00_02": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_SH_Hair_00_end": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "L_SleaveZipper_00_00": {
+   "chain": "L_SleaveZipper_HJ",
+   "class": "cloth"
+  },
+  "L_SleaveZipper_HJ": {
+   "chain": "L_SleaveZipper_HJ",
+   "class": "cloth"
+  },
+  "R_Belt_00_00": {
+   "chain": "R_JacketA_HJ",
+   "class": "cloth"
+  },
+  "R_Belt_00_01": {
+   "chain": "R_JacketA_HJ",
+   "class": "cloth"
+  },
+  "R_Belt_00_02": {
+   "chain": "R_JacketA_HJ",
+   "class": "cloth"
+  },
+  "R_Belt_00_03": {
+   "chain": "R_JacketA_HJ",
+   "class": "cloth"
+  },
+  "R_Belt_00_04": {
+   "chain": "R_JacketA_HJ",
+   "class": "cloth"
+  },
+  "R_Belt_00_05": {
+   "chain": "R_JacketA_HJ",
+   "class": "cloth"
+  },
+  "R_Belt_00_06": {
+   "chain": "R_JacketA_HJ",
+   "class": "cloth"
+  },
+  "R_Belt_00_end": {
+   "chain": "R_JacketA_HJ",
+   "class": "cloth"
+  },
+  "R_Belt_Start": {
+   "chain": "R_JacketA_HJ",
+   "class": "cloth"
+  },
+  "R_Braid_J_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_Braid_J_01": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_Braid_J_02": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_Braid_J_03": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_Braid_J_04": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_Braid_J_05": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_Braid_J_06": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_Braid_J_07": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_Braid_J_08": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_Braid_J_Start": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_HairBob_A_00_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_HairBob_A_00_01": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_HairBob_A_00_end": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_HairBob_B_00_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_HairBob_B_00_01": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_HairBob_B_00_end": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_HairFlayway_A_00_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_HairFlayway_A_00_end": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_HairFlayway_B_00_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_HairFlayway_B_00_end": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_HairFlayway_C_00_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_HairFlayway_C_00_end": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_HairLong_A_00_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_HairLong_A_00_01": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_HairLong_A_00_02": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_HairLong_A_00_03": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_HairLong_A_00_end": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_HairLong_B_00_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_HairLong_B_00_01": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_HairLong_B_00_02": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_HairLong_B_00_03": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_HairLong_B_00_end": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_JacketA_00_00": {
+   "chain": "R_JacketA_HJ",
+   "class": "cloth"
+  },
+  "R_JacketA_00_01": {
+   "chain": "R_JacketA_HJ",
+   "class": "cloth"
+  },
+  "R_JacketA_00_end": {
+   "chain": "R_JacketA_HJ",
+   "class": "cloth"
+  },
+  "R_JacketA_HJ": {
+   "chain": "R_JacketA_HJ",
+   "class": "cloth"
+  },
+  "R_JacketB_00_00": {
+   "chain": "R_JacketB_Start",
+   "class": "cloth"
+  },
+  "R_JacketB_00_01": {
+   "chain": "R_JacketB_Start",
+   "class": "cloth"
+  },
+  "R_JacketB_00_02": {
+   "chain": "R_JacketB_Start",
+   "class": "cloth"
+  },
+  "R_JacketB_00_03": {
+   "chain": "R_JacketB_Start",
+   "class": "cloth"
+  },
+  "R_JacketB_00_end": {
+   "chain": "R_JacketB_Start",
+   "class": "cloth"
+  },
+  "R_JacketB_Start": {
+   "chain": "R_JacketB_Start",
+   "class": "cloth"
+  },
+  "R_JacketC_00_00": {
+   "chain": "R_JacketB_Start",
+   "class": "cloth"
+  },
+  "R_JacketC_00_01": {
+   "chain": "R_JacketB_Start",
+   "class": "cloth"
+  },
+  "R_JacketC_00_02": {
+   "chain": "R_JacketB_Start",
+   "class": "cloth"
+  },
+  "R_JacketC_00_03": {
+   "chain": "R_JacketB_Start",
+   "class": "cloth"
+  },
+  "R_JacketC_Eri_00_00": {
+   "chain": "R_JacketB_Start",
+   "class": "cloth"
+  },
+  "R_JacketC_Eri_00_end": {
+   "chain": "R_JacketB_Start",
+   "class": "cloth"
+  },
+  "R_Jacket_00_00": {
+   "chain": "R_Jacket_HJ",
+   "class": "cloth"
+  },
+  "R_Jacket_00_01": {
+   "chain": "R_Jacket_HJ",
+   "class": "cloth"
+  },
+  "R_Jacket_00_02": {
+   "chain": "R_Jacket_HJ",
+   "class": "cloth"
+  },
+  "R_Jacket_00_end": {
+   "chain": "R_Jacket_HJ",
+   "class": "cloth"
+  },
+  "R_Jacket_EriA_00_00": {
+   "chain": "R_Jacket_EriA_HJ",
+   "class": "cloth"
+  },
+  "R_Jacket_EriA_00_end": {
+   "chain": "R_Jacket_EriA_HJ",
+   "class": "cloth"
+  },
+  "R_Jacket_EriA_HJ": {
+   "chain": "R_Jacket_EriA_HJ",
+   "class": "cloth"
+  },
+  "R_Jacket_EriB_00_00": {
+   "chain": "R_Jacket_EriB_HJ",
+   "class": "cloth"
+  },
+  "R_Jacket_EriB_HJ": {
+   "chain": "R_Jacket_EriB_HJ",
+   "class": "cloth"
+  },
+  "R_Jacket_EriC_00_00": {
+   "chain": "R_Jacket_EriC_HJ",
+   "class": "cloth"
+  },
+  "R_Jacket_EriC_00_end": {
+   "chain": "R_Jacket_EriC_HJ",
+   "class": "cloth"
+  },
+  "R_Jacket_EriC_HJ": {
+   "chain": "R_Jacket_EriC_HJ",
+   "class": "cloth"
+  },
+  "R_Jacket_HJ": {
+   "chain": "R_Jacket_HJ",
+   "class": "cloth"
+  },
+  "R_LH_Hair_00_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_LH_Hair_00_01": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_LH_Hair_00_02": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_LH_Hair_00_03": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_LH_Hair_00_end": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_SH_Hair_00_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_SH_Hair_00_01": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_SH_Hair_00_02": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "R_SH_Hair_00_end": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "SH_Hair_A_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "SH_Hair_A_01": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "SH_Hair_A_Start": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "SH_Hair_B_00": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "SH_Hair_B_01": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "SH_Hair_B_Start": {
+   "chain": "C_Hair",
+   "class": "hair"
+  },
+  "belowJaw": {
+   "class": "face"
+  },
+  "bigToe.L": {
+   "class": "rest"
+  },
+  "bigToe.R": {
+   "class": "rest"
+  },
+  "bigToe_2.L": {
+   "class": "rest"
+  },
+  "bigToe_2.R": {
+   "class": "rest"
+  },
+  "browInner.L": {
+   "class": "face"
+  },
+  "browInner.R": {
+   "class": "face"
+  },
+  "browMid.L": {
+   "class": "face"
+  },
+  "browMid.R": {
+   "class": "face"
+  },
+  "browOuter.L": {
+   "class": "face"
+  },
+  "browOuter.R": {
+   "class": "face"
+  },
+  "calf_l": {
+   "role": "calf_l"
+  },
+  "calf_r": {
+   "role": "calf_r"
+  },
+  "centerBrow": {
+   "class": "face"
+  },
+  "cheekLower.L": {
+   "class": "face"
+  },
+  "cheekLower.R": {
+   "class": "face"
+  },
+  "cheekUpper.L": {
+   "class": "face"
+  },
+  "cheekUpper.R": {
+   "class": "face"
+  },
+  "chin": {
+   "class": "face"
+  },
+  "colon": {
+   "class": "rest"
+  },
+  "ear.L": {
+   "class": "face"
+  },
+  "ear.R": {
+   "class": "face"
+  },
+  "eye.L": {
+   "class": "face"
+  },
+  "eye.R": {
+   "class": "face"
+  },
+  "eyelidInner.L": {
+   "class": "face"
+  },
+  "eyelidInner.R": {
+   "class": "face"
+  },
+  "eyelidLower.L": {
+   "class": "face"
+  },
+  "eyelidLower.R": {
+   "class": "face"
+  },
+  "eyelidLowerInner.L": {
+   "class": "face"
+  },
+  "eyelidLowerInner.R": {
+   "class": "face"
+  },
+  "eyelidLowerOuter.L": {
+   "class": "face"
+  },
+  "eyelidLowerOuter.R": {
+   "class": "face"
+  },
+  "eyelidOuter.L": {
+   "class": "face"
+  },
+  "eyelidOuter.R": {
+   "class": "face"
+  },
+  "eyelidUpper.L": {
+   "class": "face"
+  },
+  "eyelidUpper.R": {
+   "class": "face"
+  },
+  "eyelidUpperInner.L": {
+   "class": "face"
+  },
+  "eyelidUpperInner.R": {
+   "class": "face"
+  },
+  "eyelidUpperOuter.L": {
+   "class": "face"
+  },
+  "eyelidUpperOuter.R": {
+   "class": "face"
+  },
+  "foot_l": {
+   "role": "foot_l"
+  },
+  "foot_r": {
+   "role": "foot_r"
+  },
+  "hand_l": {
+   "role": "hand_l"
+  },
+  "hand_r": {
+   "role": "hand_r"
+  },
+  "jawClench.L": {
+   "class": "face"
+  },
+  "jawClench.R": {
+   "class": "face"
+  },
+  "lTesticle": {
+   "class": "rest"
+  },
+  "legsCrease": {
+   "class": "rest"
+  },
+  "lipBelow": {
+   "class": "face"
+  },
+  "lipBelowNose.L": {
+   "class": "face"
+  },
+  "lipBelowNose.R": {
+   "class": "face"
+  },
+  "lipCorner.L": {
+   "class": "face"
+  },
+  "lipCorner.R": {
+   "class": "face"
+  },
+  "lipLowerInner.L": {
+   "class": "face"
+  },
+  "lipLowerInner.R": {
+   "class": "face"
+  },
+  "lipLowerMiddle": {
+   "class": "face"
+  },
+  "lipLowerOuter.L": {
+   "class": "face"
+  },
+  "lipLowerOuter.R": {
+   "class": "face"
+  },
+  "lipNasolabialCrease.L": {
+   "class": "face"
+  },
+  "lipNasolabialCrease.R": {
+   "class": "face"
+  },
+  "lipUpperInner.L": {
+   "class": "face"
+  },
+  "lipUpperInner.R": {
+   "class": "face"
+  },
+  "lipUpperMiddle": {
+   "class": "face"
+  },
+  "lipUpperOuter.L": {
+   "class": "face"
+  },
+  "lipUpperOuter.R": {
+   "class": "face"
+  },
+  "lowerJaw": {
+   "class": "face"
+  },
+  "lowerTeeth": {
+   "class": "face"
+  },
+  "lowerarm_l": {
+   "role": "lowerarm_l"
+  },
+  "lowerarm_r": {
+   "role": "lowerarm_r"
+  },
+  "metatarsals.L": {
+   "class": "rest"
+  },
+  "metatarsals.R": {
+   "class": "rest"
+  },
+  "midNoseBridge": {
+   "class": "face"
+  },
+  "nasolabialLower.L": {
+   "class": "face"
+  },
+  "nasolabialLower.R": {
+   "class": "face"
+  },
+  "nasolabialMiddle.L": {
+   "class": "face"
+  },
+  "nasolabialMiddle.R": {
+   "class": "face"
+  },
+  "nasolabialMouthCorner.L": {
+   "class": "face"
+  },
+  "nasolabialMouthCorner.R": {
+   "class": "face"
+  },
+  "nasolabialUpper.L": {
+   "class": "face"
+  },
+  "nasolabialUpper.R": {
+   "class": "face"
+  },
+  "neck_01": {
+   "role": "neck_01"
+  },
+  "necklace": {
+   "class": "rest"
+  },
+  "necklace_main": {
+   "class": "rest"
+  },
+  "nose": {
+   "class": "face"
+  },
+  "nostril.L": {
+   "class": "face"
+  },
+  "nostril.R": {
+   "class": "face"
+  },
+  "pectoral.L": {
+   "class": "sway"
+  },
+  "pectoral.R": {
+   "class": "sway"
+  },
+  "pelvis": {
+   "role": "pelvis"
+  },
+  "rTesticle": {
+   "class": "rest"
+  },
+  "rectum1": {
+   "class": "rest"
+  },
+  "rectum2": {
+   "class": "rest"
+  },
+  "scrotum": {
+   "class": "rest"
+  },
+  "shaft1": {
+   "class": "rest"
+  },
+  "shaft2": {
+   "class": "rest"
+  },
+  "shaft3": {
+   "class": "rest"
+  },
+  "shaft4": {
+   "class": "rest"
+  },
+  "shaft5": {
+   "class": "rest"
+  },
+  "shaft6": {
+   "class": "rest"
+  },
+  "shaft7": {
+   "class": "rest"
+  },
+  "shaftRoot": {
+   "class": "rest"
+  },
+  "smallToe1.L": {
+   "class": "rest"
+  },
+  "smallToe1.R": {
+   "class": "rest"
+  },
+  "smallToe1_2.L": {
+   "class": "rest"
+  },
+  "smallToe1_2.R": {
+   "class": "rest"
+  },
+  "smallToe2.L": {
+   "class": "rest"
+  },
+  "smallToe2.R": {
+   "class": "rest"
+  },
+  "smallToe2_2.L": {
+   "class": "rest"
+  },
+  "smallToe2_2.R": {
+   "class": "rest"
+  },
+  "smallToe3.L": {
+   "class": "rest"
+  },
+  "smallToe3.R": {
+   "class": "rest"
+  },
+  "smallToe3_2.L": {
+   "class": "rest"
+  },
+  "smallToe3_2.R": {
+   "class": "rest"
+  },
+  "smallToe4.L": {
+   "class": "rest"
+  },
+  "smallToe4.R": {
+   "class": "rest"
+  },
+  "smallToe4_2.L": {
+   "class": "rest"
+  },
+  "smallToe4_2.R": {
+   "class": "rest"
+  },
+  "spine_01": {
+   "role": "spine_01"
+  },
+  "spine_03": {
+   "role": "spine_03"
+  },
+  "squintInner.L": {
+   "class": "face"
+  },
+  "squintInner.R": {
+   "class": "face"
+  },
+  "squintOuter.L": {
+   "class": "face"
+  },
+  "squintOuter.R": {
+   "class": "face"
+  },
+  "thigh_l": {
+   "role": "thigh_l"
+  },
+  "thigh_r": {
+   "role": "thigh_r"
+  },
+  "tongue01": {
+   "class": "face"
+  },
+  "tongue02": {
+   "class": "face"
+  },
+  "tongue03": {
+   "class": "face"
+  },
+  "tongue04": {
+   "class": "face"
+  },
+  "upperTeeth": {
+   "class": "face"
+  },
+  "upperarm_l": {
+   "role": "upperarm_l"
+  },
+  "upperarm_r": {
+   "role": "upperarm_r"
+  }
+ },
+ "character": "cammy",
+ "hierarchy": {
+  "head_parent": "neck_01",
+  "root_children": 2,
+  "root_name": "DEF-spine"
+ },
+ "model": "../../models/cammy.glb",
+ "rig_flag": "",
+ "unmapped_core_roles": []
+}

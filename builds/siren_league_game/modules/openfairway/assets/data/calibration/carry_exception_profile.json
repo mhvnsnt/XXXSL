@@ -1,0 +1,15 @@
+{
+  "enabled": false,
+  "apply_to_top_n_by_abs_error": 0,
+  "prioritize_short_shots": true,
+  "selection_metric": "abs_error",
+  "caps": {
+    "short_carry_lt_yd": 115.0,
+    "long_carry_gt_yd": 200.0,
+    "short_max_abs_yd": 2.0,
+    "long_max_abs_yd": 6.0
+  },
+  "offset_yd_by_regime": {},
+  "offset_yd_by_shot_name": {},
+  "priority_windows": []
+}

@@ -1,0 +1,972 @@
+{
+ "bone_count": 288,
+ "bones": {
+  "ATH_Head_Top": {
+   "class": "face"
+  },
+  "ATH_Spine1_Btop": {
+   "class": "rest"
+  },
+  "ATH_alisa_burnier_legleft": {
+   "class": "rest"
+  },
+  "ATH_alisa_burnier_legright": {
+   "class": "rest"
+  },
+  "ATH_katanaR": {
+   "class": "rest"
+  },
+  "ATH_katasaya": {
+   "class": "rest"
+  },
+  "ATH_katatuka": {
+   "class": "rest"
+  },
+  "ATH_sayaL": {
+   "class": "rest"
+  },
+  "BASE": {
+   "class": "rest"
+  },
+  "Bero1_Joint": {
+   "class": "rest"
+  },
+  "Bero1_Joint_pos": {
+   "class": "rest"
+  },
+  "Bero2_Joint": {
+   "class": "rest"
+  },
+  "Bero3_Joint": {
+   "class": "rest"
+  },
+  "Eri_L_cmn_sl_hikari_OPT001": {
+   "class": "rest"
+  },
+  "Eri_R_cmn_sl_hikari_OPT001": {
+   "class": "rest"
+  },
+  "HLP_L_Arm_Mid__offset": {
+   "class": "helper"
+  },
+  "HLP_L_Arm_Top__offset": {
+   "class": "helper"
+  },
+  "HLP_L_Butt__offset": {
+   "class": "helper"
+  },
+  "HLP_L_CollarBone__offset": {
+   "class": "helper"
+  },
+  "HLP_L_CollarBone_up__offset": {
+   "class": "helper"
+  },
+  "HLP_L_Elbow__offset": {
+   "class": "helper"
+  },
+  "HLP_L_ForeArm_Btm__offset": {
+   "class": "helper"
+  },
+  "HLP_L_ForeArm_Mid__offset": {
+   "class": "helper"
+  },
+  "HLP_L_Inguinal__offset": {
+   "class": "helper"
+  },
+  "HLP_L_Knee__offset": {
+   "class": "helper"
+  },
+  "HLP_L_Pectoral__offset": {
+   "class": "sway"
+  },
+  "HLP_L_ShldrBlade__offset": {
+   "class": "helper"
+  },
+  "HLP_L_Shldr_B__offset": {
+   "class": "helper"
+  },
+  "HLP_L_Shldr_F__offset": {
+   "class": "helper"
+  },
+  "HLP_L_UpLeg_Mid__offset": {
+   "class": "helper"
+  },
+  "HLP_L_UpLeg_Top__offset": {
+   "class": "helper"
+  },
+  "HLP_L_UpLeg_Top__offsetRigidBody1": {
+   "class": "helper"
+  },
+  "HLP_R_Arm_Mid__offset": {
+   "class": "helper"
+  },
+  "HLP_R_Arm_Top__offset": {
+   "class": "helper"
+  },
+  "HLP_R_Butt__offset": {
+   "class": "helper"
+  },
+  "HLP_R_CollarBone__offset": {
+   "class": "helper"
+  },
+  "HLP_R_CollarBone_up__offset": {
+   "class": "helper"
+  },
+  "HLP_R_Elbow__offset": {
+   "class": "helper"
+  },
+  "HLP_R_ForeArm_Btm__offset": {
+   "class": "helper"
+  },
+  "HLP_R_ForeArm_Mid__offset": {
+   "class": "helper"
+  },
+  "HLP_R_Inguinal__offset": {
+   "class": "helper"
+  },
+  "HLP_R_Knee__offset": {
+   "class": "helper"
+  },
+  "HLP_R_Pectoral__offset": {
+   "class": "sway"
+  },
+  "HLP_R_ShldrBlade__offset": {
+   "class": "helper"
+  },
+  "HLP_R_Shldr_B__offset": {
+   "class": "helper"
+  },
+  "HLP_R_Shldr_F__offset": {
+   "class": "helper"
+  },
+  "HLP_R_UpLeg_Mid__offset": {
+   "class": "helper"
+  },
+  "HLP_R_UpLeg_Top__offset": {
+   "class": "helper"
+  },
+  "HLP_R_UpLeg_Top__offsetRigidBody1": {
+   "class": "helper"
+  },
+  "Hair_OPT001": {
+   "chain": "Hair_OPT001",
+   "class": "hair"
+  },
+  "Hair_OPT002": {
+   "chain": "Hair_OPT001",
+   "class": "hair"
+  },
+  "Hair_OPT003": {
+   "chain": "Hair_OPT001",
+   "class": "hair"
+  },
+  "Hair_OPT004": {
+   "chain": "Hair_OPT001",
+   "class": "hair"
+  },
+  "Hair_OPT005end": {
+   "chain": "Hair_OPT001",
+   "class": "hair"
+  },
+  "Hair_OPT006": {
+   "chain": "Hair_OPT006",
+   "class": "hair"
+  },
+  "Hair_OPT007": {
+   "chain": "Hair_OPT006",
+   "class": "hair"
+  },
+  "Hair_OPT008": {
+   "chain": "Hair_OPT006",
+   "class": "hair"
+  },
+  "Hair_OPT009": {
+   "chain": "Hair_OPT006",
+   "class": "hair"
+  },
+  "Hair_OPT010end": {
+   "chain": "Hair_OPT006",
+   "class": "hair"
+  },
+  "Hair_OPT011": {
+   "chain": "Hair_OPT011",
+   "class": "hair"
+  },
+  "Hair_OPT012": {
+   "chain": "Hair_OPT011",
+   "class": "hair"
+  },
+  "Hair_OPT013": {
+   "chain": "Hair_OPT011",
+   "class": "hair"
+  },
+  "Hair_OPT014": {
+   "chain": "Hair_OPT011",
+   "class": "hair"
+  },
+  "Hair_OPT015end": {
+   "chain": "Hair_OPT011",
+   "class": "hair"
+  },
+  "Hair_OPT016": {
+   "chain": "Hair_OPT016",
+   "class": "hair"
+  },
+  "Hair_OPT017": {
+   "chain": "Hair_OPT016",
+   "class": "hair"
+  },
+  "Hair_OPT018": {
+   "chain": "Hair_OPT016",
+   "class": "hair"
+  },
+  "Hair_OPT019": {
+   "chain": "Hair_OPT016",
+   "class": "hair"
+  },
+  "Hair_OPT020end": {
+   "chain": "Hair_OPT016",
+   "class": "hair"
+  },
+  "Hair_OPT021": {
+   "chain": "Hair_OPT021",
+   "class": "hair"
+  },
+  "Hair_OPT022": {
+   "chain": "Hair_OPT021",
+   "class": "hair"
+  },
+  "Hair_OPT023": {
+   "chain": "Hair_OPT021",
+   "class": "hair"
+  },
+  "Hair_OPT024": {
+   "chain": "Hair_OPT021",
+   "class": "hair"
+  },
+  "Hair_OPT025end": {
+   "chain": "Hair_OPT021",
+   "class": "hair"
+  },
+  "Hair_OPT026": {
+   "chain": "Hair_OPT026",
+   "class": "hair"
+  },
+  "Hair_OPT027": {
+   "chain": "Hair_OPT026",
+   "class": "hair"
+  },
+  "Hair_OPT028": {
+   "chain": "Hair_OPT026",
+   "class": "hair"
+  },
+  "Hair_OPT029": {
+   "chain": "Hair_OPT026",
+   "class": "hair"
+  },
+  "Hair_OPT030end": {
+   "chain": "Hair_OPT026",
+   "class": "hair"
+  },
+  "Hair_OPT031": {
+   "chain": "Hair_OPT031",
+   "class": "hair"
+  },
+  "Hair_OPT032": {
+   "chain": "Hair_OPT031",
+   "class": "hair"
+  },
+  "Hair_OPT033": {
+   "chain": "Hair_OPT031",
+   "class": "hair"
+  },
+  "Hair_OPT034": {
+   "chain": "Hair_OPT031",
+   "class": "hair"
+  },
+  "Hair_OPT035end": {
+   "chain": "Hair_OPT031",
+   "class": "hair"
+  },
+  "Hair_OPT036": {
+   "chain": "Hair_OPT036",
+   "class": "hair"
+  },
+  "Hair_OPT037": {
+   "chain": "Hair_OPT036",
+   "class": "hair"
+  },
+  "Hair_OPT038": {
+   "chain": "Hair_OPT036",
+   "class": "hair"
+  },
+  "Hair_OPT039": {
+   "chain": "Hair_OPT036",
+   "class": "hair"
+  },
+  "Hair_OPT040end": {
+   "chain": "Hair_OPT036",
+   "class": "hair"
+  },
+  "Hair_OPT041": {
+   "chain": "Hair_OPT041",
+   "class": "hair"
+  },
+  "Hair_OPT042": {
+   "chain": "Hair_OPT041",
+   "class": "hair"
+  },
+  "Hair_OPT043": {
+   "chain": "Hair_OPT041",
+   "class": "hair"
+  },
+  "Hair_OPT044": {
+   "chain": "Hair_OPT041",
+   "class": "hair"
+  },
+  "Hair_OPT045end": {
+   "chain": "Hair_OPT041",
+   "class": "hair"
+  },
+  "Hair_OPT046": {
+   "chain": "Hair_OPT046",
+   "class": "hair"
+  },
+  "Hair_OPT047": {
+   "chain": "Hair_OPT046",
+   "class": "hair"
+  },
+  "Hair_OPT048": {
+   "chain": "Hair_OPT046",
+   "class": "hair"
+  },
+  "Hair_OPT049": {
+   "chain": "Hair_OPT046",
+   "class": "hair"
+  },
+  "Hair_OPT050end": {
+   "chain": "Hair_OPT046",
+   "class": "hair"
+  },
+  "Hair_OPT051": {
+   "chain": "Hair_OPT051",
+   "class": "hair"
+  },
+  "Hair_OPT052": {
+   "chain": "Hair_OPT051",
+   "class": "hair"
+  },
+  "Hair_OPT053": {
+   "chain": "Hair_OPT051",
+   "class": "hair"
+  },
+  "Hair_OPT054": {
+   "chain": "Hair_OPT051",
+   "class": "hair"
+  },
+  "Hair_OPT055end": {
+   "chain": "Hair_OPT051",
+   "class": "hair"
+  },
+  "Hair_OPT056": {
+   "chain": "Hair_OPT056",
+   "class": "hair"
+  },
+  "Hair_OPT057": {
+   "chain": "Hair_OPT056",
+   "class": "hair"
+  },
+  "Hair_OPT058": {
+   "chain": "Hair_OPT056",
+   "class": "hair"
+  },
+  "Hair_OPT059": {
+   "chain": "Hair_OPT056",
+   "class": "hair"
+  },
+  "Hair_OPT060end": {
+   "chain": "Hair_OPT056",
+   "class": "hair"
+  },
+  "Hair_bobed_front_OPT001": {
+   "chain": "Hair_bobed_front_OPT001",
+   "class": "hair"
+  },
+  "Hair_bobed_front_OPT002": {
+   "chain": "Hair_bobed_front_OPT001",
+   "class": "hair"
+  },
+  "Hair_bobed_sideL_OPT001": {
+   "chain": "Hair_bobed_sideL_OPT001",
+   "class": "hair"
+  },
+  "Hair_bobed_sideL_OPT002": {
+   "chain": "Hair_bobed_sideL_OPT001",
+   "class": "hair"
+  },
+  "Hair_bobed_sideR_OPT001": {
+   "chain": "Hair_bobed_sideR_OPT001",
+   "class": "hair"
+  },
+  "Hair_bobed_sideR_OPT002": {
+   "chain": "Hair_bobed_sideR_OPT001",
+   "class": "hair"
+  },
+  "Hair_bobed_sidelongL_OPT001": {
+   "chain": "Hair_bobed_sidelongL_OPT001",
+   "class": "hair"
+  },
+  "Hair_bobed_sidelongL_OPT002": {
+   "chain": "Hair_bobed_sidelongL_OPT001",
+   "class": "hair"
+  },
+  "Hair_bobed_sidelongR_OPT001": {
+   "chain": "Hair_bobed_sidelongR_OPT001",
+   "class": "hair"
+  },
+  "Hair_bobed_sidelongR_OPT002": {
+   "chain": "Hair_bobed_sidelongR_OPT001",
+   "class": "hair"
+  },
+  "Head": {
+   "class": "rest",
+   "note": "role Head also claimed by Head"
+  },
+  "Head__offset": {
+   "class": "helper"
+  },
+  "Head__offsetRigidBody1": {
+   "class": "helper"
+  },
+  "Hip__offset": {
+   "class": "helper"
+  },
+  "Hip_front__offset": {
+   "class": "helper"
+  },
+  "Hip_offset_L_OPT001": {
+   "class": "rest"
+  },
+  "Hip_offset_R_OPT001": {
+   "class": "rest"
+  },
+  "Jaw_Joint": {
+   "class": "face"
+  },
+  "L_Ankle__offset": {
+   "class": "helper"
+  },
+  "L_Arm_Btm__offset": {
+   "class": "helper"
+  },
+  "L_Bicep_Slide__offset": {
+   "class": "helper"
+  },
+  "L_Calf_Slide__offset": {
+   "class": "helper"
+  },
+  "L_Chobo_Joint": {
+   "class": "rest"
+  },
+  "L_Eye_Joint": {
+   "class": "face"
+  },
+  "L_Eyecorner": {
+   "class": "face"
+  },
+  "L_FingerBase": {
+   "class": "rest"
+  },
+  "L_Foot__offset": {
+   "class": "helper"
+  },
+  "L_ForeArm_Slide__offset": {
+   "class": "helper"
+  },
+  "L_ForeArm__offset": {
+   "class": "helper"
+  },
+  "L_Hana_Joint": {
+   "class": "rest"
+  },
+  "L_Hoho_Joint": {
+   "class": "rest"
+  },
+  "L_Kobana_Joint": {
+   "class": "rest"
+  },
+  "L_Leg__offset": {
+   "class": "helper"
+  },
+  "L_LipD_Joint": {
+   "class": "face"
+  },
+  "L_LipE_Joint": {
+   "class": "face"
+  },
+  "L_LipU_Joint": {
+   "class": "face"
+  },
+  "L_LowEyelid1": {
+   "class": "face"
+  },
+  "L_LowEyelid2": {
+   "class": "face"
+  },
+  "L_Mayu1_Joint": {
+   "class": "rest"
+  },
+  "L_Mayu2_Joint": {
+   "class": "rest"
+  },
+  "L_Mayu3_Joint": {
+   "class": "rest"
+  },
+  "L_Middle": {
+   "class": "rest"
+  },
+  "L_Pinky": {
+   "class": "rest"
+  },
+  "L_Ring": {
+   "class": "rest"
+  },
+  "L_SitaMabuta_Joint": {
+   "class": "rest"
+  },
+  "L_Toe__offset": {
+   "class": "helper"
+  },
+  "L_Tricep_Slide__offset": {
+   "class": "helper"
+  },
+  "L_UpEyelid1": {
+   "class": "face"
+  },
+  "L_UpEyelid2": {
+   "class": "face"
+  },
+  "L_UpLeg__offset": {
+   "class": "helper"
+  },
+  "L_UwaMabuta_Joint": {
+   "class": "rest"
+  },
+  "MODEL_00": {
+   "class": "rest"
+  },
+  "M_LipD_Joint": {
+   "class": "face"
+  },
+  "M_LipU_Joint": {
+   "class": "face"
+  },
+  "Neck__offset": {
+   "class": "helper"
+  },
+  "OPT0_bustL": {
+   "class": "rest"
+  },
+  "OPT2_bustR": {
+   "class": "rest"
+  },
+  "R_Ankle__offset": {
+   "class": "helper"
+  },
+  "R_Arm_Btm__offset": {
+   "class": "helper"
+  },
+  "R_Bicep_Slide__offset": {
+   "class": "helper"
+  },
+  "R_Calf_Slide__offset": {
+   "class": "helper"
+  },
+  "R_Chobo_Joint": {
+   "class": "rest"
+  },
+  "R_Eye_Joint": {
+   "class": "face"
+  },
+  "R_Eyecorner": {
+   "class": "face"
+  },
+  "R_FingerBase": {
+   "class": "rest"
+  },
+  "R_Foot__offset": {
+   "class": "helper"
+  },
+  "R_ForeArm_Slide__offset": {
+   "class": "helper"
+  },
+  "R_ForeArm__offset": {
+   "class": "helper"
+  },
+  "R_Hana_Joint": {
+   "class": "rest"
+  },
+  "R_Hoho_Joint": {
+   "class": "rest"
+  },
+  "R_Inguinal__null": {
+   "class": "helper"
+  },
+  "R_Kobana_Joint": {
+   "class": "rest"
+  },
+  "R_Leg__offset": {
+   "class": "helper"
+  },
+  "R_LipD_Joint": {
+   "class": "face"
+  },
+  "R_LipE_Joint": {
+   "class": "face"
+  },
+  "R_LipU_Joint": {
+   "class": "face"
+  },
+  "R_LowEyelid1": {
+   "class": "face"
+  },
+  "R_LowEyelid2": {
+   "class": "face"
+  },
+  "R_Mayu1_Joint": {
+   "class": "rest"
+  },
+  "R_Mayu2_Joint": {
+   "class": "rest"
+  },
+  "R_Mayu3_Joint": {
+   "class": "rest"
+  },
+  "R_Middle": {
+   "class": "rest"
+  },
+  "R_Pinky": {
+   "class": "rest"
+  },
+  "R_Ring": {
+   "class": "rest"
+  },
+  "R_SitaMabuta_Joint": {
+   "class": "rest"
+  },
+  "R_Toe__offset": {
+   "class": "helper"
+  },
+  "R_Tricep_Slide__offset": {
+   "class": "helper"
+  },
+  "R_UpEyelid1": {
+   "class": "face"
+  },
+  "R_UpEyelid2": {
+   "class": "face"
+  },
+  "R_UpLeg__offset": {
+   "class": "helper"
+  },
+  "R_UwaMabuta_Joint": {
+   "class": "rest"
+  },
+  "SWG_OPT0_bustL__swing": {
+   "class": "rest"
+  },
+  "SWG_OPT1_bustL__swing": {
+   "class": "rest"
+  },
+  "SWG_OPT2_bustR__swing": {
+   "class": "rest"
+  },
+  "SWG_OPT3_bustR__swing": {
+   "class": "rest"
+  },
+  "Spine1__offset": {
+   "class": "helper"
+  },
+  "Spine2_OPT001": {
+   "class": "rest"
+  },
+  "Spine2_OPT002": {
+   "class": "rest"
+  },
+  "Spine2__offset": {
+   "class": "helper"
+  },
+  "Spine2_offset_OPT001": {
+   "class": "rest"
+  },
+  "Spine2_offset_OPT002": {
+   "class": "rest"
+  },
+  "Spine2_offset_OPT003": {
+   "class": "rest"
+  },
+  "Spine2_offset_OPT004": {
+   "class": "rest"
+  },
+  "Spine2_offset_OPT006": {
+   "class": "rest"
+  },
+  "Spine2_offset_OPT008": {
+   "class": "rest"
+  },
+  "Spine2up__offset": {
+   "class": "helper"
+  },
+  "Spine2up__offset_frv_pantsuit_OPT001": {
+   "class": "helper"
+  },
+  "Spine2up__offset_frv_pantsuit_OPT002": {
+   "class": "helper"
+  },
+  "Spine2up__offset_frv_pantsuit_OPT003": {
+   "class": "helper"
+  },
+  "arm_stretch.l": {
+   "role": "upperarm_l"
+  },
+  "arm_stretch.r": {
+   "role": "upperarm_r"
+  },
+  "ball_l": {
+   "role": "ball_l"
+  },
+  "ball_r": {
+   "role": "ball_r"
+  },
+  "c_arm_twist_offset.l": {
+   "class": "helper"
+  },
+  "c_arm_twist_offset.r": {
+   "class": "helper"
+  },
+  "c_index1_base.l": {
+   "class": "rest"
+  },
+  "c_index1_base.r": {
+   "class": "rest"
+  },
+  "c_index2.l": {
+   "class": "rest"
+  },
+  "c_index2.r": {
+   "class": "rest"
+  },
+  "c_index3.l": {
+   "class": "rest"
+  },
+  "c_index3.r": {
+   "class": "rest"
+  },
+  "c_middle1_base.l": {
+   "class": "rest"
+  },
+  "c_middle1_base.r": {
+   "class": "rest"
+  },
+  "c_middle2.l": {
+   "class": "rest"
+  },
+  "c_middle2.r": {
+   "class": "rest"
+  },
+  "c_middle3.l": {
+   "class": "rest"
+  },
+  "c_middle3.r": {
+   "class": "rest"
+  },
+  "c_pinky1_base.l": {
+   "class": "rest"
+  },
+  "c_pinky1_base.r": {
+   "class": "rest"
+  },
+  "c_pinky2.l": {
+   "class": "rest"
+  },
+  "c_pinky2.r": {
+   "class": "rest"
+  },
+  "c_pinky3.l": {
+   "class": "rest"
+  },
+  "c_pinky3.r": {
+   "class": "rest"
+  },
+  "c_ring1_base.l": {
+   "class": "rest"
+  },
+  "c_ring1_base.r": {
+   "class": "rest"
+  },
+  "c_ring2.l": {
+   "class": "rest"
+  },
+  "c_ring2.r": {
+   "class": "rest"
+  },
+  "c_ring3.l": {
+   "class": "rest"
+  },
+  "c_ring3.r": {
+   "class": "rest"
+  },
+  "c_thumb2.l": {
+   "class": "rest"
+  },
+  "c_thumb2.r": {
+   "class": "rest"
+  },
+  "c_thumb3.l": {
+   "class": "rest"
+  },
+  "c_thumb3.r": {
+   "class": "rest"
+  },
+  "clavicle_l": {
+   "role": "clavicle_l"
+  },
+  "clavicle_r": {
+   "role": "clavicle_r"
+  },
+  "foot_l": {
+   "role": "foot_l"
+  },
+  "foot_r": {
+   "role": "foot_r"
+  },
+  "forearm_stretch.l": {
+   "role": "lowerarm_l"
+  },
+  "forearm_stretch.r": {
+   "role": "lowerarm_r"
+  },
+  "forearm_twist.l": {
+   "class": "helper"
+  },
+  "forearm_twist.r": {
+   "class": "helper"
+  },
+  "hand_l": {
+   "role": "hand_l"
+  },
+  "hand_r": {
+   "role": "hand_r"
+  },
+  "index_01_l": {
+   "role": "index_01_l"
+  },
+  "index_01_r": {
+   "role": "index_01_r"
+  },
+  "leg_stretch.l": {
+   "class": "rest"
+  },
+  "leg_stretch.r": {
+   "class": "rest"
+  },
+  "leg_twist.l": {
+   "class": "helper"
+  },
+  "leg_twist.r": {
+   "class": "helper"
+  },
+  "middle_01_l": {
+   "role": "middle_01_l"
+  },
+  "middle_01_r": {
+   "role": "middle_01_r"
+  },
+  "neck_01": {
+   "role": "neck_01"
+  },
+  "neutral_bone": {
+   "class": "rest"
+  },
+  "pelvis": {
+   "role": "pelvis"
+  },
+  "pinky_01_l": {
+   "role": "pinky_01_l"
+  },
+  "pinky_01_r": {
+   "role": "pinky_01_r"
+  },
+  "ring_01_l": {
+   "role": "ring_01_l"
+  },
+  "ring_01_r": {
+   "role": "ring_01_r"
+  },
+  "spine_01": {
+   "role": "spine_01"
+  },
+  "spine_02.x": {
+   "role": "spine_02"
+  },
+  "thigh_stretch.l": {
+   "class": "rest"
+  },
+  "thigh_stretch.r": {
+   "class": "rest"
+  },
+  "thigh_twist.l": {
+   "class": "helper"
+  },
+  "thigh_twist.r": {
+   "class": "helper"
+  },
+  "thumb_01_l": {
+   "role": "thumb_01_l"
+  },
+  "thumb_01_r": {
+   "role": "thumb_01_r"
+  },
+  "transform10": {
+   "class": "rest"
+  },
+  "transform8": {
+   "class": "rest"
+  }
+ },
+ "character": "master_raven",
+ "hierarchy": {
+  "head_parent": null,
+  "root_children": 8,
+  "root_name": "pelvis"
+ },
+ "model": "../../models/master_raven.glb",
+ "rig_flag": "",
+ "unmapped_core_roles": [
+  "spine_03",
+  "index_02_l",
+  "index_03_l",
+  "middle_02_l",
+  "middle_03_l",
+  "pinky_02_l",
+  "pinky_03_l",
+  "ring_02_l",
+  "ring_03_l",
+  "thumb_02_l",
+  "thumb_03_l",
+  "index_02_r",
+  "index_03_r",
+  "middle_02_r",
+  "middle_03_r",
+  "pinky_02_r",
+  "pinky_03_r",
+  "ring_02_r",
+  "ring_03_r",
+  "thumb_02_r",
+  "thumb_03_r",
+  "thigh_l",
+  "calf_l",
+  "thigh_r",
+  "calf_r"
+ ]
+}

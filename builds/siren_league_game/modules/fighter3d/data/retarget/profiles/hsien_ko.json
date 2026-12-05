@@ -1,0 +1,806 @@
+{
+ "bone_count": 284,
+ "bones": {
+  "Butt.L": {
+   "class": "sway"
+  },
+  "Butt.R": {
+   "class": "sway"
+  },
+  "Butt_Root.L": {
+   "class": "rest"
+  },
+  "Butt_Root.R": {
+   "class": "rest"
+  },
+  "Eyelid Top Root.L": {
+   "class": "face"
+  },
+  "Eyelid Top Root.L.001": {
+   "class": "helper"
+  },
+  "Eyelid Top Root.R": {
+   "class": "face"
+  },
+  "Eyelid Top Root.R.001": {
+   "class": "helper"
+  },
+  "ForeArm_Twist.L": {
+   "class": "helper"
+  },
+  "ForeArm_Twist.R": {
+   "class": "helper"
+  },
+  "Hand_Carpal01.L": {
+   "class": "rest"
+  },
+  "Hand_Carpal01.R": {
+   "class": "rest"
+  },
+  "Hand_Carpal02.L": {
+   "class": "rest"
+  },
+  "Hand_Carpal02.R": {
+   "class": "rest"
+  },
+  "Hand_Carpal03.L": {
+   "class": "rest"
+  },
+  "Hand_Carpal03.R": {
+   "class": "rest"
+  },
+  "Hand_Carpal04.L": {
+   "class": "rest"
+  },
+  "Hand_Carpal04.R": {
+   "class": "rest"
+  },
+  "Head": {
+   "class": "rest",
+   "note": "role Head also claimed by ValveBiped.Bip01_Head"
+  },
+  "Jaw": {
+   "class": "face"
+  },
+  "Lip Corner.L": {
+   "class": "face"
+  },
+  "Lip Corner.R": {
+   "class": "face"
+  },
+  "Lip Lower.L": {
+   "class": "face"
+  },
+  "Lip Lower.M": {
+   "class": "face"
+  },
+  "Lip Lower.R": {
+   "class": "face"
+  },
+  "Lip Lower.Root": {
+   "class": "face"
+  },
+  "Lip Upper.L": {
+   "class": "face"
+  },
+  "Lip Upper.M": {
+   "class": "face"
+  },
+  "Lip Upper.R": {
+   "class": "face"
+  },
+  "Lip Upper.Root": {
+   "class": "face"
+  },
+  "Mouth Corners.Root": {
+   "class": "face"
+  },
+  "Mouth Rig": {
+   "class": "face"
+  },
+  "Skirt Back 00.L": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Back 00.R": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Back 01.L": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Back 01.R": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Back 02.L": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Back 02.R": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Back 03.L": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Back 03.R": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Back 04.L": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Back 04.R": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Back 05.L": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Back 05.R": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Front 00.L": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Front 00.R": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Front 01.L": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Front 01.R": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Front 02.L": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Front 02.R": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Front 03.L": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Front 03.R": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Front 04.L": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Front 04.R": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Front 05.L": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Front 05.R": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Front 06.L": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Front 06.R": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Frot Middle 00": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Frot Middle 01": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Frot Middle 02": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Frot Middle 03": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Frot Middle 04": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Frot Middle 05": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Frot Middle 06": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Root": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Side 00.L": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Side 00.R": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Side 01.L": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Side 01.R": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Side 02.L": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Side 02.R": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Side 03.L": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Side 03.R": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Side 04.L": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Side 04.R": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Side 05.L": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Side 05.R": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Side 06.L": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "Skirt Side 06.R": {
+   "chain": "Skirt Root",
+   "class": "cloth"
+  },
+  "UpperArm_Twist.L": {
+   "class": "helper"
+  },
+  "UpperArm_Twist.R": {
+   "class": "helper"
+  },
+  "ValveBiped.Bip01_Head": {
+   "role": "Head"
+  },
+  "ValveBiped.Bip01_Hips": {
+   "class": "rest",
+   "note": "role root also claimed by ValveBiped.Bip01_Hips"
+  },
+  "ValveBiped.Bip01_L_Calf": {
+   "role": "calf_l"
+  },
+  "ValveBiped.Bip01_L_Calf_Helper": {
+   "class": "helper"
+  },
+  "ValveBiped.Bip01_L_Clavicle": {
+   "role": "clavicle_l"
+  },
+  "ValveBiped.Bip01_L_Clavicle_Helper": {
+   "class": "helper"
+  },
+  "ValveBiped.Bip01_L_Finger0": {
+   "role": "thumb_01_l"
+  },
+  "ValveBiped.Bip01_L_Finger01": {
+   "role": "thumb_02_l"
+  },
+  "ValveBiped.Bip01_L_Finger02": {
+   "role": "thumb_03_l"
+  },
+  "ValveBiped.Bip01_L_Finger1": {
+   "role": "index_01_l"
+  },
+  "ValveBiped.Bip01_L_Finger11": {
+   "role": "index_02_l"
+  },
+  "ValveBiped.Bip01_L_Finger12": {
+   "role": "index_03_l"
+  },
+  "ValveBiped.Bip01_L_Finger2": {
+   "role": "middle_01_l"
+  },
+  "ValveBiped.Bip01_L_Finger21": {
+   "role": "middle_02_l"
+  },
+  "ValveBiped.Bip01_L_Finger22": {
+   "role": "middle_03_l"
+  },
+  "ValveBiped.Bip01_L_Finger3": {
+   "role": "ring_01_l"
+  },
+  "ValveBiped.Bip01_L_Finger31": {
+   "role": "ring_02_l"
+  },
+  "ValveBiped.Bip01_L_Finger32": {
+   "role": "ring_03_l"
+  },
+  "ValveBiped.Bip01_L_Finger4": {
+   "role": "pinky_01_l"
+  },
+  "ValveBiped.Bip01_L_Finger41": {
+   "role": "pinky_02_l"
+  },
+  "ValveBiped.Bip01_L_Finger42": {
+   "role": "pinky_03_l"
+  },
+  "ValveBiped.Bip01_L_Foot": {
+   "role": "foot_l"
+  },
+  "ValveBiped.Bip01_L_Foot_Helper": {
+   "class": "helper"
+  },
+  "ValveBiped.Bip01_L_Forearm": {
+   "role": "lowerarm_l"
+  },
+  "ValveBiped.Bip01_L_Forearm_Helper": {
+   "class": "helper"
+  },
+  "ValveBiped.Bip01_L_Hand": {
+   "role": "hand_l"
+  },
+  "ValveBiped.Bip01_L_Hand_Helper": {
+   "class": "helper"
+  },
+  "ValveBiped.Bip01_L_Heel": {
+   "class": "rest"
+  },
+  "ValveBiped.Bip01_L_Thigh": {
+   "role": "thigh_l"
+  },
+  "ValveBiped.Bip01_L_Thigh_Helper": {
+   "class": "helper"
+  },
+  "ValveBiped.Bip01_L_Toe0": {
+   "role": "ball_l"
+  },
+  "ValveBiped.Bip01_L_Toe1": {
+   "class": "rest"
+  },
+  "ValveBiped.Bip01_L_Toe11": {
+   "class": "rest"
+  },
+  "ValveBiped.Bip01_L_Toe2": {
+   "class": "rest"
+  },
+  "ValveBiped.Bip01_L_Toe21": {
+   "class": "rest"
+  },
+  "ValveBiped.Bip01_L_Toe3": {
+   "class": "rest"
+  },
+  "ValveBiped.Bip01_L_Toe31": {
+   "class": "rest"
+  },
+  "ValveBiped.Bip01_L_Toe4": {
+   "class": "rest"
+  },
+  "ValveBiped.Bip01_L_Toe41": {
+   "class": "rest"
+  },
+  "ValveBiped.Bip01_L_Toe5": {
+   "class": "rest"
+  },
+  "ValveBiped.Bip01_L_Toe51": {
+   "class": "rest"
+  },
+  "ValveBiped.Bip01_L_UpperArm": {
+   "role": "upperarm_l"
+  },
+  "ValveBiped.Bip01_L_UpperArm_Helper": {
+   "class": "helper"
+  },
+  "ValveBiped.Bip01_Neck": {
+   "role": "neck_01"
+  },
+  "ValveBiped.Bip01_Pelvis": {
+   "role": "pelvis"
+  },
+  "ValveBiped.Bip01_R_Calf": {
+   "role": "calf_r"
+  },
+  "ValveBiped.Bip01_R_Calf_Helper": {
+   "class": "helper"
+  },
+  "ValveBiped.Bip01_R_Clavicle": {
+   "role": "clavicle_r"
+  },
+  "ValveBiped.Bip01_R_Clavicle_Helper": {
+   "class": "helper"
+  },
+  "ValveBiped.Bip01_R_Finger0": {
+   "role": "thumb_01_r"
+  },
+  "ValveBiped.Bip01_R_Finger01": {
+   "role": "thumb_02_r"
+  },
+  "ValveBiped.Bip01_R_Finger02": {
+   "role": "thumb_03_r"
+  },
+  "ValveBiped.Bip01_R_Finger1": {
+   "role": "index_01_r"
+  },
+  "ValveBiped.Bip01_R_Finger11": {
+   "role": "index_02_r"
+  },
+  "ValveBiped.Bip01_R_Finger12": {
+   "role": "index_03_r"
+  },
+  "ValveBiped.Bip01_R_Finger2": {
+   "role": "middle_01_r"
+  },
+  "ValveBiped.Bip01_R_Finger21": {
+   "role": "middle_02_r"
+  },
+  "ValveBiped.Bip01_R_Finger22": {
+   "role": "middle_03_r"
+  },
+  "ValveBiped.Bip01_R_Finger3": {
+   "role": "ring_01_r"
+  },
+  "ValveBiped.Bip01_R_Finger31": {
+   "role": "ring_02_r"
+  },
+  "ValveBiped.Bip01_R_Finger32": {
+   "role": "ring_03_r"
+  },
+  "ValveBiped.Bip01_R_Finger4": {
+   "role": "pinky_01_r"
+  },
+  "ValveBiped.Bip01_R_Finger41": {
+   "role": "pinky_02_r"
+  },
+  "ValveBiped.Bip01_R_Finger42": {
+   "role": "pinky_03_r"
+  },
+  "ValveBiped.Bip01_R_Foot": {
+   "role": "foot_r"
+  },
+  "ValveBiped.Bip01_R_Foot_Helper": {
+   "class": "helper"
+  },
+  "ValveBiped.Bip01_R_Forearm": {
+   "role": "lowerarm_r"
+  },
+  "ValveBiped.Bip01_R_Forearm_Helper": {
+   "class": "helper"
+  },
+  "ValveBiped.Bip01_R_Hand": {
+   "role": "hand_r"
+  },
+  "ValveBiped.Bip01_R_Hand_Helper": {
+   "class": "helper"
+  },
+  "ValveBiped.Bip01_R_Heel": {
+   "class": "rest"
+  },
+  "ValveBiped.Bip01_R_Thigh": {
+   "role": "thigh_r"
+  },
+  "ValveBiped.Bip01_R_Thigh_Helper": {
+   "class": "helper"
+  },
+  "ValveBiped.Bip01_R_Toe0": {
+   "role": "ball_r"
+  },
+  "ValveBiped.Bip01_R_Toe1": {
+   "class": "rest"
+  },
+  "ValveBiped.Bip01_R_Toe11": {
+   "class": "rest"
+  },
+  "ValveBiped.Bip01_R_Toe2": {
+   "class": "rest"
+  },
+  "ValveBiped.Bip01_R_Toe21": {
+   "class": "rest"
+  },
+  "ValveBiped.Bip01_R_Toe3": {
+   "class": "rest"
+  },
+  "ValveBiped.Bip01_R_Toe31": {
+   "class": "rest"
+  },
+  "ValveBiped.Bip01_R_Toe4": {
+   "class": "rest"
+  },
+  "ValveBiped.Bip01_R_Toe41": {
+   "class": "rest"
+  },
+  "ValveBiped.Bip01_R_Toe5": {
+   "class": "rest"
+  },
+  "ValveBiped.Bip01_R_Toe51": {
+   "class": "rest"
+  },
+  "ValveBiped.Bip01_R_UpperArm": {
+   "role": "upperarm_r"
+  },
+  "ValveBiped.Bip01_R_UpperArm_Helper": {
+   "class": "helper"
+  },
+  "ValveBiped.Bip01_Spine": {
+   "role": "spine_01"
+  },
+  "ValveBiped.Bip01_Spine1": {
+   "role": "spine_02"
+  },
+  "ValveBiped.Bip01_Spine2": {
+   "role": "spine_03"
+  },
+  "ValveBiped.Bip01_Spine4": {
+   "class": "rest"
+  },
+  "ball_l": {
+   "class": "rest",
+   "note": "role ball_l also claimed by ValveBiped.Bip01_L_Toe0"
+  },
+  "ball_r": {
+   "class": "rest",
+   "note": "role ball_r also claimed by ValveBiped.Bip01_R_Toe0"
+  },
+  "calf_l": {
+   "class": "rest",
+   "note": "role calf_l also claimed by ValveBiped.Bip01_L_Calf"
+  },
+  "calf_r": {
+   "class": "rest",
+   "note": "role calf_r also claimed by ValveBiped.Bip01_R_Calf"
+  },
+  "clavicle_l": {
+   "class": "rest",
+   "note": "role clavicle_l also claimed by ValveBiped.Bip01_L_Clavicle"
+  },
+  "clavicle_r": {
+   "class": "rest",
+   "note": "role clavicle_r also claimed by ValveBiped.Bip01_R_Clavicle"
+  },
+  "collar left 1": {
+   "class": "rest"
+  },
+  "collar left 2": {
+   "class": "rest"
+  },
+  "collar left 3": {
+   "class": "rest"
+  },
+  "collar left 4": {
+   "class": "rest"
+  },
+  "collar right 1": {
+   "class": "rest"
+  },
+  "collar right 2": {
+   "class": "rest"
+  },
+  "collar right 3": {
+   "class": "rest"
+  },
+  "collar right 4": {
+   "class": "rest"
+  },
+  "foot_l": {
+   "class": "rest",
+   "note": "role foot_l also claimed by ValveBiped.Bip01_L_Foot"
+  },
+  "foot_r": {
+   "class": "rest",
+   "note": "role foot_r also claimed by ValveBiped.Bip01_R_Foot"
+  },
+  "hair ctr": {
+   "chain": "hair ctr",
+   "class": "hair"
+  },
+  "head cheek left": {
+   "class": "face"
+  },
+  "head cheek right": {
+   "class": "face"
+  },
+  "head eyeball left": {
+   "class": "face"
+  },
+  "head eyeball right": {
+   "class": "face"
+  },
+  "head eyebrow left 1": {
+   "class": "face"
+  },
+  "head eyebrow left 2": {
+   "class": "face"
+  },
+  "head eyebrow left 3": {
+   "class": "face"
+  },
+  "head eyebrow middle": {
+   "class": "face"
+  },
+  "head eyebrow right 1": {
+   "class": "face"
+  },
+  "head eyebrow right 2": {
+   "class": "face"
+  },
+  "head eyebrow right 3": {
+   "class": "face"
+  },
+  "head eyelid left lower 1": {
+   "class": "face"
+  },
+  "head eyelid left lower 2": {
+   "class": "face"
+  },
+  "head eyelid left lower 3": {
+   "class": "face"
+  },
+  "head eyelid left lower 4": {
+   "class": "face"
+  },
+  "head eyelid left upper 1": {
+   "class": "face"
+  },
+  "head eyelid left upper 2": {
+   "class": "face"
+  },
+  "head eyelid left upper 3": {
+   "class": "face"
+  },
+  "head eyelid left upper 4": {
+   "class": "face"
+  },
+  "head eyelid right lower 1": {
+   "class": "face"
+  },
+  "head eyelid right lower 2": {
+   "class": "face"
+  },
+  "head eyelid right lower 3": {
+   "class": "face"
+  },
+  "head eyelid right lower 4": {
+   "class": "face"
+  },
+  "head eyelid right upper 1": {
+   "class": "face"
+  },
+  "head eyelid right upper 2": {
+   "class": "face"
+  },
+  "head eyelid right upper 3": {
+   "class": "face"
+  },
+  "head eyelid right upper 4": {
+   "class": "face"
+  },
+  "head hat root": {
+   "class": "rest"
+  },
+  "head hat wardpaper 1": {
+   "class": "rest"
+  },
+  "head hat wardpaper 2": {
+   "class": "rest"
+  },
+  "head hat wardpaper 3": {
+   "class": "rest"
+  },
+  "head lip lower": {
+   "class": "face"
+  },
+  "head lip upper": {
+   "class": "face"
+  },
+  "head nostril": {
+   "class": "face"
+  },
+  "lPectoral": {
+   "class": "sway"
+  },
+  "lPectoral_Root": {
+   "class": "sway"
+  },
+  "neck_01": {
+   "class": "rest",
+   "note": "role neck_01 also claimed by ValveBiped.Bip01_Neck"
+  },
+  "pelvis": {
+   "class": "rest",
+   "note": "role pelvis also claimed by ValveBiped.Bip01_Pelvis"
+  },
+  "rPectoral": {
+   "class": "sway"
+  },
+  "rPectoral_Root": {
+   "class": "sway"
+  },
+  "ribbon left 1a": {
+   "chain": "ribbon left 1a",
+   "class": "cloth"
+  },
+  "ribbon left 1b": {
+   "chain": "ribbon left 1a",
+   "class": "cloth"
+  },
+  "ribbon right 1a": {
+   "chain": "ribbon right 1a",
+   "class": "cloth"
+  },
+  "ribbon right 1b": {
+   "chain": "ribbon right 1a",
+   "class": "cloth"
+  },
+  "spine_01": {
+   "class": "rest",
+   "note": "role spine_01 also claimed by ValveBiped.Bip01_Spine"
+  },
+  "spine_02": {
+   "class": "rest",
+   "note": "role spine_02 also claimed by ValveBiped.Bip01_Spine1"
+  },
+  "spine_03": {
+   "class": "rest",
+   "note": "role spine_03 also claimed by ValveBiped.Bip01_Spine2"
+  },
+  "thigh_l": {
+   "class": "rest",
+   "note": "role thigh_l also claimed by ValveBiped.Bip01_L_Thigh"
+  },
+  "thigh_r": {
+   "class": "rest",
+   "note": "role thigh_r also claimed by ValveBiped.Bip01_R_Thigh"
+  },
+  "upperarm_l": {
+   "class": "rest",
+   "note": "role upperarm_l also claimed by ValveBiped.Bip01_L_UpperArm"
+  },
+  "upperarm_r": {
+   "class": "rest",
+   "note": "role upperarm_r also claimed by ValveBiped.Bip01_R_UpperArm"
+  }
+ },
+ "character": "hsien_ko",
+ "hierarchy": {
+  "head_parent": "neck_01",
+  "root_children": 4,
+  "root_name": "ValveBiped.Bip01_Hips"
+ },
+ "model": "../../models/hsien_ko.glb",
+ "rig_flag": "",
+ "unmapped_core_roles": []
+}

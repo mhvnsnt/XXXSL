@@ -1,0 +1,695 @@
+{
+ "bone_count": 212,
+ "bones": {
+  "AnusControl": {
+   "class": "rest"
+  },
+  "Brow.L": {
+   "class": "face"
+  },
+  "Brow.L.001": {
+   "class": "helper"
+  },
+  "Brow.L.002": {
+   "class": "helper"
+  },
+  "Brow.R": {
+   "class": "face"
+  },
+  "Brow.R.001": {
+   "class": "helper"
+  },
+  "Brow.R.002": {
+   "class": "helper"
+  },
+  "Butt.L": {
+   "class": "sway"
+  },
+  "Butt.R": {
+   "class": "sway"
+  },
+  "Cheek1.L": {
+   "class": "face"
+  },
+  "Cheek1.R": {
+   "class": "face"
+  },
+  "DEF-breast.L": {
+   "class": "sway"
+  },
+  "DEF-breast.R": {
+   "class": "sway"
+  },
+  "DEF-forearm.L.001": {
+   "class": "helper"
+  },
+  "DEF-forearm.R.001": {
+   "class": "helper"
+  },
+  "DEF-palm.01.L": {
+   "class": "rest"
+  },
+  "DEF-palm.01.R": {
+   "class": "rest"
+  },
+  "DEF-palm.02.L": {
+   "class": "rest"
+  },
+  "DEF-palm.02.R": {
+   "class": "rest"
+  },
+  "DEF-palm.03.L": {
+   "class": "rest"
+  },
+  "DEF-palm.03.R": {
+   "class": "rest"
+  },
+  "DEF-palm.04.L": {
+   "class": "rest"
+  },
+  "DEF-palm.04.R": {
+   "class": "rest"
+  },
+  "DEF-pelvis.L": {
+   "class": "rest"
+  },
+  "DEF-pelvis.R": {
+   "class": "rest"
+  },
+  "DEF-shin.L.001": {
+   "class": "helper"
+  },
+  "DEF-shin.R.001": {
+   "class": "helper"
+  },
+  "DEF-spine.004": {
+   "class": "rest"
+  },
+  "DEF-thigh.L.001": {
+   "class": "helper"
+  },
+  "DEF-thigh.R.001": {
+   "class": "helper"
+  },
+  "DEF-toe.L": {
+   "role": "ball_l"
+  },
+  "DEF-toe.R": {
+   "role": "ball_r"
+  },
+  "DEF-upper_arm.L.001": {
+   "class": "helper"
+  },
+  "DEF-upper_arm.R.001": {
+   "class": "helper"
+  },
+  "EyeClose.L": {
+   "class": "face"
+  },
+  "EyeClose.R": {
+   "class": "face"
+  },
+  "EyeTarget": {
+   "class": "face"
+  },
+  "EyeTarget.L": {
+   "class": "face"
+  },
+  "EyeTarget.R": {
+   "class": "face"
+  },
+  "Fist.L": {
+   "class": "rest"
+  },
+  "Fist.R": {
+   "class": "rest"
+  },
+  "Hair": {
+   "chain": "Hair",
+   "class": "hair"
+  },
+  "Hair.001": {
+   "chain": "Hair",
+   "class": "hair"
+  },
+  "Hair.002": {
+   "chain": "Hair",
+   "class": "hair"
+  },
+  "Hair.003": {
+   "chain": "Hair",
+   "class": "hair"
+  },
+  "HairFront.L": {
+   "chain": "HairFront.L",
+   "class": "hair"
+  },
+  "HairFront.L.001": {
+   "chain": "HairFront.L",
+   "class": "hair"
+  },
+  "HairFront.L.002": {
+   "chain": "HairFront.L",
+   "class": "hair"
+  },
+  "HairFront.R": {
+   "chain": "HairFront.R",
+   "class": "hair"
+  },
+  "HairFront.R.001": {
+   "chain": "HairFront.R",
+   "class": "hair"
+  },
+  "HairFront.R.002": {
+   "chain": "HairFront.R",
+   "class": "hair"
+  },
+  "Head": {
+   "role": "Head"
+  },
+  "KneeFix.L": {
+   "class": "rest"
+  },
+  "KneeFix.R": {
+   "class": "rest"
+  },
+  "Lip.B": {
+   "class": "face"
+  },
+  "Lip.B.001.L": {
+   "class": "helper"
+  },
+  "Lip.B.001.R": {
+   "class": "helper"
+  },
+  "Lip.B.002.L": {
+   "class": "helper"
+  },
+  "Lip.B.002.R": {
+   "class": "helper"
+  },
+  "Lip.B2": {
+   "class": "face"
+  },
+  "Lip.B2.001.L": {
+   "class": "helper"
+  },
+  "Lip.B2.001.R": {
+   "class": "helper"
+  },
+  "Lip.B2.002.L": {
+   "class": "helper"
+  },
+  "Lip.B2.002.R": {
+   "class": "helper"
+  },
+  "Lip.T": {
+   "class": "face"
+  },
+  "Lip.T.001.L": {
+   "class": "helper"
+  },
+  "Lip.T.001.R": {
+   "class": "helper"
+  },
+  "Lip.T.002.L": {
+   "class": "helper"
+  },
+  "Lip.T.002.R": {
+   "class": "helper"
+  },
+  "Lip.T2": {
+   "class": "face"
+  },
+  "Lip.T2.001.L": {
+   "class": "helper"
+  },
+  "Lip.T2.001.R": {
+   "class": "helper"
+  },
+  "Lip.T2.002.L": {
+   "class": "helper"
+  },
+  "Lip.T2.002.R": {
+   "class": "helper"
+  },
+  "MouthControl": {
+   "class": "face"
+  },
+  "SaiGrab.L": {
+   "class": "rest"
+  },
+  "SaiGrab.R": {
+   "class": "rest"
+  },
+  "VagControl": {
+   "class": "rest"
+  },
+  "VagFix": {
+   "class": "rest"
+  },
+  "calf_l": {
+   "role": "calf_l"
+  },
+  "calf_r": {
+   "role": "calf_r"
+  },
+  "clavicle_l": {
+   "role": "clavicle_l"
+  },
+  "clavicle_r": {
+   "role": "clavicle_r"
+  },
+  "cloth front left 1": {
+   "chain": "cloth front left 1",
+   "class": "cloth"
+  },
+  "cloth front left 2": {
+   "chain": "cloth front left 1",
+   "class": "cloth"
+  },
+  "cloth front middle 1": {
+   "chain": "cloth front middle 1",
+   "class": "cloth"
+  },
+  "cloth front middle 2": {
+   "chain": "cloth front middle 1",
+   "class": "cloth"
+  },
+  "cloth front middle 3": {
+   "chain": "cloth front middle 1",
+   "class": "cloth"
+  },
+  "cloth front right 1": {
+   "chain": "cloth front right 1",
+   "class": "cloth"
+  },
+  "cloth front right 2": {
+   "chain": "cloth front right 1",
+   "class": "cloth"
+  },
+  "eyelid.B..L": {
+   "class": "face"
+  },
+  "eyelid.B..R": {
+   "class": "face"
+  },
+  "eyelid.T..L": {
+   "class": "face"
+  },
+  "eyelid.T..R": {
+   "class": "face"
+  },
+  "eyes.L": {
+   "class": "face"
+  },
+  "eyes.R": {
+   "class": "face"
+  },
+  "foot_l": {
+   "role": "foot_l"
+  },
+  "foot_r": {
+   "role": "foot_r"
+  },
+  "hair back left 1": {
+   "chain": "hair back left 1",
+   "class": "hair"
+  },
+  "hair back left 2": {
+   "chain": "hair back left 1",
+   "class": "hair"
+  },
+  "hair back left 3": {
+   "chain": "hair back left 1",
+   "class": "hair"
+  },
+  "hair back left 4": {
+   "chain": "hair back left 1",
+   "class": "hair"
+  },
+  "hair back right 1": {
+   "chain": "hair back right 1",
+   "class": "hair"
+  },
+  "hair back right 2": {
+   "chain": "hair back right 1",
+   "class": "hair"
+  },
+  "hair back right 3": {
+   "chain": "hair back right 1",
+   "class": "hair"
+  },
+  "hair back right 4": {
+   "chain": "hair back right 1",
+   "class": "hair"
+  },
+  "hair front left 1": {
+   "chain": "hair front left 1",
+   "class": "hair"
+  },
+  "hair front left 2": {
+   "chain": "hair front left 1",
+   "class": "hair"
+  },
+  "hair front left 3": {
+   "chain": "hair front left 1",
+   "class": "hair"
+  },
+  "hair front left 4": {
+   "chain": "hair front left 1",
+   "class": "hair"
+  },
+  "hair front middle 1": {
+   "chain": "hair front middle 1",
+   "class": "hair"
+  },
+  "hair front middle 2": {
+   "chain": "hair front middle 1",
+   "class": "hair"
+  },
+  "hair front middle 3": {
+   "chain": "hair front middle 1",
+   "class": "hair"
+  },
+  "hair front right 1": {
+   "chain": "hair front right 1",
+   "class": "hair"
+  },
+  "hair front right 2": {
+   "chain": "hair front right 1",
+   "class": "hair"
+  },
+  "hair front right 3": {
+   "chain": "hair front right 1",
+   "class": "hair"
+  },
+  "hair front right 4": {
+   "chain": "hair front right 1",
+   "class": "hair"
+  },
+  "hair left 1": {
+   "chain": "hair left 1",
+   "class": "hair"
+  },
+  "hair left 2": {
+   "chain": "hair left 1",
+   "class": "hair"
+  },
+  "hair left 3": {
+   "chain": "hair left 1",
+   "class": "hair"
+  },
+  "hair left 4": {
+   "chain": "hair left 1",
+   "class": "hair"
+  },
+  "hair right 1": {
+   "chain": "hair right 1",
+   "class": "hair"
+  },
+  "hair right 2": {
+   "chain": "hair right 1",
+   "class": "hair"
+  },
+  "hair right 3": {
+   "chain": "hair right 1",
+   "class": "hair"
+  },
+  "hair right 4": {
+   "chain": "hair right 1",
+   "class": "hair"
+  },
+  "hand_l": {
+   "role": "hand_l"
+  },
+  "hand_r": {
+   "role": "hand_r"
+  },
+  "head": {
+   "class": "rest",
+   "note": "role Head also claimed by Head"
+  },
+  "head cheek lower left 2": {
+   "class": "face"
+  },
+  "head cheek lower left 3": {
+   "class": "face"
+  },
+  "head cheek lower right 2": {
+   "class": "face"
+  },
+  "head cheek lower right 3": {
+   "class": "face"
+  },
+  "head cheek upper left 2": {
+   "class": "face"
+  },
+  "head cheek upper left 3": {
+   "class": "face"
+  },
+  "head cheek upper right 2": {
+   "class": "face"
+  },
+  "head cheek upper right 3": {
+   "class": "face"
+  },
+  "head chin left": {
+   "class": "face"
+  },
+  "head chin right": {
+   "class": "face"
+  },
+  "head eyebrow center 1": {
+   "class": "face"
+  },
+  "head eyebrow center 2": {
+   "class": "face"
+  },
+  "head eyelid cheek left 1": {
+   "class": "face"
+  },
+  "head eyelid cheek left 2": {
+   "class": "face"
+  },
+  "head eyelid cheek left 3": {
+   "class": "face"
+  },
+  "head eyelid cheek right 1": {
+   "class": "face"
+  },
+  "head eyelid cheek right 2": {
+   "class": "face"
+  },
+  "head eyelid cheek right 3": {
+   "class": "face"
+  },
+  "head eyelid lower left 1": {
+   "class": "face"
+  },
+  "head eyelid lower left 2": {
+   "class": "face"
+  },
+  "head eyelid lower right 1": {
+   "class": "face"
+  },
+  "head eyelid lower right 2": {
+   "class": "face"
+  },
+  "head eyelid upper left 1": {
+   "class": "face"
+  },
+  "head eyelid upper left 2": {
+   "class": "face"
+  },
+  "head eyelid upper right 1": {
+   "class": "face"
+  },
+  "head eyelid upper right 2": {
+   "class": "face"
+  },
+  "head forehead center": {
+   "class": "face"
+  },
+  "head forehead left 1": {
+   "class": "face"
+  },
+  "head forehead left 2": {
+   "class": "face"
+  },
+  "head forehead left 3": {
+   "class": "face"
+  },
+  "head forehead right 1": {
+   "class": "face"
+  },
+  "head forehead right 2": {
+   "class": "face"
+  },
+  "head forehead right 3": {
+   "class": "face"
+  },
+  "head jaw": {
+   "class": "face"
+  },
+  "head neck upper": {
+   "class": "rest"
+  },
+  "head nose": {
+   "class": "face"
+  },
+  "head nostril left": {
+   "class": "face"
+  },
+  "head nostril right": {
+   "class": "face"
+  },
+  "head teeth lower": {
+   "class": "face"
+  },
+  "head teeth upper": {
+   "class": "face"
+  },
+  "head tongue 1": {
+   "class": "face"
+  },
+  "head tongue 2": {
+   "class": "face"
+  },
+  "index_01_l": {
+   "role": "index_01_l"
+  },
+  "index_01_r": {
+   "role": "index_01_r"
+  },
+  "index_02_l": {
+   "role": "index_02_l"
+  },
+  "index_02_r": {
+   "role": "index_02_r"
+  },
+  "index_03_l": {
+   "role": "index_03_l"
+  },
+  "index_03_r": {
+   "role": "index_03_r"
+  },
+  "lowerarm_l": {
+   "role": "lowerarm_l"
+  },
+  "lowerarm_r": {
+   "role": "lowerarm_r"
+  },
+  "middle_01_l": {
+   "role": "middle_01_l"
+  },
+  "middle_01_r": {
+   "role": "middle_01_r"
+  },
+  "middle_02_l": {
+   "role": "middle_02_l"
+  },
+  "middle_02_r": {
+   "role": "middle_02_r"
+  },
+  "middle_03_l": {
+   "role": "middle_03_l"
+  },
+  "middle_03_r": {
+   "role": "middle_03_r"
+  },
+  "neck_01": {
+   "role": "neck_01"
+  },
+  "neutral_bone": {
+   "class": "rest"
+  },
+  "pelvis": {
+   "role": "pelvis"
+  },
+  "pinky_01_l": {
+   "role": "pinky_01_l"
+  },
+  "pinky_01_r": {
+   "role": "pinky_01_r"
+  },
+  "pinky_02_l": {
+   "role": "pinky_02_l"
+  },
+  "pinky_02_r": {
+   "role": "pinky_02_r"
+  },
+  "pinky_03_l": {
+   "role": "pinky_03_l"
+  },
+  "pinky_03_r": {
+   "role": "pinky_03_r"
+  },
+  "ring_01_l": {
+   "role": "ring_01_l"
+  },
+  "ring_01_r": {
+   "role": "ring_01_r"
+  },
+  "ring_02_l": {
+   "role": "ring_02_l"
+  },
+  "ring_02_r": {
+   "role": "ring_02_r"
+  },
+  "ring_03_l": {
+   "role": "ring_03_l"
+  },
+  "ring_03_r": {
+   "role": "ring_03_r"
+  },
+  "spine_01": {
+   "role": "spine_01"
+  },
+  "spine_02": {
+   "role": "spine_02"
+  },
+  "spine_03": {
+   "role": "spine_03"
+  },
+  "thigh_l": {
+   "role": "thigh_l"
+  },
+  "thigh_r": {
+   "role": "thigh_r"
+  },
+  "thumb_01_l": {
+   "role": "thumb_01_l"
+  },
+  "thumb_01_r": {
+   "role": "thumb_01_r"
+  },
+  "thumb_02_l": {
+   "role": "thumb_02_l"
+  },
+  "thumb_02_r": {
+   "role": "thumb_02_r"
+  },
+  "thumb_03_l": {
+   "role": "thumb_03_l"
+  },
+  "thumb_03_r": {
+   "role": "thumb_03_r"
+  },
+  "upperarm_l": {
+   "role": "upperarm_l"
+  },
+  "upperarm_r": {
+   "role": "upperarm_r"
+  }
+ },
+ "character": "mileena",
+ "hierarchy": {
+  "head_parent": "neck_01",
+  "root_children": 1,
+  "root_name": "pelvis"
+ },
+ "model": "../../models/mileena.glb",
+ "rig_flag": "",
+ "unmapped_core_roles": []
+}

@@ -1,0 +1,234 @@
+# SPDX-FileCopyrightText: 2016-2026, Thomas Larsson
+#
+# SPDX-License-Identifier: GPL-2.0-or-later
+
+import bpy
+from mathutils import Vector, Matrix
+from .asset import Asset
+from .error import reportError
+from .utils import LS, GS
+
+class FileAsset(Asset):
+
+    def __init__(self, fileref, toplevel):
+        Asset.__init__(self, fileref)
+        self.nodes = []
+        self.modifiers = []
+        self.materials = []
+        self.uvsets = []
+        self.animations = {}
+        self.instances = {}
+        self.extras = []
+        self.sources = []
+        self.toplevel = toplevel
+        if toplevel:
+            self.caller = self
+            self.camera = None
+
+
+    def __repr__(self):
+        return ("<File %s>" % self.id)
+
+
+    def parse(self, struct):
+        from .asset import normalizeRef
+
+        if self.fileref in LS.visited:
+            if GS.verbosity >= 3:
+                print("Already visited: %s" % self.fileref)
+            return
+        LS.visited.append(self.fileref)
+        msg = ("+FILE %s" % self.fileref)
+        LS.trace.append(msg)
+        if GS.verbosity >= 4:
+            print(msg)
+
+        sources = []
+        ainfo = struct.get("asset_info")
+        if ainfo:
+            Asset.parse(self, ainfo)
+            fileref = normalizeRef(ainfo.get("id", self.fileref))
+            if fileref != self.fileref:
+                print("asset_info mismatch:\n %s != %s" % (fileref, self.fileref))
+
+        if LS.useUV and "uv_set_library" in struct.keys():
+            from .geometry import Uvset
+            for ustruct in struct["uv_set_library"]:
+                asset = self.parseTypedAsset(ustruct, Uvset)
+                self.uvsets.append(asset)   # used by daz.load_uv
+
+        if LS.useGeometries and "geometry_library" in struct.keys():
+            from .geometry import Geometry
+            for gstruct in struct["geometry_library"]:
+                geo = self.parseTypedAsset(gstruct, Geometry)
+
+        if LS.useNodes and "node_library" in struct.keys():
+            from .node import parseNode
+            for nstruct in struct["node_library"]:
+                asset = parseNode(self, nstruct)
+
+        if LS.useImages and "image_library" in struct.keys():
+            from .material import Images
+            for mstruct in struct["image_library"]:
+                asset = self.parseTypedAsset(mstruct, Images)
+
+        if LS.useMaterials and "material_library" in struct.keys():
+            from .cycles import CyclesMaterial
+            for mstruct in struct["material_library"]:
+                asset = self.parseTypedAsset(mstruct, CyclesMaterial)
+
+        if LS.useModifiers and "modifier_library" in struct.keys():
+            from .modifier import parseModifierAsset
+            for mstruct in struct["modifier_library"]:
+                asset = parseModifierAsset(self, mstruct)
+
+        scene = struct.get("scene")
+        if scene:
+            if LS.useNodes and "nodes" in scene.keys():
+                from .node import Node
+                from .geometry import Geometry
+                from .bone import Bone
+                for nstruct in scene["nodes"]:
+                    asset = self.parseUrlAsset(nstruct)
+                    if isinstance(asset, Geometry):
+                        geo = asset
+                        url = nstruct.get("url")
+                        if url and url.endswith("-1"):
+                            nstruct["url"] = url[:-2]
+                            asset = self.parseUrlAsset(nstruct)
+                            print("Replace geometry\n %s\nwith node\n %s" % (geo, asset))
+                    if isinstance(asset, Node):
+                        inst = asset.makeInstance(self.fileref, nstruct)
+                        self.instances[inst.id] = inst
+                        self.nodes.append((asset, inst))
+                    elif asset is not None:
+                        msg = ("Expected node but got\n%s" % asset)
+                        reportError(msg)
+
+        if scene:
+            if LS.useMaterials and "materials" in scene.keys():
+                for mstruct in scene["materials"]:
+                    from .cycles import CyclesMaterial
+                    from copy import deepcopy
+                    if "url" in mstruct.keys():
+                        base = self.getAsset(mstruct["url"])
+                    else:
+                        base = None
+                    if "id" in mstruct.keys():
+                        asset = CyclesMaterial(self.fileref)
+                        asset.parse(mstruct)
+                        if base:
+                            asset.channels = deepcopy(base.channels)
+                    else:
+                        asset = base
+                    if asset:
+                        asset.update(mstruct)
+                        self.materials.append(asset)
+
+            if LS.useUV and "uvs" in scene.keys():
+                for ustruct in scene["uvs"]:
+                    self.addNewAsset(ustruct)
+
+            if LS.useModifiers and "modifiers" in scene.keys():
+                for mstruct in scene["modifiers"]:
+                    asset = self.parseUrlAsset(mstruct)
+                    if asset is None:
+                        continue
+                    parurl = mstruct.get("parent")
+                    if parurl:
+                        parent = self.getAsset(parurl)
+                        if parent:
+                            inst = parent.getInstance(parurl, self)
+                        else:
+                            inst = None
+                    else:
+                        inst = None
+                    self.modifiers.append((asset,inst))
+
+            if LS.useAnimations and "animations" in scene.keys():
+                for astruct in scene["animations"]:
+                    url = astruct.get("url")
+                    if url:
+                        self.animations[url] = astruct.get("keys")
+
+            if self.toplevel and LS.useNodes:
+                self.parseRender(scene)
+
+        msg = ("-FILE %s" % self.fileref)
+        LS.trace.append(msg)
+        if GS.verbosity >= 4:
+            print(msg)
+        return self
+
+
+    def parseRender(self, scene):
+        if "current_camera" in scene.keys():
+            self.camera = self.getAsset(scene["current_camera"])
+        backdrop = {}
+        if "backdrop" in scene.keys():
+            backdrop = scene["backdrop"]
+        if "extra" in scene.keys():
+            sceneSettings = renderSettings = {}
+            for extra in scene["extra"]:
+                if extra["type"] == "studio_scene_settings":
+                    sceneSettings = extra
+                elif extra["type"] == "studio_render_settings":
+                    renderSettings = extra
+            if renderSettings:
+                from .render import parseRenderOptions
+                parseRenderOptions(renderSettings, sceneSettings, backdrop, self.fileref)
+
+
+    def parseTypedAsset(self, struct, typedAsset):
+        from .asset import getAssetFromStruct
+        from .geometry import Geometry
+        if "url" in struct.keys():
+            return self.parseUrlAsset(struct)
+        else:
+            asset = getAssetFromStruct(struct, self.fileref)
+            if asset:
+                if isinstance(asset, Geometry):
+                    msg = ("Duplicate geometry definition:\n" +
+                           "  ID: %s\n" % struct.get("id") +
+                           "  %s\n" % asset)
+                    reportError(msg, trigger=(3,5))
+                return asset
+            else:
+                asset = typedAsset(self.fileref)
+            asset.parse(struct)
+            self.saveAsset(struct, asset)
+            return asset
+
+
+    def build(self, context):
+        print("BUILD FILE?", self)
+        for asset in self.assets:
+            if asset.type == "figure":
+                asset.build(context)
+
+
+def getUrlPath(url):
+    relpath = url.split("#")[0]
+    return relpath, GS.getAbsPath(relpath)
+
+
+def parseAssetFile(struct, toplevel=False, fileref=None, multi=False):
+    from .asset import storeAsset, getId, getExistingFile
+    if fileref is None and "asset_info" in struct.keys():
+        ainfo = struct["asset_info"]
+        if "id" in ainfo.keys():
+            fileref = getId(ainfo["id"], "")
+    if fileref is None:
+        return None
+    asset = getExistingFile(fileref)
+    if asset is None:
+        asset = FileAsset(fileref, toplevel)
+        storeAsset(asset, fileref)
+
+    if asset is None:
+        return None
+    elif LS.useMorphOnly:
+        from .modifier import parseMorph
+        return parseMorph(asset, struct, multi)
+    else:
+        return asset.parse(struct)

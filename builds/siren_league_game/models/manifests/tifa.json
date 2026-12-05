@@ -1,0 +1,4937 @@
+{
+ "slug": "tifa",
+ "source_blend": "/home/hatch/workspace/gta6-sports-league-mod/downloads/Tifa-FFVIIR-Mustard_tifa5_v1_11_0.blend",
+ "glb": "tifa.glb",
+ "glb_bytes": 84981988,
+ "height_m": 1.926,
+ "armature": "Tifa",
+ "armature_bones_source": 734,
+ "glb_bones": 257,
+ "bone_renames": {
+  "neck": "neck_01",
+  "head": "Head",
+  "toe.L": "ball_l",
+  "toe.R": "ball_r",
+  "spine": "spine_01",
+  "chest": "spine_02",
+  "hand.L": "hand_l",
+  "shin.L": "calf_l",
+  "foot.L": "foot_l",
+  "hand.R": "hand_r",
+  "shin.R": "calf_r",
+  "foot.R": "foot_r",
+  "chest-1": "spine_03",
+  "thigh.L": "thigh_l",
+  "thigh.R": "thigh_r",
+  "forearm.L": "lowerarm_l",
+  "thumb.01.L": "thumb_01_l",
+  "thumb.02.L": "thumb_02_l",
+  "thumb.03.L": "thumb_03_l",
+  "f_ring.01.L": "ring_01_l",
+  "f_ring.02.L": "ring_02_l",
+  "f_ring.03.L": "ring_03_l",
+  "forearm.R": "lowerarm_r",
+  "thumb.01.R": "thumb_01_r",
+  "thumb.02.R": "thumb_02_r",
+  "thumb.03.R": "thumb_03_r",
+  "f_ring.01.R": "ring_01_r",
+  "f_ring.02.R": "ring_02_r",
+  "f_ring.03.R": "ring_03_r",
+  "clavicle.L": "clavicle_l",
+  "clavicle.R": "clavicle_r",
+  "upper_arm.L": "upperarm_l",
+  "f_index.01.L": "index_01_l",
+  "f_index.02.L": "index_02_l",
+  "f_index.03.L": "index_03_l",
+  "f_pinky.01.L": "pinky_01_l",
+  "f_pinky.02.L": "pinky_02_l",
+  "f_pinky.03.L": "pinky_03_l",
+  "upper_arm.R": "upperarm_r",
+  "f_index.01.R": "index_01_r",
+  "f_index.02.R": "index_02_r",
+  "f_index.03.R": "index_03_r",
+  "f_pinky.01.R": "pinky_01_r",
+  "f_pinky.02.R": "pinky_02_r",
+  "f_pinky.03.R": "pinky_03_r",
+  "f_middle.01.L": "middle_01_l",
+  "f_middle.02.L": "middle_02_l",
+  "f_middle.03.L": "middle_03_l",
+  "f_middle.01.R": "middle_01_r",
+  "f_middle.02.R": "middle_02_r",
+  "f_middle.03.R": "middle_03_r"
+ },
+ "core_coverage": [
+  "pelvis",
+  "spine_01",
+  "spine_02",
+  "spine_03",
+  "neck_01",
+  "Head",
+  "clavicle_l",
+  "upperarm_l",
+  "lowerarm_l",
+  "hand_l",
+  "clavicle_r",
+  "upperarm_r",
+  "lowerarm_r",
+  "hand_r",
+  "thigh_l",
+  "calf_l",
+  "foot_l",
+  "ball_l",
+  "thigh_r",
+  "calf_r",
+  "foot_r",
+  "ball_r"
+ ],
+ "meshes": [
+  {
+   "mesh": "Tifa Bikini A - Bottom",
+   "verts": 2471,
+   "carried": true,
+   "shape_keys_source": 181,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Bikini A - Bra",
+   "verts": 7542,
+   "carried": true,
+   "shape_keys_source": 170,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Body",
+   "verts": 20525,
+   "carried": true,
+   "shape_keys_source": 807,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Breast.L",
+   "verts": 152,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Breast.R",
+   "verts": 152,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Casual A - Bottom",
+   "verts": 955,
+   "carried": true,
+   "shape_keys_source": 179,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Casual A - Sweatshirt",
+   "verts": 16508,
+   "carried": true,
+   "shape_keys_source": 273,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Casual A - Top",
+   "verts": 1190,
+   "carried": true,
+   "shape_keys_source": 174,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Casual B - Pants",
+   "verts": 5550,
+   "carried": true,
+   "shape_keys_source": 226,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Casual B - Sandals",
+   "verts": 3346,
+   "carried": true,
+   "shape_keys_source": 32,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Casual B - Shirt",
+   "verts": 3145,
+   "carried": true,
+   "shape_keys_source": 188,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Casual C - Pants",
+   "verts": 6438,
+   "carried": true,
+   "shape_keys_source": 257,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Casual C - Shorts",
+   "verts": 4816,
+   "carried": true,
+   "shape_keys_source": 203,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Christmas - Dress",
+   "verts": 9408,
+   "carried": true,
+   "shape_keys_source": 305,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Christmas - Hat",
+   "verts": 3311,
+   "carried": true,
+   "shape_keys_source": 135,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Extras - Bracelets",
+   "verts": 521,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Extras - Heels A",
+   "verts": 31668,
+   "carried": true,
+   "shape_keys_source": 36,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Extras - Heels B",
+   "verts": 8018,
+   "carried": true,
+   "shape_keys_source": 86,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Extras - Heels C",
+   "verts": 98530,
+   "carried": true,
+   "shape_keys_source": 39,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Extras - Straps Suit",
+   "verts": 6812,
+   "carried": true,
+   "shape_keys_source": 339,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Extras - Sweater",
+   "verts": 14534,
+   "carried": true,
+   "shape_keys_source": 321,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Eyebrows",
+   "verts": 596,
+   "carried": true,
+   "shape_keys_source": 84,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Eyelashes",
+   "verts": 1128,
+   "carried": true,
+   "shape_keys_source": 66,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Eyelashes Final Fantasy",
+   "verts": 8673,
+   "carried": true,
+   "shape_keys_source": 68,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Eyes",
+   "verts": 916,
+   "carried": true,
+   "shape_keys_source": 2,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Final Fantasy Default - Boots",
+   "verts": 4092,
+   "carried": true,
+   "shape_keys_source": 51,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Final Fantasy Default - Earring",
+   "verts": 241,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Final Fantasy Default - Gloves",
+   "verts": 16241,
+   "carried": true,
+   "shape_keys_source": 263,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Final Fantasy Default - Harness",
+   "verts": 8885,
+   "carried": true,
+   "shape_keys_source": 260,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Final Fantasy Default - Panties",
+   "verts": 6655,
+   "carried": true,
+   "shape_keys_source": 166,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Final Fantasy Default - Skirt",
+   "verts": 14459,
+   "carried": true,
+   "shape_keys_source": 191,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Final Fantasy Default - Skirt with Bones",
+   "verts": 3771,
+   "carried": true,
+   "shape_keys_source": 157,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Final Fantasy Default - Stockings",
+   "verts": 7530,
+   "carried": true,
+   "shape_keys_source": 120,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Final Fantasy Default - Top",
+   "verts": 861,
+   "carried": true,
+   "shape_keys_source": 183,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Final Fantasy Pink Dress - Dress",
+   "verts": 10594,
+   "carried": true,
+   "shape_keys_source": 300,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Final Fantasy Pink Dress - Earring",
+   "verts": 805,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Final Fantasy Pink Dress - Neck Ribbon",
+   "verts": 2193,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Final Fantasy Pink Dress - Shoes",
+   "verts": 1954,
+   "carried": true,
+   "shape_keys_source": 43,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Hair - Chinese",
+   "verts": 55140,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Hair - Loose A",
+   "verts": 47184,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Hair - Loose B",
+   "verts": 45419,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Hair - Particle Hair",
+   "verts": 749,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Hair - Short",
+   "verts": 77918,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Lingerie A - Bottom",
+   "verts": 1341,
+   "carried": true,
+   "shape_keys_source": 183,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Lingerie A - Stockings",
+   "verts": 2442,
+   "carried": true,
+   "shape_keys_source": 157,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Lingerie A - Top",
+   "verts": 1954,
+   "carried": true,
+   "shape_keys_source": 178,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Lingerie B - Navel Ring",
+   "verts": 768,
+   "carried": true,
+   "shape_keys_source": 9,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Lingerie B - Panties",
+   "verts": 723,
+   "carried": true,
+   "shape_keys_source": 180,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Lingerie B - Top",
+   "verts": 1252,
+   "carried": true,
+   "shape_keys_source": 173,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Lingerie C - Bra",
+   "verts": 6784,
+   "carried": true,
+   "shape_keys_source": 174,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Lingerie C - Panty",
+   "verts": 1293,
+   "carried": true,
+   "shape_keys_source": 169,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Pajamas - Shorts",
+   "verts": 5922,
+   "carried": true,
+   "shape_keys_source": 179,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Pajamas - Top",
+   "verts": 7451,
+   "carried": true,
+   "shape_keys_source": 181,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Pasties - Left",
+   "verts": 569,
+   "carried": true,
+   "shape_keys_source": 88,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Pasties - Right",
+   "verts": 569,
+   "carried": true,
+   "shape_keys_source": 88,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Sport - Bodysuit",
+   "verts": 5557,
+   "carried": true,
+   "shape_keys_source": 344,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Sport - Sneakers",
+   "verts": 27026,
+   "carried": true,
+   "shape_keys_source": 34,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Strip - Thong",
+   "verts": 903,
+   "carried": true,
+   "shape_keys_source": 170,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Strip - Top A",
+   "verts": 5681,
+   "carried": true,
+   "shape_keys_source": 218,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Strip - Top B",
+   "verts": 12474,
+   "carried": true,
+   "shape_keys_source": 230,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Swimsuit - Stockings",
+   "verts": 2758,
+   "carried": true,
+   "shape_keys_source": 158,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Swimsuit - Top",
+   "verts": 4549,
+   "carried": true,
+   "shape_keys_source": 304,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Tifa Tear",
+   "verts": 212,
+   "carried": true,
+   "shape_keys_source": 64,
+   "shape_keys_carried": 0
+  }
+ ],
+ "stripped_scene_geometry": [
+  {
+   "name": "Area",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.001",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.002",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.003",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.004",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.005",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.006",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.007",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.008",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.009",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.010",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.011",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.012",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.013",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Camera",
+   "type": "CAMERA",
+   "verts": 0
+  },
+  {
+   "name": "Camera Screenshot",
+   "type": "CAMERA",
+   "verts": 0
+  },
+  {
+   "name": "Camera.001",
+   "type": "CAMERA",
+   "verts": 0
+  },
+  {
+   "name": "cs_fist",
+   "type": "MESH",
+   "verts": 96
+  },
+  {
+   "name": "DoF Target",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "GZM_Ball",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "GZM_Ball010End",
+   "type": "MESH",
+   "verts": 26
+  },
+  {
+   "name": "GZM_Ball025",
+   "type": "MESH",
+   "verts": 26
+  },
+  {
+   "name": "GZM_Ball025End",
+   "type": "MESH",
+   "verts": 26
+  },
+  {
+   "name": "GZM_Brows_L",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Brows_R",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Cheek_Puff_L",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Cheek_Puff_R",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Cheeks_L",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Cheeks_R",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Circle",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "GZM_Circle025",
+   "type": "MESH",
+   "verts": 38
+  },
+  {
+   "name": "GZM_CircleChest",
+   "type": "MESH",
+   "verts": 68
+  },
+  {
+   "name": "GZM_CircleHips",
+   "type": "MESH",
+   "verts": 68
+  },
+  {
+   "name": "GZM_CircleSpine",
+   "type": "MESH",
+   "verts": 68
+  },
+  {
+   "name": "GZM_Cone",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "GZM_CrownHips",
+   "type": "MESH",
+   "verts": 64
+  },
+  {
+   "name": "GZM_Cube",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "GZM_Cube025",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "GZM_Dimples_L",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Dimples_R",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Ellipse",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "GZM_Eyebrows_Inner_R",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Eyelids_L",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Eyelids_R",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Eyes",
+   "type": "MESH",
+   "verts": 24
+  },
+  {
+   "name": "GZM_Face_Controls_XYZ",
+   "type": "MESH",
+   "verts": 38
+  },
+  {
+   "name": "GZM_FaceHead",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "GZM_FaceJaw",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "GZM_Foot",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_FootIK",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "GZM_FootRev",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "GZM_Gaze",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "GZM_Hand",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_HandIK",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "GZM_Jaw",
+   "type": "MESH",
+   "verts": 19
+  },
+  {
+   "name": "GZM_Jaw_In",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_Jaw_Out",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_Knuckle",
+   "type": "MESH",
+   "verts": 18
+  },
+  {
+   "name": "GZM_l_Blink",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_l_Brow_Down",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_l_Brow_Up",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_l_Cheek",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_l_Dimple",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_l_Eye",
+   "type": "MESH",
+   "verts": 24
+  },
+  {
+   "name": "GZM_l_Eyebrow_Inner",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_l_Eyebrow_Outer",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_l_Eyebrows_Inner_L",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_l_Eyebrows_Outer_L",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_l_Eyelid",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_l_Mouth_Corner",
+   "type": "MESH",
+   "verts": 28
+  },
+  {
+   "name": "GZM_l_Mouth_Down",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_l_Mouth_Up",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_l_Nose",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_l_Puff",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_l_Squint",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_Lips_Funnel_L",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Lips_Funnel_R",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_LoLid",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Master",
+   "type": "MESH",
+   "verts": 43
+  },
+  {
+   "name": "GZM_MHead",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_MJaw",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_MNeck",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_Mouth",
+   "type": "MESH",
+   "verts": 26
+  },
+  {
+   "name": "GZM_Mouth_Close",
+   "type": "MESH",
+   "verts": 24
+  },
+  {
+   "name": "GZM_Mouth_Corners_L",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Mouth_Corners_R",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Mouth_Down_L",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Mouth_Down_R",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Mouth_Press_Bottom",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Mouth_Press_Top",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Mouth_Shrug_Lower",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_Mouth_Shrug_Upper",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_Mouth_Up_L",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Mouth_Up_R",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_MTongue",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "GZM_Nostrils_Dilate",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Pectoral",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_r_Blink",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_r_Brow_Down",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_r_Brow_Up",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_r_Cheek",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_r_Dimple",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_r_Eye",
+   "type": "MESH",
+   "verts": 24
+  },
+  {
+   "name": "GZM_r_Eyebrow_Inner",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_r_Eyebrow_Outer",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_r_Eyebrows_Outer_R",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_r_Eyelid",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_r_Mouth_Corner",
+   "type": "MESH",
+   "verts": 28
+  },
+  {
+   "name": "GZM_r_Mouth_Down",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_r_Mouth_Up",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_r_Nose",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_r_Puff",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_r_Squint",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_Root",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "GZM_Shoulder",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "GZM_Sneer_L",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Sneer_R",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Squint_L",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Squint_R",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Toe",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_ToeRev",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "GZM_Tongue",
+   "type": "MESH",
+   "verts": 19
+  },
+  {
+   "name": "GZM_Tongue_In",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_Tongue_Narrow",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_Tongue_Narrow_R",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_Tongue_Out",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_Tongue_Tip",
+   "type": "MESH",
+   "verts": 10
+  },
+  {
+   "name": "GZM_Tongue_Tip_Narrow_Wide_L",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_Tongue_Tip_Narrow_Wide_R",
+   "type": "MESH",
+   "verts": 7
+  },
+  {
+   "name": "GZM_UpLid",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "Light 1",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Light 2",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Light 2.001",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Light 2.002",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Light 2.003",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Light 2.004",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Light 2b",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Light 3",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Plane",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "Point",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Point.001",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Point.002",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Point.003",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Reference",
+   "type": "MESH",
+   "verts": 52121
+  },
+  {
+   "name": "Tifa Christmas - Hat Armature",
+   "type": "ARMATURE",
+   "verts": 0
+  },
+  {
+   "name": "Tifa Extras - Glasses",
+   "type": "MESH",
+   "verts": 14344
+  },
+  {
+   "name": "Tifa Extras - Nipple Left Piercing",
+   "type": "MESH",
+   "verts": 228
+  },
+  {
+   "name": "Tifa Extras - Nipple Right Piercing",
+   "type": "MESH",
+   "verts": 228
+  },
+  {
+   "name": "Tifa Final Fantasy Default - Earring Armature",
+   "type": "ARMATURE",
+   "verts": 0
+  },
+  {
+   "name": "Tifa Final Fantasy Pink Dress - Earring Armature",
+   "type": "ARMATURE",
+   "verts": 0
+  },
+  {
+   "name": "Tifa Final Fantasy Pink Dress - Neck Ribbon Armature",
+   "type": "ARMATURE",
+   "verts": 0
+  }
+ ],
+ "dropped_other_armature": [],
+ "materials": [
+  {
+   "material": "7_eyelashes_1_0_0",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 10548,
+   "accounted": false
+  },
+  {
+   "material": "Ball-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "VMX_O__Hat_BaseColor",
+   "via": "trace",
+   "normal": "VMX_O__Hat_Height",
+   "faces_in_source": 128,
+   "accounted": false
+  },
+  {
+   "material": "Beads-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Cute_High_Heels_Base_Color_1",
+   "via": "trace",
+   "normal": "Cute_High_Heels_Normal",
+   "faces_in_source": 5928,
+   "accounted": false
+  },
+  {
+   "material": "Belt-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "SH_CutieShortPJ_Shorts_Christmas.png",
+   "via": "trace",
+   "normal": "SH_CutieShortPJ_Shorts_01B",
+   "faces_in_source": 2118,
+   "accounted": false
+  },
+  {
+   "material": "Belt-4",
+   "carried": true,
+   "kind": "texture",
+   "image": "Edge_Pantst_T3",
+   "via": "trace",
+   "normal": "Edge_Pantst_B1l",
+   "faces_in_source": 496,
+   "accounted": false
+  },
+  {
+   "material": "Belt-5",
+   "carried": true,
+   "kind": "texture",
+   "image": "Edge_Shirt_T05",
+   "via": "trace",
+   "normal": "Edge_Shirt_B01",
+   "faces_in_source": 602,
+   "accounted": false
+  },
+  {
+   "material": "BikiniBottom-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "SC_DashBikini_Bottom_10.jpg",
+   "via": "trace",
+   "normal": "SC_DashBikini_Bottom_01B",
+   "faces_in_source": 2312,
+   "accounted": false
+  },
+  {
+   "material": "BikiniBra-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "SC_DashBikini_Bra_10.jpg",
+   "via": "trace",
+   "normal": "SC_DashBikini_Bra_01B",
+   "faces_in_source": 7101,
+   "accounted": false
+  },
+  {
+   "material": "Body-7",
+   "carried": true,
+   "kind": "texture",
+   "image": "Strip_Sweater_Albedo",
+   "via": "trace",
+   "normal": "Strip_Sweater_B",
+   "faces_in_source": 1450,
+   "accounted": false
+  },
+  {
+   "material": "BodySuit-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Jogging_BodySuit_T01",
+   "via": "trace",
+   "normal": "Jogging_BodySuit_B01",
+   "faces_in_source": 5422,
+   "accounted": false
+  },
+  {
+   "material": "Bottom-2",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "noname_flat",
+   "normal": null,
+   "faces_in_source": 1142,
+   "accounted": false
+  },
+  {
+   "material": "Bottom-5",
+   "carried": true,
+   "kind": "texture",
+   "image": "Edge_Pantst_T3",
+   "via": "trace",
+   "normal": "Edge_Pantst_Tr1",
+   "faces_in_source": 2188,
+   "accounted": false
+  },
+  {
+   "material": "Bowknot",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 56824,
+   "accounted": false
+  },
+  {
+   "material": "Bra-2",
+   "carried": true,
+   "kind": "texture",
+   "image": "Edge_Shirt_T05",
+   "via": "trace",
+   "normal": "Edge_Shirt_B01",
+   "faces_in_source": 2374,
+   "accounted": false
+  },
+  {
+   "material": "Bra-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "Modesty_Bra_T4",
+   "via": "trace",
+   "normal": "Modesty_Bra_B4",
+   "faces_in_source": 1650,
+   "accounted": false
+  },
+  {
+   "material": "Buckle-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Cute_High_Heels_Metallicity2",
+   "via": "trace",
+   "normal": "Cute_High_Heels_Normal",
+   "faces_in_source": 1578,
+   "accounted": false
+  },
+  {
+   "material": "Cap_Mat-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "IchigoHair_Cap_Dark",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 344,
+   "accounted": false
+  },
+  {
+   "material": "Christmas Particles",
+   "carried": false,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 0,
+   "accounted": true
+  },
+  {
+   "material": "Cuffs-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Strip_Sweater_Albedo",
+   "via": "trace",
+   "normal": "Strip_Sweater_B",
+   "faces_in_source": 680,
+   "accounted": false
+  },
+  {
+   "material": "Eyelashes-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "G8_1FEyelashesNM",
+   "via": "name",
+   "normal": "G8_1FEyelashesNM",
+   "faces_in_source": 438,
+   "accounted": false
+  },
+  {
+   "material": "Front_Mat-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "IchigoHair__Dark",
+   "via": "trace",
+   "normal": "IchigoHair__Bump3",
+   "faces_in_source": 24028,
+   "accounted": false
+  },
+  {
+   "material": "FurTrim-2",
+   "carried": true,
+   "kind": "texture",
+   "image": "VMX_O_Dress_BaseColor",
+   "via": "trace",
+   "normal": "VMX_O_Dress_Height",
+   "faces_in_source": 664,
+   "accounted": false
+  },
+  {
+   "material": "FurTrim-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "VMX_O__Hat_BaseColor",
+   "via": "trace",
+   "normal": "VMX_O__Hat_Height",
+   "faces_in_source": 585,
+   "accounted": false
+  },
+  {
+   "material": "Hat-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "VMX_O__Hat_BaseColor",
+   "via": "trace",
+   "normal": "VMX_O__Hat_Height",
+   "faces_in_source": 2558,
+   "accounted": false
+  },
+  {
+   "material": "HeelLine-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Jogging_Sneakers_T01",
+   "via": "trace",
+   "normal": "Jogging_SneakersTop_B01",
+   "faces_in_source": 656,
+   "accounted": false
+  },
+  {
+   "material": "Heels Socks - Shoes L",
+   "carried": true,
+   "kind": "texture",
+   "image": "Black_l_SHOES_Base_Color",
+   "via": "trace",
+   "normal": "Black_l_SHOES_Height",
+   "faces_in_source": 2954,
+   "accounted": false
+  },
+  {
+   "material": "Heels Socks - Shoes R",
+   "carried": true,
+   "kind": "texture",
+   "image": "Black_l_SHOES_Base_Color",
+   "via": "trace",
+   "normal": "Black_l_SHOES_Height",
+   "faces_in_source": 2954,
+   "accounted": false
+  },
+  {
+   "material": "Heels Socks - Socks",
+   "carried": true,
+   "kind": "texture",
+   "image": "WS_l_SOCKS_Base_Color",
+   "via": "trace",
+   "normal": "WS_l_SOCKS_Height",
+   "faces_in_source": 2108,
+   "accounted": false
+  },
+  {
+   "material": "Holders-1",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 4474,
+   "accounted": false
+  },
+  {
+   "material": "Material-2",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "noname_flat",
+   "normal": null,
+   "faces_in_source": 1024,
+   "accounted": false
+  },
+  {
+   "material": "Pants-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Edge_Pantst_T3",
+   "via": "trace",
+   "normal": "Edge_Pantst_T3.001",
+   "faces_in_source": 2734,
+   "accounted": false
+  },
+  {
+   "material": "Panty-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Modesty_PantyT4",
+   "via": "trace",
+   "normal": "Modesty_PantyB4",
+   "faces_in_source": 1198,
+   "accounted": false
+  },
+  {
+   "material": "Ribbon-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "SH_CutieShortPJ_Shorts_Christmas.png",
+   "via": "trace",
+   "normal": "SH_CutieShortPJ_Shorts_01B",
+   "faces_in_source": 444,
+   "accounted": false
+  },
+  {
+   "material": "Rivets-1.001",
+   "carried": true,
+   "kind": "texture",
+   "image": "VMX_O_Dress_BaseColor",
+   "via": "trace",
+   "normal": "VMX_O_Dress_Height",
+   "faces_in_source": 8341,
+   "accounted": false
+  },
+  {
+   "material": "Shirt-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "SH_CutieShortPJ_Shirt_Christmas.png",
+   "via": "trace",
+   "normal": "SH_CutieShortPJ_Shirt_01B",
+   "faces_in_source": 4835,
+   "accounted": false
+  },
+  {
+   "material": "Shirt-1.001",
+   "carried": true,
+   "kind": "texture",
+   "image": "SU_Summer_Cool_Set_Camisole_Roughness",
+   "via": "trace",
+   "normal": "SU_Summer_Cool_Set_Camisole_Bump",
+   "faces_in_source": 6458,
+   "accounted": false
+  },
+  {
+   "material": "ShoeInner-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Jogging_Sneakers_T01",
+   "via": "trace",
+   "normal": "Jogging_SneakersTop_B01",
+   "faces_in_source": 960,
+   "accounted": false
+  },
+  {
+   "material": "ShoeOuter-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Jogging_Sneakers_T01",
+   "via": "trace",
+   "normal": "Jogging_SneakersTop_B01",
+   "faces_in_source": 4062,
+   "accounted": false
+  },
+  {
+   "material": "Shoes-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "Cute_High_Heels_Base_Color_1",
+   "via": "trace",
+   "normal": "Cute_High_Heels_Normal",
+   "faces_in_source": 31514,
+   "accounted": false
+  },
+  {
+   "material": "Shorts-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "SH_CutieShortPJ_Shorts_Christmas.png",
+   "via": "trace",
+   "normal": "SH_CutieShortPJ_Shorts_01B",
+   "faces_in_source": 2546,
+   "accounted": false
+  },
+  {
+   "material": "Shorts-1.001",
+   "carried": true,
+   "kind": "texture",
+   "image": "SU_Summer_Cool_Set_Shorts_Roughness",
+   "via": "trace",
+   "normal": "SU_Summer_Cool_Set_Shorts_Bump",
+   "faces_in_source": 4608,
+   "accounted": false
+  },
+  {
+   "material": "Sides_L_Mat-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "IchigoHair__Dark",
+   "via": "trace",
+   "normal": "IchigoHair__Bump3",
+   "faces_in_source": 18090,
+   "accounted": false
+  },
+  {
+   "material": "Sleeves-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Strip_Sweater_Albedo",
+   "via": "trace",
+   "normal": "Strip_Sweater_B",
+   "faces_in_source": 3058,
+   "accounted": false
+  },
+  {
+   "material": "Sleeves_Trim-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Strip_Sweater_Albedo",
+   "via": "trace",
+   "normal": "Strip_Sweater_B",
+   "faces_in_source": 408,
+   "accounted": false
+  },
+  {
+   "material": "Sole-4",
+   "carried": true,
+   "kind": "texture",
+   "image": "Jogging_Sneakers_T01",
+   "via": "trace",
+   "normal": "Jogging_SneakersTop_B01",
+   "faces_in_source": 6176,
+   "accounted": false
+  },
+  {
+   "material": "Sole-4.001",
+   "carried": true,
+   "kind": "texture",
+   "image": "Edge_SandalsT1",
+   "via": "trace",
+   "normal": "Edge_SandalsB1",
+   "faces_in_source": 1944,
+   "accounted": false
+  },
+  {
+   "material": "Sole-7",
+   "carried": true,
+   "kind": "texture",
+   "image": "Cute_High_Heels_Metallicity2",
+   "via": "name",
+   "normal": "Cute_High_Heels_Normal",
+   "faces_in_source": 3340,
+   "accounted": false
+  },
+  {
+   "material": "SoleBottom-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Jogging_Sneakers_N01",
+   "via": "name",
+   "normal": "Jogging_SneakersTop_B01",
+   "faces_in_source": 7248,
+   "accounted": false
+  },
+  {
+   "material": "SoleInner-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Jogging_Sneakers_T01",
+   "via": "trace",
+   "normal": "Jogging_SneakersTop_B01",
+   "faces_in_source": 1840,
+   "accounted": false
+  },
+  {
+   "material": "Stocking-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Stockings_H_01",
+   "via": "name",
+   "normal": "Stockings_H_01",
+   "faces_in_source": 2322,
+   "accounted": false
+  },
+  {
+   "material": "Stocking_Top-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Stockings_Albedo_01",
+   "via": "trace",
+   "normal": "Stockings_H_02",
+   "faces_in_source": 416,
+   "accounted": false
+  },
+  {
+   "material": "Straps-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "Edge_SandalsN1",
+   "via": "name",
+   "normal": "Edge_SandalsN1",
+   "faces_in_source": 1200,
+   "accounted": false
+  },
+  {
+   "material": "Straps-4",
+   "carried": true,
+   "kind": "texture",
+   "image": "Jogging_Sneakers_T01",
+   "via": "trace",
+   "normal": "Jogging_SneakersTop_B01",
+   "faces_in_source": 2816,
+   "accounted": false
+  },
+  {
+   "material": "Stripes-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Swimsuit_B",
+   "via": "name",
+   "normal": "Swimsuit_B",
+   "faces_in_source": 56,
+   "accounted": false
+  },
+  {
+   "material": "Suit-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "CSuit_Base_Color05",
+   "via": "trace",
+   "normal": "CSuit_Base_Stitching",
+   "faces_in_source": 6020,
+   "accounted": false
+  },
+  {
+   "material": "Sweater_Bodysuit-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Bodysuit_Sweater_Albedo",
+   "via": "trace",
+   "normal": "Bodysuit_Sweater_N",
+   "faces_in_source": 14398,
+   "accounted": false
+  },
+  {
+   "material": "Tear-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "G8_1TearOpacity",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 164,
+   "accounted": false
+  },
+  {
+   "material": "Thong-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Thong_R",
+   "via": "name",
+   "normal": "Thong_N",
+   "faces_in_source": 742,
+   "accounted": false
+  },
+  {
+   "material": "Thong_Center-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Thong_R",
+   "via": "name",
+   "normal": "Thong Lace 02.jpg",
+   "faces_in_source": 84,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Arms",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tifa_D_Arms.png",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 3886,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Body",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tifa_D_Torso.png",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 4206,
+   "accounted": false
+  },
+  {
+   "material": "Tifa EyeSocket",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tifa_Head_D_wrapped.png",
+   "via": "trace",
+   "normal": "Tifa_Head_N_wrapped.png",
+   "faces_in_source": 112,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Eyebrows",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tifa_Hair_D.tga",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 400,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Eyes",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 688,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Face",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tifa_Head_D_wrapped.png",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 2192,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Final Fantasy Default A",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tifa_MainA_D",
+   "via": "trace",
+   "normal": "bump_cloth.png",
+   "faces_in_source": 1355,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Final Fantasy Default A without Clothes",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tifa_MainA_D",
+   "via": "trace",
+   "normal": "Tifa_MainA_N",
+   "faces_in_source": 8253,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Final Fantasy Default B",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tifa_MainB_D",
+   "via": "trace",
+   "normal": "Tifa_MainB_N",
+   "faces_in_source": 26868,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Final Fantasy Default Blue Gem",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 256,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Final Fantasy Default Earring",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tifa_MainA_D",
+   "via": "trace",
+   "normal": "Tifa_MainA_N",
+   "faces_in_source": 242,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Final Fantasy Default Gloves",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tifa_LeatherGlove_D",
+   "via": "trace",
+   "normal": "Tifa_LeatherGlove_N",
+   "faces_in_source": 9956,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Final Fantasy Default Panties",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "noname_flat",
+   "normal": null,
+   "faces_in_source": 6496,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Final Fantasy Default Red Gem",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 256,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Final Fantasy Default Stockings",
+   "carried": true,
+   "kind": "texture",
+   "image": "StockingB",
+   "via": "name",
+   "normal": "StockingB",
+   "faces_in_source": 7480,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Final Fantasy Pink Dress A",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tifa_Dress_D.png",
+   "via": "trace",
+   "normal": "Tifa_Dress_N.png",
+   "faces_in_source": 10142,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Final Fantasy Pink Dress A Others",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tifa_Dress_D.png",
+   "via": "trace",
+   "normal": "Tifa_Dress_N.png",
+   "faces_in_source": 3636,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Final Fantasy Pink Dress B",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tifa_Dress_D.png",
+   "via": "trace",
+   "normal": "Tifa_Dress_N.png",
+   "faces_in_source": 1479,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Final Fantasy Pink Dress C",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tifa_Dress_D.png",
+   "via": "trace",
+   "normal": "Tifa_Dress_N.png",
+   "faces_in_source": 56,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Final Fantasy Pink Dress Earring",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tifa_Charm_D.png",
+   "via": "trace",
+   "normal": "Tifa_Charm_N.png",
+   "faces_in_source": 880,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Fingernails",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tifa_D_Arms.png",
+   "via": "trace",
+   "normal": "Nam_ArmsNormals-0.png",
+   "faces_in_source": 560,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Genitals",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tifa_D_Torso.png",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 2238,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Hair Chinese A",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tifa_ChineseA_D.png",
+   "via": "trace",
+   "normal": "Tifa_ChineseA_N.png",
+   "faces_in_source": 4241,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Hair Chinese B",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tifa_ChineseA_D.png",
+   "via": "trace",
+   "normal": "Tifa_ChineseA_N.png",
+   "faces_in_source": 410,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Hair Elastic",
+   "carried": true,
+   "kind": "texture",
+   "image": "Harley_Skin_Micro.png",
+   "via": "trace",
+   "normal": "Harley_Skin_Micro.png",
+   "faces_in_source": 92,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Hair Loose",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tifa_Hair_D.tga",
+   "via": "trace",
+   "normal": "Tifa_Hair_N.tga",
+   "faces_in_source": 134557,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Head",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tifa_D_Head.png",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 624,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Legs",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tifa_D_Legs.png",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 3364,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Mouth",
+   "carried": true,
+   "kind": "texture",
+   "image": "G8_1FBaseMouthMapD_1006.jpg",
+   "via": "trace",
+   "normal": "G8_1FBaseMouthMapB_1006.jpg",
+   "faces_in_source": 978,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Particle Hair Main",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 688,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Peach Fuzz",
+   "carried": false,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 0,
+   "accounted": true
+  },
+  {
+   "material": "Tifa Teeth",
+   "carried": true,
+   "kind": "texture",
+   "image": "G8_1FBaseMouthMapD_1006.jpg",
+   "via": "trace",
+   "normal": "G8_1FBaseMouthMapB_1006.jpg",
+   "faces_in_source": 1080,
+   "accounted": false
+  },
+  {
+   "material": "Tifa Toenails",
+   "carried": true,
+   "kind": "texture",
+   "image": "Yalin_Legs_Detail.png",
+   "via": "trace",
+   "normal": "Nam_LegsNormals-0.png",
+   "faces_in_source": 418,
+   "accounted": false
+  },
+  {
+   "material": "Tifa_Eyeglass",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 456,
+   "accounted": false
+  },
+  {
+   "material": "Tifa_Eyes",
+   "carried": true,
+   "kind": "texture",
+   "image": "PC0002_00_Eye_C.png",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 456,
+   "accounted": false
+  },
+  {
+   "material": "ToesRubber-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Jogging_Sneakers_T01",
+   "via": "trace",
+   "normal": "Jogging_SneakersTop_B01",
+   "faces_in_source": 2704,
+   "accounted": false
+  },
+  {
+   "material": "Top-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "Swimsuit_B",
+   "via": "name",
+   "normal": "Swimsuit_B",
+   "faces_in_source": 2350,
+   "accounted": false
+  },
+  {
+   "material": "Top-6",
+   "carried": true,
+   "kind": "texture",
+   "image": "Top_Albedo",
+   "via": "trace",
+   "normal": "Top_H",
+   "faces_in_source": 12361,
+   "accounted": false
+  },
+  {
+   "material": "Trim-3",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "noname_flat",
+   "normal": null,
+   "faces_in_source": 900,
+   "accounted": false
+  },
+  {
+   "material": "Trim-4",
+   "carried": true,
+   "kind": "texture",
+   "image": "SH_CutieShortPJ_Shorts_Christmas.png",
+   "via": "trace",
+   "normal": "SH_CutieShortPJ_Shorts_01B",
+   "faces_in_source": 530,
+   "accounted": false
+  },
+  {
+   "material": "Trim-5",
+   "carried": true,
+   "kind": "texture",
+   "image": "SH_CutieShortPJ_Shirt_Christmas.png",
+   "via": "trace",
+   "normal": "SH_CutieShortPJ_Shirt_01B",
+   "faces_in_source": 2461,
+   "accounted": false
+  },
+  {
+   "material": "base bottom-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "XF-SexySweet_Bottom_D08",
+   "via": "trace",
+   "normal": "XF-SexySweet_Bottom_B",
+   "faces_in_source": 1256,
+   "accounted": false
+  },
+  {
+   "material": "base bottom-4",
+   "carried": true,
+   "kind": "texture",
+   "image": "XF-SpacyL_Bottom_D07",
+   "via": "trace",
+   "normal": "XF-SpacyL_Bottom_B",
+   "faces_in_source": 656,
+   "accounted": false
+  },
+  {
+   "material": "base bottom-5",
+   "carried": true,
+   "kind": "texture",
+   "image": "XF-SS_Bottom_D03",
+   "via": "trace",
+   "normal": "XF-SS_Bottom_B",
+   "faces_in_source": 416,
+   "accounted": false
+  },
+  {
+   "material": "base metal-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "XF-SpacyL_NavelRing_B",
+   "via": "name",
+   "normal": "XF-SpacyL_NavelRing_B",
+   "faces_in_source": 768,
+   "accounted": false
+  },
+  {
+   "material": "base sweatshirt-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "SH_CutieShortPJ_Shirt_01_3.png",
+   "via": "trace",
+   "normal": "XF-SS_Sweatshirt_B",
+   "faces_in_source": 16388,
+   "accounted": false
+  },
+  {
+   "material": "base top-2",
+   "carried": true,
+   "kind": "texture",
+   "image": "XF-SpacyL_Top_D07",
+   "via": "trace",
+   "normal": "XF-SpacyL_Top_B",
+   "faces_in_source": 1176,
+   "accounted": false
+  },
+  {
+   "material": "buckle-1",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 1208,
+   "accounted": false
+  },
+  {
+   "material": "heel-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "DMAHleather_black",
+   "via": "trace",
+   "normal": "DMAHleatherB",
+   "faces_in_source": 3888,
+   "accounted": false
+  },
+  {
+   "material": "insole-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "DMAHleather_black",
+   "via": "trace",
+   "normal": "DMAHleatherB",
+   "faces_in_source": 4506,
+   "accounted": false
+  },
+  {
+   "material": "lace mat-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "XF-SexySweet_LS_T",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 2414,
+   "accounted": false
+  },
+  {
+   "material": "lace tope-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "XF-SexySweet_Top_D08",
+   "via": "trace",
+   "normal": "XF-SexySweet_Top_B",
+   "faces_in_source": 1856,
+   "accounted": false
+  },
+  {
+   "material": "platform-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "DMAHleather_black",
+   "via": "trace",
+   "normal": "DMAHleatherB",
+   "faces_in_source": 2872,
+   "accounted": false
+  },
+  {
+   "material": "shoe-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "DMAHleather_black",
+   "via": "trace",
+   "normal": "DMAHleatherB",
+   "faces_in_source": 12986,
+   "accounted": false
+  },
+  {
+   "material": "sole-1",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 3862,
+   "accounted": false
+  },
+  {
+   "material": "tap-1",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 1092,
+   "accounted": false
+  },
+  {
+   "material": "trims bottom-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "XF-SS_Bottom_D03",
+   "via": "trace",
+   "normal": "XF-SS_Bottom_B",
+   "faces_in_source": 480,
+   "accounted": false
+  },
+  {
+   "material": "trims top-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "XF-SS_Top_D03",
+   "via": "trace",
+   "normal": "XF-SS_Top_B",
+   "faces_in_source": 1064,
+   "accounted": false
+  }
+ ],
+ "images": [
+  {
+   "image": "Black_l_SHOES_Base_Color",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Black_l_SHOES_Height",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Black_l_SHOES_Metallic",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Black_l_SHOES_Normal_OpenGL",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Black_l_SHOES_Roughness",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Bodysuit_Sweater_Albedo",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Bodysuit_Sweater_N",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Bodysuit_Sweater_R",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "CSuit_Base_Color05",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "CSuit_Base_Stitching",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "CSuit_Normal_02",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "CSuit_Roughness02",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Cotton S.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Cute_High_Heels_Base_Color_1",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Cute_High_Heels_Metallicity2",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Cute_High_Heels_Normal",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Cute_High_Heels_Roughness",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "DBikiniBra_N2",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "DMAHleatherB",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "DMAHleatherS",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "DMAHleather_black",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "DashBikini_BottomN1",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Edge_Pantst_B1l",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Edge_Pantst_Normal",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Edge_Pantst_T3",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Edge_Pantst_T3.001",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Edge_Pantst_Tr1",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Edge_SandalsB1",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Edge_SandalsN1",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Edge_SandalsT1",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Edge_Shirt_B01",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Edge_Shirt_Normal",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Edge_Shirt_T05",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "G8_1FBaseMouthMapB_1006.jpg",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "G8_1FBaseMouthMapD_1006.jpg",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "G8_1FEyelashesNM",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "G8_1FEyelashesO",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "G8_1TearOpacity",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "HS_G8F_Lips1Cayla_M.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "HS_G8F_Lips1Cayla_N.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Harley_Skin_Micro.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Head_Details.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Head_Normal.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "IchigoHair_Cap_Dark",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "IchigoHair_Cap_T",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "IchigoHair_T2",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "IchigoHair__Bump3",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "IchigoHair__Dark",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "IchigoHair__T1",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Japanese_School_Swimsuit_02_Swimsuit_N",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Jogging_BodySuit_B01",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Jogging_BodySuit_N01",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Jogging_BodySuit_T01",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Jogging_BodySuit_T02.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Jogging_BodySuit_T03.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Jogging_BodySuit_T04.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Jogging_BodySuit_Tr01",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Jogging_SneakersTop_B01",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Jogging_Sneakers_N01",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Jogging_Sneakers_T01",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Jogging_Sneakers_T02.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Jogging_Sneakers_T03.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Jogging_Sneakers_T04.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Modesty_Bra_B4",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Modesty_Bra_NM1",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Modesty_Bra_T4",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Modesty_Bra_Tr4",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Modesty_PantyB4",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Modesty_PantyT4",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Modesty_PantyTr4",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Modesty_Panty_NM1",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Nam_ArmsNormals-0.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Nam_LegsNormals-0.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "PC0002_00_BodyA_M_resultat_resultat.tga",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "PC0002_00_BodyB_M_resultat_resultat.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "PC0002_00_Eye_C.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "PC0002_00_Eye_O.tga",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Pantie_Normal",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "SC_DashBikini_Bottom_01B",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "SC_DashBikini_Bottom_05.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "SC_DashBikini_Bottom_10.jpg",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "SC_DashBikini_Bottom_16.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "SC_DashBikini_Bra_01B",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "SC_DashBikini_Bra_05.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "SC_DashBikini_Bra_10.jpg",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "SC_DashBikini_Bra_16.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "SH_CutieShortPJ_Shirt_01B",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "SH_CutieShortPJ_Shirt_01T",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "SH_CutieShortPJ_Shirt_01_2.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "SH_CutieShortPJ_Shirt_01_3.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "SH_CutieShortPJ_Shirt_01_4.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "SH_CutieShortPJ_Shirt_Christmas.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "SH_CutieShortPJ_Shorts_01",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "SH_CutieShortPJ_Shorts_01B",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "SH_CutieShortPJ_Shorts_Christmas.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "SU_Summer_Cool_Set_Camisole_Bump",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "SU_Summer_Cool_Set_Camisole_Normal",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "SU_Summer_Cool_Set_Camisole_Roughness",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "SU_Summer_Cool_Set_Shorts_Bump",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "SU_Summer_Cool_Set_Shorts_Normal_02",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "SU_Summer_Cool_Set_Shorts_Roughness",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "SWT_XPasties_Height_1001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "SWT_XPasties_Normal_OpenGL_1001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "SWT_XPasties_Roughness_1001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "StockingB",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Stockings_Albedo_01",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Stockings_H_01",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Stockings_H_02",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Stockings_Roughness",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Strip_Sweater_Albedo",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Strip_Sweater_B",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Strip_Sweater_D",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Strip_Sweater_N",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Strip_Sweater_R",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Swimsuit_B",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Thong Lace 02.jpg",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Thong_Lace_01",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Thong_Lace_01_D",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Thong_N",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Thong_R",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Tifa_Arms_Details2.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Tifa_Charm_AO.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Tifa_Charm_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Tifa_Charm_N.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Tifa_ChineseA_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Tifa_ChineseA_N.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Tifa_D_Arms.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Tifa_D_Head.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Tifa_D_Legs.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Tifa_D_Torso.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Tifa_Dress_AO.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Tifa_Dress_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Tifa_Dress_M.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Tifa_Dress_N.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Tifa_Dress_S.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Tifa_Face_Details2.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Tifa_Hair_AO.tga",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Tifa_Hair_D.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Tifa_Hair_N.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Tifa_Hair_S.tga",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Tifa_Head_D_wrapped.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Tifa_Head_Details2.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Tifa_Head_N_wrapped.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Tifa_LeatherGlove_D",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Tifa_LeatherGlove_N",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Tifa_LeatherGlove_S",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Tifa_Legs_Details2.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Tifa_MainA_D",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Tifa_MainA_N",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Tifa_MainB_D",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Tifa_MainB_N",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Tifa_Torso_Details2.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Top_Albedo",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Top_H",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Top_N",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Top_R",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Torso_Details.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Torso_Normal.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "VMX_O_Displacement",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "VMX_O_Dress_BaseColor",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "VMX_O_Dress_Height",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "VMX_O_Dress_Metallic",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "VMX_O_Dress_Normal",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "VMX_O_Dress_Roughness",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "VMX_O_Dress_Specular",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "VMX_O__Hat_BaseColor",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "VMX_O__Hat_Height",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "VMX_O__Hat_Metallic",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "VMX_O__Hat_Normal",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "VMX_O__Hat_Roughness",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "WS_l_SOCKS_Base_Color",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "WS_l_SOCKS_Height",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "WS_l_SOCKS_Normal_OpenGL",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "WS_l_SOCKS_Roughness",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "XF-SS_Bottom_B",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "XF-SS_Bottom_D03",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "XF-SS_Bottom_N",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "XF-SS_Bottom_R",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "XF-SS_Sweatshirt_B",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "XF-SS_Sweatshirt_N",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "XF-SS_Sweatshirt_R",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "XF-SS_Top_B",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "XF-SS_Top_D03",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "XF-SS_Top_N",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "XF-SS_Top_R",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "XF-SexySweet_Bottom_B",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "XF-SexySweet_Bottom_D08",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "XF-SexySweet_Bottom_N",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "XF-SexySweet_Bottom_T",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "XF-SexySweet_LS_T",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "XF-SexySweet_Top_B",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "XF-SexySweet_Top_D08",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "XF-SexySweet_Top_N",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "XF-SexySweet_Top_T",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "XF-SpacyL_Bottom_B",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "XF-SpacyL_Bottom_D07",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "XF-SpacyL_Bottom_N",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "XF-SpacyL_Bottom_O",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "XF-SpacyL_Bottom_R",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "XF-SpacyL_NavelRing_B",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "XF-SpacyL_Top_B",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "XF-SpacyL_Top_D07",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "XF-SpacyL_Top_N",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "XF-SpacyL_Top_O",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "XF-SpacyL_Top_R",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Yalin_Arms_Detail.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Yalin_Face_Detail.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Yalin_Legs_Detail.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "bump_cloth.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    256,
+    256
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "risotto_map_nrm.tga",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "wrist trans",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  }
+ ],
+ "package_only_files": [
+  "lilith_tex_extract/textures/000001630346B6D0.png",
+  "lilith_tex_extract/textures/00000163034706D0.png",
+  "lilith_tex_extract/textures/00000163034934D0.png",
+  "lilith_tex_extract/textures/00000163034936D0.png",
+  "lilith_tex_extract/textures/00000163034938D0.png",
+  "lilith_tex_extract/textures/0000016303493AD0.png",
+  "lilith_tex_extract/textures/0000016303493ED0.png",
+  "lilith_tex_extract/textures/0000016303495CD0.png",
+  "lilith_tex_extract/textures/0000016303495ED0.png",
+  "lilith_tex_extract/textures/00000163034964D0.png",
+  "lilith_tex_extract/textures/00000163034968D0.png",
+  "lilith_tex_extract/textures/00000163034976D0.png",
+  "lilith_tex_extract/textures/00000163034980D0.png",
+  "lilith_tex_extract/textures/00000163034982D0.png",
+  "lilith_tex_extract/textures/00000163034996D0.png",
+  "lilith_tex_extract/textures/0000016303499AD0.png",
+  "lilith_tex_extract/textures/0000016303499CD0.png",
+  "lilith_tex_extract/textures/0000016303499ED0.png",
+  "lilith_tex_extract/textures/000001630349A0D0.png",
+  "lilith_tex_extract/textures/000001630349A4D0.png",
+  "lilith_tex_extract/textures/00000277881A0BF0.jpg",
+  "lilith_tex_extract/textures/00000277881AE560 (1).jpg",
+  "lilith_tex_extract/textures/0000027845AC3DD0.jpg",
+  "lilith_tex_extract/textures/0000027845AC5CE0.jpg",
+  "lilith_tex_extract/textures/0000027845AF8480.jpg",
+  "lilith_tex_extract/textures/0000027845B45CC0.jpg",
+  "lilith_tex_extract/textures/0000027845B54D40.jpg",
+  "lilith_tex_extract/textures/0000027845B76A60.jpg",
+  "lilith_tex_extract/textures/0000027845B78870.jpg",
+  "lilith_tex_extract/textures/000002789F42DB50.jpg",
+  "lilith_tex_extract/textures/000002789F6A5FB0.jpg",
+  "lilith_tex_extract/textures/00000279A5AECDD0.jpg",
+  "lilith_tex_extract/textures/00000279A5AF4A10.jpg",
+  "lilith_tex_extract/textures/00000279A5AFE560.jpg",
+  "lilith_tex_extract/textures/00000279A5B00470.png",
+  "lilith_tex_extract/textures/00000279A5B02380.png",
+  "lilith_tex_extract/textures/00000279A5B061A0.jpg",
+  "lilith_tex_extract/textures/00000279A5B080B0.png",
+  "lilith_tex_extract/textures/00000279A5B0DDE0.png",
+  "lilith_tex_extract/textures/00000279A5B11C00.jpg",
+  "lilith_tex_extract/textures/DefaultMaterial_BaseColor.1005.png",
+  "lilith_tex_extract/textures/DefaultMaterial_Roughness.1005.png",
+  "lilith_tex_extract/textures/Dicktator_DK_S1_BM.jpg",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Diffuse.1001.png",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Diffuse.1002.png",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Diffuse.1003.png",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Diffuse.1004.png",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Glossiness.1001.png",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Glossiness.1002.png",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Glossiness.1003.png",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Glossiness.1004.png",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Normal.1001.png",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Normal.1002.png",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Normal.1003.png",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Normal.1004.png",
+  "lilith_tex_extract/textures/bodyold.png"
+ ],
+ "export_missing": [
+  "shape keys not in GLB: Tifa Bikini A - Bottom (181)",
+  "shape keys not in GLB: Tifa Bikini A - Bra (170)",
+  "shape keys not in GLB: Tifa Body (807)",
+  "shape keys not in GLB: Tifa Casual A - Bottom (179)",
+  "shape keys not in GLB: Tifa Casual A - Sweatshirt (273)",
+  "shape keys not in GLB: Tifa Casual A - Top (174)",
+  "shape keys not in GLB: Tifa Casual B - Pants (226)",
+  "shape keys not in GLB: Tifa Casual B - Sandals (32)",
+  "shape keys not in GLB: Tifa Casual B - Shirt (188)",
+  "shape keys not in GLB: Tifa Casual C - Pants (257)",
+  "shape keys not in GLB: Tifa Casual C - Shorts (203)",
+  "shape keys not in GLB: Tifa Christmas - Dress (305)",
+  "shape keys not in GLB: Tifa Christmas - Hat (135)",
+  "shape keys not in GLB: Tifa Extras - Bracelets (1)",
+  "shape keys not in GLB: Tifa Extras - Heels A (36)",
+  "shape keys not in GLB: Tifa Extras - Heels B (86)",
+  "shape keys not in GLB: Tifa Extras - Heels C (39)",
+  "shape keys not in GLB: Tifa Extras - Straps Suit (339)",
+  "shape keys not in GLB: Tifa Extras - Sweater (321)",
+  "shape keys not in GLB: Tifa Eyebrows (84)",
+  "shape keys not in GLB: Tifa Eyelashes (66)",
+  "shape keys not in GLB: Tifa Eyelashes Final Fantasy (68)",
+  "shape keys not in GLB: Tifa Eyes (2)",
+  "shape keys not in GLB: Tifa Final Fantasy Default - Boots (51)",
+  "shape keys not in GLB: Tifa Final Fantasy Default - Gloves (263)",
+  "shape keys not in GLB: Tifa Final Fantasy Default - Harness (260)",
+  "shape keys not in GLB: Tifa Final Fantasy Default - Panties (166)",
+  "shape keys not in GLB: Tifa Final Fantasy Default - Skirt (191)",
+  "shape keys not in GLB: Tifa Final Fantasy Default - Skirt with Bones (157)",
+  "shape keys not in GLB: Tifa Final Fantasy Default - Stockings (120)",
+  "shape keys not in GLB: Tifa Final Fantasy Default - Top (183)",
+  "shape keys not in GLB: Tifa Final Fantasy Pink Dress - Dress (300)",
+  "shape keys not in GLB: Tifa Final Fantasy Pink Dress - Shoes (43)",
+  "shape keys not in GLB: Tifa Lingerie A - Bottom (183)",
+  "shape keys not in GLB: Tifa Lingerie A - Stockings (157)",
+  "shape keys not in GLB: Tifa Lingerie A - Top (178)",
+  "shape keys not in GLB: Tifa Lingerie B - Navel Ring (9)",
+  "shape keys not in GLB: Tifa Lingerie B - Panties (180)",
+  "shape keys not in GLB: Tifa Lingerie B - Top (173)",
+  "shape keys not in GLB: Tifa Lingerie C - Bra (174)",
+  "shape keys not in GLB: Tifa Lingerie C - Panty (169)",
+  "shape keys not in GLB: Tifa Pajamas - Shorts (179)",
+  "shape keys not in GLB: Tifa Pajamas - Top (181)",
+  "shape keys not in GLB: Tifa Pasties - Left (88)",
+  "shape keys not in GLB: Tifa Pasties - Right (88)",
+  "shape keys not in GLB: Tifa Sport - Bodysuit (344)",
+  "shape keys not in GLB: Tifa Sport - Sneakers (34)",
+  "shape keys not in GLB: Tifa Strip - Thong (170)",
+  "shape keys not in GLB: Tifa Strip - Top A (218)",
+  "shape keys not in GLB: Tifa Strip - Top B (230)",
+  "shape keys not in GLB: Tifa Swimsuit - Stockings (158)",
+  "shape keys not in GLB: Tifa Swimsuit - Top (304)",
+  "shape keys not in GLB: Tifa Tear (64)"
+ ],
+ "accounted_not_carried": [
+  "Black_l_SHOES_Metallic",
+  "Black_l_SHOES_Normal_OpenGL",
+  "Black_l_SHOES_Roughness",
+  "Bodysuit_Sweater_R",
+  "CSuit_Normal_02",
+  "CSuit_Roughness02",
+  "Cotton S.jpg",
+  "Cute_High_Heels_Roughness",
+  "DBikiniBra_N2",
+  "DMAHleatherS",
+  "DashBikini_BottomN1",
+  "Edge_Pantst_Normal",
+  "Edge_Shirt_Normal",
+  "G8_1FEyelashesO",
+  "HS_G8F_Lips1Cayla_M.png",
+  "HS_G8F_Lips1Cayla_N.png",
+  "Head_Details.png",
+  "Head_Normal.png",
+  "IchigoHair_Cap_T",
+  "IchigoHair_T2",
+  "IchigoHair__T1",
+  "Japanese_School_Swimsuit_02_Swimsuit_N",
+  "Jogging_BodySuit_N01",
+  "Jogging_BodySuit_T02.jpg",
+  "Jogging_BodySuit_T03.jpg",
+  "Jogging_BodySuit_T04.jpg",
+  "Jogging_BodySuit_Tr01",
+  "Jogging_Sneakers_T02.jpg",
+  "Jogging_Sneakers_T03.jpg",
+  "Jogging_Sneakers_T04.jpg",
+  "Modesty_Bra_NM1",
+  "Modesty_Bra_Tr4",
+  "Modesty_PantyTr4",
+  "Modesty_Panty_NM1",
+  "PC0002_00_BodyA_M_resultat_resultat.tga",
+  "PC0002_00_BodyB_M_resultat_resultat.png",
+  "PC0002_00_Eye_O.tga",
+  "Pantie_Normal",
+  "SC_DashBikini_Bottom_05.jpg",
+  "SC_DashBikini_Bottom_16.jpg",
+  "SC_DashBikini_Bra_05.jpg",
+  "SC_DashBikini_Bra_16.jpg",
+  "SH_CutieShortPJ_Shirt_01T",
+  "SH_CutieShortPJ_Shirt_01_2.jpg",
+  "SH_CutieShortPJ_Shirt_01_4.png",
+  "SH_CutieShortPJ_Shorts_01",
+  "SU_Summer_Cool_Set_Camisole_Normal",
+  "SU_Summer_Cool_Set_Shorts_Normal_02",
+  "SWT_XPasties_Height_1001",
+  "SWT_XPasties_Normal_OpenGL_1001",
+  "SWT_XPasties_Roughness_1001",
+  "Stockings_Roughness",
+  "Strip_Sweater_D",
+  "Strip_Sweater_N",
+  "Strip_Sweater_R",
+  "Thong_Lace_01",
+  "Thong_Lace_01_D",
+  "Tifa_Arms_Details2.png",
+  "Tifa_Charm_AO.png",
+  "Tifa_Dress_AO.png",
+  "Tifa_Dress_M.png",
+  "Tifa_Dress_S.png",
+  "Tifa_Face_Details2.png",
+  "Tifa_Hair_AO.tga",
+  "Tifa_Hair_S.tga",
+  "Tifa_Head_Details2.png",
+  "Tifa_LeatherGlove_S",
+  "Tifa_Legs_Details2.png",
+  "Tifa_Torso_Details2.png",
+  "Top_N",
+  "Top_R",
+  "Torso_Details.png",
+  "Torso_Normal.png",
+  "VMX_O_Displacement",
+  "VMX_O_Dress_Metallic",
+  "VMX_O_Dress_Normal",
+  "VMX_O_Dress_Roughness",
+  "VMX_O_Dress_Specular",
+  "VMX_O__Hat_Metallic",
+  "VMX_O__Hat_Normal",
+  "VMX_O__Hat_Roughness",
+  "WS_l_SOCKS_Normal_OpenGL",
+  "WS_l_SOCKS_Roughness",
+  "XF-SS_Bottom_N",
+  "XF-SS_Bottom_R",
+  "XF-SS_Sweatshirt_N",
+  "XF-SS_Sweatshirt_R",
+  "XF-SS_Top_N",
+  "XF-SS_Top_R",
+  "XF-SexySweet_Bottom_N",
+  "XF-SexySweet_Bottom_T",
+  "XF-SexySweet_Top_N",
+  "XF-SexySweet_Top_T",
+  "XF-SpacyL_Bottom_N",
+  "XF-SpacyL_Bottom_O",
+  "XF-SpacyL_Bottom_R",
+  "XF-SpacyL_Top_N",
+  "XF-SpacyL_Top_O",
+  "XF-SpacyL_Top_R",
+  "Yalin_Arms_Detail.png",
+  "Yalin_Face_Detail.png",
+  "risotto_map_nrm.tga",
+  "wrist trans"
+ ],
+ "source_missing": [],
+ "notes": [
+  "morphs NOT exported (GIRL_NO_MORPHS): source shape keys recorded in source inventory; GLB size limit on this VM"
+ ],
+ "retargeted_armatures": {},
+ "extra_skeletons": [
+  "Tifa Hair - Chinese Armature",
+  "Tifa Hair - Loose A Armature",
+  "Tifa Hair - Loose B Armature"
+ ],
+ "extra_skeleton_meshes": [
+  "Tifa Hair - Chinese",
+  "Tifa Hair - Loose A",
+  "Tifa Hair - Loose B"
+ ],
+ "pos_retargeted_armatures": {},
+ "retargeted_meshes": [],
+ "attachment_reskin": [
+  {
+   "name": "Tifa Christmas - Hat",
+   "side_armature_bones": 7
+  },
+  {
+   "name": "Tifa Final Fantasy Default - Earring",
+   "side_armature_bones": 5
+  },
+  {
+   "name": "Tifa Final Fantasy Pink Dress - Earring",
+   "side_armature_bones": 3
+  },
+  {
+   "name": "Tifa Final Fantasy Pink Dress - Neck Ribbon",
+   "side_armature_bones": 6
+  }
+ ],
+ "bone_parent_skinned": [
+  {
+   "name": "Tifa Hair - Particle Hair",
+   "bone": "head"
+  }
+ ],
+ "rename_conflicts": {
+  "hip": "pelvis"
+ }
+}

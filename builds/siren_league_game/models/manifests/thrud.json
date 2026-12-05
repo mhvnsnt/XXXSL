@@ -1,0 +1,1472 @@
+{
+ "slug": "thrud",
+ "source_blend": "/home/hatch/workspace/gta6-sports-league-mod/downloads/thrud_work.blend",
+ "glb": "thrud.glb",
+ "glb_bytes": 313208796,
+ "height_m": 1.875,
+ "armature": "Thrud",
+ "armature_bones_source": 468,
+ "glb_bones": 169,
+ "bone_renames": {
+  "neck": "neck_01",
+  "head": "Head",
+  "toe.L": "ball_l",
+  "toe.R": "ball_r",
+  "spine.twk": "spine_01",
+  "chest.twk": "spine_02",
+  "hand.L": "hand_l",
+  "shin.L": "calf_l",
+  "foot.L": "foot_l",
+  "hand.R": "hand_r",
+  "shin.R": "calf_r",
+  "foot.R": "foot_r",
+  "chest-1.twk": "spine_03",
+  "thigh.L": "thigh_l",
+  "thigh.R": "thigh_r",
+  "forearm.L": "lowerarm_l",
+  "thumb.01.L": "thumb_01_l",
+  "thumb.02.L": "thumb_02_l",
+  "thumb.03.L": "thumb_03_l",
+  "f_ring.01.L": "ring_01_l",
+  "f_ring.02.L": "ring_02_l",
+  "f_ring.03.L": "ring_03_l",
+  "forearm.R": "lowerarm_r",
+  "thumb.01.R": "thumb_01_r",
+  "thumb.02.R": "thumb_02_r",
+  "thumb.03.R": "thumb_03_r",
+  "f_ring.01.R": "ring_01_r",
+  "f_ring.02.R": "ring_02_r",
+  "f_ring.03.R": "ring_03_r",
+  "clavicle.L": "clavicle_l",
+  "clavicle.R": "clavicle_r",
+  "upper_arm.L": "upperarm_l",
+  "f_index.01.L": "index_01_l",
+  "f_index.02.L": "index_02_l",
+  "f_index.03.L": "index_03_l",
+  "f_pinky.01.L": "pinky_01_l",
+  "f_pinky.02.L": "pinky_02_l",
+  "f_pinky.03.L": "pinky_03_l",
+  "upper_arm.R": "upperarm_r",
+  "f_index.01.R": "index_01_r",
+  "f_index.02.R": "index_02_r",
+  "f_index.03.R": "index_03_r",
+  "f_pinky.01.R": "pinky_01_r",
+  "f_pinky.02.R": "pinky_02_r",
+  "f_pinky.03.R": "pinky_03_r",
+  "f_middle.01.L": "middle_01_l",
+  "f_middle.02.L": "middle_02_l",
+  "f_middle.03.L": "middle_03_l",
+  "f_middle.01.R": "middle_01_r",
+  "f_middle.02.R": "middle_02_r",
+  "f_middle.03.R": "middle_03_r"
+ },
+ "core_coverage": [
+  "pelvis",
+  "spine_01",
+  "spine_02",
+  "spine_03",
+  "neck_01",
+  "Head",
+  "clavicle_l",
+  "upperarm_l",
+  "lowerarm_l",
+  "hand_l",
+  "clavicle_r",
+  "upperarm_r",
+  "lowerarm_r",
+  "hand_r",
+  "thigh_l",
+  "calf_l",
+  "foot_l",
+  "ball_l",
+  "thigh_r",
+  "calf_r",
+  "foot_r",
+  "ball_r"
+ ],
+ "meshes": [
+  {
+   "mesh": "Cage_Dress",
+   "verts": 4749,
+   "carried": true,
+   "shape_keys_source": 455,
+   "shape_keys_carried": 455
+  },
+  {
+   "mesh": "CageDress_Bra",
+   "verts": 669,
+   "carried": true,
+   "shape_keys_source": 247,
+   "shape_keys_carried": 247
+  },
+  {
+   "mesh": "Coquette Skirt",
+   "verts": 6736,
+   "carried": true,
+   "shape_keys_source": 246,
+   "shape_keys_carried": 246
+  },
+  {
+   "mesh": "Coquette Top",
+   "verts": 13933,
+   "carried": true,
+   "shape_keys_source": 448,
+   "shape_keys_carried": 448
+  },
+  {
+   "mesh": "FRILL PANTY",
+   "verts": 4019,
+   "carried": true,
+   "shape_keys_source": 253,
+   "shape_keys_carried": 253
+  },
+  {
+   "mesh": "FRILL TOP",
+   "verts": 5671,
+   "carried": true,
+   "shape_keys_source": 271,
+   "shape_keys_carried": 271
+  },
+  {
+   "mesh": "Genesis 8 Female Eyelashes",
+   "verts": 464,
+   "carried": true,
+   "shape_keys_source": 32,
+   "shape_keys_carried": 32
+  },
+  {
+   "mesh": "SensationNights_Teddy",
+   "verts": 4905,
+   "carried": true,
+   "shape_keys_source": 434,
+   "shape_keys_carried": 434
+  },
+  {
+   "mesh": "Sunny Bikini Bottom",
+   "verts": 1383,
+   "carried": true,
+   "shape_keys_source": 232,
+   "shape_keys_carried": 232
+  },
+  {
+   "mesh": "Sunny Bikini Top",
+   "verts": 1756,
+   "carried": true,
+   "shape_keys_source": 261,
+   "shape_keys_carried": 261
+  },
+  {
+   "mesh": "Thrud Eyebrows",
+   "verts": 2894,
+   "carried": true,
+   "shape_keys_source": 25,
+   "shape_keys_carried": 25
+  },
+  {
+   "mesh": "Thrud EyeLashes",
+   "verts": 9448,
+   "carried": true,
+   "shape_keys_source": 26,
+   "shape_keys_carried": 26
+  },
+  {
+   "mesh": "Thrud hair Mesh",
+   "verts": 86925,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Thrud Mesh",
+   "verts": 18291,
+   "carried": true,
+   "shape_keys_source": 786,
+   "shape_keys_carried": 786
+  }
+ ],
+ "stripped_scene_geometry": [
+  {
+   "name": "Camera",
+   "type": "CAMERA",
+   "verts": 0
+  },
+  {
+   "name": "dForce Skirt Main",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "GZM_Arrows",
+   "type": "MESH",
+   "verts": 14
+  },
+  {
+   "name": "GZM_Ball",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "GZM_Ball010End",
+   "type": "MESH",
+   "verts": 26
+  },
+  {
+   "name": "GZM_Ball025",
+   "type": "MESH",
+   "verts": 26
+  },
+  {
+   "name": "GZM_Ball025End",
+   "type": "MESH",
+   "verts": 26
+  },
+  {
+   "name": "GZM_Circle",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "GZM_Circle025",
+   "type": "MESH",
+   "verts": 38
+  },
+  {
+   "name": "GZM_CircleChest",
+   "type": "MESH",
+   "verts": 68
+  },
+  {
+   "name": "GZM_CircleHips",
+   "type": "MESH",
+   "verts": 68
+  },
+  {
+   "name": "GZM_CircleSpine",
+   "type": "MESH",
+   "verts": 68
+  },
+  {
+   "name": "GZM_Cone",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "GZM_CrownHips",
+   "type": "MESH",
+   "verts": 64
+  },
+  {
+   "name": "GZM_Cube",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "GZM_Cube025",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "GZM_Ellipse",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "GZM_FaceHead",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "GZM_FaceJaw",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "GZM_Foot",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_FootIK",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "GZM_FootRev",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "GZM_Gaze",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "GZM_Hand",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_HandIK",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "GZM_Knuckle",
+   "type": "MESH",
+   "verts": 18
+  },
+  {
+   "name": "GZM_Line",
+   "type": "MESH",
+   "verts": 2
+  },
+  {
+   "name": "GZM_LoLid",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Master",
+   "type": "MESH",
+   "verts": 43
+  },
+  {
+   "name": "GZM_MHead",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_MJaw",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_MNeck",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_MTongue",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "GZM_Pectoral",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_Root",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "GZM_Shoulder",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "GZM_Toe",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_ToeRev",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "GZM_UpLid",
+   "type": "MESH",
+   "verts": 12
+  }
+ ],
+ "dropped_other_armature": [],
+ "materials": [
+  {
+   "material": "Anus-2",
+   "carried": true,
+   "kind": "texture",
+   "image": "ThrudTorsoTattoo_D",
+   "via": "trace",
+   "normal": "TorsoB_jpg",
+   "faces_in_source": 350,
+   "accounted": false
+  },
+  {
+   "material": "Arms-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "ThrudArmsTattoos_D",
+   "via": "trace",
+   "normal": "ArmsB",
+   "faces_in_source": 4446,
+   "accounted": false
+  },
+  {
+   "material": "Bra-1",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "noname_flat",
+   "normal": null,
+   "faces_in_source": 590,
+   "accounted": false
+  },
+  {
+   "material": "Cloth-2",
+   "carried": true,
+   "kind": "texture",
+   "image": "Plain_Red",
+   "via": "trace",
+   "normal": "bump",
+   "faces_in_source": 1718,
+   "accounted": false
+  },
+  {
+   "material": "Cloth-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "Plain_Red",
+   "via": "trace",
+   "normal": "bump",
+   "faces_in_source": 1368,
+   "accounted": false
+  },
+  {
+   "material": "CoquetteSkirt-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "AN_VCSkirt_03",
+   "via": "trace",
+   "normal": "AN_VCSkirt_03B",
+   "faces_in_source": 6528,
+   "accounted": false
+  },
+  {
+   "material": "CoquetteTop-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "AN_VCTop_03",
+   "via": "trace",
+   "normal": "AN_VCTop_03B",
+   "faces_in_source": 13872,
+   "accounted": false
+  },
+  {
+   "material": "Cornea-3",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 64,
+   "accounted": false
+  },
+  {
+   "material": "EyeMoisture-4",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "noname_flat",
+   "normal": null,
+   "faces_in_source": 216,
+   "accounted": false
+  },
+  {
+   "material": "EyeMoisture-5",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 100,
+   "accounted": false
+  },
+  {
+   "material": "EyeSocket-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "ThrudHead_D",
+   "via": "trace",
+   "normal": "Head_R",
+   "faces_in_source": 112,
+   "accounted": false
+  },
+  {
+   "material": "Eyelashes-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "G8FBaseEyelashes_1006",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 252,
+   "accounted": false
+  },
+  {
+   "material": "Face-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "ThrudHead_D",
+   "via": "trace",
+   "normal": "Head_R",
+   "faces_in_source": 2192,
+   "accounted": false
+  },
+  {
+   "material": "Genitalia-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "ThrudTorsoTattoo_D",
+   "via": "trace",
+   "normal": "TorsoB_jpg",
+   "faces_in_source": 1450,
+   "accounted": false
+  },
+  {
+   "material": "Legs-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "ThrudLegs_D",
+   "via": "trace",
+   "normal": "LegsB",
+   "faces_in_source": 3782,
+   "accounted": false
+  },
+  {
+   "material": "Material.004-2",
+   "carried": true,
+   "kind": "texture",
+   "image": "ThrudEyelashes3_O",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 12464,
+   "accounted": false
+  },
+  {
+   "material": "Material.004-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "ThrudEyelashes_O",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 3100,
+   "accounted": false
+  },
+  {
+   "material": "Material.021-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "ThrudHair02_D",
+   "via": "trace",
+   "normal": "ThrudHair02_N",
+   "faces_in_source": 16745,
+   "accounted": false
+  },
+  {
+   "material": "Mouth-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "Mouth_D",
+   "via": "trace",
+   "normal": "MouthB_B",
+   "faces_in_source": 978,
+   "accounted": false
+  },
+  {
+   "material": "PANTY-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "MTT_IO_FPA_PAT_01",
+   "via": "name",
+   "normal": "MTT_IO_FPA_P_N",
+   "faces_in_source": 3373,
+   "accounted": false
+  },
+  {
+   "material": "Pupils-3",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 64,
+   "accounted": false
+  },
+  {
+   "material": "Sclera-3.001",
+   "carried": true,
+   "kind": "texture",
+   "image": "ThrudEyesBase_D",
+   "via": "trace",
+   "normal": "Eyes_N",
+   "faces_in_source": 344,
+   "accounted": false
+  },
+  {
+   "material": "Skirt-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "CageDress_BM01",
+   "via": "name",
+   "normal": "CageDress_BM01",
+   "faces_in_source": 1819,
+   "accounted": false
+  },
+  {
+   "material": "Straps-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "CageDress_BM01",
+   "via": "name",
+   "normal": "CageDress_BM01",
+   "faces_in_source": 2536,
+   "accounted": false
+  },
+  {
+   "material": "Suit-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "AN_VSNTeddy_02",
+   "via": "trace",
+   "normal": "AN_VSNTeddy_02B",
+   "faces_in_source": 4716,
+   "accounted": false
+  },
+  {
+   "material": "TOP-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "MTT_IO_FPA_PAT_01",
+   "via": "name",
+   "normal": "MTT_IO_FPA_PAT_01",
+   "faces_in_source": 4974,
+   "accounted": false
+  },
+  {
+   "material": "TRIM-2",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "noname_flat",
+   "normal": null,
+   "faces_in_source": 504,
+   "accounted": false
+  },
+  {
+   "material": "TRIM-3",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "noname_flat",
+   "normal": null,
+   "faces_in_source": 511,
+   "accounted": false
+  },
+  {
+   "material": "Teeth-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "Mouth_D",
+   "via": "trace",
+   "normal": "MouthB_B",
+   "faces_in_source": 1080,
+   "accounted": false
+  },
+  {
+   "material": "ThrudHairShader-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "ThrudHair_D",
+   "via": "trace",
+   "normal": "ThrudHair_N",
+   "faces_in_source": 54614,
+   "accounted": false
+  },
+  {
+   "material": "ThrudHairShader3-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "ThrudHair_D",
+   "via": "trace",
+   "normal": "ThrudHair_N",
+   "faces_in_source": 7836,
+   "accounted": false
+  },
+  {
+   "material": "Torso-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "ThrudTorsoTattoo_D",
+   "via": "trace",
+   "normal": "TorsoB_jpg",
+   "faces_in_source": 3004,
+   "accounted": false
+  }
+ ],
+ "images": [
+  {
+   "image": "AN_VCSkirt_03",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "AN_VCSkirt_03B",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "AN_VCTop_03",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "AN_VCTop_03B",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "AN_VCTop_03T",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "AN_VSNTeddy_02",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "AN_VSNTeddy_02B",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "AN_VSNTeddy_02T",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "ArmsB",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "ArmsS",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Arms_N",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "CageDressBra_Normal01",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "CageDress_BM01",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "CageDress_Normal01",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "CageDress_TR01",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Dress_Stitching01",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Dress_Stitching02",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Eyes_N",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "G8FBaseEyelashes_1006",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Head_R",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Head_S",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "LegsB",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "LegsS",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Legs_N",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "MTT_IO_FPA_PAT_01",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4000,
+    4000
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "MTT_IO_FPA_P_N",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4000,
+    4000
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "MTT_IO_FPA_TOP_01",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4000,
+    4000
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "MTT_IO_FPA_TOP_N",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4000,
+    4000
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "MouthB_B",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Mouth_D",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Mouth_N",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Mouth_R",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Mouth_RW",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Mouth_SSS",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Opacity",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Plain_Red",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Roughness",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "ThrudArmsTattoos_D",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "ThrudArmsTattoos_SSS",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "ThrudEyelashes3_O",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "ThrudEyelashes_O",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "ThrudEyesBase_D",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2000,
+    2000
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "ThrudEyesBase_SSS",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2000,
+    2000
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "ThrudFace_N",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "ThrudHair02_D",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "ThrudHair02_M",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "ThrudHair02_N",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "ThrudHair02_S",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "ThrudHair_D",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "ThrudHair_N",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "ThrudHair_O",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "ThrudHead_D",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "ThrudHead_SSS",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "ThrudLegs_D",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "ThrudLegs_SSS",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "ThrudTorsoTattoo_D",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "ThrudTorso_N",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "ThrudTorso_SSS",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "TorsoB_jpg",
+   "carried": false,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "TorsoS",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "bump",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "specular",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  }
+ ],
+ "package_only_files": [
+  "lilith_tex_extract/textures/000001630346B6D0.png",
+  "lilith_tex_extract/textures/00000163034706D0.png",
+  "lilith_tex_extract/textures/00000163034934D0.png",
+  "lilith_tex_extract/textures/00000163034936D0.png",
+  "lilith_tex_extract/textures/00000163034938D0.png",
+  "lilith_tex_extract/textures/0000016303493AD0.png",
+  "lilith_tex_extract/textures/0000016303493ED0.png",
+  "lilith_tex_extract/textures/0000016303495CD0.png",
+  "lilith_tex_extract/textures/0000016303495ED0.png",
+  "lilith_tex_extract/textures/00000163034964D0.png",
+  "lilith_tex_extract/textures/00000163034968D0.png",
+  "lilith_tex_extract/textures/00000163034976D0.png",
+  "lilith_tex_extract/textures/00000163034980D0.png",
+  "lilith_tex_extract/textures/00000163034982D0.png",
+  "lilith_tex_extract/textures/00000163034996D0.png",
+  "lilith_tex_extract/textures/0000016303499AD0.png",
+  "lilith_tex_extract/textures/0000016303499CD0.png",
+  "lilith_tex_extract/textures/0000016303499ED0.png",
+  "lilith_tex_extract/textures/000001630349A0D0.png",
+  "lilith_tex_extract/textures/000001630349A4D0.png",
+  "lilith_tex_extract/textures/00000277881A0BF0.jpg",
+  "lilith_tex_extract/textures/00000277881AE560 (1).jpg",
+  "lilith_tex_extract/textures/0000027845AC3DD0.jpg",
+  "lilith_tex_extract/textures/0000027845AC5CE0.jpg",
+  "lilith_tex_extract/textures/0000027845AF8480.jpg",
+  "lilith_tex_extract/textures/0000027845B45CC0.jpg",
+  "lilith_tex_extract/textures/0000027845B54D40.jpg",
+  "lilith_tex_extract/textures/0000027845B76A60.jpg",
+  "lilith_tex_extract/textures/0000027845B78870.jpg",
+  "lilith_tex_extract/textures/000002789F42DB50.jpg",
+  "lilith_tex_extract/textures/000002789F6A5FB0.jpg",
+  "lilith_tex_extract/textures/00000279A5AECDD0.jpg",
+  "lilith_tex_extract/textures/00000279A5AF4A10.jpg",
+  "lilith_tex_extract/textures/00000279A5AFE560.jpg",
+  "lilith_tex_extract/textures/00000279A5B00470.png",
+  "lilith_tex_extract/textures/00000279A5B02380.png",
+  "lilith_tex_extract/textures/00000279A5B061A0.jpg",
+  "lilith_tex_extract/textures/00000279A5B080B0.png",
+  "lilith_tex_extract/textures/00000279A5B0DDE0.png",
+  "lilith_tex_extract/textures/00000279A5B11C00.jpg",
+  "lilith_tex_extract/textures/DefaultMaterial_BaseColor.1005.png",
+  "lilith_tex_extract/textures/DefaultMaterial_Roughness.1005.png",
+  "lilith_tex_extract/textures/Dicktator_DK_S1_BM.jpg",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Diffuse.1001.png",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Diffuse.1002.png",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Diffuse.1003.png",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Diffuse.1004.png",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Glossiness.1001.png",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Glossiness.1002.png",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Glossiness.1003.png",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Glossiness.1004.png",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Normal.1001.png",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Normal.1002.png",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Normal.1003.png",
+  "lilith_tex_extract/textures/Lilith_V1.0_DefaultMaterial_Normal.1004.png",
+  "lilith_tex_extract/textures/bodyold.png"
+ ],
+ "export_missing": [
+  "picked texture not in GLB: TorsoB_jpg"
+ ],
+ "accounted_not_carried": [
+  "AN_VCTop_03T",
+  "AN_VSNTeddy_02T",
+  "ArmsS",
+  "Arms_N",
+  "CageDressBra_Normal01",
+  "CageDress_Normal01",
+  "CageDress_TR01",
+  "Dress_Stitching01",
+  "Dress_Stitching02",
+  "Head_S",
+  "LegsS",
+  "Legs_N",
+  "MTT_IO_FPA_TOP_01",
+  "MTT_IO_FPA_TOP_N",
+  "Mouth_N",
+  "Mouth_R",
+  "Mouth_RW",
+  "Mouth_SSS",
+  "Opacity",
+  "Roughness",
+  "ThrudArmsTattoos_SSS",
+  "ThrudEyesBase_SSS",
+  "ThrudFace_N",
+  "ThrudHair02_M",
+  "ThrudHair02_S",
+  "ThrudHair_O",
+  "ThrudHead_SSS",
+  "ThrudLegs_SSS",
+  "ThrudTorso_N",
+  "ThrudTorso_SSS",
+  "TorsoS",
+  "specular"
+ ],
+ "source_missing": [],
+ "notes": [],
+ "retargeted_armatures": {},
+ "extra_skeletons": [
+  "Thrud hair"
+ ],
+ "extra_skeleton_meshes": [
+  "Thrud hair Mesh"
+ ],
+ "pos_retargeted_armatures": {},
+ "retargeted_meshes": [],
+ "attachment_reskin": [],
+ "bone_parent_skinned": [],
+ "rename_conflicts": {
+  "hip": "pelvis"
+ }
+}

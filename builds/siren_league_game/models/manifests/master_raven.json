@@ -1,0 +1,3231 @@
+{
+ "slug": "master_raven",
+ "source_blend": "/home/hatch/workspace/gta6-sports-league-mod/renders/gallery_work/masterraven/Tekken 7 Master Raven Model/T7 Master Raven ARP rig.blend",
+ "glb": "master_raven.glb",
+ "glb_bytes": 132717144,
+ "height_m": 2.371,
+ "armature": "T7 Master Raven ARP rig",
+ "armature_bones_source": 595,
+ "glb_bones": 277,
+ "bone_renames": {
+  "root.x": "pelvis",
+  "leg.l": "calf_l",
+  "leg.r": "calf_r",
+  "arm.r": "upperarm_r",
+  "arm.l": "upperarm_l",
+  "neck.x": "neck_01",
+  "head.x": "Head",
+  "foot.l": "foot_l",
+  "foot.r": "foot_r",
+  "hand.r": "hand_r",
+  "hand.l": "hand_l",
+  "thigh.l": "thigh_l",
+  "thigh.r": "thigh_r",
+  "ring1.r": "ring_01_r",
+  "ring1.l": "ring_01_l",
+  "toes_01.l": "ball_l",
+  "toes_01.r": "ball_r",
+  "spine_01.x": "spine_01",
+  "pinky1.r": "pinky_01_r",
+  "index1.r": "index_01_r",
+  "thumb1.r": "thumb_01_r",
+  "pinky1.l": "pinky_01_l",
+  "index1.l": "index_01_l",
+  "thumb1.l": "thumb_01_l",
+  "forearm.r": "lowerarm_r",
+  "middle1.r": "middle_01_r",
+  "forearm.l": "lowerarm_l",
+  "middle1.l": "middle_01_l",
+  "shoulder.r": "clavicle_r",
+  "shoulder.l": "clavicle_l"
+ },
+ "core_coverage": [
+  "pelvis",
+  "spine_01",
+  "neck_01",
+  "Head",
+  "clavicle_l",
+  "upperarm_l",
+  "lowerarm_l",
+  "hand_l",
+  "clavicle_r",
+  "upperarm_r",
+  "lowerarm_r",
+  "hand_r",
+  "thigh_l",
+  "calf_l",
+  "foot_l",
+  "ball_l",
+  "thigh_r",
+  "calf_r",
+  "foot_r",
+  "ball_r"
+ ],
+ "meshes": [
+  {
+   "mesh": "Head.001",
+   "verts": 1399,
+   "carried": true,
+   "shape_keys_source": 3,
+   "shape_keys_carried": 3
+  },
+  {
+   "mesh": "SK_CH_frv_bdu_1p.mo.001",
+   "verts": 36,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "SK_CH_frv_bdu_1p.mo.012",
+   "verts": 268,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "SK_CH_frv_bdu_1p.mo.019",
+   "verts": 6538,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "SK_CH_frv_bdu_1p.mo.022",
+   "verts": 215,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "SK_CH_frv_bdu_1p.mo.024",
+   "verts": 485,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Bikini Outfit - Bra",
+   "verts": 1055,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Bikini Outfit - Bracelet",
+   "verts": 640,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Bikini Outfit - Lower",
+   "verts": 1791,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Bikini Outfit - Necklaces",
+   "verts": 1480,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Bikini Outfit - Sandals",
+   "verts": 610,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Bikini Outfit - Upper",
+   "verts": 2168,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Body - Eyebrows",
+   "verts": 56,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Body - Eyelashes",
+   "verts": 164,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Body - Eyes",
+   "verts": 268,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Body - Eyeshadow",
+   "verts": 76,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Body - Head",
+   "verts": 1399,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Body - Inner Mouth",
+   "verts": 133,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Body - Lip",
+   "verts": 121,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Body - Teeth",
+   "verts": 221,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Collision Mesh - Body",
+   "verts": 3959,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Futuristic Outfit - Lower",
+   "verts": 1972,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Futuristic Outfit - Upper",
+   "verts": 2754,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Hair -  Bobbed Hair",
+   "verts": 4756,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Hair - Emo Bobbed Hair",
+   "verts": 5391,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Hair - Main Hair - Blonde Cornrows",
+   "verts": 485,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Hair - Main Hair - Blonde Dreads",
+   "verts": 1615,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Hair - Main Hair - Brown Cornrows",
+   "verts": 1416,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Hair - Main Hair - Brown Dreads",
+   "verts": 4923,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Hair - Main Hair - Shaved Hair",
+   "verts": 215,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Hair - Wavy Ponytail",
+   "verts": 8011,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Main Outfit - Arms",
+   "verts": 2445,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Main Outfit - Arms Bare",
+   "verts": 1676,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Main Outfit - Body",
+   "verts": 6374,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Main Outfit - Cape",
+   "verts": 442,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Main Outfit - Headpiece",
+   "verts": 1189,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Main Outfit - Left Collarbone",
+   "verts": 63,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Main Outfit - Left Shoulder Guard",
+   "verts": 239,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Main Outfit - Right Collarbone",
+   "verts": 63,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Main Outfit - Right Shoulder Guard",
+   "verts": 241,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Suit Outfit - Lower",
+   "verts": 3485,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Suit Outfit - Tie",
+   "verts": 267,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Suit Outfit - Upper",
+   "verts": 4188,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Weapon - Back Sheath",
+   "verts": 1089,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Weapon - Back Sword",
+   "verts": 1137,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Weapon - Sheath",
+   "verts": 1094,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "T7 Master Raven Weapon - Sword",
+   "verts": 1137,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "upper.001",
+   "verts": 3,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "upper.002",
+   "verts": 3,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "upper.003",
+   "verts": 3,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "upper.006",
+   "verts": 41,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  }
+ ],
+ "stripped_scene_geometry": [
+  {
+   "name": "Area.006",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.007",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.008",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.009",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.010",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.011",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Aviator Glasses",
+   "type": "MESH",
+   "verts": 594
+  },
+  {
+   "name": "Camera",
+   "type": "CAMERA",
+   "verts": 0
+  },
+  {
+   "name": "Camera.001",
+   "type": "CAMERA",
+   "verts": 0
+  },
+  {
+   "name": "Camera.002",
+   "type": "CAMERA",
+   "verts": 0
+  },
+  {
+   "name": "Celeb Glasses",
+   "type": "MESH",
+   "verts": 442
+  },
+  {
+   "name": "char_grp",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "cs_arrow",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_arrow_02",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_arrow_03",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_arrow_cross",
+   "type": "MESH",
+   "verts": 44
+  },
+  {
+   "name": "cs_arrow_cross_solid",
+   "type": "MESH",
+   "verts": 98
+  },
+  {
+   "name": "cs_arrow_twist",
+   "type": "MESH",
+   "verts": 24
+  },
+  {
+   "name": "cs_base_finger",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "cs_base_finger_end",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "cs_box",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_box_head",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_c_eye",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "cs_c_eye_offset",
+   "type": "MESH",
+   "verts": 40
+  },
+  {
+   "name": "cs_c_eyelid_micro",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "cs_cheek_inflate",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "cs_circle_01",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "cs_circle_02",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "cs_circle_head",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "cs_circle_ik",
+   "type": "MESH",
+   "verts": 47
+  },
+  {
+   "name": "cs_circle_squashed",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "cs_ctrl_ik_solid_blue",
+   "type": "MESH",
+   "verts": 28
+  },
+  {
+   "name": "cs_ctrl_ik_solid_red",
+   "type": "MESH",
+   "verts": 28
+  },
+  {
+   "name": "cs_cube",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_cube_02",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_cube_03",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_curve",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "cs_eye_aim",
+   "type": "MESH",
+   "verts": 36
+  },
+  {
+   "name": "cs_eye_aim_global",
+   "type": "MESH",
+   "verts": 44
+  },
+  {
+   "name": "cs_eyelid",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "cs_eyelid2",
+   "type": "MESH",
+   "verts": 20
+  },
+  {
+   "name": "cs_fist",
+   "type": "MESH",
+   "verts": 96
+  },
+  {
+   "name": "cs_fk",
+   "type": "MESH",
+   "verts": 25
+  },
+  {
+   "name": "cs_foot.l",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_foot.r",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_foot_fk",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_foot_roll",
+   "type": "MESH",
+   "verts": 56
+  },
+  {
+   "name": "cs_grp",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "cs_half_circle",
+   "type": "MESH",
+   "verts": 17
+  },
+  {
+   "name": "cs_hand",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_jaw",
+   "type": "MESH",
+   "verts": 30
+  },
+  {
+   "name": "cs_jaw_square",
+   "type": "MESH",
+   "verts": 24
+  },
+  {
+   "name": "cs_plane_1",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_plane_2",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "cs_plane_3",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "cs_plane_4",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "cs_plane_4_fill",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "cs_plane_5",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "cs_pos",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "cs_pos_solid",
+   "type": "MESH",
+   "verts": 128
+  },
+  {
+   "name": "cs_pos_solid_eye_offset_blue",
+   "type": "MESH",
+   "verts": 128
+  },
+  {
+   "name": "cs_pos_solid_eye_offset_red",
+   "type": "MESH",
+   "verts": 128
+  },
+  {
+   "name": "cs_semi_sphere",
+   "type": "MESH",
+   "verts": 34
+  },
+  {
+   "name": "cs_semi_sphere_inv",
+   "type": "MESH",
+   "verts": 34
+  },
+  {
+   "name": "cs_shoulder.l",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "cs_shoulder.r",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "cs_solid_arrow_twist_blue",
+   "type": "MESH",
+   "verts": 24
+  },
+  {
+   "name": "cs_solid_arrow_twist_red",
+   "type": "MESH",
+   "verts": 24
+  },
+  {
+   "name": "cs_solid_bar_01",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_solid_bar_blue",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_solid_bar_red",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_solid_circle_01",
+   "type": "MESH",
+   "verts": 33
+  },
+  {
+   "name": "cs_solid_circle_02",
+   "type": "MESH",
+   "verts": 33
+  },
+  {
+   "name": "cs_solid_circle_02_blue",
+   "type": "MESH",
+   "verts": 66
+  },
+  {
+   "name": "cs_solid_circle_02_green",
+   "type": "MESH",
+   "verts": 66
+  },
+  {
+   "name": "cs_solid_circle_02_red",
+   "type": "MESH",
+   "verts": 66
+  },
+  {
+   "name": "cs_solid_circle_ik_blue",
+   "type": "MESH",
+   "verts": 127
+  },
+  {
+   "name": "cs_solid_circle_ik_red",
+   "type": "MESH",
+   "verts": 127
+  },
+  {
+   "name": "cs_solid_circle_squashed_blue",
+   "type": "MESH",
+   "verts": 64
+  },
+  {
+   "name": "cs_solid_circle_squashed_green",
+   "type": "MESH",
+   "verts": 64
+  },
+  {
+   "name": "cs_solid_circle_squashed_red",
+   "type": "MESH",
+   "verts": 64
+  },
+  {
+   "name": "cs_solid_eye_aim_blue",
+   "type": "MESH",
+   "verts": 144
+  },
+  {
+   "name": "cs_solid_eye_aim_global",
+   "type": "MESH",
+   "verts": 128
+  },
+  {
+   "name": "cs_solid_eye_aim_red",
+   "type": "MESH",
+   "verts": 144
+  },
+  {
+   "name": "cs_solid_eye_blue",
+   "type": "MESH",
+   "verts": 128
+  },
+  {
+   "name": "cs_solid_eye_red",
+   "type": "MESH",
+   "verts": 128
+  },
+  {
+   "name": "cs_solid_eyebrow_blue",
+   "type": "MESH",
+   "verts": 18
+  },
+  {
+   "name": "cs_solid_eyebrow_red",
+   "type": "MESH",
+   "verts": 18
+  },
+  {
+   "name": "cs_solid_fk_blue",
+   "type": "MESH",
+   "verts": 54
+  },
+  {
+   "name": "cs_solid_fk_red",
+   "type": "MESH",
+   "verts": 54
+  },
+  {
+   "name": "cs_solid_plane_2",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_solid_plane_2_blue",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_solid_plane_2_red",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_solid_plane_3",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "cs_solid_plane_3_blue",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_solid_plane_3_red",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_solid_plane_5_blue",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_solid_plane_5_red",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_solid_pupil_blue",
+   "type": "MESH",
+   "verts": 66
+  },
+  {
+   "name": "cs_solid_pupil_red",
+   "type": "MESH",
+   "verts": 66
+  },
+  {
+   "name": "cs_solid_torus_04_blue",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "cs_solid_torus_04_red",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "cs_solid_torus_blue",
+   "type": "MESH",
+   "verts": 98
+  },
+  {
+   "name": "cs_solid_torus_green",
+   "type": "MESH",
+   "verts": 98
+  },
+  {
+   "name": "cs_solid_torus_red",
+   "type": "MESH",
+   "verts": 98
+  },
+  {
+   "name": "cs_solid_triangle",
+   "type": "MESH",
+   "verts": 3
+  },
+  {
+   "name": "cs_sphere",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "cs_sphere_dir1",
+   "type": "MESH",
+   "verts": 96
+  },
+  {
+   "name": "cs_sphere_dir2",
+   "type": "MESH",
+   "verts": 96
+  },
+  {
+   "name": "cs_spine",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "cs_square",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "cs_torus_01",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "cs_torus_02",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "cs_torus_03",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "cs_torus_04",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "cs_torus_04_rot",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "cs_torus_04_rot2",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "cs_torus_05",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "cs_triangle",
+   "type": "MESH",
+   "verts": 3
+  },
+  {
+   "name": "cs_triangle_02",
+   "type": "MESH",
+   "verts": 3
+  },
+  {
+   "name": "cs_user_c_arm_fk.l",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_user_c_arm_fk.r",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_user_c_arm_ik.r",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_user_c_leg_fk.l",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_user_c_leg_fk.r",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_user_c_shoulder.l",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "cs_user_c_shoulder.r",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "cs_user_c_skull_01.x",
+   "type": "MESH",
+   "verts": 17
+  },
+  {
+   "name": "cs_user_c_skull_02.x",
+   "type": "MESH",
+   "verts": 17
+  },
+  {
+   "name": "cs_user_c_skull_03.x",
+   "type": "MESH",
+   "verts": 17
+  },
+  {
+   "name": "cs_user_c_thigh_fk.l",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_user_c_thigh_fk.r",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "cs_wire_eyebrow",
+   "type": "MESH",
+   "verts": 18
+  },
+  {
+   "name": "cs_yeux",
+   "type": "MESH",
+   "verts": 44
+  },
+  {
+   "name": "Oval Glasses",
+   "type": "MESH",
+   "verts": 286
+  },
+  {
+   "name": "Point.002",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Point.003",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Rimless Glasses",
+   "type": "MESH",
+   "verts": 239
+  },
+  {
+   "name": "Round Glasses",
+   "type": "MESH",
+   "verts": 328
+  },
+  {
+   "name": "T7 Master Raven Armature",
+   "type": "ARMATURE",
+   "verts": 0
+  },
+  {
+   "name": "T7 Master Raven Hair - Emo Bobbed Hair Armature",
+   "type": "ARMATURE",
+   "verts": 0
+  },
+  {
+   "name": "T7 Master Raven Hair - Wavy Ponytail Armature",
+   "type": "ARMATURE",
+   "verts": 0
+  }
+ ],
+ "dropped_other_armature": [],
+ "materials": [
+  {
+   "material": "MI_CH_asa_skin_body",
+   "carried": false,
+   "kind": "texture",
+   "image": "T_CH_ask_bdl_hoodie_pants_D.png.001",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 0,
+   "accounted": true
+  },
+  {
+   "material": "MI_CH_asa_skin_foot",
+   "carried": false,
+   "kind": "texture",
+   "image": "T_CH_female_foot_D.png.001",
+   "via": "trace",
+   "normal": "T_CH_female_foot_N.png.001",
+   "faces_in_source": 0,
+   "accounted": true
+  },
+  {
+   "material": "MI_CH_asa_skin_leg",
+   "carried": false,
+   "kind": "texture",
+   "image": "T_CH_ask_bdl_hoodie_pants_D.png.001",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 0,
+   "accounted": true
+  },
+  {
+   "material": "MI_CH_ask_bdl_hoodie_pants",
+   "carried": false,
+   "kind": "texture",
+   "image": "T_CH_ask_bdl_hoodie_pants_D.png",
+   "via": "trace",
+   "normal": "T_CH_ask_bdl_hoodie_pants_N.png",
+   "faces_in_source": 0,
+   "accounted": true
+  },
+  {
+   "material": "MI_CH_ask_bdu_hoodie_jacket",
+   "carried": false,
+   "kind": "texture",
+   "image": "T_CH_ask_bdu_hoodie_jacket_D.png",
+   "via": "trace",
+   "normal": "T_CH_ask_bdu_hoodie_jacket_N.png",
+   "faces_in_source": 0,
+   "accounted": true
+  },
+  {
+   "material": "MI_CH_ask_har_bobbed_hair01_1",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_cmn_har_bobbed001_D.png",
+   "via": "trace",
+   "normal": "T_CH_cmn_har_bobbed001_N.png",
+   "faces_in_source": 5540,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_ask_har_bobbed_hair01_2",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_cmn_har_bobbed001_D.png",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 5540,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_ask_har_bobbed_hair02_1",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_cmn_har_bobbed_jihada_D.png",
+   "via": "trace",
+   "normal": "T_CH_cmn_har_bobbed_jihada_N.png",
+   "faces_in_source": 422,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_ask_skin_body",
+   "carried": false,
+   "kind": "texture",
+   "image": "T_CH_female_body_D.png.001",
+   "via": "trace",
+   "normal": "T_CH_female_body_N.png.001",
+   "faces_in_source": 0,
+   "accounted": true
+  },
+  {
+   "material": "MI_CH_ask_skin_hand",
+   "carried": false,
+   "kind": "texture",
+   "image": "T_CH_female_hand_D.png.001",
+   "via": "trace",
+   "normal": "T_CH_female_hand_N.png.001",
+   "faces_in_source": 0,
+   "accounted": true
+  },
+  {
+   "material": "MI_CH_ask_skin_leg",
+   "carried": false,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "broken_image_flat",
+   "normal": null,
+   "faces_in_source": 0,
+   "accounted": true
+  },
+  {
+   "material": "MI_CH_ask_skin_neck",
+   "carried": false,
+   "kind": "texture",
+   "image": "T_CH_female_neck_D.png.001",
+   "via": "trace",
+   "normal": "T_CH_female_neck_N.png.001",
+   "faces_in_source": 0,
+   "accounted": true
+  },
+  {
+   "material": "MI_CH_cmn_bdf_bikini",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_cmn_bdf_bikini_D.png",
+   "via": "trace",
+   "normal": "T_CH_cmn_bdf_bikini_N.png",
+   "faces_in_source": 7280,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_cmn_bdf_sandal",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_cmn_bdf_sandal_D.png",
+   "via": "trace",
+   "normal": "T_CH_cmn_bdf_sandal_N.png",
+   "faces_in_source": 1180,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_cmn_har_emo_bob_base_1",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_cmn_har_emo_bob_jihada_D.png",
+   "via": "trace",
+   "normal": "T_CH_cmn_har_emo_bob_jihada_N.png",
+   "faces_in_source": 420,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_cmn_har_emo_bob_base_2",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_cmn_har_emo_bob_jihada_D.png",
+   "via": "trace",
+   "normal": "T_CH_cmn_har_emo_bob_jihada_N.png",
+   "faces_in_source": 420,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_cmn_har_emo_bob_hair_2",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_cmn_har_emo_bob_front_D.png",
+   "via": "trace",
+   "normal": "T_CH_cmn_har_emo_bob001_N.png",
+   "faces_in_source": 6257,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_cmn_har_wavy_pony_1",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_cmn_har_wavy_pony_1_D.png",
+   "via": "trace",
+   "normal": "T_CH_cmn_har_wavy_pony_1_D.png",
+   "faces_in_source": 7440,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_cmn_har_wavy_pony_2",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_cmn_har_wavy_pony_2_D.png",
+   "via": "trace",
+   "normal": "T_CH_cmn_har_wavy_pony_2_D.png",
+   "faces_in_source": 1856,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_bdl_1p_a",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_frv_bdl_1p_a_D.png",
+   "via": "name_over_mask",
+   "normal": "T_CH_frv_bdl_1p_a_N.png",
+   "faces_in_source": 6470,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_bdl_pantsuit_b",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_frv_bdl_pantsuit_b_D.png",
+   "via": "name_over_mask",
+   "normal": "T_CH_frv_bdl_pantsuit_b_N.png",
+   "faces_in_source": 4500,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_bdl_pantsuit_c",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_frv_bdl_pantsuit_c_D.png",
+   "via": "name_over_mask",
+   "normal": "T_CH_frv_bdl_pantsuit_c_N_.png",
+   "faces_in_source": 2236,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_bdl_special_forces",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "mask_driven_flat",
+   "normal": null,
+   "faces_in_source": 3899,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_bdu_1p_a",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_frv_bdu_1p_a_D.png",
+   "via": "name_over_mask",
+   "normal": "T_CH_frv_bdu_1p_a_N.png",
+   "faces_in_source": 6984,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_bdu_1p_d",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "mask_driven_flat",
+   "normal": null,
+   "faces_in_source": 966,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_bdu_1p_e",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_frv_bdu_1p_e_D.png",
+   "via": "trace",
+   "normal": "T_CH_frv_bdu_1p_e_N.png",
+   "faces_in_source": 4232,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_bdu_pantsuit_a",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_frv_bdu_pantsuit_a_D.png",
+   "via": "name_over_mask",
+   "normal": "T_CH_frv_bdu_pantsuit_a_N.png",
+   "faces_in_source": 6104,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_bdu_pantsuit_tie",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_frv_bdu_pantsuit_a_D.png",
+   "via": "trace",
+   "normal": "T_CH_frv_bdu_pantsuit_a_N.png",
+   "faces_in_source": 523,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_bdu_special_forces",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "mask_driven_flat",
+   "normal": null,
+   "faces_in_source": 5362,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_blow",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_nin_eyeshadow_D.png",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 112,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_exp_1p",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_frv_exp_1p_D.png",
+   "via": "trace",
+   "normal": "T_CH_frv_exp_1p_N.png",
+   "faces_in_source": 5206,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_har_1p",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_frv_har1.png.001",
+   "via": "trace",
+   "normal": "T_CH_frv_har_N1.png.001",
+   "faces_in_source": 5078,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_har_1p2_sori2",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_frv_har2.png",
+   "via": "trace",
+   "normal": "T_CH_frv_har_N2.png",
+   "faces_in_source": 326,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_har_1p4",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_frv_har3.png",
+   "via": "trace",
+   "normal": "T_CH_frv_har_N3.png",
+   "faces_in_source": 11912,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_har_1p5",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_frv_har3.png.001",
+   "via": "trace",
+   "normal": "T_CH_frv_har_N3.png.001",
+   "faces_in_source": 8948,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_har_1p6",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_frv_har1.png.001",
+   "via": "trace",
+   "normal": "T_CH_frv_har_N1.png.001",
+   "faces_in_source": 870,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_har_1p7",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_frv_har3.png.001",
+   "via": "trace",
+   "normal": "T_CH_frv_har_N3.png.001",
+   "faces_in_source": 2964,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_har_1p8",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_frv_har1.png.001",
+   "via": "trace",
+   "normal": "T_CH_frv_har_N1.png.001",
+   "faces_in_source": 870,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_har_1p_dored",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_frv_har2.png",
+   "via": "trace",
+   "normal": "T_CH_frv_har_N2.png",
+   "faces_in_source": 326,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_skin_arm",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_frv_arm.png.001",
+   "via": "trace",
+   "normal": "T_CH_female_arm_N.png.001",
+   "faces_in_source": 4582,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_skin_body",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_female_body_D.png.002",
+   "via": "trace",
+   "normal": "T_CH_female_body_N.png.002",
+   "faces_in_source": 1988,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_skin_face",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_frv_face_D.png.002",
+   "via": "trace",
+   "normal": "T_CH_frv_face_N.png.002",
+   "faces_in_source": 5516,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_skin_foot",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_female_foot_D.png.002",
+   "via": "trace",
+   "normal": "T_CH_female_foot_N.png.002",
+   "faces_in_source": 2560,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_skin_hand",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_female_hand_D.png.002",
+   "via": "trace",
+   "normal": "T_CH_female_hand_N.png.002",
+   "faces_in_source": 7576,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_skin_leg",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_female_leg_D.png.001",
+   "via": "trace",
+   "normal": "T_CH_female_leg_N.png.002",
+   "faces_in_source": 2558,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_frv_skin_neck",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_female_neck_D.png.002",
+   "via": "trace",
+   "normal": "T_CH_female_neck_N.png.002",
+   "faces_in_source": 647,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_ltn_Eyes",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_ltn_eye_D.png",
+   "via": "trace",
+   "normal": "T_CH_eye_n_2.png",
+   "faces_in_source": 528,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_ltn_lip",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_lip_D.png",
+   "via": "trace",
+   "normal": "T_CH_lip_N.png",
+   "faces_in_source": 210,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_ltn_matuge",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_ltn_matuge_D.png",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 192,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_ltn_mouth",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_mouth_inner_D.png",
+   "via": "trace",
+   "normal": "T_CH_mouth_inner_N.png",
+   "faces_in_source": 230,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_ltn_tear",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 528,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_ltn_teeth",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_teeth_D.png",
+   "via": "trace",
+   "normal": "T_CH_teeth_N.png",
+   "faces_in_source": 380,
+   "accounted": false
+  },
+  {
+   "material": "MI_CH_xia_blow2",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_transbase_D.png",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 74,
+   "accounted": false
+  },
+  {
+   "material": "MI_T_CH_frv_hed_1p",
+   "carried": true,
+   "kind": "texture",
+   "image": "T_CH_frv_hed_1p_D.png",
+   "via": "trace",
+   "normal": "T_CH_frv_hed_1p_N.png",
+   "faces_in_source": 2188,
+   "accounted": false
+  }
+ ],
+ "images": [
+  {
+   "image": "T_CH_ask_bdl_hoodie_pants_D.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_ask_bdl_hoodie_pants_D.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "duplicate datablock of a carried or aux image"
+  },
+  {
+   "image": "T_CH_ask_bdl_hoodie_pants_M.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_ask_bdl_hoodie_pants_M.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "duplicate datablock of a carried or aux image"
+  },
+  {
+   "image": "T_CH_ask_bdl_hoodie_pants_N.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_ask_bdl_hoodie_pants_N.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "duplicate datablock of a carried or aux image"
+  },
+  {
+   "image": "T_CH_ask_bdu_hoodie_jacket_D.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_ask_bdu_hoodie_jacket_D.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "duplicate datablock of a carried or aux image"
+  },
+  {
+   "image": "T_CH_ask_bdu_hoodie_jacket_M.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_ask_bdu_hoodie_jacket_M.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "duplicate datablock of a carried or aux image"
+  },
+  {
+   "image": "T_CH_ask_bdu_hoodie_jacket_N.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_ask_bdu_hoodie_jacket_N.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "duplicate datablock of a carried or aux image"
+  },
+  {
+   "image": "T_CH_cmn_bdf_bikini_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_cmn_bdf_bikini_M.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_cmn_bdf_bikini_N.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_cmn_bdf_sandal_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_cmn_bdf_sandal_M.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_cmn_bdf_sandal_N.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_cmn_har_bobbed001_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_cmn_har_bobbed001_N.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_cmn_har_bobbed001_S.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_cmn_har_bobbed_jihada_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_cmn_har_bobbed_jihada_N.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_cmn_har_emo_bob001_N.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_cmn_har_emo_bob001_S.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_cmn_har_emo_bob_front_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_cmn_har_emo_bob_front_M.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_cmn_har_emo_bob_jihada_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_cmn_har_emo_bob_jihada_N.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_cmn_har_wavy_pony_1_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_cmn_har_wavy_pony_1_S.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_cmn_har_wavy_pony_2_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_cmn_har_wavy_pony_2_S.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_eye_S.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    256,
+    256
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_eye_n_2.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    256,
+    256
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_female_arm_N.png.001",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_female_arm_S.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_female_body_D.png.001",
+   "carried": true,
+   "picked": false,
+   "source_size": [
+    2048,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_female_body_D.png.002",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_female_body_N.png.001",
+   "carried": true,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_female_body_N.png.002",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_female_body_S.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_female_body_S.png.002",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_female_body_wet_N.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_female_body_wet_S.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_female_foot_D.png.001",
+   "carried": true,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_female_foot_D.png.002",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_female_foot_N.png.001",
+   "carried": true,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_female_foot_N.png.002",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_female_foot_S.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_female_hand_D.png.001",
+   "carried": true,
+   "picked": false,
+   "source_size": [
+    1024,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_female_hand_D.png.002",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_female_hand_N.png.001",
+   "carried": true,
+   "picked": false,
+   "source_size": [
+    1024,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_female_hand_N.png.002",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_female_hand_S.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_female_leg_D.png.001",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_female_leg_D.tga",
+   "carried": true,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "T_CH_female_leg_N.png.001",
+   "carried": true,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_female_leg_N.png.002",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_female_leg_S.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_female_neck_D.png.001",
+   "carried": true,
+   "picked": false,
+   "source_size": [
+    1024,
+    256
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_female_neck_D.png.002",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    256
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_female_neck_N.png.001",
+   "carried": true,
+   "picked": false,
+   "source_size": [
+    1024,
+    256
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_female_neck_N.png.002",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    256
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_female_neck_S.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    256
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_female_neck_S.png.002",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    256
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_female_neck_wet_N.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    256
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_female_neck_wet_S.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    256
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_frv_arm.png.001",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_bdl_1p_a_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_bdl_1p_a_M.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_frv_bdl_1p_a_N.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_bdl_pantsuit_b_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_bdl_pantsuit_b_M.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_frv_bdl_pantsuit_b_N.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_bdl_pantsuit_c_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_bdl_pantsuit_c_M.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_frv_bdl_pantsuit_c_N_.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_bdl_special_forces_Down_D.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_frv_bdl_special_forces_Down_E.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_frv_bdl_special_forces_Down_M.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_frv_bdl_special_forces_Down_N.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_frv_bdu_1p_a_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_bdu_1p_a_M.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_frv_bdu_1p_a_N.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_bdu_1p_d_D.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_frv_bdu_1p_d_M.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_frv_bdu_1p_d_N.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_frv_bdu_1p_e_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_bdu_1p_e_M.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_frv_bdu_1p_e_N.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_bdu_1p_emi_E.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_frv_bdu_pantsuit_a_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_bdu_pantsuit_a_M.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_frv_bdu_pantsuit_a_N.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_bdu_special_forces_UP_D.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_frv_bdu_special_forces_UP_E.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_frv_bdu_special_forces_UP_M.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_frv_bdu_special_forces_UP_N.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_frv_exp_1p_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_exp_1p_M.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_frv_exp_1p_N.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_eyebrow_D.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    256,
+    128
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_frv_face_D.png.002",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_face_N.png.002",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_face_S.png.002",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_frv_har1.png.001",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_har2.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_har3.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_har3.png.001",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_har_N1.png.001",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_har_N2.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_har_N3.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_har_N3.png.001",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_hed_1p_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_frv_hed_1p_M.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_frv_hed_1p_N.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_lip_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    128,
+    64
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_lip_N.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    64,
+    64
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_lip_S.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    128,
+    64
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "T_CH_ltn_eye_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    256,
+    256
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_ltn_matuge_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    128,
+    128
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_mouth_inner_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    128,
+    128
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_mouth_inner_N.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    128,
+    128
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_mouth_inner_R.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    128,
+    128
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_nin_eyeshadow_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    128,
+    128
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_skindot_N.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "duplicate datablock of a carried or aux image"
+  },
+  {
+   "image": "T_CH_teeth_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    256,
+    128
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_teeth_N.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    256,
+    128
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "T_CH_teeth_R.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    256,
+    128
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "T_CH_transbase_D.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    256,
+    64
+   ],
+   "exists_in_source": true
+  }
+ ],
+ "package_only_files": [
+  "T7 Master Raven Preview 1.png",
+  "T7 Master Raven Preview 1.png",
+  "T7 Master Raven Preview 2.png",
+  "T7 Master Raven Preview 2.png",
+  "T7 Master Raven Preview 3.png",
+  "T7 Master Raven Preview 3.png",
+  "T7 Master Raven Preview 4.png",
+  "T7 Master Raven Preview 4.png",
+  "T7 Master Raven Thumbnail.png",
+  "T7 Master Raven Thumbnail.png",
+  "T7 Master Raven textures/T_CH_Eye_outer_N.png",
+  "T7 Master Raven textures/T_CH_Eye_outer_N.png",
+  "T7 Master Raven textures/T_CH_ask_bdl_akb_underwear_D.png",
+  "T7 Master Raven textures/T_CH_ask_bdl_akb_underwear_D.png",
+  "T7 Master Raven textures/T_CH_ask_bdl_akb_underwear_M.png",
+  "T7 Master Raven textures/T_CH_ask_bdl_akb_underwear_M.png",
+  "T7 Master Raven textures/T_CH_ask_bdl_akb_underwear_N.png",
+  "T7 Master Raven textures/T_CH_ask_bdl_akb_underwear_N.png",
+  "T7 Master Raven textures/T_CH_ask_bdl_hoodie_shoes_D.png",
+  "T7 Master Raven textures/T_CH_ask_bdl_hoodie_shoes_D.png",
+  "T7 Master Raven textures/T_CH_ask_bdl_hoodie_shoes_M.png",
+  "T7 Master Raven textures/T_CH_ask_bdl_hoodie_shoes_M.png",
+  "T7 Master Raven textures/T_CH_ask_bdl_hoodie_shoes_N.png",
+  "T7 Master Raven textures/T_CH_ask_bdl_hoodie_shoes_N.png",
+  "T7 Master Raven textures/T_CH_cloth01_D.png",
+  "T7 Master Raven textures/T_CH_cloth01_D.png",
+  "T7 Master Raven textures/T_CH_cmn_bdl_jeans_dmg_sh_D.png",
+  "T7 Master Raven textures/T_CH_cmn_bdl_jeans_dmg_sh_D.png",
+  "T7 Master Raven textures/T_CH_cmn_bdl_jeans_dmg_sh_M.png",
+  "T7 Master Raven textures/T_CH_cmn_bdl_jeans_dmg_sh_M.png",
+  "T7 Master Raven textures/T_CH_cmn_bdl_jeans_dmg_sh_N.png",
+  "T7 Master Raven textures/T_CH_cmn_bdl_jeans_dmg_sh_N.png",
+  "T7 Master Raven textures/T_CH_cmn_bdl_sneaker_D.png",
+  "T7 Master Raven textures/T_CH_cmn_bdl_sneaker_D.png",
+  "T7 Master Raven textures/T_CH_cmn_bdl_sneaker_M.png",
+  "T7 Master Raven textures/T_CH_cmn_bdl_sneaker_M.png",
+  "T7 Master Raven textures/T_CH_cmn_bdl_sneaker_N.png",
+  "T7 Master Raven textures/T_CH_cmn_bdl_sneaker_N.png",
+  "T7 Master Raven textures/T_CH_female_head_wet_N.png",
+  "T7 Master Raven textures/T_CH_female_head_wet_N.png",
+  "T7 Master Raven textures/T_CH_female_head_wet_S.png",
+  "T7 Master Raven textures/T_CH_female_head_wet_S.png",
+  "T7 Master Raven textures/l.png",
+  "T7 Master Raven textures/l.png",
+  "T7 Master Raven textures/s.png",
+  "T7 Master Raven textures/s.png"
+ ],
+ "export_missing": [],
+ "accounted_not_carried": [
+  "T_CH_ask_bdl_hoodie_pants_D.png",
+  "T_CH_ask_bdl_hoodie_pants_D.png.001",
+  "T_CH_ask_bdl_hoodie_pants_M.png",
+  "T_CH_ask_bdl_hoodie_pants_M.png.001",
+  "T_CH_ask_bdl_hoodie_pants_N.png",
+  "T_CH_ask_bdl_hoodie_pants_N.png.001",
+  "T_CH_ask_bdu_hoodie_jacket_D.png",
+  "T_CH_ask_bdu_hoodie_jacket_D.png.001",
+  "T_CH_ask_bdu_hoodie_jacket_M.png",
+  "T_CH_ask_bdu_hoodie_jacket_M.png.001",
+  "T_CH_ask_bdu_hoodie_jacket_N.png",
+  "T_CH_ask_bdu_hoodie_jacket_N.png.001",
+  "T_CH_cmn_bdf_bikini_M.png",
+  "T_CH_cmn_bdf_sandal_M.png",
+  "T_CH_cmn_har_bobbed001_S.png",
+  "T_CH_cmn_har_emo_bob001_S.png",
+  "T_CH_cmn_har_emo_bob_front_M.png",
+  "T_CH_cmn_har_wavy_pony_1_S.png",
+  "T_CH_cmn_har_wavy_pony_2_S.png",
+  "T_CH_eye_S.png",
+  "T_CH_female_arm_S.png.001",
+  "T_CH_female_body_S.png.001",
+  "T_CH_female_body_S.png.002",
+  "T_CH_female_body_wet_N.png",
+  "T_CH_female_body_wet_S.png",
+  "T_CH_female_foot_S.png.001",
+  "T_CH_female_hand_S.png.001",
+  "T_CH_female_leg_S.png.001",
+  "T_CH_female_neck_S.png.001",
+  "T_CH_female_neck_S.png.002",
+  "T_CH_female_neck_wet_N.png",
+  "T_CH_female_neck_wet_S.png",
+  "T_CH_frv_bdl_1p_a_M.png",
+  "T_CH_frv_bdl_pantsuit_b_M.png",
+  "T_CH_frv_bdl_pantsuit_c_M.png",
+  "T_CH_frv_bdl_special_forces_Down_D.png",
+  "T_CH_frv_bdl_special_forces_Down_E.png",
+  "T_CH_frv_bdl_special_forces_Down_M.png",
+  "T_CH_frv_bdl_special_forces_Down_N.png",
+  "T_CH_frv_bdu_1p_a_M.png",
+  "T_CH_frv_bdu_1p_d_D.png",
+  "T_CH_frv_bdu_1p_d_M.png",
+  "T_CH_frv_bdu_1p_d_N.png",
+  "T_CH_frv_bdu_1p_e_M.png",
+  "T_CH_frv_bdu_1p_emi_E.png",
+  "T_CH_frv_bdu_pantsuit_a_M.png",
+  "T_CH_frv_bdu_special_forces_UP_D.png",
+  "T_CH_frv_bdu_special_forces_UP_E.png",
+  "T_CH_frv_bdu_special_forces_UP_M.png",
+  "T_CH_frv_bdu_special_forces_UP_N.png",
+  "T_CH_frv_exp_1p_M.png",
+  "T_CH_frv_eyebrow_D.png",
+  "T_CH_frv_face_S.png.002",
+  "T_CH_frv_hed_1p_M.png",
+  "T_CH_lip_S.png",
+  "T_CH_mouth_inner_R.png",
+  "T_CH_skindot_N.png.001",
+  "T_CH_teeth_R.png"
+ ],
+ "source_missing": [],
+ "notes": [],
+ "retargeted_armatures": {
+  "T7 Master Raven Armature": "T7 Master Raven ARP rig"
+ },
+ "extra_skeletons": [
+  "T7 Master Raven Hair - Bobbed Hair Armature"
+ ],
+ "extra_skeleton_meshes": [
+  "T7 Master Raven Hair -  Bobbed Hair"
+ ],
+ "pos_retargeted_armatures": {},
+ "retargeted_meshes": [
+  "Head.001",
+  "SK_CH_frv_bdu_1p.mo.001",
+  "SK_CH_frv_bdu_1p.mo.012",
+  "SK_CH_frv_bdu_1p.mo.019",
+  "SK_CH_frv_bdu_1p.mo.022",
+  "SK_CH_frv_bdu_1p.mo.024",
+  "T7 Master Raven Bikini Outfit - Bra",
+  "T7 Master Raven Bikini Outfit - Bracelet",
+  "T7 Master Raven Bikini Outfit - Lower",
+  "T7 Master Raven Bikini Outfit - Necklaces",
+  "T7 Master Raven Bikini Outfit - Sandals",
+  "T7 Master Raven Bikini Outfit - Upper",
+  "T7 Master Raven Body - Eyebrows",
+  "T7 Master Raven Body - Eyelashes",
+  "T7 Master Raven Body - Eyes",
+  "T7 Master Raven Body - Eyeshadow",
+  "T7 Master Raven Body - Head",
+  "T7 Master Raven Body - Inner Mouth",
+  "T7 Master Raven Body - Lip",
+  "T7 Master Raven Body - Teeth",
+  "T7 Master Raven Collision Mesh - Body",
+  "T7 Master Raven Futuristic Outfit - Lower",
+  "T7 Master Raven Futuristic Outfit - Upper",
+  "T7 Master Raven Hair - Main Hair - Blonde Cornrows",
+  "T7 Master Raven Hair - Main Hair - Blonde Dreads",
+  "T7 Master Raven Hair - Main Hair - Brown Cornrows",
+  "T7 Master Raven Hair - Main Hair - Brown Dreads",
+  "T7 Master Raven Hair - Main Hair - Shaved Hair",
+  "T7 Master Raven Main Outfit - Arms",
+  "T7 Master Raven Main Outfit - Arms Bare",
+  "T7 Master Raven Main Outfit - Body",
+  "T7 Master Raven Main Outfit - Cape",
+  "T7 Master Raven Main Outfit - Headpiece",
+  "T7 Master Raven Main Outfit - Left Collarbone",
+  "T7 Master Raven Main Outfit - Left Shoulder Guard",
+  "T7 Master Raven Main Outfit - Right Collarbone",
+  "T7 Master Raven Main Outfit - Right Shoulder Guard",
+  "T7 Master Raven Suit Outfit - Lower",
+  "T7 Master Raven Suit Outfit - Tie",
+  "T7 Master Raven Suit Outfit - Upper",
+  "T7 Master Raven Weapon - Back Sheath",
+  "T7 Master Raven Weapon - Back Sword",
+  "T7 Master Raven Weapon - Sheath",
+  "T7 Master Raven Weapon - Sword",
+  "upper.001",
+  "upper.002",
+  "upper.003",
+  "upper.006"
+ ],
+ "attachment_reskin": [
+  {
+   "name": "T7 Master Raven Hair - Emo Bobbed Hair",
+   "side_armature_bones": 8
+  },
+  {
+   "name": "T7 Master Raven Hair - Wavy Ponytail",
+   "side_armature_bones": 6
+  }
+ ],
+ "bone_parent_skinned": [],
+ "rename_conflicts": {}
+}

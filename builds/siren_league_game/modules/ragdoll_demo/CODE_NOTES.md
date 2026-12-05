@@ -1,0 +1,7 @@
+# CODE_NOTES — godot-active-ragdoll (DanilKhmyrov)
+
+- **Pulled:** 2026-12-03, depth-1 clone, ~16 MB. Source: https://github.com/DanilKhmyrov/godot-active-ragdoll (also on the Godot Asset Library, asset 5575, v0.2.0).
+- **License:** **MIT** — verified from this repo's own `LICENSE` file (Copyright (c) 2026 Danil Khmyrov). Class: **PULL**.
+- **What it is:** Active ragdolls for Godot 4.4+: muscles drive physical bones toward the animated pose (PuppetMaster-style). Hit reactions, stumbling, knock-downs from the hit point, protective falls, lying hurt, and getting up from where the body lies. Works on any humanoid skeleton, on Jolt or Godot Physics.
+- **What it gives the league (SLF ingredient: physics-first ragdoll tackles):** This is the missing *active* half of our ragdoll stack. Jolt (held) supplies the bodies; this supplies the behaviour SLF is famous for — a player who is physical while animated, gets knocked down by a real hit at a real point, and climbs back up. Direct reference implementation for the tackle contest: hit point + impulse → local weakness → fall or stagger → get-up. Pairs with the boss's own `ragdoll-wrestler` feel-lab (three.js) as the Godot-side twin.
+- **Caveats:** Godot/GDScript host — it is a reference + porting source for our hosts (FiveM/Lyra), not a drop-in for them. v0.2.0, young project; the demo project in `demo/` is the fastest way to feel the tuning.

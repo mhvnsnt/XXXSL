@@ -1,0 +1,830 @@
+{
+ "slug": "marisa",
+ "source_blend": "/home/hatch/workspace/gta6-sports-league-mod/renders/gallery_work/marisa/src/Marisa_model.blend",
+ "glb": "marisa.glb",
+ "glb_bytes": 190154320,
+ "height_m": 2.11,
+ "armature": "Rig.Body",
+ "armature_bones_source": 877,
+ "glb_bones": 615,
+ "bone_renames": {
+  "C_Spine1": "spine_01",
+  "C_Hip": "pelvis",
+  "R_Hip": "thigh_r",
+  "R_Knee": "calf_r",
+  "R_Foot": "foot_r",
+  "R_Toe": "ball_r",
+  "L_Hip": "thigh_l",
+  "L_Knee": "calf_l",
+  "L_Foot": "foot_l",
+  "L_Toe": "ball_l",
+  "C_Spine2": "spine_02",
+  "C_Chest": "spine_03",
+  "C_Neck": "neck_01",
+  "C_Head": "Head",
+  "R_Shoulder": "clavicle_r",
+  "R_UpperArm": "upperarm_r",
+  "R_ForeArm": "lowerarm_r",
+  "R_Hand": "hand_r",
+  "R_Index1": "index_01_r",
+  "R_Index2": "index_02_r",
+  "R_Index3": "index_03_r",
+  "R_Middle1": "middle_01_r",
+  "R_Middle2": "middle_02_r",
+  "R_Middle3": "middle_03_r",
+  "R_Ring1": "ring_01_r",
+  "R_Ring2": "ring_02_r",
+  "R_Ring3": "ring_03_r",
+  "R_Ring4": "ring_04_r",
+  "R_Pinky1": "pinky_01_r",
+  "R_Pinky2": "pinky_02_r",
+  "R_Pinky3": "pinky_03_r",
+  "R_Pinky4": "pinky_04_r",
+  "R_Thumb1": "thumb_01_r",
+  "R_Thumb2": "thumb_02_r",
+  "R_Thumb3": "thumb_03_r",
+  "L_Shoulder": "clavicle_l",
+  "L_UpperArm": "upperarm_l",
+  "L_ForeArm": "lowerarm_l",
+  "L_Hand": "hand_l",
+  "L_Index1": "index_01_l",
+  "L_Index2": "index_02_l",
+  "L_Index3": "index_03_l",
+  "L_Middle1": "middle_01_l",
+  "L_Middle2": "middle_02_l",
+  "L_Middle3": "middle_03_l",
+  "L_Ring1": "ring_01_l",
+  "L_Ring2": "ring_02_l",
+  "L_Ring3": "ring_03_l",
+  "L_Ring4": "ring_04_l",
+  "L_Pinky1": "pinky_01_l",
+  "L_Pinky2": "pinky_02_l",
+  "L_Pinky3": "pinky_03_l",
+  "L_Pinky4": "pinky_04_l",
+  "L_Thumb1": "thumb_01_l",
+  "L_Thumb2": "thumb_02_l",
+  "L_Thumb3": "thumb_03_l"
+ },
+ "core_coverage": [
+  "pelvis",
+  "spine_01",
+  "spine_02",
+  "spine_03",
+  "neck_01",
+  "Head",
+  "clavicle_l",
+  "upperarm_l",
+  "lowerarm_l",
+  "hand_l",
+  "clavicle_r",
+  "upperarm_r",
+  "lowerarm_r",
+  "hand_r",
+  "thigh_l",
+  "calf_l",
+  "foot_l",
+  "ball_l",
+  "thigh_r",
+  "calf_r",
+  "foot_r",
+  "ball_r"
+ ],
+ "meshes": [
+  {
+   "mesh": "0.Body.Female",
+   "verts": 23399,
+   "carried": true,
+   "shape_keys_source": 4,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "0.Eyebrows",
+   "verts": 1152,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "0.EyeLash",
+   "verts": 1340,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "0.Eyes",
+   "verts": 948,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "0.EyeShadow",
+   "verts": 84,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "0.EyeTear",
+   "verts": 414,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "0.Head",
+   "verts": 9513,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "0.Mouth",
+   "verts": 5204,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "1.Footwear",
+   "verts": 4640,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "1.Gloves",
+   "verts": 11952,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "1.Hair",
+   "verts": 28544,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "1.Pants",
+   "verts": 3484,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "1.Skirt",
+   "verts": 5494,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "1.Top",
+   "verts": 15223,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "2.Belt",
+   "verts": 1845,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "2.Glasses",
+   "verts": 4702,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "2.Hair",
+   "verts": 34195,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "2.Jacket",
+   "verts": 12662,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "2.Jewels",
+   "verts": 13970,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "2.Mocassini",
+   "verts": 1830,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "2.Scarf",
+   "verts": 10558,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "2.Shirt",
+   "verts": 9883,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "2.Trousers",
+   "verts": 4457,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  }
+ ],
+ "stripped_scene_geometry": [
+  {
+   "name": "0.Body.Futa",
+   "type": "MESH",
+   "verts": 23490,
+   "reason": "variant body/prop not rostered (GIRL_STRIP_NAMES)"
+  },
+  {
+   "name": "Area",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.001",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.002",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Camera",
+   "type": "CAMERA",
+   "verts": 0
+  },
+  {
+   "name": "Plane",
+   "type": "MESH",
+   "verts": 48
+  }
+ ],
+ "dropped_other_armature": [],
+ "materials": [
+  {
+   "material": "Body",
+   "carried": true,
+   "kind": "texture",
+   "image": "Marisa_1_DefaultMaterial_Diffuse.<UDIM>.png",
+   "via": "trace",
+   "normal": "Marisa_1_DefaultMaterial_Normal.1001.png",
+   "faces_in_source": 23601,
+   "accounted": false
+  },
+  {
+   "material": "ClothA_Jacket",
+   "carried": true,
+   "kind": "texture",
+   "image": "esf017_002_01_clotha_albd.texout.tga",
+   "via": "name_over_mask",
+   "normal": "esf017_002_01_clotha_sa_blenda_nrrc.texout.tga",
+   "faces_in_source": 12689,
+   "accounted": false
+  },
+  {
+   "material": "ClothA_Shirt",
+   "carried": true,
+   "kind": "texture",
+   "image": "esf017_002_01_clotha_albd.texout.tga",
+   "via": "name_over_mask",
+   "normal": "esf017_002_01_clotha_sa_blenda_nrrc.texout.tga",
+   "faces_in_source": 7371,
+   "accounted": false
+  },
+  {
+   "material": "ClothB_Belt",
+   "carried": true,
+   "kind": "texture",
+   "image": "esf017_002_01_clothb_albd.texout.tga",
+   "via": "name_over_mask",
+   "normal": "esf017_002_01_clothb_nrrc.texout.tga",
+   "faces_in_source": 1884,
+   "accounted": false
+  },
+  {
+   "material": "ClothB_Glasses",
+   "carried": true,
+   "kind": "texture",
+   "image": "esf017_002_01_clothb_albd.texout.tga.001",
+   "via": "name_over_mask",
+   "normal": "esf017_002_01_clothb_nrrc.texout.tga",
+   "faces_in_source": 6728,
+   "accounted": false
+  },
+  {
+   "material": "ClothB_Jewels",
+   "carried": true,
+   "kind": "texture",
+   "image": "esf017_002_01_clothb_albd.texout.tga",
+   "via": "name_over_mask",
+   "normal": "esf017_002_01_clothb_nrrc.texout.tga",
+   "faces_in_source": 18828,
+   "accounted": false
+  },
+  {
+   "material": "ClothB_Mocassini",
+   "carried": true,
+   "kind": "texture",
+   "image": "esf017_002_01_clothb_albd.texout.tga",
+   "via": "trace",
+   "normal": "esf017_002_01_clothb_nrrc.texout.tga",
+   "faces_in_source": 1928,
+   "accounted": false
+  },
+  {
+   "material": "ClothB_Pants",
+   "carried": true,
+   "kind": "texture",
+   "image": "esf017_002_01_clothb_albd.texout.tga",
+   "via": "name_over_mask",
+   "normal": "esf017_002_01_clothb_nrrc.texout.tga",
+   "faces_in_source": 4481,
+   "accounted": false
+  },
+  {
+   "material": "ClothB_Scarf",
+   "carried": true,
+   "kind": "texture",
+   "image": "esf017_002_01_clothb_albd.texout.tga.001",
+   "via": "name_over_mask",
+   "normal": "esf017_002_01_clothb_nrrc.texout.tga",
+   "faces_in_source": 11854,
+   "accounted": false
+  },
+  {
+   "material": "esf_Costume00",
+   "carried": true,
+   "kind": "texture",
+   "image": "esf017_001_01_clotha_albd.texout.tga",
+   "via": "name_over_mask",
+   "normal": "esf017_001_01_clotha_sa_blenda_nrrc.texout.tga",
+   "faces_in_source": 28446,
+   "accounted": false
+  },
+  {
+   "material": "esf_Costume01",
+   "carried": true,
+   "kind": "texture",
+   "image": "esf017_001_01_clothb_albd.texout.tga",
+   "via": "trace",
+   "normal": "esf017_001_01_clothb_nrrc.texout.tga",
+   "faces_in_source": 8777,
+   "accounted": false
+  },
+  {
+   "material": "esf_Eye00",
+   "carried": true,
+   "kind": "texture",
+   "image": "esf017_000_00_eye_albd.texout.tga",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 1792,
+   "accounted": false
+  },
+  {
+   "material": "esf_EyeLash00",
+   "carried": true,
+   "kind": "texture",
+   "image": "esf017_001_02_hair_albd.texout.tga",
+   "via": "trace",
+   "normal": "esf017_001_02_hair_nrrc.texout.tga",
+   "faces_in_source": 1108,
+   "accounted": false
+  },
+  {
+   "material": "esf_EyeShadow00",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "mask_driven_flat",
+   "normal": null,
+   "faces_in_source": 104,
+   "accounted": false
+  },
+  {
+   "material": "esf_EyeTear00",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 672,
+   "accounted": false
+  },
+  {
+   "material": "esf_Hair01",
+   "carried": true,
+   "kind": "texture",
+   "image": "esf017_001_02_hair_albd.texout.tga",
+   "via": "trace",
+   "normal": "esf017_001_02_hair_nrrc.texout.tga",
+   "faces_in_source": 32078,
+   "accounted": false
+  },
+  {
+   "material": "esf_Head00",
+   "carried": true,
+   "kind": "texture",
+   "image": "esf017_000_00_head_albd.texout.tga",
+   "via": "name_over_mask",
+   "normal": "esf017_000_00_head_nrrc.texout.tga",
+   "faces_in_source": 10117,
+   "accounted": false
+  },
+  {
+   "material": "esf_Mouth00",
+   "carried": true,
+   "kind": "texture",
+   "image": "esf017_000_00_head_albd.texout.tga",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 9395,
+   "accounted": false
+  }
+ ],
+ "images": [
+  {
+   "image": "Marisa_1_DefaultMaterial_Diffuse.<UDIM>.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Marisa_1_DefaultMaterial_Glossiness.<UDIM>.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "udim tile set (not the picked tile)"
+  },
+  {
+   "image": "Marisa_1_DefaultMaterial_Normal.1001.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "esf017_000_00_eye_1_cmask.texout.tga",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "esf017_000_00_eye_albd.texout.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "esf017_000_00_eyeshadow_alba.texout.tga",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    256
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "esf017_000_00_head_1_cmask.texout.tga",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "esf017_000_00_head_2_cmask.texout.tga",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "esf017_000_00_head_albd.texout.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "esf017_000_00_head_nrrc.texout.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "esf017_000_00_head_smask.texout.tga",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "esf017_001_01_clotha_1_cmask.texout.tga",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "esf017_001_01_clotha_2_cmask.texout.tga",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "esf017_001_01_clotha_albd.texout.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "esf017_001_01_clotha_atos.texout.tga",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "esf017_001_01_clotha_sa_blenda_nrrc.texout.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "esf017_001_01_clothb_1_cmask.texout.tga",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "esf017_001_01_clothb_albd.texout.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "esf017_001_01_clothb_nrrc.texout.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "esf017_001_02_hair_albd.texout.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "esf017_001_02_hair_atos.texout.tga",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "esf017_001_02_hair_nrrc.texout.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "esf017_002_01_clotha_1_cmask.texout.tga",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "esf017_002_01_clotha_albd.texout.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "esf017_002_01_clotha_albd.texout.tga.001",
+   "carried": true,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "esf017_002_01_clotha_sa_blenda_nrrc.texout.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "esf017_002_01_clothb_1_cmask.texout.tga",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "esf017_002_01_clothb_2_cmask.texout.tga",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "esf017_002_01_clothb_albd.texout.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "esf017_002_01_clothb_albd.texout.tga.001",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "esf017_002_01_clothb_nrrc.texout.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  }
+ ],
+ "package_only_files": [
+  "textures/Marisa_FUTA_DefaultMaterial_Diffuse.1002.png",
+  "textures/Marisa_FUTA_DefaultMaterial_Diffuse.1002.png",
+  "textures/Marisa_FUTA_DefaultMaterial_Glossiness.1002.png",
+  "textures/Marisa_FUTA_DefaultMaterial_Glossiness.1002.png",
+  "textures/Marisa_FUTA_DefaultMaterial_Normal.1002.png",
+  "textures/Marisa_FUTA_DefaultMaterial_Normal.1002.png"
+ ],
+ "export_missing": [],
+ "accounted_not_carried": [
+  "Marisa_1_DefaultMaterial_Glossiness.<UDIM>.png",
+  "esf017_000_00_eye_1_cmask.texout.tga",
+  "esf017_000_00_eyeshadow_alba.texout.tga",
+  "esf017_000_00_head_1_cmask.texout.tga",
+  "esf017_000_00_head_2_cmask.texout.tga",
+  "esf017_000_00_head_smask.texout.tga",
+  "esf017_001_01_clotha_1_cmask.texout.tga",
+  "esf017_001_01_clotha_2_cmask.texout.tga",
+  "esf017_001_01_clotha_atos.texout.tga",
+  "esf017_001_01_clothb_1_cmask.texout.tga",
+  "esf017_001_02_hair_atos.texout.tga",
+  "esf017_002_01_clotha_1_cmask.texout.tga",
+  "esf017_002_01_clothb_1_cmask.texout.tga",
+  "esf017_002_01_clothb_2_cmask.texout.tga"
+ ],
+ "source_missing": [],
+ "notes": [],
+ "retargeted_armatures": {},
+ "pos_retargeted_armatures": {},
+ "retargeted_meshes": [],
+ "attachment_reskin": [],
+ "bone_parent_skinned": [],
+ "rename_conflicts": {}
+}

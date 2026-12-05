@@ -1,0 +1,1978 @@
+{
+ "slug": "mileena",
+ "source_blend": "/home/hatch/workspace/.girlwork/extracts/mileena/MileenaMKX_v2.2.blend",
+ "glb": "mileena.glb",
+ "glb_bytes": 106365128,
+ "height_m": 1.902,
+ "armature": "Mileena_Rig",
+ "armature_bones_source": 546,
+ "glb_bones": 212,
+ "bone_renames": {
+  "DEF-spine": "pelvis",
+  "DEF-spine.001": "spine_01",
+  "DEF-spine.002": "spine_02",
+  "DEF-spine.003": "spine_03",
+  "DEF-spine.005": "neck_01",
+  "DEF-spine.006": "Head",
+  "toe.L": "ball_l",
+  "toe.R": "ball_r",
+  "DEF-thigh.L": "thigh_l",
+  "DEF-shin.L": "calf_l",
+  "DEF-foot.L": "foot_l",
+  "DEF-thigh.R": "thigh_r",
+  "DEF-shin.R": "calf_r",
+  "DEF-foot.R": "foot_r",
+  "DEF-shoulder.L": "clavicle_l",
+  "DEF-upper_arm.L": "upperarm_l",
+  "DEF-forearm.L": "lowerarm_l",
+  "DEF-hand.L": "hand_l",
+  "DEF-f_index.01.L": "index_01_l",
+  "DEF-f_index.02.L": "index_02_l",
+  "DEF-f_index.03.L": "index_03_l",
+  "DEF-thumb.01.L": "thumb_01_l",
+  "DEF-thumb.02.L": "thumb_02_l",
+  "DEF-thumb.03.L": "thumb_03_l",
+  "DEF-f_middle.01.L": "middle_01_l",
+  "DEF-f_middle.02.L": "middle_02_l",
+  "DEF-f_middle.03.L": "middle_03_l",
+  "DEF-f_ring.01.L": "ring_01_l",
+  "DEF-f_ring.02.L": "ring_02_l",
+  "DEF-f_ring.03.L": "ring_03_l",
+  "DEF-f_pinky.01.L": "pinky_01_l",
+  "DEF-f_pinky.02.L": "pinky_02_l",
+  "DEF-f_pinky.03.L": "pinky_03_l",
+  "DEF-shoulder.R": "clavicle_r",
+  "DEF-upper_arm.R": "upperarm_r",
+  "DEF-forearm.R": "lowerarm_r",
+  "DEF-hand.R": "hand_r",
+  "DEF-f_index.01.R": "index_01_r",
+  "DEF-f_index.02.R": "index_02_r",
+  "DEF-f_index.03.R": "index_03_r",
+  "DEF-thumb.01.R": "thumb_01_r",
+  "DEF-thumb.02.R": "thumb_02_r",
+  "DEF-thumb.03.R": "thumb_03_r",
+  "DEF-f_middle.01.R": "middle_01_r",
+  "DEF-f_middle.02.R": "middle_02_r",
+  "DEF-f_middle.03.R": "middle_03_r",
+  "DEF-f_ring.01.R": "ring_01_r",
+  "DEF-f_ring.02.R": "ring_02_r",
+  "DEF-f_ring.03.R": "ring_03_r",
+  "DEF-f_pinky.01.R": "pinky_01_r",
+  "DEF-f_pinky.02.R": "pinky_02_r",
+  "DEF-f_pinky.03.R": "pinky_03_r"
+ },
+ "core_coverage": [
+  "pelvis",
+  "spine_01",
+  "spine_02",
+  "spine_03",
+  "neck_01",
+  "Head",
+  "clavicle_l",
+  "upperarm_l",
+  "lowerarm_l",
+  "hand_l",
+  "clavicle_r",
+  "upperarm_r",
+  "lowerarm_r",
+  "hand_r",
+  "thigh_l",
+  "calf_l",
+  "foot_l",
+  "ball_l",
+  "thigh_r",
+  "calf_r",
+  "foot_r",
+  "ball_r"
+ ],
+ "meshes": [
+  {
+   "mesh": "MileenaX_armbands",
+   "verts": 188,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "MileenaX_belt",
+   "verts": 1711,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "MileenaX_body",
+   "verts": 20285,
+   "carried": true,
+   "shape_keys_source": 77,
+   "shape_keys_carried": 5
+  },
+  {
+   "mesh": "MileenaX_boots",
+   "verts": 599,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "MileenaX_brows",
+   "verts": 88458,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "MileenaX_eyes",
+   "verts": 242,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "MileenaX_eyes_cornea",
+   "verts": 242,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "MileenaX_gauntlets",
+   "verts": 325,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "MileenaX_hair2",
+   "verts": 32378,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "MileenaX_hairMKX",
+   "verts": 1283,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "MileenaX_lashes",
+   "verts": 170,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "MileenaX_mask",
+   "verts": 1378,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "MileenaX_mypanty",
+   "verts": 115,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "MileenaX_saiBack",
+   "verts": 1451,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "MileenaX_top",
+   "verts": 1557,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  }
+ ],
+ "stripped_scene_geometry": [
+  {
+   "name": "Area",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.001",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.002",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Camera",
+   "type": "CAMERA",
+   "verts": 0
+  },
+  {
+   "name": "cs.Lid.L",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "cs.Lid.R",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "cs_butt",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "cs_fist",
+   "type": "MESH",
+   "verts": 64
+  },
+  {
+   "name": "cs_gen",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "cs_Mouth",
+   "type": "MESH",
+   "verts": 56
+  },
+  {
+   "name": "Empty",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "Mileena_metarig",
+   "type": "ARMATURE",
+   "verts": 0
+  },
+  {
+   "name": "MileenaX_saiHand.L",
+   "type": "MESH",
+   "verts": 1451
+  },
+  {
+   "name": "MileenaX_saiHand.R",
+   "type": "MESH",
+   "verts": 1451
+  },
+  {
+   "name": "Plane",
+   "type": "MESH",
+   "verts": 6
+  },
+  {
+   "name": "WGT-Mileena_Rig_breast.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_breast.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_brow.B.L",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_brow.B.L.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_brow.B.L.002",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_brow.B.L.003",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_brow.B.L.004",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_brow.B.R",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_brow.B.R.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_brow.B.R.002",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_brow.B.R.003",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_brow.B.R.004",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_brow.T.L",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_brow.T.L.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_brow.T.L.002",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_brow.T.L.003",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_brow.T.R",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_brow.T.R.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_brow.T.R.002",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_brow.T.R.003",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_cheek.B.L.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_cheek.B.R.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_cheek.T.L.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_cheek.T.R.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_chest",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_chin",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_chin.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_chin.002",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_chin.L",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_chin.R",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_ear.L",
+   "type": "MESH",
+   "verts": 24
+  },
+  {
+   "name": "WGT-Mileena_Rig_ear.L.002",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_ear.L.003",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_ear.L.004",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_ear.R",
+   "type": "MESH",
+   "verts": 24
+  },
+  {
+   "name": "WGT-Mileena_Rig_ear.R.002",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_ear.R.003",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_ear.R.004",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_eye.L",
+   "type": "MESH",
+   "verts": 24
+  },
+  {
+   "name": "WGT-Mileena_Rig_eye.R",
+   "type": "MESH",
+   "verts": 24
+  },
+  {
+   "name": "WGT-Mileena_Rig_eyes",
+   "type": "MESH",
+   "verts": 76
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_index.01.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_index.01.L.001",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_index.01.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_index.01.R.001",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_index.01_master.L",
+   "type": "MESH",
+   "verts": 6
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_index.01_master.R",
+   "type": "MESH",
+   "verts": 6
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_index.02.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_index.02.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_index.03.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_index.03.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_middle.01.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_middle.01.L.001",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_middle.01.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_middle.01.R.001",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_middle.01_master.L",
+   "type": "MESH",
+   "verts": 6
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_middle.01_master.R",
+   "type": "MESH",
+   "verts": 6
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_middle.02.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_middle.02.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_middle.03.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_middle.03.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_pinky.01.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_pinky.01.L.001",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_pinky.01.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_pinky.01.R.001",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_pinky.01_master.L",
+   "type": "MESH",
+   "verts": 6
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_pinky.01_master.R",
+   "type": "MESH",
+   "verts": 6
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_pinky.02.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_pinky.02.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_pinky.03.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_pinky.03.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_ring.01.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_ring.01.L.001",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_ring.01.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_ring.01.R.001",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_ring.01_master.L",
+   "type": "MESH",
+   "verts": 6
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_ring.01_master.R",
+   "type": "MESH",
+   "verts": 6
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_ring.02.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_ring.02.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_ring.03.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_f_ring.03.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_foot_fk.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_foot_fk.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_foot_heel_ik.L",
+   "type": "MESH",
+   "verts": 52
+  },
+  {
+   "name": "WGT-Mileena_Rig_foot_heel_ik.R",
+   "type": "MESH",
+   "verts": 52
+  },
+  {
+   "name": "WGT-Mileena_Rig_foot_ik.L",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_foot_ik.R",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_foot_spin_ik.L",
+   "type": "MESH",
+   "verts": 52
+  },
+  {
+   "name": "WGT-Mileena_Rig_foot_spin_ik.R",
+   "type": "MESH",
+   "verts": 52
+  },
+  {
+   "name": "WGT-Mileena_Rig_foot_tweak.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_foot_tweak.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_forearm_fk.L",
+   "type": "MESH",
+   "verts": 34
+  },
+  {
+   "name": "WGT-Mileena_Rig_forearm_fk.R",
+   "type": "MESH",
+   "verts": 34
+  },
+  {
+   "name": "WGT-Mileena_Rig_forearm_tweak.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_forearm_tweak.L.001",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_forearm_tweak.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_forearm_tweak.R.001",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_hand_fk.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_hand_fk.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_hand_ik.L",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_hand_ik.R",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_hand_tweak.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_hand_tweak.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_head",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_hips",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_jaw",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_jaw.L",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_jaw.L.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_jaw.R",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_jaw.R.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_jaw_master",
+   "type": "MESH",
+   "verts": 20
+  },
+  {
+   "name": "WGT-Mileena_Rig_lid.B.L",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lid.B.L.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lid.B.L.002",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lid.B.L.003",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lid.B.R",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lid.B.R.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lid.B.R.002",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lid.B.R.003",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lid.T.L",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lid.T.L.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lid.T.L.002",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lid.T.L.003",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lid.T.R",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lid.T.R.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lid.T.R.002",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lid.T.R.003",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lip.B",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lip.B.L.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lip.B.R.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lip.T",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lip.T.L.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lip.T.R.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lips.L",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_lips.R",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_master_eye.L",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "WGT-Mileena_Rig_master_eye.R",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "WGT-Mileena_Rig_neck",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_nose",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_nose.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_nose.002",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_nose.003",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_nose.004",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_nose.005",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_nose.L",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_nose.L.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_nose.R",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_nose.R.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_nose_master",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "WGT-Mileena_Rig_palm.L",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "WGT-Mileena_Rig_palm.R",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "WGT-Mileena_Rig_root",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_shin_fk.L",
+   "type": "MESH",
+   "verts": 34
+  },
+  {
+   "name": "WGT-Mileena_Rig_shin_fk.R",
+   "type": "MESH",
+   "verts": 34
+  },
+  {
+   "name": "WGT-Mileena_Rig_shin_tweak.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_shin_tweak.L.001",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_shin_tweak.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_shin_tweak.R.001",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_shoulder.L",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_shoulder.R",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_spine_fk",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_spine_fk.001",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_spine_fk.002",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_spine_fk.003",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_teeth.B",
+   "type": "MESH",
+   "verts": 26
+  },
+  {
+   "name": "WGT-Mileena_Rig_teeth.T",
+   "type": "MESH",
+   "verts": 26
+  },
+  {
+   "name": "WGT-Mileena_Rig_thigh_fk.L",
+   "type": "MESH",
+   "verts": 34
+  },
+  {
+   "name": "WGT-Mileena_Rig_thigh_fk.R",
+   "type": "MESH",
+   "verts": 34
+  },
+  {
+   "name": "WGT-Mileena_Rig_thigh_ik.L",
+   "type": "MESH",
+   "verts": 14
+  },
+  {
+   "name": "WGT-Mileena_Rig_thigh_ik.R",
+   "type": "MESH",
+   "verts": 14
+  },
+  {
+   "name": "WGT-Mileena_Rig_thigh_ik_target.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_thigh_ik_target.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_thigh_parent.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_thigh_parent.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_thigh_tweak.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_thigh_tweak.L.001",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_thigh_tweak.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_thigh_tweak.R.001",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_thumb.01.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_thumb.01.L.001",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_thumb.01.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_thumb.01.R.001",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_thumb.01_master.L",
+   "type": "MESH",
+   "verts": 6
+  },
+  {
+   "name": "WGT-Mileena_Rig_thumb.01_master.R",
+   "type": "MESH",
+   "verts": 6
+  },
+  {
+   "name": "WGT-Mileena_Rig_thumb.02.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_thumb.02.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_thumb.03.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_thumb.03.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_toe.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_toe.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Mileena_Rig_tongue",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_tongue.001",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_tongue.002",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_tongue.003",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_tongue_master",
+   "type": "MESH",
+   "verts": 20
+  },
+  {
+   "name": "WGT-Mileena_Rig_torso",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-Mileena_Rig_tweak_spine",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_tweak_spine.001",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_tweak_spine.002",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_tweak_spine.003",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_tweak_spine.004",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_tweak_spine.005",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_upper_arm_fk.L",
+   "type": "MESH",
+   "verts": 34
+  },
+  {
+   "name": "WGT-Mileena_Rig_upper_arm_fk.R",
+   "type": "MESH",
+   "verts": 34
+  },
+  {
+   "name": "WGT-Mileena_Rig_upper_arm_ik.L",
+   "type": "MESH",
+   "verts": 14
+  },
+  {
+   "name": "WGT-Mileena_Rig_upper_arm_ik.R",
+   "type": "MESH",
+   "verts": 14
+  },
+  {
+   "name": "WGT-Mileena_Rig_upper_arm_ik_target.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_upper_arm_ik_target.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_upper_arm_parent.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_upper_arm_parent.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_upper_arm_tweak.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_upper_arm_tweak.L.001",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_upper_arm_tweak.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_upper_arm_tweak.R.001",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-Mileena_Rig_VIS_thigh_ik_pole.L",
+   "type": "MESH",
+   "verts": 2
+  },
+  {
+   "name": "WGT-Mileena_Rig_VIS_thigh_ik_pole.R",
+   "type": "MESH",
+   "verts": 2
+  },
+  {
+   "name": "WGT-Mileena_Rig_VIS_upper_arm_ik_pole.L",
+   "type": "MESH",
+   "verts": 2
+  },
+  {
+   "name": "WGT-Mileena_Rig_VIS_upper_arm_ik_pole.R",
+   "type": "MESH",
+   "verts": 2
+  },
+  {
+   "name": "WGT.Properties.Cog",
+   "type": "MESH",
+   "verts": 120
+  },
+  {
+   "name": "WGTS_Mileena_Rig",
+   "type": "MESH",
+   "verts": 0
+  }
+ ],
+ "dropped_other_armature": [],
+ "materials": [
+  {
+   "material": "MileenaX_arms",
+   "carried": true,
+   "kind": "texture",
+   "image": "MileenaX_arms.jpg",
+   "via": "name_over_aux",
+   "normal": "Mileena_arms_n.png",
+   "faces_in_source": 3886,
+   "accounted": false
+  },
+  {
+   "material": "MileenaX_eyes",
+   "carried": true,
+   "kind": "texture",
+   "image": "Mileena_A_EyesMouth_Emiss.png",
+   "via": "name_over_aux",
+   "normal": null,
+   "faces_in_source": 240,
+   "accounted": false
+  },
+  {
+   "material": "MileenaX_eyes_cornea",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 240,
+   "accounted": false
+  },
+  {
+   "material": "MileenaX_face",
+   "carried": true,
+   "kind": "texture",
+   "image": "Mileena_A1_Diff.tga",
+   "via": "name_over_aux",
+   "normal": "MileenaX_face_n.jpg",
+   "faces_in_source": 5577,
+   "accounted": false
+  },
+  {
+   "material": "MileenaX_gen",
+   "carried": true,
+   "kind": "texture",
+   "image": "MileenaX_gen.jpg",
+   "via": "name_over_aux",
+   "normal": "Mileena_gen_n.jpg",
+   "faces_in_source": 2740,
+   "accounted": false
+  },
+  {
+   "material": "MileenaX_hair",
+   "carried": true,
+   "kind": "texture",
+   "image": "Mileena_A2_Diff.tga",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 1623,
+   "accounted": false
+  },
+  {
+   "material": "MileenaX_lashes",
+   "carried": true,
+   "kind": "texture",
+   "image": "CHAR_EyesMouth_Diff.tga",
+   "via": "trace",
+   "normal": "CHAR_EyesMouth_Norm.tga",
+   "faces_in_source": 192,
+   "accounted": false
+  },
+  {
+   "material": "MileenaX_leather",
+   "carried": true,
+   "kind": "texture",
+   "image": "Mileena_A1_Diff.tga.001",
+   "via": "trace",
+   "normal": "Mileena_A1_Norm.tga",
+   "faces_in_source": 4289,
+   "accounted": false
+  },
+  {
+   "material": "MileenaX_legs",
+   "carried": true,
+   "kind": "texture",
+   "image": "MileenaX_legs.jpg",
+   "via": "name_over_aux",
+   "normal": "Mileena_legs_n.png",
+   "faces_in_source": 3364,
+   "accounted": false
+  },
+  {
+   "material": "MileenaX_metal",
+   "carried": true,
+   "kind": "texture",
+   "image": "Mileena_A1_Diff.tga.001",
+   "via": "trace",
+   "normal": "Mileena_A1_Norm.tga",
+   "faces_in_source": 1662,
+   "accounted": false
+  },
+  {
+   "material": "MileenaX_mouth",
+   "carried": true,
+   "kind": "texture",
+   "image": "Mileena_A_EyesMouth_Diff.tga",
+   "via": "name_over_aux",
+   "normal": null,
+   "faces_in_source": 414,
+   "accounted": false
+  },
+  {
+   "material": "MileenaX_mypanty",
+   "carried": true,
+   "kind": "texture",
+   "image": "MileenaX_mypanty",
+   "via": "trace",
+   "normal": "MileenaX_mypanty",
+   "faces_in_source": 90,
+   "accounted": false
+  },
+  {
+   "material": "MileenaX_nails",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 2122,
+   "accounted": false
+  },
+  {
+   "material": "MileenaX_sai",
+   "carried": true,
+   "kind": "texture",
+   "image": "Mileena_Sai_Diff.tga",
+   "via": "trace",
+   "normal": "Mileena_Sai_Norm.tga",
+   "faces_in_source": 1343,
+   "accounted": false
+  },
+  {
+   "material": "MileenaX_torso",
+   "carried": true,
+   "kind": "texture",
+   "image": "MileenaX_torso.jpg",
+   "via": "name_over_aux",
+   "normal": "Mileena_torso_n.jpg.001",
+   "faces_in_source": 3039,
+   "accounted": false
+  },
+  {
+   "material": "Mileena_brows",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 42306,
+   "accounted": false
+  },
+  {
+   "material": "Mileena_hair",
+   "carried": true,
+   "kind": "texture",
+   "image": "Mileena_hair.png",
+   "via": "trace",
+   "normal": "Mileena_hair_n.png",
+   "faces_in_source": 53616,
+   "accounted": false
+  }
+ ],
+ "images": [
+  {
+   "image": "CHAR_EyesMouth_Diff.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "CHAR_EyesMouth_Light.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "CHAR_EyesMouth_Norm.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "MileenaX_arms.jpg",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "MileenaX_arms_ao.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "MileenaX_face_n.jpg",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "MileenaX_face_spec.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "MileenaX_gen.jpg",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "MileenaX_gen_ao.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "MileenaX_legs.jpg",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "MileenaX_legs_ao.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "MileenaX_mypanty",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "MileenaX_torso.jpg",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "MileenaX_torso_ao.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Mileena_A1_Diff.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Mileena_A1_Diff.tga.001",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Mileena_A1_Light.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Mileena_A1_Light.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "duplicate datablock of a carried or aux image"
+  },
+  {
+   "image": "Mileena_A1_Norm.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Mileena_A1_Spec.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Mileena_A2_Diff.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Mileena_A2_Spec.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Mileena_A_EyesMouth_Diff.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Mileena_A_EyesMouth_Emiss.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Mileena_A_EyesMouth_Light.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Mileena_A_EyesMouth_Spec.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Mileena_Sai_Diff.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Mileena_Sai_Norm.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Mileena_arms_n.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Mileena_arms_s.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Mileena_gen_n.jpg",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Mileena_gen_s.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Mileena_hair.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Mileena_hair_n.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Mileena_legs_n.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Mileena_legs_s.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Mileena_torso_n.jpg.001",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Mileena_torso_s.jpg.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  }
+ ],
+ "package_only_files": [],
+ "export_missing": [],
+ "accounted_not_carried": [
+  "CHAR_EyesMouth_Light.png",
+  "MileenaX_arms_ao.jpg",
+  "MileenaX_face_spec.jpg",
+  "MileenaX_gen_ao.jpg",
+  "MileenaX_legs_ao.jpg",
+  "MileenaX_torso_ao.jpg",
+  "Mileena_A1_Light.png",
+  "Mileena_A1_Light.png.001",
+  "Mileena_A1_Spec.png",
+  "Mileena_A2_Spec.png",
+  "Mileena_A_EyesMouth_Light.png",
+  "Mileena_A_EyesMouth_Spec.png",
+  "Mileena_arms_s.jpg",
+  "Mileena_gen_s.jpg",
+  "Mileena_legs_s.jpg",
+  "Mileena_torso_s.jpg.001"
+ ],
+ "source_missing": [],
+ "notes": [],
+ "retargeted_armatures": {},
+ "pos_retargeted_armatures": {
+  "Mileena_metarig": 141
+ },
+ "retargeted_meshes": [],
+ "attachment_reskin": [],
+ "bone_parent_skinned": [
+  {
+   "name": "MileenaX_saiBack",
+   "bone": "chest"
+  }
+ ],
+ "rename_conflicts": {}
+}

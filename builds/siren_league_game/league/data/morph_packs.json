@@ -1,0 +1,251 @@
+{
+ "_about": "XXXSL morph presets & packs. A pack is a set of canonical role -> value (0..1 dial positions, league/data/morph_roles.json). Any girl wears a pack through HER OWN shape keys via her mapping profile (league/data/morph_profiles.json) - keys are never renamed. Values are starting points in role space: applying a pack sets each covered role's dials; roles a girl does not cover are skipped and reported in the editor. Per-girl presets live in custom_variants.json (saved from the Morph tab; they store BOTH her raw dial values and the portable role_values). source_packs are dial sets that live on other figures (DAZ Genesis) - inventoried with their licenses; they are NOT applied to league GLBs.",
+ "packs": [
+  {
+   "id": "body_athletic",
+   "name": "Athletic",
+   "kind": "body_type",
+   "roles": {
+    "body_tone": 0.85,
+    "thigh_tone": 0.8,
+    "body_mass": 0.2,
+    "body_size": 0.45,
+    "breast_size": 0.35,
+    "breast_shape": 0.5,
+    "butt_size": 0.5,
+    "belly_size": 0.1,
+    "waist_width": 0.3,
+    "hip_width": 0.45,
+    "thigh_size": 0.5,
+    "arm_size": 0.5,
+    "shoulder_width": 0.55,
+    "calf_size": 0.5
+   }
+  },
+  {
+   "id": "body_curvy",
+   "name": "Curvy",
+   "kind": "body_type",
+   "roles": {
+    "body_mass": 0.6,
+    "breast_size": 0.8,
+    "breast_shape": 0.4,
+    "butt_size": 0.85,
+    "hip_width": 0.75,
+    "thigh_size": 0.7,
+    "thigh_tone": 0.45,
+    "waist_width": 0.22,
+    "belly_size": 0.3,
+    "body_tone": 0.25,
+    "arm_size": 0.5,
+    "calf_size": 0.55
+   }
+  },
+  {
+   "id": "body_muscular",
+   "name": "Muscular",
+   "kind": "body_type",
+   "roles": {
+    "body_tone": 0.95,
+    "body_size": 0.6,
+    "arm_size": 0.85,
+    "shoulder_width": 0.8,
+    "thigh_size": 0.7,
+    "thigh_tone": 0.9,
+    "butt_size": 0.55,
+    "breast_size": 0.3,
+    "belly_size": 0.08,
+    "waist_width": 0.35,
+    "neck_size": 0.6,
+    "calf_size": 0.65
+   }
+  },
+  {
+   "id": "body_heavy",
+   "name": "Heavy",
+   "kind": "body_type",
+   "roles": {
+    "body_mass": 0.95,
+    "body_size": 0.65,
+    "belly_size": 0.8,
+    "breast_size": 0.75,
+    "butt_size": 0.8,
+    "hip_width": 0.85,
+    "thigh_size": 0.85,
+    "waist_width": 0.8,
+    "arm_size": 0.7,
+    "body_tone": 0.1,
+    "calf_size": 0.7
+   }
+  },
+  {
+   "id": "body_petite",
+   "name": "Petite",
+   "kind": "body_type",
+   "roles": {
+    "body_size": 0.18,
+    "body_mass": 0.18,
+    "breast_size": 0.28,
+    "butt_size": 0.3,
+    "hip_width": 0.3,
+    "thigh_size": 0.3,
+    "shoulder_width": 0.22,
+    "waist_width": 0.3,
+    "arm_size": 0.25,
+    "neck_size": 0.3,
+    "belly_size": 0.12
+   }
+  },
+  {
+   "id": "face_soft",
+   "name": "Soft Face",
+   "kind": "face",
+   "roles": {
+    "lips_full": 0.6,
+    "cheek_full": 0.55,
+    "eye_size": 0.6,
+    "jaw_width": 0.25,
+    "chin_size": 0.3,
+    "brow_raise": 0.35,
+    "nose_size": 0.35,
+    "face_width": 0.4
+   }
+  },
+  {
+   "id": "face_sharp",
+   "name": "Sharp Face",
+   "kind": "face",
+   "roles": {
+    "cheekbones": 0.7,
+    "jaw_width": 0.6,
+    "lips_full": 0.35,
+    "brow_raise": 0.3,
+    "eye_size": 0.45,
+    "chin_size": 0.55,
+    "nose_shape": 0.5,
+    "face_width": 0.3
+   }
+  },
+  {
+   "id": "face_glam",
+   "name": "Glam Face",
+   "kind": "face",
+   "roles": {
+    "lips_full": 0.85,
+    "eye_size": 0.7,
+    "cheekbones": 0.55,
+    "brow_raise": 0.45,
+    "expr_smile": 0.3,
+    "nose_size": 0.3,
+    "chin_size": 0.35
+   }
+  },
+  {
+   "id": "feature_anatomy",
+   "name": "Anatomy Detail",
+   "kind": "feature",
+   "roles": {
+    "anatomy_open": 0.5,
+    "anatomy_detail": 0.5,
+    "nipple_size": 0.6,
+    "areola_size": 0.5
+   }
+  }
+ ],
+ "source_packs": [
+  {
+   "id": "daz_amy_aimei",
+   "name": "Amy AiMei Morphs for Genesis 8 Female",
+   "vendor": "DAZ (amy_aimei)",
+   "figure": "Genesis 8 Female",
+   "file": "downloads/AmyAiMei8.zip (order 58805, $0)",
+   "morphs": [
+    "Amy AiMei Body",
+    "Amy AiMei Head",
+    "Amy Anime"
+   ],
+   "role_equivalents": {
+    "Amy AiMei Body": "body_shape",
+    "Amy AiMei Head": "face_shape",
+    "Amy Anime": "face_shape"
+   },
+   "license": "DAZ EULA (commercial product). No DAZ Interactive License on file.",
+   "use_status": "inventory_only - the dials live on Genesis 8 Female in the DAZ pipeline and are not applied to league GLBs; role equivalents recorded so a Genesis-built girl can be given the same starting shape through her own keys."
+  },
+  {
+   "id": "tg_the_girls",
+   "name": "12 The Girls Morph Pack",
+   "vendor": "Gendragon3d / The Girls",
+   "figure": "Genesis 8.1 Female",
+   "file": "downloads/12-the-Girls-Morph-Pack_model.zip",
+   "morphs": [
+    "TG Body",
+    "TG Face 01",
+    "TG Face 02",
+    "TG Face 03",
+    "TG Face 04",
+    "TG Face 05",
+    "TG Face 06",
+    "TG Face 07",
+    "TG Face 08",
+    "TG Face 09",
+    "TG Face 10",
+    "TG Face 11",
+    "TG Face 12",
+    "TG Navel Remove"
+   ],
+   "role_equivalents": {
+    "TG Body": "body_shape",
+    "TG Face 01-12": "face_shape"
+   },
+   "license": "No license file inside the archive (checked 2026-12-04) - treated as inventory only until a license is on file.",
+   "use_status": "inventory_only - Genesis 8.1 pipeline dials; not applied to league GLBs."
+  },
+  {
+   "id": "f3d_donna_g9",
+   "name": "F3D Donna (Genesis 9 character morph)",
+   "vendor": "Flaunts3D (RenderHub)",
+   "figure": "Genesis 9",
+   "file": "downloads/Donna-Character-Morph_model.zip",
+   "morphs": [
+    "DonnaG9",
+    "FBM_F3D Donna"
+   ],
+   "role_equivalents": {
+    "DonnaG9": "face_shape + body_shape (full character)"
+   },
+   "license": "Renderhub Extended Use License (Documentation/flaunts3d_DonnaG9_License.txt in the archive).",
+   "use_status": "inventory - Donna Ricci's own DAZ source dial set; rides the Genesis 9 pipeline, not her league files."
+  },
+  {
+   "id": "f3d_emmy_g9",
+   "name": "F3D Emmy (Genesis 9 character morph)",
+   "vendor": "Flaunts3D (RenderHub)",
+   "figure": "Genesis 9",
+   "file": "downloads/Emmy-Character-Morph_model.zip",
+   "morphs": [
+    "EmmyG9"
+   ],
+   "role_equivalents": {
+    "EmmyG9": "face_shape + body_shape (full character)"
+   },
+   "license": "Renderhub Extended Use License (Documentation/flaunts3d_EmmyG9_License.txt in the archive).",
+   "use_status": "inventory - Emmy's own DAZ source dial set; Genesis 9 pipeline."
+  },
+  {
+   "id": "f3d_laura_g9",
+   "name": "F3D Laura (Genesis 9 character morph)",
+   "vendor": "Flaunts3D (RenderHub)",
+   "figure": "Genesis 9",
+   "file": "downloads/Laura-Character-Morph_model.zip",
+   "morphs": [
+    "LauraG9"
+   ],
+   "role_equivalents": {
+    "LauraG9": "face_shape + body_shape (full character)"
+   },
+   "license": "Renderhub Extended Use License (Documentation/flaunts3d_LauraG9_License.txt in the archive).",
+   "use_status": "inventory - Laura Venn's own DAZ source dial set; Genesis 9 pipeline."
+  }
+ ]
+}

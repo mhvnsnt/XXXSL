@@ -1,0 +1,496 @@
+{
+ "slug": "hsien_ko",
+ "source_blend": "/home/hatch/workspace/.girlwork/wired/hsienko_wired.blend",
+ "glb": "hsien_ko.glb",
+ "glb_bytes": 60378892,
+ "height_m": 1.42,
+ "armature": "ModelC\\Characters\\MvC\\LeiLei_Outfit_ARM",
+ "armature_bones_source": 126,
+ "glb_bones": 158,
+ "bone_renames": {
+  "ValveBiped.Bip01_Neck": "neck_01",
+  "ValveBiped.Bip01_Head": "Head",
+  "ValveBiped.Bip01_Spine": "spine_01",
+  "ValveBiped.Bip01_L_Calf": "calf_l",
+  "ValveBiped.Bip01_L_Foot": "foot_l",
+  "ValveBiped.Bip01_L_Toe0": "ball_l",
+  "ValveBiped.Bip01_R_Calf": "calf_r",
+  "ValveBiped.Bip01_R_Foot": "foot_r",
+  "ValveBiped.Bip01_R_Toe0": "ball_r",
+  "ValveBiped.Bip01_Spine1": "spine_02",
+  "ValveBiped.Bip01_Spine2": "spine_03",
+  "ValveBiped.Bip01_Pelvis": "pelvis",
+  "ValveBiped.Bip01_L_Thigh": "thigh_l",
+  "ValveBiped.Bip01_R_Thigh": "thigh_r",
+  "ValveBiped.Bip01_L_Clavicle": "clavicle_l",
+  "ValveBiped.Bip01_L_UpperArm": "upperarm_l",
+  "ValveBiped.Bip01_R_Clavicle": "clavicle_r",
+  "ValveBiped.Bip01_R_UpperArm": "upperarm_r"
+ },
+ "core_coverage": [
+  "pelvis",
+  "spine_01",
+  "spine_02",
+  "spine_03",
+  "neck_01",
+  "Head",
+  "clavicle_l",
+  "upperarm_l",
+  "clavicle_r",
+  "upperarm_r",
+  "thigh_l",
+  "calf_l",
+  "foot_l",
+  "ball_l",
+  "thigh_r",
+  "calf_r",
+  "foot_r",
+  "ball_r"
+ ],
+ "meshes": [
+  {
+   "mesh": "blank",
+   "verts": 734,
+   "carried": true,
+   "shape_keys_source": 22,
+   "shape_keys_carried": 22
+  },
+  {
+   "mesh": "Eyes.dmx",
+   "verts": 564,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Foot_L",
+   "verts": 775,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Foot_R",
+   "verts": 775,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Front_Skirt",
+   "verts": 1679,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Hair",
+   "verts": 566,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Hat",
+   "verts": 521,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "LeiLei",
+   "verts": 22295,
+   "carried": true,
+   "shape_keys_source": 122,
+   "shape_keys_carried": 122
+  },
+  {
+   "mesh": "Obi",
+   "verts": 633,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Obi_NoTop",
+   "verts": 633,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Obi_Ribbon",
+   "verts": 460,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Outfit_Upper",
+   "verts": 5498,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Pants",
+   "verts": 2512,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Shoes_L",
+   "verts": 1744,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Shoes_R",
+   "verts": 1744,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Toenails_L.dmx",
+   "verts": 360,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Toenails_R.dmx",
+   "verts": 360,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Top",
+   "verts": 3940,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Wardpaper",
+   "verts": 34,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  }
+ ],
+ "stripped_scene_geometry": [
+  {
+   "name": "eye_0",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "eye_1",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "eyes",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "mouth",
+   "type": "EMPTY",
+   "verts": 0
+  }
+ ],
+ "dropped_other_armature": [],
+ "materials": [
+  {
+   "material": "Arms",
+   "carried": true,
+   "kind": "texture",
+   "image": "Arms_01_Diff.png",
+   "via": "trace",
+   "normal": "Arms_Nrm.png",
+   "faces_in_source": 7852,
+   "accounted": false
+  },
+  {
+   "material": "Eyeball_L",
+   "carried": true,
+   "kind": "texture",
+   "image": "Eyeball.png",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 540,
+   "accounted": false
+  },
+  {
+   "material": "Eyeball_R",
+   "carried": true,
+   "kind": "texture",
+   "image": "Eyeball.png",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 540,
+   "accounted": false
+  },
+  {
+   "material": "Eyelash",
+   "carried": true,
+   "kind": "texture",
+   "image": "Eyelash_Diff.png",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 1004,
+   "accounted": false
+  },
+  {
+   "material": "Fingernails",
+   "carried": true,
+   "kind": "texture",
+   "image": "Arms_01_Diff.png",
+   "via": "trace",
+   "normal": "Arms_Nrm.png",
+   "faces_in_source": 1160,
+   "accounted": false
+  },
+  {
+   "material": "Genitals",
+   "carried": true,
+   "kind": "texture",
+   "image": "Genitals_01_Diff.png",
+   "via": "trace",
+   "normal": "Genitals_Nrm.png",
+   "faces_in_source": 7576,
+   "accounted": false
+  },
+  {
+   "material": "Hair",
+   "carried": true,
+   "kind": "texture",
+   "image": "LeiLei_01_Diff.png",
+   "via": "trace",
+   "normal": "LeiLei_Nrm.png",
+   "faces_in_source": 1006,
+   "accounted": false
+  },
+  {
+   "material": "Legs",
+   "carried": true,
+   "kind": "texture",
+   "image": "Legs_01_Diff.png",
+   "via": "trace",
+   "normal": "Legs_Nrm.png",
+   "faces_in_source": 6940,
+   "accounted": false
+  },
+  {
+   "material": "LeiLei",
+   "carried": true,
+   "kind": "texture",
+   "image": "LeiLei_01_Diff.png",
+   "via": "trace",
+   "normal": "LeiLei_Nrm.png",
+   "faces_in_source": 12622,
+   "accounted": false
+  },
+  {
+   "material": "Outfit",
+   "carried": true,
+   "kind": "texture",
+   "image": "Outfit_01_Diff.png",
+   "via": "trace",
+   "normal": "Outfit_Nrm.png",
+   "faces_in_source": 33834,
+   "accounted": false
+  },
+  {
+   "material": "Toenails",
+   "carried": true,
+   "kind": "texture",
+   "image": "Legs_01_Diff.png",
+   "via": "trace",
+   "normal": "Legs_Nrm.png",
+   "faces_in_source": 1160,
+   "accounted": false
+  },
+  {
+   "material": "Torso",
+   "carried": true,
+   "kind": "texture",
+   "image": "Torso_01_Diff.png",
+   "via": "trace",
+   "normal": "Torso_Nrm.png",
+   "faces_in_source": 7024,
+   "accounted": false
+  }
+ ],
+ "images": [
+  {
+   "image": "Arms_01_Diff.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Arms_Nrm.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Eyeball.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    256,
+    256
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Eyelash_Diff.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    128,
+    128
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Genitals_01_Diff.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Genitals_Nrm.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Legs_01_Diff.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Legs_Nrm.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "LeiLei_01_Diff.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "LeiLei_Nrm.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Outfit_01_Diff.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Outfit_Nrm.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Torso_01_Diff.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Torso_Nrm.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  }
+ ],
+ "package_only_files": [],
+ "export_missing": [],
+ "accounted_not_carried": [],
+ "source_missing": [],
+ "notes": [],
+ "retargeted_armatures": {},
+ "extra_skeletons": [
+  "ModelC\\Characters\\MvC\\LeiLei_1_3_ARM"
+ ],
+ "extra_skeleton_meshes": [
+  "blank",
+  "Eyes.dmx",
+  "Foot_L",
+  "Foot_R",
+  "Hair",
+  "LeiLei",
+  "Toenails_L.dmx",
+  "Toenails_R.dmx"
+ ],
+ "pos_retargeted_armatures": {},
+ "retargeted_meshes": [],
+ "attachment_reskin": [],
+ "bone_parent_skinned": [],
+ "rename_conflicts": {}
+}

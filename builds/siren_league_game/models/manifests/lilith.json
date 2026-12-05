@@ -1,0 +1,1155 @@
+{
+ "slug": "lilith",
+ "source_blend": "/home/hatch/workspace/gta6-sports-league-mod/downloads/Lilith-V2_model.blend",
+ "glb": "lilith.glb",
+ "glb_bytes": 19967868,
+ "height_m": 5.99,
+ "armature": "Lilith_RIG",
+ "armature_bones_source": 697,
+ "glb_bones": 698,
+ "bone_renames": {},
+ "core_coverage": [],
+ "meshes": [
+  {
+   "mesh": "Lilith_Body_Fem",
+   "verts": 24339,
+   "carried": true,
+   "shape_keys_source": 21,
+   "shape_keys_carried": 21
+  },
+  {
+   "mesh": "Lilith_Body_Futa",
+   "verts": 24401,
+   "carried": true,
+   "shape_keys_source": 21,
+   "shape_keys_carried": 21
+  },
+  {
+   "mesh": "Lilith_Corset",
+   "verts": 10543,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "Lilith_Eyelashes",
+   "verts": 284,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Lilith_Eyes",
+   "verts": 2056,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Lilith_Gown",
+   "verts": 1862,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "Lilith_Loincloth",
+   "verts": 1691,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "Lilith_Mouth",
+   "verts": 973,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Lilith_Shoulderpads",
+   "verts": 3208,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "Lilith_Sleeves",
+   "verts": 2072,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "Lilith_Spine",
+   "verts": 4155,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "Lilith_Tail",
+   "verts": 7812,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "Lilith_Top",
+   "verts": 2457,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "Lilith_Veil_Head",
+   "verts": 1034,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Lilith_Veil_Shoulders",
+   "verts": 693,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "Lilith_Wings",
+   "verts": 22388,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  }
+ ],
+ "stripped_scene_geometry": [
+  {
+   "name": "Area",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.001",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.002",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.003",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "Area.004",
+   "type": "LIGHT",
+   "verts": 0
+  },
+  {
+   "name": "body_Original",
+   "type": "MESH",
+   "verts": 13150
+  },
+  {
+   "name": "Camera",
+   "type": "CAMERA",
+   "verts": 0
+  },
+  {
+   "name": "Camera.001",
+   "type": "CAMERA",
+   "verts": 0
+  },
+  {
+   "name": "GZM_Ball",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "GZM_Ball010End",
+   "type": "MESH",
+   "verts": 26
+  },
+  {
+   "name": "GZM_Ball025",
+   "type": "MESH",
+   "verts": 26
+  },
+  {
+   "name": "GZM_Ball025End",
+   "type": "MESH",
+   "verts": 26
+  },
+  {
+   "name": "GZM_Circle",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "GZM_Circle025",
+   "type": "MESH",
+   "verts": 38
+  },
+  {
+   "name": "GZM_CircleChest",
+   "type": "MESH",
+   "verts": 68
+  },
+  {
+   "name": "GZM_CircleHips",
+   "type": "MESH",
+   "verts": 68
+  },
+  {
+   "name": "GZM_CircleSpine",
+   "type": "MESH",
+   "verts": 68
+  },
+  {
+   "name": "GZM_Cone",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "GZM_CrownHips",
+   "type": "MESH",
+   "verts": 64
+  },
+  {
+   "name": "GZM_Cube",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "GZM_Cube025",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "GZM_Ellipse",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "GZM_FaceHead",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "GZM_FaceJaw",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "GZM_Foot",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_FootIK",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "GZM_FootRev",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "GZM_Gaze",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "GZM_Hand",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_HandIK",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "GZM_Head",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_Jaw",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_Knuckle",
+   "type": "MESH",
+   "verts": 18
+  },
+  {
+   "name": "GZM_LoLid",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Master",
+   "type": "MESH",
+   "verts": 43
+  },
+  {
+   "name": "GZM_Neck",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_Pectoral",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_Root",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "GZM_Shoulder",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "GZM_Toe",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_ToeRev",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "GZM_Tongue",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "GZM_UpLid",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "Sun",
+   "type": "LIGHT",
+   "verts": 0
+  }
+ ],
+ "dropped_other_armature": [],
+ "materials": [
+  {
+   "material": "Arms",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "broken_image_flat",
+   "normal": null,
+   "faces_in_source": 7492,
+   "accounted": false
+  },
+  {
+   "material": "Cloth",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "broken_image_flat",
+   "normal": null,
+   "faces_in_source": 6250,
+   "accounted": false
+  },
+  {
+   "material": "Dick",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "broken_image_flat",
+   "normal": null,
+   "faces_in_source": 1702,
+   "accounted": false
+  },
+  {
+   "material": "Eyeglass",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 1088,
+   "accounted": false
+  },
+  {
+   "material": "Eyes.001",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "broken_image_flat",
+   "normal": null,
+   "faces_in_source": 1088,
+   "accounted": false
+  },
+  {
+   "material": "Gown",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "broken_image_flat",
+   "normal": null,
+   "faces_in_source": 1738,
+   "accounted": false
+  },
+  {
+   "material": "Head",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "broken_image_flat",
+   "normal": null,
+   "faces_in_source": 21272,
+   "accounted": false
+  },
+  {
+   "material": "Legs",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "broken_image_flat",
+   "normal": null,
+   "faces_in_source": 6600,
+   "accounted": false
+  },
+  {
+   "material": "Metal",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "broken_image_flat",
+   "normal": null,
+   "faces_in_source": 13990,
+   "accounted": false
+  },
+  {
+   "material": "Mouth",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "broken_image_flat",
+   "normal": null,
+   "faces_in_source": 1201,
+   "accounted": false
+  },
+  {
+   "material": "Nails",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 2364,
+   "accounted": false
+  },
+  {
+   "material": "Tearduckts",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "broken_image_flat",
+   "normal": null,
+   "faces_in_source": 240,
+   "accounted": false
+  },
+  {
+   "material": "Top",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "broken_image_flat",
+   "normal": null,
+   "faces_in_source": 2324,
+   "accounted": false
+  },
+  {
+   "material": "Torso",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "broken_image_flat",
+   "normal": null,
+   "faces_in_source": 11846,
+   "accounted": false
+  },
+  {
+   "material": "Wings",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "broken_image_flat",
+   "normal": null,
+   "faces_in_source": 28073,
+   "accounted": false
+  },
+  {
+   "material": "mat_28",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "broken_image_flat",
+   "normal": null,
+   "faces_in_source": 198,
+   "accounted": false
+  },
+  {
+   "material": "orig_Body",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "broken_image_flat",
+   "normal": null,
+   "faces_in_source": 12961,
+   "accounted": false
+  }
+ ],
+ "images": [
+  {
+   "image": "Arms_D_1004.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Arms_N_1004.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Arms_R_1004.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Cloth_AO",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Cloth_D.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Cloth_N.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Cloth_R",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Cloth_S",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "DefaultMaterial_BaseColor.<UDIM>.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "DefaultMaterial_Roughness.<UDIM>.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Dicktator_DK_S1_BM.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Eyelashes.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Gown_AO",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Gown_D",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Gown_N.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Gown_R",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Head_D_1001.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Head_N_1001.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Head_R_1001.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Legs_D_1003.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Legs_N_1003.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Legs_R_1003.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Metal_AO",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Metal_D",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Metal_M.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Metal_N.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Metal_R.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Mouth_D",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Mouth_N",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Mouth_S",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Spine_AO",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Spine_D",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Spine_M",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Spine_N.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Spine_R",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Spine_SSS.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Tearducts.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Top_AO.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Top_D",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Top_M.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Top_N.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Top_R.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Torso_D_1002.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Torso_N_1002.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Torso_R_1002.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Wings_AO.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Wings_D",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Wings_Db.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Wings_Ma.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Wings_N.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Wings_R.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "Wings_SSS.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "eye_G",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "eye_L",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "eye_N",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  },
+  {
+   "image": "eye_R",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  }
+ ],
+ "package_only_files": [],
+ "export_missing": [],
+ "accounted_not_carried": [],
+ "source_missing": [
+  "texture file absent from source: Arms_D_1004.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/Lilith_V1.0_DefaultMaterial_Diffuse.1004.png)",
+  "texture file absent from source: Arms_N_1004.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/Lilith_V1.0_DefaultMaterial_Normal.1004.png)",
+  "texture file absent from source: Arms_R_1004.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/Lilith_V1.0_DefaultMaterial_Glossiness.1004.png)",
+  "texture file absent from source: Cloth_AO (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/0000027845B45CC0.jpg)",
+  "texture file absent from source: Cloth_D.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/00000163034706D0.png)",
+  "texture file absent from source: Cloth_N.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/0000016303495ED0.png)",
+  "texture file absent from source: Cloth_R (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/00000277881A0BF0.jpg)",
+  "texture file absent from source: Cloth_S (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/0000027845AC5CE0.jpg)",
+  "texture file absent from source: DefaultMaterial_BaseColor.<UDIM>.png.001 (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/DefaultMaterial_BaseColor.1005.png)",
+  "texture file absent from source: DefaultMaterial_Roughness.<UDIM>.png.001 (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/DefaultMaterial_Roughness.1005.png)",
+  "texture file absent from source: Dicktator_DK_S1_BM.jpg (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/Dicktator_DK_S1_BM.jpg)",
+  "texture file absent from source: Eyelashes.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/0000016303499CD0.png)",
+  "texture file absent from source: Gown_AO (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/0000027845B54D40.jpg)",
+  "texture file absent from source: Gown_D (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/00000279A5B080B0.png)",
+  "texture file absent from source: Gown_N.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/000001630349A0D0.png)",
+  "texture file absent from source: Gown_R (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/00000277881AE560 (1).jpg)",
+  "texture file absent from source: Head_D_1001.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/Lilith_V1.0_DefaultMaterial_Diffuse.1001.png)",
+  "texture file absent from source: Head_N_1001.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/Lilith_V1.0_DefaultMaterial_Normal.1001.png)",
+  "texture file absent from source: Head_R_1001.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/Lilith_V1.0_DefaultMaterial_Glossiness.1001.png)",
+  "texture file absent from source: Legs_D_1003.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/Lilith_V1.0_DefaultMaterial_Diffuse.1003.png)",
+  "texture file absent from source: Legs_N_1003.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/Lilith_V1.0_DefaultMaterial_Normal.1003.png)",
+  "texture file absent from source: Legs_R_1003.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/Lilith_V1.0_DefaultMaterial_Glossiness.1003.png)",
+  "texture file absent from source: Metal_AO (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/0000027845B78870.jpg)",
+  "texture file absent from source: Metal_D (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/00000279A5B00470.png)",
+  "texture file absent from source: Metal_M.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/00000163034936D0.png)",
+  "texture file absent from source: Metal_N.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/0000016303499AD0.png)",
+  "texture file absent from source: Metal_R.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/00000163034934D0.png)",
+  "texture file absent from source: Mouth_D (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/0000027845AF8480.jpg)",
+  "texture file absent from source: Mouth_N (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/000002789F6A5FB0.jpg)",
+  "texture file absent from source: Mouth_S (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/000002789F42DB50.jpg)",
+  "texture file absent from source: Spine_AO (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/0000027845B76A60.jpg)",
+  "texture file absent from source: Spine_D (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/bodyold.png)",
+  "texture file absent from source: Spine_M (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/0000027845AC3DD0.jpg)",
+  "texture file absent from source: Spine_N.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/0000016303495CD0.png)",
+  "texture file absent from source: Spine_R (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/00000279A5B11C00.jpg)",
+  "texture file absent from source: Spine_SSS.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/00000163034982D0.png)",
+  "texture file absent from source: Tearducts.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/00000163034980D0.png)",
+  "texture file absent from source: Top_AO.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/00000163034938D0.png)",
+  "texture file absent from source: Top_D (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/00000279A5B0DDE0.png)",
+  "texture file absent from source: Top_M.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/00000163034964D0.png)",
+  "texture file absent from source: Top_N.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/000001630346B6D0.png)",
+  "texture file absent from source: Top_R.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/0000016303493ED0.png)",
+  "texture file absent from source: Torso_D_1002.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/Lilith_V1.0_DefaultMaterial_Diffuse.1002.png)",
+  "texture file absent from source: Torso_N_1002.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/Lilith_V1.0_DefaultMaterial_Normal.1002.png)",
+  "texture file absent from source: Torso_R_1002.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/Lilith_V1.0_DefaultMaterial_Glossiness.1002.png)",
+  "texture file absent from source: Wings_AO.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/0000016303499ED0.png)",
+  "texture file absent from source: Wings_D (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/00000279A5B02380.png)",
+  "texture file absent from source: Wings_Db.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/000001630349A4D0.png)",
+  "texture file absent from source: Wings_Ma.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/00000163034996D0.png)",
+  "texture file absent from source: Wings_N.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/00000163034976D0.png)",
+  "texture file absent from source: Wings_R.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/00000163034968D0.png)",
+  "texture file absent from source: Wings_SSS.png (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/0000016303493AD0.png)",
+  "texture file absent from source: eye_G (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/00000279A5AFE560.jpg)",
+  "texture file absent from source: eye_L (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/00000279A5B061A0.jpg)",
+  "texture file absent from source: eye_N (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/00000279A5AF4A10.jpg)",
+  "texture file absent from source: eye_R (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/00000279A5AECDD0.jpg)"
+ ],
+ "notes": [
+  "v3: bone renaming SKIPPED -- source bone names kept; the retarget bridge maps by per-model profile"
+ ],
+ "retargeted_armatures": {},
+ "extra_skeletons": [],
+ "extra_skeleton_meshes": [],
+ "pos_retargeted_armatures": {},
+ "retargeted_meshes": [],
+ "attachment_reskin": [],
+ "bone_parent_skinned": [],
+ "rename_conflicts": {}
+}

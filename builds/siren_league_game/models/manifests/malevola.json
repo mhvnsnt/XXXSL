@@ -1,0 +1,1841 @@
+{
+ "slug": "malevola",
+ "source_blend": "/home/hatch/workspace/gta6-sports-league-mod/downloads/Malevola_model.blend",
+ "glb": "malevola.glb",
+ "glb_bytes": 146002412,
+ "height_m": 2.006,
+ "armature": "Rig",
+ "armature_bones_source": 731,
+ "glb_bones": 197,
+ "bone_renames": {
+  "DEF-spine": "pelvis",
+  "DEF-spine.001": "spine_01",
+  "DEF-spine.002": "spine_02",
+  "DEF-spine.003": "spine_03",
+  "DEF-spine.006": "neck_01",
+  "DEF-spine.007": "Head",
+  "DEF-thigh.L": "thigh_l",
+  "DEF-shin.L": "calf_l",
+  "DEF-foot.L": "foot_l",
+  "DEF-toe.L": "ball_l",
+  "DEF-thigh.R": "thigh_r",
+  "DEF-shin.R": "calf_r",
+  "DEF-foot.R": "foot_r",
+  "DEF-toe.R": "ball_r",
+  "DEF-shoulder.L": "clavicle_l",
+  "DEF-upper_arm.L": "upperarm_l",
+  "DEF-forearm.L": "lowerarm_l",
+  "DEF-hand.L": "hand_l",
+  "DEF-f_index.01.L": "index_01_l",
+  "DEF-f_index.02.L": "index_02_l",
+  "DEF-f_index.03.L": "index_03_l",
+  "DEF-thumb.01.L": "thumb_01_l",
+  "DEF-thumb.02.L": "thumb_02_l",
+  "DEF-thumb.03.L": "thumb_03_l",
+  "DEF-f_middle.01.L": "middle_01_l",
+  "DEF-f_middle.02.L": "middle_02_l",
+  "DEF-f_middle.03.L": "middle_03_l",
+  "DEF-f_ring.01.L": "ring_01_l",
+  "DEF-f_ring.02.L": "ring_02_l",
+  "DEF-f_ring.03.L": "ring_03_l",
+  "DEF-f_pinky.01.L": "pinky_01_l",
+  "DEF-f_pinky.02.L": "pinky_02_l",
+  "DEF-f_pinky.03.L": "pinky_03_l",
+  "DEF-shoulder.R": "clavicle_r",
+  "DEF-upper_arm.R": "upperarm_r",
+  "DEF-forearm.R": "lowerarm_r",
+  "DEF-hand.R": "hand_r",
+  "DEF-f_index.01.R": "index_01_r",
+  "DEF-f_index.02.R": "index_02_r",
+  "DEF-f_index.03.R": "index_03_r",
+  "DEF-thumb.01.R": "thumb_01_r",
+  "DEF-thumb.02.R": "thumb_02_r",
+  "DEF-thumb.03.R": "thumb_03_r",
+  "DEF-f_middle.01.R": "middle_01_r",
+  "DEF-f_middle.02.R": "middle_02_r",
+  "DEF-f_middle.03.R": "middle_03_r",
+  "DEF-f_ring.01.R": "ring_01_r",
+  "DEF-f_ring.02.R": "ring_02_r",
+  "DEF-f_ring.03.R": "ring_03_r",
+  "DEF-f_pinky.01.R": "pinky_01_r",
+  "DEF-f_pinky.02.R": "pinky_02_r",
+  "DEF-f_pinky.03.R": "pinky_03_r"
+ },
+ "core_coverage": [
+  "pelvis",
+  "spine_01",
+  "spine_02",
+  "spine_03",
+  "neck_01",
+  "Head",
+  "clavicle_l",
+  "upperarm_l",
+  "lowerarm_l",
+  "hand_l",
+  "clavicle_r",
+  "upperarm_r",
+  "lowerarm_r",
+  "hand_r",
+  "thigh_l",
+  "calf_l",
+  "foot_l",
+  "ball_l",
+  "thigh_r",
+  "calf_r",
+  "foot_r",
+  "ball_r"
+ ],
+ "meshes": [
+  {
+   "mesh": "Body",
+   "verts": 19189,
+   "carried": true,
+   "shape_keys_source": 535,
+   "shape_keys_carried": 535
+  },
+  {
+   "mesh": "Eye L",
+   "verts": 387,
+   "carried": true,
+   "shape_keys_source": 14,
+   "shape_keys_carried": 13
+  },
+  {
+   "mesh": "Eye R",
+   "verts": 387,
+   "carried": true,
+   "shape_keys_source": 14,
+   "shape_keys_carried": 13
+  },
+  {
+   "mesh": "Eyelashes Mesh",
+   "verts": 1128,
+   "carried": true,
+   "shape_keys_source": 51,
+   "shape_keys_carried": 51
+  },
+  {
+   "mesh": "Hairs Mesh",
+   "verts": 10892,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "Heels Mesh",
+   "verts": 4011,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Pussy hair",
+   "verts": 23424,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Realistick brows",
+   "verts": 45540,
+   "carried": true,
+   "shape_keys_source": 2,
+   "shape_keys_carried": 2
+  },
+  {
+   "mesh": "Shorts",
+   "verts": 18155,
+   "carried": true,
+   "shape_keys_source": 2,
+   "shape_keys_carried": 2
+  },
+  {
+   "mesh": "T-shirt",
+   "verts": 9620,
+   "carried": true,
+   "shape_keys_source": 2,
+   "shape_keys_carried": 2
+  },
+  {
+   "mesh": "Tear Mesh",
+   "verts": 212,
+   "carried": true,
+   "shape_keys_source": 49,
+   "shape_keys_carried": 49
+  }
+ ],
+ "stripped_scene_geometry": [
+  {
+   "name": "GZM_Ball",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "GZM_Cone",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "GZM_Cube",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "GZM_Foot",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_Knuckle",
+   "type": "MESH",
+   "verts": 18
+  },
+  {
+   "name": "GZM_MJaw",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_MTongue",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "GZM_Pectoral",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "Sword",
+   "type": "MESH",
+   "verts": 2080
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_belowJaw",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_browInner.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_browInner.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_browMid.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_browMid.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_browOuter.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_browOuter.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_centerBrow",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_cheekLower.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_cheekLower.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_cheekUpper.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_cheekUpper.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_chin",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_ear.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_ear.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_foot_ik.L",
+   "type": "MESH",
+   "verts": 64
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_foot_ik.R",
+   "type": "MESH",
+   "verts": 64
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_gaze",
+   "type": "MESH",
+   "verts": 76
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_gaze.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_gaze.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_jawClench.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_jawClench.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_lipBelow",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_lipBelowNose.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_lipBelowNose.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_lipCorner.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_lipCorner.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_lipLowerInner.L",
+   "type": "MESH",
+   "verts": 41
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_lipLowerInner.R",
+   "type": "MESH",
+   "verts": 41
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_lipLowerMiddle",
+   "type": "MESH",
+   "verts": 68
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_lipLowerOuter.L",
+   "type": "MESH",
+   "verts": 81
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_lipLowerOuter.R",
+   "type": "MESH",
+   "verts": 81
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_lipNasolabialCrease.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_lipNasolabialCrease.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_lipUpperInner.L",
+   "type": "MESH",
+   "verts": 41
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_lipUpperInner.R",
+   "type": "MESH",
+   "verts": 41
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_lipUpperMiddle",
+   "type": "MESH",
+   "verts": 68
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_lipUpperOuter.L",
+   "type": "MESH",
+   "verts": 81
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_lipUpperOuter.R",
+   "type": "MESH",
+   "verts": 81
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_midNoseBridge",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_nasolabialLower.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_nasolabialLower.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_nasolabialMiddle.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_nasolabialMiddle.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_nasolabialMouthCorner.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_nasolabialMouthCorner.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_nasolabialUpper.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_nasolabialUpper.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_nose",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_nostril.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_nostril.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_root",
+   "type": "MESH",
+   "verts": 24
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_squintInner.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_squintInner.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_squintOuter.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_squintOuter.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_Tail 1",
+   "type": "MESH",
+   "verts": 2
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_Tail 2",
+   "type": "MESH",
+   "verts": 2
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_Tail 3",
+   "type": "MESH",
+   "verts": 2
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_Tail 4",
+   "type": "MESH",
+   "verts": 2
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_Tail 5",
+   "type": "MESH",
+   "verts": 2
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_Tail 6",
+   "type": "MESH",
+   "verts": 2
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_Tail 7",
+   "type": "MESH",
+   "verts": 2
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_Tail 8",
+   "type": "MESH",
+   "verts": 2
+  },
+  {
+   "name": "WGT-Genesis 8.1 Female_Tail 9",
+   "type": "MESH",
+   "verts": 2
+  },
+  {
+   "name": "WGT-rig_chest",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Rig_eye.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-Rig_eye.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_index.01.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_index.01.L.001",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_index.01.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_index.01.R.001",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_index.01_ik.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_f_index.01_ik.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_f_index.01_master.L",
+   "type": "MESH",
+   "verts": 6
+  },
+  {
+   "name": "WGT-rig_f_index.01_master.R",
+   "type": "MESH",
+   "verts": 6
+  },
+  {
+   "name": "WGT-rig_f_index.02.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_index.02.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_index.03.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_index.03.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_middle.01.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_middle.01.L.001",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_middle.01.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_middle.01.R.001",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_middle.01_ik.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_f_middle.01_ik.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_f_middle.01_master.L",
+   "type": "MESH",
+   "verts": 6
+  },
+  {
+   "name": "WGT-rig_f_middle.01_master.R",
+   "type": "MESH",
+   "verts": 6
+  },
+  {
+   "name": "WGT-rig_f_middle.02.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_middle.02.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_middle.03.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_middle.03.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_pinky.01.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_pinky.01.L.001",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_pinky.01.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_pinky.01.R.001",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_pinky.01_ik.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_f_pinky.01_ik.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_f_pinky.01_master.L",
+   "type": "MESH",
+   "verts": 6
+  },
+  {
+   "name": "WGT-rig_f_pinky.01_master.R",
+   "type": "MESH",
+   "verts": 6
+  },
+  {
+   "name": "WGT-rig_f_pinky.02.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_pinky.02.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_pinky.03.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_pinky.03.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_ring.01.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_ring.01.L.001",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_ring.01.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_ring.01.R.001",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_ring.01_ik.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_f_ring.01_ik.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_f_ring.01_master.L",
+   "type": "MESH",
+   "verts": 6
+  },
+  {
+   "name": "WGT-rig_f_ring.01_master.R",
+   "type": "MESH",
+   "verts": 6
+  },
+  {
+   "name": "WGT-rig_f_ring.02.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_ring.02.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_ring.03.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_f_ring.03.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_foot_fk.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_foot_fk.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_foot_heel_ik.L",
+   "type": "MESH",
+   "verts": 52
+  },
+  {
+   "name": "WGT-rig_foot_heel_ik.R",
+   "type": "MESH",
+   "verts": 52
+  },
+  {
+   "name": "WGT-rig_foot_spin_ik.L",
+   "type": "MESH",
+   "verts": 52
+  },
+  {
+   "name": "WGT-rig_foot_spin_ik.R",
+   "type": "MESH",
+   "verts": 52
+  },
+  {
+   "name": "WGT-rig_foot_tweak.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_foot_tweak.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_forearm_fk.L",
+   "type": "MESH",
+   "verts": 34
+  },
+  {
+   "name": "WGT-rig_forearm_fk.R",
+   "type": "MESH",
+   "verts": 34
+  },
+  {
+   "name": "WGT-rig_forearm_tweak.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_forearm_tweak.L.001",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_forearm_tweak.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_forearm_tweak.R.001",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_hand_fk.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_hand_fk.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_hand_ik.L",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-rig_hand_ik.R",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-rig_hand_tweak.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_hand_tweak.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_head",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_hips",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_neck",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_palm.L",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "WGT-rig_palm.R",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "WGT-rig_shin_fk.L",
+   "type": "MESH",
+   "verts": 34
+  },
+  {
+   "name": "WGT-rig_shin_fk.R",
+   "type": "MESH",
+   "verts": 34
+  },
+  {
+   "name": "WGT-rig_shin_tweak.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_shin_tweak.L.001",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_shin_tweak.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_shin_tweak.R.001",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_shoulder.L",
+   "type": "MESH",
+   "verts": 34
+  },
+  {
+   "name": "WGT-rig_shoulder.R",
+   "type": "MESH",
+   "verts": 34
+  },
+  {
+   "name": "WGT-rig_spine_fk",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_spine_fk.001",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_spine_fk.002",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_spine_fk.003",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_spine_fk.004",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_thigh_fk.L",
+   "type": "MESH",
+   "verts": 34
+  },
+  {
+   "name": "WGT-rig_thigh_fk.R",
+   "type": "MESH",
+   "verts": 34
+  },
+  {
+   "name": "WGT-rig_thigh_ik.L",
+   "type": "MESH",
+   "verts": 14
+  },
+  {
+   "name": "WGT-rig_thigh_ik.R",
+   "type": "MESH",
+   "verts": 14
+  },
+  {
+   "name": "WGT-rig_thigh_ik_target.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_thigh_ik_target.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_thigh_parent.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_thigh_parent.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_thigh_tweak.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_thigh_tweak.L.001",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_thigh_tweak.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_thigh_tweak.R.001",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_thumb.01.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_thumb.01.L.001",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_thumb.01.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_thumb.01.R.001",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_thumb.01_ik.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_thumb.01_ik.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_thumb.01_master.L",
+   "type": "MESH",
+   "verts": 6
+  },
+  {
+   "name": "WGT-rig_thumb.01_master.R",
+   "type": "MESH",
+   "verts": 6
+  },
+  {
+   "name": "WGT-rig_thumb.02.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_thumb.02.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_thumb.03.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_thumb.03.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_toe_fk.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_toe_fk.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_toe_ik.L",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_toe_ik.R",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "WGT-rig_torso",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "WGT-rig_tweak_spine",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_tweak_spine.001",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_tweak_spine.002",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_tweak_spine.003",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_tweak_spine.004",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_tweak_spine.005",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_tweak_spine.006",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_upper_arm_fk.L",
+   "type": "MESH",
+   "verts": 34
+  },
+  {
+   "name": "WGT-rig_upper_arm_fk.R",
+   "type": "MESH",
+   "verts": 34
+  },
+  {
+   "name": "WGT-rig_upper_arm_ik.L",
+   "type": "MESH",
+   "verts": 14
+  },
+  {
+   "name": "WGT-rig_upper_arm_ik.R",
+   "type": "MESH",
+   "verts": 14
+  },
+  {
+   "name": "WGT-rig_upper_arm_ik_target.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_upper_arm_ik_target.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_upper_arm_parent.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_upper_arm_parent.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_upper_arm_tweak.L",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_upper_arm_tweak.L.001",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_upper_arm_tweak.R",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_upper_arm_tweak.R.001",
+   "type": "MESH",
+   "verts": 48
+  },
+  {
+   "name": "WGT-rig_VIS_thigh_ik_pole.L",
+   "type": "MESH",
+   "verts": 2
+  },
+  {
+   "name": "WGT-rig_VIS_thigh_ik_pole.R",
+   "type": "MESH",
+   "verts": 2
+  },
+  {
+   "name": "WGT-rig_VIS_upper_arm_ik_pole.L",
+   "type": "MESH",
+   "verts": 2
+  },
+  {
+   "name": "WGT-rig_VIS_upper_arm_ik_pole.R",
+   "type": "MESH",
+   "verts": 2
+  }
+ ],
+ "dropped_other_armature": [],
+ "materials": [
+  {
+   "material": "Anus",
+   "carried": true,
+   "kind": "texture",
+   "image": "Torso_2",
+   "via": "trace",
+   "normal": "G8FBaseTorsoMapB_1002",
+   "faces_in_source": 285,
+   "accounted": false
+  },
+  {
+   "material": "Arms",
+   "carried": true,
+   "kind": "texture",
+   "image": "Arms",
+   "via": "trace",
+   "normal": "G8FBaseArmsMapB_1004",
+   "faces_in_source": 3886,
+   "accounted": false
+  },
+  {
+   "material": "Body",
+   "carried": true,
+   "kind": "texture",
+   "image": "Torso_2",
+   "via": "trace",
+   "normal": "G8FBaseTorsoMapB_1002",
+   "faces_in_source": 2978,
+   "accounted": false
+  },
+  {
+   "material": "Body-5",
+   "carried": true,
+   "kind": "texture",
+   "image": "Body_BaseColor",
+   "via": "trace",
+   "normal": "Body_Normal",
+   "faces_in_source": 922,
+   "accounted": false
+  },
+  {
+   "material": "EyeSocket",
+   "carried": true,
+   "kind": "texture",
+   "image": "Face",
+   "via": "trace",
+   "normal": "G8FBaseFaceMapB_1001",
+   "faces_in_source": 112,
+   "accounted": false
+  },
+  {
+   "material": "Eyebrows_Primary-1.001",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 26960,
+   "accounted": false
+  },
+  {
+   "material": "Eyebrows_Secondary-1.001",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 3400,
+   "accounted": false
+  },
+  {
+   "material": "Eyelashes-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "G8_1FEyelashesNM",
+   "via": "name",
+   "normal": "G8_1FEyelashesNM",
+   "faces_in_source": 438,
+   "accounted": false
+  },
+  {
+   "material": "Face",
+   "carried": true,
+   "kind": "texture",
+   "image": "Face",
+   "via": "trace",
+   "normal": "G8FBaseFaceMapB_1001",
+   "faces_in_source": 2022,
+   "accounted": false
+  },
+  {
+   "material": "Fingernails",
+   "carried": true,
+   "kind": "texture",
+   "image": "Arms",
+   "via": "trace",
+   "normal": "G8FBaseArmsMapB_1004",
+   "faces_in_source": 560,
+   "accounted": false
+  },
+  {
+   "material": "Hair-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Hair_Color",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 9416,
+   "accounted": false
+  },
+  {
+   "material": "Hairs1-1",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 650,
+   "accounted": false
+  },
+  {
+   "material": "Hairs2-1",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 8330,
+   "accounted": false
+  },
+  {
+   "material": "Legs",
+   "carried": true,
+   "kind": "texture",
+   "image": "Legs",
+   "via": "trace",
+   "normal": "G8FBaseLegsMapB_1003",
+   "faces_in_source": 3364,
+   "accounted": false
+  },
+  {
+   "material": "Lips",
+   "carried": true,
+   "kind": "texture",
+   "image": "Face",
+   "via": "trace",
+   "normal": "G8FBaseFaceMapB_1001",
+   "faces_in_source": 170,
+   "accounted": false
+  },
+  {
+   "material": "Outfit-2",
+   "carried": true,
+   "kind": "texture",
+   "image": "Outfit_BaseColor",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 7908,
+   "accounted": false
+  },
+  {
+   "material": "Outfit-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "Outfit_BaseColor",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 28235,
+   "accounted": false
+  },
+  {
+   "material": "Pussy",
+   "carried": true,
+   "kind": "texture",
+   "image": "Torso_2",
+   "via": "trace",
+   "normal": "G8FBaseTorsoMapB_1002",
+   "faces_in_source": 1953,
+   "accounted": false
+  },
+  {
+   "material": "Tail",
+   "carried": true,
+   "kind": "texture",
+   "image": "Tail",
+   "via": "trace",
+   "normal": "Body_Roughness",
+   "faces_in_source": 1218,
+   "accounted": false
+  },
+  {
+   "material": "Tear-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "G8_1TearOpacity",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 164,
+   "accounted": false
+  },
+  {
+   "material": "Teeth",
+   "carried": true,
+   "kind": "texture",
+   "image": "G8FBaseMouthMapD_1005",
+   "via": "trace",
+   "normal": "G8FBaseMouthMapB_1005",
+   "faces_in_source": 2058,
+   "accounted": false
+  },
+  {
+   "material": "Tiny Iris 1.3 (Simple Blackout)",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 272,
+   "accounted": false
+  },
+  {
+   "material": "Tiny Sclera 1.3 (Simple Blackout)",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 480,
+   "accounted": false
+  },
+  {
+   "material": "Toenails",
+   "carried": true,
+   "kind": "texture",
+   "image": "Legs",
+   "via": "trace",
+   "normal": "G8FBaseLegsMapB_1003",
+   "faces_in_source": 418,
+   "accounted": false
+  }
+ ],
+ "images": [
+  {
+   "image": "Arms",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "ArmsN",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Body_BaseColor",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Body_Normal",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Body_Roughness",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Face",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "FaceN",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "G8FBaseArmsMapB_1004",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "G8FBaseArmsMapS_1004",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "G8FBaseFaceMapB_1001",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "G8FBaseFaceMapS_1001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "G8FBaseLegsMapB_1003",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "G8FBaseLegsMapS_1003",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "G8FBaseMouthMapB_1005",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "G8FBaseMouthMapD_1005",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "G8FBaseTorsoMapB_1002",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "G8FBaseTorsoMapS_1002",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "G8_1FEyelashesNM",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "G8_1FEyelashesO",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "G8_1TearOpacity",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Hair_Color",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Hair_Opacity",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Legs",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "LegsN",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Outfit_BaseColor",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Outfit_Opacity",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Tail",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "TorsoN",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Torso_2",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "\u0410\u0434\u0438\u043a 3 \u043f\u043e\u043b\u043e\u0441\u043a\u0438",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    0,
+    0
+   ],
+   "exists_in_source": false
+  }
+ ],
+ "package_only_files": [
+  "Eyes B.jpg",
+  "G8FBaseEyesB_1007.jpg",
+  "textures/Eyes B.jpg",
+  "textures/G8FBaseEyesB_1007.jpg",
+  "textures/\udc80\udca4\udca8\udcaa 3 \udcaf\udcae\udcab\udcae\u1aa8.png",
+  "\udc80\udca4\udca8\udcaa 3 \udcaf\udcae\udcab\udcae\u1aa8.png"
+ ],
+ "export_missing": [],
+ "accounted_not_carried": [
+  "ArmsN",
+  "FaceN",
+  "G8FBaseArmsMapS_1004",
+  "G8FBaseFaceMapS_1001",
+  "G8FBaseLegsMapS_1003",
+  "G8FBaseTorsoMapS_1002",
+  "G8_1FEyelashesO",
+  "Hair_Opacity",
+  "LegsN",
+  "Outfit_Opacity",
+  "TorsoN"
+ ],
+ "source_missing": [
+  "texture file absent from source: \u0410\u0434\u0438\u043a 3 \u043f\u043e\u043b\u043e\u0441\u043a\u0438 (/home/hatch/workspace/gta6-sports-league-mod/downloads/textures/\u0410\u0434\u0438\u043a 3 \u043f\u043e\u043b\u043e\u0441\u043a\u0438.png)"
+ ],
+ "notes": [],
+ "retargeted_armatures": {},
+ "pos_retargeted_armatures": {},
+ "retargeted_meshes": [],
+ "attachment_reskin": [],
+ "bone_parent_skinned": [
+  {
+   "name": "Eye L",
+   "bone": "eye.L"
+  },
+  {
+   "name": "Eye R",
+   "bone": "eye.R"
+  }
+ ],
+ "rename_conflicts": {}
+}

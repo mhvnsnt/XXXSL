@@ -1,0 +1,243 @@
+{
+ "slug": "esau",
+ "source_blend": "/home/hatch/workspace/.girlwork/wired/esau_wired.blend",
+ "glb": "esau.glb",
+ "glb_bytes": 36483828,
+ "height_m": 1.898,
+ "armature": "FemDEsauCompTail_ARM",
+ "armature_bones_source": 91,
+ "glb_bones": 92,
+ "bone_renames": {
+  "bip_neck": "neck_01",
+  "bip_head": "Head",
+  "bip_toe_R": "ball_r",
+  "bip_toe_L": "ball_l",
+  "bip_hand_L": "hand_l",
+  "bip_hand_R": "hand_r",
+  "bip_knee_R": "calf_r",
+  "bip_foot_R": "foot_r",
+  "bip_knee_L": "calf_l",
+  "bip_foot_L": "foot_l",
+  "bip_pelvis": "pelvis",
+  "bip_spine_0": "spine_01",
+  "bip_spine_1": "spine_02",
+  "bip_spine_2": "spine_03",
+  "bip_thigh_R": "thigh_r",
+  "bip_thigh_L": "thigh_l",
+  "bip_collar_L": "clavicle_l",
+  "bip_Index_0_L": "index_01_l",
+  "bip_Index_1_L": "index_02_l",
+  "bip_Index_2_L": "index_03_l",
+  "bip_thumb_0_L": "thumb_01_l",
+  "bip_thumb_1_L": "thumb_02_l",
+  "bip_thumb_2_L": "thumb_03_l",
+  "bip_pinky_0_L": "pinky_01_l",
+  "bip_pinky_1_L": "pinky_02_l",
+  "bip_pinky_2_L": "pinky_03_l",
+  "bip_collar_R": "clavicle_r",
+  "bip_Index_0_R": "index_01_r",
+  "bip_Index_1_R": "index_02_r",
+  "bip_Index_2_R": "index_03_r",
+  "bip_thumb_0_R": "thumb_01_r",
+  "bip_thumb_1_R": "thumb_02_r",
+  "bip_thumb_2_R": "thumb_03_r",
+  "bip_pinky_0_R": "pinky_01_r",
+  "bip_pinky_1_R": "pinky_02_r",
+  "bip_pinky_2_R": "pinky_03_r",
+  "bip_middle_0_L": "middle_01_l",
+  "bip_middle_1_L": "middle_02_l",
+  "bip_middle_2_L": "middle_03_l",
+  "bip_middle_0_R": "middle_01_r",
+  "bip_middle_1_R": "middle_02_r",
+  "bip_middle_2_R": "middle_03_r",
+  "bip_upperArm_L": "upperarm_l",
+  "bip_lowerArm_L": "lowerarm_l",
+  "bip_upperArm_R": "upperarm_r",
+  "bip_lowerArm_R": "lowerarm_r"
+ },
+ "core_coverage": [
+  "pelvis",
+  "spine_01",
+  "spine_02",
+  "spine_03",
+  "neck_01",
+  "Head",
+  "clavicle_l",
+  "upperarm_l",
+  "lowerarm_l",
+  "hand_l",
+  "clavicle_r",
+  "upperarm_r",
+  "lowerarm_r",
+  "hand_r",
+  "thigh_l",
+  "calf_l",
+  "foot_l",
+  "ball_l",
+  "thigh_r",
+  "calf_r",
+  "foot_r",
+  "ball_r"
+ ],
+ "meshes": [
+  {
+   "mesh": "blank",
+   "verts": 22011,
+   "carried": true,
+   "shape_keys_source": 58,
+   "shape_keys_carried": 58
+  },
+  {
+   "mesh": "blank.001",
+   "verts": 22011,
+   "carried": true,
+   "shape_keys_source": 58,
+   "shape_keys_carried": 58
+  },
+  {
+   "mesh": "Body.dmx",
+   "verts": 22317,
+   "carried": true,
+   "shape_keys_source": 54,
+   "shape_keys_carried": 54
+  },
+  {
+   "mesh": "BodyHDTail.dmx",
+   "verts": 22317,
+   "carried": true,
+   "shape_keys_source": 54,
+   "shape_keys_carried": 54
+  },
+  {
+   "mesh": "Hair.dmx",
+   "verts": 16075,
+   "carried": true,
+   "shape_keys_source": 2,
+   "shape_keys_carried": 2
+  }
+ ],
+ "stripped_scene_geometry": [
+  {
+   "name": "FemDEsau_ARM",
+   "type": "ARMATURE",
+   "verts": 0
+  }
+ ],
+ "dropped_other_armature": [],
+ "materials": [
+  {
+   "material": "Body",
+   "carried": true,
+   "kind": "texture",
+   "image": "Body.png",
+   "via": "trace",
+   "normal": "BodyN.png",
+   "faces_in_source": 116080,
+   "accounted": false
+  },
+  {
+   "material": "Eye",
+   "carried": true,
+   "kind": "texture",
+   "image": "Eyes.png",
+   "via": "trace",
+   "normal": "EyesN.png",
+   "faces_in_source": 2432,
+   "accounted": false
+  },
+  {
+   "material": "Hair",
+   "carried": true,
+   "kind": "texture",
+   "image": "Hair.png",
+   "via": "trace",
+   "normal": "HairN.png",
+   "faces_in_source": 22052,
+   "accounted": false
+  }
+ ],
+ "images": [
+  {
+   "image": "Body.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "BodyN.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Eyes.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "EyesN.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Hair.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "HairN.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  }
+ ],
+ "package_only_files": [],
+ "export_missing": [],
+ "accounted_not_carried": [],
+ "source_missing": [],
+ "notes": [],
+ "retargeted_armatures": {
+  "FemDEsau_ARM": "FemDEsauCompTail_ARM"
+ },
+ "extra_skeletons": [
+  "FemDEsauHair_ARM"
+ ],
+ "extra_skeleton_meshes": [
+  "Hair.dmx"
+ ],
+ "pos_retargeted_armatures": {},
+ "retargeted_meshes": [
+  "blank",
+  "Body.dmx"
+ ],
+ "attachment_reskin": [],
+ "bone_parent_skinned": [],
+ "rename_conflicts": {}
+}

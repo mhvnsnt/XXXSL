@@ -1,0 +1,2 @@
+
+VENDORING NOTE (Siren League): assets/textures/tile/tile_12/Tiles012_1K-JPG.blend is NOT vendored here - a .blend file in a scanned folder makes Godot query the Blender path during import, which fails headless and silently aborts the whole project reimport. The .blend is texture source material only (its exported JPGs are vendored beside it) and remains untouched in from_repos/openfairway/.

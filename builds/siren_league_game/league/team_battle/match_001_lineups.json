@@ -1,0 +1,208 @@
+{
+ "match_id": "match_001",
+ "title": "MATCH 1 \u2014 Atlanta Alphas vs Los Angeles HellHounds (Team Route Battle)",
+ "source": "matches/match_001/match.json \u2014 football squads (starters then bench) are the rotation order for both attack and defense; independent pointers per role.",
+ "rules": {
+  "max_reps": 8,
+  "swap_every": 2,
+  "target_score": 5,
+  "overtime_jump_balls": 5,
+  "scoring": "SLF documented (0.1.3): every rep produces a point \u2014 a score or broken tackle scores for the attacking team; a slam or drag-down stop scores for the defending team. First to 5 wins at any moment; most points after 8 reps wins; a tie goes to sudden-death jump balls, draw after 5 dead jump balls (SLF 0.1.5)."
+ },
+ "teams": [
+  {
+   "team": "Atlanta Alphas",
+   "display_name": "Atlanta Alphas",
+   "captain": "Rosa Delgado",
+   "rotation": [
+    {
+     "name": "Rosa Delgado",
+     "height_scale": 1.0,
+     "football_position": "QB (starter)"
+    },
+    {
+     "name": "Coral Reyes",
+     "height_scale": 1.0,
+     "football_position": "RB (starter)"
+    },
+    {
+     "name": "Summer Brooks",
+     "height_scale": 1.0,
+     "football_position": "WR (starter)"
+    },
+    {
+     "name": "Lexi Lane",
+     "height_scale": 0.97,
+     "football_position": "WR (starter)"
+    },
+    {
+     "name": "Jinx",
+     "height_scale": 0.98,
+     "football_position": "WR/DB (starter)"
+    },
+    {
+     "name": "Ruby Hart",
+     "height_scale": 1.02,
+     "football_position": "TE (starter)"
+    },
+    {
+     "name": "Bayonetta",
+     "height_scale": 1.1,
+     "football_position": "TE (starter)"
+    },
+    {
+     "name": "Brenda \"Brick\" Mason",
+     "height_scale": 1.03,
+     "football_position": "Line (starter)"
+    },
+    {
+     "name": "Diamond Cole",
+     "height_scale": 1.0,
+     "football_position": "Line/utility (starter)"
+    },
+    {
+     "name": "Tifa Lockhart",
+     "height_scale": 1.0,
+     "football_position": "Line (starter)"
+    },
+    {
+     "name": "Marisa",
+     "height_scale": 1.06,
+     "football_position": "Line (starter)"
+    },
+    {
+     "name": "Tara Vale",
+     "height_scale": 0.98,
+     "football_position": "Utility/sub"
+    },
+    {
+     "name": "Laura Matsuda",
+     "height_scale": 1.0,
+     "football_position": "Bench (all-rounder)"
+    },
+    {
+     "name": "Master Raven",
+     "height_scale": 1.04,
+     "football_position": "Bench (all-rounder)"
+    },
+    {
+     "name": "Black Widow",
+     "height_scale": 1.0,
+     "football_position": "Bench (all-rounder)"
+    },
+    {
+     "name": "Wonder Woman",
+     "height_scale": 1.15,
+     "football_position": "Bench (tall)"
+    },
+    {
+     "name": "Menat",
+     "height_scale": 0.9,
+     "football_position": "Bench (petite)"
+    },
+    {
+     "name": "Lara Croft",
+     "height_scale": 1.0,
+     "football_position": "Bench (all-rounder)"
+    }
+   ]
+  },
+  {
+   "team": "The HellHounds",
+   "display_name": "Los Angeles HellHounds",
+   "captain": "Karlach",
+   "rotation": [
+    {
+     "name": "Karlach",
+     "height_scale": 1.15,
+     "football_position": "QB (starter)"
+    },
+    {
+     "name": "Millie",
+     "height_scale": 0.88,
+     "football_position": "RB (starter)"
+    },
+    {
+     "name": "Malevola",
+     "height_scale": 1.06,
+     "football_position": "WR (starter)"
+    },
+    {
+     "name": "Succubus 4K",
+     "height_scale": 1.02,
+     "football_position": "WR (starter)"
+    },
+    {
+     "name": "Lilith (Diablo 4 v2.0)",
+     "height_scale": 1.08,
+     "football_position": "TE (starter)"
+    },
+    {
+     "name": "Lilith REWORK (Diablo 4)",
+     "height_scale": 1.16,
+     "football_position": "Line (starter)"
+    },
+    {
+     "name": "Mileena",
+     "height_scale": 1.02,
+     "football_position": "Line/edge (starter)"
+    },
+    {
+     "name": "She-Hulk",
+     "height_scale": 1.12,
+     "football_position": "Line (starter)"
+    },
+    {
+     "name": "Thrud",
+     "height_scale": 1.14,
+     "football_position": "Line (starter)"
+    },
+    {
+     "name": "Lady Dimitrescu",
+     "height_scale": 1.28,
+     "football_position": "Deep threat (jump-ball) (starter)"
+    },
+    {
+     "name": "Female Dark Esau (Shesau)",
+     "height_scale": 0.98,
+     "football_position": "Edge (starter) (starter)"
+    },
+    {
+     "name": "Day of the Dead Baker",
+     "height_scale": 1.0,
+     "football_position": "Bench"
+    },
+    {
+     "name": "Cerberus",
+     "height_scale": 0.98,
+     "football_position": "Bench"
+    },
+    {
+     "name": "Lucifer",
+     "height_scale": 1.06,
+     "football_position": "Bench"
+    },
+    {
+     "name": "Beelzebub",
+     "height_scale": 1.0,
+     "football_position": "Bench"
+    },
+    {
+     "name": "Hsien-Ko",
+     "height_scale": 0.99,
+     "football_position": "Bench"
+    },
+    {
+     "name": "Selene (Underworld)",
+     "height_scale": 1.02,
+     "football_position": "Bench"
+    },
+    {
+     "name": "Evelynn",
+     "height_scale": 1.0,
+     "football_position": "Bench"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,510 @@
+{
+ "slug": "selene",
+ "source_blend": "/home/hatch/workspace/.girlwork/wired/selene_rigged.blend",
+ "glb": "selene.glb",
+ "glb_bytes": 28068684,
+ "height_m": 1.702,
+ "armature": "Armature",
+ "armature_bones_source": 55,
+ "glb_bones": 55,
+ "bone_renames": {},
+ "core_coverage": [
+  "pelvis",
+  "spine_01",
+  "spine_02",
+  "neck_01",
+  "Head",
+  "clavicle_l",
+  "upperarm_l",
+  "lowerarm_l",
+  "hand_l",
+  "clavicle_r",
+  "upperarm_r",
+  "lowerarm_r",
+  "hand_r",
+  "thigh_l",
+  "calf_l",
+  "foot_l",
+  "ball_l",
+  "thigh_r",
+  "calf_r",
+  "foot_r",
+  "ball_r"
+ ],
+ "meshes": [
+  {
+   "mesh": "abdomen",
+   "verts": 18347,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "chest",
+   "verts": 15096,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "head",
+   "verts": 38284,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "hip",
+   "verts": 5682,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lButtock",
+   "verts": 844,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lCollar",
+   "verts": 2049,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "leftEye",
+   "verts": 1162,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lFoot",
+   "verts": 4598,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lForeArm",
+   "verts": 480,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lHand",
+   "verts": 1805,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lIndex1",
+   "verts": 401,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lIndex2",
+   "verts": 226,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lIndex3",
+   "verts": 594,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lMid1",
+   "verts": 332,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lMid2",
+   "verts": 280,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lMid3",
+   "verts": 564,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lPinky1",
+   "verts": 229,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lPinky2",
+   "verts": 224,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lPinky3",
+   "verts": 586,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lRing1",
+   "verts": 299,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lRing2",
+   "verts": 296,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lRing3",
+   "verts": 629,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lShin",
+   "verts": 6686,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lShldr",
+   "verts": 641,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lThigh",
+   "verts": 515,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lThumb1",
+   "verts": 363,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lThumb2",
+   "verts": 346,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lThumb3",
+   "verts": 583,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "lToe",
+   "verts": 1077,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "neck",
+   "verts": 841,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rButtock",
+   "verts": 844,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rCollar",
+   "verts": 2044,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rFoot",
+   "verts": 4598,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rForeArm",
+   "verts": 480,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rHand",
+   "verts": 1805,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rightEye",
+   "verts": 1162,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rIndex1",
+   "verts": 401,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rIndex2",
+   "verts": 226,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rIndex3",
+   "verts": 594,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rMid1",
+   "verts": 332,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rMid2",
+   "verts": 280,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rMid3",
+   "verts": 564,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rPinky1",
+   "verts": 229,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rPinky2",
+   "verts": 224,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rPinky3",
+   "verts": 586,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rRing1",
+   "verts": 299,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rRing2",
+   "verts": 296,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rRing3",
+   "verts": 629,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rShin",
+   "verts": 6686,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rShldr",
+   "verts": 641,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rThigh",
+   "verts": 515,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rThumb1",
+   "verts": 363,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rThumb2",
+   "verts": 346,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rThumb3",
+   "verts": 583,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "rToe",
+   "verts": 1077,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  }
+ ],
+ "stripped_scene_geometry": [],
+ "dropped_other_armature": [],
+ "materials": [
+  {
+   "material": "SeleneBody",
+   "carried": true,
+   "kind": "texture",
+   "image": "selenne-Body-1.jpg",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 12878,
+   "accounted": false
+  },
+  {
+   "material": "SeleneCatsuit",
+   "carried": true,
+   "kind": "texture",
+   "image": "catsuit color_1001_Diffuse.jpg",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 40108,
+   "accounted": false
+  },
+  {
+   "material": "SeleneHead",
+   "carried": true,
+   "kind": "texture",
+   "image": "selenne-Head-1.jpg",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 16842,
+   "accounted": false
+  },
+  {
+   "material": "SelenePlain",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 55240,
+   "accounted": false
+  }
+ ],
+ "images": [
+  {
+   "image": "catsuit color_1001_Diffuse.jpg",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "selenne-Body-1.jpg",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1875,
+    2500
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "selenne-Head-1.jpg",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1500,
+    1020
+   ],
+   "exists_in_source": true
+  }
+ ],
+ "package_only_files": [],
+ "export_missing": [],
+ "accounted_not_carried": [],
+ "source_missing": [],
+ "notes": [],
+ "retargeted_armatures": {},
+ "extra_skeletons": [],
+ "extra_skeleton_meshes": [],
+ "pos_retargeted_armatures": {},
+ "retargeted_meshes": [],
+ "attachment_reskin": [],
+ "bone_parent_skinned": [],
+ "rename_conflicts": {}
+}

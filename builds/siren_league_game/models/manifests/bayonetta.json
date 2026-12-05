@@ -1,0 +1,1582 @@
+{
+ "slug": "bayonetta",
+ "source_blend": "/home/hatch/workspace/gta6-sports-league-mod/renders/gallery_work/bayonetta/bayonetta 1.1 model.blend",
+ "glb": "bayonetta.glb",
+ "glb_bytes": 277621856,
+ "height_m": 1.93,
+ "armature": "Genesis 8 Female",
+ "armature_bones_source": 352,
+ "glb_bones": 203,
+ "bone_renames": {
+  "neck": "neck_01",
+  "head": "Head",
+  "toe.L": "ball_l",
+  "toe.R": "ball_r",
+  "spine": "spine_01",
+  "chest": "spine_02",
+  "hand.L": "hand_l",
+  "shin.L": "calf_l",
+  "foot.L": "foot_l",
+  "hand.R": "hand_r",
+  "shin.R": "calf_r",
+  "foot.R": "foot_r",
+  "chest-1": "spine_03",
+  "thigh.L": "thigh_l",
+  "thigh.R": "thigh_r",
+  "forearm.L": "lowerarm_l",
+  "thumb.01.L": "thumb_01_l",
+  "thumb.02.L": "thumb_02_l",
+  "thumb.03.L": "thumb_03_l",
+  "f_ring.01.L": "ring_01_l",
+  "f_ring.02.L": "ring_02_l",
+  "f_ring.03.L": "ring_03_l",
+  "forearm.R": "lowerarm_r",
+  "thumb.01.R": "thumb_01_r",
+  "thumb.02.R": "thumb_02_r",
+  "thumb.03.R": "thumb_03_r",
+  "f_ring.01.R": "ring_01_r",
+  "f_ring.02.R": "ring_02_r",
+  "f_ring.03.R": "ring_03_r",
+  "clavicle.L": "clavicle_l",
+  "clavicle.R": "clavicle_r",
+  "upper_arm.L": "upperarm_l",
+  "f_index.01.L": "index_01_l",
+  "f_index.02.L": "index_02_l",
+  "f_index.03.L": "index_03_l",
+  "f_pinky.01.L": "pinky_01_l",
+  "f_pinky.02.L": "pinky_02_l",
+  "f_pinky.03.L": "pinky_03_l",
+  "upper_arm.R": "upperarm_r",
+  "f_index.01.R": "index_01_r",
+  "f_index.02.R": "index_02_r",
+  "f_index.03.R": "index_03_r",
+  "f_pinky.01.R": "pinky_01_r",
+  "f_pinky.02.R": "pinky_02_r",
+  "f_pinky.03.R": "pinky_03_r",
+  "f_middle.01.L": "middle_01_l",
+  "f_middle.02.L": "middle_02_l",
+  "f_middle.03.L": "middle_03_l",
+  "f_middle.01.R": "middle_01_r",
+  "f_middle.02.R": "middle_02_r",
+  "f_middle.03.R": "middle_03_r"
+ },
+ "core_coverage": [
+  "pelvis",
+  "spine_01",
+  "spine_02",
+  "spine_03",
+  "neck_01",
+  "Head",
+  "clavicle_l",
+  "upperarm_l",
+  "lowerarm_l",
+  "hand_l",
+  "clavicle_r",
+  "upperarm_r",
+  "lowerarm_r",
+  "hand_r",
+  "thigh_l",
+  "calf_l",
+  "foot_l",
+  "ball_l",
+  "thigh_r",
+  "calf_r",
+  "foot_r",
+  "ball_r"
+ ],
+ "meshes": [
+  {
+   "mesh": "27_jewelCBack_0.6_0_0.079",
+   "verts": 1933,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Bayonetta Summoning FormEyebrow",
+   "verts": 4389,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "Bayonetta Summoning FormEyebrow.001",
+   "verts": 265,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Bayonetta Summoning FormEyes.002",
+   "verts": 363,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Bayonetta Summoning FormEyes.003",
+   "verts": 363,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Bayonetta Summoning FormGlassesGlass",
+   "verts": 3928,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Bayonetta Summoning FormSuitLower.034",
+   "verts": 16913,
+   "carried": true,
+   "shape_keys_source": 420,
+   "shape_keys_carried": 420
+  },
+  {
+   "mesh": "Bayonetta Summoning FormSuitLower.096",
+   "verts": 14782,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Genesis 8 Female Eyelashes",
+   "verts": 464,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Genesis 8 Female Mesh.005",
+   "verts": 17979,
+   "carried": true,
+   "shape_keys_source": 507,
+   "shape_keys_carried": 507
+  },
+  {
+   "mesh": "GP_Hair 1",
+   "verts": 23424,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  }
+ ],
+ "stripped_scene_geometry": [
+  {
+   "name": "cs_eyelid2",
+   "type": "MESH",
+   "verts": 20
+  },
+  {
+   "name": "GZM_Ball",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "GZM_Ball010End",
+   "type": "MESH",
+   "verts": 26
+  },
+  {
+   "name": "GZM_Ball025",
+   "type": "MESH",
+   "verts": 26
+  },
+  {
+   "name": "GZM_Ball025End",
+   "type": "MESH",
+   "verts": 26
+  },
+  {
+   "name": "GZM_Circle",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "GZM_Circle025",
+   "type": "MESH",
+   "verts": 38
+  },
+  {
+   "name": "GZM_CircleChest",
+   "type": "MESH",
+   "verts": 68
+  },
+  {
+   "name": "GZM_CircleHips",
+   "type": "MESH",
+   "verts": 68
+  },
+  {
+   "name": "GZM_CircleSpine",
+   "type": "MESH",
+   "verts": 68
+  },
+  {
+   "name": "GZM_Cone",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "GZM_CrownHips",
+   "type": "MESH",
+   "verts": 64
+  },
+  {
+   "name": "GZM_Cube",
+   "type": "EMPTY",
+   "verts": 0
+  },
+  {
+   "name": "GZM_Cube025",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "GZM_Ellipse",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "GZM_FaceHead",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "GZM_FaceJaw",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "GZM_Foot",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_FootIK",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "GZM_FootRev",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "GZM_Gaze",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "GZM_Hand",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_HandIK",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "GZM_Head",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_Jaw",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_Knuckle",
+   "type": "MESH",
+   "verts": 18
+  },
+  {
+   "name": "GZM_LoLid",
+   "type": "MESH",
+   "verts": 12
+  },
+  {
+   "name": "GZM_Master",
+   "type": "MESH",
+   "verts": 43
+  },
+  {
+   "name": "GZM_Neck",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_Pectoral",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_Root",
+   "type": "MESH",
+   "verts": 32
+  },
+  {
+   "name": "GZM_Shoulder",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "GZM_Toe",
+   "type": "MESH",
+   "verts": 16
+  },
+  {
+   "name": "GZM_ToeRev",
+   "type": "MESH",
+   "verts": 4
+  },
+  {
+   "name": "GZM_Tongue",
+   "type": "MESH",
+   "verts": 8
+  },
+  {
+   "name": "GZM_UpLid",
+   "type": "MESH",
+   "verts": 12
+  }
+ ],
+ "dropped_other_armature": [],
+ "materials": [
+  {
+   "material": "24_shoes_0.6_0_0",
+   "carried": true,
+   "kind": "texture",
+   "image": "shoes_dif.tga",
+   "via": "trace",
+   "normal": "shoes_nrm.tga",
+   "faces_in_source": 3453,
+   "accounted": false
+  },
+  {
+   "material": "27_jewelCBack_0.6_0_0",
+   "carried": true,
+   "kind": "texture",
+   "image": "jewels_dif.tga",
+   "via": "trace",
+   "normal": "jewels_nrm.tga",
+   "faces_in_source": 139,
+   "accounted": false
+  },
+  {
+   "material": "27_jewelD_0.6_0_0",
+   "carried": true,
+   "kind": "texture",
+   "image": "jewels_dif.tga",
+   "via": "trace",
+   "normal": "jewels_nrm.tga",
+   "faces_in_source": 17,
+   "accounted": false
+  },
+  {
+   "material": "Arms-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "arms texture copia",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 3886,
+   "accounted": false
+  },
+  {
+   "material": "Cornea-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "G8FBaseEyesB_1007",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 64,
+   "accounted": false
+  },
+  {
+   "material": "Ears-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "Face_Jessie_B.jpg",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 434,
+   "accounted": false
+  },
+  {
+   "material": "EyeMoisture-4",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 216,
+   "accounted": false
+  },
+  {
+   "material": "EyeMoisture-5",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 100,
+   "accounted": false
+  },
+  {
+   "material": "EyeSocket-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "face texture",
+   "via": "trace",
+   "normal": "G8FBaseFaceMapB_1001",
+   "faces_in_source": 112,
+   "accounted": false
+  },
+  {
+   "material": "Eyelashes-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "G8FBaseEyelashes_1006",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 252,
+   "accounted": false
+  },
+  {
+   "material": "Face-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "face texture",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 1588,
+   "accounted": false
+  },
+  {
+   "material": "Fingernails-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "arms texture copia",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 560,
+   "accounted": false
+  },
+  {
+   "material": "GP_Labia Minora-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Torso_Jessie_B.jpg",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 886,
+   "accounted": false
+  },
+  {
+   "material": "GP_Rectum-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Torso_Jessie_B.jpg",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 289,
+   "accounted": false
+  },
+  {
+   "material": "GP_Torso-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Torso_Jessie_B.jpg",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 196,
+   "accounted": false
+  },
+  {
+   "material": "GP_Torso_Back-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Torso_Jessie_B.jpg",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 285,
+   "accounted": false
+  },
+  {
+   "material": "GP_Vagina-1",
+   "carried": true,
+   "kind": "texture",
+   "image": "Torso_Jessie_B.jpg",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 582,
+   "accounted": false
+  },
+  {
+   "material": "Hairs1-1",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 650,
+   "accounted": false
+  },
+  {
+   "material": "Hairs2-1",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 8330,
+   "accounted": false
+  },
+  {
+   "material": "Helmet_M_StraightA.002",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 131,
+   "accounted": false
+  },
+  {
+   "material": "Helmet_M_TextureB1.002",
+   "carried": true,
+   "kind": "texture",
+   "image": "Bayonetta6HairA.png.001",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 468,
+   "accounted": false
+  },
+  {
+   "material": "Irises-3",
+   "carried": false,
+   "kind": "texture",
+   "image": "G8FBaseEyes01_1007",
+   "via": "trace",
+   "normal": "G8FBaseEyesB_1007",
+   "faces_in_source": 0,
+   "accounted": true
+  },
+  {
+   "material": "Legs-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "leg texture copia",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 3364,
+   "accounted": false
+  },
+  {
+   "material": "Lips-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "Face_Jessie_B.jpg",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 170,
+   "accounted": false
+  },
+  {
+   "material": "M_Accs",
+   "carried": true,
+   "kind": "texture",
+   "image": "Bayonetta3DefaultAccAO.png",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 4449,
+   "accounted": false
+  },
+  {
+   "material": "M_Mayuge1",
+   "carried": true,
+   "kind": "texture",
+   "image": "pl0013_5.png.002",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 456,
+   "accounted": false
+  },
+  {
+   "material": "M_NewCloth.001",
+   "carried": true,
+   "kind": "texture",
+   "image": "Bayonetta3DefaultBodyAO.png.001",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 22958,
+   "accounted": false
+  },
+  {
+   "material": "M_Ribon.002",
+   "carried": true,
+   "kind": "texture",
+   "image": "Bayonetta3DefaultLaceN.png.001",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 224,
+   "accounted": false
+  },
+  {
+   "material": "Material00.001",
+   "carried": true,
+   "kind": "texture",
+   "image": "Bayonetta3DefaultClockN.png.001",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 120,
+   "accounted": false
+  },
+  {
+   "material": "Material01.002",
+   "carried": true,
+   "kind": "texture",
+   "image": "Bayonetta3DefaultClockGemD.png.001",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 460,
+   "accounted": false
+  },
+  {
+   "material": "Material082",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 3952,
+   "accounted": false
+  },
+  {
+   "material": "Material093.001",
+   "carried": true,
+   "kind": "texture",
+   "image": "Bayonetta6HairA.png.001",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 298,
+   "accounted": false
+  },
+  {
+   "material": "Material114.001",
+   "carried": true,
+   "kind": "flat_no_texture_in_source",
+   "image": null,
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 216,
+   "accounted": false
+  },
+  {
+   "material": "Material140.001",
+   "carried": false,
+   "kind": "texture",
+   "image": "pl0013_5.png.001",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 0,
+   "accounted": true
+  },
+  {
+   "material": "Mouth-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "G8FBaseMouthMapD_1005",
+   "via": "trace",
+   "normal": "G8FBaseMouthMapB_1005",
+   "faces_in_source": 978,
+   "accounted": false
+  },
+  {
+   "material": "Pupils-3",
+   "carried": false,
+   "kind": "texture",
+   "image": "G8FBaseEyes01_1007",
+   "via": "trace",
+   "normal": "G8FBaseEyesB_1007",
+   "faces_in_source": 0,
+   "accounted": true
+  },
+  {
+   "material": "Sclera-3",
+   "carried": false,
+   "kind": "texture",
+   "image": "G8FBaseEyes01_1007",
+   "via": "trace",
+   "normal": "G8FBaseEyesB_1007",
+   "faces_in_source": 0,
+   "accounted": true
+  },
+  {
+   "material": "Teeth-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "G8FBaseMouthMapD_1005",
+   "via": "trace",
+   "normal": "G8FBaseMouthMapB_1005",
+   "faces_in_source": 1080,
+   "accounted": false
+  },
+  {
+   "material": "Toenails-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "Legs_Jessie_B.jpg",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 418,
+   "accounted": false
+  },
+  {
+   "material": "Torso-3",
+   "carried": true,
+   "kind": "texture",
+   "image": "torso texture.png",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 2978,
+   "accounted": false
+  },
+  {
+   "material": "WatchMat.002",
+   "carried": true,
+   "kind": "texture",
+   "image": "Bayonetta3DefaultClockAO.png.001",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 838,
+   "accounted": false
+  },
+  {
+   "material": "_draw_highlight_eye_L2",
+   "carried": true,
+   "kind": "texture",
+   "image": "Bayonetta3DefaultEyeD.png",
+   "via": "trace",
+   "normal": "Bayonetta3DefaultEyeN.png",
+   "faces_in_source": 840,
+   "accounted": false
+  },
+  {
+   "material": "es0050_metal1.001",
+   "carried": true,
+   "kind": "texture",
+   "image": "Bayonetta3DefaultGlassesSRM.png",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 2103,
+   "accounted": false
+  },
+  {
+   "material": "es0050_plastic1.001",
+   "carried": true,
+   "kind": "texture",
+   "image": "Bayonetta3DefaultGlassesN.png",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 5458,
+   "accounted": false
+  },
+  {
+   "material": "matuge5",
+   "carried": true,
+   "kind": "texture",
+   "image": "pl0013_5.png.003",
+   "via": "trace",
+   "normal": null,
+   "faces_in_source": 216,
+   "accounted": false
+  },
+  {
+   "material": "mituami_M_TextureB1.001",
+   "carried": true,
+   "kind": "texture",
+   "image": "Bayonetta6HairA.png.001",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 7460,
+   "accounted": false
+  },
+  {
+   "material": "pl0000_BackRibon.001",
+   "carried": true,
+   "kind": "texture",
+   "image": "Bayonetta3DefaultBodyAO.png.001",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 1840,
+   "accounted": false
+  },
+  {
+   "material": "ue_M_StraightA.001",
+   "carried": true,
+   "kind": "texture",
+   "image": "Bayonetta3DefaultHairA.png.001",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 8654,
+   "accounted": false
+  },
+  {
+   "material": "ue_M_StraightA_summon.001",
+   "carried": true,
+   "kind": "texture",
+   "image": "Bayonetta3DefaultHairA.png.001",
+   "via": "name",
+   "normal": null,
+   "faces_in_source": 4414,
+   "accounted": false
+  }
+ ],
+ "images": [
+  {
+   "image": "Ara_Yeong_face_nm.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Arms_Jessie_B.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Arms_Jessie_S.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Bayo3EyeM.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Bayonetta3DefaultAccAO.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Bayonetta3DefaultAccD.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Bayonetta3DefaultAccN.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Bayonetta3DefaultAccSRM.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Bayonetta3DefaultBodyAO.png.001",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Bayonetta3DefaultBodyD.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "duplicate datablock of a carried or aux image"
+  },
+  {
+   "image": "Bayonetta3DefaultBodyN.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "duplicate datablock of a carried or aux image"
+  },
+  {
+   "image": "Bayonetta3DefaultBodySRM.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "duplicate datablock of a carried or aux image"
+  },
+  {
+   "image": "Bayonetta3DefaultClockAO.png.001",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Bayonetta3DefaultClockD.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "duplicate datablock of a carried or aux image"
+  },
+  {
+   "image": "Bayonetta3DefaultClockGemD.png.001",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    256,
+    256
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Bayonetta3DefaultClockN.png.001",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Bayonetta3DefaultClockSRM.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "duplicate datablock of a carried or aux image"
+  },
+  {
+   "image": "Bayonetta3DefaultEyeD.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Bayonetta3DefaultEyeN.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Bayonetta3DefaultGlassesD.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    256,
+    256
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Bayonetta3DefaultGlassesN.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Bayonetta3DefaultGlassesSRM.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    256,
+    256
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Bayonetta3DefaultHairA.png.001",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Bayonetta3DefaultHairD.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "duplicate datablock of a carried or aux image"
+  },
+  {
+   "image": "Bayonetta3DefaultHairN.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "duplicate datablock of a carried or aux image"
+  },
+  {
+   "image": "Bayonetta3DefaultLaceD.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    256,
+    256
+   ],
+   "exists_in_source": true,
+   "accounted": "duplicate datablock of a carried or aux image"
+  },
+  {
+   "image": "Bayonetta3DefaultLaceN.png.001",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Bayonetta6HairA.png.001",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Bayonetta6HairAO.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Bayonetta6HairD.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "duplicate datablock of a carried or aux image"
+  },
+  {
+   "image": "Bayonetta6HairN.png.001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    512,
+    512
+   ],
+   "exists_in_source": true,
+   "accounted": "duplicate datablock of a carried or aux image"
+  },
+  {
+   "image": "Face_Jessie_B.jpg",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Face_Jessie_S.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "G8FBaseEyelashes_1006",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "G8FBaseEyes01_1007",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "G8FBaseEyesB_1007",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "G8FBaseFaceMapB_1001",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "G8FBaseFaceMapS_1001",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "G8FBaseMouthMapB_1005",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "G8FBaseMouthMapD_1005",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    2048,
+    2048
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "G8FBaseTorsoMapB_1002",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "Legs_Jessie_B.jpg",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Legs_Jessie_S.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "MileenaX_torso_n.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Mileena_arms_n.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Mileena_legs_n.png",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "Torso_Jessie_B.jpg",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "Torso_Jessie_S.jpg",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "arms texture copia",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "face texture",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "jewels_dif.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "jewels_nrm.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "leg texture copia",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "pl0013_5.png.001",
+   "carried": true,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "pl0013_5.png.002",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "pl0013_5.png.003",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "pl3200_58.tga",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    128,
+    128
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "pl3200_59.tga",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    128,
+    128
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "shoes_ao.tga",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "aux map (normal/bump/sss/ao/mask/detail class) referenced by source materials but not a diffuse/normal pick"
+  },
+  {
+   "image": "shoes_dif.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "shoes_nrm.tga",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true
+  },
+  {
+   "image": "shoes_spc.tga",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    1024,
+    1024
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "torso texture copia",
+   "carried": false,
+   "picked": false,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true,
+   "accounted": "referenced by a source material but not picked as diffuse/normal (alternate or utility map)"
+  },
+  {
+   "image": "torso texture.png",
+   "carried": true,
+   "picked": true,
+   "source_size": [
+    4096,
+    4096
+   ],
+   "exists_in_source": true
+  }
+ ],
+ "package_only_files": [],
+ "export_missing": [],
+ "accounted_not_carried": [
+  "Ara_Yeong_face_nm.jpg",
+  "Arms_Jessie_B.jpg",
+  "Arms_Jessie_S.jpg",
+  "Bayo3EyeM.png",
+  "Bayonetta3DefaultAccD.png",
+  "Bayonetta3DefaultAccN.png",
+  "Bayonetta3DefaultAccSRM.png",
+  "Bayonetta3DefaultBodyD.png.001",
+  "Bayonetta3DefaultBodyN.png.001",
+  "Bayonetta3DefaultBodySRM.png.001",
+  "Bayonetta3DefaultClockD.png.001",
+  "Bayonetta3DefaultClockSRM.png.001",
+  "Bayonetta3DefaultGlassesD.png",
+  "Bayonetta3DefaultHairD.png.001",
+  "Bayonetta3DefaultHairN.png.001",
+  "Bayonetta3DefaultLaceD.png.001",
+  "Bayonetta6HairAO.png.001",
+  "Bayonetta6HairD.png.001",
+  "Bayonetta6HairN.png.001",
+  "Face_Jessie_S.jpg",
+  "G8FBaseEyes01_1007",
+  "G8FBaseFaceMapS_1001",
+  "G8FBaseTorsoMapB_1002",
+  "Legs_Jessie_S.jpg",
+  "MileenaX_torso_n.jpg",
+  "Mileena_arms_n.png",
+  "Mileena_legs_n.png",
+  "Torso_Jessie_S.jpg",
+  "pl3200_58.tga",
+  "pl3200_59.tga",
+  "shoes_ao.tga",
+  "shoes_spc.tga",
+  "torso texture copia"
+ ],
+ "source_missing": [],
+ "notes": [],
+ "retargeted_armatures": {},
+ "extra_skeletons": [
+  "hair"
+ ],
+ "extra_skeleton_meshes": [
+  "Bayonetta Summoning FormSuitLower.096"
+ ],
+ "pos_retargeted_armatures": {},
+ "retargeted_meshes": [],
+ "attachment_reskin": [],
+ "bone_parent_skinned": [
+  {
+   "name": "Bayonetta Summoning FormEyes.002",
+   "bone": "mch.eye.R"
+  },
+  {
+   "name": "Bayonetta Summoning FormEyes.003",
+   "bone": "mch.eye.L"
+  },
+  {
+   "name": "Bayonetta Summoning FormGlassesGlass",
+   "bone": "head"
+  }
+ ],
+ "rename_conflicts": {
+  "hip": "pelvis"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "girl": "Tifa Lockhart",
+ "slug": "tifa",
+ "source": "SmutBase \u00b7 Mustard",
+ "source_archives": [
+  {
+   "file": "Tifa-Textures_tifa5_textures_v11.zip",
+   "entries": 224,
+   "uncompressed_bytes": 1083423568
+  }
+ ],
+ "source_loose_files": [
+  {
+   "file": "Tifa-FFVIIR-Mustard_tifa5_v1_11_0.blend",
+   "entries": 1,
+   "uncompressed_bytes": 318228088,
+   "note": "loose file"
+  }
+ ],
+ "working_copy": {
+  "dir": "downloads/ (loose maker .blend \u2014 opens in Blender as-is)",
+  "file": "Tifa-FFVIIR-Mustard_tifa5_v1_11_0.blend",
+  "sha256": "631fe8e0f62e77974ccbba00dad8082a51116b416fa003ca2e81afa22cded94c"
+ },
+ "rig_skeleton": "Blender original \u2014 maker rig (MustardUI/Rigify-class), shape keys from source",
+ "textures": "complete per COMPLETENESS_AUDIT (except where gaps named)",
+ "game_export": "tifa.glb",
+ "readiness": "READY",
+ "gaps": {
+  "source_missing": [],
+  "not_yet_filed": []
+ },
+ "notes": "~5,300 source shape keys inventoried; GLB export ships without them (VM memory) \u2014 morphs stay in the source blend."
+}

@@ -1,0 +1,33 @@
+{
+ "girl": "Sindel",
+ "slug": "sindel",
+ "original_filename": "SindelBlenderFull.blend",
+ "original_source_path": "~/workspace/gta6-sports-league-mod/renders/gallery_work/sindel/src/SindelBlenderFull.blend",
+ "original_bytes": 277009208,
+ "original_sha256": "48e28a0eadbbbde433ffcb09bdb826baa516689aa12fb3eed59451dad758f3d7",
+ "piece_bytes": 104857600,
+ "piece_count": 3,
+ "pieces": [
+  {
+   "file": "sindel.blend.part000",
+   "bytes": 104857600,
+   "sha256": "c6e531ce43cb5b304aabbe09487df5ad285615cdc51e3ccdf106b1401a70cac2"
+  },
+  {
+   "file": "sindel.blend.part001",
+   "bytes": 104857600,
+   "sha256": "681714bc9b67e7a9fbc4e19962a8655edaa76924c4e280e886f5678bbbe28ebf"
+  },
+  {
+   "file": "sindel.blend.part002",
+   "bytes": 67294008,
+   "sha256": "5264d6725f8360650c6303b2b7bbd9902ed464485570a97a16e3703a7bb41c6c"
+  }
+ ],
+ "reassembly": {
+  "method": "cat pieces in filename order",
+  "reassembled_bytes": 277009208,
+  "reassembled_sha256": "48e28a0eadbbbde433ffcb09bdb826baa516689aa12fb3eed59451dad758f3d7",
+  "verified_byte_for_byte": true
+ }
+}

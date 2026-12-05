@@ -1,0 +1,28 @@
+{
+ "girl": "Mileena",
+ "slug": "mileena",
+ "original_filename": "MileenaMKX_v2.2.blend",
+ "original_source_path": "/root/verdict_extract/mileena/MileenaMKX_v2.2.blend",
+ "original_bytes": 170644732,
+ "original_sha256": "9cdf5fd49464620fdcf562bf4e3db081528fc18429131317a6e3370400200432",
+ "piece_bytes": 104857600,
+ "piece_count": 2,
+ "pieces": [
+  {
+   "file": "mileena.blend.part000",
+   "bytes": 104857600,
+   "sha256": "c42b5f15718de5a74c00e3c8f9c7bbf35e29bb56275ced03d10f2b09e1ae39c1"
+  },
+  {
+   "file": "mileena.blend.part001",
+   "bytes": 65787132,
+   "sha256": "5deb3a79620091455fd80a0855a3c9d5c47dd66e4b6a96f0006a9173fa471d6c"
+  }
+ ],
+ "reassembly": {
+  "method": "cat pieces in filename order",
+  "reassembled_bytes": 170644732,
+  "reassembled_sha256": "9cdf5fd49464620fdcf562bf4e3db081528fc18429131317a6e3370400200432",
+  "verified_byte_for_byte": true
+ }
+}

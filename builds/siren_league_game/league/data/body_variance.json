@@ -1,0 +1,5570 @@
+{
+ "_about": "BODY VARIANCE PROGRAM (boss order 2026-12-04 21:56). Per-girl body assignment for every girl with no nude body in her source: a type anchor + her own dial values in the canonical roles of league/data/morph_roles.json. Her built nude body (MP-Female/component route) is made to these values via the standard dial set (league/tools/build_standard_dials.py); her morph profile registers as source=built when the build lands. Ranges come from published anthropometric data - see BODY_TYPES.md at repo root. Verdict-job additions (NUDE_STATUS_VERDICTS.md) append to this file when they land. DEEPENING PASS 2026-12-04 (boss framing 22:15): per-part clustering refined - shared height/weight neighborhoods, breast/butt shape-family tags, natural asymmetry per girl; uniqueness guaranteed per full vector AND per breast set AND per butt set. See BODY_VARIANCE_AUDIT.md.",
+ "type_counts": {
+  "athletic_muscular": 11,
+  "tall_statuesque": 5,
+  "hourglass": 9,
+  "petite": 8,
+  "rectangle": 12,
+  "top_hourglass": 5,
+  "spoon": 6,
+  "pear": 10,
+  "bottom_hourglass": 6,
+  "inverted_triangle": 7,
+  "heavy_bbw": 5,
+  "apple": 7
+ },
+ "girls": [
+  {
+   "name": "A2",
+   "type": "rectangle",
+   "lean": "athletic",
+   "height_cm": 158,
+   "est_measurements_cm": {
+    "bust": 90,
+    "waist": 84,
+    "hip": 106,
+    "whr": 0.79
+   },
+   "dials": {
+    "breast_size": 0.38,
+    "butt_size": 0.546,
+    "waist_width": 0.428,
+    "hip_width": 0.495,
+    "belly_size": 0.111,
+    "body_mass": 0.345,
+    "body_tone": 0.6,
+    "thigh_size": 0.466,
+    "shoulder_width": 0.568,
+    "arm_size": 0.455,
+    "breast_sag": 0.239,
+    "breast_shape": 0.961,
+    "areola_size": 0.34,
+    "nipple_size": 0.272,
+    "butt_shape": 0.839,
+    "thigh_tone": 0.634,
+    "calf_size": 0.565,
+    "neck_size": 0.454,
+    "body_size": 0.448
+   },
+   "match_basis": "known build: A2: slim android rectangle",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 1
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 22.9,
+    "larger_side": "right"
+   },
+   "est_bmi": 24.9,
+   "est_weight_kg": 62.0,
+   "sub_type": "athletic_rectangle",
+   "variance_axes": {
+    "height_class": "short",
+    "mass_class": "light_frame",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "moderate_hip_spring",
+    "waist_definition": "moderate_waist",
+    "shoulder_hip_balance": "balanced_shoulders_hips",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Adriana Voss",
+   "type": "bottom_hourglass",
+   "lean": "soft",
+   "height_cm": 172,
+   "est_measurements_cm": {
+    "bust": 94,
+    "waist": 72,
+    "hip": 116,
+    "whr": 0.62
+   },
+   "dials": {
+    "breast_size": 0.47,
+    "butt_size": 0.726,
+    "waist_width": 0.18,
+    "hip_width": 0.72,
+    "belly_size": 0.204,
+    "body_mass": 0.598,
+    "body_tone": 0.401,
+    "thigh_size": 0.554,
+    "shoulder_width": 0.363,
+    "arm_size": 0.341,
+    "breast_sag": 0.349,
+    "breast_shape": 0.636,
+    "areola_size": 0.371,
+    "nipple_size": 0.268,
+    "butt_shape": 0.407,
+    "thigh_tone": 0.321,
+    "calf_size": 0.513,
+    "neck_size": 0.514,
+    "body_size": 0.583
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 1
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 8.0,
+    "larger_side": "left"
+   },
+   "est_bmi": 30.4,
+   "est_weight_kg": 90.0,
+   "sub_type": "soft_bottom_hourglass",
+   "variance_axes": {
+    "height_class": "tall",
+    "mass_class": "heavy_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "long_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Adult Clementine",
+   "type": "rectangle",
+   "lean": "slim",
+   "height_cm": 168,
+   "est_measurements_cm": {
+    "bust": 89,
+    "waist": 83,
+    "hip": 101,
+    "whr": 0.82
+   },
+   "dials": {
+    "breast_size": 0.36,
+    "butt_size": 0.368,
+    "waist_width": 0.367,
+    "hip_width": 0.381,
+    "belly_size": 0.381,
+    "body_mass": 0.34,
+    "body_tone": 0.513,
+    "thigh_size": 0.385,
+    "shoulder_width": 0.591,
+    "arm_size": 0.445,
+    "breast_sag": 0.227,
+    "breast_shape": 0.501,
+    "areola_size": 0.45,
+    "nipple_size": 0.213,
+    "butt_shape": 0.798,
+    "thigh_tone": 0.507,
+    "calf_size": 0.449,
+    "neck_size": 0.483,
+    "body_size": 0.502
+   },
+   "match_basis": "known build: Clementine: slim young-adult build",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 1
+   },
+   "shape_families": {
+    "breasts": "conical",
+    "butt": "square_H"
+   },
+   "breast_asymmetry": {
+    "pct": 17.2,
+    "larger_side": "left"
+   },
+   "est_bmi": 24.8,
+   "est_weight_kg": 70.0,
+   "sub_type": "column_rectangle",
+   "variance_axes": {
+    "height_class": "tall",
+    "mass_class": "light_frame",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "moderate_hip_spring",
+    "waist_definition": "moderate_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Ahri",
+   "type": "hourglass",
+   "lean": "soft",
+   "height_cm": 167,
+   "est_measurements_cm": {
+    "bust": 102,
+    "waist": 68,
+    "hip": 108,
+    "whr": 0.63
+   },
+   "dials": {
+    "breast_size": 0.66,
+    "butt_size": 0.847,
+    "waist_width": 0.089,
+    "hip_width": 0.551,
+    "belly_size": 0.198,
+    "body_mass": 0.471,
+    "body_tone": 0.38,
+    "thigh_size": 0.487,
+    "shoulder_width": 0.366,
+    "arm_size": 0.447,
+    "breast_sag": 0.422,
+    "breast_shape": 0.011,
+    "areola_size": 0.527,
+    "nipple_size": 0.434,
+    "butt_shape": 0.151,
+    "thigh_tone": 0.426,
+    "calf_size": 0.508,
+    "neck_size": 0.54,
+    "body_size": 0.51
+   },
+   "match_basis": "known build: Ahri: soft hourglass",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 1
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 6.0,
+    "larger_side": "right"
+   },
+   "est_bmi": 27.6,
+   "est_weight_kg": 77.0,
+   "sub_type": "neat_hourglass",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Akali",
+   "type": "athletic_muscular",
+   "lean": "slim",
+   "height_cm": 164,
+   "est_measurements_cm": {
+    "bust": 89,
+    "waist": 77,
+    "hip": 113,
+    "whr": 0.68
+   },
+   "dials": {
+    "breast_size": 0.36,
+    "butt_size": 0.498,
+    "waist_width": 0.295,
+    "hip_width": 0.65,
+    "belly_size": 0.074,
+    "body_mass": 0.44,
+    "body_tone": 0.74,
+    "thigh_size": 0.561,
+    "shoulder_width": 0.777,
+    "arm_size": 0.831,
+    "breast_sag": 0.211,
+    "breast_shape": 0.321,
+    "areola_size": 0.358,
+    "nipple_size": 0.193,
+    "butt_shape": 0.933,
+    "thigh_tone": 0.804,
+    "calf_size": 0.606,
+    "neck_size": 0.516,
+    "body_size": 0.509
+   },
+   "match_basis": "known build: Akali: lean athletic",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 1
+   },
+   "shape_families": {
+    "breasts": "athletic",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 12.2,
+    "larger_side": "left"
+   },
+   "est_bmi": 27.0,
+   "est_weight_kg": 72.5,
+   "sub_type": "trained_athletic",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "heavy_limbs"
+   }
+  },
+  {
+   "name": "Alana Prescott",
+   "type": "hourglass",
+   "lean": "curvy",
+   "height_cm": 170,
+   "est_measurements_cm": {
+    "bust": 103,
+    "waist": 70,
+    "hip": 116,
+    "whr": 0.6
+   },
+   "dials": {
+    "breast_size": 0.702,
+    "butt_size": 0.647,
+    "waist_width": 0.15,
+    "hip_width": 0.728,
+    "belly_size": 0.154,
+    "body_mass": 0.553,
+    "body_tone": 0.541,
+    "thigh_size": 0.697,
+    "shoulder_width": 0.399,
+    "arm_size": 0.418,
+    "breast_sag": 0.399,
+    "breast_shape": 0.517,
+    "areola_size": 0.554,
+    "nipple_size": 0.342,
+    "butt_shape": 0.078,
+    "thigh_tone": 0.565,
+    "calf_size": 0.586,
+    "neck_size": 0.582,
+    "body_size": 0.574
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 1
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 12.1,
+    "larger_side": "right"
+   },
+   "est_bmi": 29.4,
+   "est_weight_kg": 85.0,
+   "sub_type": "full_hourglass",
+   "variance_axes": {
+    "height_class": "tall",
+    "mass_class": "heavy_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Amber Sloane",
+   "type": "pear",
+   "lean": "soft",
+   "height_cm": 171,
+   "est_measurements_cm": {
+    "bust": 87,
+    "waist": 80,
+    "hip": 116,
+    "whr": 0.69
+   },
+   "dials": {
+    "breast_size": 0.306,
+    "butt_size": 0.876,
+    "waist_width": 0.32,
+    "hip_width": 0.722,
+    "belly_size": 0.336,
+    "body_mass": 0.465,
+    "body_tone": 0.216,
+    "thigh_size": 0.641,
+    "shoulder_width": 0.414,
+    "arm_size": 0.402,
+    "breast_sag": 0.288,
+    "breast_shape": 0.17,
+    "areola_size": 0.291,
+    "nipple_size": 0.207,
+    "butt_shape": 0.07,
+    "thigh_tone": 0.203,
+    "calf_size": 0.658,
+    "neck_size": 0.501,
+    "body_size": 0.465
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 1
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 9.5,
+    "larger_side": "left"
+   },
+   "est_bmi": 27.5,
+   "est_weight_kg": 80.5,
+   "sub_type": "a_frame_pear",
+   "variance_axes": {
+    "height_class": "tall",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Ashley Reed",
+   "type": "inverted_triangle",
+   "lean": "none",
+   "height_cm": 173,
+   "est_measurements_cm": {
+    "bust": 105,
+    "waist": 85,
+    "hip": 97,
+    "whr": 0.88
+   },
+   "dials": {
+    "breast_size": 0.746,
+    "butt_size": 0.456,
+    "waist_width": 0.427,
+    "hip_width": 0.298,
+    "belly_size": 0.288,
+    "body_mass": 0.535,
+    "body_tone": 0.426,
+    "thigh_size": 0.461,
+    "shoulder_width": 0.786,
+    "arm_size": 0.53,
+    "breast_sag": 0.489,
+    "breast_shape": 0.378,
+    "areola_size": 0.468,
+    "nipple_size": 0.4,
+    "butt_shape": 0.99,
+    "thigh_tone": 0.469,
+    "calf_size": 0.503,
+    "neck_size": 0.577,
+    "body_size": 0.525
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 1
+   },
+   "shape_families": {
+    "breasts": "bell",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 5.0,
+    "larger_side": "left"
+   },
+   "est_bmi": 29.0,
+   "est_weight_kg": 87.0,
+   "sub_type": "goblet",
+   "variance_axes": {
+    "height_class": "tall",
+    "mass_class": "mid_mass",
+    "bust_prominence": "top_led",
+    "hip_spring": "low_hip_spring",
+    "waist_definition": "straight_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Bambi Sorrel",
+   "type": "athletic_muscular",
+   "lean": "none",
+   "height_cm": 163,
+   "est_measurements_cm": {
+    "bust": 96,
+    "waist": 84,
+    "hip": 110,
+    "whr": 0.76
+   },
+   "dials": {
+    "breast_size": 0.529,
+    "butt_size": 0.629,
+    "waist_width": 0.427,
+    "hip_width": 0.597,
+    "belly_size": 0.163,
+    "body_mass": 0.431,
+    "body_tone": 0.762,
+    "thigh_size": 0.624,
+    "shoulder_width": 0.667,
+    "arm_size": 0.56,
+    "breast_sag": 0.264,
+    "breast_shape": 0.382,
+    "areola_size": 0.432,
+    "nipple_size": 0.429,
+    "butt_shape": 0.068,
+    "thigh_tone": 0.766,
+    "calf_size": 0.559,
+    "neck_size": 0.581,
+    "body_size": 0.534
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 1
+   },
+   "shape_families": {
+    "breasts": "bell",
+    "butt": "square_H"
+   },
+   "breast_asymmetry": {
+    "pct": 3.4,
+    "larger_side": "right"
+   },
+   "est_bmi": 26.8,
+   "est_weight_kg": 71.0,
+   "sub_type": "trained_athletic",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "moderate_hip_spring",
+    "waist_definition": "defined_waist",
+    "shoulder_hip_balance": "balanced_shoulders_hips",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Bianca Serrano",
+   "type": "apple",
+   "lean": "none",
+   "height_cm": 163,
+   "est_measurements_cm": {
+    "bust": 101,
+    "waist": 102,
+    "hip": 110,
+    "whr": 0.93
+   },
+   "dials": {
+    "breast_size": 0.646,
+    "butt_size": 0.372,
+    "waist_width": 0.73,
+    "hip_width": 0.6,
+    "belly_size": 0.618,
+    "body_mass": 0.571,
+    "body_tone": 0.401,
+    "thigh_size": 0.446,
+    "shoulder_width": 0.591,
+    "arm_size": 0.542,
+    "breast_sag": 0.435,
+    "breast_shape": 0.046,
+    "areola_size": 0.523,
+    "nipple_size": 0.317,
+    "butt_shape": 0.117,
+    "thigh_tone": 0.385,
+    "calf_size": 0.463,
+    "neck_size": 0.53,
+    "body_size": 0.579
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 1
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "V_inverted"
+   },
+   "breast_asymmetry": {
+    "pct": 20.5,
+    "larger_side": "right"
+   },
+   "est_bmi": 29.8,
+   "est_weight_kg": 79.0,
+   "sub_type": "soft_apple",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "heavy_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "low_hip_spring",
+    "waist_definition": "straight_waist",
+    "shoulder_hip_balance": "balanced_shoulders_hips",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Billie Sandoval",
+   "type": "heavy_bbw",
+   "lean": "none",
+   "height_cm": 171,
+   "est_measurements_cm": {
+    "bust": 109,
+    "waist": 104,
+    "hip": 118,
+    "whr": 0.88
+   },
+   "dials": {
+    "breast_size": 0.822,
+    "butt_size": 0.696,
+    "waist_width": 0.778,
+    "hip_width": 0.769,
+    "belly_size": 0.521,
+    "body_mass": 0.878,
+    "body_tone": 0.253,
+    "thigh_size": 0.775,
+    "shoulder_width": 0.697,
+    "arm_size": 0.856,
+    "breast_sag": 0.609,
+    "breast_shape": 0.621,
+    "areola_size": 0.631,
+    "nipple_size": 0.443,
+    "butt_shape": 0.273,
+    "thigh_tone": 0.329,
+    "calf_size": 0.646,
+    "neck_size": 0.61,
+    "body_size": 0.698
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 1
+   },
+   "shape_families": {
+    "breasts": "relaxed",
+    "butt": "V_inverted"
+   },
+   "breast_asymmetry": {
+    "pct": 2.4,
+    "larger_side": "left"
+   },
+   "est_bmi": 36.4,
+   "est_weight_kg": 106.5,
+   "sub_type": "statuesque_heavy",
+   "variance_axes": {
+    "height_class": "tall",
+    "mass_class": "very_heavy_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "low_hip_spring",
+    "waist_definition": "straight_waist",
+    "shoulder_hip_balance": "balanced_shoulders_hips",
+    "torso_length": "long_torso_proxy",
+    "limb_proportions": "heavy_limbs"
+   }
+  },
+  {
+   "name": "Black Cat",
+   "type": "hourglass",
+   "lean": "none",
+   "height_cm": 164,
+   "est_measurements_cm": {
+    "bust": 106,
+    "waist": 76,
+    "hip": 109,
+    "whr": 0.7
+   },
+   "dials": {
+    "breast_size": 0.76,
+    "butt_size": 0.62,
+    "waist_width": 0.274,
+    "hip_width": 0.57,
+    "belly_size": 0.129,
+    "body_mass": 0.532,
+    "body_tone": 0.342,
+    "thigh_size": 0.695,
+    "shoulder_width": 0.423,
+    "arm_size": 0.432,
+    "breast_sag": 0.458,
+    "breast_shape": 0.768,
+    "areola_size": 0.55,
+    "nipple_size": 0.406,
+    "butt_shape": 0.796,
+    "thigh_tone": 0.314,
+    "calf_size": 0.64,
+    "neck_size": 0.514,
+    "body_size": 0.548
+   },
+   "match_basis": "known build: Black Cat: bust-forward hourglass",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 1
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 11.1,
+    "larger_side": "right"
+   },
+   "est_bmi": 28.9,
+   "est_weight_kg": 78.0,
+   "sub_type": "full_hourglass",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "balanced_top_bottom",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Black Widow",
+   "type": "hourglass",
+   "lean": "athletic",
+   "height_cm": 160,
+   "est_measurements_cm": {
+    "bust": 99,
+    "waist": 66,
+    "hip": 110,
+    "whr": 0.6
+   },
+   "dials": {
+    "breast_size": 0.6,
+    "butt_size": 0.58,
+    "waist_width": 0.081,
+    "hip_width": 0.585,
+    "belly_size": 0.061,
+    "body_mass": 0.491,
+    "body_tone": 0.62,
+    "thigh_size": 0.654,
+    "shoulder_width": 0.392,
+    "arm_size": 0.352,
+    "breast_sag": 0.372,
+    "breast_shape": 0.432,
+    "areola_size": 0.465,
+    "nipple_size": 0.327,
+    "butt_shape": 0.262,
+    "thigh_tone": 0.627,
+    "calf_size": 0.575,
+    "neck_size": 0.529,
+    "body_size": 0.478
+   },
+   "match_basis": "known build: Black Widow: athletic hourglass",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 2
+   },
+   "shape_families": {
+    "breasts": "bell",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 27.2,
+    "larger_side": "right"
+   },
+   "est_bmi": 28.1,
+   "est_weight_kg": 72.0,
+   "sub_type": "x_classic",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Brenda 'Brick' Mason",
+   "type": "athletic_muscular",
+   "lean": "bodybuilder",
+   "height_cm": 159,
+   "est_measurements_cm": {
+    "bust": 88,
+    "waist": 84,
+    "hip": 109,
+    "whr": 0.77
+   },
+   "dials": {
+    "breast_size": 0.34,
+    "butt_size": 0.717,
+    "waist_width": 0.419,
+    "hip_width": 0.562,
+    "belly_size": 0.093,
+    "body_mass": 0.514,
+    "body_tone": 0.93,
+    "thigh_size": 0.78,
+    "shoulder_width": 0.82,
+    "arm_size": 0.84,
+    "breast_sag": 0.11,
+    "breast_shape": 0.299,
+    "areola_size": 0.391,
+    "nipple_size": 0.223,
+    "butt_shape": 0.966,
+    "thigh_tone": 0.922,
+    "calf_size": 0.696,
+    "neck_size": 0.563,
+    "body_size": 0.548
+   },
+   "match_basis": "known build: Bodybuilder model - the league C/Line build",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 2
+   },
+   "shape_families": {
+    "breasts": "athletic",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 10.9,
+    "larger_side": "right"
+   },
+   "est_bmi": 28.6,
+   "est_weight_kg": 72.0,
+   "sub_type": "bodybuilder",
+   "variance_axes": {
+    "height_class": "short",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "moderate_hip_spring",
+    "waist_definition": "defined_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "heavy_limbs"
+   }
+  },
+  {
+   "name": "Britta Sorensen",
+   "type": "pear",
+   "lean": "curvy",
+   "height_cm": 163,
+   "est_measurements_cm": {
+    "bust": 91,
+    "waist": 77,
+    "hip": 118,
+    "whr": 0.65
+   },
+   "dials": {
+    "breast_size": 0.396,
+    "butt_size": 0.729,
+    "waist_width": 0.271,
+    "hip_width": 0.777,
+    "belly_size": 0.191,
+    "body_mass": 0.525,
+    "body_tone": 0.375,
+    "thigh_size": 0.769,
+    "shoulder_width": 0.441,
+    "arm_size": 0.334,
+    "breast_sag": 0.336,
+    "breast_shape": 0.96,
+    "areola_size": 0.324,
+    "nipple_size": 0.339,
+    "butt_shape": 0.727,
+    "thigh_tone": 0.412,
+    "calf_size": 0.631,
+    "neck_size": 0.485,
+    "body_size": 0.518
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 2
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 8.2,
+    "larger_side": "right"
+   },
+   "est_bmi": 28.8,
+   "est_weight_kg": 76.5,
+   "sub_type": "skittle_pear",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Candy Rourke",
+   "type": "spoon",
+   "lean": "none",
+   "height_cm": 157,
+   "est_measurements_cm": {
+    "bust": 82,
+    "waist": 80,
+    "hip": 120,
+    "whr": 0.67
+   },
+   "dials": {
+    "breast_size": 0.196,
+    "butt_size": 0.879,
+    "waist_width": 0.324,
+    "hip_width": 0.825,
+    "belly_size": 0.311,
+    "body_mass": 0.588,
+    "body_tone": 0.335,
+    "thigh_size": 0.821,
+    "shoulder_width": 0.413,
+    "arm_size": 0.337,
+    "breast_sag": 0.24,
+    "breast_shape": 0.469,
+    "areola_size": 0.312,
+    "nipple_size": 0.232,
+    "butt_shape": 0.655,
+    "thigh_tone": 0.271,
+    "calf_size": 0.713,
+    "neck_size": 0.494,
+    "body_size": 0.584
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 2
+   },
+   "shape_families": {
+    "breasts": "slender",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 12.5,
+    "larger_side": "left"
+   },
+   "est_bmi": 30.1,
+   "est_weight_kg": 74.5,
+   "sub_type": "soft_spoon",
+   "variance_axes": {
+    "height_class": "short",
+    "mass_class": "heavy_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "long_torso_proxy",
+    "limb_proportions": "heavy_limbs"
+   }
+  },
+  {
+   "name": "Catwoman",
+   "type": "rectangle",
+   "lean": "athletic",
+   "height_cm": 159,
+   "est_measurements_cm": {
+    "bust": 92,
+    "waist": 81,
+    "hip": 105,
+    "whr": 0.77
+   },
+   "dials": {
+    "breast_size": 0.44,
+    "butt_size": 0.395,
+    "waist_width": 0.36,
+    "hip_width": 0.466,
+    "belly_size": 0.223,
+    "body_mass": 0.393,
+    "body_tone": 0.64,
+    "thigh_size": 0.555,
+    "shoulder_width": 0.454,
+    "arm_size": 0.439,
+    "breast_sag": 0.271,
+    "breast_shape": 0.173,
+    "areola_size": 0.409,
+    "nipple_size": 0.322,
+    "butt_shape": 0.339,
+    "thigh_tone": 0.569,
+    "calf_size": 0.561,
+    "neck_size": 0.463,
+    "body_size": 0.464
+   },
+   "match_basis": "known build: Catwoman: slim, lithe rectangle",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 2
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "square_H"
+   },
+   "breast_asymmetry": {
+    "pct": 10.7,
+    "larger_side": "right"
+   },
+   "est_bmi": 25.9,
+   "est_weight_kg": 65.5,
+   "sub_type": "athletic_rectangle",
+   "variance_axes": {
+    "height_class": "short",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "moderate_hip_spring",
+    "waist_definition": "defined_waist",
+    "shoulder_hip_balance": "balanced_shoulders_hips",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Cindy Aurum",
+   "type": "rectangle",
+   "lean": "slim",
+   "height_cm": 162,
+   "est_measurements_cm": {
+    "bust": 93,
+    "waist": 89,
+    "hip": 107,
+    "whr": 0.83
+   },
+   "dials": {
+    "breast_size": 0.46,
+    "butt_size": 0.373,
+    "waist_width": 0.498,
+    "hip_width": 0.512,
+    "belly_size": 0.294,
+    "body_mass": 0.36,
+    "body_tone": 0.426,
+    "thigh_size": 0.453,
+    "shoulder_width": 0.471,
+    "arm_size": 0.439,
+    "breast_sag": 0.346,
+    "breast_shape": 0.82,
+    "areola_size": 0.349,
+    "nipple_size": 0.241,
+    "butt_shape": 0.444,
+    "thigh_tone": 0.49,
+    "calf_size": 0.464,
+    "neck_size": 0.412,
+    "body_size": 0.51
+   },
+   "match_basis": "known build: Cindy: slim mechanic build",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 2
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "square_H"
+   },
+   "breast_asymmetry": {
+    "pct": 9.3,
+    "larger_side": "left"
+   },
+   "est_bmi": 25.2,
+   "est_weight_kg": 66.0,
+   "sub_type": "straight_rectangle",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "moderate_hip_spring",
+    "waist_definition": "moderate_waist",
+    "shoulder_hip_balance": "balanced_shoulders_hips",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Dana Whitaker",
+   "type": "pear",
+   "lean": "curvy",
+   "height_cm": 167,
+   "est_measurements_cm": {
+    "bust": 93,
+    "waist": 79,
+    "hip": 119,
+    "whr": 0.66
+   },
+   "dials": {
+    "breast_size": 0.445,
+    "butt_size": 0.825,
+    "waist_width": 0.303,
+    "hip_width": 0.8,
+    "belly_size": 0.319,
+    "body_mass": 0.525,
+    "body_tone": 0.498,
+    "thigh_size": 0.65,
+    "shoulder_width": 0.36,
+    "arm_size": 0.463,
+    "breast_sag": 0.294,
+    "breast_shape": 0.502,
+    "areola_size": 0.442,
+    "nipple_size": 0.302,
+    "butt_shape": 0.314,
+    "thigh_tone": 0.427,
+    "calf_size": 0.615,
+    "neck_size": 0.51,
+    "body_size": 0.559
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 2
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 11.1,
+    "larger_side": "left"
+   },
+   "est_bmi": 28.8,
+   "est_weight_kg": 80.5,
+   "sub_type": "a_frame_pear",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Debbie Kowalski",
+   "type": "pear",
+   "lean": "soft",
+   "height_cm": 168,
+   "est_measurements_cm": {
+    "bust": 95,
+    "waist": 82,
+    "hip": 120,
+    "whr": 0.68
+   },
+   "dials": {
+    "breast_size": 0.498,
+    "butt_size": 0.804,
+    "waist_width": 0.373,
+    "hip_width": 0.824,
+    "belly_size": 0.247,
+    "body_mass": 0.631,
+    "body_tone": 0.372,
+    "thigh_size": 0.745,
+    "shoulder_width": 0.272,
+    "arm_size": 0.452,
+    "breast_sag": 0.351,
+    "breast_shape": 0.889,
+    "areola_size": 0.371,
+    "nipple_size": 0.388,
+    "butt_shape": 0.938,
+    "thigh_tone": 0.315,
+    "calf_size": 0.664,
+    "neck_size": 0.599,
+    "body_size": 0.606
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 2
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 7.7,
+    "larger_side": "right"
+   },
+   "est_bmi": 31.1,
+   "est_weight_kg": 87.5,
+   "sub_type": "skittle_pear",
+   "variance_axes": {
+    "height_class": "tall",
+    "mass_class": "heavy_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "long_torso_proxy",
+    "limb_proportions": "heavy_limbs"
+   }
+  },
+  {
+   "name": "Destiny Starr",
+   "type": "top_hourglass",
+   "lean": "none",
+   "height_cm": 164,
+   "est_measurements_cm": {
+    "bust": 102,
+    "waist": 73,
+    "hip": 108,
+    "whr": 0.68
+   },
+   "dials": {
+    "breast_size": 0.676,
+    "butt_size": 0.469,
+    "waist_width": 0.194,
+    "hip_width": 0.546,
+    "belly_size": 0.194,
+    "body_mass": 0.492,
+    "body_tone": 0.318,
+    "thigh_size": 0.516,
+    "shoulder_width": 0.486,
+    "arm_size": 0.449,
+    "breast_sag": 0.484,
+    "breast_shape": 0.859,
+    "areola_size": 0.575,
+    "nipple_size": 0.401,
+    "butt_shape": 0.42,
+    "thigh_tone": 0.351,
+    "calf_size": 0.534,
+    "neck_size": 0.489,
+    "body_size": 0.486
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 2
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 25.5,
+    "larger_side": "left"
+   },
+   "est_bmi": 28.1,
+   "est_weight_kg": 75.5,
+   "sub_type": "soft_top_hourglass",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "balanced_shoulders_hips",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Ebony Slater",
+   "type": "bottom_hourglass",
+   "lean": "none",
+   "height_cm": 169,
+   "est_measurements_cm": {
+    "bust": 95,
+    "waist": 69,
+    "hip": 117,
+    "whr": 0.59
+   },
+   "dials": {
+    "breast_size": 0.496,
+    "butt_size": 0.653,
+    "waist_width": 0.127,
+    "hip_width": 0.745,
+    "belly_size": 0.09,
+    "body_mass": 0.369,
+    "body_tone": 0.37,
+    "thigh_size": 0.649,
+    "shoulder_width": 0.353,
+    "arm_size": 0.356,
+    "breast_sag": 0.319,
+    "breast_shape": 0.566,
+    "areola_size": 0.493,
+    "nipple_size": 0.275,
+    "butt_shape": 0.6,
+    "thigh_tone": 0.348,
+    "calf_size": 0.612,
+    "neck_size": 0.49,
+    "body_size": 0.446
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 2
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 4.6,
+    "larger_side": "left"
+   },
+   "est_bmi": 25.4,
+   "est_weight_kg": 72.5,
+   "sub_type": "hip_dominant",
+   "variance_axes": {
+    "height_class": "tall",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Estella Romano",
+   "type": "petite",
+   "lean": "athletic",
+   "height_cm": 150,
+   "est_measurements_cm": {
+    "bust": 93,
+    "waist": 71,
+    "hip": 106,
+    "whr": 0.67
+   },
+   "dials": {
+    "breast_size": 0.446,
+    "butt_size": 0.552,
+    "waist_width": 0.154,
+    "hip_width": 0.505,
+    "belly_size": 0.134,
+    "body_mass": 0.347,
+    "body_tone": 0.691,
+    "thigh_size": 0.322,
+    "shoulder_width": 0.29,
+    "arm_size": 0.317,
+    "breast_sag": 0.171,
+    "breast_shape": 0.381,
+    "areola_size": 0.364,
+    "nipple_size": 0.263,
+    "butt_shape": 0.116,
+    "thigh_tone": 0.74,
+    "calf_size": 0.478,
+    "neck_size": 0.5,
+    "body_size": 0.434
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 2
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 7.2,
+    "larger_side": "right"
+   },
+   "est_bmi": 25.0,
+   "est_weight_kg": 56.0,
+   "sub_type": "petite_athletic",
+   "variance_axes": {
+    "height_class": "petite_height",
+    "mass_class": "light_frame",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "short_torso_proxy",
+    "limb_proportions": "light_limbs"
+   }
+  },
+  {
+   "name": "Evelynn",
+   "type": "tall_statuesque",
+   "lean": "hourglass",
+   "height_cm": 175,
+   "est_measurements_cm": {
+    "bust": 107,
+    "waist": 73,
+    "hip": 109,
+    "whr": 0.67
+   },
+   "dials": {
+    "breast_size": 0.78,
+    "butt_size": 0.59,
+    "waist_width": 0.2,
+    "hip_width": 0.578,
+    "belly_size": 0.247,
+    "body_mass": 0.537,
+    "body_tone": 0.45,
+    "thigh_size": 0.641,
+    "shoulder_width": 0.578,
+    "arm_size": 0.456,
+    "breast_sag": 0.491,
+    "breast_shape": 0.331,
+    "areola_size": 0.529,
+    "nipple_size": 0.512,
+    "butt_shape": 0.547,
+    "thigh_tone": 0.449,
+    "calf_size": 0.552,
+    "neck_size": 0.561,
+    "body_size": 0.551
+   },
+   "match_basis": "known build: Evelynn: tall, bust-forward hourglass",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 2
+   },
+   "shape_families": {
+    "breasts": "bell",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 9.2,
+    "larger_side": "left"
+   },
+   "est_bmi": 29.0,
+   "est_weight_kg": 89.0,
+   "sub_type": "statuesque_curvy",
+   "variance_axes": {
+    "height_class": "very_tall",
+    "mass_class": "mid_mass",
+    "bust_prominence": "balanced_top_bottom",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "balanced_shoulders_hips",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Felicity Grant",
+   "type": "spoon",
+   "lean": "none",
+   "height_cm": 164,
+   "est_measurements_cm": {
+    "bust": 92,
+    "waist": 73,
+    "hip": 125,
+    "whr": 0.58
+   },
+   "dials": {
+    "breast_size": 0.426,
+    "butt_size": 0.776,
+    "waist_width": 0.18,
+    "hip_width": 0.931,
+    "belly_size": 0.365,
+    "body_mass": 0.538,
+    "body_tone": 0.436,
+    "thigh_size": 0.66,
+    "shoulder_width": 0.355,
+    "arm_size": 0.36,
+    "breast_sag": 0.306,
+    "breast_shape": 0.064,
+    "areola_size": 0.453,
+    "nipple_size": 0.313,
+    "butt_shape": 0.678,
+    "thigh_tone": 0.43,
+    "calf_size": 0.567,
+    "neck_size": 0.488,
+    "body_size": 0.572
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 3
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 8.1,
+    "larger_side": "left"
+   },
+   "est_bmi": 29.1,
+   "est_weight_kg": 78.0,
+   "sub_type": "deep_shelf_spoon",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Frankie Russo",
+   "type": "inverted_triangle",
+   "lean": "slim",
+   "height_cm": 161,
+   "est_measurements_cm": {
+    "bust": 95,
+    "waist": 88,
+    "hip": 95,
+    "whr": 0.93
+   },
+   "dials": {
+    "breast_size": 0.496,
+    "butt_size": 0.324,
+    "waist_width": 0.478,
+    "hip_width": 0.253,
+    "belly_size": 0.289,
+    "body_mass": 0.328,
+    "body_tone": 0.562,
+    "thigh_size": 0.288,
+    "shoulder_width": 0.729,
+    "arm_size": 0.613,
+    "breast_sag": 0.275,
+    "breast_shape": 0.683,
+    "areola_size": 0.502,
+    "nipple_size": 0.316,
+    "butt_shape": 0.297,
+    "thigh_tone": 0.502,
+    "calf_size": 0.362,
+    "neck_size": 0.46,
+    "body_size": 0.441
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 3
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "V_inverted"
+   },
+   "breast_asymmetry": {
+    "pct": 11.3,
+    "larger_side": "left"
+   },
+   "est_bmi": 24.6,
+   "est_weight_kg": 63.5,
+   "sub_type": "cornet",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "light_frame",
+    "bust_prominence": "balanced_top_bottom",
+    "hip_spring": "low_hip_spring",
+    "waist_definition": "straight_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Georgina Cheng",
+   "type": "apple",
+   "lean": "none",
+   "height_cm": 170,
+   "est_measurements_cm": {
+    "bust": 96,
+    "waist": 96,
+    "hip": 103,
+    "whr": 0.93
+   },
+   "dials": {
+    "breast_size": 0.524,
+    "butt_size": 0.444,
+    "waist_width": 0.601,
+    "hip_width": 0.427,
+    "belly_size": 0.693,
+    "body_mass": 0.619,
+    "body_tone": 0.347,
+    "thigh_size": 0.353,
+    "shoulder_width": 0.56,
+    "arm_size": 0.479,
+    "breast_sag": 0.434,
+    "breast_shape": 0.015,
+    "areola_size": 0.518,
+    "nipple_size": 0.254,
+    "butt_shape": 0.045,
+    "thigh_tone": 0.4,
+    "calf_size": 0.421,
+    "neck_size": 0.532,
+    "body_size": 0.558
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 3
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "V_inverted"
+   },
+   "breast_asymmetry": {
+    "pct": 10.9,
+    "larger_side": "right"
+   },
+   "est_bmi": 30.8,
+   "est_weight_kg": 89.0,
+   "sub_type": "round_apple",
+   "variance_axes": {
+    "height_class": "tall",
+    "mass_class": "heavy_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "low_hip_spring",
+    "waist_definition": "straight_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "light_limbs"
+   }
+  },
+  {
+   "name": "Ginger Malloy",
+   "type": "rectangle",
+   "lean": "soft",
+   "height_cm": 166,
+   "est_measurements_cm": {
+    "bust": 94,
+    "waist": 86,
+    "hip": 102,
+    "whr": 0.84
+   },
+   "dials": {
+    "breast_size": 0.471,
+    "butt_size": 0.4,
+    "waist_width": 0.419,
+    "hip_width": 0.399,
+    "belly_size": 0.426,
+    "body_mass": 0.303,
+    "body_tone": 0.284,
+    "thigh_size": 0.416,
+    "shoulder_width": 0.436,
+    "arm_size": 0.387,
+    "breast_sag": 0.333,
+    "breast_shape": 0.911,
+    "areola_size": 0.482,
+    "nipple_size": 0.347,
+    "butt_shape": 0.187,
+    "thigh_tone": 0.312,
+    "calf_size": 0.472,
+    "neck_size": 0.377,
+    "body_size": 0.413
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 3
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "V_inverted"
+   },
+   "breast_asymmetry": {
+    "pct": 10.6,
+    "larger_side": "left"
+   },
+   "est_bmi": 24.0,
+   "est_weight_kg": 66.0,
+   "sub_type": "column_rectangle",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "light_frame",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "low_hip_spring",
+    "waist_definition": "moderate_waist",
+    "shoulder_hip_balance": "balanced_shoulders_hips",
+    "torso_length": "short_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Greta Lindqvist",
+   "type": "pear",
+   "lean": "athletic",
+   "height_cm": 164,
+   "est_measurements_cm": {
+    "bust": 93,
+    "waist": 78,
+    "hip": 113,
+    "whr": 0.69
+   },
+   "dials": {
+    "breast_size": 0.452,
+    "butt_size": 0.701,
+    "waist_width": 0.305,
+    "hip_width": 0.649,
+    "belly_size": 0.166,
+    "body_mass": 0.456,
+    "body_tone": 0.587,
+    "thigh_size": 0.783,
+    "shoulder_width": 0.416,
+    "arm_size": 0.389,
+    "breast_sag": 0.247,
+    "breast_shape": 0.325,
+    "areola_size": 0.402,
+    "nipple_size": 0.274,
+    "butt_shape": 0.567,
+    "thigh_tone": 0.509,
+    "calf_size": 0.631,
+    "neck_size": 0.569,
+    "body_size": 0.503
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 3
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 6.3,
+    "larger_side": "left"
+   },
+   "est_bmi": 27.3,
+   "est_weight_kg": 73.5,
+   "sub_type": "skittle_pear",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "heavy_limbs"
+   }
+  },
+  {
+   "name": "Harley Quinn",
+   "type": "petite",
+   "lean": "rectangle",
+   "height_cm": 157,
+   "est_measurements_cm": {
+    "bust": 91,
+    "waist": 74,
+    "hip": 103,
+    "whr": 0.72
+   },
+   "dials": {
+    "breast_size": 0.4,
+    "butt_size": 0.346,
+    "waist_width": 0.216,
+    "hip_width": 0.423,
+    "belly_size": 0.281,
+    "body_mass": 0.242,
+    "body_tone": 0.55,
+    "thigh_size": 0.356,
+    "shoulder_width": 0.397,
+    "arm_size": 0.223,
+    "breast_sag": 0.141,
+    "breast_shape": 0.786,
+    "areola_size": 0.352,
+    "nipple_size": 0.239,
+    "butt_shape": 0.524,
+    "thigh_tone": 0.564,
+    "calf_size": 0.428,
+    "neck_size": 0.432,
+    "body_size": 0.394
+   },
+   "match_basis": "known build: Harley: petite, wiry-athletic",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 3
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 9.6,
+    "larger_side": "left"
+   },
+   "est_bmi": 22.7,
+   "est_weight_kg": 56.0,
+   "sub_type": "petite_slim",
+   "variance_axes": {
+    "height_class": "short",
+    "mass_class": "light_frame",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "defined_waist",
+    "shoulder_hip_balance": "balanced_shoulders_hips",
+    "torso_length": "short_torso_proxy",
+    "limb_proportions": "light_limbs"
+   }
+  },
+  {
+   "name": "Heather Blythe",
+   "type": "bottom_hourglass",
+   "lean": "slim",
+   "height_cm": 156,
+   "est_measurements_cm": {
+    "bust": 95,
+    "waist": 77,
+    "hip": 118,
+    "whr": 0.65
+   },
+   "dials": {
+    "breast_size": 0.504,
+    "butt_size": 0.755,
+    "waist_width": 0.279,
+    "hip_width": 0.771,
+    "belly_size": 0.143,
+    "body_mass": 0.312,
+    "body_tone": 0.581,
+    "thigh_size": 0.651,
+    "shoulder_width": 0.491,
+    "arm_size": 0.417,
+    "breast_sag": 0.265,
+    "breast_shape": 0.772,
+    "areola_size": 0.429,
+    "nipple_size": 0.354,
+    "butt_shape": 0.325,
+    "thigh_tone": 0.564,
+    "calf_size": 0.645,
+    "neck_size": 0.457,
+    "body_size": 0.419
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 3
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 3.3,
+    "larger_side": "left"
+   },
+   "est_bmi": 24.2,
+   "est_weight_kg": 59.0,
+   "sub_type": "hip_dominant",
+   "variance_axes": {
+    "height_class": "short",
+    "mass_class": "light_frame",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "short_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Heidi Brunner",
+   "type": "heavy_bbw",
+   "lean": "curvy",
+   "height_cm": 164,
+   "est_measurements_cm": {
+    "bust": 111,
+    "waist": 98,
+    "hip": 122,
+    "whr": 0.8
+   },
+   "dials": {
+    "breast_size": 0.872,
+    "butt_size": 0.999,
+    "waist_width": 0.62,
+    "hip_width": 0.87,
+    "belly_size": 0.761,
+    "body_mass": 0.755,
+    "body_tone": 0.138,
+    "thigh_size": 0.738,
+    "shoulder_width": 0.627,
+    "arm_size": 0.833,
+    "breast_sag": 0.685,
+    "breast_shape": 0.462,
+    "areola_size": 0.565,
+    "nipple_size": 0.496,
+    "butt_shape": 0.32,
+    "thigh_tone": 0.144,
+    "calf_size": 0.653,
+    "neck_size": 0.562,
+    "body_size": 0.665
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 3
+   },
+   "shape_families": {
+    "breasts": "relaxed",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 9.7,
+    "larger_side": "right"
+   },
+   "est_bmi": 33.7,
+   "est_weight_kg": 90.5,
+   "sub_type": "round_heavy",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "very_heavy_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "moderate_hip_spring",
+    "waist_definition": "moderate_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "long_torso_proxy",
+    "limb_proportions": "heavy_limbs"
+   }
+  },
+  {
+   "name": "Hitomi",
+   "type": "hourglass",
+   "lean": "soft",
+   "height_cm": 174,
+   "est_measurements_cm": {
+    "bust": 108,
+    "waist": 77,
+    "hip": 110,
+    "whr": 0.7
+   },
+   "dials": {
+    "breast_size": 0.8,
+    "butt_size": 0.66,
+    "waist_width": 0.267,
+    "hip_width": 0.588,
+    "belly_size": 0.199,
+    "body_mass": 0.521,
+    "body_tone": 0.34,
+    "thigh_size": 0.652,
+    "shoulder_width": 0.448,
+    "arm_size": 0.519,
+    "breast_sag": 0.459,
+    "breast_shape": 0.887,
+    "areola_size": 0.583,
+    "nipple_size": 0.402,
+    "butt_shape": 0.937,
+    "thigh_tone": 0.289,
+    "calf_size": 0.569,
+    "neck_size": 0.498,
+    "body_size": 0.485
+   },
+   "match_basis": "known build: Hitomi (DOA): soft, bust-heavy hourglass",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 3
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 12.0,
+    "larger_side": "left"
+   },
+   "est_bmi": 28.7,
+   "est_weight_kg": 87.0,
+   "sub_type": "full_hourglass",
+   "variance_axes": {
+    "height_class": "tall",
+    "mass_class": "mid_mass",
+    "bust_prominence": "balanced_top_bottom",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Huntress",
+   "type": "athletic_muscular",
+   "lean": "none",
+   "height_cm": 160,
+   "est_measurements_cm": {
+    "bust": 90,
+    "waist": 76,
+    "hip": 104,
+    "whr": 0.73
+   },
+   "dials": {
+    "breast_size": 0.382,
+    "butt_size": 0.622,
+    "waist_width": 0.285,
+    "hip_width": 0.46,
+    "belly_size": 0.024,
+    "body_mass": 0.433,
+    "body_tone": 0.72,
+    "thigh_size": 0.78,
+    "shoulder_width": 0.584,
+    "arm_size": 0.759,
+    "breast_sag": 0.176,
+    "breast_shape": 0.182,
+    "areola_size": 0.452,
+    "nipple_size": 0.355,
+    "butt_shape": 0.221,
+    "thigh_tone": 0.674,
+    "calf_size": 0.638,
+    "neck_size": 0.515,
+    "body_size": 0.515
+   },
+   "match_basis": "known build: Huntress: trained fighter build",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 3
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "square_H"
+   },
+   "breast_asymmetry": {
+    "pct": 6.9,
+    "larger_side": "right"
+   },
+   "est_bmi": 26.8,
+   "est_weight_kg": 68.5,
+   "sub_type": "trained_athletic",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "defined_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "heavy_limbs"
+   }
+  },
+  {
+   "name": "Ines Duarte",
+   "type": "spoon",
+   "lean": "soft",
+   "height_cm": 171,
+   "est_measurements_cm": {
+    "bust": 90,
+    "waist": 79,
+    "hip": 123,
+    "whr": 0.64
+   },
+   "dials": {
+    "breast_size": 0.379,
+    "butt_size": 0.772,
+    "waist_width": 0.296,
+    "hip_width": 0.879,
+    "belly_size": 0.3,
+    "body_mass": 0.438,
+    "body_tone": 0.255,
+    "thigh_size": 0.618,
+    "shoulder_width": 0.417,
+    "arm_size": 0.324,
+    "breast_sag": 0.313,
+    "breast_shape": 0.902,
+    "areola_size": 0.437,
+    "nipple_size": 0.348,
+    "butt_shape": 0.844,
+    "thigh_tone": 0.238,
+    "calf_size": 0.611,
+    "neck_size": 0.424,
+    "body_size": 0.483
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 3
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 11.4,
+    "larger_side": "left"
+   },
+   "est_bmi": 26.9,
+   "est_weight_kg": 78.5,
+   "sub_type": "soft_spoon",
+   "variance_axes": {
+    "height_class": "tall",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Janet Pruitt",
+   "type": "apple",
+   "lean": "soft",
+   "height_cm": 167,
+   "est_measurements_cm": {
+    "bust": 99,
+    "waist": 104,
+    "hip": 110,
+    "whr": 0.95
+   },
+   "dials": {
+    "breast_size": 0.601,
+    "butt_size": 0.399,
+    "waist_width": 0.75,
+    "hip_width": 0.601,
+    "belly_size": 0.806,
+    "body_mass": 0.616,
+    "body_tone": 0.204,
+    "thigh_size": 0.517,
+    "shoulder_width": 0.464,
+    "arm_size": 0.603,
+    "breast_sag": 0.497,
+    "breast_shape": 0.033,
+    "areola_size": 0.443,
+    "nipple_size": 0.323,
+    "butt_shape": 0.555,
+    "thigh_tone": 0.251,
+    "calf_size": 0.492,
+    "neck_size": 0.498,
+    "body_size": 0.584
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 3
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 2.8,
+    "larger_side": "left"
+   },
+   "est_bmi": 30.7,
+   "est_weight_kg": 85.5,
+   "sub_type": "round_apple",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "heavy_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "low_hip_spring",
+    "waist_definition": "straight_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "long_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Jinx",
+   "type": "petite",
+   "lean": "rectangle",
+   "height_cm": 155,
+   "est_measurements_cm": {
+    "bust": 81,
+    "waist": 84,
+    "hip": 106,
+    "whr": 0.79
+   },
+   "dials": {
+    "breast_size": 0.16,
+    "butt_size": 0.3,
+    "waist_width": 0.415,
+    "hip_width": 0.497,
+    "belly_size": 0.227,
+    "body_mass": 0.22,
+    "body_tone": 0.498,
+    "thigh_size": 0.321,
+    "shoulder_width": 0.395,
+    "arm_size": 0.375,
+    "breast_sag": 0.144,
+    "breast_shape": 0.034,
+    "areola_size": 0.243,
+    "nipple_size": 0.256,
+    "butt_shape": 0.055,
+    "thigh_tone": 0.566,
+    "calf_size": 0.367,
+    "neck_size": 0.454,
+    "body_size": 0.445
+   },
+   "match_basis": "known build: Jinx: very slim, small bust, wiry",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 4
+   },
+   "shape_families": {
+    "breasts": "slender",
+    "butt": "square_H"
+   },
+   "breast_asymmetry": {
+    "pct": 10.1,
+    "larger_side": "left"
+   },
+   "est_bmi": 22.2,
+   "est_weight_kg": 53.5,
+   "sub_type": "petite_slim",
+   "variance_axes": {
+    "height_class": "short",
+    "mass_class": "light_frame",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "moderate_hip_spring",
+    "waist_definition": "moderate_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "light_limbs"
+   }
+  },
+  {
+   "name": "Jiyingying",
+   "type": "rectangle",
+   "lean": "none",
+   "height_cm": 167,
+   "est_measurements_cm": {
+    "bust": 89,
+    "waist": 88,
+    "hip": 107,
+    "whr": 0.82
+   },
+   "dials": {
+    "breast_size": 0.346,
+    "butt_size": 0.373,
+    "waist_width": 0.473,
+    "hip_width": 0.52,
+    "belly_size": 0.402,
+    "body_mass": 0.346,
+    "body_tone": 0.367,
+    "thigh_size": 0.574,
+    "shoulder_width": 0.489,
+    "arm_size": 0.485,
+    "breast_sag": 0.248,
+    "breast_shape": 0.875,
+    "areola_size": 0.304,
+    "nipple_size": 0.275,
+    "butt_shape": 0.813,
+    "thigh_tone": 0.313,
+    "calf_size": 0.56,
+    "neck_size": 0.432,
+    "body_size": 0.425
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 4
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "square_H"
+   },
+   "breast_asymmetry": {
+    "pct": 2.9,
+    "larger_side": "right"
+   },
+   "est_bmi": 24.9,
+   "est_weight_kg": 69.5,
+   "sub_type": "column_rectangle",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "light_frame",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "moderate_hip_spring",
+    "waist_definition": "moderate_waist",
+    "shoulder_hip_balance": "balanced_shoulders_hips",
+    "torso_length": "short_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Joanie Krell",
+   "type": "top_hourglass",
+   "lean": "none",
+   "height_cm": 171,
+   "est_measurements_cm": {
+    "bust": 110,
+    "waist": 70,
+    "hip": 107,
+    "whr": 0.65
+   },
+   "dials": {
+    "breast_size": 0.848,
+    "butt_size": 0.422,
+    "waist_width": 0.153,
+    "hip_width": 0.528,
+    "belly_size": 0.13,
+    "body_mass": 0.483,
+    "body_tone": 0.528,
+    "thigh_size": 0.467,
+    "shoulder_width": 0.406,
+    "arm_size": 0.353,
+    "breast_sag": 0.49,
+    "breast_shape": 0.913,
+    "areola_size": 0.646,
+    "nipple_size": 0.502,
+    "butt_shape": 0.226,
+    "thigh_tone": 0.464,
+    "calf_size": 0.457,
+    "neck_size": 0.566,
+    "body_size": 0.503
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 4
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 3.8,
+    "larger_side": "right"
+   },
+   "est_bmi": 27.9,
+   "est_weight_kg": 81.5,
+   "sub_type": "bust_dominant",
+   "variance_axes": {
+    "height_class": "tall",
+    "mass_class": "mid_mass",
+    "bust_prominence": "balanced_top_bottom",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Julie",
+   "type": "pear",
+   "lean": "curvy",
+   "height_cm": 155,
+   "est_measurements_cm": {
+    "bust": 93,
+    "waist": 84,
+    "hip": 117,
+    "whr": 0.72
+   },
+   "dials": {
+    "breast_size": 0.45,
+    "butt_size": 0.873,
+    "waist_width": 0.4,
+    "hip_width": 0.752,
+    "belly_size": 0.274,
+    "body_mass": 0.589,
+    "body_tone": 0.494,
+    "thigh_size": 0.714,
+    "shoulder_width": 0.445,
+    "arm_size": 0.43,
+    "breast_sag": 0.304,
+    "breast_shape": 0.955,
+    "areola_size": 0.407,
+    "nipple_size": 0.41,
+    "butt_shape": 0.887,
+    "thigh_tone": 0.45,
+    "calf_size": 0.61,
+    "neck_size": 0.586,
+    "body_size": 0.556
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 4
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 23.3,
+    "larger_side": "right"
+   },
+   "est_bmi": 30.2,
+   "est_weight_kg": 72.5,
+   "sub_type": "skittle_pear",
+   "variance_axes": {
+    "height_class": "short",
+    "mass_class": "heavy_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "defined_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Juno Park",
+   "type": "spoon",
+   "lean": "athletic",
+   "height_cm": 153,
+   "est_measurements_cm": {
+    "bust": 91,
+    "waist": 74,
+    "hip": 124,
+    "whr": 0.6
+   },
+   "dials": {
+    "breast_size": 0.396,
+    "butt_size": 0.78,
+    "waist_width": 0.201,
+    "hip_width": 0.899,
+    "belly_size": 0.301,
+    "body_mass": 0.594,
+    "body_tone": 0.594,
+    "thigh_size": 0.748,
+    "shoulder_width": 0.388,
+    "arm_size": 0.396,
+    "breast_sag": 0.291,
+    "breast_shape": 0.14,
+    "areola_size": 0.417,
+    "nipple_size": 0.348,
+    "butt_shape": 0.787,
+    "thigh_tone": 0.535,
+    "calf_size": 0.688,
+    "neck_size": 0.594,
+    "body_size": 0.518
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 4
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 13.1,
+    "larger_side": "right"
+   },
+   "est_bmi": 30.3,
+   "est_weight_kg": 71.0,
+   "sub_type": "deep_shelf_spoon",
+   "variance_axes": {
+    "height_class": "petite_height",
+    "mass_class": "heavy_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "heavy_limbs"
+   }
+  },
+  {
+   "name": "Kai'Sa",
+   "type": "athletic_muscular",
+   "lean": "none",
+   "height_cm": 160,
+   "est_measurements_cm": {
+    "bust": 94,
+    "waist": 80,
+    "hip": 107,
+    "whr": 0.75
+   },
+   "dials": {
+    "breast_size": 0.48,
+    "butt_size": 0.568,
+    "waist_width": 0.35,
+    "hip_width": 0.527,
+    "belly_size": 0.023,
+    "body_mass": 0.476,
+    "body_tone": 0.7,
+    "thigh_size": 0.727,
+    "shoulder_width": 0.724,
+    "arm_size": 0.705,
+    "breast_sag": 0.286,
+    "breast_shape": 0.988,
+    "areola_size": 0.357,
+    "nipple_size": 0.376,
+    "butt_shape": 0.77,
+    "thigh_tone": 0.683,
+    "calf_size": 0.644,
+    "neck_size": 0.523,
+    "body_size": 0.487
+   },
+   "match_basis": "known build: Kai'Sa: athletic dancer-fighter build",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 4
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 6.2,
+    "larger_side": "left"
+   },
+   "est_bmi": 27.7,
+   "est_weight_kg": 71.0,
+   "sub_type": "trained_athletic",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "moderate_hip_spring",
+    "waist_definition": "defined_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "heavy_limbs"
+   }
+  },
+  {
+   "name": "Kayla Frost",
+   "type": "petite",
+   "lean": "athletic",
+   "height_cm": 150,
+   "est_measurements_cm": {
+    "bust": 87,
+    "waist": 76,
+    "hip": 108,
+    "whr": 0.7
+   },
+   "dials": {
+    "breast_size": 0.298,
+    "butt_size": 0.25,
+    "waist_width": 0.252,
+    "hip_width": 0.555,
+    "belly_size": 0.199,
+    "body_mass": 0.33,
+    "body_tone": 0.691,
+    "thigh_size": 0.479,
+    "shoulder_width": 0.358,
+    "arm_size": 0.383,
+    "breast_sag": 0.089,
+    "breast_shape": 0.384,
+    "areola_size": 0.372,
+    "nipple_size": 0.198,
+    "butt_shape": 0.924,
+    "thigh_tone": 0.691,
+    "calf_size": 0.469,
+    "neck_size": 0.47,
+    "body_size": 0.442
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 4
+   },
+   "shape_families": {
+    "breasts": "slender",
+    "butt": "flat"
+   },
+   "breast_asymmetry": {
+    "pct": 7.2,
+    "larger_side": "right"
+   },
+   "est_bmi": 24.6,
+   "est_weight_kg": 55.5,
+   "sub_type": "petite_athletic",
+   "variance_axes": {
+    "height_class": "petite_height",
+    "mass_class": "light_frame",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Keisha Freeman",
+   "type": "petite",
+   "lean": "curvy",
+   "height_cm": 150,
+   "est_measurements_cm": {
+    "bust": 90,
+    "waist": 83,
+    "hip": 109,
+    "whr": 0.76
+   },
+   "dials": {
+    "breast_size": 0.373,
+    "butt_size": 0.43,
+    "waist_width": 0.402,
+    "hip_width": 0.574,
+    "belly_size": 0.216,
+    "body_mass": 0.358,
+    "body_tone": 0.361,
+    "thigh_size": 0.528,
+    "shoulder_width": 0.347,
+    "arm_size": 0.294,
+    "breast_sag": 0.277,
+    "breast_shape": 0.531,
+    "areola_size": 0.343,
+    "nipple_size": 0.273,
+    "butt_shape": 0.181,
+    "thigh_tone": 0.291,
+    "calf_size": 0.567,
+    "neck_size": 0.491,
+    "body_size": 0.486
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 4
+   },
+   "shape_families": {
+    "breasts": "conical",
+    "butt": "square_H"
+   },
+   "breast_asymmetry": {
+    "pct": 10.5,
+    "larger_side": "left"
+   },
+   "est_bmi": 25.2,
+   "est_weight_kg": 56.5,
+   "sub_type": "petite_compact",
+   "variance_axes": {
+    "height_class": "petite_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "moderate_hip_spring",
+    "waist_definition": "defined_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Kelsey Ward",
+   "type": "bottom_hourglass",
+   "lean": "soft",
+   "height_cm": 170,
+   "est_measurements_cm": {
+    "bust": 101,
+    "waist": 74,
+    "hip": 112,
+    "whr": 0.66
+   },
+   "dials": {
+    "breast_size": 0.65,
+    "butt_size": 0.85,
+    "waist_width": 0.229,
+    "hip_width": 0.626,
+    "belly_size": 0.165,
+    "body_mass": 0.531,
+    "body_tone": 0.448,
+    "thigh_size": 0.567,
+    "shoulder_width": 0.363,
+    "arm_size": 0.471,
+    "breast_sag": 0.389,
+    "breast_shape": 0.521,
+    "areola_size": 0.523,
+    "nipple_size": 0.357,
+    "butt_shape": 0.348,
+    "thigh_tone": 0.513,
+    "calf_size": 0.527,
+    "neck_size": 0.545,
+    "body_size": 0.498
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 4
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 29.7,
+    "larger_side": "left"
+   },
+   "est_bmi": 28.9,
+   "est_weight_kg": 83.5,
+   "sub_type": "shelf_bottom_hourglass",
+   "variance_axes": {
+    "height_class": "tall",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Kerry McIntosh",
+   "type": "athletic_muscular",
+   "lean": "none",
+   "height_cm": 165,
+   "est_measurements_cm": {
+    "bust": 87,
+    "waist": 77,
+    "hip": 104,
+    "whr": 0.74
+   },
+   "dials": {
+    "breast_size": 0.304,
+    "butt_size": 0.57,
+    "waist_width": 0.281,
+    "hip_width": 0.446,
+    "belly_size": 0.1,
+    "body_mass": 0.418,
+    "body_tone": 0.738,
+    "thigh_size": 0.572,
+    "shoulder_width": 0.842,
+    "arm_size": 0.746,
+    "breast_sag": 0.113,
+    "breast_shape": 0.447,
+    "areola_size": 0.319,
+    "nipple_size": 0.255,
+    "butt_shape": 0.171,
+    "thigh_tone": 0.734,
+    "calf_size": 0.57,
+    "neck_size": 0.521,
+    "body_size": 0.48
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 4
+   },
+   "shape_families": {
+    "breasts": "athletic",
+    "butt": "square_H"
+   },
+   "breast_asymmetry": {
+    "pct": 11.3,
+    "larger_side": "right"
+   },
+   "est_bmi": 26.5,
+   "est_weight_kg": 72.0,
+   "sub_type": "trained_athletic",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "moderate_hip_spring",
+    "waist_definition": "defined_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "heavy_limbs"
+   }
+  },
+  {
+   "name": "Kira Volkov",
+   "type": "pear",
+   "lean": "athletic",
+   "height_cm": 172,
+   "est_measurements_cm": {
+    "bust": 90,
+    "waist": 79,
+    "hip": 123,
+    "whr": 0.64
+   },
+   "dials": {
+    "breast_size": 0.373,
+    "butt_size": 0.653,
+    "waist_width": 0.304,
+    "hip_width": 0.88,
+    "belly_size": 0.274,
+    "body_mass": 0.64,
+    "body_tone": 0.487,
+    "thigh_size": 0.612,
+    "shoulder_width": 0.443,
+    "arm_size": 0.388,
+    "breast_sag": 0.306,
+    "breast_shape": 0.338,
+    "areola_size": 0.451,
+    "nipple_size": 0.231,
+    "butt_shape": 0.848,
+    "thigh_tone": 0.451,
+    "calf_size": 0.631,
+    "neck_size": 0.579,
+    "body_size": 0.586
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 4
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 4.2,
+    "larger_side": "left"
+   },
+   "est_bmi": 31.3,
+   "est_weight_kg": 92.5,
+   "sub_type": "a_frame_pear",
+   "variance_axes": {
+    "height_class": "tall",
+    "mass_class": "heavy_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "long_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Latonya Pierce",
+   "type": "pear",
+   "lean": "none",
+   "height_cm": 155,
+   "est_measurements_cm": {
+    "bust": 94,
+    "waist": 81,
+    "hip": 114,
+    "whr": 0.71
+   },
+   "dials": {
+    "breast_size": 0.478,
+    "butt_size": 0.824,
+    "waist_width": 0.351,
+    "hip_width": 0.679,
+    "belly_size": 0.286,
+    "body_mass": 0.531,
+    "body_tone": 0.321,
+    "thigh_size": 0.591,
+    "shoulder_width": 0.329,
+    "arm_size": 0.367,
+    "breast_sag": 0.356,
+    "breast_shape": 0.951,
+    "areola_size": 0.386,
+    "nipple_size": 0.417,
+    "butt_shape": 0.691,
+    "thigh_tone": 0.346,
+    "calf_size": 0.563,
+    "neck_size": 0.542,
+    "body_size": 0.588
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 4
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 11.6,
+    "larger_side": "right"
+   },
+   "est_bmi": 28.9,
+   "est_weight_kg": 69.5,
+   "sub_type": "bell_pear",
+   "variance_axes": {
+    "height_class": "short",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "defined_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "long_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Lilith (Borderlands)",
+   "type": "top_hourglass",
+   "lean": "none",
+   "height_cm": 172,
+   "est_measurements_cm": {
+    "bust": 103,
+    "waist": 75,
+    "hip": 112,
+    "whr": 0.67
+   },
+   "dials": {
+    "breast_size": 0.68,
+    "butt_size": 0.462,
+    "waist_width": 0.24,
+    "hip_width": 0.641,
+    "belly_size": 0.109,
+    "body_mass": 0.41,
+    "body_tone": 0.48,
+    "thigh_size": 0.401,
+    "shoulder_width": 0.439,
+    "arm_size": 0.507,
+    "breast_sag": 0.431,
+    "breast_shape": 0.899,
+    "areola_size": 0.484,
+    "nipple_size": 0.292,
+    "butt_shape": 0.207,
+    "thigh_tone": 0.471,
+    "calf_size": 0.447,
+    "neck_size": 0.443,
+    "body_size": 0.518
+   },
+   "match_basis": "known build: Lilith: slim, bust-forward",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 5
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 10.6,
+    "larger_side": "left"
+   },
+   "est_bmi": 26.3,
+   "est_weight_kg": 78.0,
+   "sub_type": "balanced_top_hourglass",
+   "variance_axes": {
+    "height_class": "tall",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Liz Marano",
+   "type": "rectangle",
+   "lean": "soft",
+   "height_cm": 156,
+   "est_measurements_cm": {
+    "bust": 93,
+    "waist": 88,
+    "hip": 106,
+    "whr": 0.83
+   },
+   "dials": {
+    "breast_size": 0.445,
+    "butt_size": 0.546,
+    "waist_width": 0.479,
+    "hip_width": 0.495,
+    "belly_size": 0.271,
+    "body_mass": 0.336,
+    "body_tone": 0.425,
+    "thigh_size": 0.389,
+    "shoulder_width": 0.572,
+    "arm_size": 0.367,
+    "breast_sag": 0.293,
+    "breast_shape": 0.105,
+    "areola_size": 0.397,
+    "nipple_size": 0.396,
+    "butt_shape": 0.072,
+    "thigh_tone": 0.347,
+    "calf_size": 0.444,
+    "neck_size": 0.48,
+    "body_size": 0.415
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 5
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "V_inverted"
+   },
+   "breast_asymmetry": {
+    "pct": 9.1,
+    "larger_side": "right"
+   },
+   "est_bmi": 24.7,
+   "est_weight_kg": 60.0,
+   "sub_type": "straight_rectangle",
+   "variance_axes": {
+    "height_class": "short",
+    "mass_class": "light_frame",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "moderate_hip_spring",
+    "waist_definition": "moderate_waist",
+    "shoulder_hip_balance": "balanced_shoulders_hips",
+    "torso_length": "short_torso_proxy",
+    "limb_proportions": "light_limbs"
+   }
+  },
+  {
+   "name": "Marla Eddings",
+   "type": "rectangle",
+   "lean": "soft",
+   "height_cm": 162,
+   "est_measurements_cm": {
+    "bust": 91,
+    "waist": 84,
+    "hip": 109,
+    "whr": 0.77
+   },
+   "dials": {
+    "breast_size": 0.396,
+    "butt_size": 0.526,
+    "waist_width": 0.404,
+    "hip_width": 0.575,
+    "belly_size": 0.272,
+    "body_mass": 0.457,
+    "body_tone": 0.252,
+    "thigh_size": 0.5,
+    "shoulder_width": 0.488,
+    "arm_size": 0.409,
+    "breast_sag": 0.354,
+    "breast_shape": 0.234,
+    "areola_size": 0.344,
+    "nipple_size": 0.252,
+    "butt_shape": 0.738,
+    "thigh_tone": 0.288,
+    "calf_size": 0.467,
+    "neck_size": 0.515,
+    "body_size": 0.467
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 5
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 9.9,
+    "larger_side": "left"
+   },
+   "est_bmi": 27.3,
+   "est_weight_kg": 71.5,
+   "sub_type": "soft_rectangle",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "moderate_hip_spring",
+    "waist_definition": "defined_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Maude Ellery",
+   "type": "inverted_triangle",
+   "lean": "slim",
+   "height_cm": 160,
+   "est_measurements_cm": {
+    "bust": 97,
+    "waist": 88,
+    "hip": 101,
+    "whr": 0.87
+   },
+   "dials": {
+    "breast_size": 0.548,
+    "butt_size": 0.403,
+    "waist_width": 0.494,
+    "hip_width": 0.397,
+    "belly_size": 0.246,
+    "body_mass": 0.363,
+    "body_tone": 0.431,
+    "thigh_size": 0.366,
+    "shoulder_width": 0.609,
+    "arm_size": 0.619,
+    "breast_sag": 0.349,
+    "breast_shape": 0.236,
+    "areola_size": 0.392,
+    "nipple_size": 0.295,
+    "butt_shape": 0.029,
+    "thigh_tone": 0.487,
+    "calf_size": 0.48,
+    "neck_size": 0.462,
+    "body_size": 0.46
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 5
+   },
+   "shape_families": {
+    "breasts": "bell",
+    "butt": "V_inverted"
+   },
+   "breast_asymmetry": {
+    "pct": 2.9,
+    "larger_side": "left"
+   },
+   "est_bmi": 25.3,
+   "est_weight_kg": 65.0,
+   "sub_type": "v_taper",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "balanced_top_bottom",
+    "hip_spring": "low_hip_spring",
+    "waist_definition": "straight_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Megan Doyle",
+   "type": "inverted_triangle",
+   "lean": "curvy",
+   "height_cm": 160,
+   "est_measurements_cm": {
+    "bust": 97,
+    "waist": 86,
+    "hip": 96,
+    "whr": 0.9
+   },
+   "dials": {
+    "breast_size": 0.554,
+    "butt_size": 0.397,
+    "waist_width": 0.449,
+    "hip_width": 0.274,
+    "belly_size": 0.239,
+    "body_mass": 0.495,
+    "body_tone": 0.452,
+    "thigh_size": 0.453,
+    "shoulder_width": 0.645,
+    "arm_size": 0.57,
+    "breast_sag": 0.381,
+    "breast_shape": 0.209,
+    "areola_size": 0.41,
+    "nipple_size": 0.436,
+    "butt_shape": 0.861,
+    "thigh_tone": 0.423,
+    "calf_size": 0.469,
+    "neck_size": 0.473,
+    "body_size": 0.553
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 5
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 26.1,
+    "larger_side": "right"
+   },
+   "est_bmi": 28.1,
+   "est_weight_kg": 72.0,
+   "sub_type": "broad_shoulder_inverted",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "balanced_top_bottom",
+    "hip_spring": "low_hip_spring",
+    "waist_definition": "straight_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Mercedes Kane",
+   "type": "heavy_bbw",
+   "lean": "curvy",
+   "height_cm": 155,
+   "est_measurements_cm": {
+    "bust": 105,
+    "waist": 90,
+    "hip": 120,
+    "whr": 0.75
+   },
+   "dials": {
+    "breast_size": 0.747,
+    "butt_size": 1.0,
+    "waist_width": 0.499,
+    "hip_width": 0.829,
+    "belly_size": 0.527,
+    "body_mass": 0.921,
+    "body_tone": 0.124,
+    "thigh_size": 0.743,
+    "shoulder_width": 0.64,
+    "arm_size": 0.656,
+    "breast_sag": 0.691,
+    "breast_shape": 0.335,
+    "areola_size": 0.568,
+    "nipple_size": 0.456,
+    "butt_shape": 0.321,
+    "thigh_tone": 0.18,
+    "calf_size": 0.641,
+    "neck_size": 0.621,
+    "body_size": 0.702
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 5
+   },
+   "shape_families": {
+    "breasts": "relaxed",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 2.1,
+    "larger_side": "right"
+   },
+   "est_bmi": 37.3,
+   "est_weight_kg": 89.5,
+   "sub_type": "curvy_heavy",
+   "variance_axes": {
+    "height_class": "short",
+    "mass_class": "very_heavy_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "defined_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "long_torso_proxy",
+    "limb_proportions": "heavy_limbs"
+   }
+  },
+  {
+   "name": "Miranda",
+   "type": "apple",
+   "lean": "curvy",
+   "height_cm": 162,
+   "est_measurements_cm": {
+    "bust": 104,
+    "waist": 94,
+    "hip": 104,
+    "whr": 0.9
+   },
+   "dials": {
+    "breast_size": 0.722,
+    "butt_size": 0.471,
+    "waist_width": 0.573,
+    "hip_width": 0.445,
+    "belly_size": 0.601,
+    "body_mass": 0.694,
+    "body_tone": 0.437,
+    "thigh_size": 0.402,
+    "shoulder_width": 0.627,
+    "arm_size": 0.492,
+    "breast_sag": 0.474,
+    "breast_shape": 0.044,
+    "areola_size": 0.519,
+    "nipple_size": 0.358,
+    "butt_shape": 0.697,
+    "thigh_tone": 0.376,
+    "calf_size": 0.439,
+    "neck_size": 0.631,
+    "body_size": 0.61
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 5
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 4.3,
+    "larger_side": "right"
+   },
+   "est_bmi": 32.4,
+   "est_weight_kg": 85.0,
+   "sub_type": "soft_apple",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "heavy_mass",
+    "bust_prominence": "balanced_top_bottom",
+    "hip_spring": "low_hip_spring",
+    "waist_definition": "straight_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "long_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Monica Hale",
+   "type": "petite",
+   "lean": "slim",
+   "height_cm": 158,
+   "est_measurements_cm": {
+    "bust": 91,
+    "waist": 71,
+    "hip": 105,
+    "whr": 0.68
+   },
+   "dials": {
+    "breast_size": 0.401,
+    "butt_size": 0.499,
+    "waist_width": 0.175,
+    "hip_width": 0.481,
+    "belly_size": 0.107,
+    "body_mass": 0.154,
+    "body_tone": 0.453,
+    "thigh_size": 0.393,
+    "shoulder_width": 0.259,
+    "arm_size": 0.248,
+    "breast_sag": 0.229,
+    "breast_shape": 0.907,
+    "areola_size": 0.391,
+    "nipple_size": 0.245,
+    "butt_shape": 0.047,
+    "thigh_tone": 0.525,
+    "calf_size": 0.523,
+    "neck_size": 0.379,
+    "body_size": 0.394
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 5
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 11.9,
+    "larger_side": "left"
+   },
+   "est_bmi": 20.8,
+   "est_weight_kg": 52.0,
+   "sub_type": "petite_slim",
+   "variance_axes": {
+    "height_class": "short",
+    "mass_class": "light_frame",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "short_torso_proxy",
+    "limb_proportions": "light_limbs"
+   }
+  },
+  {
+   "name": "Nadia Petrova",
+   "type": "inverted_triangle",
+   "lean": "none",
+   "height_cm": 171,
+   "est_measurements_cm": {
+    "bust": 97,
+    "waist": 80,
+    "hip": 99,
+    "whr": 0.81
+   },
+   "dials": {
+    "breast_size": 0.549,
+    "butt_size": 0.377,
+    "waist_width": 0.321,
+    "hip_width": 0.348,
+    "belly_size": 0.266,
+    "body_mass": 0.456,
+    "body_tone": 0.374,
+    "thigh_size": 0.446,
+    "shoulder_width": 0.789,
+    "arm_size": 0.54,
+    "breast_sag": 0.375,
+    "breast_shape": 0.423,
+    "areola_size": 0.415,
+    "nipple_size": 0.323,
+    "butt_shape": 0.145,
+    "thigh_tone": 0.317,
+    "calf_size": 0.479,
+    "neck_size": 0.484,
+    "body_size": 0.507
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 5
+   },
+   "shape_families": {
+    "breasts": "bell",
+    "butt": "V_inverted"
+   },
+   "breast_asymmetry": {
+    "pct": 3.0,
+    "larger_side": "left"
+   },
+   "est_bmi": 27.3,
+   "est_weight_kg": 80.0,
+   "sub_type": "v_taper",
+   "variance_axes": {
+    "height_class": "tall",
+    "mass_class": "mid_mass",
+    "bust_prominence": "balanced_top_bottom",
+    "hip_spring": "moderate_hip_spring",
+    "waist_definition": "moderate_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Natasha Ferro",
+   "type": "heavy_bbw",
+   "lean": "athletic",
+   "height_cm": 172,
+   "est_measurements_cm": {
+    "bust": 106,
+    "waist": 104,
+    "hip": 122,
+    "whr": 0.85
+   },
+   "dials": {
+    "breast_size": 0.773,
+    "butt_size": 0.676,
+    "waist_width": 0.78,
+    "hip_width": 0.856,
+    "belly_size": 0.516,
+    "body_mass": 0.851,
+    "body_tone": 0.295,
+    "thigh_size": 0.86,
+    "shoulder_width": 0.692,
+    "arm_size": 0.828,
+    "breast_sag": 0.601,
+    "breast_shape": 0.403,
+    "areola_size": 0.478,
+    "nipple_size": 0.316,
+    "butt_shape": 0.989,
+    "thigh_tone": 0.222,
+    "calf_size": 0.696,
+    "neck_size": 0.603,
+    "body_size": 0.695
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 5
+   },
+   "shape_families": {
+    "breasts": "relaxed",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 12.3,
+    "larger_side": "left"
+   },
+   "est_bmi": 35.8,
+   "est_weight_kg": 106.0,
+   "sub_type": "statuesque_heavy",
+   "variance_axes": {
+    "height_class": "tall",
+    "mass_class": "very_heavy_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "moderate_hip_spring",
+    "waist_definition": "moderate_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "long_torso_proxy",
+    "limb_proportions": "heavy_limbs"
+   }
+  },
+  {
+   "name": "Paloma Duarte (Day of the Dead Baker)",
+   "type": "rectangle",
+   "lean": "soft",
+   "height_cm": 163,
+   "est_measurements_cm": {
+    "bust": 92,
+    "waist": 87,
+    "hip": 100,
+    "whr": 0.87
+   },
+   "dials": {
+    "breast_size": 0.44,
+    "butt_size": 0.42,
+    "waist_width": 0.461,
+    "hip_width": 0.372,
+    "belly_size": 0.309,
+    "body_mass": 0.3,
+    "body_tone": 0.264,
+    "thigh_size": 0.401,
+    "shoulder_width": 0.519,
+    "arm_size": 0.483,
+    "breast_sag": 0.322,
+    "breast_shape": 0.466,
+    "areola_size": 0.357,
+    "nipple_size": 0.266,
+    "butt_shape": 0.301,
+    "thigh_tone": 0.236,
+    "calf_size": 0.468,
+    "neck_size": 0.386,
+    "body_size": 0.386
+   },
+   "match_basis": "known build: Baker: slight build per her league stat line (Mass 30); height as exported (1.634 m)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 5
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "square_H"
+   },
+   "breast_asymmetry": {
+    "pct": 12.2,
+    "larger_side": "right"
+   },
+   "est_bmi": 23.9,
+   "est_weight_kg": 63.5,
+   "sub_type": "straight_rectangle",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "light_frame",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "low_hip_spring",
+    "waist_definition": "straight_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "short_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Petra Kovacs",
+   "type": "athletic_muscular",
+   "lean": "boxer",
+   "height_cm": 175,
+   "est_measurements_cm": {
+    "bust": 91,
+    "waist": 78,
+    "hip": 104,
+    "whr": 0.75
+   },
+   "dials": {
+    "breast_size": 0.4,
+    "butt_size": 0.539,
+    "waist_width": 0.311,
+    "hip_width": 0.454,
+    "belly_size": 0.068,
+    "body_mass": 0.574,
+    "body_tone": 0.8,
+    "thigh_size": 0.68,
+    "shoulder_width": 0.74,
+    "arm_size": 0.66,
+    "breast_sag": 0.187,
+    "breast_shape": 0.264,
+    "areola_size": 0.331,
+    "nipple_size": 0.37,
+    "butt_shape": 0.212,
+    "thigh_tone": 0.776,
+    "calf_size": 0.572,
+    "neck_size": 0.592,
+    "body_size": 0.534
+   },
+   "match_basis": "known build: Boxer build from her file preview: broad shoulders, defined arms/abs, thick thighs",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 5
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "square_H"
+   },
+   "breast_asymmetry": {
+    "pct": 6.5,
+    "larger_side": "right"
+   },
+   "est_bmi": 29.8,
+   "est_weight_kg": 91.5,
+   "sub_type": "trained_athletic",
+   "variance_axes": {
+    "height_class": "very_tall",
+    "mass_class": "heavy_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "moderate_hip_spring",
+    "waist_definition": "defined_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "heavy_limbs"
+   }
+  },
+  {
+   "name": "Pippa Novak",
+   "type": "spoon",
+   "lean": "athletic",
+   "height_cm": 168,
+   "est_measurements_cm": {
+    "bust": 86,
+    "waist": 80,
+    "hip": 121,
+    "whr": 0.66
+   },
+   "dials": {
+    "breast_size": 0.278,
+    "butt_size": 0.869,
+    "waist_width": 0.322,
+    "hip_width": 0.85,
+    "belly_size": 0.29,
+    "body_mass": 0.641,
+    "body_tone": 0.39,
+    "thigh_size": 0.629,
+    "shoulder_width": 0.256,
+    "arm_size": 0.354,
+    "breast_sag": 0.246,
+    "breast_shape": 0.15,
+    "areola_size": 0.277,
+    "nipple_size": 0.174,
+    "butt_shape": 0.78,
+    "thigh_tone": 0.394,
+    "calf_size": 0.641,
+    "neck_size": 0.548,
+    "body_size": 0.573
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 6
+   },
+   "shape_families": {
+    "breasts": "slender",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 8.6,
+    "larger_side": "right"
+   },
+   "est_bmi": 31.3,
+   "est_weight_kg": 88.5,
+   "sub_type": "high_shelf_spoon",
+   "variance_axes": {
+    "height_class": "tall",
+    "mass_class": "heavy_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Poison Ivy",
+   "type": "hourglass",
+   "lean": "soft",
+   "height_cm": 158,
+   "est_measurements_cm": {
+    "bust": 103,
+    "waist": 76,
+    "hip": 119,
+    "whr": 0.64
+   },
+   "dials": {
+    "breast_size": 0.7,
+    "butt_size": 0.588,
+    "waist_width": 0.255,
+    "hip_width": 0.794,
+    "belly_size": 0.218,
+    "body_mass": 0.474,
+    "body_tone": 0.36,
+    "thigh_size": 0.601,
+    "shoulder_width": 0.549,
+    "arm_size": 0.492,
+    "breast_sag": 0.47,
+    "breast_shape": 0.13,
+    "areola_size": 0.437,
+    "nipple_size": 0.413,
+    "butt_shape": 0.068,
+    "thigh_tone": 0.311,
+    "calf_size": 0.579,
+    "neck_size": 0.509,
+    "body_size": 0.529
+   },
+   "match_basis": "known build: Poison Ivy: soft hourglass",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 6
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 2.9,
+    "larger_side": "right"
+   },
+   "est_bmi": 27.7,
+   "est_weight_kg": 69.0,
+   "sub_type": "neat_hourglass",
+   "variance_axes": {
+    "height_class": "short",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Poppy Mich",
+   "type": "petite",
+   "lean": "pear",
+   "height_cm": 142,
+   "est_measurements_cm": {
+    "bust": 97,
+    "waist": 73,
+    "hip": 112,
+    "whr": 0.65
+   },
+   "dials": {
+    "breast_size": 0.537,
+    "butt_size": 0.55,
+    "waist_width": 0.205,
+    "hip_width": 0.633,
+    "belly_size": 0.085,
+    "body_mass": 0.42,
+    "body_tone": 0.339,
+    "thigh_size": 0.55,
+    "shoulder_width": 0.221,
+    "arm_size": 0.318,
+    "breast_sag": 0.42,
+    "breast_shape": 0.705,
+    "areola_size": 0.435,
+    "nipple_size": 0.241,
+    "butt_shape": 0.153,
+    "thigh_tone": 0.283,
+    "calf_size": 0.499,
+    "neck_size": 0.49,
+    "body_size": 0.446
+   },
+   "match_basis": "known build: Poppy: tiny stature (character exception below adult range), stocky-cute",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 6
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 12.4,
+    "larger_side": "left"
+   },
+   "est_bmi": 26.5,
+   "est_weight_kg": 53.5,
+   "sub_type": "petite_curvy",
+   "variance_axes": {
+    "height_class": "petite_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Priya Raman",
+   "type": "apple",
+   "lean": "none",
+   "height_cm": 165,
+   "est_measurements_cm": {
+    "bust": 96,
+    "waist": 97,
+    "hip": 103,
+    "whr": 0.94
+   },
+   "dials": {
+    "breast_size": 0.521,
+    "butt_size": 0.354,
+    "waist_width": 0.629,
+    "hip_width": 0.431,
+    "belly_size": 0.641,
+    "body_mass": 0.56,
+    "body_tone": 0.362,
+    "thigh_size": 0.368,
+    "shoulder_width": 0.596,
+    "arm_size": 0.494,
+    "breast_sag": 0.413,
+    "breast_shape": 0.483,
+    "areola_size": 0.365,
+    "nipple_size": 0.341,
+    "butt_shape": 0.844,
+    "thigh_tone": 0.425,
+    "calf_size": 0.396,
+    "neck_size": 0.483,
+    "body_size": 0.541
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 6
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 11.1,
+    "larger_side": "left"
+   },
+   "est_bmi": 29.5,
+   "est_weight_kg": 80.5,
+   "sub_type": "round_apple",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "heavy_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "low_hip_spring",
+    "waist_definition": "straight_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "light_limbs"
+   }
+  },
+  {
+   "name": "Psylocke",
+   "type": "athletic_muscular",
+   "lean": "curvy",
+   "height_cm": 160,
+   "est_measurements_cm": {
+    "bust": 98,
+    "waist": 76,
+    "hip": 108,
+    "whr": 0.7
+   },
+   "dials": {
+    "breast_size": 0.58,
+    "butt_size": 0.62,
+    "waist_width": 0.275,
+    "hip_width": 0.546,
+    "belly_size": 0.059,
+    "body_mass": 0.523,
+    "body_tone": 0.74,
+    "thigh_size": 0.615,
+    "shoulder_width": 0.712,
+    "arm_size": 0.756,
+    "breast_sag": 0.263,
+    "breast_shape": 0.17,
+    "areola_size": 0.445,
+    "nipple_size": 0.308,
+    "butt_shape": 0.103,
+    "thigh_tone": 0.808,
+    "calf_size": 0.625,
+    "neck_size": 0.612,
+    "body_size": 0.496
+   },
+   "match_basis": "known build: Psylocke: athletic with curves",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 6
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 6.4,
+    "larger_side": "left"
+   },
+   "est_bmi": 28.7,
+   "est_weight_kg": 73.5,
+   "sub_type": "trained_athletic",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "heavy_limbs"
+   }
+  },
+  {
+   "name": "Raven (itch)",
+   "type": "rectangle",
+   "lean": "slim",
+   "height_cm": 162,
+   "est_measurements_cm": {
+    "bust": 92,
+    "waist": 89,
+    "hip": 104,
+    "whr": 0.86
+   },
+   "dials": {
+    "breast_size": 0.42,
+    "butt_size": 0.478,
+    "waist_width": 0.506,
+    "hip_width": 0.462,
+    "belly_size": 0.276,
+    "body_mass": 0.34,
+    "body_tone": 0.356,
+    "thigh_size": 0.498,
+    "shoulder_width": 0.515,
+    "arm_size": 0.353,
+    "breast_sag": 0.32,
+    "breast_shape": 0.268,
+    "areola_size": 0.373,
+    "nipple_size": 0.317,
+    "butt_shape": 0.671,
+    "thigh_tone": 0.33,
+    "calf_size": 0.576,
+    "neck_size": 0.429,
+    "body_size": 0.452
+   },
+   "match_basis": "known build: Raven: slim gothic build",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 6
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 3.5,
+    "larger_side": "left"
+   },
+   "est_bmi": 24.8,
+   "est_weight_kg": 65.0,
+   "sub_type": "straight_rectangle",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "light_frame",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "low_hip_spring",
+    "waist_definition": "straight_waist",
+    "shoulder_hip_balance": "balanced_shoulders_hips",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Rochelle Vance",
+   "type": "tall_statuesque",
+   "lean": "soft",
+   "height_cm": 178,
+   "est_measurements_cm": {
+    "bust": 103,
+    "waist": 74,
+    "hip": 110,
+    "whr": 0.67
+   },
+   "dials": {
+    "breast_size": 0.696,
+    "butt_size": 0.729,
+    "waist_width": 0.224,
+    "hip_width": 0.58,
+    "belly_size": 0.211,
+    "body_mass": 0.522,
+    "body_tone": 0.404,
+    "thigh_size": 0.506,
+    "shoulder_width": 0.468,
+    "arm_size": 0.424,
+    "breast_sag": 0.442,
+    "breast_shape": 0.495,
+    "areola_size": 0.472,
+    "nipple_size": 0.475,
+    "butt_shape": 0.052,
+    "thigh_tone": 0.464,
+    "calf_size": 0.569,
+    "neck_size": 0.508,
+    "body_size": 0.523
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 6
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 5.7,
+    "larger_side": "left"
+   },
+   "est_bmi": 28.7,
+   "est_weight_kg": 91.0,
+   "sub_type": "statuesque_curvy",
+   "variance_axes": {
+    "height_class": "very_tall",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Romy Castellano",
+   "type": "pear",
+   "lean": "athletic",
+   "height_cm": 160,
+   "est_measurements_cm": {
+    "bust": 88,
+    "waist": 78,
+    "hip": 122,
+    "whr": 0.64
+   },
+   "dials": {
+    "breast_size": 0.33,
+    "butt_size": 0.701,
+    "waist_width": 0.297,
+    "hip_width": 0.869,
+    "belly_size": 0.223,
+    "body_mass": 0.426,
+    "body_tone": 0.407,
+    "thigh_size": 0.688,
+    "shoulder_width": 0.334,
+    "arm_size": 0.483,
+    "breast_sag": 0.266,
+    "breast_shape": 0.077,
+    "areola_size": 0.372,
+    "nipple_size": 0.253,
+    "butt_shape": 0.847,
+    "thigh_tone": 0.398,
+    "calf_size": 0.608,
+    "neck_size": 0.489,
+    "body_size": 0.481
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 6
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 22.0,
+    "larger_side": "right"
+   },
+   "est_bmi": 26.7,
+   "est_weight_kg": 68.0,
+   "sub_type": "skittle_pear",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Ronin",
+   "type": "athletic_muscular",
+   "lean": "none",
+   "height_cm": 162,
+   "est_measurements_cm": {
+    "bust": 85,
+    "waist": 80,
+    "hip": 103,
+    "whr": 0.78
+   },
+   "dials": {
+    "breast_size": 0.267,
+    "butt_size": 0.459,
+    "waist_width": 0.346,
+    "hip_width": 0.425,
+    "belly_size": 0.092,
+    "body_mass": 0.58,
+    "body_tone": 0.68,
+    "thigh_size": 0.719,
+    "shoulder_width": 0.804,
+    "arm_size": 0.841,
+    "breast_sag": 0.129,
+    "breast_shape": 0.93,
+    "areola_size": 0.343,
+    "nipple_size": 0.169,
+    "butt_shape": 0.006,
+    "thigh_tone": 0.742,
+    "calf_size": 0.657,
+    "neck_size": 0.558,
+    "body_size": 0.524
+   },
+   "match_basis": "known build: Ronin: trained operative build",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 6
+   },
+   "shape_families": {
+    "breasts": "slender",
+    "butt": "V_inverted"
+   },
+   "breast_asymmetry": {
+    "pct": 11.1,
+    "larger_side": "left"
+   },
+   "est_bmi": 30.0,
+   "est_weight_kg": 78.5,
+   "sub_type": "power_build",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "heavy_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "moderate_hip_spring",
+    "waist_definition": "defined_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "heavy_limbs"
+   }
+  },
+  {
+   "name": "Sadie Larkin",
+   "type": "athletic_muscular",
+   "lean": "athletic",
+   "height_cm": 158,
+   "est_measurements_cm": {
+    "bust": 93,
+    "waist": 79,
+    "hip": 109,
+    "whr": 0.72
+   },
+   "dials": {
+    "breast_size": 0.448,
+    "butt_size": 0.579,
+    "waist_width": 0.328,
+    "hip_width": 0.57,
+    "belly_size": 0.073,
+    "body_mass": 0.582,
+    "body_tone": 0.808,
+    "thigh_size": 0.777,
+    "shoulder_width": 0.677,
+    "arm_size": 0.596,
+    "breast_sag": 0.236,
+    "breast_shape": 0.764,
+    "areola_size": 0.446,
+    "nipple_size": 0.331,
+    "butt_shape": 0.434,
+    "thigh_tone": 0.859,
+    "calf_size": 0.625,
+    "neck_size": 0.617,
+    "body_size": 0.549
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 6
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 11.3,
+    "larger_side": "left"
+   },
+   "est_bmi": 30.0,
+   "est_weight_kg": 75.0,
+   "sub_type": "trained_athletic",
+   "variance_axes": {
+    "height_class": "short",
+    "mass_class": "heavy_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "defined_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "heavy_limbs"
+   }
+  },
+  {
+   "name": "Sana Iqbal",
+   "type": "hourglass",
+   "lean": "athletic",
+   "height_cm": 161,
+   "est_measurements_cm": {
+    "bust": 107,
+    "waist": 68,
+    "hip": 108,
+    "whr": 0.63
+   },
+   "dials": {
+    "breast_size": 0.776,
+    "butt_size": 0.77,
+    "waist_width": 0.105,
+    "hip_width": 0.553,
+    "belly_size": 0.097,
+    "body_mass": 0.464,
+    "body_tone": 0.553,
+    "thigh_size": 0.634,
+    "shoulder_width": 0.403,
+    "arm_size": 0.371,
+    "breast_sag": 0.436,
+    "breast_shape": 0.187,
+    "areola_size": 0.608,
+    "nipple_size": 0.456,
+    "butt_shape": 0.617,
+    "thigh_tone": 0.553,
+    "calf_size": 0.598,
+    "neck_size": 0.566,
+    "body_size": 0.556
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 6
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 26.7,
+    "larger_side": "left"
+   },
+   "est_bmi": 27.5,
+   "est_weight_kg": 71.0,
+   "sub_type": "figure_8",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "balanced_top_bottom",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Scarlett Vane",
+   "type": "apple",
+   "lean": "curvy",
+   "height_cm": 154,
+   "est_measurements_cm": {
+    "bust": 109,
+    "waist": 106,
+    "hip": 113,
+    "whr": 0.94
+   },
+   "dials": {
+    "breast_size": 0.826,
+    "butt_size": 0.425,
+    "waist_width": 0.795,
+    "hip_width": 0.651,
+    "belly_size": 0.736,
+    "body_mass": 0.798,
+    "body_tone": 0.356,
+    "thigh_size": 0.497,
+    "shoulder_width": 0.504,
+    "arm_size": 0.566,
+    "breast_sag": 0.586,
+    "breast_shape": 0.063,
+    "areola_size": 0.488,
+    "nipple_size": 0.403,
+    "butt_shape": 0.45,
+    "thigh_tone": 0.295,
+    "calf_size": 0.545,
+    "neck_size": 0.618,
+    "body_size": 0.675
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 6
+   },
+   "shape_families": {
+    "breasts": "relaxed",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 7.6,
+    "larger_side": "right"
+   },
+   "est_bmi": 34.7,
+   "est_weight_kg": 82.0,
+   "sub_type": "round_apple",
+   "variance_axes": {
+    "height_class": "petite_height",
+    "mass_class": "very_heavy_mass",
+    "bust_prominence": "balanced_top_bottom",
+    "hip_spring": "low_hip_spring",
+    "waist_definition": "straight_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "long_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Seori",
+   "type": "bottom_hourglass",
+   "lean": "slim",
+   "height_cm": 171,
+   "est_measurements_cm": {
+    "bust": 93,
+    "waist": 71,
+    "hip": 119,
+    "whr": 0.6
+   },
+   "dials": {
+    "breast_size": 0.456,
+    "butt_size": 0.647,
+    "waist_width": 0.148,
+    "hip_width": 0.804,
+    "belly_size": 0.197,
+    "body_mass": 0.45,
+    "body_tone": 0.533,
+    "thigh_size": 0.698,
+    "shoulder_width": 0.442,
+    "arm_size": 0.361,
+    "breast_sag": 0.263,
+    "breast_shape": 0.378,
+    "areola_size": 0.464,
+    "nipple_size": 0.407,
+    "butt_shape": 0.65,
+    "thigh_tone": 0.465,
+    "calf_size": 0.605,
+    "neck_size": 0.541,
+    "body_size": 0.548
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 7
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 3.3,
+    "larger_side": "right"
+   },
+   "est_bmi": 27.2,
+   "est_weight_kg": 79.5,
+   "sub_type": "soft_bottom_hourglass",
+   "variance_axes": {
+    "height_class": "tall",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Seraphine",
+   "type": "petite",
+   "lean": "rectangle",
+   "height_cm": 158,
+   "est_measurements_cm": {
+    "bust": 88,
+    "waist": 79,
+    "hip": 104,
+    "whr": 0.76
+   },
+   "dials": {
+    "breast_size": 0.34,
+    "butt_size": 0.59,
+    "waist_width": 0.329,
+    "hip_width": 0.449,
+    "belly_size": 0.152,
+    "body_mass": 0.3,
+    "body_tone": 0.324,
+    "thigh_size": 0.385,
+    "shoulder_width": 0.366,
+    "arm_size": 0.392,
+    "breast_sag": 0.248,
+    "breast_shape": 0.564,
+    "areola_size": 0.353,
+    "nipple_size": 0.365,
+    "butt_shape": 0.922,
+    "thigh_tone": 0.284,
+    "calf_size": 0.502,
+    "neck_size": 0.373,
+    "body_size": 0.475
+   },
+   "match_basis": "known build: Seraphine: petite and slim",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 7
+   },
+   "shape_families": {
+    "breasts": "conical",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 9.5,
+    "larger_side": "left"
+   },
+   "est_bmi": 23.9,
+   "est_weight_kg": 60.0,
+   "sub_type": "petite_curvy",
+   "variance_axes": {
+    "height_class": "short",
+    "mass_class": "light_frame",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "moderate_hip_spring",
+    "waist_definition": "defined_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Shanice Boyd",
+   "type": "hourglass",
+   "lean": "slim",
+   "height_cm": 170,
+   "est_measurements_cm": {
+    "bust": 107,
+    "waist": 74,
+    "hip": 114,
+    "whr": 0.65
+   },
+   "dials": {
+    "breast_size": 0.796,
+    "butt_size": 0.727,
+    "waist_width": 0.204,
+    "hip_width": 0.672,
+    "belly_size": 0.238,
+    "body_mass": 0.485,
+    "body_tone": 0.577,
+    "thigh_size": 0.405,
+    "shoulder_width": 0.548,
+    "arm_size": 0.521,
+    "breast_sag": 0.44,
+    "breast_shape": 0.31,
+    "areola_size": 0.513,
+    "nipple_size": 0.509,
+    "butt_shape": 0.197,
+    "thigh_tone": 0.548,
+    "calf_size": 0.513,
+    "neck_size": 0.5,
+    "body_size": 0.511
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 7
+   },
+   "shape_families": {
+    "breasts": "bell",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 7.9,
+    "larger_side": "right"
+   },
+   "est_bmi": 27.9,
+   "est_weight_kg": 80.5,
+   "sub_type": "x_classic",
+   "variance_axes": {
+    "height_class": "tall",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "She-Hulk",
+   "type": "tall_statuesque",
+   "lean": "muscular",
+   "height_cm": 185,
+   "est_measurements_cm": {
+    "bust": 100,
+    "waist": 71,
+    "hip": 105,
+    "whr": 0.68
+   },
+   "dials": {
+    "breast_size": 0.62,
+    "butt_size": 0.66,
+    "waist_width": 0.16,
+    "hip_width": 0.473,
+    "belly_size": 0.195,
+    "body_mass": 0.72,
+    "body_tone": 0.88,
+    "thigh_size": 0.521,
+    "shoulder_width": 0.78,
+    "arm_size": 0.8,
+    "breast_sag": 0.339,
+    "breast_shape": 0.59,
+    "areola_size": 0.47,
+    "nipple_size": 0.392,
+    "butt_shape": 0.877,
+    "thigh_tone": 0.875,
+    "calf_size": 0.479,
+    "neck_size": 0.64,
+    "body_size": 0.605
+   },
+   "match_basis": "known build: She-Hulk: very tall, heavily muscled",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 7
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 2.5,
+    "larger_side": "left"
+   },
+   "est_bmi": 33.0,
+   "est_weight_kg": 113.0,
+   "sub_type": "statuesque_athletic",
+   "variance_axes": {
+    "height_class": "very_tall",
+    "mass_class": "heavy_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "long_torso_proxy",
+    "limb_proportions": "heavy_limbs"
+   }
+  },
+  {
+   "name": "Sofia Herrera",
+   "type": "inverted_triangle",
+   "lean": "curvy",
+   "height_cm": 176,
+   "est_measurements_cm": {
+    "bust": 100,
+    "waist": 88,
+    "hip": 97,
+    "whr": 0.91
+   },
+   "dials": {
+    "breast_size": 0.623,
+    "butt_size": 0.354,
+    "waist_width": 0.479,
+    "hip_width": 0.296,
+    "belly_size": 0.264,
+    "body_mass": 0.384,
+    "body_tone": 0.599,
+    "thigh_size": 0.524,
+    "shoulder_width": 0.75,
+    "arm_size": 0.508,
+    "breast_sag": 0.295,
+    "breast_shape": 0.357,
+    "areola_size": 0.526,
+    "nipple_size": 0.337,
+    "butt_shape": 0.782,
+    "thigh_tone": 0.606,
+    "calf_size": 0.55,
+    "neck_size": 0.511,
+    "body_size": 0.477
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 7
+   },
+   "shape_families": {
+    "breasts": "bell",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 9.6,
+    "larger_side": "left"
+   },
+   "est_bmi": 25.8,
+   "est_weight_kg": 80.0,
+   "sub_type": "goblet",
+   "variance_axes": {
+    "height_class": "very_tall",
+    "mass_class": "mid_mass",
+    "bust_prominence": "balanced_top_bottom",
+    "hip_spring": "low_hip_spring",
+    "waist_definition": "straight_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Sophia Lin",
+   "type": "top_hourglass",
+   "lean": "athletic",
+   "height_cm": 156,
+   "est_measurements_cm": {
+    "bust": 104,
+    "waist": 72,
+    "hip": 108,
+    "whr": 0.67
+   },
+   "dials": {
+    "breast_size": 0.724,
+    "butt_size": 0.474,
+    "waist_width": 0.173,
+    "hip_width": 0.556,
+    "belly_size": 0.17,
+    "body_mass": 0.546,
+    "body_tone": 0.697,
+    "thigh_size": 0.472,
+    "shoulder_width": 0.443,
+    "arm_size": 0.525,
+    "breast_sag": 0.38,
+    "breast_shape": 0.834,
+    "areola_size": 0.571,
+    "nipple_size": 0.494,
+    "butt_shape": 0.528,
+    "thigh_tone": 0.642,
+    "calf_size": 0.454,
+    "neck_size": 0.604,
+    "body_size": 0.572
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 7
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 5.5,
+    "larger_side": "left"
+   },
+   "est_bmi": 29.2,
+   "est_weight_kg": 71.0,
+   "sub_type": "soft_top_hourglass",
+   "variance_axes": {
+    "height_class": "short",
+    "mass_class": "mid_mass",
+    "bust_prominence": "balanced_top_bottom",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Storm",
+   "type": "tall_statuesque",
+   "lean": "hourglass",
+   "height_cm": 180,
+   "est_measurements_cm": {
+    "bust": 97,
+    "waist": 74,
+    "hip": 114,
+    "whr": 0.65
+   },
+   "dials": {
+    "breast_size": 0.55,
+    "butt_size": 0.538,
+    "waist_width": 0.22,
+    "hip_width": 0.691,
+    "belly_size": 0.137,
+    "body_mass": 0.512,
+    "body_tone": 0.55,
+    "thigh_size": 0.558,
+    "shoulder_width": 0.646,
+    "arm_size": 0.571,
+    "breast_sag": 0.368,
+    "breast_shape": 0.302,
+    "areola_size": 0.442,
+    "nipple_size": 0.347,
+    "butt_shape": 0.264,
+    "thigh_tone": 0.59,
+    "calf_size": 0.549,
+    "neck_size": 0.52,
+    "body_size": 0.514
+   },
+   "match_basis": "known build: Storm: tall, slim, defined waist",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 7
+   },
+   "shape_families": {
+    "breasts": "bell",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 2.8,
+    "larger_side": "right"
+   },
+   "est_bmi": 28.5,
+   "est_weight_kg": 92.5,
+   "sub_type": "statuesque_curvy",
+   "variance_axes": {
+    "height_class": "very_tall",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "balanced_shoulders_hips",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Summer Brooks",
+   "type": "rectangle",
+   "lean": "athletic",
+   "height_cm": 161,
+   "est_measurements_cm": {
+    "bust": 95,
+    "waist": 83,
+    "hip": 107,
+    "whr": 0.78
+   },
+   "dials": {
+    "breast_size": 0.5,
+    "butt_size": 0.493,
+    "waist_width": 0.407,
+    "hip_width": 0.518,
+    "belly_size": 0.136,
+    "body_mass": 0.421,
+    "body_tone": 0.58,
+    "thigh_size": 0.484,
+    "shoulder_width": 0.55,
+    "arm_size": 0.372,
+    "breast_sag": 0.246,
+    "breast_shape": 0.119,
+    "areola_size": 0.487,
+    "nipple_size": 0.263,
+    "butt_shape": 0.663,
+    "thigh_tone": 0.567,
+    "calf_size": 0.536,
+    "neck_size": 0.552,
+    "body_size": 0.494
+   },
+   "match_basis": "known build: Summer (Beach 01): slim beach-athletic",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 7
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 12.1,
+    "larger_side": "left"
+   },
+   "est_bmi": 26.6,
+   "est_weight_kg": 69.0,
+   "sub_type": "athletic_rectangle",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "moderate_hip_spring",
+    "waist_definition": "defined_waist",
+    "shoulder_hip_balance": "balanced_shoulders_hips",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Tanya Whitfield",
+   "type": "apple",
+   "lean": "slim",
+   "height_cm": 155,
+   "est_measurements_cm": {
+    "bust": 101,
+    "waist": 98,
+    "hip": 101,
+    "whr": 0.97
+   },
+   "dials": {
+    "breast_size": 0.653,
+    "butt_size": 0.497,
+    "waist_width": 0.649,
+    "hip_width": 0.397,
+    "belly_size": 0.659,
+    "body_mass": 0.669,
+    "body_tone": 0.28,
+    "thigh_size": 0.374,
+    "shoulder_width": 0.602,
+    "arm_size": 0.589,
+    "breast_sag": 0.534,
+    "breast_shape": 0.132,
+    "areola_size": 0.497,
+    "nipple_size": 0.464,
+    "butt_shape": 0.867,
+    "thigh_tone": 0.308,
+    "calf_size": 0.489,
+    "neck_size": 0.573,
+    "body_size": 0.563
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 7
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 18.1,
+    "larger_side": "left"
+   },
+   "est_bmi": 31.9,
+   "est_weight_kg": 76.5,
+   "sub_type": "round_apple",
+   "variance_axes": {
+    "height_class": "short",
+    "mass_class": "heavy_mass",
+    "bust_prominence": "balanced_top_bottom",
+    "hip_spring": "low_hip_spring",
+    "waist_definition": "straight_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Tasha Greer",
+   "type": "rectangle",
+   "lean": "soft",
+   "height_cm": 158,
+   "est_measurements_cm": {
+    "bust": 97,
+    "waist": 90,
+    "hip": 109,
+    "whr": 0.83
+   },
+   "dials": {
+    "breast_size": 0.554,
+    "butt_size": 0.402,
+    "waist_width": 0.505,
+    "hip_width": 0.576,
+    "belly_size": 0.46,
+    "body_mass": 0.468,
+    "body_tone": 0.249,
+    "thigh_size": 0.43,
+    "shoulder_width": 0.565,
+    "arm_size": 0.375,
+    "breast_sag": 0.4,
+    "breast_shape": 0.005,
+    "areola_size": 0.406,
+    "nipple_size": 0.261,
+    "butt_shape": 0.779,
+    "thigh_tone": 0.18,
+    "calf_size": 0.507,
+    "neck_size": 0.454,
+    "body_size": 0.547
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 7
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "square_H"
+   },
+   "breast_asymmetry": {
+    "pct": 3.4,
+    "larger_side": "right"
+   },
+   "est_bmi": 27.6,
+   "est_weight_kg": 69.0,
+   "sub_type": "soft_rectangle",
+   "variance_axes": {
+    "height_class": "short",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "moderate_hip_spring",
+    "waist_definition": "moderate_waist",
+    "shoulder_hip_balance": "balanced_shoulders_hips",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Tiffany Cross",
+   "type": "top_hourglass",
+   "lean": "slim",
+   "height_cm": 162,
+   "est_measurements_cm": {
+    "bust": 110,
+    "waist": 70,
+    "hip": 102,
+    "whr": 0.69
+   },
+   "dials": {
+    "breast_size": 0.855,
+    "butt_size": 0.599,
+    "waist_width": 0.145,
+    "hip_width": 0.404,
+    "belly_size": 0.184,
+    "body_mass": 0.405,
+    "body_tone": 0.348,
+    "thigh_size": 0.555,
+    "shoulder_width": 0.509,
+    "arm_size": 0.403,
+    "breast_sag": 0.495,
+    "breast_shape": 0.247,
+    "areola_size": 0.501,
+    "nipple_size": 0.49,
+    "butt_shape": 0.036,
+    "thigh_tone": 0.397,
+    "calf_size": 0.536,
+    "neck_size": 0.471,
+    "body_size": 0.522
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 7
+   },
+   "shape_families": {
+    "breasts": "bell",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 6.7,
+    "larger_side": "right"
+   },
+   "est_bmi": 26.2,
+   "est_weight_kg": 69.0,
+   "sub_type": "bust_dominant",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "top_led",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Tonya Reese",
+   "type": "inverted_triangle",
+   "lean": "athletic",
+   "height_cm": 175,
+   "est_measurements_cm": {
+    "bust": 101,
+    "waist": 89,
+    "hip": 102,
+    "whr": 0.87
+   },
+   "dials": {
+    "breast_size": 0.647,
+    "butt_size": 0.428,
+    "waist_width": 0.505,
+    "hip_width": 0.404,
+    "belly_size": 0.225,
+    "body_mass": 0.41,
+    "body_tone": 0.525,
+    "thigh_size": 0.428,
+    "shoulder_width": 0.622,
+    "arm_size": 0.577,
+    "breast_sag": 0.386,
+    "breast_shape": 0.207,
+    "areola_size": 0.43,
+    "nipple_size": 0.417,
+    "butt_shape": 0.945,
+    "thigh_tone": 0.456,
+    "calf_size": 0.481,
+    "neck_size": 0.476,
+    "body_size": 0.436
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 7
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "square_H"
+   },
+   "breast_asymmetry": {
+    "pct": 13.3,
+    "larger_side": "left"
+   },
+   "est_bmi": 26.3,
+   "est_weight_kg": 80.5,
+   "sub_type": "goblet",
+   "variance_axes": {
+    "height_class": "very_tall",
+    "mass_class": "mid_mass",
+    "bust_prominence": "balanced_top_bottom",
+    "hip_spring": "low_hip_spring",
+    "waist_definition": "straight_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "short_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Vanessa Cruz",
+   "type": "heavy_bbw",
+   "lean": "curvy",
+   "height_cm": 166,
+   "est_measurements_cm": {
+    "bust": 116,
+    "waist": 99,
+    "hip": 116,
+    "whr": 0.85
+   },
+   "dials": {
+    "breast_size": 0.996,
+    "butt_size": 1.0,
+    "waist_width": 0.654,
+    "hip_width": 0.727,
+    "belly_size": 0.684,
+    "body_mass": 0.837,
+    "body_tone": 0.229,
+    "thigh_size": 0.929,
+    "shoulder_width": 0.517,
+    "arm_size": 0.863,
+    "breast_sag": 0.701,
+    "breast_shape": 0.642,
+    "areola_size": 0.673,
+    "nipple_size": 0.582,
+    "butt_shape": 0.931,
+    "thigh_tone": 0.223,
+    "calf_size": 0.788,
+    "neck_size": 0.666,
+    "body_size": 0.678
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 8
+   },
+   "shape_families": {
+    "breasts": "relaxed",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 5.2,
+    "larger_side": "left"
+   },
+   "est_bmi": 35.5,
+   "est_weight_kg": 98.0,
+   "sub_type": "round_heavy",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "very_heavy_mass",
+    "bust_prominence": "balanced_top_bottom",
+    "hip_spring": "low_hip_spring",
+    "waist_definition": "moderate_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "long_torso_proxy",
+    "limb_proportions": "heavy_limbs"
+   }
+  },
+  {
+   "name": "Vivienne Ashford",
+   "type": "spoon",
+   "lean": "curvy",
+   "height_cm": 158,
+   "est_measurements_cm": {
+    "bust": 90,
+    "waist": 72,
+    "hip": 118,
+    "whr": 0.61
+   },
+   "dials": {
+    "breast_size": 0.37,
+    "butt_size": 0.953,
+    "waist_width": 0.17,
+    "hip_width": 0.777,
+    "belly_size": 0.307,
+    "body_mass": 0.544,
+    "body_tone": 0.316,
+    "thigh_size": 0.689,
+    "shoulder_width": 0.272,
+    "arm_size": 0.317,
+    "breast_sag": 0.326,
+    "breast_shape": 0.001,
+    "areola_size": 0.46,
+    "nipple_size": 0.27,
+    "butt_shape": 0.867,
+    "thigh_tone": 0.347,
+    "calf_size": 0.573,
+    "neck_size": 0.506,
+    "body_size": 0.507
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 8
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 4.9,
+    "larger_side": "right"
+   },
+   "est_bmi": 29.2,
+   "est_weight_kg": 73.0,
+   "sub_type": "soft_spoon",
+   "variance_axes": {
+    "height_class": "short",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Winnie Callahan",
+   "type": "pear",
+   "lean": "slim",
+   "height_cm": 160,
+   "est_measurements_cm": {
+    "bust": 90,
+    "waist": 75,
+    "hip": 119,
+    "whr": 0.63
+   },
+   "dials": {
+    "breast_size": 0.378,
+    "butt_size": 0.752,
+    "waist_width": 0.222,
+    "hip_width": 0.799,
+    "belly_size": 0.244,
+    "body_mass": 0.425,
+    "body_tone": 0.35,
+    "thigh_size": 0.583,
+    "shoulder_width": 0.277,
+    "arm_size": 0.449,
+    "breast_sag": 0.291,
+    "breast_shape": 0.073,
+    "areola_size": 0.326,
+    "nipple_size": 0.301,
+    "butt_shape": 0.605,
+    "thigh_tone": 0.39,
+    "calf_size": 0.575,
+    "neck_size": 0.507,
+    "body_size": 0.533
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 8
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 6.1,
+    "larger_side": "left"
+   },
+   "est_bmi": 26.6,
+   "est_weight_kg": 68.0,
+   "sub_type": "a_frame_pear",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Wonder Woman",
+   "type": "tall_statuesque",
+   "lean": "hourglass",
+   "height_cm": 178,
+   "est_measurements_cm": {
+    "bust": 101,
+    "waist": 71,
+    "hip": 111,
+    "whr": 0.64
+   },
+   "dials": {
+    "breast_size": 0.64,
+    "butt_size": 0.62,
+    "waist_width": 0.16,
+    "hip_width": 0.61,
+    "belly_size": 0.233,
+    "body_mass": 0.454,
+    "body_tone": 0.72,
+    "thigh_size": 0.689,
+    "shoulder_width": 0.621,
+    "arm_size": 0.567,
+    "breast_sag": 0.316,
+    "breast_shape": 0.148,
+    "areola_size": 0.45,
+    "nipple_size": 0.413,
+    "butt_shape": 0.455,
+    "thigh_tone": 0.654,
+    "calf_size": 0.625,
+    "neck_size": 0.542,
+    "body_size": 0.497
+   },
+   "match_basis": "known build: Wonder Woman: tall athletic hourglass",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 8
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 12.0,
+    "larger_side": "left"
+   },
+   "est_bmi": 27.3,
+   "est_weight_kg": 86.5,
+   "sub_type": "statuesque_athletic",
+   "variance_axes": {
+    "height_class": "very_tall",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "balanced_shoulders_hips",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "heavy_limbs"
+   }
+  },
+  {
+   "name": "Wren Halloway",
+   "type": "athletic_muscular",
+   "lean": "athletic",
+   "height_cm": 175,
+   "est_measurements_cm": {
+    "bust": 95,
+    "waist": 80,
+    "hip": 110,
+    "whr": 0.73
+   },
+   "dials": {
+    "breast_size": 0.498,
+    "butt_size": 0.629,
+    "waist_width": 0.346,
+    "hip_width": 0.602,
+    "belly_size": 0.104,
+    "body_mass": 0.562,
+    "body_tone": 0.943,
+    "thigh_size": 0.522,
+    "shoulder_width": 0.788,
+    "arm_size": 0.777,
+    "breast_sag": 0.162,
+    "breast_shape": 0.938,
+    "areola_size": 0.396,
+    "nipple_size": 0.403,
+    "butt_shape": 0.623,
+    "thigh_tone": 0.882,
+    "calf_size": 0.55,
+    "neck_size": 0.621,
+    "body_size": 0.514
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 8
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 2.3,
+    "larger_side": "left"
+   },
+   "est_bmi": 29.6,
+   "est_weight_kg": 90.5,
+   "sub_type": "bodybuilder",
+   "variance_axes": {
+    "height_class": "very_tall",
+    "mass_class": "heavy_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "strong_hip_spring",
+    "waist_definition": "defined_waist",
+    "shoulder_hip_balance": "shoulder_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "heavy_limbs"
+   }
+  },
+  {
+   "name": "Yor Forger",
+   "type": "hourglass",
+   "lean": "soft",
+   "height_cm": 161,
+   "est_measurements_cm": {
+    "bust": 105,
+    "waist": 73,
+    "hip": 112,
+    "whr": 0.65
+   },
+   "dials": {
+    "breast_size": 0.74,
+    "butt_size": 0.64,
+    "waist_width": 0.201,
+    "hip_width": 0.635,
+    "belly_size": 0.123,
+    "body_mass": 0.489,
+    "body_tone": 0.42,
+    "thigh_size": 0.491,
+    "shoulder_width": 0.365,
+    "arm_size": 0.546,
+    "breast_sag": 0.455,
+    "breast_shape": 0.094,
+    "areola_size": 0.543,
+    "nipple_size": 0.417,
+    "butt_shape": 0.331,
+    "thigh_tone": 0.492,
+    "calf_size": 0.547,
+    "neck_size": 0.479,
+    "body_size": 0.547
+   },
+   "match_basis": "known build: Yor: soft hourglass, strong legs",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 8
+   },
+   "shape_families": {
+    "breasts": "teardrop",
+    "butt": "heart_A"
+   },
+   "breast_asymmetry": {
+    "pct": 5.5,
+    "larger_side": "right"
+   },
+   "est_bmi": 28.0,
+   "est_weight_kg": 72.5,
+   "sub_type": "x_classic",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  },
+  {
+   "name": "Zoe Lindgren",
+   "type": "bottom_hourglass",
+   "lean": "curvy",
+   "height_cm": 165,
+   "est_measurements_cm": {
+    "bust": 101,
+    "waist": 71,
+    "hip": 112,
+    "whr": 0.63
+   },
+   "dials": {
+    "breast_size": 0.652,
+    "butt_size": 0.902,
+    "waist_width": 0.154,
+    "hip_width": 0.631,
+    "belly_size": 0.181,
+    "body_mass": 0.513,
+    "body_tone": 0.392,
+    "thigh_size": 0.515,
+    "shoulder_width": 0.494,
+    "arm_size": 0.374,
+    "breast_sag": 0.4,
+    "breast_shape": 0.768,
+    "areola_size": 0.435,
+    "nipple_size": 0.4,
+    "butt_shape": 0.702,
+    "thigh_tone": 0.325,
+    "calf_size": 0.489,
+    "neck_size": 0.479,
+    "body_size": 0.513
+   },
+   "match_basis": "roster spread: seeded draw inside the type ranges (cast spread, not a census - see BODY_TYPES.md)",
+   "build": {
+    "route": "mp_female_component",
+    "status": "queued",
+    "morph_profile": "pending_build",
+    "batch": 8
+   },
+   "shape_families": {
+    "breasts": "round",
+    "butt": "round_O"
+   },
+   "breast_asymmetry": {
+    "pct": 5.1,
+    "larger_side": "left"
+   },
+   "est_bmi": 28.5,
+   "est_weight_kg": 77.5,
+   "sub_type": "shelf_bottom_hourglass",
+   "variance_axes": {
+    "height_class": "average_height",
+    "mass_class": "mid_mass",
+    "bust_prominence": "bottom_led",
+    "hip_spring": "dramatic_hip_spring",
+    "waist_definition": "cinched_waist",
+    "shoulder_hip_balance": "hip_led",
+    "torso_length": "balanced_torso_proxy",
+    "limb_proportions": "balanced_limbs"
+   }
+  }
+ ]
+}

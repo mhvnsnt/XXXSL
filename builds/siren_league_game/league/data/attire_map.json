@@ -1,0 +1,2973 @@
+{
+ "_about": "Locker attire map: every wearable piece in each girl's own GLB, classified into the three mix-and-match systems (ATTIRE_SYSTEM.md). Built by league/locker/build_attire_map.py from the GLBs' node lists. Pieces exist only where her file carries the mesh; standard slots she lacks are under 'missing' and show in the Locker as unavailable - never faked.",
+ "girls": {
+  "baker": {
+   "sets": [
+    {
+     "id": "default",
+     "label": "Baker outfit"
+    },
+    {
+     "id": "nude",
+     "label": "Nude (attire off)"
+    }
+   ],
+   "pieces": [
+    {
+     "node": "day-of-the-dead-baker.body",
+     "label": "Body",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "day-of-the-dead-baker.face",
+     "label": "Face",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "day-of-the-dead-baker.hair",
+     "label": "Hair",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "day-of-the-dead-baker.crown",
+     "label": "Crown",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "day-of-the-dead-baker.blouse",
+     "label": "Blouse",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "day-of-the-dead-baker.sash",
+     "label": "Sash",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "day-of-the-dead-baker.skirt",
+     "label": "Skirt",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "day-of-the-dead-baker.apron",
+     "label": "Apron",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "day-of-the-dead-baker.shoes",
+     "label": "Shoes",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "day-of-the-dead-baker.prop",
+     "label": "Prop",
+     "system": "accessory",
+     "default_on": true
+    }
+   ],
+   "missing": {
+    "attire": [
+     "Bikini set",
+     "Team sports kit (planned layer - UNIFORMS_FULL.md)"
+    ],
+    "accessory": [
+     "Glasses",
+     "Jewelry"
+    ],
+    "gear": [
+     "Helmet",
+     "Shoulder pads",
+     "Gloves"
+    ]
+   }
+  },
+  "bayonetta": {
+   "sets": [
+    {
+     "id": "default",
+     "label": "Catsuit"
+    },
+    {
+     "id": "nude",
+     "label": "Nude (attire off)"
+    }
+   ],
+   "pieces": [
+    {
+     "node": "Genesis 8 Female Eyelashes",
+     "label": "Genesis 8 Female Eyelashes",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "GP_Hair 1",
+     "label": "Hair",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "Genesis 8 Female Mesh.005",
+     "label": "Genesis 8 Female Mesh.005",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Bayonetta Summoning FormEyebrow",
+     "label": "Bayonetta Summoning FormEyebrow",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Bayonetta Summoning FormEyes.002",
+     "label": "Bayonetta Summoning FormEyes.002",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Bayonetta Summoning FormEyes.003",
+     "label": "Bayonetta Summoning FormEyes.003",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Bayonetta Summoning FormEyebrow.001",
+     "label": "Bayonetta Summoning FormEyebrow.001",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Bayonetta Summoning FormGlassesGlass",
+     "label": "Glasses",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "Bayonetta Summoning FormSuitLower.034",
+     "label": "Catsuit (lower)",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "Bayonetta Summoning FormSuitLower.096",
+     "label": "Catsuit (lower)",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "27_jewelCBack_0.6_0_0.079",
+     "label": "Jewel",
+     "system": "accessory",
+     "default_on": true
+    }
+   ],
+   "missing": {
+    "attire": [
+     "Bikini set",
+     "Team sports kit (planned layer - UNIFORMS_FULL.md)"
+    ],
+    "accessory": [
+     "Headwear"
+    ],
+    "gear": [
+     "Helmet",
+     "Shoulder pads",
+     "Gloves",
+     "Footwear"
+    ]
+   }
+  },
+  "cammy": {
+   "sets": [
+    {
+     "id": "classic",
+     "label": "Delta Red classic"
+    },
+    {
+     "id": "bikini",
+     "label": "Micro bikini"
+    },
+    {
+     "id": "extras",
+     "label": "Alt pieces"
+    },
+    {
+     "id": "nude",
+     "label": "Nude (attire off)"
+    }
+   ],
+   "pieces": [
+    {
+     "node": "Cammy Body Mesh",
+     "label": "Cammy Body Mesh",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Genesis 8 Female Eyelashes",
+     "label": "Genesis 8 Female Eyelashes",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Genesis 8.1 Female Tear",
+     "label": "Genesis 8.1 Female Tear",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Eyebrows",
+     "label": "Eyebrows",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Default Front Bangs L",
+     "label": "Default Front Bangs L",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "Default Front Bangs R",
+     "label": "Default Front Bangs R",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "esf00900102_1_Group_0_Sub_1__esf_Hair_BobCover",
+     "label": "esf00900102_1_Group_0_Sub_1__esf_Hair_BobCover",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "esf00900102_1_Group_0_Sub_2__esf_Hair_Layer00",
+     "label": "esf00900102_1_Group_0_Sub_2__esf_Hair_Layer00",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "esf00900102_1_Group_0_Sub_3__esf_Hair_Layer01",
+     "label": "esf00900102_1_Group_0_Sub_3__esf_Hair_Layer01",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "esf00900102_1_Group_0_Sub_4__esf_Hair_Bob",
+     "label": "esf00900102_1_Group_0_Sub_4__esf_Hair_Bob",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "esf00900102_1_Group_0_Sub_5__esf_Hair_Long00",
+     "label": "esf00900102_1_Group_0_Sub_5__esf_Hair_Long00",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "esf00900102_1_Group_0_Sub_6__esf_Hair_Flaway01",
+     "label": "esf00900102_1_Group_0_Sub_6__esf_Hair_Flaway01",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "esf00900102_1_Group_0_Sub_7__esf_Hair_Layer02",
+     "label": "esf00900102_1_Group_0_Sub_7__esf_Hair_Layer02",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "L Bangs",
+     "label": "L Bangs",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "R Bangs",
+     "label": "R Bangs",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "Choker",
+     "label": "Choker",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "Tights",
+     "label": "Tights",
+     "system": "attire",
+     "default_on": true,
+     "set": "classic"
+    },
+    {
+     "node": "Tights (low cut)",
+     "label": "Tights (low cut)",
+     "system": "attire",
+     "default_on": false,
+     "set": "extras"
+    },
+    {
+     "node": "Top",
+     "label": "Top",
+     "system": "attire",
+     "default_on": true,
+     "set": "classic"
+    },
+    {
+     "node": "Top (more revealing)",
+     "label": "Top (more revealing)",
+     "system": "attire",
+     "default_on": false,
+     "set": "extras"
+    },
+    {
+     "node": "Default Boots",
+     "label": "Default Boots",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "Default Boots (Ankle Guards)",
+     "label": "Default Boots (Ankle Guards)",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "Default Gauntlets",
+     "label": "Default Gauntlets",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "Default Gloves",
+     "label": "Default Gloves",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "Jacket",
+     "label": "Jacket",
+     "system": "attire",
+     "default_on": true,
+     "set": "classic"
+    },
+    {
+     "node": "Jacket Pin",
+     "label": "Jacket Pin",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "Badge (Chest)",
+     "label": "Badge (Chest)",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "Chest Harness",
+     "label": "Chest Harness",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "Leotard",
+     "label": "Leotard",
+     "system": "attire",
+     "default_on": true,
+     "set": "classic"
+    },
+    {
+     "node": "Gloves",
+     "label": "Gloves",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "Gloves (Forearm)",
+     "label": "Gloves (Forearm)",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "Gloves (Knuckles)",
+     "label": "Gloves (Knuckles)",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "Gloves (Wrist)",
+     "label": "Gloves (Wrist)",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "Boots",
+     "label": "Boots",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "Thigh Pouch",
+     "label": "Thigh Pouch",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "Thigh Strap",
+     "label": "Thigh Strap",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "Badge (Beret)",
+     "label": "Badge (Beret)",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "Beret",
+     "label": "Beret",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "Micro Bikini Top",
+     "label": "Micro Bikini Top",
+     "system": "attire",
+     "default_on": false,
+     "set": "bikini"
+    },
+    {
+     "node": "Underwear",
+     "label": "Underwear",
+     "system": "attire",
+     "default_on": false,
+     "set": "extras"
+    },
+    {
+     "node": "Micro Bikini Bottom",
+     "label": "Micro Bikini Bottom",
+     "system": "attire",
+     "default_on": false,
+     "set": "bikini"
+    }
+   ],
+   "missing": {
+    "attire": [
+     "Team sports kit (planned layer - UNIFORMS_FULL.md)"
+    ],
+    "accessory": [
+     "Glasses"
+    ],
+    "gear": [
+     "Helmet",
+     "Shoulder pads"
+    ]
+   }
+  },
+  "esau": {
+   "sets": [
+    {
+     "id": "nude",
+     "label": "Nude (attire off)"
+    }
+   ],
+   "pieces": [
+    {
+     "node": "Body.dmx",
+     "label": "Body.dmx",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "blank",
+     "label": "blank",
+     "system": "ignore",
+     "default_on": true
+    },
+    {
+     "node": "Hair.dmx",
+     "label": "Hair",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "BodyHDTail.dmx",
+     "label": "BodyHDTail.dmx",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "blank.001",
+     "label": "blank.001",
+     "system": "ignore",
+     "default_on": true
+    }
+   ],
+   "missing": {
+    "attire": [
+     "Bikini set",
+     "Team sports kit (planned layer - UNIFORMS_FULL.md)"
+    ],
+    "accessory": [
+     "Glasses",
+     "Headwear",
+     "Jewelry"
+    ],
+    "gear": [
+     "Helmet",
+     "Shoulder pads",
+     "Gloves",
+     "Footwear"
+    ]
+   }
+  },
+  "hsien_ko": {
+   "sets": [
+    {
+     "id": "default",
+     "label": "Jiangshi outfit"
+    },
+    {
+     "id": "nude",
+     "label": "Nude (attire off)"
+    }
+   ],
+   "pieces": [
+    {
+     "node": "LeiLei",
+     "label": "LeiLei",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Eyes.dmx",
+     "label": "Eyes.dmx",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Hair",
+     "label": "Hair",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "Foot_L",
+     "label": "Foot_L",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Foot_R",
+     "label": "Foot_R",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Toenails_L.dmx",
+     "label": "Toenails_L.dmx",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Toenails_R.dmx",
+     "label": "Toenails_R.dmx",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "blank",
+     "label": "blank",
+     "system": "ignore",
+     "default_on": true
+    },
+    {
+     "node": "Wardpaper",
+     "label": "Ward Paper",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "Hat",
+     "label": "Hat",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "Outfit_Upper",
+     "label": "Outfit Upper",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "Top",
+     "label": "Top",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "Obi",
+     "label": "Obi",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "Obi_NoTop",
+     "label": "Obi (no top)",
+     "system": "attire",
+     "default_on": false,
+     "set": "default"
+    },
+    {
+     "node": "Obi_Ribbon",
+     "label": "Obi Ribbon",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "Pants",
+     "label": "Pants",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "Front_Skirt",
+     "label": "Front Skirt",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "Shoes_L",
+     "label": "Shoes L",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "Shoes_R",
+     "label": "Shoes R",
+     "system": "gear",
+     "default_on": true
+    }
+   ],
+   "missing": {
+    "attire": [
+     "Bikini set",
+     "Team sports kit (planned layer - UNIFORMS_FULL.md)"
+    ],
+    "accessory": [
+     "Glasses",
+     "Jewelry"
+    ],
+    "gear": [
+     "Helmet",
+     "Shoulder pads",
+     "Gloves"
+    ]
+   }
+  },
+  "karlach": {
+   "sets": [
+    {
+     "id": "barbarian",
+     "label": "Barbarian outfit"
+    },
+    {
+     "id": "nude",
+     "label": "Nude (attire off)"
+    }
+   ],
+   "pieces": [
+    {
+     "node": "Karlach Mesh",
+     "label": "Mesh",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Karlach Horns",
+     "label": "Horns",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Karlach Hair Mesh",
+     "label": "Hair",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "Karlach Eyelashes",
+     "label": "Eyelashes",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Karlarch Scalp",
+     "label": "Scalp",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Karlach Barbarian Arms",
+     "label": "Barbarian Arm Armor",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "Karlach Barbarian Boots",
+     "label": "Barbarian Boots",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "Karlach Barbarian Gloves",
+     "label": "Barbarian Gloves",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "Karlach Barbarian Pants",
+     "label": "Barbarian Pants",
+     "system": "attire",
+     "default_on": true,
+     "set": "barbarian"
+    },
+    {
+     "node": "Karlach Barbarian Top",
+     "label": "Barbarian Top",
+     "system": "attire",
+     "default_on": true,
+     "set": "barbarian"
+    }
+   ],
+   "missing": {
+    "attire": [
+     "Bikini set",
+     "Team sports kit (planned layer - UNIFORMS_FULL.md)"
+    ],
+    "accessory": [
+     "Glasses",
+     "Headwear",
+     "Jewelry"
+    ],
+    "gear": [
+     "Helmet",
+     "Shoulder pads"
+    ]
+   }
+  },
+  "laura_matsuda": {
+   "sets": [
+    {
+     "id": "default",
+     "label": "Default outfit"
+    },
+    {
+     "id": "nude",
+     "label": "Nude (attire off)"
+    }
+   ],
+   "pieces": [
+    {
+     "node": "Body ",
+     "label": "Body ",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "ProceduralEye",
+     "label": "ProceduralEye",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Eyeborwns",
+     "label": "Eyeborwns",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Eyelashes",
+     "label": "Eyelashes",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Hair",
+     "label": "Hair",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "Mouth",
+     "label": "Mouth",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Tongue",
+     "label": "Tongue",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "L.Bracelet",
+     "label": "Bracelet",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "L.Pants",
+     "label": "Pants",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "L.Top",
+     "label": "Top",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "L.Socks",
+     "label": "Socks",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "LA..Shoes",
+     "label": "Shoes",
+     "system": "gear",
+     "default_on": true
+    }
+   ],
+   "missing": {
+    "attire": [
+     "Bikini set",
+     "Team sports kit (planned layer - UNIFORMS_FULL.md)"
+    ],
+    "accessory": [
+     "Glasses",
+     "Headwear"
+    ],
+    "gear": [
+     "Helmet",
+     "Shoulder pads",
+     "Gloves"
+    ]
+   }
+  },
+  "lilith": {
+   "sets": [
+    {
+     "id": "default",
+     "label": "Gown"
+    },
+    {
+     "id": "nude",
+     "label": "Nude (attire off)"
+    }
+   ],
+   "pieces": [
+    {
+     "node": "Lilith_Eyelashes",
+     "label": "Lilith_Eyelashes",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Lilith_Mouth",
+     "label": "Lilith_Mouth",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Lilith_Eyes",
+     "label": "Lilith_Eyes",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Lilith_Body_Fem",
+     "label": "Lilith_Body_Fem",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Lilith_Spine",
+     "label": "Lilith_Spine",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Lilith_Tail",
+     "label": "Lilith_Tail",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Lilith_Wings",
+     "label": "Lilith_Wings",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Lilith_Corset",
+     "label": "Corset",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "Lilith_Gown",
+     "label": "Gown",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "Lilith_Shoulderpads",
+     "label": "Shoulder Pads",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "Lilith_Top",
+     "label": "Top",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "Lilith_Sleeves",
+     "label": "Sleeves",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "Lilith_Loincloth",
+     "label": "Loincloth",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "Lilith_Veil_Head",
+     "label": "Veil Head",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "Lilith_Veil_Shoulders",
+     "label": "Veil Shoulders",
+     "system": "accessory",
+     "default_on": true
+    }
+   ],
+   "missing": {
+    "attire": [
+     "Bikini set",
+     "Team sports kit (planned layer - UNIFORMS_FULL.md)"
+    ],
+    "accessory": [
+     "Glasses",
+     "Headwear",
+     "Jewelry"
+    ],
+    "gear": [
+     "Helmet",
+     "Gloves",
+     "Footwear"
+    ]
+   }
+  },
+  "malevola": {
+   "sets": [
+    {
+     "id": "default",
+     "label": "Street clothes"
+    },
+    {
+     "id": "nude",
+     "label": "Nude (attire off)"
+    }
+   ],
+   "pieces": [
+    {
+     "node": "Body",
+     "label": "Body",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Eyelashes Mesh",
+     "label": "Eyelashes Mesh",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Tear Mesh",
+     "label": "Tear Mesh",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Hairs Mesh",
+     "label": "Hair",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "Heels Mesh",
+     "label": "Heels",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "T-shirt",
+     "label": "T-Shirt",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "Pussy hair",
+     "label": "Pussy hair",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Shorts",
+     "label": "Shorts",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "Realistick brows",
+     "label": "Realistick brows",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Eye L",
+     "label": "Eye L",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Eye R",
+     "label": "Eye R",
+     "system": "body",
+     "default_on": true
+    }
+   ],
+   "missing": {
+    "attire": [
+     "Bikini set",
+     "Team sports kit (planned layer - UNIFORMS_FULL.md)"
+    ],
+    "accessory": [
+     "Glasses",
+     "Headwear",
+     "Jewelry"
+    ],
+    "gear": [
+     "Helmet",
+     "Shoulder pads",
+     "Gloves"
+    ]
+   }
+  },
+  "marisa": {
+   "sets": [
+    {
+     "id": "ring",
+     "label": "Ring costume"
+    },
+    {
+     "id": "suit",
+     "label": "Suit"
+    },
+    {
+     "id": "nude",
+     "label": "Nude (attire off)"
+    }
+   ],
+   "pieces": [
+    {
+     "node": "0.Eyebrows",
+     "label": "Eyebrows",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "0.EyeLash",
+     "label": "EyeLash",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "0.EyeShadow",
+     "label": "EyeShadow",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "0.Eyes",
+     "label": "Eyes",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "0.EyeTear",
+     "label": "EyeTear",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "0.Head",
+     "label": "Head",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "0.Mouth",
+     "label": "Mouth",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "0.Body.Female",
+     "label": "Body.Female",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "1.Hair",
+     "label": "Hair",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "2.Hair",
+     "label": "Hair",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "1.Pants",
+     "label": "Pants",
+     "system": "attire",
+     "default_on": true,
+     "set": "ring"
+    },
+    {
+     "node": "1.Footwear",
+     "label": "Footwear",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "1.Skirt",
+     "label": "Skirt",
+     "system": "attire",
+     "default_on": true,
+     "set": "ring"
+    },
+    {
+     "node": "1.Top",
+     "label": "Top",
+     "system": "attire",
+     "default_on": true,
+     "set": "ring"
+    },
+    {
+     "node": "1.Gloves",
+     "label": "Gloves",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "2.Jacket",
+     "label": "Jacket",
+     "system": "attire",
+     "default_on": false,
+     "set": "suit"
+    },
+    {
+     "node": "2.Jewels",
+     "label": "Jewels",
+     "system": "accessory",
+     "default_on": false
+    },
+    {
+     "node": "2.Shirt",
+     "label": "Shirt",
+     "system": "attire",
+     "default_on": false,
+     "set": "suit"
+    },
+    {
+     "node": "2.Belt",
+     "label": "Belt",
+     "system": "accessory",
+     "default_on": false
+    },
+    {
+     "node": "2.Trousers",
+     "label": "Trousers",
+     "system": "attire",
+     "default_on": false,
+     "set": "suit"
+    },
+    {
+     "node": "2.Scarf",
+     "label": "Scarf",
+     "system": "accessory",
+     "default_on": false
+    },
+    {
+     "node": "2.Mocassini",
+     "label": "Mocassini",
+     "system": "gear",
+     "default_on": false
+    },
+    {
+     "node": "2.Glasses",
+     "label": "Glasses",
+     "system": "accessory",
+     "default_on": false
+    }
+   ],
+   "missing": {
+    "attire": [
+     "Bikini set",
+     "Team sports kit (planned layer - UNIFORMS_FULL.md)"
+    ],
+    "accessory": [
+     "Headwear"
+    ],
+    "gear": [
+     "Helmet",
+     "Shoulder pads"
+    ]
+   }
+  },
+  "master_raven": {
+   "sets": [
+    {
+     "id": "main",
+     "label": "Main Outfit"
+    },
+    {
+     "id": "suit",
+     "label": "Suit Outfit"
+    },
+    {
+     "id": "futuristic",
+     "label": "Futuristic Outfit"
+    },
+    {
+     "id": "bikini",
+     "label": "Bikini Outfit"
+    },
+    {
+     "id": "nude",
+     "label": "Nude (attire off)"
+    }
+   ],
+   "pieces": [
+    {
+     "node": "upper.002",
+     "label": "upper.002",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "upper.003",
+     "label": "upper.003",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "upper.001",
+     "label": "upper.001",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "upper.006",
+     "label": "upper.006",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Head.001",
+     "label": "Head.001",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "T7 Master Raven Body - Inner Mouth",
+     "label": "Body - Inner Mouth",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "T7 Master Raven Body - Teeth",
+     "label": "Body - Teeth",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "SK_CH_frv_bdu_1p.mo.012",
+     "label": "SK_CH_frv_bdu_1p.mo.012",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "T7 Master Raven Body - Eyes",
+     "label": "Body - Eyes",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "T7 Master Raven Body - Eyelashes",
+     "label": "Body - Eyelashes",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "T7 Master Raven Body - Eyeshadow",
+     "label": "Body - Eyeshadow",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "T7 Master Raven Body - Lip",
+     "label": "Body - Lip",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "T7 Master Raven Body - Head",
+     "label": "Body - Head",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "T7 Master Raven Body - Eyebrows",
+     "label": "Body - Eyebrows",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "SK_CH_frv_bdu_1p.mo.001",
+     "label": "SK_CH_frv_bdu_1p.mo.001",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "SK_CH_frv_bdu_1p.mo.019",
+     "label": "SK_CH_frv_bdu_1p.mo.019",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "T7 Master Raven Hair - Main Hair - Brown Dreads",
+     "label": "Brown Dreads",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "brown_dreads"
+    },
+    {
+     "node": "T7 Master Raven Hair - Main Hair - Blonde Dreads",
+     "label": "Blonde Dreads",
+     "system": "accessory",
+     "default_on": false,
+     "group": "hair",
+     "style": "blonde_dreads"
+    },
+    {
+     "node": "SK_CH_frv_bdu_1p.mo.022",
+     "label": "SK_CH_frv_bdu_1p.mo.022",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "T7 Master Raven Hair - Main Hair - Brown Cornrows",
+     "label": "Brown Cornrows",
+     "system": "accessory",
+     "default_on": false,
+     "group": "hair",
+     "style": "brown_cornrows"
+    },
+    {
+     "node": "SK_CH_frv_bdu_1p.mo.024",
+     "label": "SK_CH_frv_bdu_1p.mo.024",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "T7 Master Raven Hair - Main Hair - Shaved Hair",
+     "label": "Shaved Hair",
+     "system": "accessory",
+     "default_on": false,
+     "group": "hair",
+     "style": "shaved_hair"
+    },
+    {
+     "node": "T7 Master Raven Hair - Main Hair - Blonde Cornrows",
+     "label": "Blonde Cornrows",
+     "system": "accessory",
+     "default_on": false,
+     "group": "hair",
+     "style": "blonde_cornrows"
+    },
+    {
+     "node": "T7 Master Raven Hair -  Bobbed Hair",
+     "label": "Bobbed Hair",
+     "system": "accessory",
+     "default_on": false,
+     "group": "hair",
+     "style": "bobbed_hair"
+    },
+    {
+     "node": "T7 Master Raven Hair - Emo Bobbed Hair",
+     "label": "Bobbed Hair",
+     "system": "accessory",
+     "default_on": false,
+     "group": "hair",
+     "style": "bobbed_hair"
+    },
+    {
+     "node": "T7 Master Raven Hair - Wavy Ponytail",
+     "label": "Wavy Ponytail",
+     "system": "accessory",
+     "default_on": false,
+     "group": "hair",
+     "style": "wavy_ponytail"
+    },
+    {
+     "node": "T7 Master Raven Weapon - Back Sheath",
+     "label": "Weapon - Back Sheath",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "T7 Master Raven Weapon - Sheath",
+     "label": "Weapon - Sheath",
+     "system": "accessory",
+     "default_on": false
+    },
+    {
+     "node": "T7 Master Raven Weapon - Sword",
+     "label": "Weapon - Sword",
+     "system": "accessory",
+     "default_on": false
+    },
+    {
+     "node": "T7 Master Raven Weapon - Back Sword",
+     "label": "Weapon - Back Sword",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "T7 Master Raven Main Outfit - Headpiece",
+     "label": "Headpiece",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "T7 Master Raven Main Outfit - Body",
+     "label": "Body",
+     "system": "attire",
+     "default_on": true,
+     "set": "main"
+    },
+    {
+     "node": "T7 Master Raven Main Outfit - Arms",
+     "label": "Arms",
+     "system": "attire",
+     "default_on": true,
+     "set": "main"
+    },
+    {
+     "node": "T7 Master Raven Main Outfit - Left Shoulder Guard",
+     "label": "Left Shoulder Guard",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "T7 Master Raven Main Outfit - Right Shoulder Guard",
+     "label": "Right Shoulder Guard",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "T7 Master Raven Main Outfit - Left Collarbone",
+     "label": "Left Collarbone",
+     "system": "attire",
+     "default_on": true,
+     "set": "main"
+    },
+    {
+     "node": "T7 Master Raven Main Outfit - Right Collarbone",
+     "label": "Right Collarbone",
+     "system": "attire",
+     "default_on": true,
+     "set": "main"
+    },
+    {
+     "node": "T7 Master Raven Main Outfit - Arms Bare",
+     "label": "Arms Bare",
+     "system": "attire",
+     "default_on": false,
+     "set": "main"
+    },
+    {
+     "node": "T7 Master Raven Main Outfit - Cape",
+     "label": "Cape",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "T7 Master Raven Suit Outfit - Tie",
+     "label": "Tie",
+     "system": "attire",
+     "default_on": false,
+     "set": "suit"
+    },
+    {
+     "node": "T7 Master Raven Suit Outfit - Upper",
+     "label": "Upper",
+     "system": "attire",
+     "default_on": false,
+     "set": "suit"
+    },
+    {
+     "node": "T7 Master Raven Suit Outfit - Lower",
+     "label": "Lower",
+     "system": "attire",
+     "default_on": false,
+     "set": "suit"
+    },
+    {
+     "node": "T7 Master Raven Futuristic Outfit - Lower",
+     "label": "Lower",
+     "system": "attire",
+     "default_on": false,
+     "set": "futuristic"
+    },
+    {
+     "node": "T7 Master Raven Futuristic Outfit - Upper",
+     "label": "Upper",
+     "system": "attire",
+     "default_on": false,
+     "set": "futuristic"
+    },
+    {
+     "node": "T7 Master Raven Bikini Outfit - Lower",
+     "label": "Lower",
+     "system": "attire",
+     "default_on": false,
+     "set": "bikini"
+    },
+    {
+     "node": "T7 Master Raven Bikini Outfit - Sandals",
+     "label": "Sandals",
+     "system": "gear",
+     "default_on": false
+    },
+    {
+     "node": "T7 Master Raven Bikini Outfit - Necklaces",
+     "label": "Necklaces",
+     "system": "accessory",
+     "default_on": false
+    },
+    {
+     "node": "T7 Master Raven Bikini Outfit - Upper",
+     "label": "Upper",
+     "system": "attire",
+     "default_on": false,
+     "set": "bikini"
+    },
+    {
+     "node": "T7 Master Raven Bikini Outfit - Bracelet",
+     "label": "Bracelet",
+     "system": "accessory",
+     "default_on": false
+    },
+    {
+     "node": "T7 Master Raven Bikini Outfit - Bra",
+     "label": "Bra",
+     "system": "attire",
+     "default_on": false,
+     "set": "bikini"
+    },
+    {
+     "node": "T7 Master Raven Collision Mesh - Body",
+     "label": "T7 Master Raven Collision Mesh - Body",
+     "system": "ignore",
+     "default_on": true
+    }
+   ],
+   "missing": {
+    "attire": [
+     "Team sports kit (planned layer - UNIFORMS_FULL.md)"
+    ],
+    "accessory": [
+     "Glasses"
+    ],
+    "gear": [
+     "Helmet",
+     "Gloves"
+    ]
+   }
+  },
+  "menat": {
+   "sets": [
+    {
+     "id": "default",
+     "label": "Fortune teller outfit"
+    },
+    {
+     "id": "nude",
+     "label": "Nude (attire off)"
+    }
+   ],
+   "pieces": [
+    {
+     "node": "CP_Menat Mesh",
+     "label": "CP_Menat Mesh",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "CP_Menat Hair",
+     "label": "Hair",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "CP_Menat Eyelashes",
+     "label": "CP_Menat Eyelashes",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Genesis 8 Female Eyelashes",
+     "label": "Genesis 8 Female Eyelashes",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "CP_Menat Mesh.001",
+     "label": "CP_Menat Mesh.001",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "CP_Menat Cloth 01",
+     "label": "CP_Cloth 01",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "CP_Menat Cloth 02",
+     "label": "CP_Cloth 02",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "CP_Menat Crown",
+     "label": "CP_Menat Crown",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Menat Arm Shaw",
+     "label": "Arm Shaw",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "Menat Belt",
+     "label": "Belt",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "Menat Collar",
+     "label": "Collar",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "Menat Crown 1",
+     "label": "Crown 1",
+     "system": "accessory",
+     "default_on": false
+    },
+    {
+     "node": "Menat Crown 2",
+     "label": "Crown 2",
+     "system": "accessory",
+     "default_on": false
+    },
+    {
+     "node": "Menat Glove",
+     "label": "Glove",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "Menat Legging",
+     "label": "Legging",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "Menat Suit",
+     "label": "Suit",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "Menat Suit Bottom1",
+     "label": "Suit Bottom1",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "Menat Suit Top",
+     "label": "Suit Top",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    }
+   ],
+   "missing": {
+    "attire": [
+     "Bikini set",
+     "Team sports kit (planned layer - UNIFORMS_FULL.md)"
+    ],
+    "accessory": [
+     "Glasses",
+     "Jewelry"
+    ],
+    "gear": [
+     "Helmet",
+     "Shoulder pads",
+     "Footwear"
+    ]
+   }
+  },
+  "mileena": {
+   "sets": [
+    {
+     "id": "default",
+     "label": "Default outfit"
+    },
+    {
+     "id": "nude",
+     "label": "Nude (attire off)"
+    }
+   ],
+   "pieces": [
+    {
+     "node": "MileenaX_brows",
+     "label": "MileenaX_brows",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "MileenaX_hair2",
+     "label": "Hair",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "MileenaX_body",
+     "label": "MileenaX_body",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "MileenaX_eyes",
+     "label": "MileenaX_eyes",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "MileenaX_lashes",
+     "label": "MileenaX_lashes",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "MileenaX_eyes_cornea",
+     "label": "MileenaX_eyes_cornea",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "MileenaX_hairMKX",
+     "label": "Hair",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "MileenaX_boots",
+     "label": "Boots",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "MileenaX_belt",
+     "label": "Belt",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "MileenaX_top",
+     "label": "Top",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    },
+    {
+     "node": "MileenaX_mask",
+     "label": "Mask",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "MileenaX_armbands",
+     "label": "Armbands",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "MileenaX_gauntlets",
+     "label": "Gauntlets",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "MileenaX_saiBack",
+     "label": "Sai (back)",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "MileenaX_mypanty",
+     "label": "Panty",
+     "system": "attire",
+     "default_on": true,
+     "set": "default"
+    }
+   ],
+   "missing": {
+    "attire": [
+     "Bikini set",
+     "Team sports kit (planned layer - UNIFORMS_FULL.md)"
+    ],
+    "accessory": [
+     "Glasses",
+     "Headwear",
+     "Jewelry"
+    ],
+    "gear": [
+     "Helmet",
+     "Shoulder pads"
+    ]
+   }
+  },
+  "selene": {
+   "sets": [
+    {
+     "id": "nude",
+     "label": "Nude (attire off)"
+    }
+   ],
+   "pieces": [
+    {
+     "node": "head",
+     "label": "head",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lToe",
+     "label": "lToe",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lFoot",
+     "label": "lFoot",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lShin",
+     "label": "lShin",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rToe",
+     "label": "rToe",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rFoot",
+     "label": "rFoot",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rShin",
+     "label": "rShin",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lThigh",
+     "label": "lThigh",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lButtock",
+     "label": "lButtock",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rThigh",
+     "label": "rThigh",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rButtock",
+     "label": "rButtock",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lHand",
+     "label": "lHand",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lForeArm",
+     "label": "lForeArm",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lShldr",
+     "label": "lShldr",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lCollar",
+     "label": "lCollar",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rHand",
+     "label": "rHand",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rForeArm",
+     "label": "rForeArm",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rShldr",
+     "label": "rShldr",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rCollar",
+     "label": "rCollar",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "neck",
+     "label": "neck",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "chest",
+     "label": "chest",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "abdomen",
+     "label": "abdomen",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "hip",
+     "label": "hip",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lPinky3",
+     "label": "lPinky3",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lRing3",
+     "label": "lRing3",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lMid3",
+     "label": "lMid3",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lIndex3",
+     "label": "lIndex3",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lThumb3",
+     "label": "lThumb3",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lThumb2",
+     "label": "lThumb2",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lIndex2",
+     "label": "lIndex2",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lMid2",
+     "label": "lMid2",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lPinky2",
+     "label": "lPinky2",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lIndex1",
+     "label": "lIndex1",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lPinky1",
+     "label": "lPinky1",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lMid1",
+     "label": "lMid1",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lRing1",
+     "label": "lRing1",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lRing2",
+     "label": "lRing2",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "lThumb1",
+     "label": "lThumb1",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rPinky3",
+     "label": "rPinky3",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rRing3",
+     "label": "rRing3",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rMid3",
+     "label": "rMid3",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rIndex3",
+     "label": "rIndex3",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rThumb3",
+     "label": "rThumb3",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rThumb2",
+     "label": "rThumb2",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rIndex2",
+     "label": "rIndex2",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rMid2",
+     "label": "rMid2",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rPinky2",
+     "label": "rPinky2",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rIndex1",
+     "label": "rIndex1",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rPinky1",
+     "label": "rPinky1",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rMid1",
+     "label": "rMid1",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rRing1",
+     "label": "rRing1",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rRing2",
+     "label": "rRing2",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rThumb1",
+     "label": "rThumb1",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "rightEye",
+     "label": "rightEye",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "leftEye",
+     "label": "leftEye",
+     "system": "body",
+     "default_on": true
+    }
+   ],
+   "missing": {
+    "attire": [
+     "Bikini set",
+     "Team sports kit (planned layer - UNIFORMS_FULL.md)"
+    ],
+    "accessory": [
+     "Glasses",
+     "Headwear",
+     "Jewelry"
+    ],
+    "gear": [
+     "Helmet",
+     "Shoulder pads",
+     "Gloves",
+     "Footwear"
+    ]
+   }
+  },
+  "thrud": {
+   "sets": [
+    {
+     "id": "dress",
+     "label": "Cage dress"
+    },
+    {
+     "id": "coquette",
+     "label": "Coquette set"
+    },
+    {
+     "id": "frill",
+     "label": "Frill set"
+    },
+    {
+     "id": "teddy",
+     "label": "Teddy"
+    },
+    {
+     "id": "bikini",
+     "label": "Sunny bikini"
+    },
+    {
+     "id": "nude",
+     "label": "Nude (attire off)"
+    }
+   ],
+   "pieces": [
+    {
+     "node": "Thrud Mesh",
+     "label": "Thrud Mesh",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Thrud hair Mesh",
+     "label": "Hair",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "Genesis 8 Female Eyelashes",
+     "label": "Genesis 8 Female Eyelashes",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Thrud EyeLashes",
+     "label": "Thrud EyeLashes",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Thrud Eyebrows",
+     "label": "Thrud Eyebrows",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Cage_Dress",
+     "label": "Cage Dress",
+     "system": "attire",
+     "default_on": true,
+     "set": "dress"
+    },
+    {
+     "node": "CageDress_Bra",
+     "label": "CageDress Bra",
+     "system": "attire",
+     "default_on": true,
+     "set": "dress"
+    },
+    {
+     "node": "Coquette Skirt",
+     "label": "Coquette Skirt",
+     "system": "attire",
+     "default_on": false,
+     "set": "coquette"
+    },
+    {
+     "node": "Coquette Top",
+     "label": "Coquette Top",
+     "system": "attire",
+     "default_on": false,
+     "set": "coquette"
+    },
+    {
+     "node": "FRILL PANTY",
+     "label": "FRILL PANTY",
+     "system": "attire",
+     "default_on": false,
+     "set": "frill"
+    },
+    {
+     "node": "FRILL TOP",
+     "label": "FRILL TOP",
+     "system": "attire",
+     "default_on": false,
+     "set": "frill"
+    },
+    {
+     "node": "SensationNights_Teddy",
+     "label": "SensationNights Teddy",
+     "system": "attire",
+     "default_on": false,
+     "set": "teddy"
+    },
+    {
+     "node": "Sunny Bikini Bottom",
+     "label": "Sunny Bikini Bottom",
+     "system": "attire",
+     "default_on": false,
+     "set": "bikini"
+    },
+    {
+     "node": "Sunny Bikini Top",
+     "label": "Sunny Bikini Top",
+     "system": "attire",
+     "default_on": false,
+     "set": "bikini"
+    }
+   ],
+   "missing": {
+    "attire": [
+     "Team sports kit (planned layer - UNIFORMS_FULL.md)"
+    ],
+    "accessory": [
+     "Glasses",
+     "Headwear",
+     "Jewelry"
+    ],
+    "gear": [
+     "Helmet",
+     "Shoulder pads",
+     "Gloves",
+     "Footwear"
+    ]
+   }
+  },
+  "tifa": {
+   "sets": [
+    {
+     "id": "final_fantasy_default",
+     "label": "Final Fantasy Default"
+    },
+    {
+     "id": "final_fantasy_pink_dress",
+     "label": "Final Fantasy Pink Dress"
+    },
+    {
+     "id": "sport",
+     "label": "Sport"
+    },
+    {
+     "id": "casual_a",
+     "label": "Casual A"
+    },
+    {
+     "id": "casual_b",
+     "label": "Casual B"
+    },
+    {
+     "id": "casual_c",
+     "label": "Casual C"
+    },
+    {
+     "id": "pajamas",
+     "label": "Pajamas"
+    },
+    {
+     "id": "bikini_a",
+     "label": "Bikini A"
+    },
+    {
+     "id": "swimsuit",
+     "label": "Swimsuit"
+    },
+    {
+     "id": "lingerie_a",
+     "label": "Lingerie A"
+    },
+    {
+     "id": "lingerie_b",
+     "label": "Lingerie B"
+    },
+    {
+     "id": "lingerie_c",
+     "label": "Lingerie C"
+    },
+    {
+     "id": "strip",
+     "label": "Strip"
+    },
+    {
+     "id": "christmas",
+     "label": "Christmas"
+    },
+    {
+     "id": "extras",
+     "label": "Extras"
+    },
+    {
+     "id": "nude",
+     "label": "Nude (attire off)"
+    }
+   ],
+   "pieces": [
+    {
+     "node": "Tifa Eyelashes",
+     "label": "Tifa Eyelashes",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Tifa Body",
+     "label": "Tifa Body",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Tifa Tear",
+     "label": "Tifa Tear",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Tifa Eyes",
+     "label": "Tifa Eyes",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Tifa Eyebrows",
+     "label": "Tifa Eyebrows",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Tifa Eyelashes Final Fantasy",
+     "label": "Tifa Eyelashes Final Fantasy",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Tifa Breast.L",
+     "label": "Tifa Breast.L",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Tifa Breast.R",
+     "label": "Tifa Breast.R",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Tifa Hair - Loose A",
+     "label": "Hair - Loose A",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "loose_a"
+    },
+    {
+     "node": "Tifa Hair - Loose B",
+     "label": "Hair - Loose B",
+     "system": "accessory",
+     "default_on": false,
+     "group": "hair",
+     "style": "loose_b"
+    },
+    {
+     "node": "Tifa Hair - Chinese",
+     "label": "Hair - Chinese",
+     "system": "accessory",
+     "default_on": false,
+     "group": "hair",
+     "style": "chinese"
+    },
+    {
+     "node": "Tifa Hair - Particle Hair",
+     "label": "Hair - Particle Hair",
+     "system": "accessory",
+     "default_on": false,
+     "group": "hair",
+     "style": "particle_hair"
+    },
+    {
+     "node": "Tifa Hair - Short",
+     "label": "Hair - Short",
+     "system": "accessory",
+     "default_on": false,
+     "group": "hair",
+     "style": "short"
+    },
+    {
+     "node": "Tifa Final Fantasy Default - Boots",
+     "label": "Boots",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "Tifa Final Fantasy Default - Gloves",
+     "label": "Gloves",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "Tifa Final Fantasy Default - Harness",
+     "label": "Harness",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "Tifa Final Fantasy Default - Panties",
+     "label": "Panties",
+     "system": "attire",
+     "default_on": true,
+     "set": "final_fantasy_default"
+    },
+    {
+     "node": "Tifa Final Fantasy Default - Skirt",
+     "label": "Skirt",
+     "system": "attire",
+     "default_on": true,
+     "set": "final_fantasy_default"
+    },
+    {
+     "node": "Tifa Final Fantasy Default - Stockings",
+     "label": "Stockings",
+     "system": "attire",
+     "default_on": true,
+     "set": "final_fantasy_default"
+    },
+    {
+     "node": "Tifa Final Fantasy Default - Top",
+     "label": "Top",
+     "system": "attire",
+     "default_on": true,
+     "set": "final_fantasy_default"
+    },
+    {
+     "node": "Tifa Final Fantasy Default - Earring",
+     "label": "Earring",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "Tifa Final Fantasy Default - Skirt with Bones",
+     "label": "Skirt with Bones",
+     "system": "attire",
+     "default_on": true,
+     "set": "final_fantasy_default"
+    },
+    {
+     "node": "Tifa Final Fantasy Pink Dress - Shoes",
+     "label": "Shoes",
+     "system": "gear",
+     "default_on": false
+    },
+    {
+     "node": "Tifa Final Fantasy Pink Dress - Dress",
+     "label": "Dress",
+     "system": "attire",
+     "default_on": false,
+     "set": "final_fantasy_pink_dress"
+    },
+    {
+     "node": "Tifa Final Fantasy Pink Dress - Earring",
+     "label": "Earring",
+     "system": "accessory",
+     "default_on": false
+    },
+    {
+     "node": "Tifa Final Fantasy Pink Dress - Neck Ribbon",
+     "label": "Neck Ribbon",
+     "system": "accessory",
+     "default_on": false
+    },
+    {
+     "node": "Tifa Sport - Bodysuit",
+     "label": "Bodysuit",
+     "system": "attire",
+     "default_on": false,
+     "set": "sport"
+    },
+    {
+     "node": "Tifa Sport - Sneakers",
+     "label": "Sneakers",
+     "system": "gear",
+     "default_on": false
+    },
+    {
+     "node": "Tifa Casual A - Bottom",
+     "label": "Bottom",
+     "system": "attire",
+     "default_on": false,
+     "set": "casual_a"
+    },
+    {
+     "node": "Tifa Casual A - Top",
+     "label": "Top",
+     "system": "attire",
+     "default_on": false,
+     "set": "casual_a"
+    },
+    {
+     "node": "Tifa Casual A - Sweatshirt",
+     "label": "Sweatshirt",
+     "system": "attire",
+     "default_on": false,
+     "set": "casual_a"
+    },
+    {
+     "node": "Tifa Casual B - Pants",
+     "label": "Pants",
+     "system": "attire",
+     "default_on": false,
+     "set": "casual_b"
+    },
+    {
+     "node": "Tifa Casual B - Sandals",
+     "label": "Sandals",
+     "system": "gear",
+     "default_on": false
+    },
+    {
+     "node": "Tifa Casual B - Shirt",
+     "label": "Shirt",
+     "system": "attire",
+     "default_on": false,
+     "set": "casual_b"
+    },
+    {
+     "node": "Tifa Casual C - Pants",
+     "label": "Pants",
+     "system": "attire",
+     "default_on": false,
+     "set": "casual_c"
+    },
+    {
+     "node": "Tifa Casual C - Shorts",
+     "label": "Shorts",
+     "system": "attire",
+     "default_on": false,
+     "set": "casual_c"
+    },
+    {
+     "node": "Tifa Pajamas - Shorts",
+     "label": "Shorts",
+     "system": "attire",
+     "default_on": false,
+     "set": "pajamas"
+    },
+    {
+     "node": "Tifa Pajamas - Top",
+     "label": "Top",
+     "system": "attire",
+     "default_on": false,
+     "set": "pajamas"
+    },
+    {
+     "node": "Tifa Bikini A - Bra",
+     "label": "Bra",
+     "system": "attire",
+     "default_on": false,
+     "set": "bikini_a"
+    },
+    {
+     "node": "Tifa Bikini A - Bottom",
+     "label": "Bottom",
+     "system": "attire",
+     "default_on": false,
+     "set": "bikini_a"
+    },
+    {
+     "node": "Tifa Swimsuit - Top",
+     "label": "Top",
+     "system": "attire",
+     "default_on": false,
+     "set": "swimsuit"
+    },
+    {
+     "node": "Tifa Swimsuit - Stockings",
+     "label": "Stockings",
+     "system": "attire",
+     "default_on": false,
+     "set": "swimsuit"
+    },
+    {
+     "node": "Tifa Lingerie A - Stockings",
+     "label": "Stockings",
+     "system": "attire",
+     "default_on": false,
+     "set": "lingerie_a"
+    },
+    {
+     "node": "Tifa Lingerie A - Bottom",
+     "label": "Bottom",
+     "system": "attire",
+     "default_on": false,
+     "set": "lingerie_a"
+    },
+    {
+     "node": "Tifa Lingerie A - Top",
+     "label": "Top",
+     "system": "attire",
+     "default_on": false,
+     "set": "lingerie_a"
+    },
+    {
+     "node": "Tifa Lingerie B - Panties",
+     "label": "Panties",
+     "system": "attire",
+     "default_on": false,
+     "set": "lingerie_b"
+    },
+    {
+     "node": "Tifa Lingerie B - Top",
+     "label": "Top",
+     "system": "attire",
+     "default_on": false,
+     "set": "lingerie_b"
+    },
+    {
+     "node": "Tifa Lingerie B - Navel Ring",
+     "label": "Navel Ring",
+     "system": "attire",
+     "default_on": false,
+     "set": "lingerie_b"
+    },
+    {
+     "node": "Tifa Lingerie C - Bra",
+     "label": "Bra",
+     "system": "attire",
+     "default_on": false,
+     "set": "lingerie_c"
+    },
+    {
+     "node": "Tifa Lingerie C - Panty",
+     "label": "Panty",
+     "system": "attire",
+     "default_on": false,
+     "set": "lingerie_c"
+    },
+    {
+     "node": "Tifa Strip - Top A",
+     "label": "Top A",
+     "system": "attire",
+     "default_on": false,
+     "set": "strip"
+    },
+    {
+     "node": "Tifa Strip - Thong",
+     "label": "Thong",
+     "system": "attire",
+     "default_on": false,
+     "set": "strip"
+    },
+    {
+     "node": "Tifa Strip - Top B",
+     "label": "Top B",
+     "system": "attire",
+     "default_on": false,
+     "set": "strip"
+    },
+    {
+     "node": "Tifa Pasties - Left",
+     "label": "Pasties - Left",
+     "system": "attire",
+     "default_on": false,
+     "set": "strip"
+    },
+    {
+     "node": "Tifa Pasties - Right",
+     "label": "Pasties - Right",
+     "system": "attire",
+     "default_on": false,
+     "set": "strip"
+    },
+    {
+     "node": "Tifa Christmas - Dress",
+     "label": "Dress",
+     "system": "attire",
+     "default_on": false,
+     "set": "christmas"
+    },
+    {
+     "node": "Tifa Christmas - Hat",
+     "label": "Hat",
+     "system": "attire",
+     "default_on": false,
+     "set": "christmas"
+    },
+    {
+     "node": "Tifa Extras - Heels A",
+     "label": "Heels A",
+     "system": "gear",
+     "default_on": false
+    },
+    {
+     "node": "Tifa Extras - Heels C",
+     "label": "Heels C",
+     "system": "gear",
+     "default_on": false
+    },
+    {
+     "node": "Tifa Extras - Heels B",
+     "label": "Heels B",
+     "system": "gear",
+     "default_on": false
+    },
+    {
+     "node": "Tifa Extras - Bracelets",
+     "label": "Bracelets",
+     "system": "accessory",
+     "default_on": false
+    },
+    {
+     "node": "Tifa Extras - Sweater",
+     "label": "Sweater",
+     "system": "attire",
+     "default_on": false,
+     "set": "extras"
+    },
+    {
+     "node": "Tifa Extras - Straps Suit",
+     "label": "Straps Suit",
+     "system": "accessory",
+     "default_on": false
+    }
+   ],
+   "missing": {
+    "attire": [
+     "Team sports kit (planned layer - UNIFORMS_FULL.md)"
+    ],
+    "accessory": [
+     "Glasses",
+     "Headwear"
+    ],
+    "gear": [
+     "Helmet",
+     "Shoulder pads"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  DRAFT — rosa_delgado component variation info (CPedVariationInfo).
+
+  STATUS: This XML is a spec-carrying draft, NOT a finished .ymt.
+  The authoritative content is the component table below (mirrored in
+  README_ROSA_PACK.md, section "YMT SPEC"). On the boss's PC, build the
+  real binary rosa_delgado.ymt in CodeWalker from this table
+  (PC_STEPS.md step 1) and drop it into stream/. Do not rename this
+  file to .ymt and ship it as-is.
+
+  Component ids (GTA standard): 0=head 1=beard/mask 2=hair 3=uppr(torso)
+  4=lowr(legs) 5=hand 6=feet 7=teef 8=accs 9=task 10=decl 11=jbib(top)
+
+  comp  drawables  textures-per-drawable   files in stream/
+  ====  =========  =====================   ==============================
+  head  1          1 (a)                   rosa_delgado^head_diff_000_a_uni.ytd
+                                           (head MESH comes from the boss's
+                                           own game files — PC_STEPS step 3)
+  hair  3          1 (a) each              rosa_delgado^hair_000/001/002_u.ydd
+                                           rosa_delgado^hair_diff_000/001/002_a_uni.ytd
+  uppr  1          0 (skin via mp_fm_skin) rosa_delgado^uppr_000_r.ydd  [NUDE layer]
+  lowr  1          1 (a)                   rosa_delgado^lowr_000_r.ydd   [NUDE layer]
+                                           rosa_delgado^lowr_diff_000_a_uni.ytd
+  feet  1          0                       rosa_delgado^feet_000_r.ydd  [bare feet]
+  jbib  2          1 (a) each              drawable 0 = ATLANTA ALPHAS JERSEY
+                                           rosa_delgado^jbib_000_u.ydd
+                                           rosa_delgado^jbib_diff_000_a_uni.ytd
+                                           drawable 1 = ATLANTA ALPHAS BIKINI
+                                           rosa_delgado^jbib_001_u.ydd
+                                           rosa_delgado^jbib_diff_001_a_uni.ytd
+  beard/hand/teef/accs/task/decl: 0 drawables in v1 (slots exist, empty)
+
+  Skin: torso/legs sample the streamed global skin dictionaries
+  mp_fm_skin_f_fe_lat.ytd / mp_fm_skin_f_up_lat.ytd / mp_fm_skin_f_lo_lat.ytd
+  (Latina set, Nivinha 3.8 pack) — keep their original file names.
+-->
+<CPedVariationInfo>
+  <name>rosa_delgado</name>
+  <!-- availComp bitmask: head(0) hair(2) uppr(3) lowr(4) feet(6) jbib(11) -->
+  <availComp value="2376" />
+  <aComponentInfo>
+    <Item>
+      <compId value="0" />
+      <aDrawables>
+        <Item><numTextures value="1" /></Item>
+      </aDrawables>
+    </Item>
+    <Item>
+      <compId value="2" />
+      <aDrawables>
+        <Item><numTextures value="1" /></Item>
+        <Item><numTextures value="1" /></Item>
+        <Item><numTextures value="1" /></Item>
+      </aDrawables>
+    </Item>
+    <Item>
+      <compId value="3" />
+      <aDrawables>
+        <Item><numTextures value="0" /></Item>
+      </aDrawables>
+    </Item>
+    <Item>
+      <compId value="4" />
+      <aDrawables>
+        <Item><numTextures value="1" /></Item>
+      </aDrawables>
+    </Item>
+    <Item>
+      <compId value="6" />
+      <aDrawables>
+        <Item><numTextures value="0" /></Item>
+      </aDrawables>
+    </Item>
+    <Item>
+      <compId value="11" />
+      <aDrawables>
+        <Item><numTextures value="1" /></Item>
+        <Item><numTextures value="1" /></Item>
+      </aDrawables>
+    </Item>
+  </aComponentInfo>
+</CPedVariationInfo>

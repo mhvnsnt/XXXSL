@@ -1,0 +1,135 @@
+{
+ "fighters": [
+  {
+   "archetype": "Thorn Guardian",
+   "display_name": "Cactus",
+   "id": "cactus",
+   "kind": "3d",
+   "playstyle": "Projectiles, rolls, and defensive counters",
+   "role": "reference",
+   "source_pack_dir": "from_repos/super-bash-folds/fighters/cactus"
+  },
+  {
+   "archetype": "Cursed Knight",
+   "display_name": "Dark Knight 2D",
+   "id": "dark-knight-2d",
+   "kind": "2d",
+   "playstyle": "Heavy blade, dark magic, and punishing defense",
+   "role": "reference",
+   "source_pack_dir": "from_repos/super-bash-folds/fighters/dark-knight-2d"
+  },
+  {
+   "archetype": "Siege Mech",
+   "display_name": "George",
+   "id": "george",
+   "kind": "3d",
+   "playstyle": "Heavy armor, propulsion, and ranged control",
+   "role": "reference",
+   "source_pack_dir": "from_repos/super-bash-folds/fighters/george"
+  },
+  {
+   "archetype": "Runic Knight",
+   "display_name": "Hormelz Knight",
+   "id": "hormelz-knight",
+   "kind": "2d",
+   "playstyle": "Armor, vertical spells, and close-range charged strikes",
+   "role": "reference",
+   "source_pack_dir": "from_repos/super-bash-folds/fighters/hormelz-knight"
+  },
+  {
+   "archetype": "Martial Artist",
+   "display_name": "Hormelz Melee Character",
+   "id": "hormelz-melee",
+   "kind": "2d",
+   "playstyle": "Chained jabs, fireballs, and advancing kicks",
+   "role": "reference",
+   "source_pack_dir": "from_repos/super-bash-folds/fighters/hormelz-melee"
+  },
+  {
+   "archetype": "Arcane Knight",
+   "display_name": "KayKit Knight",
+   "id": "kaykit-knight",
+   "kind": "3d",
+   "playstyle": "Sword reach, defense, and versatile magic",
+   "role": "reference",
+   "source_pack_dir": "from_repos/super-bash-folds/fighters/kaykit-knight"
+  },
+  {
+   "archetype": "Toon Adventurer",
+   "display_name": "Kenney Toon Adventurer",
+   "id": "kenney-toon",
+   "kind": "2d",
+   "playstyle": "Aerial mobility, improvised items, and disruptive strikes",
+   "role": "reference",
+   "source_pack_dir": "from_repos/super-bash-folds/fighters/kenney-toon"
+  },
+  {
+   "archetype": "Sword Hero",
+   "display_name": "Knight Hero",
+   "id": "knight-hero",
+   "kind": "2d",
+   "playstyle": "Balanced neutral game, solid reach, and reliable defense",
+   "role": "reference",
+   "source_pack_dir": "from_repos/super-bash-folds/fighters/knight-hero"
+  },
+  {
+   "archetype": "Mobile Scout",
+   "display_name": "Platformer",
+   "id": "platformer",
+   "kind": "3d",
+   "playstyle": "Quick shots, slides, and aerial pursuit",
+   "role": "reference",
+   "source_pack_dir": "from_repos/super-bash-folds/fighters/platformer"
+  },
+  {
+   "archetype": "Arcane Ranger",
+   "display_name": "Quaternius Ranger",
+   "id": "quaternius-hero",
+   "kind": "3d",
+   "playstyle": "Arrows, sword rushes, and versatile ninja mobility",
+   "role": "reference",
+   "source_pack_dir": "from_repos/super-bash-folds/fighters/quaternius-hero"
+  },
+  {
+   "archetype": "Polymorphic Prototype",
+   "display_name": "RGS Character Prototype",
+   "id": "rgs-character-prototype",
+   "kind": "2d",
+   "playstyle": "Control orbs, quick rolls, and unpredictable trajectories",
+   "role": "reference",
+   "source_pack_dir": "from_repos/super-bash-folds/fighters/rgs-character-prototype"
+  },
+  {
+   "archetype": "Line Fighter",
+   "display_name": "RGS Stick Figure",
+   "id": "rgs-stick",
+   "kind": "2d",
+   "playstyle": "Fast pressure, long rushes, and instant counters",
+   "role": "reference",
+   "source_pack_dir": "from_repos/super-bash-folds/fighters/rgs-stick"
+  },
+  {
+   "archetype": "Swift Predator",
+   "display_name": "Wolf",
+   "id": "wolf",
+   "kind": "3d",
+   "playstyle": "Rushes, bites, and tempo changes",
+   "role": "reference",
+   "source_pack_dir": "from_repos/super-bash-folds/fighters/wolf"
+  },
+  {
+   "archetype": "Snow Colossus",
+   "display_name": "Yeti",
+   "id": "yeti",
+   "kind": "3d",
+   "playstyle": "Massive strikes, ground impacts, and lasting endurance",
+   "role": "reference",
+   "source_pack_dir": "from_repos/super-bash-folds/fighters/yeti"
+  }
+ ],
+ "game": "super-bash-folds",
+ "game_title": "Super Bash Folds",
+ "license": "MIT (game code); fighter packs are CC0 1.0 prototypes per the packs' own PROVENANCE.json",
+ "purpose": "Back-end creator assets: platform-fighter roster built as data packs (one JSON + sprite atlases per fighter). Kept as the reference for our own fighter-pack-as-data format and as choosable extras in test/brawl modes. Never league roster members.",
+ "role": "reference"
+}

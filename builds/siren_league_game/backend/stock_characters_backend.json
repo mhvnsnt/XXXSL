@@ -1,0 +1,284 @@
+{
+ "boss_own_repos_note": "Infinity-Fighter, ragdoll-wrestler, Wrestli6game-3, breakbones-hall-of-meat and western-heart (Megami) are the boss's own IP, kept in their own repos; they are design/data references for this project, not pulled-game stock, so they are not registered here.",
+ "doc": "backend/README.md",
+ "games": [
+  {
+   "characters": [
+    {
+     "id": "aelia",
+     "role": "reference"
+    },
+    {
+     "id": "brutus",
+     "role": "reference"
+    },
+    {
+     "id": "jin",
+     "role": "reference"
+    },
+    {
+     "id": "kenji",
+     "role": "reference"
+    },
+    {
+     "id": "lian",
+     "role": "reference"
+    },
+    {
+     "id": "mira",
+     "role": "reference"
+    },
+    {
+     "id": "rhea",
+     "role": "reference"
+    },
+    {
+     "id": "valka",
+     "role": "reference"
+    }
+   ],
+   "count": 8,
+   "doc_file": "modules/fighter3d/STOCK_FIGHTERS_REFERENCE.md",
+   "game": "3d-fighter",
+   "game_title": "3d-fighter (clintcan)",
+   "license": "MIT code / CC BY 4.0 assets",
+   "purpose": "Fighter-build reference: each stock fighter is a worked example of the engine's fighter format (shared 12 normals + signature set + two-part super) and a playable test opponent in the fighter module. Our girls are built on these templates (e.g. Brutus = heavy template, Valka = grappler template).",
+   "registry": "modules/fighter3d/data/reference_roster.json"
+  },
+  {
+   "characters": [
+    {
+     "data_file": "modules/haymaker/scripts/engine/opponent_book.gd",
+     "display_name": "Goldie Voltage",
+     "id": "goldie",
+     "model_file": "modules/haymaker/assets/models/goldie.fighter",
+     "purpose": "Boxing opponent-pattern template: this fighter's OpponentBook (tell/impact/recover move sequence, guard/punish/armor numbers) is the AI behaviour template for the league boxing ladder, and the fighter is a choosable test opponent inside the haymaker module. Not a league member.",
+     "role": "reference"
+    },
+    {
+     "data_file": "modules/haymaker/scripts/engine/opponent_book.gd",
+     "display_name": "Nico \u201cNightshift\u201d Navarro",
+     "id": "nico",
+     "model_file": "modules/haymaker/assets/models/nico.fighter",
+     "purpose": "Boxing opponent-pattern template: this fighter's OpponentBook (tell/impact/recover move sequence, guard/punish/armor numbers) is the AI behaviour template for the league boxing ladder, and the fighter is a choosable test opponent inside the haymaker module. Not a league member.",
+     "role": "reference"
+    },
+    {
+     "data_file": "modules/haymaker/scripts/engine/opponent_book.gd",
+     "display_name": "Atlas \u201cUndertow\u201d Reed",
+     "id": "atlas",
+     "model_file": "modules/haymaker/assets/models/atlas.fighter",
+     "purpose": "Boxing opponent-pattern template: this fighter's OpponentBook (tell/impact/recover move sequence, guard/punish/armor numbers) is the AI behaviour template for the league boxing ladder, and the fighter is a choosable test opponent inside the haymaker module. Not a league member.",
+     "role": "reference"
+    },
+    {
+     "data_file": "modules/haymaker/scripts/engine/opponent_book.gd",
+     "display_name": "Vera Velvet",
+     "id": "vera",
+     "model_file": "modules/haymaker/assets/models/vera.fighter",
+     "purpose": "Boxing opponent-pattern template: this fighter's OpponentBook (tell/impact/recover move sequence, guard/punish/armor numbers) is the AI behaviour template for the league boxing ladder, and the fighter is a choosable test opponent inside the haymaker module. Not a league member.",
+     "role": "reference"
+    },
+    {
+     "data_file": "modules/haymaker/scripts/engine/opponent_book.gd",
+     "display_name": "Duke Doubletake",
+     "id": "duke",
+     "model_file": "modules/haymaker/assets/models/duke.fighter",
+     "purpose": "Boxing opponent-pattern template: this fighter's OpponentBook (tell/impact/recover move sequence, guard/punish/armor numbers) is the AI behaviour template for the league boxing ladder, and the fighter is a choosable test opponent inside the haymaker module. Not a league member.",
+     "role": "reference"
+    },
+    {
+     "data_file": "modules/haymaker/scripts/engine/opponent_book.gd",
+     "display_name": "Sylvie \u201cSlipstream\u201d Sloane",
+     "id": "sylvie",
+     "model_file": "modules/haymaker/assets/models/sylvie.fighter",
+     "purpose": "Boxing opponent-pattern template: this fighter's OpponentBook (tell/impact/recover move sequence, guard/punish/armor numbers) is the AI behaviour template for the league boxing ladder, and the fighter is a choosable test opponent inside the haymaker module. Not a league member.",
+     "role": "reference"
+    },
+    {
+     "data_file": "modules/haymaker/scripts/engine/opponent_book.gd",
+     "display_name": "Cassian \u201cSaint\u201d Sterling",
+     "id": "cassian",
+     "model_file": "modules/haymaker/assets/models/cassian.fighter",
+     "purpose": "Boxing opponent-pattern template: this fighter's OpponentBook (tell/impact/recover move sequence, guard/punish/armor numbers) is the AI behaviour template for the league boxing ladder, and the fighter is a choosable test opponent inside the haymaker module. Not a league member.",
+     "role": "reference"
+    },
+    {
+     "data_file": "modules/haymaker/scripts/engine/opponent_book.gd",
+     "display_name": "Jaison \u201cBlack Tie\u201d Mercer",
+     "id": "jaison",
+     "model_file": "modules/haymaker/assets/models/jaison.fighter",
+     "purpose": "Boxing opponent-pattern template: this fighter's OpponentBook (tell/impact/recover move sequence, guard/punish/armor numbers) is the AI behaviour template for the league boxing ladder, and the fighter is a choosable test opponent inside the haymaker module. Not a league member.",
+     "role": "reference"
+    },
+    {
+     "data_file": "modules/haymaker/scripts/engine/opponent_book.gd",
+     "display_name": "Hunter \u201cRedline\u201d Mercer",
+     "id": "hunter",
+     "model_file": "modules/haymaker/assets/models/hunter.fighter",
+     "purpose": "Boxing opponent-pattern template: this fighter's OpponentBook (tell/impact/recover move sequence, guard/punish/armor numbers) is the AI behaviour template for the league boxing ladder, and the fighter is a choosable test opponent inside the haymaker module. Not a league member.",
+     "role": "reference"
+    },
+    {
+     "data_file": "modules/haymaker/scripts/engine/opponent_book.gd",
+     "display_name": "Fruit Tycoon",
+     "id": "tycoon",
+     "model_file": "modules/haymaker/assets/models/tycoon.fighter",
+     "purpose": "Boxing opponent-pattern template: this fighter's OpponentBook (tell/impact/recover move sequence, guard/punish/armor numbers) is the AI behaviour template for the league boxing ladder, and the fighter is a choosable test opponent inside the haymaker module. Not a league member.",
+     "role": "reference"
+    },
+    {
+     "data_file": "modules/haymaker/scripts/engine/opponent_book.gd",
+     "display_name": "Bruiser Baxter",
+     "id": "baxter",
+     "model_file": "modules/haymaker/assets/models/bruiser.fighter",
+     "purpose": "Boxing opponent-pattern template: this fighter's OpponentBook (tell/impact/recover move sequence, guard/punish/armor numbers) is the AI behaviour template for the league boxing ladder, and the fighter is a choosable test opponent inside the haymaker module. Not a league member.",
+     "role": "reference"
+    },
+    {
+     "data_file": "modules/haymaker/scripts/engine/opponent_book.gd",
+     "display_name": "Twitch",
+     "id": "twitch",
+     "model_file": "modules/haymaker/assets/models/twitch.fighter",
+     "purpose": "Boxing opponent-pattern template: this fighter's OpponentBook (tell/impact/recover move sequence, guard/punish/armor numbers) is the AI behaviour template for the league boxing ladder, and the fighter is a choosable test opponent inside the haymaker module. Not a league member.",
+     "role": "reference"
+    },
+    {
+     "data_file": "modules/haymaker/scripts/engine/opponent_book.gd",
+     "display_name": "Anvil",
+     "id": "anvil",
+     "model_file": "modules/haymaker/assets/models/anvil.fighter",
+     "purpose": "Boxing opponent-pattern template: this fighter's OpponentBook (tell/impact/recover move sequence, guard/punish/armor numbers) is the AI behaviour template for the league boxing ladder, and the fighter is a choosable test opponent inside the haymaker module. Not a league member.",
+     "role": "reference"
+    }
+   ],
+   "count": 13,
+   "game": "haymaker",
+   "game_title": "Haymaker",
+   "license": "MIT",
+   "purpose": "Boxing ladder reference: the career ladder of original boss fighters. Their pattern books are the design template for league boxing AI; the fighters themselves are test opponents in the haymaker module only."
+  },
+  {
+   "characters": [
+    {
+     "id": "cactus",
+     "role": "reference"
+    },
+    {
+     "id": "dark-knight-2d",
+     "role": "reference"
+    },
+    {
+     "id": "george",
+     "role": "reference"
+    },
+    {
+     "id": "hormelz-knight",
+     "role": "reference"
+    },
+    {
+     "id": "hormelz-melee",
+     "role": "reference"
+    },
+    {
+     "id": "kaykit-knight",
+     "role": "reference"
+    },
+    {
+     "id": "kenney-toon",
+     "role": "reference"
+    },
+    {
+     "id": "knight-hero",
+     "role": "reference"
+    },
+    {
+     "id": "platformer",
+     "role": "reference"
+    },
+    {
+     "id": "quaternius-hero",
+     "role": "reference"
+    },
+    {
+     "id": "rgs-character-prototype",
+     "role": "reference"
+    },
+    {
+     "id": "rgs-stick",
+     "role": "reference"
+    },
+    {
+     "id": "wolf",
+     "role": "reference"
+    },
+    {
+     "id": "yeti",
+     "role": "reference"
+    }
+   ],
+   "count": 14,
+   "game": "super-bash-folds",
+   "game_title": "Super Bash Folds",
+   "license": "MIT code; fighter packs CC0 1.0",
+   "purpose": "Creator-format reference: 14 CC0 prototype fighters shipped as data packs (fighter.json + sprite atlases). The pack format is the reference for our own choosable-extra packs; the fighters are test/brawl-mode extras, never league members.",
+   "registry": "modules/super_bash_folds/data/backend_roster.json"
+  },
+  {
+   "characters": [],
+   "count": 0,
+   "game": "ice-riot",
+   "game_title": "Ice Riot",
+   "license": "MIT",
+   "purpose": "Pipeline reference, no named stock characters: its players are procedurally generated by Blender Python on ONE shared skeleton - the same league-skeleton approach we use. The back-end asset is that generation pipeline + its fight system design (anger meter, drop-the-gloves), not individual characters."
+  },
+  {
+   "characters": [],
+   "count": 0,
+   "game": "GameplayFootball",
+   "game_title": "GameplayFootball / Blunted2",
+   "license": "Unlicense",
+   "purpose": "Data reference, no characters registered: its stock squads live as rows in its own database.sqlite inside the standalone build (builds/gameplayfootball/). The back-end takeaway is the league-database structure (teams, players, fixtures), not individual players."
+  }
+ ],
+ "games_with_no_stock_characters_in_clone": [
+  {
+   "game": "ikemen-go",
+   "note": "Engine only - the clone ships no motif/screenpack and no characters (verified in the sweep: it stops at its own no-screenpack dialog)."
+  },
+  {
+   "game": "openbor",
+   "note": "Engine only - boots to \"No modules in Paks Folder\"; characters live in third-party game paks that were not pulled."
+  },
+  {
+   "game": "paintown",
+   "note": "Engine only - no characters ship in the clone; third-party MUGEN characters are outside its license and were never pulled."
+  },
+  {
+   "game": "knight-duel",
+   "note": "Two generic knight duelists, no named stock characters; GPL-3 reference only."
+  },
+  {
+   "game": "blobby-volley-2",
+   "note": "Two unnamed blob players; GPL-2 reference only."
+  },
+  {
+   "game": "bygfoot",
+   "note": "Management sim - ships team/country definitions as data, no individual characters; GPL-2 reference only."
+  },
+  {
+   "game": "junior-hockey-sim",
+   "note": "Franchise sim with fictional generated teams/players; the career structure is the reference, no characters extracted."
+  },
+  {
+   "game": "open-golf / openfairway",
+   "note": "No characters (ball/course games)."
+  },
+  {
+   "game": "waxline",
+   "note": "One skater, unnamed; design reference."
+  }
+ ],
+ "role": "reference",
+ "rule": "Stock characters that shipped inside pulled games live in this back end ONLY: creator/reference material, moveset and animation templates, test dummies, and choosable extras in test modes. None of them are league roster members, none appear in league/data/roster.json, and the league's front roster is always our own girls. The boss's ruling, 2026-12-04."
+}

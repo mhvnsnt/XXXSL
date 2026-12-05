@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Route Battle 3D — XXXSL Prototype</title>
+<style>
+  html, body { margin:0; padding:0; height:100%; overflow:hidden; background:#05070d;
+    font-family:'Arial Black', Arial, sans-serif; -webkit-user-select:none; user-select:none;
+    touch-action:none; }
+  #app { position:fixed; inset:0; }
+  canvas { display:block; }
+  .hud { position:absolute; pointer-events:none; z-index:5; }
+  /* scoreboard */
+  #scoreboard { top:10px; left:50%; transform:translateX(-50%); display:flex; align-items:stretch;
+    background:rgba(5,10,20,.82); border:2px solid #d8b13a; border-radius:8px; overflow:hidden;
+    color:#fff; text-align:center; box-shadow:0 4px 18px rgba(0,0,0,.6); }
+  #scoreboard .cell { padding:5px 14px; }
+  #scoreboard .you { background:#12264f; }
+  #scoreboard .cpu { background:#4f1212; }
+  #scoreboard .mid { background:#0a0a0a; border-left:1px solid #444; border-right:1px solid #444; }
+  #scoreboard .num { font-size:26px; line-height:1; }
+  #scoreboard .lbl { font-size:10px; letter-spacing:1px; color:#ffd75e; }
+  #scoreboard .rep { font-size:15px; padding-top:3px; }
+  #scoreboard .ft5 { font-size:9px; color:#bbb; letter-spacing:1px; }
+  /* prototype tag */
+  #proto { top:10px; left:10px; background:#d8b13a; color:#111; font-size:11px; padding:3px 8px;
+    border-radius:4px; letter-spacing:1px; }
+  /* banner */
+  #banner { top:22%; left:50%; transform:translate(-50%,-50%) scale(1); font-size:44px; color:#ffd75e;
+    text-shadow:0 0 18px rgba(255,160,0,.8), 0 3px 0 #7a2c00, 0 6px 22px #000; text-align:center;
+    opacity:0; transition:opacity .15s; white-space:nowrap; }
+  #banner small { display:block; font-size:17px; color:#fff; letter-spacing:2px; text-shadow:0 2px 8px #000; }
+  /* hit force */
+  #hitforce { top:34%; left:50%; transform:translateX(-50%); font-size:22px; color:#ff5a3c;
+    text-shadow:0 2px 10px #000; opacity:0; text-align:center; }
+  #hitforce .hfnum { font-size:34px; color:#fff; }
+  /* rep prompt */
+  #prompt { bottom:27%; left:50%; transform:translateX(-50%); font-size:19px; color:#fff;
+    background:rgba(5,10,20,.75); padding:8px 18px; border-radius:20px; border:1px solid #d8b13a;
+    text-align:center; }
+  /* momentum meter */
+  #momentumWrap { bottom:24px; left:50%; transform:translateX(-50%); width:230px; }
+  #momentumWrap .mlbl { color:#ffd75e; font-size:10px; letter-spacing:2px; text-align:center; margin-bottom:3px;
+    text-shadow:0 1px 4px #000; }
+  #momentumBar { height:12px; background:rgba(255,255,255,.15); border:1px solid #999; border-radius:6px; overflow:hidden; }
+  #momentumFill { height:100%; width:0%; background:linear-gradient(90deg,#2e7dff,#ffd75e,#ff5a3c); }
+  /* stat cards */
+  .statcard { bottom:110px; background:rgba(5,10,20,.78); border-radius:8px; color:#fff; padding:7px 10px;
+    font-size:11px; line-height:1.5; min-width:128px; border-top:3px solid #888; }
+  .statcard .nm { font-size:14px; }
+  .statcard .tm { font-size:10px; letter-spacing:1px; opacity:.85; }
+  .statcard .row { display:flex; justify-content:space-between; gap:12px; font-family:Arial; font-weight:bold; }
+  #cardL { left:10px; border-top-color:#2e7dff; }
+  #cardR { right:10px; border-top-color:#ff5a3c; text-align:right; }
+  #cardR .row { flex-direction:row-reverse; }
+  /* joystick */
+  #stick { position:absolute; bottom:24px; left:22px; width:132px; height:132px; border-radius:50%;
+    background:rgba(255,255,255,.07); border:2px solid rgba(255,255,255,.35); z-index:8; pointer-events:auto; }
+  #stickKnob { position:absolute; left:50%; top:50%; width:56px; height:56px; border-radius:50%;
+    background:rgba(255,255,255,.28); border:2px solid rgba(255,255,255,.6); transform:translate(-50%,-50%); }
+  #stick .jlbl { position:absolute; bottom:-17px; width:100%; text-align:center; color:#ccc; font-size:9px; letter-spacing:2px; }
+  /* move buttons */
+  #moves { position:absolute; bottom:20px; right:16px; z-index:8; pointer-events:auto;
+    display:grid; grid-template-columns:repeat(3, 74px); gap:9px; }
+  .mbtn { pointer-events:auto; height:62px; border-radius:12px; border:2px solid rgba(255,255,255,.45);
+    background:rgba(10,16,30,.8); color:#fff; font-family:'Arial Black',Arial; font-size:11px; text-align:center;
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; cursor:pointer; }
+  .mbtn .key { font-size:9px; color:#ffd75e; font-family:Arial; font-weight:bold; }
+  .mbtn.on { background:rgba(216,177,58,.85); color:#111; }
+  .mbtn.flash { animation:fl .28s infinite alternate; border-color:#ffd75e; }
+  @keyframes fl { from { background:rgba(120,20,20,.9);} to { background:rgba(255,70,40,.95);} }
+  .mbtn.hidden { visibility:hidden; }
+  /* start / gameover overlay */
+  #overlay { position:absolute; inset:0; z-index:20; background:rgba(3,6,12,.72); display:flex;
+    flex-direction:column; align-items:center; justify-content:center; color:#fff; text-align:center; padding:20px; }
+  #overlay h1 { color:#ffd75e; font-size:34px; margin:0 0 4px; text-shadow:0 3px 14px #000; }
+  #overlay h2 { font-size:16px; margin:0 0 14px; letter-spacing:2px; color:#cfe2ff; }
+  #overlay p { font-family:Arial; font-weight:bold; font-size:13.5px; line-height:1.65; max-width:520px; color:#e8e8e8; }
+  #overlay button { pointer-events:auto; margin-top:16px; font-family:'Arial Black'; font-size:18px; padding:13px 38px;
+    border-radius:10px; border:2px solid #ffd75e; background:#12264f; color:#fff; cursor:pointer; }
+  #loadmsg { color:#ffd75e; font-family:Arial; font-weight:bold; margin-top:10px; font-size:13px; }
+  @media (max-width:640px) {
+    #banner { font-size:30px; } .statcard { display:none; }
+    #moves { grid-template-columns:repeat(3, 62px); } .mbtn { height:54px; font-size:10px; }
+    #scoreboard .num { font-size:20px; }
+  }
+</style>
+</head>
+<body>
+<div id="app"></div>
+
+<div class="hud" id="proto">PROTOTYPE</div>
+
+<div class="hud" id="scoreboard">
+  <div class="cell you"><div class="lbl">YOU</div><div class="num" id="scoreYou">0</div></div>
+  <div class="cell mid"><div class="rep" id="repLbl">REP 1 OF 8</div><div class="ft5">FIRST TO 5</div></div>
+  <div class="cell cpu"><div class="lbl">CPU</div><div class="num" id="scoreCpu">0</div></div>
+</div>
+
+<div class="hud" id="banner"></div>
+<div class="hud" id="hitforce"></div>
+<div class="hud" id="prompt" style="display:none"></div>
+
+<div class="hud statcard" id="cardL"></div>
+<div class="hud statcard" id="cardR"></div>
+
+<div class="hud" id="momentumWrap"><div class="mlbl">MOMENTUM</div><div id="momentumBar"><div id="momentumFill"></div></div></div>
+
+<div id="stick"><div id="stickKnob"></div><div class="jlbl">MOVE</div></div>
+<div id="moves"></div>
+
+<div id="overlay">
+  <h1>ROUTE BATTLE 3D</h1>
+  <h2>ATLANTA ALPHAS vs LA HELLHOUNDS</h2>
+  <p>Real league models in 3D: <b style="color:#7db4ff">Laura Matsuda</b> runs the route,
+     <b style="color:#ff8a70">Karlach</b> hunts her down. 8 reps, first to 5 — you play BOTH sides, alternating every rep.<br><br>
+     Move with the <b>JOYSTICK</b> (or WASD). Moves are on their own buttons, Madden-style:
+     sprint, juke, spin, hurdle, dive, stiff-arm — and on defense: wrap tackle, dive tackle,
+     and the LIFT SLAM when the grapple window opens.</p>
+  <button id="startBtn">KICK OFF</button>
+  <div id="loadmsg">Loading models…</div>
+</div>
+
+<script type="importmap">
+{ "imports": {
+  "three": "./node_modules/three/build/three.module.js",
+  "three/addons/": "./node_modules/three/examples/jsm/"
+} }
+</script>
+<script type="module" src="./game.js"></script>
+</body>
+</html>

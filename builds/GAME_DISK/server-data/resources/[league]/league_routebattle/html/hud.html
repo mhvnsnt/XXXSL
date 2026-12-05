@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Route Battle HUD</title>
+<link rel="stylesheet" href="hud.css">
+</head>
+<body>
+<div id="hud" class="hidden">
+  <div class="scorebar">
+    <div class="side left">
+      <span id="p1girl" class="girl">—</span>
+      <span id="p1score" class="score">0</span>
+    </div>
+    <div class="mid">
+      <div id="repLabel">ROUTE BATTLE</div>
+      <div id="phaseLabel">waiting</div>
+    </div>
+    <div class="side right">
+      <span id="p2score" class="score">0</span>
+      <span id="p2girl" class="girl">—</span>
+    </div>
+  </div>
+  <div id="atkLabel" class="atk"></div>
+  <div id="hitForce" class="hidden">
+    <span id="hitForceLabel">HIT FORCE</span>
+    <span id="hitForceVal">0</span>
+  </div>
+</div>
+<div id="banner" class="hidden">
+  <div id="bannerGirl"></div>
+  <div id="bannerMove"></div>
+  <div id="bannerSub"></div>
+</div>
+<div id="toast" class="hidden"></div>
+<script src="hud.js"></script>
+</body>
+</html>

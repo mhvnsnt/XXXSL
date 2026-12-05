@@ -1,0 +1,35 @@
+{
+    "DeviceID": "PiTrac LM 0.1",
+    "Units": "Yards",
+    "ShotNumber": 13,
+    "APIversion": "1",
+    "BallData": {
+    "Speed": 124.6,
+    "SpinAxis": -6.1,
+    "TotalSpin": 3994.0,
+    "BackSpin": 3971.26,
+    "SideSpin": -423.52,
+    "HLA": -6.8,
+    "VLA": 13.2,
+    "CarryDistance": 0.0
+    },
+    "ClubData": {
+        "Speed": 0.0,
+        "AngleOfAttack": 0.0,
+        "FaceToTarget": 0.0,
+        "Lie": 0.0,
+        "Loft": 0.0,
+        "Path": 0.0,
+        "SpeedAtImpact": 0.0,
+        "VerticalFaceImpact": 0.0,
+        "HorizontalFaceImpact": 0.0,
+        "ClosureRate": 0.0
+    },
+    "ShotDataOptions": {
+        "ContainsBallData": true,
+        "ContainsClubData": false,
+        "LaunchMonitorIsReady": true,
+        "LaunchMonitorBallDetected": true,
+        "IsHeartBeat": false
+    }
+}

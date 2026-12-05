@@ -1,0 +1,36 @@
+{
+	"name" : "Genesis",
+	"hd-morphs" : false,
+	"head" : {
+		"prefix" : "ctrl",
+		"include" : "ctrlhead",
+		"exclude" : [],
+		"path" : "data/DAZ 3D/Genesis/Base/Morphs/DAZ 3D/Base/"
+	},
+	"units" : {
+		"prefix" : "ctrl",
+		"include" : "ctrlunits",
+		"exclude" : [],
+		"path" : "data/DAZ 3D/Genesis/Base/Morphs/DAZ 3D/Base/"
+	},
+	"expressions" : {
+		"prefix" : "ctrl",
+		"include" : ["ctrl"],
+		"exclude" : "ctrlhead",
+		"exclude2" : "ctrlbody",
+		"path" : "data/DAZ 3D/Genesis/Base/Morphs/DAZ 3D/Base/"
+	},
+	"visemes" : {
+		"prefix" : "ctrlvsm",
+		"include" : ["ctrlvsm"],
+		"exclude" : [],
+		"path" : "data/DAZ 3D/Genesis/Base/Morphs/DAZ 3D/Base/"
+	},
+	"body" : {
+		"prefix" : "ctrl",
+		"include" : "ctrlbody",
+		"exclude" : [],
+		"path" : "data/DAZ 3D/Genesis/Base/Morphs/DAZ 3D/Base/"
+	}
+}
+

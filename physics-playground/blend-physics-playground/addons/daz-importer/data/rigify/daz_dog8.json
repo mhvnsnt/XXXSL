@@ -1,0 +1,98 @@
+{
+    "character":    "daz_dog8",
+    "meta_type" : "wolf",
+
+    "skeleton" : {
+        "spine" :    "hip",
+        "spine.001" :    "abdomen1",
+        "spine.002" :    "abdomen2",
+        "spine.003" :    "abdomen3",
+        "spine.004" :    "chest",
+        "spine.005" :    "neckBase",
+        "spine.006" :    "neckCrest",
+        "spine.007" :    "head",
+
+        "tail.001" :     "TailBase",
+        "tail.002" :     "Tail1",
+        "tail.003" :     "Tail2",
+        "tail.004" :     "Tail3",
+        "tail.005" :     "Tail4",
+        "tail.006" :     "Tail5",
+        "tail.007" :     "Tail6",
+        "tail.008" :     "Tail7",
+        "tail.009" :     "Tail8",
+        "tail.010" :     "Tail9",
+        "tail.011" :     "TailTip",        
+
+        "thigh.L" :     "lHaunch",
+        "shin.L" :      "lLowThigh",
+        "foot.L" :      "lHock",
+        "toe.L" :       "lHindToes",
+
+        "thigh.R" :     "rHaunch",
+        "shin.R" :      "rLowThigh",
+        "foot.R" :      "rHock",
+        "toe.R" :       "rHindToes",
+
+        "shoulder.L" :      "lShldrBlade",
+        "front_thigh.L" :   "lShoulder",
+        "front_shin.L" :    "lForearm",
+        "front_foot.L" :    "lPastern",
+        "front_toe.L" :     "lForeToes",
+
+        "shoulder.R" :      "rShldrBlade",
+        "front_thigh.R" :   "rShoulder",
+        "front_shin.R" :    "rForearm",
+        "front_foot.R" :    "rPastern",
+        "front_toe.R" :     "rForeToes"
+    },   
+
+    "adjust" : {
+        "hip" : ["TailBase", "abdomen1"]
+    },
+    
+    "mergers" : {    
+        "hip" :      ["pelvis"],
+        "neckBase" : ["neckMid"]
+    },    
+
+    "parents": {
+    },
+    
+    "cuts" : {
+        "tail.001" : 1,
+        "tail.002" : 2,
+        "tail.003" : 2,
+        "tail.004" : 2
+    },
+
+    "cutbase" : {
+        "tail.001" : ["tail", 2]
+    },
+    
+    "fingers" : [],
+
+    "limbs" : {
+        "Shoulder" : "front_thigh",
+        "Forearm" : "front_shin",
+        "Haunch" : "thigh",
+        "LowThigh" : "shin"
+    },
+    
+    "custom_shape_fix" : {
+        "head" : [1.5, [0,-10,0]],
+        "neck" : [0.3, 0],
+        "chest" : [0.5, 0],
+        "torso" : [0.7, 0]
+    },
+    
+    "face_bones": [
+        "lEarBase", "lEarMid", "lEarEnd",
+        "lBrow", "lLidLower", "lLidUpper", "leftEye",
+        "lCheek", "lMouthCorner", "lMuzzle", "lMuzzleFore",
+        "rEarBase", "rEarMid", "rEarEnd",
+        "rBrow", "rLidLower", "rLidUpper", "rightEye",
+        "rCheek", "rMouthCorner", "rMuzzle", "rMuzzleFore",
+        "jawCrease"
+    ]    
+}

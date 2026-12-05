@@ -1,0 +1,103 @@
+{
+    "character":    "daz_big_cat2",
+    "meta_type" :   "cat",
+
+    "skeleton" : {
+        "spine" :    "hip",
+        "spine.001" :    "abdomen1",
+        "spine.002" :    "abdomen2",
+        "spine.003" :    "chest",
+        "spine.004" :    "Neck1",
+        "spine.005" :    "Neck2",
+        "spine.006" :    "head",
+
+        "tail.001" :    "Tail1",
+        "tail.002" :    "Tail2",
+        "tail.003" :    "Tail3",
+        "tail.004" :    "Tail4",
+        "tail.005" :    "Tail5",
+        "tail.006" :    "Tail6",
+        "tail.007" :    "Tail7",
+        "tail.008" :    "Tail8",
+        "tail.009" :    "Tail9",
+        "tail.010" :    "Tail10",
+        "tail.011" :    "Tail11",
+        "tail.012" :    "Tail12",
+
+        "thigh.L" :     "lThigh",
+        "shin.L" :      "lShin",
+        "foot.L" :      "lTarsals",
+        "r_toe.L" :     "lPawHind",
+
+        "thigh.R" :     "rThigh",
+        "shin.R" :      "rShin",
+        "foot.R" :      "rTarsals",
+        "r_toe.R" :     "rPawHind",
+
+        "shoulder.L" :    "lCollar",
+        "upper_arm.L" :   "lShldr",
+        "forearm.L" :     "lForeArm",
+        "hand.L" :        "lPawFront",
+        "f_toe.L" :       "lPawFront2",
+
+        "shoulder.R" :    "rCollar",
+        "upper_arm.R" :   "rShldr",
+        "forearm.R" :     "rForeArm",
+        "hand.R" :        "rPawFront",
+        "f_toe.R" :       "rPawFront2"
+
+    },
+
+    "adjust" : {
+        "hip" : ["Tail1", "abdomen1"]
+    },
+    
+    "cuts" : {
+        "tail.001" : 2,
+        "tail.002" : 2,
+        "tail.003" : 2,
+        "tail.004" : 2
+    },
+    
+    "cutbase" : {
+        "tail.001" : ["tail", 2]
+    },
+            
+    "split" : {
+        "lPawFront" : ["lPawFront2"],
+        "rPawFront" : ["rPawFront2"]
+    },
+
+    "parents": {
+    },
+
+    "fingers" : [],
+
+    "limbs" : {
+        "Shldr" : "upper_arm",
+        "ForeArm" : "forearm",
+        "Thigh" : "thigh",
+        "Shin" : "shin"
+    },
+    
+    "custom_shape_fix" : {
+        "head" : [1.5, [0,-10,0]],
+        "neck" : [0.3, 0],
+        "chest" : [0.5, 0],
+        "torso" : [0.7, 0],
+        "spine.fk" : [0.5, 0],
+        "spine.fk.003" : [0.3, 0],
+        "hips" : [0.7, 0],
+        "tweak_spine.003" : [0.5, 0],
+        "tweak_spine" : [0.5, 0],
+        "foot_ik.L" : [4, [0,-6,0]],
+        "foot_ik.R" : [4, [0,-6,0]],
+        "hand_ik.L" : [4, [0,-6,0]],
+        "hand_ik.R" : [4, [0,-6,0]],
+        "f_toe.L" : [4, [0,-10,6]],
+        "f_toe.R" : [4, [0,-10,6]],
+        "r_toe.L" : [4, [0,-10,-6]],
+        "r_toe.R" : [4, [0,-10,-6]]
+    }
+    
+}

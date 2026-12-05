@@ -1,0 +1,31 @@
+{
+	"name" : "Tear9",
+	"hd-morphs" : true,
+	"projection" : "data/Daz 3D/Genesis 9/Genesis 9 Tear/Morphs/Daz 3D/Base/head_bs_TearProjectionShape.dsf",
+	"factor" : 1.0,
+	"facs" : {
+		"prefix" : "facs_",
+		"include" : ["facs_ctrl_", "facs_bs_"],
+		"exclude" : [],
+		"path" : "data/DAZ 3D/Genesis 9/Genesis 9 Tear/Morphs/Daz 3D/FACS/"
+	},
+	"facsdetails" : {
+		"prefix" : "facsdetails_facs_",
+		"include" : ["facsdetails_facs_bs_", "facsdetails_facs_bs_"],
+		"exclude" : [],
+		"path" : "data/DAZ 3D/Genesis 9/Genesis 9 Tear/Morphs/Daz 3D/FACS Details/"
+	},
+	"facsexpr" : {
+		"prefix" : ["facs_ctrl_"],
+		"include" : ["facs_ctrl_"],
+		"exclude" : [],
+		"path" : "data/DAZ 3D/Genesis 9/Genesis 9 Tear/Morphs/Daz 3D/FACSExpressions/"
+	},
+	"flexions" : {
+		"prefix" : "body_",
+		"include" : ["body_"],
+		"exclude" : [],
+		"path" : "data/DAZ 3D/Genesis 9/Genesis 9 Tear/Morphs/DAZ 3D/Base Flexions/"
+	}
+}
+

@@ -1,0 +1,213 @@
+{
+ "doc": "MASCOT_FIGHT_SYSTEM.md (project root) \u2014 study + adopted design.",
+ "engine_note": "Mascots are NOT CharacterData .tres files: GameState._load_roster() loads every .tres in data/characters/ into the fighter module's select roster, and a mascot has no moveset/model scene yet. Like reference_roster.json, the role flag lives in this registry. The in-match brawl (league/mascot_fight/mascot_brawl.gd) resolves on the same combat fields CharacterData uses (max_health, throw_damage, power_rating, speed_rating, weight), so when the official mascot models + movesets land, each entry becomes a full CharacterData in data/characters/ with these same numbers and this registry stays as the role record.",
+ "excluded_from": "League rosters and the fighter select screen. Mascots are back-end/creator-class fighters: they exist for the mascot-fight mini-game and as build reference, never as league members.",
+ "mascot_slots": [
+  {
+   "mascot_id": null,
+   "mascot_status": "BOSS DECIDES",
+   "performer_status": "PLACEHOLDER \u2014 boss picks the performer",
+   "team": "Atlanta Alphas"
+  },
+  {
+   "mascot_id": "bones",
+   "mascot_status": "decided \u2014 in registry",
+   "performer_status": "PLACEHOLDER \u2014 boss picks the performer",
+   "team": "Los Angeles HellHounds"
+  },
+  {
+   "mascot_id": null,
+   "mascot_status": "BOSS DECIDES",
+   "performer_status": "PLACEHOLDER \u2014 boss picks the performer",
+   "team": "Salem Witches"
+  },
+  {
+   "mascot_id": null,
+   "mascot_status": "BOSS DECIDES",
+   "performer_status": "PLACEHOLDER \u2014 boss picks the performer",
+   "team": "Carolina Clothed's"
+  },
+  {
+   "mascot_id": "pumpkin_head",
+   "mascot_status": "decided \u2014 in registry",
+   "performer_status": "PLACEHOLDER \u2014 boss picks the performer",
+   "team": "Sleepy Hollow Mythics"
+  },
+  {
+   "mascot_id": null,
+   "mascot_status": "BOSS DECIDES",
+   "performer_status": "PLACEHOLDER \u2014 boss picks the performer",
+   "team": "Cleveland Cutters"
+  },
+  {
+   "mascot_id": null,
+   "mascot_status": "BOSS DECIDES",
+   "performer_status": "PLACEHOLDER \u2014 boss picks the performer",
+   "team": "Portland Goths"
+  },
+  {
+   "mascot_id": null,
+   "mascot_status": "decided concept (pink devil, black horns) \u2014 model not built",
+   "performer_status": "PLACEHOLDER \u2014 boss picks the performer",
+   "team": "Jersey Cheerleaders"
+  },
+  {
+   "mascot_id": null,
+   "mascot_status": "BOSS DECIDES",
+   "performer_status": "PLACEHOLDER \u2014 boss picks the performer",
+   "team": "Overwatch squad"
+  },
+  {
+   "mascot_id": null,
+   "mascot_status": "BOSS DECIDES",
+   "performer_status": "PLACEHOLDER \u2014 boss picks the performer",
+   "team": "Dead or Alive squad"
+  },
+  {
+   "mascot_id": null,
+   "mascot_status": "BOSS DECIDES",
+   "performer_status": "PLACEHOLDER \u2014 boss picks the performer",
+   "team": "Resident Evil squad"
+  },
+  {
+   "mascot_id": null,
+   "mascot_status": "BOSS DECIDES",
+   "performer_status": "PLACEHOLDER \u2014 boss picks the performer",
+   "team": "Fighting-game squad"
+  },
+  {
+   "mascot_id": null,
+   "mascot_status": "BOSS DECIDES",
+   "performer_status": "PLACEHOLDER \u2014 boss picks the performer",
+   "team": "New York Nightshades"
+  },
+  {
+   "mascot_id": null,
+   "mascot_status": "BOSS DECIDES",
+   "performer_status": "PLACEHOLDER \u2014 boss picks the performer",
+   "team": "Las Vegas Vixens"
+  },
+  {
+   "mascot_id": null,
+   "mascot_status": "BOSS DECIDES",
+   "performer_status": "CONFIRMED \u2014 Jessica Rabbit (boss's pick, 2026-12-04)",
+   "team": "Chicago Bimbos",
+   "performer": "Jessica Rabbit",
+   "performer_model": "konradM96 XPS model (DOA5-based), maker's post: deviantart.com/konradm96/art/DoA5-Jessica-Rabbit-3D-model-release-xps-572382107 \u2014 NOT YET FILED: both of the maker's download links are dead (sendspace copy deleted; megafileupload defunct). File lands here when a working copy is obtained."
+  },
+  {
+   "mascot_id": null,
+   "mascot_status": "BOSS DECIDES",
+   "performer_status": "PLACEHOLDER \u2014 boss picks the performer",
+   "team": "The Moonblades"
+  },
+  {
+   "mascot_id": null,
+   "mascot_status": "BOSS DECIDES \u2014 new team named by the boss 2026-12-04; colors/logo still owed",
+   "performer_status": "CONFIRMED \u2014 Lola Bunny (boss's pick, 2026-12-04)",
+   "performer": "Lola Bunny",
+   "performer_model": "Toshiiekyoko01 XPS model, maker's post: deviantart.com/toshiiekyoko01/art/Lola-Bunny-xps-xps-model-911742000 \u2014 NOT YET FILED: the file is a DeviantArt-side download that needs a logged-in browser session to fetch.",
+   "team": "Beverly Hills Bunnies"
+  }
+ ],
+ "mascots": [
+  {
+   "archetype": "Brawler",
+   "brawl": {
+    "attack_interval": 0.82,
+    "damage_max": 88,
+    "damage_min": 48,
+    "move_speed": 4.1,
+    "signature": "Pumpkin Flail \u2014 a wide swinging arc; the heaviest single hits in the brawl."
+   },
+   "costume": {
+    "performer": {
+     "model": "",
+     "note": "Separate performer cast, not a league girl. The reveal swaps to her model when he confirms her.",
+     "status": "PLACEHOLDER \u2014 boss picks the performer"
+    },
+    "pieces": [
+     {
+      "durability": 120,
+      "id": "pumpkin",
+      "kind": "head",
+      "name": "the pumpkin head"
+     },
+     {
+      "durability": 260,
+      "id": "coat",
+      "kind": "body",
+      "name": "the horseman coat"
+     },
+     {
+      "durability": 80,
+      "id": "gloves",
+      "kind": "accessory",
+      "name": "riding gloves"
+     }
+    ]
+   },
+   "description": "The Mythics' MAIN mascot (boss's ruling, 2026-12-04): a headless figure in a horseman's coat carrying its own big pumpkin head under one arm. Swings the pumpkin like a flail.",
+   "display_name": "Pumpkin Head",
+   "id": "pumpkin_head",
+   "max_health": 1000,
+   "model_status": "primitive build in league/mascot_fight/ (headless coat figure + pumpkin); official mascot-set art swaps into this slot",
+   "power_rating": 0.78,
+   "role": "mascot",
+   "speed_rating": 0.62,
+   "team": "Sleepy Hollow Mythics",
+   "throw_damage": 150,
+   "weight": 1.1
+  },
+  {
+   "archetype": "Rushdown",
+   "brawl": {
+    "attack_interval": 0.68,
+    "damage_max": 80,
+    "damage_min": 42,
+    "move_speed": 5.0,
+    "signature": "Hellfire Snap \u2014 rapid bite combos; wins long fights on volume."
+   },
+   "costume": {
+    "performer": {
+     "model": "",
+     "note": "Separate performer cast, not a league girl. The reveal swaps to her model when he confirms her.",
+     "status": "PLACEHOLDER \u2014 boss picks the performer"
+    },
+    "pieces": [
+     {
+      "durability": 120,
+      "id": "skull",
+      "kind": "head",
+      "name": "the horned skull"
+     },
+     {
+      "durability": 260,
+      "id": "ribcage",
+      "kind": "body",
+      "name": "the ribcage suit"
+     },
+     {
+      "durability": 80,
+      "id": "tail",
+      "kind": "accessory",
+      "name": "the bone tail"
+     }
+    ]
+   },
+   "description": "The HellHounds' mascot: the skeleton dog from the team's main logo, off the badge and onto the field \u2014 horned skull, ribcage, bone tail, hellfire in its eye sockets. Bites fast, hits a touch lighter.",
+   "display_name": "Bones",
+   "id": "bones",
+   "max_health": 1000,
+   "model_status": "primitive build in league/mascot_fight/ (skeleton-dog build); official mascot-set art swaps into this slot",
+   "power_rating": 0.7,
+   "role": "mascot",
+   "speed_rating": 0.8,
+   "team": "Los Angeles HellHounds",
+   "throw_damage": 130,
+   "weight": 0.92
+  }
+ ],
+ "performer_rule": "Boss's ruling, 2026-12-04: a mascot is a COSTUME with a girl underneath \u2014 a separate performer cast, never a league girl. The costume-destruction layer (league/mascot_fight/costume_damage.gd, wired into mascot_brawl.gd) tracks staged piece damage; head + body pieces off reveals the performer. Two win paths: straight KO, or the reveal finish \u2014 stripping is optional, never required. Each entry's costume.performer slot stays a named PLACEHOLDER until the boss picks that team's performer; the reveal then uses her confirmed model.",
+ "purpose": "Back-end registry for team mascots as fighters, for the mascot-fight mini-game (MASCOT_FIGHT_SYSTEM.md). Stats follow the Mascot Mashup principle adopted in the study: mascots brawl as near-equals \u2014 same 1000 HP class, flavor-different damage profiles \u2014 so the fight is decided by the brawl, not by a ratings gap."
+}

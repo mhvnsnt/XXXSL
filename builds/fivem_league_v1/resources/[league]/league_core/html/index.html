@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>XXXSL — Team Pick</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Oswald:wght@400;600&family=Metal+Mania&family=Saira+Condensed:wght@500;700&family=Cinzel+Decorative:wght@700&family=Montserrat:wght@600;800&family=UnifrakturMaguntia&family=Special+Elite&family=Pirata+One&family=Cinzel:wght@600&family=Pacifico&family=Rajdhani:wght@600;700&family=Bebas+Neue&family=Black+Ops+One&family=Share+Tech+Mono&family=Bungee&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app" class="hidden">
+  <div class="panel">
+    <header>
+      <div>
+        <h1>SIREN LEAGUE</h1>
+        <p class="sub">Pick your team, pick your girl. You spawn at <span id="venueName">the league venue</span>.</p>
+      </div>
+      <button id="closeBtn" title="Close">✕</button>
+    </header>
+    <main>
+      <section id="teams" class="teams"></section>
+      <section class="rosterWrap">
+        <h2 id="rosterTitle">Choose a team</h2>
+        <p id="teamNote" class="note"></p>
+        <div id="roster" class="roster"></div>
+      </section>
+    </main>
+    <footer>
+      <div id="pickSummary">No pick yet.</div>
+      <button id="confirmBtn" disabled>CONFIRM PICK</button>
+    </footer>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

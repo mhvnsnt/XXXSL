@@ -1,0 +1,2987 @@
+{
+ "generated_from": "SIGNATURE_MOVES.md",
+ "note": "Distilled 2026-12-03 for league_routebattle. Move ids: <girl-id>:td = football touchdown dance, <girl-id>:bb = basketball celebration. sources = owned animation shelf codes (R03/R04/R05/R06/R09 = Anderson Rohr packs 03/04/05/06/09, CA = CustomAnims + GTA library, CMU BUILD = retarget job still to build). roster_name = the exact name in roster.csv (use it for lookups).",
+ "girls": {
+  "rosa-delgado": {
+   "id": "rosa-delgado",
+   "name": "Rosa Delgado",
+   "roster_name": "Rosa Delgado",
+   "nickname": "The Captain",
+   "team": "Atlanta Alphas",
+   "positions": "PG / QB, captain",
+   "moves": {
+    "td": {
+     "id": "rosa-delgado:td",
+     "name": "The Captain's Salute-and-Spin",
+     "detail": "throws the ball to the ref, salutes the crowd, one full spin.",
+     "sources": [
+      "CA taunt",
+      "R06 spin-turn retarget"
+     ]
+    },
+    "bb": {
+     "id": "rosa-delgado:bb",
+     "name": "The play-caller point",
+     "trigger": "after a made shot",
+     "detail": "points at the teammate who set the screen, then at the crowd.",
+     "sources": [
+      "R03 point-and-walk"
+     ]
+    }
+   },
+   "jump": "captain's vertical — straight-up two-hand reach, R06 standing jump.",
+   "spin": "R09 behind-the-back dribble spin.",
+   "physics": {
+    "v1": "salute lands loose, hair swings over one shoulder",
+    "v2": "salute pops with chest bounce on the spin stop",
+    "v3": "spins off a teammate's shoulder bump into the salute."
+   }
+  },
+  "summer-brooks": {
+   "id": "summer-brooks",
+   "name": "Summer Brooks",
+   "roster_name": "Summer Brooks",
+   "nickname": "Sunshine",
+   "team": "Atlanta Alphas",
+   "positions": "SG / WR, Beach 01",
+   "moves": {
+    "td": {
+     "id": "summer-brooks:td",
+     "name": "The Beach Shimmy",
+     "detail": "hips side to side, arms up like a wave.",
+     "sources": [
+      "CA dance"
+     ]
+    },
+    "bb": {
+     "id": "summer-brooks:bb",
+     "name": "blows a kiss to the crowd, both hands",
+     "trigger": "after a three",
+     "detail": "",
+     "sources": [
+      "R04 pointing-and-cheering base",
+      "CA kiss"
+     ]
+    }
+   },
+   "jump": "beach-volleyball leap, one arm high. [R06 standing jump]",
+   "spin": "R09 crossover spin, low and quick.",
+   "physics": {
+    "v1": "lands soft, whole body ripples like water",
+    "v2": "shimmy goes full bounce — hair flies",
+    "v3": "bumps hips with the nearest teammate mid-shimmy, both laugh it off [R03 laugh layered]."
+   }
+  },
+  "coral-reyes": {
+   "id": "coral-reyes",
+   "name": "Coral Reyes",
+   "roster_name": "Coral Reyes",
+   "nickname": "The Reef",
+   "team": "Atlanta Alphas",
+   "positions": "SF / RB, Beach 02",
+   "moves": {
+    "td": {
+     "id": "coral-reyes:td",
+     "name": "The Ground-Pound",
+     "detail": "two fists down, then a chest pop. RB energy: she ran through people, the dance says so.",
+     "sources": [
+      "R06 squat-power base"
+     ]
+    },
+    "bb": {
+     "id": "coral-reyes:bb",
+     "name": "The reef flex",
+     "trigger": "after a layup",
+     "detail": "both arms curled, holds it two beats.",
+     "sources": [
+      "R06 biceps pose"
+     ]
+    }
+   },
+   "jump": "power hop off two feet, knees up. [R06 standing jump, heavy variant]",
+   "spin": "R09 spin move off the dribble, shoulder-first.",
+   "physics": {
+    "v1": "pound shakes loose change — heavy settle, afro bounces",
+    "v2": "ground-pound with Hard jiggle — the floor hit reads through her whole body",
+    "v3": "shoulder-bumps the goalpost pad and rebounds into the flex."
+   }
+  },
+  "ruby-hart": {
+   "id": "ruby-hart",
+   "name": "Ruby Hart",
+   "roster_name": "Ruby Hart",
+   "nickname": "Heartbreaker",
+   "team": "Atlanta Alphas",
+   "positions": "PF / TE, Stripper 02",
+   "moves": {
+    "td": {
+     "id": "ruby-hart:td",
+     "name": "The Pole Spin (stage-style, on the goalpost",
+     "detail": "clean version: a full spin around the post, leg kick out).",
+     "sources": [
+      "CMU BUILD — dance subject retarget"
+     ]
+    },
+    "bb": {
+     "id": "ruby-hart:bb",
+     "name": "draws a heart in the air with both hands, then \"breaks\" it with a chop",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "CA gesture build"
+     ]
+    }
+   },
+   "jump": "split-leg stage jump. [CMU BUILD]",
+   "spin": "R09 spin + hair-whip finish.",
+   "physics": {
+    "v1": "spin bleeds speed slowly, hair wraps and releases",
+    "v2": "kick-out lands with maximum bounce",
+    "v3": "uses the goalpost as the contact — swings around it, physics decides how many turns."
+   }
+  },
+  "brenda-brick-mason": {
+   "id": "brenda-brick-mason",
+   "name": "Brenda \"Brick\" Mason",
+   "roster_name": "Brenda \"Brick\" Mason",
+   "nickname": "Brick",
+   "team": "Atlanta Alphas",
+   "positions": "C / Line, Bodybuilder — keeps her name",
+   "moves": {
+    "td": {
+     "id": "brenda-brick-mason:td",
+     "name": "The Brick Wall",
+     "detail": "plants both feet, crosses arms, DOESN'T dance; the crowd dances around her. Then one slow double-biceps.",
+     "sources": [
+      "R06 biceps pose",
+      "held"
+     ]
+    },
+    "bb": {
+     "id": "brenda-brick-mason:bb",
+     "name": "The wall stare",
+     "trigger": "after a block",
+     "detail": "shakes one finger \"not here,\" slow.",
+     "sources": [
+      "CA taunt"
+     ]
+    }
+   },
+   "jump": "the heaviest vertical on the team — low, loud landing. [R06 standing jump, mass-scaled]",
+   "spin": "she doesn't spin — her \"spin\" is a stiff-arm pivot, body as the door. [R05 defending base]",
+   "physics": {
+    "v1": "landing thuds — jiggle near zero (muscle is firm), dust-off stomp settles her",
+    "v2": "even Brick bounces once on the flex — crowd goes louder",
+    "v3": "contact variant: a teammate runs INTO her celebrating and bounces off; Brick doesn't move. The joke is physics-true (her Mass 82+)."
+   }
+  },
+  "tara-vale": {
+   "id": "tara-vale",
+   "name": "Tara Vale",
+   "roster_name": "Tara Vale",
+   "nickname": "The Sub",
+   "team": "Atlanta Alphas",
+   "positions": "bench / utility, Topless 01",
+   "moves": {
+    "td": {
+     "id": "tara-vale:td",
+     "name": "The Bench Eruption",
+     "detail": "she does it FROM the bench first (jumps up, towel wave), then on the field.",
+     "sources": [
+      "R04 fist-up cheering"
+     ]
+    },
+    "bb": {
+     "id": "tara-vale:bb",
+     "name": "towel-wave + both arms up, bench-warmer pride",
+     "trigger": "",
+     "detail": "",
+     "sources": [
+      "R04 swaying arms"
+     ]
+    }
+   },
+   "jump": "eager two-foot bounce, hands high. [R06 jumping jacks base]",
+   "spin": "R09 quick guard spin.",
+   "physics": {
+    "v1": "towel keeps swinging after she stops",
+    "v2": "bounce carries her a step forward",
+    "v3": "bumps the bench row — the whole bench bounces in a wave down the line."
+   }
+  },
+  "diamond-cole": {
+   "id": "diamond-cole",
+   "name": "Diamond Cole",
+   "roster_name": "Diamond Cole",
+   "nickname": "Ice",
+   "team": "Atlanta Alphas",
+   "positions": "bench / Line-utility, Stripper 01",
+   "moves": {
+    "td": {
+     "id": "diamond-cole:td",
+     "name": "The Diamond Cutter",
+     "detail": "hands make a diamond over her head, drops into a slow strut.",
+     "sources": [
+      "CA dance build"
+     ]
+    },
+    "bb": {
+     "id": "diamond-cole:bb",
+     "name": "brushes ice off both shoulders, cold stare",
+     "trigger": "after a steal",
+     "detail": "",
+     "sources": [
+      "CA gesture"
+     ]
+    }
+   },
+   "jump": "high, straight, stuck landing — gymnast-clean. [R06 standing jump]",
+   "spin": "R09 spin with a head-flick finish.",
+   "physics": {
+    "v1": "landing is TOO clean — one tiny hair sway, that's all (her brand: control)",
+    "v2": "strut gets loose hips — the ice melts a little",
+    "v3": "shoulder-checks a teammate mid-strut and keeps strutting, unbothered."
+   }
+  },
+  "lexi-lane": {
+   "id": "lexi-lane",
+   "name": "Lexi Lane",
+   "roster_name": "Lexi Lane",
+   "nickname": "Fast Lane",
+   "team": "Atlanta Alphas",
+   "positions": "bench / WR, StripperLite",
+   "moves": {
+    "td": {
+     "id": "lexi-lane:td",
+     "name": "The Victory Lap",
+     "detail": "she just keeps running: a full lap of the end zone, arms out like a plane.",
+     "sources": [
+      "R06 forward run loop"
+     ]
+    },
+    "bb": {
+     "id": "lexi-lane:bb",
+     "name": "the plane arms, gliding back on defense",
+     "trigger": "after a fast-break score",
+     "detail": "",
+     "sources": [
+      "R06 run",
+      "CA arms"
+     ]
+    }
+   },
+   "jump": "long one-foot launch, sprinter style. [CMU BUILD — run/jump subject]",
+   "spin": "R09 spin at full speed, the fastest spin on the team.",
+   "physics": {
+    "v1": "lap ends in a skid-stop, hair streaming behind",
+    "v2": "plane arms wobble with bounce at speed",
+    "v3": "weaves through teammates — every near-miss is a real physics dodge, different path every play. ---"
+   }
+  },
+  "karlach": {
+   "id": "karlach",
+   "name": "Karlach",
+   "roster_name": "Karlach",
+   "nickname": "Mama K",
+   "team": "The HellHounds",
+   "positions": "PG / QB, leader — keeps her name",
+   "moves": {
+    "td": {
+     "id": "karlach:td",
+     "name": "The Infernal Stomp",
+     "detail": "stomps a circle, horns up, roars at the sky; fire in her chest glows with the stomp beat.",
+     "sources": [
+      "R06 power squat base",
+      "CA roar"
+     ]
+    },
+    "bb": {
+     "id": "karlach:bb",
+     "name": "The general's point",
+     "trigger": "after an assist",
+     "detail": "two fingers, \"you, there, GO,\" then a fist pump.",
+     "sources": [
+      "R03 point-and-walk",
+      "R04 fist-up"
+     ]
+    }
+   },
+   "jump": "amazon leap — huge two-foot vertical, one fist up. [R06 standing jump, scale 1.15]",
+   "spin": "R09 spin with a tail-sweep (her tail is a physics bone — it leads the spin).",
+   "physics": {
+    "v1": "stomp lands loose — tail and hair settle last, embers shake off",
+    "v2": "stomp with Hard jiggle — the whole front line feels it",
+    "v3": "shoulder-bumps a lineman on the way — she keeps stomping, he staggers (Mass 88 wins)."
+   }
+  },
+  "mileena": {
+   "id": "mileena",
+   "name": "Mileena",
+   "roster_name": "Mileena",
+   "nickname": "The Maw",
+   "team": "The HellHounds",
+   "positions": "SG / Line-edge, Tarkatan teeth",
+   "moves": {
+    "td": {
+     "id": "mileena:td",
+     "name": "The Fang Flash",
+     "detail": "pulls her veil down, shows the teeth, snaps it back, hisses a little dance.",
+     "sources": [
+      "CA dance build — the veil is cloth physics"
+     ]
+    },
+    "bb": {
+     "id": "mileena:bb",
+     "name": "The bite mime",
+     "trigger": "after a steal",
+     "detail": "chomps the air twice toward the girl she robbed.",
+     "sources": [
+      "CA taunt"
+     ]
+    }
+   },
+   "jump": "feral crouch-leap, claws out. [CMU BUILD — animal-move subject]",
+   "spin": "R09 spin, low like a hunting cat.",
+   "physics": {
+    "v1": "veil keeps fluttering after the flash",
+    "v2": "hiss lands with chest bounce — teeth out longer",
+    "v3": "spins off an opponent's hip-check — comes out of it already biting air."
+   }
+  },
+  "malevola": {
+   "id": "malevola",
+   "name": "Malevola",
+   "roster_name": "Malevola",
+   "nickname": "Mal",
+   "team": "The HellHounds",
+   "positions": "SF / WR, red demon — OWNED",
+   "moves": {
+    "td": {
+     "id": "malevola:td",
+     "name": "The Horn Shake",
+     "detail": "grabs her own horns, shakes her head side to side, then a hip pop.",
+     "sources": [
+      "CA dance"
+     ]
+    },
+    "bb": {
+     "id": "malevola:bb",
+     "name": "blows a little flame-kiss (hand out, palm up, like holding fire)",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "CA gesture"
+     ]
+    }
+   },
+   "jump": "demon hop with a wing-flap arm sweep. [R06 standing jump]",
+   "spin": "R09 spin, skirt/hair flare out.",
+   "physics": {
+    "v1": "horns wobble a half-beat after the shake stops",
+    "v2": "hip pop with Hard preset — maximum demon bounce",
+    "v3": "flame-kiss hand bumps a teammate's — the \"flame\" passes, both do it."
+   }
+  },
+  "lilith-diablo-4-v2-0": {
+   "id": "lilith-diablo-4-v2-0",
+   "name": "Lilith, Diablo 4 v2.0 (Vana3D)",
+   "roster_name": "Lilith (Diablo 4 v2.0)",
+   "nickname": "The Queen",
+   "team": "The HellHounds",
+   "positions": "PF / TE",
+   "moves": {
+    "td": {
+     "id": "lilith-diablo-4-v2-0:td",
+     "name": "The Throne Sit",
+     "detail": "mimes sitting on an invisible throne mid-end-zone, crosses her legs, waves like royalty.",
+     "sources": [
+      "R03 seated gesturing base"
+     ]
+    },
+    "bb": {
+     "id": "lilith-diablo-4-v2-0:bb",
+     "name": "the royal wave, slow, bored, devastating",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "R03 wave"
+     ]
+    }
+   },
+   "jump": "slow majestic rise, wings spread wide on the way up. [CMU BUILD]",
+   "spin": "R09 spin at walking pace — a queen doesn't hurry.",
+   "physics": {
+    "v1": "wings settle feather by feather after landing",
+    "v2": "throne-sit bounces once on the \"cushion\"",
+    "v3": "a teammate \"kneels\" into her path — she steps over them without breaking the wave."
+   }
+  },
+  "lilith-rework-diablo-4": {
+   "id": "lilith-rework-diablo-4",
+   "name": "Lilith REWORK (Plague of Humanity)",
+   "roster_name": "Lilith REWORK (Diablo 4)",
+   "nickname": "The Mother",
+   "team": "The HellHounds",
+   "positions": "C / Line, horned winged queen",
+   "moves": {
+    "td": {
+     "id": "lilith-rework-diablo-4:td",
+     "name": "The Wing Span",
+     "detail": "spreads both wings full wide, slow turn so everyone sees, folds them with a SNAP.",
+     "sources": [
+      "CMU BUILD — wing rig is hers",
+      "from her own file"
+     ]
+    },
+    "bb": {
+     "id": "lilith-rework-diablo-4:bb",
+     "name": "one wing sweeps out and \"brushes\" the shot away again. Slow clap from one hand",
+     "trigger": "after a block",
+     "detail": "",
+     "sources": [
+      "CA"
+     ]
+    }
+   },
+   "jump": "the biggest jump on the team — wings beat once mid-air. [CMU BUILD]",
+   "spin": "R09 spin, wings half-open — she takes up the whole lane.",
+   "physics": {
+    "v1": "wing fold snap ripples through her whole body",
+    "v2": "landing wing-beat blows dust — chest and hair bounce hard",
+    "v3": "wing tip clips a defender — she spins off it, wing folds over her like a shield."
+   }
+  },
+  "millie": {
+   "id": "millie",
+   "name": "Millie",
+   "roster_name": "Millie",
+   "nickname": "Shortstack",
+   "team": "The HellHounds",
+   "positions": "bench / RB, imp demon",
+   "moves": {
+    "td": {
+     "id": "millie:td",
+     "name": "The Imp Bounce",
+     "detail": "just bounces. Everywhere. Off the ground, off the goalpost, off a teammate.",
+     "sources": [
+      "R06 jumping jacks",
+      "sped up"
+     ]
+    },
+    "bb": {
+     "id": "millie:bb",
+     "name": "climbs the nearest tall teammate like a tree, sits on their shoulder, fist up",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "CMU BUILD — climb"
+     ]
+    }
+   },
+   "jump": "spring-loaded imp hop, knees to chest. [R06 standing jump, petite scale]",
+   "spin": "R09 spin so fast she blurs — imp speed.",
+   "physics": {
+    "v1": "bounce never quite stops — she's still jiggling at the huddle",
+    "v2": "every bounce gains height (imp chaos)",
+    "v3": "the whole dance IS contact: each bounce off a body goes a random direction."
+   }
+  },
+  "succubus-4k": {
+   "id": "succubus-4k",
+   "name": "Succubus 4K (BRANDON-KRANAWAY)",
+   "roster_name": "Succubus 4K",
+   "nickname": "Suki",
+   "team": "The HellHounds",
+   "positions": "bench / WR",
+   "moves": {
+    "td": {
+     "id": "succubus-4k:td",
+     "name": "The Heart-Tail",
+     "detail": "her tail draws a heart in the air, then she blows a kiss that the tail \"catches.\"",
+     "sources": [
+      "CA dance build — tail is a wiggle bone"
+     ]
+    },
+    "bb": {
+     "id": "succubus-4k:bb",
+     "name": "hip sway + wink + tail curls into a heart over her head",
+     "trigger": "after a three",
+     "detail": "",
+     "sources": [
+      "CA"
+     ]
+    }
+   },
+   "jump": "floating hop — hangs a half-second too long (succubus hover, wing micro-flap). [CMU BUILD]",
+   "spin": "R09 spin, tail spirals around her.",
+   "physics": {
+    "v1": "tail keeps drawing shapes after she stops",
+    "v2": "kiss-blow with full bounce — wings flutter",
+    "v3": "tail wraps a teammate's arm mid-spin and unspools her out of it."
+   }
+  },
+  "day-of-the-dead-baker": {
+   "id": "day-of-the-dead-baker",
+   "name": "Day of the Dead Baker",
+   "roster_name": "Day of the Dead Baker",
+   "nickname": "La Catrina",
+   "team": "The HellHounds",
+   "positions": "bench, skull face paint — OWNED",
+   "moves": {
+    "td": {
+     "id": "day-of-the-dead-baker:td",
+     "name": "The Skeleton Shimmy",
+     "detail": "loose-limbed bone-rattle dance, every joint wiggles like a skeleton puppet.",
+     "sources": [
+      "CA dance",
+      "full-body Wiggle 2 at high looseness — this dance is WHY the physics layer exists"
+     ]
+    },
+    "bb": {
+     "id": "day-of-the-dead-baker:bb",
+     "name": "mimes sprinkling sugar skulls, tosses \"flower petals\" (hands up, fingers flutter down)",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "R03 gesturing"
+     ]
+    }
+   },
+   "jump": "marionette jump — limbs trail like strings pulled her up. [CMU BUILD]",
+   "spin": "R09 spin with ragdoll-lite arms the whole way.",
+   "physics": {
+    "v1": "the shimmy never fully stops — bones keep rattling into the next play",
+    "v2": "looseness maxed — she nearly falls apart, catches herself",
+    "v3": "bumps a teammate — the rattle passes INTO them for a beat (shared physics impulse)."
+   }
+  },
+  "cerberus": {
+   "id": "cerberus",
+   "name": "Cerberus (Helltaker)",
+   "roster_name": "Cerberus",
+   "nickname": "Cerbie",
+   "team": "The HellHounds",
+   "positions": "bench",
+   "moves": {
+    "td": {
+     "id": "cerberus:td",
+     "name": "The Triple Threat",
+     "detail": "three head-turns (left, center, right — for her three-dog energy), then a group-hug tackle of the nearest teammate.",
+     "sources": [
+      "R04 pointing-and-cheering ×3"
+     ]
+    },
+    "bb": {
+     "id": "cerberus:bb",
+     "name": "demands a hug from two teammates at once, arms wide",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "R03 gesture"
+     ]
+    }
+   },
+   "jump": "puppy pounce, both feet, front paws up. [R06 standing jump]",
+   "spin": "R09 spin chasing her own \"tail\" one full turn — dog joke, lands dizzy once in a while (physics decides).",
+   "physics": {
+    "v1": "dizzy wobble after the spin — real balance physics",
+    "v2": "hug lands with a bounce that lifts the teammate's feet",
+    "v3": "pounce bounces off the padding back into play."
+   }
+  },
+  "lucifer": {
+   "id": "lucifer",
+   "name": "Lucifer (Helltaker)",
+   "roster_name": "Lucifer",
+   "nickname": "Luci",
+   "team": "The HellHounds",
+   "positions": "bench, demon CEO",
+   "moves": {
+    "td": {
+     "id": "lucifer:td",
+     "name": "The CEO Strut",
+     "detail": "walks the end zone like a boardroom, adjusts an invisible tie, one finger-gun at the crowd.",
+     "sources": [
+      "R03 point-and-walk",
+      "slow"
+     ]
+    },
+    "bb": {
+     "id": "lucifer:bb",
+     "name": "checks an invisible watch. \"Took you long enough.\" Turns away",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "CA taunt"
+     ]
+    }
+   },
+   "jump": "barely jumps — a small, dignified hop; the insult is the point. [R06 standing jump at 30% height]",
+   "spin": "one slow heel-turn, boardroom style.",
+   "physics": {
+    "v1": "even her tiny hop gets a hair-settle — perfection takes a beat",
+    "v2": "finger-gun recoils with a bounce she pretends not to notice",
+    "v3": "struts THROUGH a celebrating teammate — shoulder contact, neither breaks stride."
+   }
+  },
+  "beelzebub": {
+   "id": "beelzebub",
+   "name": "Beelzebub (Helltaker)",
+   "roster_name": "Beelzebub",
+   "nickname": "Bee",
+   "team": "The HellHounds",
+   "positions": "bench, fly demon",
+   "moves": {
+    "td": {
+     "id": "beelzebub:td",
+     "name": "The Fly Buzz",
+     "detail": "fast little wing-buzz shakes, zips side to side in short bursts.",
+     "sources": [
+      "CA dance build",
+      "wing bones"
+     ]
+    },
+    "bb": {
+     "id": "beelzebub:bb",
+     "name": "narrates it: grand hand gestures like telling an epic story",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "R03 seated gesturing",
+      "standing"
+     ]
+    }
+   },
+   "jump": "buzz-hop — three tiny jumps in a row, never touching down long. [R06 jumping jacks cut]",
+   "spin": "R09 spin with wing-buzz blur.",
+   "physics": {
+    "v1": "buzz keeps going in her wings after her feet stop",
+    "v2": "bursts get bouncier — she drifts off-line",
+    "v3": "zips between teammates — every pass is a near-collision the physics steers."
+   }
+  },
+  "hsien-ko": {
+   "id": "hsien-ko",
+   "name": "Hsien-Ko",
+   "roster_name": "Hsien-Ko",
+   "nickname": "The Sleeves",
+   "team": "The HellHounds",
+   "positions": "bench, undead clawed monster woman",
+   "moves": {
+    "td": {
+     "id": "hsien-ko:td",
+     "name": "The Sleeve Wave",
+     "detail": "her huge sleeves hide her hands; she waves both sleeves in big circles, then CLAWS pop out at the end.",
+     "sources": [
+      "CA dance build"
+     ]
+    },
+    "bb": {
+     "id": "hsien-ko:bb",
+     "name": "claws out, ten little slashes in the air, sleeves drop back over them",
+     "trigger": "after a block",
+     "detail": "",
+     "sources": [
+      "CA"
+     ]
+    }
+   },
+   "jump": "floaty undead hop — she's a jiangshi, the hop is stiff-legged, arms straight out front (the classic pose). [CMU BUILD]",
+   "spin": "R09 spin, sleeves spiral like ribbons.",
+   "physics": {
+    "v1": "sleeves keep circling a full turn after she lands",
+    "v2": "claw pop with Hard jiggle — sleeves snap like flags",
+    "v3": "sleeve catches a teammate's arm mid-spin — they untangle laughing. ---"
+   }
+  },
+  "assumi": {
+   "id": "assumi",
+   "name": "Assumi (Mustard)",
+   "roster_name": "Assumi",
+   "nickname": "Sumi",
+   "team": "Sleepy Hollow Mythics",
+   "positions": "PG / QB — OWNED",
+   "moves": {
+    "td": {
+     "id": "assumi:td",
+     "name": "The QB Bow",
+     "detail": "takes a little court bow, then finger-guns both receivers who ran the route.",
+     "sources": [
+      "R03 point-and-walk"
+     ]
+    },
+    "bb": {
+     "id": "assumi:bb",
+     "name": "spins the ball on one finger, taps it to the scorer",
+     "trigger": "after an assist",
+     "detail": "",
+     "sources": [
+      "CA prop gesture"
+     ]
+    }
+   },
+   "jump": "neat two-foot guard jump. [R06 standing jump]",
+   "spin": "R09 behind-the-back spin, her best move.",
+   "physics": {
+    "v1": "bow lands loose, ponytail swings over",
+    "v2": "finger-guns recoil with bounce",
+    "v3": "ball-spin hand bumps the scorer's — the ball wobbles, she saves it one-handed."
+   }
+  },
+  "femhawke": {
+   "id": "femhawke",
+   "name": "FemHawke",
+   "roster_name": "FemHawke",
+   "nickname": "Hawke",
+   "team": "Sleepy Hollow Mythics",
+   "positions": "SG / WR",
+   "moves": {
+    "td": {
+     "id": "femhawke:td",
+     "name": "The Champion's Mark",
+     "detail": "draws her own war-paint stripe mime across her face, plants a fist.",
+     "sources": [
+      "CA gesture"
+     ]
+    },
+    "bb": {
+     "id": "femhawke:bb",
+     "name": "sword-salute mime (she's a warrior; the salute is the brand)",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "CA"
+     ]
+    }
+   },
+   "jump": "warrior leap, one knee up. [CMU BUILD]",
+   "spin": "R09 spin with a shoulder roll out.",
+   "physics": {
+    "v1": "salute arm settles with weight — she feels heavy, armored",
+    "v2": "war-paint mime smears with a bounce",
+    "v3": "spins off a defender's bump into the salute, no stumble."
+   }
+  },
+  "huntress-lite": {
+   "id": "huntress-lite",
+   "name": "Huntress Lite (AHTu20)",
+   "roster_name": "Huntress Lite",
+   "nickname": "Huntress",
+   "team": "Sleepy Hollow Mythics",
+   "positions": "SF / RB — OWNED",
+   "moves": {
+    "td": {
+     "id": "huntress-lite:td",
+     "name": "The Trophy Lift",
+     "detail": "mimes lifting the ball like a hunt trophy over her head, roars small.",
+     "sources": [
+      "R06 squat-to-stand lift base"
+     ]
+    },
+    "bb": {
+     "id": "huntress-lite:bb",
+     "name": "The tracker crouch",
+     "trigger": "after a layup",
+     "detail": "touches the floor, \"reads the trail,\" points the way back on defense.",
+     "sources": [
+      "R06 lunge base"
+     ]
+    }
+   },
+   "jump": "stalking pounce — low, long, quiet landing. [CMU BUILD]",
+   "spin": "R09 spin hugging the ball like prey.",
+   "physics": {
+    "v1": "pounce lands silent — almost no jiggle (hunter's control)",
+    "v2": "trophy lift bounces the ball in her grip",
+    "v3": "crouch bumps a teammate's leg — she rolls out of it, still tracking."
+   }
+  },
+  "female-draenei": {
+   "id": "female-draenei",
+   "name": "Female Draenei (Mustard)",
+   "roster_name": "Female Draenei",
+   "nickname": "Draena",
+   "team": "Sleepy Hollow Mythics",
+   "positions": "PF / TE — OWNED",
+   "moves": {
+    "td": {
+     "id": "female-draenei:td",
+     "name": "The Hooves Stomp",
+     "detail": "two heavy hoof stomps, tail sways, arms raised to the Light.",
+     "sources": [
+      "R06 power base",
+      "tail wiggle bone"
+     ]
+    },
+    "bb": {
+     "id": "female-draenei:bb",
+     "name": "The blessing",
+     "trigger": "after a score",
+     "detail": "palm out over the scorer's head, gentle nod.",
+     "sources": [
+      "R03 gesture"
+     ]
+    }
+   },
+   "jump": "tall alien leap, tail streams behind. [R06 standing jump, tall scale]",
+   "spin": "R09 spin — hooves make it deliberate, one clean turn.",
+   "physics": {
+    "v1": "tail settles last, slow and heavy",
+    "v2": "stomps with Hard preset — ground-feel through the whole body",
+    "v3": "blessing hand lands on a ducking teammate — becomes a head-pat, crowd loves it."
+   }
+  },
+  "sheeva": {
+   "id": "sheeva",
+   "name": "Sheeva (MK9 Revised)",
+   "roster_name": "Sheeva",
+   "nickname": "Four Arms",
+   "team": "Sleepy Hollow Mythics",
+   "positions": "C / Line, ~7'6\" Shokan",
+   "moves": {
+    "td": {
+     "id": "sheeva:td",
+     "name": "The Four-Arm Wave",
+     "detail": "all four arms roll in sequence, top pair then bottom pair, ending in a ground shake.",
+     "sources": [
+      "CMU BUILD — her rig has the extra arms; the wave is built on her own skeleton"
+     ]
+    },
+    "bb": {
+     "id": "sheeva:bb",
+     "name": "catches the blocked ball with a lower hand while the top pair flexes. Four arms means she celebrates AND keeps the ball",
+     "trigger": "after a block",
+     "detail": "",
+     "sources": [
+      "CMU BUILD"
+     ]
+    }
+   },
+   "jump": "giant's jump — all four arms windmill once on the way up. [CMU BUILD]",
+   "spin": "R09 spin is a two-turn minimum — too much mass for one.",
+   "physics": {
+    "v1": "landing is an event — the floor bounce travels up four arms in sequence",
+    "v2": "Hard preset — the wave ripples top-to-bottom like a stadium wave",
+    "v3": "contact: TWO teammates can bump her at once, one per side — she catches both with the spare arms."
+   }
+  },
+  "zero-gravity-alien": {
+   "id": "zero-gravity-alien",
+   "name": "Zero Gravity Alien",
+   "roster_name": "Zero Gravity Alien",
+   "nickname": "Zee",
+   "team": "Sleepy Hollow Mythics",
+   "positions": "bench, QUEUED — RenderHub queue",
+   "moves": {
+    "td": {
+     "id": "zero-gravity-alien:td",
+     "name": "The Zero-G Float",
+     "detail": "rises on her toes and \"floats\" in a slow circle, arms drifting like she's underwater in space.",
+     "sources": [
+      "CMU BUILD"
+     ]
+    },
+    "bb": {
+     "id": "zero-gravity-alien:bb",
+     "name": "The antenna wave",
+     "trigger": "after a score",
+     "detail": "two fingers up like antennae, wiggles them, \"signal received.\"",
+     "sources": [
+      "CA gesture"
+     ]
+    }
+   },
+   "jump": "moon jump — up slow, hang, down slower. [CMU BUILD]",
+   "spin": "R09 spin in slow motion — she spins at half speed and it's somehow harder to guard.",
+   "physics": {
+    "v1": "float settle takes forever — gravity is a rumor",
+    "v2": "antenna wiggle with full bounce",
+    "v3": "floats INTO a teammate — contact in zero-G: both drift a step together."
+   }
+  },
+  "urbosa": {
+   "id": "urbosa",
+   "name": "Urbosa",
+   "roster_name": "Urbosa",
+   "nickname": "The Tempest",
+   "team": "Sleepy Hollow Mythics",
+   "positions": "bench / Line, ~6'9\" Gerudo champion",
+   "moves": {
+    "td": {
+     "id": "urbosa:td",
+     "name": "The Lightning Snap",
+     "detail": "snaps her fingers high, strikes a champion's pose, hair like a banner.",
+     "sources": [
+      "CA taunt-pose"
+     ]
+    },
+    "bb": {
+     "id": "urbosa:bb",
+     "name": "The Urbosa nod",
+     "trigger": "after a score",
+     "detail": "chin up, one hand on hip, the proudest nod in the league.",
+     "sources": [
+      "R03 gesture"
+     ]
+    }
+   },
+   "jump": "champion's leap, scimitar-salute arm. [R06 standing jump, tall scale]",
+   "spin": "R09 spin with a full hair-whip — her hair is half her silhouette.",
+   "physics": {
+    "v1": "hair settles over a full second — it's a sail",
+    "v2": "snap with Hard jiggle — the pose pops",
+    "v3": "hair-whip catches a teammate's face mid-spin (soft contact) — she flips it back, unbothered."
+   }
+  },
+  "gerudo-lady-1": {
+   "id": "gerudo-lady-1",
+   "name": "Gerudo Lady 1",
+   "roster_name": "Gerudo Lady 1",
+   "nickname": "Saffron",
+   "team": "Sleepy Hollow Mythics",
+   "positions": "bench / WR",
+   "moves": {
+    "td": {
+     "id": "gerudo-lady-1:td",
+     "name": "The Desert Shimmy",
+     "detail": "Gerudo hip shimmy with a veil-arm sweep.",
+     "sources": [
+      "CA dance"
+     ]
+    },
+    "bb": {
+     "id": "gerudo-lady-1:bb",
+     "name": "gold-flash: wrists cross, uncross, sparkle hands",
+     "trigger": "after a catch-and-score",
+     "detail": "",
+     "sources": [
+      "R04 swaying arms"
+     ]
+    }
+   },
+   "jump": "dancer's leap, pointed toes. [CMU BUILD]",
+   "spin": "R09 spin, veil arms wide.",
+   "physics": {
+    "v1": "shimmy ripples loose and long",
+    "v2": "veil sweep bounces with her",
+    "v3": "spins veil-first into a teammate — the veil drapes them both for a beat."
+   }
+  },
+  "gerudo-lady-2": {
+   "id": "gerudo-lady-2",
+   "name": "Gerudo Lady 2",
+   "roster_name": "Gerudo Lady 2",
+   "nickname": "Topaz",
+   "team": "Sleepy Hollow Mythics",
+   "positions": "bench",
+   "moves": {
+    "td": {
+     "id": "gerudo-lady-2:td",
+     "name": "The Twin Shimmy",
+     "detail": "same family as Saffron's but mirrored, with a hip-check finish (the two Gerudo girls' dances are built to sync when they score together).",
+     "sources": [
+      "CA dance"
+     ]
+    },
+    "bb": {
+     "id": "gerudo-lady-2:bb",
+     "name": "blows sand off her palm toward the bench",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "CA gesture"
+     ]
+    }
+   },
+   "jump": "dancer's leap, scissor legs. [CMU BUILD]",
+   "spin": "R09 spin low, like a dust devil.",
+   "physics": {
+    "v1": "dust-devil spin keeps a half-turn of drift",
+    "v2": "hip-check finish bounces twice",
+    "v3": "the sync rule: if Saffron is near, physics bumps them hip-to-hip and the dances merge."
+   }
+  },
+  "morrigan": {
+   "id": "morrigan",
+   "name": "Morrigan (Dragon Age)",
+   "roster_name": "Morrigan",
+   "nickname": "The Witch of the Wilds",
+   "team": "Sleepy Hollow Mythics",
+   "positions": "bench",
+   "moves": {
+    "td": {
+     "id": "morrigan:td",
+     "name": "The Shapeshift Tease",
+     "detail": "crouches like a beast, rises like a queen, hair flick — two characters in four seconds.",
+     "sources": [
+      "CMU BUILD"
+     ]
+    },
+    "bb": {
+     "id": "morrigan:bb",
+     "name": "The swamp-smirk",
+     "trigger": "after a score",
+     "detail": "touches two fingers to her lips, blows \"pollen\" at the defender.",
+     "sources": [
+      "CA gesture"
+     ]
+    }
+   },
+   "jump": "beast-bound — crouch to leap, animal-style. [CMU BUILD]",
+   "spin": "R09 spin that starts animal-low and ends standing tall.",
+   "physics": {
+    "v1": "the rise finishes with a hair-settle like a cloak dropping",
+    "v2": "beast crouch bounces predatory",
+    "v3": "spins past a defender's reach — cloak-brush contact, gone. ...[truncated 15842 chars] ---"
+   }
+  },
+  "business-02": {
+   "id": "business-02",
+   "name": "Business 02",
+   "roster_name": "Business 02",
+   "nickname": "The Boss",
+   "team": "Carolina Clothed's",
+   "positions": "PG starter",
+   "moves": {
+    "td": {
+     "id": "business-02:td",
+     "name": "The Boardroom Strut",
+     "detail": "power-walks the end zone, phone-to-ear mime, hangs up on the crowd.",
+     "sources": [
+      "R03 point-and-walk"
+     ]
+    },
+    "bb": {
+     "id": "business-02:bb",
+     "name": "the executive nod + finger-point \"you're hired\" at the scorer",
+     "trigger": "after an assist",
+     "detail": "",
+     "sources": [
+      "R03"
+     ]
+    }
+   },
+   "jump": "pencil-skirt hop — small, neat, lands in heels like it's nothing. [R06 standing jump, small]",
+   "spin": "R09 spin in a business skirt — one tight turn, papers-in-hand energy.",
+   "physics": {
+    "v1": "skirt hem settles with office neatness",
+    "v2": "the hang-up mime gets a bounce — even the Boss loosens up",
+    "v3": "struts through a teammate — briefcases-and-shoulders contact, nobody stops."
+   }
+  },
+  "runner": {
+   "id": "runner",
+   "name": "Runner",
+   "roster_name": "Runner",
+   "nickname": "Roadrunner",
+   "team": "Carolina Clothed's",
+   "positions": "SG starter",
+   "moves": {
+    "td": {
+     "id": "runner:td",
+     "name": "The Victory Jog",
+     "detail": "keeps jogging in place, checks her watch, fist pump without breaking stride.",
+     "sources": [
+      "R06 forward run loop"
+     ]
+    },
+    "bb": {
+     "id": "runner:bb",
+     "name": "the sprinter's lean at an invisible finish line, then jogs back",
+     "trigger": "after a three",
+     "detail": "",
+     "sources": [
+      "R06 run"
+     ]
+    }
+   },
+   "jump": "hurdler's leap, lead leg straight. [CMU BUILD]",
+   "spin": "R09 spin at jog speed.",
+   "physics": {
+    "v1": "ponytail streams, settles in rhythm with her steps",
+    "v2": "watch-check bounces — she's still moving",
+    "v3": "jogs a circle AROUND a celebrating teammate — orbit contact, no collision, all flow."
+   }
+  },
+  "fitness-01": {
+   "id": "fitness-01",
+   "name": "Fitness 01",
+   "roster_name": "Fitness 01",
+   "nickname": "Flex",
+   "team": "Carolina Clothed's",
+   "positions": "SF starter",
+   "moves": {
+    "td": {
+     "id": "fitness-01:td",
+     "name": "The Flex-Off",
+     "detail": "front double-biceps, side chest, most-muscular, done like a posing routine.",
+     "sources": [
+      "R06 biceps pose sequence"
+     ]
+    },
+    "bb": {
+     "id": "fitness-01:bb",
+     "name": "one biceps kiss, then points at it",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "R06 biceps pose"
+     ]
+    }
+   },
+   "jump": "tuck jump, gym-clean. [R06 standing jump]",
+   "spin": "R09 spin into a lunge pose. [R06 lunges]",
+   "physics": {
+    "v1": "poses hold firm — muscle doesn't jiggle, the SHIRT does",
+    "v2": "most-muscular with a bounce — the routine overshoots",
+    "v3": "flexes INTO a teammate's flex — pose-off contact, crowd picks a winner."
+   }
+  },
+  "soucent-03": {
+   "id": "soucent-03",
+   "name": "SouCent 03",
+   "roster_name": "SouCent 03",
+   "nickname": "Southside",
+   "team": "Carolina Clothed's",
+   "positions": "PF starter",
+   "moves": {
+    "td": {
+     "id": "soucent-03:td",
+     "name": "The Southside Shuffle",
+     "detail": "neighborhood two-step, shoulders rolling, invites the crowd in.",
+     "sources": [
+      "CA dance"
+     ]
+    },
+    "bb": {
+     "id": "soucent-03:bb",
+     "name": "The block-party point",
+     "trigger": "after a score",
+     "detail": "points at three sections of the crowd, one by one.",
+     "sources": [
+      "R04 pointing-and-cheering"
+     ]
+    }
+   },
+   "jump": "two-step hop, landing in rhythm. [R06]",
+   "spin": "R09 spin with a shoulder roll.",
+   "physics": {
+    "v1": "shuffle keeps rolling a beat after the music in her head stops",
+    "v2": "Hard-ish bounce — the shuffle gets big",
+    "v3": "pulls a teammate INTO the two-step — contact starts a duet."
+   }
+  },
+  "fatbla-01": {
+   "id": "fatbla-01",
+   "name": "FatBla 01",
+   "roster_name": "FatBla 01",
+   "nickname": "Big Bla",
+   "team": "Carolina Clothed's",
+   "positions": "C starter",
+   "moves": {
+    "td": {
+     "id": "fatbla-01:td",
+     "name": "The Big Girl Bounce",
+     "detail": "plants, bounces twice with everything she's got, arms up. The crowd's favorite center dance.",
+     "sources": [
+      "R06 squat-bounce base"
+     ]
+    },
+    "bb": {
+     "id": "fatbla-01:bb",
+     "name": "the belly-first bump toward the defender, gentle, devastating",
+     "trigger": "after a rebound-and-score",
+     "detail": "",
+     "sources": [
+      "CA"
+     ]
+    }
+   },
+   "jump": "center's jump — not high, but the landing is a postcode change. [R06 standing jump, heavy]",
+   "spin": "R09 spin — slow, unstoppable, like a merry-go-round.",
+   "physics": {
+    "v1": "bounce settles in waves — longest settle time on the team",
+    "v2": "Hard preset — the bounce is a main event",
+    "v3": "the gentle bump is real physics: defenders give ground or get moved (Mass does the talking)."
+   }
+  },
+  "fitness-02": {
+   "id": "fitness-02",
+   "name": "Fitness 02",
+   "roster_name": "Fitness 02",
+   "nickname": "Second Rep",
+   "team": "Carolina Clothed's",
+   "positions": "bench / Line starter",
+   "moves": {
+    "td": {
+     "id": "fitness-02:td",
+     "name": "The Rep Counter",
+     "detail": "does three squats counting on her fingers, because everything is a workout if you believe.",
+     "sources": [
+      "R06 squats"
+     ]
+    },
+    "bb": {
+     "id": "fitness-02:bb",
+     "name": "jumping jacks ×3, immediately, anywhere",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "R06 jumping jacks"
+     ]
+    }
+   },
+   "jump": "box-jump form, soft knees. [R06 standing jump]",
+   "spin": "R09 spin into a stretch — mid-celebration hamstring stretch. [R06 stretches]",
+   "physics": {
+    "v1": "squats settle rep by rep",
+    "v2": "jacks bounce at tempo",
+    "v3": "counts a teammate's celebration AS reps — touches their shoulder per rep, contact keeps count."
+   }
+  },
+  "vinewood-01": {
+   "id": "vinewood-01",
+   "name": "Vinewood 01",
+   "roster_name": "Vinewood 01",
+   "nickname": "Starlet",
+   "team": "Carolina Clothed's",
+   "positions": "bench / WR starter",
+   "moves": {
+    "td": {
+     "id": "vinewood-01:td",
+     "name": "The Red Carpet",
+     "detail": "struts, poses for invisible cameras, blows a kiss over her shoulder.",
+     "sources": [
+      "R03 point-and-walk",
+      "glam variant"
+     ]
+    },
+    "bb": {
+     "id": "vinewood-01:bb",
+     "name": "The paparazzi pose",
+     "trigger": "after a score",
+     "detail": "three quick poses, flash-flash-flash.",
+     "sources": [
+      "R04 selfies base"
+     ]
+    }
+   },
+   "jump": "star jump — literally, arms and legs out like a star. [R06 jumping jacks, held]",
+   "spin": "R09 spin with a hair-flip for the cameras.",
+   "physics": {
+    "v1": "hair-flip settles in slow glamour",
+    "v2": "poses pop with bounce — the cameras love it",
+    "v3": "struts into a teammate — they pose TOGETHER, contact becomes a photo op."
+   }
+  },
+  "bevhills-01": {
+   "id": "bevhills-01",
+   "name": "BevHills 01",
+   "roster_name": "BevHills 01",
+   "nickname": "Bougie",
+   "team": "Carolina Clothed's",
+   "positions": "bench / WR starter",
+   "moves": {
+    "td": {
+     "id": "bevhills-01:td",
+     "name": "The Shopping Bag Swing",
+     "detail": "mimes carrying four bags, struts, drops them all for a hair toss.",
+     "sources": [
+      "CA dance build"
+     ]
+    },
+    "bb": {
+     "id": "bevhills-01:bb",
+     "name": "The valet point",
+     "trigger": "after a score",
+     "detail": "tosses invisible keys, \"keep the change.\"",
+     "sources": [
+      "R03 gesture"
+     ]
+    }
+   },
+   "jump": "dainty hop, ankles together, shopping bags up. [R06, small]",
+   "spin": "R09 spin, one shopping-bag arm out like a ballerina with priorities.",
+   "physics": {
+    "v1": "bags keep swinging after the drop mime",
+    "v2": "hair toss with full bounce",
+    "v3": "swings a \"bag\" into a teammate's hands — they catch the mime and carry it off."
+   }
+  },
+  "spyactress": {
+   "id": "spyactress",
+   "name": "SpyActress",
+   "roster_name": "SpyActress",
+   "nickname": "Double Agent",
+   "team": "Carolina Clothed's",
+   "positions": "bench / football QB starter",
+   "moves": {
+    "td": {
+     "id": "spyactress:td",
+     "name": "The Cover Blow",
+     "detail": "looks left, looks right, finger-to-lips \"shh,\" then a sudden spin away.",
+     "sources": [
+      "CA build"
+     ]
+    },
+    "bb": {
+     "id": "spyactress:bb",
+     "name": "talks into her wrist like a radio, nods at nothing, walks off",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "R03 seated gesturing",
+      "standing"
+     ]
+    }
+   },
+   "jump": "agent leap — sideways, silent landing. [CMU BUILD]",
+   "spin": "the fastest R09 spin on the Carolina team — spy exits.",
+   "physics": {
+    "v1": "even silent landings get one hair sway — she's not a ghost",
+    "v2": "the shh gets a bounce — cover blown by physics, she re-covers",
+    "v3": "spins out THROUGH two teammates — double contact dodge, gone before the huddle forms."
+   }
+  },
+  "yoga": {
+   "id": "yoga",
+   "name": "Yoga",
+   "roster_name": "Yoga",
+   "nickname": "Zen",
+   "team": "Carolina Clothed's",
+   "positions": "bench / rotation",
+   "moves": {
+    "td": {
+     "id": "yoga:td",
+     "name": "The Sun Salutation",
+     "detail": "a slow yoga flow in the end zone while everyone else screams. The contrast IS the dance.",
+     "sources": [
+      "R06 stretches sequence"
+     ]
+    },
+    "bb": {
+     "id": "yoga:bb",
+     "name": "tree pose, hands at heart, one serene nod",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "R06 stretch hold"
+     ]
+    }
+   },
+   "jump": "she doesn't jump — she RISES into a standing split reach. [CMU BUILD]",
+   "spin": "the slowest spin in the league — a full tai-chi turn. [CMU BUILD]",
+   "physics": {
+    "v1": "the flow settles like water — longest, smoothest settle",
+    "v2": "even Zen bounces once — enlightenment includes jiggle",
+    "v3": "a teammate crashes into her flow — she absorbs it INTO the pose (contact becomes balance)."
+   }
+  },
+  "hipster-01": {
+   "id": "hipster-01",
+   "name": "Hipster 01",
+   "roster_name": "Hipster 01",
+   "nickname": "Vinyl",
+   "team": "Carolina Clothed's",
+   "positions": "bench / rotation",
+   "moves": {
+    "td": {
+     "id": "hipster-01:td",
+     "name": "The Obscure Reference",
+     "detail": "a dance nobody recognizes, done ironically, which makes it cool. Finger-guns, but make it vintage.",
+     "sources": [
+      "CA dance build"
+     ]
+    },
+    "bb": {
+     "id": "hipster-01:bb",
+     "name": "mimes dropping a needle on a record; the \"song\" starts, she nods along",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "CA gesture"
+     ]
+    }
+   },
+   "jump": "ironic hop — barely leaves the ground, lands like she meant it. [R06, tiny]",
+   "spin": "R09 spin with a record-scratch stop (freeze mid-turn, DJ mime).",
+   "physics": {
+    "v1": "the freeze wobbles — physics doesn't do ironic",
+    "v2": "hop gets an unironic bounce",
+    "v3": "needle-drop hand lands on a teammate's head — becomes a DJ scratch on them."
+   }
+  },
+  "fatcult-01": {
+   "id": "fatcult-01",
+   "name": "FatCult 01",
+   "roster_name": "FatCult 01",
+   "nickname": "Mama Cult",
+   "team": "Carolina Clothed's",
+   "positions": "bench / Line starter",
+   "moves": {
+    "td": {
+     "id": "fatcult-01:td",
+     "name": "The Commune Sway",
+     "detail": "arms wide, sways like leading a very chill ceremony, beckons everyone in.",
+     "sources": [
+      "R04 swaying arms"
+     ]
+    },
+    "bb": {
+     "id": "fatcult-01:bb",
+     "name": "The group-hug call",
+     "trigger": "after a score",
+     "detail": "opens her arms until two teammates accept.",
+     "sources": [
+      "R03 gesture"
+     ]
+    }
+   },
+   "jump": "earth-mother hop — grounded, warm, lands soft. [R06, heavy-soft]",
+   "spin": "R09 spin, skirts-and-calm, a slow revolution.",
+   "physics": {
+    "v1": "sway continues into the huddle — she's still swaying at the play call",
+    "v2": "Hard preset — the beckon bounces invitingly",
+    "v3": "the hug call IS contact — physics decides who gets hugged first."
+   }
+  },
+  "skater": {
+   "id": "skater",
+   "name": "Skater",
+   "roster_name": "Skater",
+   "nickname": "Kickflip",
+   "team": "Carolina Clothed's",
+   "positions": "rotation / RB starter",
+   "moves": {
+    "td": {
+     "id": "skater:td",
+     "name": "The Kickflip",
+     "detail": "mimes popping a board, \"lands\" it, rolls away on air.",
+     "sources": [
+      "CMU BUILD — skate subject"
+     ]
+    },
+    "bb": {
+     "id": "skater:bb",
+     "name": "fingerboard on the scorer's shoulder: tiny ollie mime, huge grin",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "CA gesture"
+     ]
+    }
+   },
+   "jump": "ollie — knees yanked to chest, board or no board. [CMU BUILD]",
+   "spin": "R09 spin becomes a 360 shove-it — feet shuffle the full circle.",
+   "physics": {
+    "v1": "the \"landing\" rolls out — momentum carries her three steps",
+    "v2": "ollie bounces on touchdown",
+    "v3": "rolls THROUGH the huddle — contact slalom, never the same line twice."
+   }
+  },
+  "tennis": {
+   "id": "tennis",
+   "name": "Tennis",
+   "roster_name": "Tennis",
+   "nickname": "Ace",
+   "team": "Carolina Clothed's",
+   "positions": "rotation / TE starter",
+   "moves": {
+    "td": {
+     "id": "tennis:td",
+     "name": "The Trophy Kiss",
+     "detail": "mimes the tennis trophy lift, kisses it, holds it for the cameras.",
+     "sources": [
+      "R06 lift base"
+     ]
+    },
+    "bb": {
+     "id": "tennis:bb",
+     "name": "The serve-toss fist pump",
+     "trigger": "after a score",
+     "detail": "tosses an invisible ball, \"serves\" a fist pump.",
+     "sources": [
+      "CA"
+     ]
+    }
+   },
+   "jump": "serve jump — up on toes, arm at full stretch. [R06 standing jump, tall]",
+   "spin": "R09 spin with a backhand follow-through finish.",
+   "physics": {
+    "v1": "trophy lift settles with whites-and-polish neatness",
+    "v2": "fist pump bounces — game, set, bounce",
+    "v3": "backhand finish brushes a teammate — becomes a doubles high-five."
+   }
+  },
+  "fatwhite-01": {
+   "id": "fatwhite-01",
+   "name": "FatWhite 01",
+   "roster_name": "FatWhite 01",
+   "nickname": "Big Whit",
+   "team": "Carolina Clothed's",
+   "positions": "rotation / Line starter",
+   "moves": {
+    "td": {
+     "id": "fatwhite-01:td",
+     "name": "The Snowplow",
+     "detail": "arms out like a plow, shuffles forward clearing an invisible lane, then dusts her hands.",
+     "sources": [
+      "R06 squat-shuffle base"
+     ]
+    },
+    "bb": {
+     "id": "fatwhite-01:bb",
+     "name": "The plow stance",
+     "trigger": "after a block",
+     "detail": "feet wide, \"this lane is closed.\"",
+     "sources": [
+      "CA"
+     ]
+    }
+   },
+   "jump": "line jump — up, out, down, done. [R06, heavy]",
+   "spin": "R09 spin — the plow turns, slowly, everything gives way.",
+   "physics": {
+    "v1": "shuffle settles in rolling waves",
+    "v2": "dust-off with Hard bounce",
+    "v3": "the plow is a contact machine — the spin moves whoever it touches, gently, inevitably."
+   }
+  },
+  "soucent-m-01": {
+   "id": "soucent-m-01",
+   "name": "SouCent M 01",
+   "roster_name": "SouCent M 01",
+   "nickname": "Mama South",
+   "team": "Carolina Clothed's",
+   "positions": "rotation / Line starter",
+   "moves": {
+    "td": {
+     "id": "soucent-m-01:td",
+     "name": "The Cookout Slide",
+     "detail": "the electric-slide step every auntie knows, done with total authority.",
+     "sources": [
+      "CA dance — the slide"
+     ]
+    },
+    "bb": {
+     "id": "soucent-m-01:bb",
+     "name": "The plate pass",
+     "trigger": "after a score",
+     "detail": "mimes handing a plate to the scorer, \"eat, baby.\"",
+     "sources": [
+      "R03 gesture"
+     ]
+    }
+   },
+   "jump": "slide-hop — up and one step over, mid-dance. [R06]",
+   "spin": "R09 spin that lands back in the slide, seamless.",
+   "physics": {
+    "v1": "the slide never fully stops — she's sliding into the next formation",
+    "v2": "plate pass with a bounce — gravy stays ON, somehow",
+    "v3": "pulls the nearest teammate into the slide — the line grows."
+   }
+  },
+  "genhot-01": {
+   "id": "genhot-01",
+   "name": "GenHot 01",
+   "roster_name": "GenHot 01",
+   "nickname": "Genny",
+   "team": "Carolina Clothed's",
+   "positions": "rotation / power-extra starter",
+   "moves": {
+    "td": {
+     "id": "genhot-01:td",
+     "name": "The Influencer",
+     "detail": "ring-light pose sequence: duck-face is banned, so it's power poses + a wink + the product-point (points at the ball like she's selling it).",
+     "sources": [
+      "R04 selfies base"
+     ]
+    },
+    "bb": {
+     "id": "genhot-01:bb",
+     "name": "The story post",
+     "trigger": "after a score",
+     "detail": "frames the moment with her fingers, \"captures\" it, blows it a kiss.",
+     "sources": [
+      "CA gesture"
+     ]
+    }
+   },
+   "jump": "photo jump — freezes at the top in a pose, somehow. [R06 standing jump, held]",
+   "spin": "R09 spin, hair arranged by the spin itself.",
+   "physics": {
+    "v1": "the frozen top-pose wobbles — physics refuses to freeze",
+    "v2": "kiss-blow bounces — the story gets likes",
+    "v3": "frames a TEAMMATE instead — contact: they pose, she \"posts.\""
+   }
+  },
+  "eastsa-03": {
+   "id": "eastsa-03",
+   "name": "EastSA 03",
+   "roster_name": "EastSA 03",
+   "nickname": "Eastside Liz",
+   "team": "Carolina Clothed's",
+   "positions": "rotation / power-extra starter",
+   "moves": {
+    "td": {
+     "id": "eastsa-03:td",
+     "name": "The Lowrider Bounce",
+     "detail": "hydraulics mime: crouch, pop, crouch, pop, like the car she arrived in.",
+     "sources": [
+      "R06 squat sequence",
+      "rhythmic"
+     ]
+    },
+    "bb": {
+     "id": "eastsa-03:bb",
+     "name": "The Eastside point",
+     "trigger": "after a score",
+     "detail": "two fingers up for the neighborhood, chin up.",
+     "sources": [
+      "R04 pointing-and-cheering"
+     ]
+    }
+   },
+   "jump": "hydraulics hop — three bounces, each higher. [R06]",
+   "spin": "R09 spin with a lowrider lean — body angled like the car on three wheels.",
+   "physics": {
+    "v1": "the bounce rhythm fights the jiggle rhythm — two beats sync and unsync, never the same",
+    "v2": "Hard preset — full hydraulic chaos",
+    "v3": "leans INTO a teammate at the spin's low point — shared lean, both recover styling."
+   }
+  },
+  "princess": {
+   "id": "princess",
+   "name": "Princess",
+   "roster_name": "Princess",
+   "nickname": "Her Highness",
+   "team": "Carolina Clothed's",
+   "positions": "rotation / bench",
+   "moves": {
+    "td": {
+     "id": "princess:td",
+     "name": "The Curtsy",
+     "detail": "a full royal curtsy in the end zone, then a pageant wave, both sides.",
+     "sources": [
+      "R03 wave",
+      "CA curtsy"
+     ]
+    },
+    "bb": {
+     "id": "princess:bb",
+     "name": "accepts \"flowers\" from the crowd mime, cradles them, dabs a happy tear",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "CA gesture"
+     ]
+    }
+   },
+   "jump": "tiara hop — tiny, perfect, both feet together. [R06, small]",
+   "spin": "R09 spin like a music-box dancer — one slow, perfect turn.",
+   "physics": {
+    "v1": "the curtsy settles with trained grace — one hem sway",
+    "v2": "pageant wave bounces — royalty, but make it sporty",
+    "v3": "curtsies INTO a bowing teammate — contact becomes a royal receiving line."
+   }
+  },
+  "golfer": {
+   "id": "golfer",
+   "name": "Golfer",
+   "roster_name": "Golfer",
+   "nickname": "Birdie",
+   "team": "Carolina Clothed's",
+   "positions": "rotation / bench",
+   "moves": {
+    "td": {
+     "id": "golfer:td",
+     "name": "The Hole-in-One",
+     "detail": "mimes the putt, watches it roll... drops! Fist pump, visor tip.",
+     "sources": [
+      "CA build"
+     ]
+    },
+    "bb": {
+     "id": "golfer:bb",
+     "name": "The golf clap",
+     "trigger": "after a score",
+     "detail": "quiet little clap, for herself, very proper.",
+     "sources": [
+      "R04 clapping",
+      "small"
+     ]
+    }
+   },
+   "jump": "the 18th-green leap — one fist-up jump, hat in hand. [R06 standing jump]",
+   "spin": "R09 spin with a driver follow-through finish.",
+   "physics": {
+    "v1": "the putt-watch lean settles slowly — suspense physics",
+    "v2": "fist pump with a bounce — too loud for golf, perfect for here",
+    "v3": "driver finish clips a teammate's cap — visor exchange, both tip and go. ---"
+   }
+  },
+  "ana-amari": {
+   "id": "ana-amari",
+   "name": "Ana Amari",
+   "roster_name": "Ana Amari",
+   "nickname": "Captain Ana",
+   "team": "Overwatch Squad",
+   "positions": "PG / QB, squad captain",
+   "moves": {
+    "td": {
+     "id": "ana-amari:td",
+     "name": "The Captain's Orders",
+     "detail": "points two receivers into place, then a crisp salute-shrug: job done.",
+     "sources": [
+      "R03 point-and-walk"
+     ]
+    },
+    "bb": {
+     "id": "ana-amari:bb",
+     "name": "The sniper's calm",
+     "trigger": "after an assist",
+     "detail": "one finger up, \"one\" — counting her assists like targets.",
+     "sources": [
+      "CA gesture"
+     ]
+    }
+   },
+   "jump": "veteran's hop — efficient, nothing wasted. [R06]",
+   "spin": "R09 spin with a healer's dart-check over her shoulder.",
+   "physics": {
+    "v1": "salute settles crisp — military neat",
+    "v2": "even Ana gets a bounce on the count",
+    "v3": "points THROUGH a teammate — they move where she points, contact becomes choreography."
+   }
+  },
+  "widowmaker": {
+   "id": "widowmaker",
+   "name": "Widowmaker",
+   "roster_name": "Widowmaker",
+   "nickname": "The Widow",
+   "team": "Overwatch Squad",
+   "positions": "SG / WR",
+   "moves": {
+    "td": {
+     "id": "widowmaker:td",
+     "name": "The Spider Pose",
+     "detail": "one leg up along the goalpost, slow head turn, ice cold.",
+     "sources": [
+      "CMU BUILD — contortion subject"
+     ]
+    },
+    "bb": {
+     "id": "widowmaker:bb",
+     "name": "The scope mime",
+     "trigger": "after a three",
+     "detail": "one eye closed, finger-scope at the rim, \"one shot.\"",
+     "sources": [
+      "CA"
+     ]
+    }
+   },
+   "jump": "ballet leap — she was a dancer; the leap is art. [CMU BUILD]",
+   "spin": "R09 spin en pointe energy — ballerina turn with a sniper's stop.",
+   "physics": {
+    "v1": "the pose holds with inhuman stillness — one hair strand moves",
+    "v2": "scope mime recoils soft",
+    "v3": "leg-up pose uses a teammate AS the goalpost when the post is far — contact decides which."
+   }
+  },
+  "pharah": {
+   "id": "pharah",
+   "name": "Pharah",
+   "roster_name": "Pharah",
+   "nickname": "The Rocket",
+   "team": "Overwatch Squad",
+   "positions": "SF / Line, armoured",
+   "moves": {
+    "td": {
+     "id": "pharah:td",
+     "name": "The Rocket Jump",
+     "detail": "crouches, \"launches\" (jump), hovers a beat with jet arms, lands in a hero pose.",
+     "sources": [
+      "R06 standing jump",
+      "hover hold"
+     ]
+    },
+    "bb": {
+     "id": "pharah:bb",
+     "name": "The barrage point",
+     "trigger": "after a block",
+     "detail": "points at the sky, \"rain from above,\" smirks.",
+     "sources": [
+      "R04 pointing-and-cheering"
+     ]
+    }
+   },
+   "jump": "the highest jump on the squad — armor and all. [R06 standing jump, big]",
+   "spin": "R09 spin with jet-turn arms.",
+   "physics": {
+    "v1": "landing is armor-heavy — small bounce, big settle",
+    "v2": "hover wobbles — jets sputter with jiggle",
+    "v3": "launches OFF a teammate's shoulder boost when one's near — contact decides the launch pad."
+   }
+  },
+  "brigitte": {
+   "id": "brigitte",
+   "name": "Brigitte",
+   "roster_name": "Brigitte",
+   "nickname": "Brig",
+   "team": "Overwatch Squad",
+   "positions": "PF / TE",
+   "moves": {
+    "td": {
+     "id": "brigitte:td",
+     "name": "The Shield Bash Bash",
+     "detail": "mimes a shield bash, then bashes the air twice more because it's fun.",
+     "sources": [
+      "R05 defending base"
+     ]
+    },
+    "bb": {
+     "id": "brigitte:bb",
+     "name": "The armor pat",
+     "trigger": "after a score",
+     "detail": "knocks her own chest twice, \"still standing.\"",
+     "sources": [
+      "CA"
+     ]
+    }
+   },
+   "jump": "shield-leap — up behind an invisible shield. [R06]",
+   "spin": "R09 spin with a mace-swing follow-through (mime).",
+   "physics": {
+    "v1": "bash lands with armor weight — straps and hair settle",
+    "v2": "chest-knock bounces — the armor's padded, she feels nothing",
+    "v3": "bashes INTO a teammate's shield-bash — double bash, both stagger one step, physics calls it a draw."
+   }
+  },
+  "zarya": {
+   "id": "zarya",
+   "name": "Zarya",
+   "roster_name": "Zarya",
+   "nickname": "The Bear",
+   "team": "Overwatch Squad",
+   "positions": "C / Line, biggest build on the squad",
+   "moves": {
+    "td": {
+     "id": "zarya:td",
+     "name": "The Weightlifter",
+     "detail": "mimes cleaning an enormous weight overhead, holds it, drops it, ROARS.",
+     "sources": [
+      "R06 squat-lift base"
+     ]
+    },
+    "bb": {
+     "id": "zarya:bb",
+     "name": "flexes one arm, kisses the bicep, points at the rim: \"mine.\"",
+     "trigger": "after a rebound",
+     "detail": "",
+     "sources": [
+      "R06 biceps pose"
+     ]
+    }
+   },
+   "jump": "strongwoman jump — the floor files a complaint. [R06, heavy]",
+   "spin": "R09 spin — a revolving door of muscle.",
+   "physics": {
+    "v1": "the \"weight drop\" shakes her settle for a full second",
+    "v2": "Hard preset — the roar has visible physics",
+    "v3": "the spin is a moving wall — contact moves everyone equally, which is to say, her way."
+   }
+  },
+  "mercy": {
+   "id": "mercy",
+   "name": "Mercy",
+   "roster_name": "Mercy",
+   "nickname": "Doc",
+   "team": "Overwatch Squad",
+   "positions": "bench / starter",
+   "moves": {
+    "td": {
+     "id": "mercy:td",
+     "name": "The Guardian Descent",
+     "detail": "arms spread like wings, slow-motion float down from a hop, staff-salute.",
+     "sources": [
+      "CMU BUILD — float"
+     ]
+    },
+    "bb": {
+     "id": "mercy:bb",
+     "name": "The check-up",
+     "trigger": "after a score",
+     "detail": "mimes checking the scorer's pulse, gives a thumbs up.",
+     "sources": [
+      "R03 gesture"
+     ]
+    }
+   },
+   "jump": "float hop — hangs, descends slow (her brand: gravity negotiates). [CMU BUILD]",
+   "spin": "R09 spin with a wing-sweep turn.",
+   "physics": {
+    "v1": "descent settles feather-soft",
+    "v2": "thumbs-up with a gentle bounce — bedside manner, sporty edition",
+    "v3": "floats INTO a hurt-feeling teammate — pulse check becomes real comfort contact."
+   }
+  },
+  "symmetra": {
+   "id": "symmetra",
+   "name": "Symmetra",
+   "roster_name": "Symmetra",
+   "nickname": "The Architect",
+   "team": "Overwatch Squad",
+   "positions": "bench / starter",
+   "moves": {
+    "td": {
+     "id": "symmetra:td",
+     "name": "The Geometry",
+     "detail": "builds invisible shapes in the air: triangle, square, perfect circle, steps through the circle.",
+     "sources": [
+      "CA gesture build"
+     ]
+    },
+    "bb": {
+     "id": "symmetra:bb",
+     "name": "The turret point",
+     "trigger": "after an assist",
+     "detail": "places three invisible turrets with three crisp points.",
+     "sources": [
+      "R03"
+     ]
+    }
+   },
+   "jump": "precise hop — measured, symmetrical, lands on the exact spot. [R06]",
+   "spin": "R09 spin at a perfect 360 — she measured it.",
+   "physics": {
+    "v1": "even perfection settles — one strand out of place, she fixes it",
+    "v2": "circle-step bounces — geometry with jiggle",
+    "v3": "the circle \"portal\" — a teammate steps through it with her: contact makes it a duo move."
+   }
+  },
+  "sojourn": {
+   "id": "sojourn",
+   "name": "Sojourn",
+   "roster_name": "Sojourn",
+   "nickname": "The Railgun",
+   "team": "Overwatch Squad",
+   "positions": "bench / RB starter",
+   "moves": {
+    "td": {
+     "id": "sojourn:td",
+     "name": "The Slide",
+     "detail": "a full-speed slide across the end zone on her knees, arm cannon pointed back.",
+     "sources": [
+      "CMU BUILD — slide"
+     ]
+    },
+    "bb": {
+     "id": "sojourn:bb",
+     "name": "The overclock point",
+     "trigger": "after a fast-break",
+     "detail": "arm out, charges, \"fires\" a finger beam at the scoreboard.",
+     "sources": [
+      "CA"
+     ]
+    }
+   },
+   "jump": "cyber-leg spring jump — too much bounce, on purpose. [R06 standing jump, springy]",
+   "spin": "R09 spin mid-slide — she spins WHILE sliding.",
+   "physics": {
+    "v1": "the slide's end is all physics — distance varies every time",
+    "v2": "spring jump overshoots — she styles it out",
+    "v3": "slide slaloms teammates' legs — contact map is different every play."
+   }
+  },
+  "illari": {
+   "id": "illari",
+   "name": "Illari",
+   "roster_name": "Illari",
+   "nickname": "The Sun",
+   "team": "Overwatch Squad",
+   "positions": "bench / starter",
+   "moves": {
+    "td": {
+     "id": "illari:td",
+     "name": "The Sunrise",
+     "detail": "rises from a crouch with arms opening like dawn, chin to the sky.",
+     "sources": [
+      "R06 squat-to-stand",
+      "CA arms"
+     ]
+    },
+    "bb": {
+     "id": "illari:bb",
+     "name": "The solar flare",
+     "trigger": "after a three",
+     "detail": "both hands burst open from her chest outward.",
+     "sources": [
+      "CA"
+     ]
+    }
+   },
+   "jump": "dawn leap — slow up, glowing pause, down. [CMU BUILD]",
+   "spin": "R09 spin with a sun-ray arm finish.",
+   "physics": {
+    "v1": "the rise settles like light — gradual, warm",
+    "v2": "flare bursts with bounce",
+    "v3": "sunrise next to a teammate — her arms open around them: contact becomes an embrace shape."
+   }
+  },
+  "junker-queen": {
+   "id": "junker-queen",
+   "name": "Junker Queen",
+   "roster_name": "Junker Queen",
+   "nickname": "The Queen of Junkertown",
+   "team": "Overwatch Squad",
+   "positions": "bench / Line",
+   "moves": {
+    "td": {
+     "id": "junker-queen:td",
+     "name": "The Knife Throw",
+     "detail": "mimes throwing her knife, \"pulls\" it back by the magnet, catches it, grins at the crowd.",
+     "sources": [
+      "CA build"
+     ]
+    },
+    "bb": {
+     "id": "junker-queen:bb",
+     "name": "The axe mime",
+     "trigger": "after a score",
+     "detail": "chops the air twice, rests the \"axe\" on her shoulder, dares anyone.",
+     "sources": [
+      "R05 defending base variant"
+     ]
+    }
+   },
+   "jump": "punk leap — boots up, knees bent, loud. [R06]",
+   "spin": "R09 spin with a knife-hand sweep.",
+   "physics": {
+    "v1": "knife \"return\" wobbles her whole arm — magnet physics",
+    "v2": "axe chops bounce her braids and belt",
+    "v3": "pulls the knife back THROUGH a gap in teammates — the catch hand bumps the last one: contact tax."
+   }
+  },
+  "sombra": {
+   "id": "sombra",
+   "name": "Sombra",
+   "roster_name": "Sombra",
+   "nickname": "The Ghost",
+   "team": "Overwatch Squad",
+   "positions": "rotation / WR starter",
+   "moves": {
+    "td": {
+     "id": "sombra:td",
+     "name": "The Vanish",
+     "detail": "waves, \"disappears\" (drops into a crouch behind her own hands), pops up two steps left. Boop on the nearest nose.",
+     "sources": [
+      "CA build"
+     ]
+    },
+    "bb": {
+     "id": "sombra:bb",
+     "name": "The hack",
+     "trigger": "after a steal",
+     "detail": "types on an invisible keyboard over the ball, \"boop,\" walks off.",
+     "sources": [
+      "CA gesture"
+     ]
+    }
+   },
+   "jump": "translocator hop — tosses an invisible beacon, \"blinks\" a step, catches herself. [CMU BUILD]",
+   "spin": "R09 spin that ends facing the WRONG way — on purpose. Probably.",
+   "physics": {
+    "v1": "the pop-up lands loose — she's laughing, it shows",
+    "v2": "boop with a bounce — the booped nose's owner bounces too",
+    "v3": "the vanish uses teammates as cover — contact decides where she reappears. ---"
+   }
+  },
+  "ayane": {
+   "id": "ayane",
+   "name": "Ayane",
+   "roster_name": "Ayane",
+   "nickname": "The Violet",
+   "team": "Dead or Alive Squad",
+   "positions": "PG / RB, fastest on the squad",
+   "moves": {
+    "td": {
+     "id": "ayane:td",
+     "name": "The Kunai Flicker",
+     "detail": "two strikes too fast to see, then stillness, like she never moved.",
+     "sources": [
+      "CMU BUILD — martial-arts subject"
+     ]
+    },
+    "bb": {
+     "id": "ayane:bb",
+     "name": "she's already back on defense. The celebration is a single sharp nod mid-sprint",
+     "trigger": "after a steal",
+     "detail": "",
+     "sources": [
+      "R06 run"
+     ]
+    }
+   },
+   "jump": "ninja flip-leap — full front flip, silent landing. [CMU BUILD]",
+   "spin": "R09 spin is a blur — three turns read as one.",
+   "physics": {
+    "v1": "silent landing — physics almost has nothing to do; one ribbon settles",
+    "v2": "the flicker bounces her ponytail twice",
+    "v3": "nod-sprint weaves the huddle — ghost contact, touches no one, passes everyone."
+   }
+  },
+  "kasumi": {
+   "id": "kasumi",
+   "name": "Kasumi",
+   "roster_name": "Kasumi",
+   "nickname": "The Kunoichi",
+   "team": "Dead or Alive Squad",
+   "positions": "SG / QB, squad captain",
+   "moves": {
+    "td": {
+     "id": "kasumi:td",
+     "name": "The Petal Fall",
+     "detail": "soft hand wave, petals mime, gentle spin — the kindest dance on a fighting team.",
+     "sources": [
+      "CA dance"
+     ]
+    },
+    "bb": {
+     "id": "kasumi:bb",
+     "name": "the captain's bow to the scorer, small and sincere",
+     "trigger": "after an assist",
+     "detail": "",
+     "sources": [
+      "R03 gesture"
+     ]
+    }
+   },
+   "jump": "float-leaf leap — rises, drifts, lands like a petal. [CMU BUILD]",
+   "spin": "R09 spin, petals energy — slow start, soft stop.",
+   "physics": {
+    "v1": "petal physics: she settles in stages, like falling leaves",
+    "v2": "bow with a bounce — grace plus sport",
+    "v3": "spins a teammate INTO the petal fall — they land together, bow together."
+   }
+  },
+  "mila": {
+   "id": "mila",
+   "name": "Mila",
+   "roster_name": "Mila",
+   "nickname": "The Bass",
+   "team": "Dead or Alive Squad",
+   "positions": "SF / WR, MMA heart",
+   "moves": {
+    "td": {
+     "id": "mila:td",
+     "name": "The Ground-and-Pound (clean)",
+     "detail": "drops, two mime strikes to the turf, springs up with a grin.",
+     "sources": [
+      "R05 defending base"
+     ]
+    },
+    "bb": {
+     "id": "mila:bb",
+     "name": "The MMA bow",
+     "trigger": "after a score",
+     "detail": "gloves-up guard, little bounce, respect nod.",
+     "sources": [
+      "R06 bounce base"
+     ]
+    }
+   },
+   "jump": "sprawl-to-jump — drops and explodes up. [CMU BUILD]",
+   "spin": "R09 spin with a guard-up finish.",
+   "physics": {
+    "v1": "turf strikes shake her settle out",
+    "v2": "guard bounce is her idle — physics just amplifies it",
+    "v3": "pounds the turf NEXT to a teammate — the bounce reaches them through the floor."
+   }
+  },
+  "tina-armstrong": {
+   "id": "tina-armstrong",
+   "name": "Tina Armstrong",
+   "roster_name": "Tina Armstrong",
+   "nickname": "The Superstar",
+   "team": "Dead or Alive Squad",
+   "positions": "PF / TE, wrestler power",
+   "moves": {
+    "td": {
+     "id": "tina-armstrong:td",
+     "name": "The Ring Entrance",
+     "detail": "climbs an invisible turnbuckle, arms wide, plays the crowd side to side, points at the sky.",
+     "sources": [
+      "R04 pointing-and-cheering"
+     ]
+    },
+    "bb": {
+     "id": "tina-armstrong:bb",
+     "name": "The wrestler flex + finger point at the next defender",
+     "trigger": "after a score",
+     "detail": "\"you're next.\"",
+     "sources": [
+      "R06 biceps pose"
+     ]
+    }
+   },
+   "jump": "top-rope leap — big air, big landing, bigger noise. [R06 standing jump, big]",
+   "spin": "R09 spin into a lariat mime.",
+   "physics": {
+    "v1": "turnbuckle climb wobbles — ropes are physics too",
+    "v2": "top-rope landing: the ring \"shakes\" through her body",
+    "v3": "points at a defender — if she's close, the lariat spin brushes her: contact promo."
+   }
+  },
+  "rachel": {
+   "id": "rachel",
+   "name": "Rachel",
+   "roster_name": "Rachel",
+   "nickname": "The Hunter",
+   "team": "Dead or Alive Squad",
+   "positions": "C / Line, tallest on the squad",
+   "moves": {
+    "td": {
+     "id": "rachel:td",
+     "name": "The War Hammer Rest",
+     "detail": "mimes planting a huge hammer head-down, leans on it, surveys the field like a battlefield.",
+     "sources": [
+      "R05 defending base",
+      "heavy"
+     ]
+    },
+    "bb": {
+     "id": "rachel:bb",
+     "name": "The hammer mime again",
+     "trigger": "after a block",
+     "detail": "one slow overhead swing at the memory of the shot.",
+     "sources": [
+      "CA"
+     ]
+    }
+   },
+   "jump": "hunter's bound — long, low, weapon-ready. [CMU BUILD]",
+   "spin": "R09 spin, hammer arc — everyone gives it room.",
+   "physics": {
+    "v1": "hammer-plant thuds through her frame",
+    "v2": "the lean settles — hammer \"holds\" her weight",
+    "v3": "the arc's room is real: contact pushes the circle wider."
+   }
+  },
+  "honoka": {
+   "id": "honoka",
+   "name": "Honoka",
+   "roster_name": "Honoka",
+   "nickname": "The Sweetheart",
+   "team": "Dead or Alive Squad",
+   "positions": "bench / starter",
+   "moves": {
+    "td": {
+     "id": "honoka:td",
+     "name": "The Honoka Bounce",
+     "detail": "just happy bouncing with claps, pure joy, zero choreography and all heart.",
+     "sources": [
+      "R04 clapping",
+      "R06 bounce"
+     ]
+    },
+    "bb": {
+     "id": "honoka:bb",
+     "name": "clasps her hands, squeals (mime), bounces to the scorer for a double high-five",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "R04"
+     ]
+    }
+   },
+   "jump": "happy hop — both feet, arms up, every time like the first time. [R06]",
+   "spin": "R09 spin that ends in a clap.",
+   "physics": {
+    "v1": "she is the physics demo — everything bounces, happily",
+    "v2": "Hard preset is her natural state; V2 = even more",
+    "v3": "double high-five is contact — the bounce transfers, both girls hop once together."
+   }
+  },
+  "nico": {
+   "id": "nico",
+   "name": "NiCo",
+   "roster_name": "NiCo",
+   "nickname": "The Scientist",
+   "team": "Dead or Alive Squad",
+   "positions": "bench / starter",
+   "moves": {
+    "td": {
+     "id": "nico:td",
+     "name": "The Data Check",
+     "detail": "mimes typing on a wrist device, nods at the results, one precise finger-snap.",
+     "sources": [
+      "CA gesture"
+     ]
+    },
+    "bb": {
+     "id": "nico:bb",
+     "name": "calculates: counts on her fingers, arrives at \"yes, that was optimal,\" tiny smile",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "R03 gesture"
+     ]
+    }
+   },
+   "jump": "measured hop — she computed the height first. [R06]",
+   "spin": "R09 spin at exactly 360.0 degrees — Symmetra would approve.",
+   "physics": {
+    "v1": "her settle is the shortest on the squad — efficiency",
+    "v2": "snap recoils with an unplanned bounce — she logs it",
+    "v3": "wrist-typing bumps a teammate — data says: contact, noted."
+   }
+  },
+  "momiji": {
+   "id": "momiji",
+   "name": "Momiji",
+   "roster_name": "Momiji",
+   "nickname": "The Shrine",
+   "team": "Dead or Alive Squad",
+   "positions": "bench / WR starter",
+   "moves": {
+    "td": {
+     "id": "momiji:td",
+     "name": "The Shrine Bow",
+     "detail": "a deep, graceful bow, then rises with hands pressed, serene.",
+     "sources": [
+      "R03 gesture"
+     ]
+    },
+    "bb": {
+     "id": "momiji:bb",
+     "name": "The archer's calm",
+     "trigger": "after a score",
+     "detail": "mimes drawing a bow at the sky, releases, nods.",
+     "sources": [
+      "CA"
+     ]
+    }
+   },
+   "jump": "shrine-maiden leap — sleeves and ribbons in the air. [CMU BUILD]",
+   "spin": "R09 spin, ribbons spiral.",
+   "physics": {
+    "v1": "ribbons settle last, in shrine order",
+    "v2": "bow with a bounce — serenity, plus sports",
+    "v3": "archer release \"hits\" a teammate — they clutch their chest, dramatically blessed."
+   }
+  },
+  "christie": {
+   "id": "christie",
+   "name": "Christie (Mustard)",
+   "roster_name": "Christie",
+   "nickname": "The Serpent",
+   "team": "Dead or Alive Squad",
+   "positions": "bench / Line starter, assassin speed",
+   "moves": {
+    "td": {
+     "id": "christie:td",
+     "name": "The Serpent Coil",
+     "detail": "body-roll wave from feet to head, ends coiled, still, dangerous.",
+     "sources": [
+      "CMU BUILD — dance subject"
+     ]
+    },
+    "bb": {
+     "id": "christie:bb",
+     "name": "The coil again, smaller",
+     "trigger": "after a steal",
+     "detail": "she was never where the ball-handler looked.",
+     "sources": [
+      "CA"
+     ]
+    }
+   },
+   "jump": "strike leap — zero wind-up, all snap. [CMU BUILD]",
+   "spin": "R09 spin is a coil-turn — body leads, head last, snake-style.",
+   "physics": {
+    "v1": "the wave keeps one ripple after the stop",
+    "v2": "coil with Hard jiggle — the wave doubles back",
+    "v3": "coils AROUND a teammate's space — contact slalom, serpent edition. ---"
+   }
+  },
+  "ada-wong": {
+   "id": "ada-wong",
+   "name": "Ada Wong",
+   "roster_name": "Ada Wong",
+   "nickname": "The Spy in Red",
+   "team": "Resident Evil Squad",
+   "positions": "PG / QB",
+   "moves": {
+    "td": {
+     "id": "ada-wong:td",
+     "name": "The Grapple Exit",
+     "detail": "mimes firing a grapple gun at the sky, \"zips\" two steps up-line, lands in a runway pose.",
+     "sources": [
+      "CA build"
+     ]
+    },
+    "bb": {
+     "id": "ada-wong:bb",
+     "name": "the Ada smirk + slow sunglasses mime (puts on invisible shades, in a red dress, at a basketball game — the confidence is the point)",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "CA gesture"
+     ]
+    }
+   },
+   "jump": "grapple leap — up at an angle, like the wire pulls her. [CMU BUILD]",
+   "spin": "R09 spin in a heel-turn — spy elegance.",
+   "physics": {
+    "v1": "the \"zip\" overshoots a step — wire physics",
+    "v2": "shades mime with a bounce — cool, but human",
+    "v3": "runway pose bumps a defender's shoulder on the way past — she never looks back."
+   }
+  },
+  "jill-valentine": {
+   "id": "jill-valentine",
+   "name": "Jill Valentine",
+   "roster_name": "Jill Valentine",
+   "nickname": "The Master of Unlocking",
+   "team": "Resident Evil Squad",
+   "positions": "SG / RB, squad captain",
+   "moves": {
+    "td": {
+     "id": "jill-valentine:td",
+     "name": "The S.T.A.R.S. Salute",
+     "detail": "crisp salute, then the captain's call: points the team back into formation.",
+     "sources": [
+      "R03 point-and-walk"
+     ]
+    },
+    "bb": {
+     "id": "jill-valentine:bb",
+     "name": "The lockpick mime",
+     "trigger": "after a score",
+     "detail": "kneels, \"unlocks\" the moment, stands with the ball like a prize.",
+     "sources": [
+      "CA build"
+     ]
+    }
+   },
+   "jump": "tactical leap — dive-roll energy, up and ready. [CMU BUILD]",
+   "spin": "R09 spin with a shoulder-check finish.",
+   "physics": {
+    "v1": "salute settles regulation-crisp",
+    "v2": "lockpick kneel bounces once — knees forgive",
+    "v3": "formation point is contact choreography: the team moves as she points."
+   }
+  },
+  "claire-redfield": {
+   "id": "claire-redfield",
+   "name": "Claire Redfield",
+   "roster_name": "Claire Redfield",
+   "nickname": "The Survivor",
+   "team": "Resident Evil Squad",
+   "positions": "SF / WR",
+   "moves": {
+    "td": {
+     "id": "claire-redfield:td",
+     "name": "The Ponytail Whip",
+     "detail": "grabs her ponytail, whips it around, biker-jacket shrug, grin.",
+     "sources": [
+      "CA dance build"
+     ]
+    },
+    "bb": {
+     "id": "claire-redfield:bb",
+     "name": "The jacket tug",
+     "trigger": "after a score",
+     "detail": "pulls her jacket straight, chin up, \"let's go.\"",
+     "sources": [
+      "CA gesture"
+     ]
+    }
+   },
+   "jump": "biker hop — boots, attitude, air. [R06]",
+   "spin": "R09 spin with a ponytail helicopter finish.",
+   "physics": {
+    "v1": "ponytail settles in a full arc — it's a physics bone with star billing",
+    "v2": "whip with Hard preset — the ponytail nearly takes off",
+    "v3": "helicopter finish brushes the nearest face — contact comedy, every game."
+   }
+  },
+  "ashley-graham": {
+   "id": "ashley-graham",
+   "name": "Ashley Graham",
+   "roster_name": "Ashley Graham",
+   "nickname": "The First Daughter",
+   "team": "Resident Evil Squad",
+   "positions": "PF / starter-rotation",
+   "moves": {
+    "td": {
+     "id": "ashley-graham:td",
+     "name": "The Rescue Wave",
+     "detail": "waves both arms high like signaling a helicopter, then realizes she scored and does a happy spin.",
+     "sources": [
+      "R04 swaying arms"
+     ]
+    },
+    "bb": {
+     "id": "ashley-graham:bb",
+     "name": "clasps her hands, looks around like \"did everyone see that?!\", beams",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "R04 pointing-and-cheering"
+     ]
+    }
+   },
+   "jump": "startled hop — hands up, delighted. [R06]",
+   "spin": "R09 spin, happy and slightly dizzy.",
+   "physics": {
+    "v1": "the wave keeps going — arms settle last",
+    "v2": "happy spin wobbles dizzy — real balance",
+    "v3": "waves INTO a teammate — the wave becomes a hug mid-signal."
+   }
+  },
+  "sheva-alomar": {
+   "id": "sheva-alomar",
+   "name": "Sheva Alomar",
+   "roster_name": "Sheva Alomar",
+   "nickname": "The Partner",
+   "team": "Resident Evil Squad",
+   "positions": "C / TE",
+   "moves": {
+    "td": {
+     "id": "sheva-alomar:td",
+     "name": "The Partner Check",
+     "detail": "fist-bumps the air twice (one for her, one for her partner), then the BSAA salute.",
+     "sources": [
+      "R04 fist-up"
+     ]
+    },
+    "bb": {
+     "id": "sheva-alomar:bb",
+     "name": "The co-op lift mime",
+     "trigger": "after an assist",
+     "detail": "crouches, \"boosts\" the scorer up again in celebration.",
+     "sources": [
+      "R06 squat base"
+     ]
+    }
+   },
+   "jump": "commando leap — clean, low, fast. [CMU BUILD]",
+   "spin": "R09 spin, tactical and tight.",
+   "physics": {
+    "v1": "salute settle, soldier-neat",
+    "v2": "boost mime bounces — the scorer \"lands\" twice",
+    "v3": "the air fist-bump finds a real fist when a teammate's close — contact completes the move. ---"
+   }
+  },
+  "reina": {
+   "id": "reina",
+   "name": "Reina",
+   "roster_name": "Reina",
+   "nickname": "The Lightning",
+   "team": "Fighting-Game Squad",
+   "positions": "PG / RB, Tekken",
+   "moves": {
+    "td": {
+     "id": "reina:td",
+     "name": "The Lion Stance",
+     "detail": "drops into her fighting stance, two sharp palm strikes, smirks like a villain and means it as a compliment.",
+     "sources": [
+      "CMU BUILD — martial-arts subject"
+     ]
+    },
+    "bb": {
+     "id": "reina:bb",
+     "name": "The stance again, beckoning",
+     "trigger": "after a steal",
+     "detail": "\"come get it back.\"",
+     "sources": [
+      "CA taunt"
+     ]
+    }
+   },
+   "jump": "electric hop — crackling-fast little jumps in place. [R06, fast]",
+   "spin": "R09 spin is a wind-godfist whirl — one turn, all menace.",
+   "physics": {
+    "v1": "stance strikes snap her settle short",
+    "v2": "beckon bounces with static energy",
+    "v3": "whirl brushes a defender — contact sparks the taunt early."
+   }
+  },
+  "cammy": {
+   "id": "cammy",
+   "name": "Cammy",
+   "roster_name": "Cammy",
+   "nickname": "The Bee",
+   "team": "Fighting-Game Squad",
+   "positions": "SG / WR, Street Fighter",
+   "moves": {
+    "td": {
+     "id": "cammy:td",
+     "name": "The Delta Salute",
+     "detail": "military salute, spin, salute again facing the other side. Double formation.",
+     "sources": [
+      "CA build"
+     ]
+    },
+    "bb": {
+     "id": "cammy:bb",
+     "name": "the beret tip + braid flick",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "CA gesture"
+     ]
+    }
+   },
+   "jump": "cannon-spike leap — straight up, legs tucked like her famous kick. [CMU BUILD]",
+   "spin": "R09 spin IS the spiral arrow — horizontal, drilled, perfect.",
+   "physics": {
+    "v1": "braid settles in a spiral — it learned from her",
+    "v2": "spike landing bounces once, soldier absorbs it",
+    "v3": "spiral arrow passes a teammate — braid-brush contact at speed."
+   }
+  },
+  "chun-li": {
+   "id": "chun-li",
+   "name": "Chun-Li",
+   "roster_name": "Chun-Li",
+   "nickname": "The Strongest",
+   "team": "Fighting-Game Squad",
+   "positions": "SF / QB, squad captain",
+   "moves": {
+    "td": {
+     "id": "chun-li:td",
+     "name": "The Lightning Legs (clean, iconic)",
+     "detail": "a flurry of fast kicks in place, ends in her famous pose, buns bouncing.",
+     "sources": [
+      "CMU BUILD — martial-arts subject; her kicks are THE clip this squad is built around"
+     ]
+    },
+    "bb": {
+     "id": "chun-li:bb",
+     "name": "The captain's gomen-nasai bow... no — the winner's pose",
+     "trigger": "after an assist",
+     "detail": "hands on hips, one leg out, chin up.",
+     "sources": [
+      "CA pose"
+     ]
+    }
+   },
+   "jump": "wall-jump energy — up like she kicked off the air itself. [CMU BUILD]",
+   "spin": "the spinning bird (upside-down helicopter spin, her move, kept clean and athletic). [CMU BUILD]",
+   "physics": {
+    "v1": "kick flurry ripples settle leg by leg",
+    "v2": "Hard preset — the pose pops, buns bounce (hair buns are physics bones, they swing like pendulums)",
+    "v3": "bird-spin near a teammate — the arc clears them by physics, not by scripting: sometimes it's close, crowd gasps."
+   }
+  },
+  "nina-williams": {
+   "id": "nina-williams",
+   "name": "Nina Williams",
+   "roster_name": "Nina Williams",
+   "nickname": "The Widowmaker Bride",
+   "team": "Fighting-Game Squad",
+   "positions": "PF / TE, Tekken — no relation to the Overwatch Widow",
+   "moves": {
+    "td": {
+     "id": "nina-williams:td",
+     "name": "The Cold Waltz",
+     "detail": "three slow waltz steps alone, like dancing with a ghost, ends with a hair-adjust. Ice.",
+     "sources": [
+      "CMU BUILD — dance subject"
+     ]
+    },
+    "bb": {
+     "id": "nina-williams:bb",
+     "name": "the assassin's yawn. Covers her mouth, bored, deadly",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "CA taunt"
+     ]
+    }
+   },
+   "jump": "silent leap — no sound, no wasted motion. [CMU BUILD]",
+   "spin": "R09 spin like a figure skater who fights.",
+   "physics": {
+    "v1": "waltz settles in counts of three",
+    "v2": "the yawn bounces — even ice melts a degree",
+    "v3": "waltzes THROUGH the huddle — ghost contact, partners that aren't there."
+   }
+  },
+  "sindel": {
+   "id": "sindel",
+   "name": "Sindel",
+   "roster_name": "Sindel",
+   "nickname": "The Queen of Edenia",
+   "team": "Fighting-Game Squad",
+   "positions": "C / Line, Mortal Kombat",
+   "moves": {
+    "td": {
+     "id": "sindel:td",
+     "name": "The Banshee Float",
+     "detail": "rises on her toes, hair LIFTS around her like she's underwater, arms wide, royal scream mime (silent — the league has neighbors).",
+     "sources": [
+      "CMU BUILD — float"
+     ]
+    },
+    "bb": {
+     "id": "sindel:bb",
+     "name": "The hair toss of doom",
+     "trigger": "after a block",
+     "detail": "her hair does the celebrating, she just stands there.",
+     "sources": [
+      "CA"
+     ]
+    }
+   },
+   "jump": "levitation hop — she rises, hair rises MORE. [CMU BUILD]",
+   "spin": "R09 spin, hair forms a halo ring mid-turn.",
+   "physics": {
+    "v1": "hair settle is a whole weather event — it lands in stages",
+    "v2": "Hard preset — the halo doubles in size",
+    "v3": "halo brushes everyone nearby — contact: the whole huddle gets hair-touched, bows happen."
+   }
+  },
+  "mai-shiranui": {
+   "id": "mai-shiranui",
+   "name": "Mai Shiranui",
+   "roster_name": "Mai Shiranui",
+   "nickname": "The Fan",
+   "team": "Fighting-Game Squad",
+   "positions": "bench / WR starter, KOF",
+   "moves": {
+    "td": {
+     "id": "mai-shiranui:td",
+     "name": "The Fan Flourish",
+     "detail": "opens an invisible fan, waves it twice, hip pose, fan \"snap\" shut. (Her GTA ped's selectable outfits are in BUILD_NOTES_MAI.md — the dance works in all three.)",
+     "sources": [
+      "CA dance build"
+     ]
+    },
+    "bb": {
+     "id": "mai-shiranui:bb",
+     "name": "the fan wave at the crowd + a little hop of joy",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "R04 swaying arms"
+     ]
+    }
+   },
+   "jump": "butterfly hop — light, high, ribbon-streaming. [CMU BUILD]",
+   "spin": "R09 spin — her sash and ribbons make it a fireworks show.",
+   "physics": {
+    "v1": "ribbons settle in spirals — they take their time",
+    "v2": "fan snap with Hard jiggle — the flourish flourishes",
+    "v3": "sash wraps a teammate's wrist mid-spin — unspools into a duo twirl."
+   }
+  },
+  "jade": {
+   "id": "jade",
+   "name": "Jade",
+   "roster_name": "Jade",
+   "nickname": "The Staff",
+   "team": "Fighting-Game Squad",
+   "positions": "bench / Line starter, Mortal Kombat",
+   "moves": {
+    "td": {
+     "id": "jade:td",
+     "name": "The Staff Twirl",
+     "detail": "mimes twirling her staff overhead, plants it, leans on it like a queen's scepter.",
+     "sources": [
+      "CMU BUILD — staff subject"
+     ]
+    },
+    "bb": {
+     "id": "jade:bb",
+     "name": "The Edenian nod",
+     "trigger": "after a score",
+     "detail": "staff-plant, chin high, green and regal.",
+     "sources": [
+      "CA pose"
+     ]
+    }
+   },
+   "jump": "pole-vault energy — plants the \"staff,\" swings up and over. [CMU BUILD]",
+   "spin": "R09 spin with a staff-arc overhead.",
+   "physics": {
+    "v1": "twirl keeps a half-turn of momentum in her wrists",
+    "v2": "plant bounces — the staff \"rings\"",
+    "v3": "vault clears a teammate — contact decides the vault height."
+   }
+  },
+  "tanya": {
+   "id": "tanya",
+   "name": "Tanya",
+   "roster_name": "Tanya",
+   "nickname": "The Traitor Queen",
+   "team": "Fighting-Game Squad",
+   "positions": "bench / Line starter, Mortal Kombat",
+   "moves": {
+    "td": {
+     "id": "tanya:td",
+     "name": "The Pyre Dance",
+     "detail": "flame-hand mime: palms up, \"fire\" rises, she dances around her own fire.",
+     "sources": [
+      "CA dance build"
+     ]
+    },
+    "bb": {
+     "id": "tanya:bb",
+     "name": "The kobraton point",
+     "trigger": "after a score",
+     "detail": "two fingers like fangs at the defender, hiss optional.",
+     "sources": [
+      "CA taunt"
+     ]
+    }
+   },
+   "jump": "flame leap — up like fire licking. [CMU BUILD]",
+   "spin": "R09 spin, fire-circle arms.",
+   "physics": {
+    "v1": "flame hands keep \"burning\" — fingers flicker with jiggle",
+    "v2": "Hard preset — the fire dance gets wild",
+    "v3": "dances the circle AROUND a teammate — contact orbit, they become the pyre (they love it)."
+   }
+  },
+  "jacqui-briggs": {
+   "id": "jacqui-briggs",
+   "name": "Jacqui Briggs",
+   "roster_name": "Jacqui Briggs",
+   "nickname": "The Soldier",
+   "team": "Fighting-Game Squad",
+   "positions": "bench / starter, Mortal Kombat",
+   "moves": {
+    "td": {
+     "id": "jacqui-briggs:td",
+     "name": "The Tech Check",
+     "detail": "taps both gauntlets, they \"power up,\" she shadow-boxes three fast combos.",
+     "sources": [
+      "R05 defending base",
+      "fast"
+     ]
+    },
+    "bb": {
+     "id": "jacqui-briggs:bb",
+     "name": "the gauntlet fist-bump with the scorer, sparks (mime)",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "R04 fist-up"
+     ]
+    }
+   },
+   "jump": "booster hop — gauntlets \"fire\" her up an extra foot. [R06 standing jump, boosted]",
+   "spin": "R09 spin with a tech-dash finish.",
+   "physics": {
+    "v1": "combo settle is crisp — military timing",
+    "v2": "power-up bounce — the gauntlets overshoot",
+    "v3": "fist-bump is real contact: sparks are fake, the bump is physics."
+   }
+  },
+  "julia-chang": {
+   "id": "julia-chang",
+   "name": "Julia Chang",
+   "roster_name": "Julia Chang",
+   "nickname": "The Roots",
+   "team": "Fighting-Game Squad",
+   "positions": "bench / starter, Tekken",
+   "moves": {
+    "td": {
+     "id": "julia-chang:td",
+     "name": "The Tree Plant",
+     "detail": "mimes planting a seed, \"waters\" it, spreads her arms as it \"grows\" — the nature celebration.",
+     "sources": [
+      "R03 gesture build"
+     ]
+    },
+    "bb": {
+     "id": "julia-chang:bb",
+     "name": "The reforest point",
+     "trigger": "after an assist",
+     "detail": "points at the floor, \"we grow here,\" taps her heart.",
+     "sources": [
+      "R03"
+     ]
+    }
+   },
+   "jump": "growing leap — crouch-small to tall-stretch, like a sprout in fast-forward. [R06 squat-to-stand + jump]",
+   "spin": "R09 spin with branch arms.",
+   "physics": {
+    "v1": "the \"tree\" sways after growing — wind physics",
+    "v2": "water mime bounces the sprout early",
+    "v3": "grows NEXT to a taller teammate — contact shade, she leans toward the \"sun\" (away from them)."
+   }
+  },
+  "cassie-cage": {
+   "id": "cassie-cage",
+   "name": "Cassie Cage",
+   "roster_name": "Cassie Cage",
+   "nickname": "The Sergeant",
+   "team": "Fighting-Game Squad",
+   "positions": "bench / starter, Mortal Kombat",
+   "moves": {
+    "td": {
+     "id": "cassie-cage:td",
+     "name": "The Selfie Celly",
+     "detail": "holds the ball up, mimes a selfie WITH it, blows a gum-bubble (mime), salutes the \"photo.\"",
+     "sources": [
+      "R04 selfies"
+     ]
+    },
+    "bb": {
+     "id": "cassie-cage:bb",
+     "name": "the bubble-gum pop + finger guns, both barrels, at the crowd",
+     "trigger": "after a score",
+     "detail": "",
+     "sources": [
+      "CA"
+     ]
+    }
+   },
+   "jump": "spec-ops hop — clean, tactical, gum intact. [R06]",
+   "spin": "R09 spin with a selfie-stick arc (arm out the whole turn).",
+   "physics": {
+    "v1": "the \"photo\" pose wobbles — she re-frames",
+    "v2": "finger guns recoil-bounce",
+    "v3": "selfie arm finds a teammate in frame — contact: they pose, she \"posts.\""
+   }
+  },
+  "juri-han": {
+   "id": "juri-han",
+   "name": "Juri Han",
+   "roster_name": "Juri Han",
+   "nickname": "The Spider",
+   "team": "Fighting-Game Squad",
+   "positions": "bench, Street Fighter",
+   "moves": {
+    "td": {
+     "id": "juri-han:td",
+     "name": "The Feng Shui Flicker",
+     "detail": "crouches spider-low, leg sweeps in a circle around her, rises laughing.",
+     "sources": [
+      "CMU BUILD — martial-arts subject"
+     ]
+    },
+    "bb": {
+     "id": "juri-han:bb",
+     "name": "the tongue-out taunt + leg-up stretch against the air, flexible and rude",
+     "trigger": "after a steal",
+     "detail": "",
+     "sources": [
+      "CA taunt"
+     ]
+    }
+   },
+   "jump": "spider pounce — from a crouch, sideways, claws out. [CMU BUILD]",
+   "spin": "R09 spin is a leg-sweep turn — defenders step back on instinct.",
+   "physics": {
+    "v1": "sweep keeps sliding — floor friction is her toy",
+    "v2": "stretch bounces — the rudeness has jiggle",
+    "v3": "sweep circle is contact-zoned: anyone in it gets brushed, and she laughs harder. --- ## Coverage note"
+   }
+  }
+ }
+}

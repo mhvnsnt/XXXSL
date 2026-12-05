@@ -1,0 +1,20 @@
+{
+ "files_probed": 2249,
+ "files_ok": 2246,
+ "files_error": 3,
+ "archives": 90,
+ "errors": [
+  {
+   "file": "builds/codewalker_inventory/staging/Ada-Wong-RE2_Ada_V_v1.5/Ada Wong RE2/Default Outfits/Ada.ytd",
+   "error": "ArgumentException: Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection."
+  },
+  {
+   "file": "builds/codewalker_inventory/staging/Bikini-Pack-MPFemale_bikinipackMpfemale1.0/bikinipackMpfemale1.0/mp_f_freemode_01_female_freemode_business2/jbib_diff_000_a_uni.ytd",
+   "error": "ArgumentException: Offset and length were out of bounds for the array or count is greater than the number of elements from index to the end of the source collection."
+  },
+  {
+   "file": "FiveM/Sophia/stream/mp_creaturemetadata_sophia.ymt",
+   "error": "InvalidDataException: The archive entry was compressed using an unsupported compression method."
+  }
+ ]
+}

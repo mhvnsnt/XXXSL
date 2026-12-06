@@ -96,7 +96,7 @@ adoption, four of the doc's named hunt types (valkyrie, mermaid,
 fairy/pixie, amazon) have no exact girl — the slots fill by theme,
 not by those exact types.
 
-### 5. Overwatch squad — 11 named + 1 in the pool. SHORT 7 (6 with the pool girl)
+### 5. Cairo Sphinxes (was Overwatch squad) — 11 named + 1 in the pool. SHORT 7 (6 with the pool girl)
 Named: Ana Amari (captain), Widowmaker, Mercy, Pharah, Symmetra,
 Sombra, Sojourn, Illari, Brigitte, Zarya, Junker Queen (last two in
 flight). The registry also holds **Mei** as "Overwatch pool, not
@@ -105,7 +105,7 @@ slotted" — the roster doc never counted her.
 No other Overwatch girls exist anywhere in the library — the rest is
 a hunt, not a grouping problem.
 
-### 6. Dead or Alive squad — 9 named + 2 in the pool. SHORT 9 (7 with the pool)
+### 6. Beach Queens (was Dead or Alive squad) — 9 named + 2 in the pool. SHORT 9 (7 with the pool)
 Named: Kasumi (captain), Honoka, Ayane, Mila, NiCo, Rachel, Momiji,
 Tina Armstrong, Christie. Pool (registry, not slotted): **Tsukushi**
 (DOAXVV) and **Hitomi** (DOA5 ped).
@@ -113,7 +113,7 @@ Tina Armstrong, Christie. Pool (registry, not slotted): **Tsukushi**
 Mai Shiranui is a DOA5 guest character but is rostered with Fighting —
 the roster doc flags a possible dual-roster; not counted here.
 
-### 7. Resident Evil squad — 5 named. SHORT 13 — the thinnest squad in the league
+### 7. San Antonio Stars (was Resident Evil squad) — 5 named. SHORT 13 — the thinnest squad in the league
 Named: Jill Valentine (captain), Claire Redfield, Ashley Graham,
 Ada Wong, Sheva Alomar (in flight).
 Record conflict: the registry calls **Lady Dimitrescu** "Resident Evil
@@ -122,7 +122,7 @@ played for the Hounds. One girl, two claims (see §2).
 **Verdict: 5/18. Short 13.** Two honest fits sit unassigned in the
 pool (Proposal P5) and still leave 11 — the rest is a hunt.
 
-### 8. Fighting-game squad — 12 named. SHORT 6
+### 8. Florida Fighters (was Fighting-game squad) — 12 named. SHORT 6
 Named: Chun-Li (captain), Cammy, Mai Shiranui, Cassie Cage, Nina
 Williams, Reina, Tanya, Jade, Jacqui Briggs, Sindel, Julia Chang,
 Juri Han (in flight).

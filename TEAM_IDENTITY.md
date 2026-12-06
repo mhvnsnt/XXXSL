@@ -231,14 +231,16 @@ LOGOS.md).
 
 ---
 
-## 9. OVERWATCH SQUAD — franchise squad (captain: Ana Amari)
+## 9. CAIRO SPHINXES — LOCKED Dec 6, 2026 (was Overwatch Squad; captain: Ana Amari)
+
+**RENAMED Dec 6, 2026 — see XXXSL_DEC2026_UPDATES.md.** NOT "Cairo Snipers". Colors: orange / white / dark grey STAYS, plus emerald green (4th) + bright yellow / gold. Sphinx is the mark — logos 1, 2 and 3 are sphinx.
 
 Franchise rule (LOGOS.md): original league badge in the squad's spirit —
 never the game's real logo on a jersey.
 
 | Piece | Call |
 |---|---|
-| Home colors | **PROPOSED** — orange jersey, white trim, dark-grey numbers (in-spirit hero-shooter colors). |
+| Home colors | **LOCKED Dec 6, 2026** — orange jersey, white trim, dark-grey numbers, PLUS emerald green (4th) + bright yellow / gold. |
 | Away colors | **PROPOSED** — white jersey, orange trim, grey numbers. |
 | Alternate | **PROPOSED** — dark-grey jersey, orange trim, white numbers (the "night ops" set). |
 | Wordmark font | **PROPOSED** — *Rajdhani* Bold (Google Fonts): techy future-soldier lettering, wordmark + numbers both. |
@@ -253,7 +255,9 @@ never the game's real logo on a jersey.
 
 ---
 
-## 10. DEAD OR ALIVE SQUAD — franchise squad (captain: Kasumi)
+## 10. BEACH QUEENS — LOCKED Dec 6, 2026 (was Dead or Alive Squad; captain: Kasumi)
+
+**RENAMED Dec 6, 2026 — see XXXSL_DEC2026_UPDATES.md.** 5 logos SET (see XXXSL_DEC2026_UPDATES.md §4).
 
 | Piece | Call |
 |---|---|
@@ -272,14 +276,16 @@ never the game's real logo on a jersey.
 
 ---
 
-## 11. RESIDENT EVIL SQUAD — franchise squad (captain: Jill Valentine)
+## 11. SAN ANTONIO STARS — LOCKED Dec 6, 2026 (was Resident Evil Squad; captain: Jill Valentine)
+
+**RENAMED Dec 6, 2026 — see XXXSL_DEC2026_UPDATES.md.** NOT "The Response Team". Colors LOCKED: white MAIN, bright yellow / gold SECONDARY, teal seafoam TERTIARY, emerald green 4TH, multicolor accent stars, hot pastel neon pink edges. S.T.A.R.S. on the jersey in fancy curvy script, periods are stars — S★T★A★R★S.
 
 Thinnest roster in the league (5 named, 13 GAPs) — identity still gets
 set now so the girls who land have a home waiting.
 
 | Piece | Call |
 |---|---|
-| Home colors | **PROPOSED** — black jersey, hazard-yellow trim, white numbers (tactical night-ops). |
+| Home colors | **SUPERSEDED Dec 6, 2026** — was PROPOSED black jersey, hazard-yellow trim, white numbers. Locked colors now: white MAIN, bright yellow / gold SECONDARY, teal TERTIARY, emerald 4TH (see above). |
 | Away colors | **PROPOSED** — olive-drab jersey, black trim, white numbers. |
 | Alternate | **PROPOSED** — blood-red jersey, black trim, white numbers (the "outbreak" set). |
 | Wordmark font | **PROPOSED** — *Black Ops One* (Google Fonts): military-stencil style lettering. |
@@ -294,11 +300,13 @@ set now so the girls who land have a home waiting.
 
 ---
 
-## 12. FIGHTING-GAME SQUAD — franchise squad (captain: Chun-Li)
+## 12. FLORIDA FIGHTERS — LOCKED Dec 6, 2026 (was Fighting-game Squad; captain: Chun-Li)
+
+**RENAMED Dec 6, 2026 — see XXXSL_DEC2026_UPDATES.md.** Colors: seafoam PRIMARY, orange SECONDARY for trim, white TERTIARY for numbers/lettering. Main font: Playball (orange looping baseball script). Default logo SET.
 
 | Piece | Call |
 |---|---|
-| Home colors | **PROPOSED** — arcade red jersey, white trim, gold numbers (fight-cabinet colors). |
+| Home colors | **SUPERSEDED Dec 6, 2026** — was PROPOSED arcade red jersey, white trim, gold numbers. Locked colors now: seafoam PRIMARY, orange trim, white numbers (see above). |
 | Away colors | **PROPOSED** — player-two blue jersey, white trim, gold numbers (the classic 2P color swap — fighting-game joke the fans will get). |
 | Alternate | **PROPOSED** — champion gold jersey, black trim, red numbers (worn after a win streak / title games). |
 | Wordmark font | **PROPOSED** — *Bungee* (Google Fonts): chunky arcade-cabinet lettering. |

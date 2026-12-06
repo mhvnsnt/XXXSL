@@ -267,7 +267,7 @@ plus **Ashley** — 5 named, then:
 Bench (7): **GAP** ×7 (same pool as the basketball bench GAPs — this
 squad needs 13 more RE-style girls total, the thinnest bench in the league)
 
-**Resident Evil unique girls: 5 named (4 owned, 1 in flight) / 18 → 13 GAP.**
+**San Antonio Stars (was Resident Evil) unique girls: 5 named (4 owned, 1 in flight) / 18 → 13 GAP.**
 
 ---
 
@@ -348,11 +348,11 @@ only be filled on-theme; the Alphas' GAPs only by girls who pass tryouts
 | Carolina Clothed's | 20 | 18 | **0** | Complete — 2 spare |
 | Overwatch squad | 11 | 18 | **7** | Tanks ×2, speed/flankers ×2, support-look ×2, flyer/armoured ×1 |
 | Dead or Alive squad | 9 | 18 | **9** | Grapplers ×2, heavy power ×1, speedy strikers ×2, beach all-rounders ×3, petite ninja ×1 |
-| Resident Evil squad | 5 | 18 | **13** | Tactical soldiers ×4, brute-fighters ×2, medic/scientist ×2, tall enforcer ×1, petite ×1, speed WR ×1, all-rounders ×2 |
+| San Antonio Stars (was Resident Evil squad) | 5 | 18 | **13** | Tactical soldiers ×4, brute-fighters ×2, medic/scientist ×2, tall enforcer ×1, petite ×1, speed WR ×1, all-rounders ×2 |
 | Fighting-game squad | 12 | 18 | **6** | Big grapplers ×2, heavy/sumo ×1, speedy strikers ×2, tall reach ×1 |
 | **TOTAL** | **103** | **144** | **43** | |
 | The Cutters (forming — outside the totals above) | 1 | 18 | **17** | Blood team; first named signing Selene (Underworld), moved from the HellHounds by the boss 2026-12-04 — the HellHounds' 0 GAP above is the Match 1 record; going forward they carry 1 OPEN slot (Selene's old bench spot) |
 
-Thinnest teams first for hunting: Resident Evil (13), DOA (9), Mythical
+Thinnest teams first for hunting: San Antonio Stars (was Resident Evil) (13), Beach Queens (was DOA) (9), Mythical
 (8). Atlanta Alphas and HellHounds are FULL for Match 1 — their remaining work is
 BUILDS (permanent A-tag tryout builds; on-theme demon hunts), not slots.

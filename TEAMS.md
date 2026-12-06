@@ -3,7 +3,9 @@
 **FULL ROSTERS (starters + bench, both sports, every GAP marked):
 see [TEAMS_FULL_ROSTERS.md](TEAMS_FULL_ROSTERS.md)** — built 2026-12-03.
 Headline: 8 teams, 87 of 144 slots named, **59 GAPs** (Carolina complete;
-thinnest: Resident Evil squad 13, Atlanta Alphas 10, DOA 9, Mythical 8).
+thinnest: San Antonio Stars — was Resident Evil squad — 13, Atlanta Alphas 10, Beach Queens — was DOA — 9, Mythical 8).
+
+**RENAMES, LOCKED Dec 6, 2026 — see XXXSL_DEC2026_UPDATES.md:** Overwatch Squad = **Cairo Sphinxes**, Dead or Alive Squad = **Beach Queens**, Resident Evil Squad = **San Antonio Stars**, Fighting-game Squad = **Florida Fighters**. No franchise squad names remain.
 
 ## The HellHounds — DEMON team (user, 2026-12-03)
 Separate from the mythical team. Demon girls only — EXPANDED criteria

@@ -685,6 +685,17 @@ func _show_final() -> void:
 		title = "DRAW"
 	else:
 		title = "%s WIN" % String(r["winner_name"]).to_upper()
+	# The final panel is a full-rect overlay: hide the in-play HUD lines
+	# (score / rep / pairing / force / log) so they don't print through
+	# the final text — and hide the two girls' floating 3D name labels,
+	# which otherwise print across the middle of the final screen.
+	for k in ["score", "rep", "pairing", "force", "log"]:
+		(_hud[k] as Label).visible = false
+	(_hud["press"] as Button).visible = false
+	if not _atk.is_empty():
+		(_atk["label"] as Label3D).visible = false
+	if not _def.is_empty():
+		(_def["label"] as Label3D).visible = false
 	(_hud["final_title"] as Label).text = title
 	(_hud["final_detail"] as Label).text = "Final %d-%d • %s • Crowd pop %d-%d" % [
 		r["scores"][0], r["scores"][1], String(r["win_reason"]),

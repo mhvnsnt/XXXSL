@@ -3,6 +3,7 @@ extends Node3D
 ## every wired module (fighter, boxing, ragdoll lab, golf physics).
 
 const MODULE_SCENES := {
+	"team_battle": "res://league/team_battle/team_battle.tscn",
 	"fight": "res://modules/fighter3d/scenes/title.tscn",
 	"boxing": "res://modules/haymaker/scenes/main.tscn",
 	"ragdoll": "res://modules/ragdoll_demo/demo.tscn",
@@ -118,6 +119,9 @@ func _go(key: String) -> void:
 	var target: String = MODULE_SCENES[key]
 	print("Hub: entering ", target)
 	get_tree().change_scene_to_file(target)
+
+func _on_team_battle_pressed() -> void:
+	_go("team_battle")
 
 func _on_fight_pressed() -> void:
 	_go("fight")

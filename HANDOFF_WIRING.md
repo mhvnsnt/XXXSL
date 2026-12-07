@@ -55,3 +55,7 @@ FiveM Cfx licence key · Rosa's `.ymt` + stock head mesh and venue MLOs (boss's 
 - Counts in older docs are stale: owned = **184** (not 198, not 137); exported = **16** (Dec 4 audit said 15, Selene is the 16th); league = **13 teams × 18 = 234 slots, 103 named**.
 - GameplayFootball's licence differs by copy (Unlicense original vs Apache-2.0 fork) — check the vendored copy before reusing code (OPEN_SOURCE_SPORTS_SYSTEMS.md).
 - KayKit rigs have no finger bones. Baker's rig cannot take shared clips. Selene's 55-part body breaks hide-based wardrobe slots. These are logged limitations, not bugs to "fix" by deleting things.
+
+## Picture-first + no-hostage rules (boss, 2026-12-06)
+- Candidates are ALWAYS shown with pictures in the same message they are mentioned. Never text-only lists about visual things.
+- Every handoff/ledger/audit doc from every session is pushed to main the same session (see TOP_LEVEL_STANDARD.md rule 30/33 in AGENTS_ADDITIONS.md). The full session record for Dec 6 2026 is in HELD_BACK_FROM_SCREENSHOTS.md and REPO_AUDIT_2026-12-06.md in this repo.

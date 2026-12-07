@@ -1,0 +1,23 @@
+{
+  "slug": "preview-lucia-hobossy",
+  "original_filename": "preview-lucia-hobossy.png",
+  "description": "Intake front preview render, Lucia (hobossy), from her actual .blend",
+  "size_bytes": 317391,
+  "sha256": "d8956e89dd3d02d800b66c0fdb4307730af2ece431d38bae69c42ff35f70e730",
+  "encoding": "base64 (RFC 4648, no line breaks), split into sequential text chunks",
+  "chunk_size_chars": 45000,
+  "chunk_count": 10,
+  "chunk_files": [
+    "chunk-0000.txt",
+    "chunk-0001.txt",
+    "chunk-0002.txt",
+    "chunk-0003.txt",
+    "chunk-0004.txt",
+    "chunk-0005.txt",
+    "chunk-0006.txt",
+    "chunk-0007.txt",
+    "chunk-0008.txt",
+    "chunk-0009.txt"
+  ],
+  "reassembly": "cat chunk-*.txt in numeric order into one file, then base64 -d > <original_filename>, then verify: sha256sum <original_filename> must equal sha256 above. Follows the repo source_chunks precedent used for UAL1_Standard.glb."
+}

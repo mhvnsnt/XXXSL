@@ -1,0 +1,33 @@
+{
+  "slug": "preview-roku-cabot-v2",
+  "original_filename": "preview-roku-cabot-v2.png",
+  "description": "Intake front preview render, Roku Cabot V2.0, from her actual .blend",
+  "size_bytes": 666991,
+  "sha256": "dec94025f97c391e3ec0d40e35f661fead12ecf321795c9a5e192a073a09fe4e",
+  "encoding": "base64 (RFC 4648, no line breaks), split into sequential text chunks",
+  "chunk_size_chars": 45000,
+  "chunk_count": 20,
+  "chunk_files": [
+    "chunk-0000.txt",
+    "chunk-0001.txt",
+    "chunk-0002.txt",
+    "chunk-0003.txt",
+    "chunk-0004.txt",
+    "chunk-0005.txt",
+    "chunk-0006.txt",
+    "chunk-0007.txt",
+    "chunk-0008.txt",
+    "chunk-0009.txt",
+    "chunk-0010.txt",
+    "chunk-0011.txt",
+    "chunk-0012.txt",
+    "chunk-0013.txt",
+    "chunk-0014.txt",
+    "chunk-0015.txt",
+    "chunk-0016.txt",
+    "chunk-0017.txt",
+    "chunk-0018.txt",
+    "chunk-0019.txt"
+  ],
+  "reassembly": "cat chunk-*.txt in numeric order into one file, then base64 -d > <original_filename>, then verify: sha256sum <original_filename> must equal sha256 above. Follows the repo source_chunks precedent used for UAL1_Standard.glb."
+}

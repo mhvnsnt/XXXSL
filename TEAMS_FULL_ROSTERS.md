@@ -176,7 +176,7 @@ from this same 20 — nobody is left off both rosters.)
 
 ---
 
-## 5. OVERWATCH SQUAD (suggested team — all Overwatch girls)
+## 5. CAIRO SPHINXES (suggested team — all Overwatch girls)
 Owned 9 (all Blender originals, YES) + 2 in flight = 11 named.
 
 ### Basketball — 12
@@ -205,13 +205,13 @@ Bench (7): **GAP** ×7 — tank ×2, speed/flanker ×2, support/healer-look ×2,
 flyer/armoured ×1 (same 7 girls as the basketball GAPs + rotation —
 this squad needs 7 more Overwatch-style heroines total)
 
-**Overwatch unique girls: 11 named (9 owned, 2 in flight) / 18 → 7 GAP.**
+**Cairo Sphinxes unique girls: 11 named (9 owned, 2 in flight) / 18 → 7 GAP.**
 
 ---
 
-## 6. DEAD OR ALIVE SQUAD (suggested team — all DOA girls)
+## 6. BEACH QUEENS (suggested team — all DOA girls)
 Owned 9 (all Blender originals, YES). Note: Mai Shiranui is a DOA5 guest
-but is rostered with the Fighting-game squad (§8) — she can dual-roster
+but is rostered with the Florida Fighters (§8) — she can dual-roster
 here if the boss wants; not double-counted.
 
 ### Basketball — 12
@@ -240,11 +240,11 @@ Bench (7): **GAP** ×7 — speedy strikers ×2, beach all-rounders ×3,
 grappler ×1, petite ×1 (the basketball GAP girls rotate into this bench —
 this squad needs 9 more DOA-style girls total)
 
-**DOA unique girls: 9 owned / 18 → 9 GAP.**
+**Beach Queens unique girls: 9 owned / 18 → 9 GAP.**
 
 ---
 
-## 7. RESIDENT EVIL SQUAD (suggested team — all RE girls)
+## 7. SAN ANTONIO STARS (suggested team — all RE girls)
 Owned 4 + 1 in flight = 5 named. Jill Valentine† and Ada Wong† are each
 owned in two formats (Blender + GTA ped) — one roster slot each.
 
@@ -267,11 +267,11 @@ plus **Ashley** — 5 named, then:
 Bench (7): **GAP** ×7 (same pool as the basketball bench GAPs — this
 squad needs 13 more RE-style girls total, the thinnest bench in the league)
 
-**San Antonio Stars (was Resident Evil) unique girls: 5 named (4 owned, 1 in flight) / 18 → 13 GAP.**
+**San Antonio Stars unique girls: 5 named (4 owned, 1 in flight) / 18 → 13 GAP.**
 
 ---
 
-## 8. FIGHTING-GAME SQUAD (suggested team — SF / Tekken / MK / KOF girls)
+## 8. FLORIDA FIGHTERS (suggested team — SF / Tekken / MK / KOF girls)
 Owned 11 (all Blender originals, YES) + 1 in flight = 12 named.
 Mileena fits this squad by origin but is rostered with the HellHounds
 (boss's named demon pick) — not double-counted. Nina Williams also has a
@@ -298,7 +298,7 @@ Bench (7): **Juri Han** (in flight) + **GAP** ×6 — big grappler types ×2
 (line depth), heavy/sumo power type ×1, speedy strikers ×2, tall
 reach type ×1
 
-**Fighting-game unique girls: 12 named (11 owned, 1 in flight) / 18 → 6 GAP.**
+**Florida Fighters unique girls: 12 named (11 owned, 1 in flight) / 18 → 6 GAP.**
 
 ---
 
@@ -346,13 +346,13 @@ only be filled on-theme; the Alphas' GAPs only by girls who pass tryouts
 | The HellHounds | 18 | 18 | **0** | FULL for Match 1 (6 signings, 2026-12-03) — on-theme hunts continue: **pig woman ×1**, true skeleton woman ×1, true winged speed demon ×1 |
 | Mythical | 10 | 18 | **8** | Amazon warrior ×1, monster-girl power ×1, fairy/pixie petite ×1, mermaid ×1, elf archer ×1, valkyrie ×1, alien #2 ×1, witch #2 ×1 |
 | Carolina Clothed's | 20 | 18 | **0** | Complete — 2 spare |
-| Overwatch squad | 11 | 18 | **7** | Tanks ×2, speed/flankers ×2, support-look ×2, flyer/armoured ×1 |
-| Dead or Alive squad | 9 | 18 | **9** | Grapplers ×2, heavy power ×1, speedy strikers ×2, beach all-rounders ×3, petite ninja ×1 |
-| San Antonio Stars (was Resident Evil squad) | 5 | 18 | **13** | Tactical soldiers ×4, brute-fighters ×2, medic/scientist ×2, tall enforcer ×1, petite ×1, speed WR ×1, all-rounders ×2 |
-| Fighting-game squad | 12 | 18 | **6** | Big grapplers ×2, heavy/sumo ×1, speedy strikers ×2, tall reach ×1 |
+| Cairo Sphinxes | 11 | 18 | **7** | Tanks ×2, speed/flankers ×2, support-look ×2, flyer/armoured ×1 |
+| Beach Queens | 9 | 18 | **9** | Grapplers ×2, heavy power ×1, speedy strikers ×2, beach all-rounders ×3, petite ninja ×1 |
+| San Antonio Stars | 5 | 18 | **13** | Tactical soldiers ×4, brute-fighters ×2, medic/scientist ×2, tall enforcer ×1, petite ×1, speed WR ×1, all-rounders ×2 |
+| Florida Fighters | 12 | 18 | **6** | Big grapplers ×2, heavy/sumo ×1, speedy strikers ×2, tall reach ×1 |
 | **TOTAL** | **103** | **144** | **43** | |
 | The Cutters (forming — outside the totals above) | 1 | 18 | **17** | Blood team; first named signing Selene (Underworld), moved from the HellHounds by the boss 2026-12-04 — the HellHounds' 0 GAP above is the Match 1 record; going forward they carry 1 OPEN slot (Selene's old bench spot) |
 
-Thinnest teams first for hunting: San Antonio Stars (was Resident Evil) (13), Beach Queens (was DOA) (9), Mythical
+Thinnest teams first for hunting: San Antonio Stars (13), Beach Queens (9), Mythical
 (8). Atlanta Alphas and HellHounds are FULL for Match 1 — their remaining work is
 BUILDS (permanent A-tag tryout builds; on-theme demon hunts), not slots.

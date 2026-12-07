@@ -1,6 +1,9 @@
 # COUNT RECONCILIATION — XXXSL rosters, registry, and the audit
 
 Reconciled 2026-12-06 from the files at main, HEAD `161924a` (Dec 6, 17:10 CST).
+Updated 2026-12-07: open items #1 and #2 fixed in the data files (locked
+renames applied; 72 missing roster rows added) — see the post-fix table
+in §1 and the resolved items in §4.
 Read: FULL_ROSTER_COUNT.md, MASTER_REGISTRY.md, TEAMS_FULL_ROSTERS.md,
 LEAGUE_ROSTER_OFFICIAL.md, roster.csv, roster.json (counted row by row
 from the files themselves, not from the old docs' arithmetic).
@@ -15,11 +18,49 @@ staged for the parent to land after checking.
 - **Queued (RenderHub queue + DeviantArt list): 48 entries claimed, 49 counted — see open item #3**
 - **Not owned (named in records only): 1 — Dani Vega**
 - **Named girls tracked in total: 288 claimed, 289 counted — see open item #3**
-- **Roster rows in roster.csv / roster.json: 146 rows — 103 named, 43 GAP**
-- **Full league: 13 teams x 18 = 234 slots — 103 named (44%), 131 to fill**
+- **Roster rows in roster.csv / roster.json: 218 rows — 105 named, 113 GAP**
+  (was 146 rows / 103 named / 43 GAP until the 2026-12-07 fix below)
+- **Full league: 13 teams x 18 = 234 slots — 105 named (45%), 129 to fill**
 - **Pass tryouts today (A-tag): 8 girls**
 
 ## 1. THE ROSTER TABLE (counted from roster.csv / roster.json — the two files agree exactly, row for row)
+
+### POST-FIX TABLE — 2026-12-07 (current truth)
+
+On 2026-12-07 the two open items #1 and #2 below were fixed in the data
+files: the locked Dec 6 renames were applied to roster.csv, roster.json
+and TEAMS_FULL_ROSTERS.md, and the four row-less teams got their 18-row
+blocks. Recount from the fixed files:
+
+| Team | Rows | Named | GAP |
+|---|---|---|---|
+| Atlanta Alphas | 18 | 18 | 0 |
+| Beach Queens (was Dead or Alive Squad) | 18 | 9 | 9 |
+| Beverly Hills Bunnies | 18 | 0 | 18 |
+| Cairo Sphinxes (was Overwatch Squad) | 18 | 11 | 7 |
+| Carolina Clothed's | 20 | 20 | 0 |
+| Florida Fighters (was Fighting-Game Squad) | 18 | 12 | 6 |
+| Jersey Cheerleaders | 18 | 0 | 18 |
+| Portland Goths | 18 | 0 | 18 |
+| Salem Witches | 18 | 2 | 16 |
+| San Antonio Stars (was Resident Evil Squad) | 18 | 5 | 13 |
+| Sleepy Hollow Mythics | 18 | 10 | 8 |
+| The Cutters | 1 | 1 | 0 |
+| The HellHounds | 17 | 17 | 0 |
+| **TOTAL in roster.csv/json** | **218** | **105** | **113** |
+
+Named by status: **83 OWNED, 21 IN FLIGHT, 1 QUEUED** (105 = 83 + 21 + 1).
+The 72 added rows: Salem Witches 18 (Shadowheart OWNED and Morwenna
+IN FLIGHT named from TEAMS.md's first-members list; the witch-empress
+row stays GAP because NOCTHERIA's Salem-vs-Mythics dual-team call is
+the boss's), Portland Goths 18 GAP, Jersey Cheerleaders 18 GAP,
+Beverly Hills Bunnies 18 GAP. GAP types per team follow
+SIGNING_PROPOSALS.md §§10–13 and TEAMS_FULL_ROSTERS.md's GAP-type lists.
+Rows still missing against the 234 slots: 16 net — Cutters 17 short +
+HellHounds 1 short − Carolina's 2 spare rows (234 − 218 = 16). Those
+two partial blocks are a separate fix from the four no-row teams.
+
+### PRE-FIX TABLE — 2026-12-06 (kept for the record)
 
 | Team (name as written in roster.csv — old names, see note) | Rows | Named | GAP |
 |---|---|---|---|
@@ -196,15 +237,21 @@ still says 12 teams / 144 is stale, not wrong for its date.
 
 ## 4. OPEN ITEMS (small, named, each with its fix)
 
-1. **Roster data files still carry the old team names.** roster.csv,
-   roster.json, and TEAMS_FULL_ROSTERS.md still say Dead or Alive /
-   Overwatch / Resident Evil / Fighting-Game Squad. Fix: apply the
-   Dec 6 locked renames (Beach Queens / Cairo Sphinxes / San Antonio
-   Stars / Florida Fighters) to the data files.
-2. **Four teams have no roster rows at all.** Jersey Cheerleaders,
-   Salem Witches, Portland Goths, Beverly Hills Bunnies need their 18
-   rows each added to roster.csv/json (72 rows), even if most start as
-   GAP. Until then the roster files cover 9 teams, not 13.
+1. **RESOLVED 2026-12-07 — Roster data files carried the old team
+   names.** The Dec 6 locked renames (Beach Queens / Cairo Sphinxes /
+   San Antonio Stars / Florida Fighters) are now applied to
+   roster.csv, roster.json, and TEAMS_FULL_ROSTERS.md; a grep for the
+   four old squad names across all three files returns zero. Mapping:
+   Overwatch Squad = Cairo Sphinxes, Dead or Alive Squad = Beach
+   Queens, Resident Evil Squad = San Antonio Stars, Fighting-Game
+   Squad = Florida Fighters (TEAMS.md, locked Dec 6, 2026).
+2. **RESOLVED 2026-12-07 — Four teams had no roster rows at all.**
+   Jersey Cheerleaders, Salem Witches, Portland Goths, Beverly Hills
+   Bunnies now have their 18 rows each in roster.csv/json (72 rows
+   added; roster files now cover all 13 teams). Still open as a
+   separate item: the Cutters (1 of 18 rows) and the HellHounds
+   (17 of 18 rows) partial blocks — 18 rows short, 16 net against
+   Carolina's 2 spare rows.
 3. **Queued count is 48 or 49 — one DeviantArt row unexplained.**
    The registry's §18 DeviantArt table lists 16 rows (Claudia,
    E-Girl Vamp 2.0, Bloody Queen, Satanic Witch, Werewolf Girl,

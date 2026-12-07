@@ -41,3 +41,10 @@ Append the section below, verbatim, to the repo's AGENTS.md, and mirror rules 1�
 24. No concept images in progress reporting unless the boss asks. Proof is real 3D renders (front / three-quarter / back for wardrobe; in-engine captures for gameplay).
 25. Any job involving binaries is verified in the repo (file present + hash matches manifest) before it is reported as landed. The GitHub connector is text-only; a binary job "pushed" through it did not land.
 26. PR #1 is not merged (its own instruction, restated in PUSH_BINARIES.md). Boss-only gates — FiveM Cfx key, Rosa's PC files, CodeWalker go-ahead, scoring ruling, CircleCI OAuth, signing picks — are surfaced, never routed around.
+
+## TOP-LEVEL STANDARD (boss, 2026-12-06 — see TOP_LEVEL_STANDARD.md)
+27. Use only top-level industry-standard current tools (exporters, decoders, extractors, converters, fitting, retargeting). Never ship output from a known-broken tool; name tool + version + failure and move to the next standard tool.
+28. No lazy substitutions: no procedural stand-ins for real assets, no uniform scaling, no hand-tooling what a standard tool or real source already provides. Hand-build only genuine gaps or true innovations, and record the gap.
+29. Do and fix in the same session wherever possible. A logged gap must carry the fix attempted, the tool used, and a named next action with an owner. An audit that ends in an unfixed list has failed.
+30. Nothing held hostage: everything made or recovered is pushed to main (or its named repo) the same session, with manifests and hashes. Work on one disk or in one chat is not done.
+31. Every progress report ends with ranked, research-based suggestions (next steps, tools, sources) with the payoff of each. Accepted suggestions become tracked work.

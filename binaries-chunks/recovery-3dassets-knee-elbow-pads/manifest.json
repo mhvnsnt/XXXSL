@@ -1,0 +1,26 @@
+{
+ "slug": "recovery-3dassets-knee-elbow-pads",
+ "group": "3dassets-knee-elbow-pads",
+ "source_root": "xxxsl-recovery/sources/3dassets-knee-elbow-pads",
+ "file_count": 1,
+ "total_size": 28740,
+ "files": [
+  {
+   "original_filename": "skate-park-and-street-sports-knee-and-elbow-pad-set-c9198881.glb",
+   "original_relpath": "sources/3dassets-knee-elbow-pads/skate-park-and-street-sports-knee-and-elbow-pad-set-c9198881.glb",
+   "total_size": 28740,
+   "sha256": "1d445fbd24def1b5a3019fee7c3cc804fb3a703fd68a6def4567af7e1ac55099",
+   "piece_size_bytes": 2097152,
+   "piece_count": 1,
+   "pieces": [
+    {
+     "file": "f00-piece-0000.b64",
+     "raw_size": 28740,
+     "raw_sha256": "1d445fbd24def1b5a3019fee7c3cc804fb3a703fd68a6def4567af7e1ac55099",
+     "b64_size": 38320
+    }
+   ]
+  }
+ ],
+ "reassembly": "For each file: take its pieces in order, base64-decode EACH piece separately (base64 -d piece-XXXX.b64), concatenate the decoded bytes in piece order, then verify the whole-file sha256 in the manifest."
+}

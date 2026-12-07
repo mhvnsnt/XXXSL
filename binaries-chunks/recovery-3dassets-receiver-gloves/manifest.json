@@ -1,0 +1,26 @@
+{
+ "slug": "recovery-3dassets-receiver-gloves",
+ "group": "3dassets-receiver-gloves",
+ "source_root": "xxxsl-recovery/sources/3dassets-receiver-gloves",
+ "file_count": 1,
+ "total_size": 8732,
+ "files": [
+  {
+   "original_filename": "american-football-stadium-kit-receiver-gloves-6fdd5a07.glb",
+   "original_relpath": "sources/3dassets-receiver-gloves/american-football-stadium-kit-receiver-gloves-6fdd5a07.glb",
+   "total_size": 8732,
+   "sha256": "74acff10e73dd6dc34c2751ddad7ab16f190404309482dd6802f5d701796df0b",
+   "piece_size_bytes": 2097152,
+   "piece_count": 1,
+   "pieces": [
+    {
+     "file": "f00-piece-0000.b64",
+     "raw_size": 8732,
+     "raw_sha256": "74acff10e73dd6dc34c2751ddad7ab16f190404309482dd6802f5d701796df0b",
+     "b64_size": 11644
+    }
+   ]
+  }
+ ],
+ "reassembly": "For each file: take its pieces in order, base64-decode EACH piece separately (base64 -d piece-XXXX.b64), concatenate the decoded bytes in piece order, then verify the whole-file sha256 in the manifest."
+}

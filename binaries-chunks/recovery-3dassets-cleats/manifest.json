@@ -1,0 +1,26 @@
+{
+ "slug": "recovery-3dassets-cleats",
+ "group": "3dassets-cleats",
+ "source_root": "xxxsl-recovery/sources/3dassets-cleats",
+ "file_count": 1,
+ "total_size": 60116,
+ "files": [
+  {
+   "original_filename": "american-football-stadium-kit-cleat-pair-bc704c39.glb",
+   "original_relpath": "sources/3dassets-cleats/american-football-stadium-kit-cleat-pair-bc704c39.glb",
+   "total_size": 60116,
+   "sha256": "87130df8761281936b46530f1d571f7a3acf0f63acc894efe6e3a501cc2caa45",
+   "piece_size_bytes": 2097152,
+   "piece_count": 1,
+   "pieces": [
+    {
+     "file": "f00-piece-0000.b64",
+     "raw_size": 60116,
+     "raw_sha256": "87130df8761281936b46530f1d571f7a3acf0f63acc894efe6e3a501cc2caa45",
+     "b64_size": 80156
+    }
+   ]
+  }
+ ],
+ "reassembly": "For each file: take its pieces in order, base64-decode EACH piece separately (base64 -d piece-XXXX.b64), concatenate the decoded bytes in piece order, then verify the whole-file sha256 in the manifest."
+}

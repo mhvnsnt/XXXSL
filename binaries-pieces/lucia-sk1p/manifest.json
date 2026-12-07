@@ -1,0 +1,35 @@
+{
+  "original_filename": "lucia-sk1p.blend",
+  "total_size_bytes": 99954794,
+  "sha256": "9d282418678ab366f24ce6dc1d70173a29b0e288bf3241d76c8f04c61735645f",
+  "piece_size_bytes": 20971520,
+  "piece_count": 5,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "64105a39a0d29f9a452fbfa7fd3a80766937c5ba0932f2e2d508adf742f10552"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "92f4ec7c8fb5984d15b6c1227a648b22079370e22e9bc623a2d1c2d5d5a79ee2"
+    },
+    {
+      "name": "piece-002",
+      "size": 20971520,
+      "sha256": "7cc82675e3ab78a6d6ddb113e9337c0b22ee70351e7711ccc2ce092240e54cc2"
+    },
+    {
+      "name": "piece-003",
+      "size": 20971520,
+      "sha256": "1af3ac28c1794a15dfb7d126a0ee9532f1a6c549fd5aa98743eed983da8f0949"
+    },
+    {
+      "name": "piece-004",
+      "size": 16068714,
+      "sha256": "8479a743d15cb7f5ac2b9ab0d3d8e96ec7604f30ef78ca10d8e3fbad484b9f42"
+    }
+  ],
+  "reassembly": "cat piece-* > lucia-sk1p.blend  # then verify: sha256sum lucia-sk1p.blend == 9d282418678ab366f24ce6dc1d70173a29b0e288bf3241d76c8f04c61735645f"
+}

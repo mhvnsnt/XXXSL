@@ -1,0 +1,45 @@
+{
+  "original_filename": "roku-cabot-v2.blend",
+  "total_size_bytes": 145954540,
+  "sha256": "2ca4b410a585bd711cb5fe022af33625e9ba622bc03b9059c3803774d3729a9e",
+  "piece_size_bytes": 20971520,
+  "piece_count": 7,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "9fde014d67a0b38b1f98f163dea0fe2e72a410f2ce0c2ff99cd998bceef989ea"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "6b8ce2254b5dc0cd2f3e4b31e1487a0670df4e0bfa95bed6288c13267fde269d"
+    },
+    {
+      "name": "piece-002",
+      "size": 20971520,
+      "sha256": "f5f81eed11a800db7bd98b6cddf57903e883e0dd41b6a2572db1f645758ae611"
+    },
+    {
+      "name": "piece-003",
+      "size": 20971520,
+      "sha256": "2ac8c39b2a3869d286401535b2dcf2abeb19c6ba1f35f540b6aff71848fd9759"
+    },
+    {
+      "name": "piece-004",
+      "size": 20971520,
+      "sha256": "75d68d3427ab4fe9c30d52450fcd9784f21dba866661dce767846f466c6474e9"
+    },
+    {
+      "name": "piece-005",
+      "size": 20971520,
+      "sha256": "a674c7e47df7d9636b0004600fc0df683211820e40cb7c11dee3fb3d370f5024"
+    },
+    {
+      "name": "piece-006",
+      "size": 20125420,
+      "sha256": "4a1a7b7a338fa44bbfd9d79d337eda84edd12782e73ec8db443ebc8ba4babdd0"
+    }
+  ],
+  "reassembly": "cat piece-* > roku-cabot-v2.blend  # then verify: sha256sum roku-cabot-v2.blend == 2ca4b410a585bd711cb5fe022af33625e9ba622bc03b9059c3803774d3729a9e"
+}

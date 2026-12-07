@@ -1,0 +1,35 @@
+{
+  "original_filename": "valentina.blend",
+  "total_size_bytes": 102237992,
+  "sha256": "03ec5b9cf318130857999fa344648977dcbc7ac761cd0de1baf36a9416421749",
+  "piece_size_bytes": 20971520,
+  "piece_count": 5,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "4d8bd0673bf90a5774e88cf97fe2aa3f77a646bcf53fe097b6a6213f41c93a37"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "03a674203c778d382e18b4c627d271a7e8043923433d0153272a41e5a1f3d4c4"
+    },
+    {
+      "name": "piece-002",
+      "size": 20971520,
+      "sha256": "3a2291189325377c075cb7bd428b04b2b15152eb7fe20f4400e5090b0e1f0918"
+    },
+    {
+      "name": "piece-003",
+      "size": 20971520,
+      "sha256": "34ad042e637bf5c8f0622e7b6c319b66390617816adf9ddc7bec7b2cabce8475"
+    },
+    {
+      "name": "piece-004",
+      "size": 18351912,
+      "sha256": "d80d8e87531500887808cca44d9b35ff9568243cd8d62a8fb6f1b944ef89606f"
+    }
+  ],
+  "reassembly": "cat piece-* > valentina.blend  # then verify: sha256sum valentina.blend == 03ec5b9cf318130857999fa344648977dcbc7ac761cd0de1baf36a9416421749"
+}

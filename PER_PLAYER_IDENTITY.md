@@ -14,7 +14,7 @@ The league's look rule: a team shares its base (same colours, same jersey family
 - **Arm:** arm sleeve (left, right, both, none), gloves / no gloves, wrist tape, elbow pads
 - **Head:** helmet type variants, visor / no visor, tinted visor, mouthpiece / no mouthpiece, different mouthpiece styles
 - **Accessories:** chains, chokers, bracelets, earrings, eye-black, face paint (see the Onyx standard: face paint is an identity layer, swappable per player), hair style/colour variants
-- **Bikini layer:** the bikini is the underlayer (design layer order: body → bikini → gear → jersey). Candidate bikini-uniform base noted by the boss (2026-12-06): the OctoStash "Mandy Bikini" (SmutBase, modelled for Mandy, Blender 4.2+) as a base pattern for a bikini uniform.
+- **Bikini:** the bikini is its OWN attire/part set, swapped in like any other part — it is NOT the default and NOT a fixed underlayer. **DEFAULT (repo, parts-assets-hunt.md): bare body (layer 0) + hair + tattoos if present, everything else OFF, any part swappable in or out. Exception: Carolina Clothed's default WITH clothes, bikini is their secondary.** Candidate bikini-uniform base noted by the boss (2026-12-06): the OctoStash "Mandy Bikini" (SmutBase, modelled for Mandy, Blender 4.2+) as a base pattern for a bikini uniform.
 
 ## Rules
 

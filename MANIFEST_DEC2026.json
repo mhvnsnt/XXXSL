@@ -1,0 +1,2893 @@
+{
+ "manifest": "MANIFEST_DEC2026.json",
+ "rebuilt": "2026-12-06",
+ "rebuilt_from": "MANIFEST_DEC2026.md at mhvnsnt/XXXSL main, HEAD 7d35a891 (Dec 6, 2026 18:04 CST)",
+ "audit_method": "Each of the 472 listed paths checked against a live listing of its own directory in the repo (77 directories listed via the GitHub API). A path counts as in_repo only if the live listing returns it. Sizes compared where present.",
+ "audit": {
+  "total_files": 472,
+  "total_bytes": 284257729,
+  "in_repo": 434,
+  "missing": 38,
+  "size_mismatches": 0
+ },
+ "notes": [
+  "sha256_prefix is the truncated hash as printed in MANIFEST_DEC2026.md (16 hex chars + ellipsis). Full SHA-256 values are NOT on file in the repo \u2014 the .md carries only the truncated form, so no full hash is claimed here.",
+  "The 4 missing files under in-game-assets/godot-test/.godot/ are Godot editor cache files, not content; they are expected to be absent from a repo (gitignored build cache).",
+  "0 size mismatches: every file present in the repo matches the manifest size exactly.",
+  "This file is the machine-readable twin of MANIFEST_DEC2026.md. It was rebuilt from the list already in the repo because the original .json lives only in the staging folder on the other computer."
+ ],
+ "missing_files": [
+  "in-game-assets/godot-test/.godot/.gdignore",
+  "in-game-assets/godot-test/.godot/editor/filesystem_cache8",
+  "in-game-assets/godot-test/.godot/imported/san-antonio-stars-kit-proof.glb-a9749fb29195c99072c69166b64ea0f0.scn",
+  "in-game-assets/godot-test/.godot/uid_cache.bin",
+  "logos-generated/florida-fighters/florida-fighters-alternate-pixel-fighter-alpha.png",
+  "logos-generated/florida-fighters/florida-fighters-alternate-pixel-fighter.webp",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/CinzelDecorative/CinzelDecorative-Bold.ttf",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/CinzelDecorative/METADATA.pb",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/ElsieSwashCaps/ElsieSwashCaps-Black.ttf",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/ElsieSwashCaps/METADATA.pb",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/Ewert/Ewert-Regular.ttf",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/Ewert/METADATA.pb",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/FascinateInline/FascinateInline-Regular.ttf",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/FascinateInline/METADATA.pb",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/GreatVibes/GreatVibes-Regular.ttf",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/GreatVibes/METADATA.pb",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/LobsterTwo/LobsterTwo-Bold.ttf",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/LobsterTwo/METADATA.pb",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/PirataOne/METADATA.pb",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/PirataOne/PirataOne-Regular.ttf",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/Playball/METADATA.pb",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/RibeyeMarrow/METADATA.pb",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/RibeyeMarrow/RibeyeMarrow-Regular.ttf",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/RougeScript/METADATA.pb",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/RougeScript/RougeScript-Regular.ttf",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/Rye/METADATA.pb",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/Rye/Rye-Regular.ttf",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/Sancreek/METADATA.pb",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/Sancreek/Sancreek-Regular.ttf",
+  "logos-generated/san-antonio-stars/font-pack/separate-fonts/SansitaSwashed/METADATA.pb",
+  "logos-generated/san-antonio-stars/san-antonio-stars-jersey-pink-accents.webp",
+  "logos-generated/san-antonio-stars/san-antonio-stars-newcolorway-4-wordmark.webp",
+  "logos-generated/the-cutters/the-cutters-alternate-batwing-alpha.png",
+  "logos-generated/the-cutters/the-cutters-alternate-batwing.webp",
+  "logos-generated/the-cutters/the-cutters-alternate-logo-alpha.png",
+  "logos-generated/the-cutters/the-cutters-alternate-logo.webp",
+  "teams-kit/hellhounds/media-generation-hellhounds-reference-pieces-0-b26d1f31-3c6d-490a-9978-cc62af98ed91.webp",
+  "teams-kit/portland-goths/media-generation-portland-goths-accessories-0-7d3dcdbd-d676-4e24-90f8-52153966da6f-alpha.png"
+ ],
+ "files": [
+  {
+   "path": "in-game-assets/CREDITS.md",
+   "size": 3328,
+   "sha256_prefix": "9c2bc5d9bd16ad19\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/HAVE-VS-NEED-MERGED.md",
+   "size": 7953,
+   "sha256_prefix": "b3efa0e132602360\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/README.md",
+   "size": 3097,
+   "sha256_prefix": "d6a83df1fcc4b6dc\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/godot-test/.godot/.gdignore",
+   "size": 1,
+   "sha256_prefix": "01ba4719c80b6fe9\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "in-game-assets/godot-test/.godot/editor/filesystem_cache8",
+   "size": 263,
+   "sha256_prefix": "38130027a46a2ede\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "in-game-assets/godot-test/.godot/editor/main.tscn-folding-3070c538c03ee49b7677ff960a3f5195.cfg",
+   "size": 63,
+   "sha256_prefix": "8ce2ff9b793b5588\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/godot-test/.godot/editor/project_metadata.cfg",
+   "size": 141,
+   "sha256_prefix": "7a2812e6493c11e5\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/godot-test/.godot/editor/san-antonio-stars-kit-proof.glb-a9749fb29195c99072c69166b64ea0f0.scn-folding-b1d3f1db42020be23aefe0eddd27fb45.cfg",
+   "size": 49,
+   "sha256_prefix": "fa44dfbae9b3b649\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/godot-test/.godot/global_script_class_cache.cfg",
+   "size": 8,
+   "sha256_prefix": "f61aa7ad3097022d\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/godot-test/.godot/imported/san-antonio-stars-kit-proof.glb-a9749fb29195c99072c69166b64ea0f0.md5",
+   "size": 91,
+   "sha256_prefix": "2f98849e2f2c373f\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/godot-test/.godot/imported/san-antonio-stars-kit-proof.glb-a9749fb29195c99072c69166b64ea0f0.scn",
+   "size": 1989244,
+   "sha256_prefix": "89c9026a079106a0\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "in-game-assets/godot-test/.godot/scene_groups_cache.cfg",
+   "size": 0,
+   "sha256_prefix": "e3b0c44298fc1c14\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/godot-test/.godot/uid_cache.bin",
+   "size": 80,
+   "sha256_prefix": "004222c8dd4fd7fa\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "in-game-assets/godot-test/main.tscn",
+   "size": 233,
+   "sha256_prefix": "729a25cfba6661ff\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/godot-test/project.godot",
+   "size": 182,
+   "sha256_prefix": "00e2eab729eec0d8\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/godot-test/san-antonio-stars-kit-proof.glb",
+   "size": 1935244,
+   "sha256_prefix": "60e17dff3862ed3e\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/godot-test/san-antonio-stars-kit-proof.glb.import",
+   "size": 928,
+   "sha256_prefix": "d5799f276d6f9cea\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/have-vs-need-corrected.md",
+   "size": 12933,
+   "sha256_prefix": "dbd55be8bdab8430\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/repo-hunt-gaps.md",
+   "size": 39074,
+   "sha256_prefix": "acf45bb6d104460c\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/san-antonio-stars/README.md",
+   "size": 3987,
+   "sha256_prefix": "e4616c0763c77499\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/san-antonio-stars/stars-proof-flatlay.png",
+   "size": 783184,
+   "sha256_prefix": "2996c734b8b85693\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/san-antonio-stars/stars-proof-front.png",
+   "size": 583951,
+   "sha256_prefix": "7bd8c2902ba00aa9\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/san-antonio-stars/stars-proof-three-quarter.png",
+   "size": 648860,
+   "sha256_prefix": "b43b5b630e43d165\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/scripts/build_stars_proof.py",
+   "size": 9184,
+   "sha256_prefix": "927be5cae1ace230\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/3dassets-cleats/SOURCES.md",
+   "size": 519,
+   "sha256_prefix": "63d7c01ec58f6458\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/3dassets-cleats/american-football-stadium-kit-cleat-pair-bc704c39.glb",
+   "size": 60116,
+   "sha256_prefix": "87130df876128193\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/3dassets-hockey-gloves/SOURCES.md",
+   "size": 518,
+   "sha256_prefix": "74bded19368d6dbb\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/3dassets-hockey-gloves/ice-hockey-arena-and-locker-room-hockey-gloves-fad8a99c.glb",
+   "size": 77384,
+   "sha256_prefix": "07c55e68e60a6ccf\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/3dassets-knee-elbow-pads/SOURCES.md",
+   "size": 527,
+   "sha256_prefix": "97b2838c9f217b80\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/3dassets-knee-elbow-pads/skate-park-and-street-sports-knee-and-elbow-pad-set-c9198881.glb",
+   "size": 28740,
+   "sha256_prefix": "1d445fbd24def1b5\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/3dassets-mouthguard/SOURCES.md",
+   "size": 515,
+   "sha256_prefix": "9023ea35cf342ed6\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/3dassets-mouthguard/american-football-stadium-kit-mouthguard-182ce637.glb",
+   "size": 11588,
+   "sha256_prefix": "9cb49065e5b4d9b1\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/3dassets-receiver-gloves/SOURCES.md",
+   "size": 521,
+   "sha256_prefix": "5a5ef1eae4f2cacd\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/3dassets-receiver-gloves/american-football-stadium-kit-receiver-gloves-6fdd5a07.glb",
+   "size": 8732,
+   "sha256_prefix": "74acff10e73dd6dc\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/3dassets-shin-guards/SOURCES.md",
+   "size": 514,
+   "sha256_prefix": "27abb53363c7b42a\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/3dassets-shin-guards/ice-hockey-arena-and-locker-room-shin-guards-0fd9a962.glb",
+   "size": 48604,
+   "sha256_prefix": "c0a53c6611cb9705\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/3dassets-shoulder-pads/SOURCES.md",
+   "size": 528,
+   "sha256_prefix": "cc50bb89a65728d0\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/3dassets-shoulder-pads/american-football-stadium-kit-shoulder-pads-077313c6.glb",
+   "size": 31732,
+   "sha256_prefix": "268eb6c000d5fd39\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/3dassets-stadium-helmet/SOURCES.md",
+   "size": 516,
+   "sha256_prefix": "af8fd8a3e3a397c3\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/3dassets-stadium-helmet/american-football-stadium-kit-helmet-9a499427.glb",
+   "size": 32884,
+   "sha256_prefix": "68859d6ec61f6ac7\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/alphagrade-mouthguard/BLOCKED.md",
+   "size": 657,
+   "sha256_prefix": "063ed466d1011c3a\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/atraxium-celestial-leg-garter/BLOCKED.md",
+   "size": 848,
+   "sha256_prefix": "8b2f6a69f863d6b6\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/atraxium-choker02/BLOCKED.md",
+   "size": 789,
+   "sha256_prefix": "b9bde9e0b680f508\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/atraxium-lingerie01/BLOCKED.md",
+   "size": 793,
+   "sha256_prefix": "0aaca4673b4c5740\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/atraxium-necklace02/BLOCKED.md",
+   "size": 823,
+   "sha256_prefix": "2d0ece132fc0c6bd\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/atraxium-top06/BLOCKED.md",
+   "size": 810,
+   "sha256_prefix": "39136fa9d2097cf2\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/danigamer-bikini/BLOCKED.md",
+   "size": 795,
+   "sha256_prefix": "a331d199c37a472d\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/deepdown-harness-set/BLOCKED.md",
+   "size": 694,
+   "sha256_prefix": "5e0e7a39c87f0b0c\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/deepdown-hips-belt/BLOCKED.md",
+   "size": 683,
+   "sha256_prefix": "30210b6a3e7c3164\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/evan-schimming-cleats/BLOCKED.md",
+   "size": 827,
+   "sha256_prefix": "fc145dea329fadc1\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/oscarherry3d-socks/BLOCKED.md",
+   "size": 810,
+   "sha256_prefix": "d895eaf36ab02d4a\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/ownband-wristband/BLOCKED.md",
+   "size": 655,
+   "sha256_prefix": "64c04759b3332ddb\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/punk-bracelet/BLOCKED.md",
+   "size": 619,
+   "sha256_prefix": "521880efe053f2ca\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/quaternius-base-characters/BLOCKED.md",
+   "size": 922,
+   "sha256_prefix": "18a2d284dc6ed8db\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/quaternius-modular-outfits/BLOCKED.md",
+   "size": 886,
+   "sha256_prefix": "8218a8771fc18256\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/saidrax-football-helmet/BLOCKED.md",
+   "size": 808,
+   "sha256_prefix": "403177bc8387be05\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/vinish-athletic-shorts/SOURCES.md",
+   "size": 589,
+   "sha256_prefix": "b694ad6859df2887\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/vinish-athletic-shorts/athletic-shorts.glb",
+   "size": 860580,
+   "sha256_prefix": "2833cf59979bd629\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/vinish-athletic-shorts/denim-shorts.glb",
+   "size": 1144224,
+   "sha256_prefix": "c5a4892a0105a01a\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/vinish-fall-arrest-harness/SOURCES.md",
+   "size": 534,
+   "sha256_prefix": "bf8721bc8aa6c21a\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/vinish-fall-arrest-harness/fall-arrest-harness.glb",
+   "size": 241792,
+   "sha256_prefix": "cca8a9061232bf64\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/vinish-football-helmet/SOURCES.md",
+   "size": 527,
+   "sha256_prefix": "46ce3753f8f09dbf\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/vinish-football-helmet/football-helmet.glb",
+   "size": 1027024,
+   "sha256_prefix": "af333c0e8cec3fba\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/vinish-jewelry/SOURCES.md",
+   "size": 955,
+   "sha256_prefix": "facf692a232214d5\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/vinish-jewelry/diamond-solitaire-ring.glb",
+   "size": 139812,
+   "sha256_prefix": "109aaeaf59d71581\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/vinish-jewelry/diamond-tennis-bracelet.glb",
+   "size": 865552,
+   "sha256_prefix": "3db0635c7c93f768\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/vinish-jewelry/gold-hoop-earrings.glb",
+   "size": 82752,
+   "sha256_prefix": "45230b9837005718\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/vinish-jewelry/onyx-signet-ring.glb",
+   "size": 125148,
+   "sha256_prefix": "3a31de2f78296d76\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/vinish-jewelry/pearl-drop-earrings.glb",
+   "size": 72204,
+   "sha256_prefix": "03aa5f0c2073e912\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/vinish-jewelry/pearl-necklace.glb",
+   "size": 527724,
+   "sha256_prefix": "a95adc4a000467a0\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/vinish-jewelry/sapphire-halo-ring.glb",
+   "size": 240792,
+   "sha256_prefix": "1b1a1f2d2f5f6855\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/vinish-jewelry/silver-charm-bracelet.glb",
+   "size": 358116,
+   "sha256_prefix": "99d89b4cf6fa54da\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/vinish-jewelry/wedding-bands.glb",
+   "size": 174940,
+   "sha256_prefix": "7577be90da9b146f\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/vinish-smartwatch/SOURCES.md",
+   "size": 700,
+   "sha256_prefix": "c8bdcf5b4e27da8d\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/vinish-smartwatch/round-smartwatch.glb",
+   "size": 594776,
+   "sha256_prefix": "eaf43890f2444c75\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/vinish-smartwatch/rugged-outdoor-smartwatch.glb",
+   "size": 548964,
+   "sha256_prefix": "ed381c978134c39c\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/vinish-smartwatch/smart-ring.glb",
+   "size": 268468,
+   "sha256_prefix": "ece0077d824d0157\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/vinish-smartwatch/square-smartwatch.glb",
+   "size": 479948,
+   "sha256_prefix": "4123e02292df438e\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/sources/virtual-pandora-sport-bra/BLOCKED.md",
+   "size": 798,
+   "sha256_prefix": "af614cec2f47926b\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/variation-table.csv",
+   "size": 541112,
+   "sha256_prefix": "91661b0ef874242d\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "in-game-assets/variation-table.md",
+   "size": 270775,
+   "sha256_prefix": "96cc1eb40364c24b\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/alpha-versions.md",
+   "size": 3153,
+   "sha256_prefix": "126eeb57a6c8229d\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/beach-queens/beach-queens-alternate-circle-alpha.png",
+   "size": 4275882,
+   "sha256_prefix": "c69d5cb680d15f9c\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/beach-queens/beach-queens-alternate-circle.webp",
+   "size": 1215566,
+   "sha256_prefix": "5ce2a8f6ef32fd30\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/beach-queens/beach-queens-alternate-logo-alpha.png",
+   "size": 4077055,
+   "sha256_prefix": "0967f1fb9aad56fa\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/beach-queens/beach-queens-alternate-logo.webp",
+   "size": 849872,
+   "sha256_prefix": "fca48687fcb39bcb\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/beach-queens/beach-queens-default-original-logo-alpha.png",
+   "size": 4328740,
+   "sha256_prefix": "6db032ea899ec20f\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/beach-queens/beach-queens-default-original-logo.webp",
+   "size": 919744,
+   "sha256_prefix": "f6fc091a7384bc46\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/beach-queens/beach-queens-main-logo-alpha.png",
+   "size": 4085149,
+   "sha256_prefix": "9fe1bc1371b0b604\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/beach-queens/beach-queens-main-logo.webp",
+   "size": 1081750,
+   "sha256_prefix": "a4a7650505fd235b\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/beach-queens/beach-queens-retro-shield-alpha.png",
+   "size": 3269581,
+   "sha256_prefix": "1848bd8ebf791968\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/beach-queens/beach-queens-retro-shield.webp",
+   "size": 886030,
+   "sha256_prefix": "419e8349f69e75d4\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/beach-queens/logo-set.md",
+   "size": 3111,
+   "sha256_prefix": "c6dbbd70cfd7dacc\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/bunnies-logo-set.md",
+   "size": 1841,
+   "sha256_prefix": "8a33710c0aafb4e9\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/cairo-sphinxes/cairo-sphinxes-alternate-shield-alpha.png",
+   "size": 3347797,
+   "sha256_prefix": "440184dd0139b8eb\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/cairo-sphinxes/cairo-sphinxes-alternate-shield-v2-alpha.png",
+   "size": 3975790,
+   "sha256_prefix": "aaac7561d8e0e6f3\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/cairo-sphinxes/cairo-sphinxes-alternate-shield-v2.webp",
+   "size": 905192,
+   "sha256_prefix": "4116cb22e6edc3ce\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/cairo-sphinxes/cairo-sphinxes-alternate-shield.webp",
+   "size": 703162,
+   "sha256_prefix": "c87564863d8c73ac\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/cairo-sphinxes/cairo-sphinxes-main-logo-alpha.png",
+   "size": 4033072,
+   "sha256_prefix": "3d118c7a3a3ee0f8\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/cairo-sphinxes/cairo-sphinxes-main-logo-v2-alpha.png",
+   "size": 3961260,
+   "sha256_prefix": "db2d861d02fe0f97\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/cairo-sphinxes/cairo-sphinxes-main-logo-v2.webp",
+   "size": 770766,
+   "sha256_prefix": "261d932d0c3b2b2f\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/cairo-sphinxes/cairo-sphinxes-main-logo.webp",
+   "size": 829162,
+   "sha256_prefix": "ca8d1b4ed7901b20\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/cairo-sphinxes/cairo-sphinxes-retro-pyramid-alpha.png",
+   "size": 4349480,
+   "sha256_prefix": "158ecc61ef99a6d3\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/cairo-sphinxes/cairo-sphinxes-retro-pyramid-v2-alpha.png",
+   "size": 3673380,
+   "sha256_prefix": "fa7c06cd1bfade9a\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/cairo-sphinxes/cairo-sphinxes-retro-pyramid-v2.webp",
+   "size": 708500,
+   "sha256_prefix": "f0bad0f5c844f163\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/cairo-sphinxes/cairo-sphinxes-retro-pyramid.webp",
+   "size": 891688,
+   "sha256_prefix": "7f84bbcca99d2d54\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/cairo-sphinxes/logo-set.md",
+   "size": 3831,
+   "sha256_prefix": "758e9a7ced7ff188\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/dream-girl-team/logo-set.md",
+   "size": 4712,
+   "sha256_prefix": "13aac827257a125a\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/dream-girl-team/media-generation-dream-girl-team-alternate-logo-0-ea04faa5-b97c-4ee4-a1ef-19bf4b5273d5-alpha.png",
+   "size": 560993,
+   "sha256_prefix": "101a056ba7bfff8d\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/dream-girl-team/media-generation-dream-girl-team-alternate-logo-0-ea04faa5-b97c-4ee4-a1ef-19bf4b5273d5.webp",
+   "size": 508826,
+   "sha256_prefix": "b7a03db840335bc9\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/dream-girl-team/media-generation-dream-girl-team-jersey-front-0-28d1aba5-1338-4cf2-91da-7fddf2123028-alpha.png",
+   "size": 618794,
+   "sha256_prefix": "4afb3a2f3546aa62\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/dream-girl-team/media-generation-dream-girl-team-jersey-front-0-28d1aba5-1338-4cf2-91da-7fddf2123028.webp",
+   "size": 511816,
+   "sha256_prefix": "185c4bd1d7908b3f\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/dream-girl-team/media-generation-dream-girl-team-main-logo-0-5fa4e8ee-0751-4485-b301-63f548b194b4-alpha.png",
+   "size": 1907284,
+   "sha256_prefix": "383de987c14db7d2\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/dream-girl-team/media-generation-dream-girl-team-main-logo-0-5fa4e8ee-0751-4485-b301-63f548b194b4.webp",
+   "size": 552770,
+   "sha256_prefix": "0947f5337e53aad4\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/dream-girl-team/media-generation-dream-girl-team-retro-logo-0-50842063-b0ea-4de6-84d5-c18c35099ff6-alpha.png",
+   "size": 1056825,
+   "sha256_prefix": "71d78357ed6a2375\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/dream-girl-team/media-generation-dream-girl-team-retro-logo-0-50842063-b0ea-4de6-84d5-c18c35099ff6.webp",
+   "size": 1076720,
+   "sha256_prefix": "102a269d234a2dc7\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/florida-fighters/Playball-Regular.ttf",
+   "size": 190720,
+   "sha256_prefix": "130654dd192f4ccd\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/florida-fighters/florida-fighters-alternate-1-circular-alpha.png",
+   "size": 3790084,
+   "sha256_prefix": "a1812cc8b46c3962\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/florida-fighters/florida-fighters-alternate-1-circular.webp",
+   "size": 788824,
+   "sha256_prefix": "e373a4e50c4c51fc\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/florida-fighters/florida-fighters-alternate-2-shield-alpha.png",
+   "size": 3777889,
+   "sha256_prefix": "ba0276e5d0405174\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/florida-fighters/florida-fighters-alternate-2-shield.webp",
+   "size": 807006,
+   "sha256_prefix": "c8f8fa175aefd50b\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/florida-fighters/florida-fighters-alternate-pixel-fighter-alpha.png",
+   "size": 4019951,
+   "sha256_prefix": "39b2648b6a238a06\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/florida-fighters/florida-fighters-alternate-pixel-fighter.webp",
+   "size": 875686,
+   "sha256_prefix": "82389789069c75c6\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/florida-fighters/florida-fighters-default-logo-alpha.png",
+   "size": 3944144,
+   "sha256_prefix": "670f700ec56dcc3a\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/florida-fighters/florida-fighters-default-logo.webp",
+   "size": 830208,
+   "sha256_prefix": "97fb8fc794ee2eae\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/florida-fighters/font-and-logo.md",
+   "size": 3152,
+   "sha256_prefix": "eb00abb940eadb67\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/florida-fighters/media-generation-florida-fighters-retro-pixel-d-0-55a36eb7-b96f-477d-9d1b-12490df4b28b-alpha.png",
+   "size": 4011077,
+   "sha256_prefix": "6e63b16bd8a7c9fd\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/florida-fighters/media-generation-florida-fighters-retro-pixel-d-0-55a36eb7-b96f-477d-9d1b-12490df4b28b.webp",
+   "size": 815302,
+   "sha256_prefix": "ef893c0cf136811b\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/hibiscus-alternate-pastel-pink-dots-alpha.png",
+   "size": 259217,
+   "sha256_prefix": "d12dac66f08a2cc6\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/hibiscus-alternate-pastel-pink-dots.webp",
+   "size": 74800,
+   "sha256_prefix": "054038294df92b7b\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/hibiscus-colorways.md",
+   "size": 1958,
+   "sha256_prefix": "68592bb684c38410\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/hibiscus-default-pastel-orange-dots-alpha.png",
+   "size": 257616,
+   "sha256_prefix": "18acd68d124982d2\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/hibiscus-default-pastel-orange-dots.webp",
+   "size": 74602,
+   "sha256_prefix": "7310cd81e9c78385\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/hibiscus-original.jpg",
+   "size": 18759,
+   "sha256_prefix": "a34eb50a56275ab5\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/media-generation-beverly-hills-bunnies-logo-0-86e57e96-51a3-41a1-bd0f-580150328881-alpha.png",
+   "size": 3212041,
+   "sha256_prefix": "19f3833dd736ac45\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/media-generation-beverly-hills-bunnies-logo-0-86e57e96-51a3-41a1-bd0f-580150328881.webp",
+   "size": 652882,
+   "sha256_prefix": "dfc1d97a64799440\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/media-generation-dead-or-alive-squad-logo-0-cad108ac-2f4d-4337-9d85-dea9fb435935-alpha.png",
+   "size": 4242758,
+   "sha256_prefix": "bcd3086526f8e0a6\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/media-generation-dead-or-alive-squad-logo-0-cad108ac-2f4d-4337-9d85-dea9fb435935.webp",
+   "size": 841240,
+   "sha256_prefix": "bca6e69d95260c76\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/media-generation-hibiscus-pastel-purple-orange-0-362fb09c-b1f0-4eaa-9b50-c1a42c7f3808-alpha.png",
+   "size": 250832,
+   "sha256_prefix": "3b1675fb53a3d23c\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/media-generation-hibiscus-pastel-purple-orange-0-362fb09c-b1f0-4eaa-9b50-c1a42c7f3808.webp",
+   "size": 77798,
+   "sha256_prefix": "5d477f3bf02011c2\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/OFL.txt",
+   "size": 4405,
+   "sha256_prefix": "e0513f56a7710b94\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/SanAntonioStars-Swash-2.ttf",
+   "size": 65184,
+   "sha256_prefix": "d6b0915750bb23db\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/SanAntonioStars-Swash.ttf",
+   "size": 63416,
+   "sha256_prefix": "40133f09110de9ea\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/candidates/CinzelDecorative-Black.ttf",
+   "size": 14,
+   "sha256_prefix": "d5558cd419c8d46b\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/font-comparison-sheet.png",
+   "size": 428656,
+   "sha256_prefix": "11184ca577af7351\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/font-pack.md",
+   "size": 11355,
+   "sha256_prefix": "37a19886e0127195\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/font-v3-side-by-side.png",
+   "size": 853711,
+   "sha256_prefix": "89955b88dbb30527\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/san-antonio-stars-font-specimen-2.png",
+   "size": 1000264,
+   "sha256_prefix": "3bd7089a50ac4c30\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/san-antonio-stars-font-specimen-v2.png",
+   "size": 369665,
+   "sha256_prefix": "0d8a49051e826608\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/sansita-separate/README.md",
+   "size": 968,
+   "sha256_prefix": "9816da75bcf5bcaf\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/sansita-separate/SansitaSwashed-Black.ttf",
+   "size": 149420,
+   "sha256_prefix": "47a09bd8ad77942a\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/sansita-separate/SansitaSwashed-Variable.ttf",
+   "size": 234096,
+   "sha256_prefix": "a6ff6619f22d01eb\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/sansita-separate/san-antonio-stars-font-specimen.png",
+   "size": 328875,
+   "sha256_prefix": "660129456e487002\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/CinzelDecorative/CinzelDecorative-Black.ttf",
+   "size": 62692,
+   "sha256_prefix": "a6c1eb3e228f639a\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/CinzelDecorative/CinzelDecorative-Bold.ttf",
+   "size": 62300,
+   "sha256_prefix": "e854e68a388aa50d\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/CinzelDecorative/CinzelDecorative-Regular.ttf",
+   "size": 60408,
+   "sha256_prefix": "5b862be329103ad2\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/CinzelDecorative/METADATA.pb",
+   "size": 1210,
+   "sha256_prefix": "6cb106e941e9f014\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/CinzelDecorative/OFL.txt",
+   "size": 4393,
+   "sha256_prefix": "1e5d6660366ddcfc\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/CinzelDecorative/README.md",
+   "size": 1028,
+   "sha256_prefix": "db7c9ed756bb33e4\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/ElsieSwashCaps/ElsieSwashCaps-Black.ttf",
+   "size": 39256,
+   "sha256_prefix": "6961a1cda97a11a9\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/ElsieSwashCaps/ElsieSwashCaps-Regular.ttf",
+   "size": 38332,
+   "sha256_prefix": "6b9c2d61e6f955e4\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/ElsieSwashCaps/METADATA.pb",
+   "size": 1306,
+   "sha256_prefix": "26dd34d029d48908\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/ElsieSwashCaps/OFL.txt",
+   "size": 4404,
+   "sha256_prefix": "0c3f4763f49c2cd3\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/ElsieSwashCaps/README.md",
+   "size": 955,
+   "sha256_prefix": "fe4fb44bd368c112\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/Ewert/Ewert-Regular.ttf",
+   "size": 70752,
+   "sha256_prefix": "8a7eb23adce5193b\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/Ewert/METADATA.pb",
+   "size": 859,
+   "sha256_prefix": "d694e71dff2838ea\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/Ewert/OFL.txt",
+   "size": 4452,
+   "sha256_prefix": "9bc1eb1c679510b3\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/Ewert/README.md",
+   "size": 823,
+   "sha256_prefix": "6e794a8f4314907e\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/FascinateInline/FascinateInline-Regular.ttf",
+   "size": 59604,
+   "sha256_prefix": "413101810fe42052\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/FascinateInline/METADATA.pb",
+   "size": 870,
+   "sha256_prefix": "79a173205b421d41\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/FascinateInline/OFL.txt",
+   "size": 4455,
+   "sha256_prefix": "a7fe1f3d23034092\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/FascinateInline/README.md",
+   "size": 834,
+   "sha256_prefix": "b2b42f385f41b822\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/GreatVibes/GreatVibes-Regular.ttf",
+   "size": 457588,
+   "sha256_prefix": "8d509802186f1b51\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/GreatVibes/METADATA.pb",
+   "size": 1426,
+   "sha256_prefix": "9acaa7e4a6ff0598\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/GreatVibes/OFL.txt",
+   "size": 4399,
+   "sha256_prefix": "61093a21f5e63ded\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/GreatVibes/README.md",
+   "size": 822,
+   "sha256_prefix": "105fac5ad1188ce6\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/INDEX.md",
+   "size": 4530,
+   "sha256_prefix": "c7cb32d5587eb620\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/LobsterTwo/LobsterTwo-Bold.ttf",
+   "size": 241104,
+   "sha256_prefix": "5255b383fc8aa432\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/LobsterTwo/LobsterTwo-Regular.ttf",
+   "size": 254332,
+   "sha256_prefix": "be3d8ce18188bc55\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/LobsterTwo/METADATA.pb",
+   "size": 2006,
+   "sha256_prefix": "92b1d07b664eb2b4\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/LobsterTwo/OFL.txt",
+   "size": 4506,
+   "sha256_prefix": "f46c3ea04f38ea73\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/LobsterTwo/README.md",
+   "size": 858,
+   "sha256_prefix": "39063c8ce17abd6e\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/PirataOne/METADATA.pb",
+   "size": 877,
+   "sha256_prefix": "173f07a977c4fe86\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/PirataOne/OFL.txt",
+   "size": 4427,
+   "sha256_prefix": "e8ad3f3de5baeff6\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/PirataOne/PirataOne-Regular.ttf",
+   "size": 56316,
+   "sha256_prefix": "5347a2e155589ecf\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/PirataOne/README.md",
+   "size": 825,
+   "sha256_prefix": "b4aaa08dda7ac755\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/Playball/METADATA.pb",
+   "size": 952,
+   "sha256_prefix": "cb0947c572121c93\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/Playball/OFL.txt",
+   "size": 4482,
+   "sha256_prefix": "271ad2688ff6199b\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/Playball/README.md",
+   "size": 903,
+   "sha256_prefix": "1ea6331ebc3712c4\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/RibeyeMarrow/METADATA.pb",
+   "size": 666,
+   "sha256_prefix": "ec9e4997fd85fb40\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/RibeyeMarrow/OFL.txt",
+   "size": 4449,
+   "sha256_prefix": "9acc45e5ba18b5b3\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/RibeyeMarrow/README.md",
+   "size": 821,
+   "sha256_prefix": "026b18f8ff797f09\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/RibeyeMarrow/RibeyeMarrow-Regular.ttf",
+   "size": 84896,
+   "sha256_prefix": "4b19d54b86a068bb\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/RougeScript/METADATA.pb",
+   "size": 871,
+   "sha256_prefix": "85a987ec83de8d5b\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/RougeScript/OFL.txt",
+   "size": 4399,
+   "sha256_prefix": "08fdc7cbd92b9bbc\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/RougeScript/README.md",
+   "size": 824,
+   "sha256_prefix": "8551de70830d4a09\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/RougeScript/RougeScript-Regular.ttf",
+   "size": 46752,
+   "sha256_prefix": "99de0ca969d98986\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/Rye/METADATA.pb",
+   "size": 581,
+   "sha256_prefix": "5516575bb396063c\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/Rye/OFL.txt",
+   "size": 4393,
+   "sha256_prefix": "399b33eb38cdfc76\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/Rye/README.md",
+   "size": 807,
+   "sha256_prefix": "34e3e599e8fae9f9\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/Rye/Rye-Regular.ttf",
+   "size": 183244,
+   "sha256_prefix": "b7edee5e615ae1b6\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/Sancreek/METADATA.pb",
+   "size": 848,
+   "sha256_prefix": "93be019e18f97bac\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/Sancreek/OFL.txt",
+   "size": 4390,
+   "sha256_prefix": "69f01b79c1be37a7\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/Sancreek/README.md",
+   "size": 809,
+   "sha256_prefix": "14fa77b58db68762\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/Sancreek/Sancreek-Regular.ttf",
+   "size": 93252,
+   "sha256_prefix": "8f87c42f6e6ba971\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/SansitaSwashed/METADATA.pb",
+   "size": 680,
+   "sha256_prefix": "2ed68a737fc8d376\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/SansitaSwashed/README.md",
+   "size": 1071,
+   "sha256_prefix": "3474cc1546c7d949\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/font-pack/separate-fonts/separate-fonts-specimen.png",
+   "size": 307356,
+   "sha256_prefix": "b8682dfe12f16eeb\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/logo-set.md",
+   "size": 2885,
+   "sha256_prefix": "2067bd0075431a67\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/media-generation-san-antonio-stars-jersey-scrip-0-8ed94e09-3d98-4779-b584-92d3f5fe4aa5.webp",
+   "size": 366480,
+   "sha256_prefix": "008ce488500989bf\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/media-generation-san-antonio-stars-multicolor-s-0-eba6e258-69d4-471e-9306-37b49b1327f1.webp",
+   "size": 1175772,
+   "sha256_prefix": "6eac59bc0c70e46e\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/media-generation-san-antonio-stars-shield-multi-0-5cbcf889-d79b-4645-afcd-598fd5044f6e.webp",
+   "size": 1004966,
+   "sha256_prefix": "8af54b81a1853615\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/san-antonio-stars-alternate-shield-alpha.png",
+   "size": 2935737,
+   "sha256_prefix": "d6920a2aacd78f24\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/san-antonio-stars-alternate-shield.webp",
+   "size": 889832,
+   "sha256_prefix": "c870c6c0fa2a945c\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/san-antonio-stars-jersey-pink-accents.webp",
+   "size": 393670,
+   "sha256_prefix": "5d9093847c6e831d\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/san-antonio-stars-main-logo-alpha.png",
+   "size": 3678427,
+   "sha256_prefix": "1f2055b377b12c4f\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/san-antonio-stars-main-logo.webp",
+   "size": 1049172,
+   "sha256_prefix": "21f9d10631ff29e2\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/san-antonio-stars-newcolorway-1-circle-alpha.png",
+   "size": 3538057,
+   "sha256_prefix": "7b0631eb579f68d8\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/san-antonio-stars-newcolorway-1-circle.webp",
+   "size": 750274,
+   "sha256_prefix": "2db999f66cedbcb7\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/san-antonio-stars-newcolorway-2-shield-alpha.png",
+   "size": 3534291,
+   "sha256_prefix": "bf353fdf5f7281c9\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/san-antonio-stars-newcolorway-2-shield.webp",
+   "size": 680652,
+   "sha256_prefix": "8238d0931dc89d61\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/san-antonio-stars-newcolorway-3-texas-alpha.png",
+   "size": 4127394,
+   "sha256_prefix": "74821dbfb15606a6\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/san-antonio-stars-newcolorway-3-texas.webp",
+   "size": 882878,
+   "sha256_prefix": "631ad1f4a33a0982\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/san-antonio-stars-newcolorway-4-wordmark-alpha.png",
+   "size": 1610789,
+   "sha256_prefix": "f0791f567c034d2a\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/san-antonio-stars-newcolorway-4-wordmark.webp",
+   "size": 487104,
+   "sha256_prefix": "0dcfe34d51856c56\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/san-antonio-stars-retro-logo.webp",
+   "size": 955658,
+   "sha256_prefix": "77a28e9222307cea\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/san-antonio-stars/san-antonio-stars-retro-texas-alpha.png",
+   "size": 3283930,
+   "sha256_prefix": "a43196554dea1d5b\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/the-cutters/logo-set.md",
+   "size": 7171,
+   "sha256_prefix": "7b44e45e7a010bd6\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/the-cutters/the-cutters-alternate-batwing-alpha.png",
+   "size": 803537,
+   "sha256_prefix": "41e2f627fde73ed7\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/the-cutters/the-cutters-alternate-batwing.webp",
+   "size": 460628,
+   "sha256_prefix": "f96c7a673c5fe631\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/the-cutters/the-cutters-alternate-logo-alpha.png",
+   "size": 733871,
+   "sha256_prefix": "979e21bd7028a16d\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/the-cutters/the-cutters-alternate-logo.webp",
+   "size": 356062,
+   "sha256_prefix": "be23700f75dba672\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "logos-generated/the-cutters/the-cutters-edgy-1-razor-vertical-alpha.png",
+   "size": 2109687,
+   "sha256_prefix": "6827c0aa0f2af926\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/the-cutters/the-cutters-edgy-1-razor-vertical.webp",
+   "size": 446962,
+   "sha256_prefix": "70b49127d33b82c8\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/the-cutters/the-cutters-edgy-2-razor-crossed-alpha.png",
+   "size": 2833448,
+   "sha256_prefix": "ceec9515fdc526b7\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/the-cutters/the-cutters-edgy-2-razor-crossed.webp",
+   "size": 538576,
+   "sha256_prefix": "f3eb05d485b33dc0\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/the-cutters/the-cutters-edgy-3-razor-circle-alpha.png",
+   "size": 2361852,
+   "sha256_prefix": "00e2da7fc07a421f\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/the-cutters/the-cutters-edgy-3-razor-circle.webp",
+   "size": 473914,
+   "sha256_prefix": "8e394193a402a5a1\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/the-cutters/the-cutters-edgy-4-razor-drip-alpha.png",
+   "size": 1835005,
+   "sha256_prefix": "8559e029febe91f6\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/the-cutters/the-cutters-edgy-4-razor-drip.webp",
+   "size": 361168,
+   "sha256_prefix": "fe3f342e2fea0891\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/the-cutters/the-cutters-main-logo-alpha.png",
+   "size": 1138451,
+   "sha256_prefix": "1ddeaf975f933321\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "logos-generated/the-cutters/the-cutters-main-logo.webp",
+   "size": 505876,
+   "sha256_prefix": "daa3b7f1c71342fe\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "open-spots-plan.md",
+   "size": 10008,
+   "sha256_prefix": "a70e940032435db7\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "parts-assets-hunt-opensource.md",
+   "size": 45043,
+   "sha256_prefix": "a85f1759a39f90c9\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "parts-assets-hunt-repos.md",
+   "size": 51055,
+   "sha256_prefix": "41c116c34785340f\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "parts-assets-hunt-variants.md",
+   "size": 49167,
+   "sha256_prefix": "0593a9659bcf9c0a\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "parts-assets-hunt.md",
+   "size": 23312,
+   "sha256_prefix": "b40d147850c59845\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "physique-fill-plan.md",
+   "size": 33707,
+   "sha256_prefix": "068de2ced9e2ed09\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "reference-images-20-outfit-audit.md",
+   "size": 46211,
+   "sha256_prefix": "692d2acf49728de1\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "repo-hunt-gap-parts-2026-12-06.md",
+   "size": 13510,
+   "sha256_prefix": "fe948cd937130083\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "san-antonio-stars-kit/kit-set.md",
+   "size": 14682,
+   "sha256_prefix": "3eaae71f60b1df5e\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "san-antonio-stars-kit/media-generation-san-antonio-stars-basketball-0-97c2637b-cd81-4a81-a4c0-c19d3adcd5b9-alpha.png",
+   "size": 897856,
+   "sha256_prefix": "2c0ddce50b5a0b08\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "san-antonio-stars-kit/media-generation-san-antonio-stars-basketball-0-97c2637b-cd81-4a81-a4c0-c19d3adcd5b9.webp",
+   "size": 188792,
+   "sha256_prefix": "08aca4c94a626d22\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "san-antonio-stars-kit/media-generation-san-antonio-stars-bikini-base-0-f1b4a49c-ea67-4e0f-9d90-f17b5377471f-alpha.png",
+   "size": 908575,
+   "sha256_prefix": "37e9335544dda2d4\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "san-antonio-stars-kit/media-generation-san-antonio-stars-bikini-base-0-f1b4a49c-ea67-4e0f-9d90-f17b5377471f.webp",
+   "size": 187882,
+   "sha256_prefix": "6f28cc4004ad8de1\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "san-antonio-stars-kit/media-generation-san-antonio-stars-crop-top-0-381e87ca-687f-467a-9543-db1b8bd143f2-alpha.png",
+   "size": 874751,
+   "sha256_prefix": "3219c7f466023411\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "san-antonio-stars-kit/media-generation-san-antonio-stars-crop-top-0-381e87ca-687f-467a-9543-db1b8bd143f2.webp",
+   "size": 167806,
+   "sha256_prefix": "e94104311fb9871e\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "san-antonio-stars-kit/media-generation-san-antonio-stars-football-cut-0-a365dad1-48a5-4496-8f00-915a47c49493-alpha.png",
+   "size": 1435086,
+   "sha256_prefix": "17337cc36e2898b0\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "san-antonio-stars-kit/media-generation-san-antonio-stars-football-cut-0-a365dad1-48a5-4496-8f00-915a47c49493.webp",
+   "size": 248184,
+   "sha256_prefix": "fb2847d1821ae2aa\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "san-antonio-stars-kit/san-antonio-stars-warmup-jacket-alpha.png",
+   "size": 576657,
+   "sha256_prefix": "3428047bc515f241\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "san-antonio-stars-kit/san-antonio-stars-warmup-jacket.webp",
+   "size": 428670,
+   "sha256_prefix": "70d5407c0eec6a0f\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/atlanta-alphas/ALPHA-REDO-NOTE.md",
+   "size": 399,
+   "sha256_prefix": "ff2d386454cca94a\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/atlanta-alphas/atlanta-alphas-accessories-expanded-alpha.png",
+   "size": 788507,
+   "sha256_prefix": "7769e7e924ddf6d5\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/atlanta-alphas/atlanta-alphas-accessories-expanded.webp",
+   "size": 446666,
+   "sha256_prefix": "e59f108da18ab4a1\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/atlanta-alphas/atlanta-alphas-accessories-set-alpha.png",
+   "size": 1245441,
+   "sha256_prefix": "521d25942614bf33\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/atlanta-alphas/atlanta-alphas-accessories-set.webp",
+   "size": 321836,
+   "sha256_prefix": "ec1e2619257abfd2\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/atlanta-alphas/atlanta-alphas-crop-top-alpha.png",
+   "size": 1564872,
+   "sha256_prefix": "79273ba737cc6118\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/atlanta-alphas/atlanta-alphas-crop-top.webp",
+   "size": 311094,
+   "sha256_prefix": "609191ed4ece49ce\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/atlanta-alphas/atlanta-alphas-full-jersey-front-alpha.png",
+   "size": 1453625,
+   "sha256_prefix": "44f537f3b4562cd4\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/atlanta-alphas/atlanta-alphas-full-jersey-front.webp",
+   "size": 269664,
+   "sha256_prefix": "84c9e5562ee65dfd\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/atlanta-alphas/atlanta-alphas-lingerie-levels-alpha.png",
+   "size": 369135,
+   "sha256_prefix": "3d78d89f6b5dcc6a\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/atlanta-alphas/atlanta-alphas-lingerie-levels.webp",
+   "size": 226618,
+   "sha256_prefix": "722d8d3c58bb7509\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/atlanta-alphas/atlanta-alphas-lingerie-on-model-alpha.png",
+   "size": 723785,
+   "sha256_prefix": "4b5f3ae75b89197d\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/atlanta-alphas/atlanta-alphas-lingerie-on-model.webp",
+   "size": 153602,
+   "sha256_prefix": "6ed3ac1a5d58f61d\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/atlanta-alphas/atlanta-alphas-wolf-eclipse-alternate-alpha.png",
+   "size": 787964,
+   "sha256_prefix": "cdf9140747b4fee0\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/atlanta-alphas/atlanta-alphas-wolf-eclipse-alternate.webp",
+   "size": 399116,
+   "sha256_prefix": "eed97282b8318323\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/atlanta-alphas/media-generation-atlanta-alphas-reference-piece-0-1ed47bfe-cc7a-469b-bbc7-cea2dc96e59c.webp",
+   "size": 352988,
+   "sha256_prefix": "04d6c17f6cc593fc\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beach-queens/beach-queens-accessories-expanded-alpha.png",
+   "size": 801966,
+   "sha256_prefix": "d728a18c316212bc\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beach-queens/beach-queens-accessories-expanded.webp",
+   "size": 457598,
+   "sha256_prefix": "80f02f9d00fa8961\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beach-queens/beach-queens-accessories-set-alpha.png",
+   "size": 691496,
+   "sha256_prefix": "1964fd92a14cc871\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beach-queens/beach-queens-accessories-set.webp",
+   "size": 303874,
+   "sha256_prefix": "db9cfb34429a1113\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beach-queens/beach-queens-crop-top-alpha.png",
+   "size": 565908,
+   "sha256_prefix": "c1dcf95145b400f1\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beach-queens/beach-queens-crop-top.webp",
+   "size": 352014,
+   "sha256_prefix": "c54d2ed966b0854b\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beach-queens/beach-queens-full-jersey-front-alpha.png",
+   "size": 2386127,
+   "sha256_prefix": "d95e1bdd6ec49499\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beach-queens/beach-queens-full-jersey-front.webp",
+   "size": 405856,
+   "sha256_prefix": "2ed7d29e956074bf\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beach-queens/beach-queens-lingerie-levels-alpha.png",
+   "size": 469324,
+   "sha256_prefix": "3a32674a91c8c92b\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beach-queens/beach-queens-lingerie-levels.webp",
+   "size": 314222,
+   "sha256_prefix": "69aff452f25bc026\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beach-queens/beach-queens-lingerie-on-model-alpha.png",
+   "size": 611106,
+   "sha256_prefix": "39be96c6936edc55\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beach-queens/beach-queens-lingerie-on-model.webp",
+   "size": 230576,
+   "sha256_prefix": "2f0b91c850defc2b\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beach-queens/beach-queens-tropical-night-variant-alpha.png",
+   "size": 471054,
+   "sha256_prefix": "401c13778367cb9a\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beach-queens/beach-queens-tropical-night-variant.webp",
+   "size": 355720,
+   "sha256_prefix": "2d13f4afae499846\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beach-queens/media-generation-beach-queens-lingerie-on-model-0-32fcc12e-655d-42a0-a12e-3c67f81eec62.webp",
+   "size": 198286,
+   "sha256_prefix": "018b22abec85ee92\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beverly-hills-bunnies/ALPHA-REDO-NOTE.md",
+   "size": 1917,
+   "sha256_prefix": "caf63ae76b6c4e0f\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beverly-hills-bunnies/beverly-hills-bunnies-accessories-alpha.png",
+   "size": 964959,
+   "sha256_prefix": "bf04cfc71c7e4b63\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beverly-hills-bunnies/beverly-hills-bunnies-accessories-v1-game-kit-alpha.png",
+   "size": 626168,
+   "sha256_prefix": "0654dbfbed56ff9f\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beverly-hills-bunnies/beverly-hills-bunnies-accessories-v1-game-kit.webp",
+   "size": 313060,
+   "sha256_prefix": "4e6a840a9e1e9330\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beverly-hills-bunnies/beverly-hills-bunnies-accessories.webp",
+   "size": 472692,
+   "sha256_prefix": "462a87674a167c61\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beverly-hills-bunnies/beverly-hills-bunnies-crop-top-alpha.png",
+   "size": 692018,
+   "sha256_prefix": "fa9441e2f6d8a18c\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beverly-hills-bunnies/beverly-hills-bunnies-crop-top.webp",
+   "size": 346432,
+   "sha256_prefix": "795a768fc5b60e26\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beverly-hills-bunnies/beverly-hills-bunnies-full-jersey-alpha.png",
+   "size": 935918,
+   "sha256_prefix": "8bf696206538ab38\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beverly-hills-bunnies/beverly-hills-bunnies-full-jersey.webp",
+   "size": 441478,
+   "sha256_prefix": "8d77bfee45264a20\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beverly-hills-bunnies/beverly-hills-bunnies-glam-alternate-alpha.png",
+   "size": 838428,
+   "sha256_prefix": "48fa9420e38b43f5\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beverly-hills-bunnies/beverly-hills-bunnies-glam-alternate.webp",
+   "size": 408296,
+   "sha256_prefix": "d321462fcc3db15c\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beverly-hills-bunnies/beverly-hills-bunnies-lingerie-levels-alpha.png",
+   "size": 434955,
+   "sha256_prefix": "0375d611fca7c0cd\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beverly-hills-bunnies/beverly-hills-bunnies-lingerie-levels.webp",
+   "size": 268464,
+   "sha256_prefix": "7348e94caceb1c9a\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beverly-hills-bunnies/beverly-hills-bunnies-lingerie-on-model-alpha.png",
+   "size": 300139,
+   "sha256_prefix": "bac01ac4350ad9ae\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/beverly-hills-bunnies/beverly-hills-bunnies-lingerie-on-model.webp",
+   "size": 131944,
+   "sha256_prefix": "0acf56a5a6f5049b\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/cairo-sphinxes/cairo-sphinxes-accessories-set-alpha.png",
+   "size": 659048,
+   "sha256_prefix": "4401c5c5451075a1\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/cairo-sphinxes/cairo-sphinxes-accessories-set-v2-alpha.png",
+   "size": 1517716,
+   "sha256_prefix": "637f01ea1ddcec21\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/cairo-sphinxes/cairo-sphinxes-accessories-set-v2.webp",
+   "size": 416438,
+   "sha256_prefix": "1db7f14c053e4165\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/cairo-sphinxes/cairo-sphinxes-accessories-set.webp",
+   "size": 387542,
+   "sha256_prefix": "a1baecbf96820889\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/cairo-sphinxes/cairo-sphinxes-crop-top-alpha.png",
+   "size": 604691,
+   "sha256_prefix": "8b2cf3c5bc29a9f5\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/cairo-sphinxes/cairo-sphinxes-crop-top-v2-alpha.png",
+   "size": 854406,
+   "sha256_prefix": "17f70b4de8f0abca\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/cairo-sphinxes/cairo-sphinxes-crop-top-v2.webp",
+   "size": 229782,
+   "sha256_prefix": "b18c67628ad866c3\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/cairo-sphinxes/cairo-sphinxes-crop-top.webp",
+   "size": 336152,
+   "sha256_prefix": "a8ccf870bbb655b5\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/cairo-sphinxes/cairo-sphinxes-full-jersey-front-alpha.png",
+   "size": 701526,
+   "sha256_prefix": "acf62d9eb2869f57\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/cairo-sphinxes/cairo-sphinxes-full-jersey-front-v2-alpha.png",
+   "size": 1398256,
+   "sha256_prefix": "bc816cd5b352ae83\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/cairo-sphinxes/cairo-sphinxes-full-jersey-front-v2.webp",
+   "size": 356378,
+   "sha256_prefix": "9a022704634098d0\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/cairo-sphinxes/cairo-sphinxes-full-jersey-front.webp",
+   "size": 417692,
+   "sha256_prefix": "98620a91fc64c7af\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/cairo-sphinxes/cairo-sphinxes-lingerie-levels-alpha.png",
+   "size": 431373,
+   "sha256_prefix": "4b4bd32f5cf9115f\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/cairo-sphinxes/cairo-sphinxes-lingerie-levels.webp",
+   "size": 308476,
+   "sha256_prefix": "5a3e800a7f5e9d32\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/cairo-sphinxes/cairo-sphinxes-lingerie-on-model-alpha.png",
+   "size": 653427,
+   "sha256_prefix": "6dccb4f278de17bd\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/cairo-sphinxes/cairo-sphinxes-lingerie-on-model.webp",
+   "size": 156956,
+   "sha256_prefix": "56664039a8f745a3\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/cairo-sphinxes/cairo-sphinxes-themed-variant-alpha.png",
+   "size": 720063,
+   "sha256_prefix": "62473e702ac5c9ca\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/cairo-sphinxes/cairo-sphinxes-themed-variant-v2-alpha.png",
+   "size": 1061990,
+   "sha256_prefix": "6fdbd39ab282c36f\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/cairo-sphinxes/cairo-sphinxes-themed-variant-v2.webp",
+   "size": 312660,
+   "sha256_prefix": "5ef1c9776dc4c365\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/cairo-sphinxes/cairo-sphinxes-themed-variant.webp",
+   "size": 448128,
+   "sha256_prefix": "c4d097ee19db1f85\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/cairo-sphinxes/kit-set.md",
+   "size": 2514,
+   "sha256_prefix": "1525385d100c96ee\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/cairo-sphinxes/media-generation-cairo-sphinxes-lingerie-on-mod-0-5f6159df-175e-4dd0-8327-fc35cf7154d0.webp",
+   "size": 210798,
+   "sha256_prefix": "ee408de6ab214b86\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/carolina-clotheds/ALPHA-REDO-NOTE.md",
+   "size": 1087,
+   "sha256_prefix": "14b300a473c14c52\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/carolina-clotheds/carolina-clotheds-accessories-set-alpha.png",
+   "size": 648473,
+   "sha256_prefix": "cc3e4d6561194d70\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/carolina-clotheds/carolina-clotheds-accessories-set-expanded-alpha.png",
+   "size": 761542,
+   "sha256_prefix": "f873910c3d34a2c3\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/carolina-clotheds/carolina-clotheds-accessories-set-expanded.webp",
+   "size": 376774,
+   "sha256_prefix": "83c90a41048c567e\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/carolina-clotheds/carolina-clotheds-accessories-set.webp",
+   "size": 307666,
+   "sha256_prefix": "145832d0bad3cb87\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/carolina-clotheds/carolina-clotheds-full-jersey-front-alpha.png",
+   "size": 348827,
+   "sha256_prefix": "00025e3cc50b1cef\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/carolina-clotheds/carolina-clotheds-full-jersey-front.webp",
+   "size": 198546,
+   "sha256_prefix": "7e479a130bd6479a\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/carolina-clotheds/carolina-clotheds-lingerie-levels-alpha.png",
+   "size": 460646,
+   "sha256_prefix": "53d82b889eed3066\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/carolina-clotheds/carolina-clotheds-lingerie-levels.webp",
+   "size": 315422,
+   "sha256_prefix": "e4b32b5a94c31a4e\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/carolina-clotheds/carolina-clotheds-lingerie-on-model-alpha.png",
+   "size": 1007126,
+   "sha256_prefix": "cc71daceb91eb408\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/carolina-clotheds/carolina-clotheds-lingerie-on-model.webp",
+   "size": 230420,
+   "sha256_prefix": "4598b18615383fee\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/carolina-clotheds/carolina-clotheds-long-sleeve-alternate-alpha.png",
+   "size": 318452,
+   "sha256_prefix": "5e798683fd85a74d\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/carolina-clotheds/carolina-clotheds-long-sleeve-alternate.webp",
+   "size": 208696,
+   "sha256_prefix": "c56c53a123429905\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/carolina-clotheds/carolina-clotheds-magnolia-themed-variant-alpha.png",
+   "size": 346299,
+   "sha256_prefix": "5ca39452536688fa\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/carolina-clotheds/carolina-clotheds-magnolia-themed-variant.webp",
+   "size": 223810,
+   "sha256_prefix": "10af8946da95856c\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/carolina-clotheds/kit-set.md",
+   "size": 4501,
+   "sha256_prefix": "f2585ac2c078c0b4\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/carolina-clotheds/media-generation-carolina-clotheds-lingerie-on-0-ef7b3c06-7477-4dd5-b46c-737a3f18c519.webp",
+   "size": 304636,
+   "sha256_prefix": "89c6336056e792da\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/carolina-clotheds/media-generation-carolina-clotheds-reference-pi-0-1dcdea33-594a-42a7-9816-ed0f0f2547e5.webp",
+   "size": 393446,
+   "sha256_prefix": "50dce2e37d8ac6a1\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/florida-fighters/florida-fighters-accessories-alpha.png",
+   "size": 1335380,
+   "sha256_prefix": "19f2403738e45289\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/florida-fighters/florida-fighters-accessories-expanded-alpha.png",
+   "size": 1611021,
+   "sha256_prefix": "4884595384d8d51c\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/florida-fighters/florida-fighters-accessories-expanded.webp",
+   "size": 526040,
+   "sha256_prefix": "4f8a3e08dd2ee037\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/florida-fighters/florida-fighters-accessories.webp",
+   "size": 401486,
+   "sha256_prefix": "9f6a5aa9a7415f1e\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/florida-fighters/florida-fighters-crop-top-alpha.png",
+   "size": 1577669,
+   "sha256_prefix": "e5b8765d99e34ff6\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/florida-fighters/florida-fighters-crop-top.webp",
+   "size": 372972,
+   "sha256_prefix": "8b19c1ef8ab5b854\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/florida-fighters/florida-fighters-fighter-gi-variant-alpha.png",
+   "size": 1940626,
+   "sha256_prefix": "1335af29f9706e44\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/florida-fighters/florida-fighters-fighter-gi-variant.webp",
+   "size": 381706,
+   "sha256_prefix": "4ef080aeaef0dbf3\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/florida-fighters/florida-fighters-full-jersey-front-alpha.png",
+   "size": 1531567,
+   "sha256_prefix": "0de20731f9636909\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/florida-fighters/florida-fighters-full-jersey-front.webp",
+   "size": 378318,
+   "sha256_prefix": "7e8f1ac8bdbc7efa\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/florida-fighters/florida-fighters-lingerie-levels-alpha.png",
+   "size": 631641,
+   "sha256_prefix": "9e09b6659ae99148\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/florida-fighters/florida-fighters-lingerie-levels.webp",
+   "size": 332560,
+   "sha256_prefix": "4931d5160cebb2ff\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/florida-fighters/florida-fighters-lingerie-on-model-alpha.png",
+   "size": 982974,
+   "sha256_prefix": "ac47649dcca5b550\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/florida-fighters/florida-fighters-lingerie-on-model.webp",
+   "size": 234738,
+   "sha256_prefix": "07661f9839a253c7\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/florida-fighters/media-generation-florida-fighters-lingerie-on-m-0-a30ef1ee-fcd6-449a-9595-bcb59e8eb39d.webp",
+   "size": 238080,
+   "sha256_prefix": "fcfb27db76f21e08\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/hellhounds/ALPHA-REDO-NOTE.md",
+   "size": 428,
+   "sha256_prefix": "8480e4b7ea023066\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/hellhounds/hellhounds-accessories-expanded-alpha.png",
+   "size": 1665748,
+   "sha256_prefix": "609d12858e3fe2d9\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/hellhounds/hellhounds-accessories-expanded.webp",
+   "size": 459934,
+   "sha256_prefix": "20d2ae59318e6c42\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/hellhounds/hellhounds-accessories-set-alpha.png",
+   "size": 646551,
+   "sha256_prefix": "be1b06848f4603d9\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/hellhounds/hellhounds-accessories-set.webp",
+   "size": 333316,
+   "sha256_prefix": "0fb3a80267d37826\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/hellhounds/hellhounds-crop-top-alpha.png",
+   "size": 1087856,
+   "sha256_prefix": "3ede957088fb8d41\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/hellhounds/hellhounds-crop-top.webp",
+   "size": 228490,
+   "sha256_prefix": "c60a3eae7afc2cd6\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/hellhounds/hellhounds-demon-hellfire-variant-alpha.png",
+   "size": 558886,
+   "sha256_prefix": "ce8a7534559970ec\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/hellhounds/hellhounds-demon-hellfire-variant.webp",
+   "size": 320920,
+   "sha256_prefix": "6df674d531d950f6\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/hellhounds/hellhounds-full-jersey-front-alpha.png",
+   "size": 852296,
+   "sha256_prefix": "eb3f9af73b55baa1\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/hellhounds/hellhounds-full-jersey-front.webp",
+   "size": 216596,
+   "sha256_prefix": "aa06869d91f41fca\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/hellhounds/hellhounds-lingerie-levels-alpha.png",
+   "size": 338963,
+   "sha256_prefix": "1ff025ab8301aef2\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/hellhounds/hellhounds-lingerie-levels.webp",
+   "size": 285726,
+   "sha256_prefix": "2ab65eeb5671e4b8\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/hellhounds/hellhounds-lingerie-on-model-alpha.png",
+   "size": 712221,
+   "sha256_prefix": "1277bc4aaba1eae8\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/hellhounds/hellhounds-lingerie-on-model.webp",
+   "size": 156692,
+   "sha256_prefix": "fbf0b149c7916b97\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/hellhounds/media-generation-hellhounds-reference-pieces-0-b26d1f31-3c6d-490a-9978-cc62af98ed91.webp",
+   "size": 334476,
+   "sha256_prefix": "9ed9eb563c62ada2\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "teams-kit/jersey-cheerleaders/ALPHA-REDO-NOTE.md",
+   "size": 813,
+   "sha256_prefix": "84c4e917834b501a\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/jersey-cheerleaders/jersey-cheerleaders-accessories-set-alpha.png",
+   "size": 743090,
+   "sha256_prefix": "6ad467bb377e86ec\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/jersey-cheerleaders/jersey-cheerleaders-accessories-set-expanded-alpha.png",
+   "size": 871956,
+   "sha256_prefix": "ce16da064535141f\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/jersey-cheerleaders/jersey-cheerleaders-accessories-set-expanded.webp",
+   "size": 420806,
+   "sha256_prefix": "4a1a80272ea05bd7\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/jersey-cheerleaders/jersey-cheerleaders-accessories-set.webp",
+   "size": 318330,
+   "sha256_prefix": "555805857aa022c1\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/jersey-cheerleaders/jersey-cheerleaders-crop-top-alpha.png",
+   "size": 786928,
+   "sha256_prefix": "a9f2758b828f0c82\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/jersey-cheerleaders/jersey-cheerleaders-crop-top.webp",
+   "size": 277158,
+   "sha256_prefix": "19ee6b20cea60512\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/jersey-cheerleaders/jersey-cheerleaders-full-jersey-front-alpha.png",
+   "size": 1489102,
+   "sha256_prefix": "2026cff7663944a3\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/jersey-cheerleaders/jersey-cheerleaders-full-jersey-front.webp",
+   "size": 241860,
+   "sha256_prefix": "dde2ecb176d06650\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/jersey-cheerleaders/jersey-cheerleaders-lingerie-levels-alpha.png",
+   "size": 468784,
+   "sha256_prefix": "a1de497f1ad3411c\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/jersey-cheerleaders/jersey-cheerleaders-lingerie-levels.webp",
+   "size": 363370,
+   "sha256_prefix": "aa490335eabe521c\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/jersey-cheerleaders/jersey-cheerleaders-lingerie-on-model-alpha.png",
+   "size": 1012081,
+   "sha256_prefix": "e548cc8c3b80bb71\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/jersey-cheerleaders/jersey-cheerleaders-lingerie-on-model.webp",
+   "size": 185422,
+   "sha256_prefix": "eadfa34627798833\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/jersey-cheerleaders/jersey-cheerleaders-themed-variant-pink-devil-alpha.png",
+   "size": 1706283,
+   "sha256_prefix": "0c5d8d763b9fcfe0\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/jersey-cheerleaders/jersey-cheerleaders-themed-variant-pink-devil.webp",
+   "size": 309654,
+   "sha256_prefix": "96fd995a082037d0\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/portland-goths/ALPHA-REDO-NOTE.md",
+   "size": 2693,
+   "sha256_prefix": "b0f9ffa290486a51\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/portland-goths/kit-set.md",
+   "size": 3509,
+   "sha256_prefix": "e0e5b1e9a6e0f64e\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/portland-goths/media-generation-portland-goths-accessories-0-7d3dcdbd-d676-4e24-90f8-52153966da6f-alpha.png",
+   "size": 870850,
+   "sha256_prefix": "689f01df9cab7f1b\u2026",
+   "in_repo": false
+  },
+  {
+   "path": "teams-kit/portland-goths/media-generation-portland-goths-accessories-0-7d3dcdbd-d676-4e24-90f8-52153966da6f.webp",
+   "size": 411494,
+   "sha256_prefix": "062a74d5a70d2ec9\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/portland-goths/media-generation-portland-goths-accessories-str-0-47f19d98-c060-4128-ac0b-129892740b1b-alpha.png",
+   "size": 1731573,
+   "sha256_prefix": "46ff1c9ce35fad4a\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/portland-goths/media-generation-portland-goths-accessories-str-0-47f19d98-c060-4128-ac0b-129892740b1b.webp",
+   "size": 411012,
+   "sha256_prefix": "8cf619af9d6c3c99\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/portland-goths/media-generation-portland-goths-crop-top-0-de4023c9-d35d-4a43-a1b6-a8c6a6224e78-alpha.png",
+   "size": 564881,
+   "sha256_prefix": "c78c900998f0eec9\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/portland-goths/media-generation-portland-goths-crop-top-0-de4023c9-d35d-4a43-a1b6-a8c6a6224e78.webp",
+   "size": 251152,
+   "sha256_prefix": "5836b08421670804\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/portland-goths/media-generation-portland-goths-full-jersey-0-b8bd268d-ff28-4ef4-973f-4f83be8d883a-alpha.png",
+   "size": 516786,
+   "sha256_prefix": "75341c023e151edb\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/portland-goths/media-generation-portland-goths-full-jersey-0-b8bd268d-ff28-4ef4-973f-4f83be8d883a.webp",
+   "size": 236672,
+   "sha256_prefix": "fed925d0a476e779\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/portland-goths/media-generation-portland-goths-themed-variant-0-d8391e6e-edf9-49c4-ad0b-c5c2f21cc22a-alpha.png",
+   "size": 832061,
+   "sha256_prefix": "6ef7357fa112b818\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/portland-goths/media-generation-portland-goths-themed-variant-0-d8391e6e-edf9-49c4-ad0b-c5c2f21cc22a.webp",
+   "size": 378754,
+   "sha256_prefix": "08aabd32b4d85918\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/portland-goths/portland-goths-lingerie-levels-alpha.png",
+   "size": 559495,
+   "sha256_prefix": "39a03a655614256e\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/portland-goths/portland-goths-lingerie-levels.webp",
+   "size": 283224,
+   "sha256_prefix": "987bae73dc3d1175\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/portland-goths/portland-goths-lingerie-on-model-alpha.png",
+   "size": 735528,
+   "sha256_prefix": "05136f18fcd4fbf8\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/portland-goths/portland-goths-lingerie-on-model.webp",
+   "size": 147020,
+   "sha256_prefix": "b5488ee5e1dcb97f\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/salem-witches/media-generation-salem-witches-lingerie-on-mode-0-ccfe0850-f4ca-4871-92d8-9b3378729e97.webp",
+   "size": 280030,
+   "sha256_prefix": "342708a88b24788e\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/salem-witches/salem-witches-accessories-set-alpha.png",
+   "size": 1404668,
+   "sha256_prefix": "306b8034d23ad908\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/salem-witches/salem-witches-accessories-set-expanded-alpha.png",
+   "size": 699099,
+   "sha256_prefix": "a7da28c57eaa2e11\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/salem-witches/salem-witches-accessories-set-expanded.webp",
+   "size": 357196,
+   "sha256_prefix": "f93166afd0e7ec5b\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/salem-witches/salem-witches-accessories-set.webp",
+   "size": 277496,
+   "sha256_prefix": "111bab6dcab8efc4\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/salem-witches/salem-witches-crop-top-alpha.png",
+   "size": 1909432,
+   "sha256_prefix": "c61847091283e545\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/salem-witches/salem-witches-crop-top.webp",
+   "size": 318624,
+   "sha256_prefix": "c6e1f39bb3419140\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/salem-witches/salem-witches-full-jersey-front-alpha.png",
+   "size": 862775,
+   "sha256_prefix": "0d51c46881cf0700\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/salem-witches/salem-witches-full-jersey-front.webp",
+   "size": 192142,
+   "sha256_prefix": "34661f4a033d53c4\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/salem-witches/salem-witches-lingerie-levels-alpha.png",
+   "size": 325557,
+   "sha256_prefix": "5cb16932d246e83e\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/salem-witches/salem-witches-lingerie-levels.webp",
+   "size": 308734,
+   "sha256_prefix": "83af646dc656c75f\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/salem-witches/salem-witches-lingerie-on-model-alpha.png",
+   "size": 368246,
+   "sha256_prefix": "719666348c29ed0b\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/salem-witches/salem-witches-lingerie-on-model.webp",
+   "size": 149302,
+   "sha256_prefix": "a48e6a35baa596ca\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/salem-witches/salem-witches-themed-variant-alpha.png",
+   "size": 590970,
+   "sha256_prefix": "5bb424449945607d\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/salem-witches/salem-witches-themed-variant.webp",
+   "size": 330356,
+   "sha256_prefix": "b58d171fdc7c3c30\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/san-antonio-stars/media-generation-san-antonio-stars-lingerie-on-0-998439e2-3a1d-42ca-b53e-f014ec02de21.webp",
+   "size": 236586,
+   "sha256_prefix": "aedcb97dc3ff2545\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/san-antonio-stars/san-antonio-stars-accessories-set-alpha.png",
+   "size": 1314017,
+   "sha256_prefix": "4ef642e1122fb549\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/san-antonio-stars/san-antonio-stars-accessories-set.webp",
+   "size": 260194,
+   "sha256_prefix": "1fe3dbb2940b0805\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/san-antonio-stars/san-antonio-stars-arm-sleeve-eye-black-decals-alpha.png",
+   "size": 883847,
+   "sha256_prefix": "d15d13204f5e6cba\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/san-antonio-stars/san-antonio-stars-arm-sleeve-eye-black-decals.webp",
+   "size": 216646,
+   "sha256_prefix": "b416ff63aedbfa04\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/san-antonio-stars/san-antonio-stars-belts-harness-garter-jewelry-alpha.png",
+   "size": 1309247,
+   "sha256_prefix": "a1d86d8a18731ff4\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/san-antonio-stars/san-antonio-stars-belts-harness-garter-jewelry.webp",
+   "size": 357844,
+   "sha256_prefix": "ab16a96c8397c4a1\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/san-antonio-stars/san-antonio-stars-emerald-accents-alpha.png",
+   "size": 1435645,
+   "sha256_prefix": "29d03eb04da38b86\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/san-antonio-stars/san-antonio-stars-emerald-accents.webp",
+   "size": 404818,
+   "sha256_prefix": "e8f37a3d0b2497f4\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/san-antonio-stars/san-antonio-stars-lingerie-levels-alpha.png",
+   "size": 420218,
+   "sha256_prefix": "f96a6d29889dc8fa\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/san-antonio-stars/san-antonio-stars-lingerie-levels.webp",
+   "size": 331230,
+   "sha256_prefix": "937fe36cca92fbe9\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/san-antonio-stars/san-antonio-stars-lingerie-on-model-alpha.png",
+   "size": 794938,
+   "sha256_prefix": "407ed5e6ee1b72e4\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/san-antonio-stars/san-antonio-stars-lingerie-on-model.webp",
+   "size": 192232,
+   "sha256_prefix": "dbc4b259d48e8f4c\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/san-antonio-stars/san-antonio-stars-socks-cleats-alpha.png",
+   "size": 1596228,
+   "sha256_prefix": "54dfe9492988db5d\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/san-antonio-stars/san-antonio-stars-socks-cleats.webp",
+   "size": 298938,
+   "sha256_prefix": "fd7d78ede9a8b974\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/san-antonio-stars/san-antonio-stars-tank-top-alpha.png",
+   "size": 1170479,
+   "sha256_prefix": "4efe78f2d13324d5\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/san-antonio-stars/san-antonio-stars-tank-top.webp",
+   "size": 217770,
+   "sha256_prefix": "4b285cb8945508d1\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/sleepy-hollow-mythics/media-generation-mythics-lingerie-on-model-0-5cd25302-9f68-43a3-a626-f331040ef412.webp",
+   "size": 301528,
+   "sha256_prefix": "d1d35971fe79f7e2\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/sleepy-hollow-mythics/mythics-accessories-expanded-alpha.png",
+   "size": 1733274,
+   "sha256_prefix": "814c5ce453a190a4\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/sleepy-hollow-mythics/mythics-accessories-expanded.webp",
+   "size": 534360,
+   "sha256_prefix": "3eac1b5eee5f0972\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/sleepy-hollow-mythics/mythics-accessories-set-alpha.png",
+   "size": 545995,
+   "sha256_prefix": "726d188416c87c62\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/sleepy-hollow-mythics/mythics-accessories-set.webp",
+   "size": 313998,
+   "sha256_prefix": "d456eb4d1e3e1e18\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/sleepy-hollow-mythics/mythics-crop-top-alpha.png",
+   "size": 612048,
+   "sha256_prefix": "12a06441f5c46431\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/sleepy-hollow-mythics/mythics-crop-top.webp",
+   "size": 334434,
+   "sha256_prefix": "539c30f634ad3068\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/sleepy-hollow-mythics/mythics-full-jersey-front-alpha.png",
+   "size": 1552327,
+   "sha256_prefix": "5a7f83375329f875\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/sleepy-hollow-mythics/mythics-full-jersey-front.webp",
+   "size": 294082,
+   "sha256_prefix": "8427d5d03fd2cfdb\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/sleepy-hollow-mythics/mythics-headless-horseman-variant-alpha.png",
+   "size": 407528,
+   "sha256_prefix": "345a32bfb77d855b\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/sleepy-hollow-mythics/mythics-headless-horseman-variant.webp",
+   "size": 421584,
+   "sha256_prefix": "9efbfcae0f9ac651\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/sleepy-hollow-mythics/mythics-lingerie-levels-alpha.png",
+   "size": 546231,
+   "sha256_prefix": "777e56fa2971967d\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/sleepy-hollow-mythics/mythics-lingerie-levels.webp",
+   "size": 404164,
+   "sha256_prefix": "333bcead06fc64b5\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/sleepy-hollow-mythics/mythics-lingerie-on-model-alpha.png",
+   "size": 1052414,
+   "sha256_prefix": "e651ed8e9024572c\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/sleepy-hollow-mythics/mythics-lingerie-on-model.webp",
+   "size": 221416,
+   "sha256_prefix": "b3dc20583c9874f5\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/teams-kit-index.md",
+   "size": 28182,
+   "sha256_prefix": "982ad66edf5b6460\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/the-cutters/ALPHA-REDO-NOTE.md",
+   "size": 2017,
+   "sha256_prefix": "b45b44cb12de61e7\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/the-cutters/cutters-accessories-expanded-alpha.png",
+   "size": 833739,
+   "sha256_prefix": "164ec5a31358e64c\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/the-cutters/cutters-accessories-expanded.webp",
+   "size": 383200,
+   "sha256_prefix": "de1f894b4e0e0a53\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/the-cutters/cutters-accessories-set-alpha.png",
+   "size": 686863,
+   "sha256_prefix": "decc8735894dbd3e\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/the-cutters/cutters-accessories-set.webp",
+   "size": 275456,
+   "sha256_prefix": "a9b99ffd442b1e68\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/the-cutters/cutters-crop-top-alpha.png",
+   "size": 574630,
+   "sha256_prefix": "e17389977d04fd01\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/the-cutters/cutters-crop-top.webp",
+   "size": 284208,
+   "sha256_prefix": "7232f7503d890ffb\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/the-cutters/cutters-full-jersey-front-alpha.png",
+   "size": 557578,
+   "sha256_prefix": "772f374429caae08\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/the-cutters/cutters-full-jersey-front.webp",
+   "size": 248648,
+   "sha256_prefix": "844be25faec5776a\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/the-cutters/cutters-lingerie-levels-alpha.png",
+   "size": 467709,
+   "sha256_prefix": "ead44cde8a27fe71\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/the-cutters/cutters-lingerie-levels.webp",
+   "size": 233900,
+   "sha256_prefix": "e0e3b43000aec3d8\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/the-cutters/cutters-lingerie-on-model-alpha.png",
+   "size": 783714,
+   "sha256_prefix": "c14103ee963729e1\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/the-cutters/cutters-lingerie-on-model.webp",
+   "size": 180598,
+   "sha256_prefix": "05b89871715790ac\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/the-cutters/cutters-vampire-themed-variant-alpha.png",
+   "size": 728715,
+   "sha256_prefix": "83c06da7b2a6e459\u2026",
+   "in_repo": true
+  },
+  {
+   "path": "teams-kit/the-cutters/cutters-vampire-themed-variant.webp",
+   "size": 339144,
+   "sha256_prefix": "1044a5e20176b000\u2026",
+   "in_repo": true
+  }
+ ]
+}

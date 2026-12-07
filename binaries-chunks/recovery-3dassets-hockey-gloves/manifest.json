@@ -1,0 +1,26 @@
+{
+ "slug": "recovery-3dassets-hockey-gloves",
+ "group": "3dassets-hockey-gloves",
+ "source_root": "xxxsl-recovery/sources/3dassets-hockey-gloves",
+ "file_count": 1,
+ "total_size": 77384,
+ "files": [
+  {
+   "original_filename": "ice-hockey-arena-and-locker-room-hockey-gloves-fad8a99c.glb",
+   "original_relpath": "sources/3dassets-hockey-gloves/ice-hockey-arena-and-locker-room-hockey-gloves-fad8a99c.glb",
+   "total_size": 77384,
+   "sha256": "07c55e68e60a6ccf5dd3d47724e48a20f8726ac2131b0ec8188dcdc93478196a",
+   "piece_size_bytes": 2097152,
+   "piece_count": 1,
+   "pieces": [
+    {
+     "file": "f00-piece-0000.b64",
+     "raw_size": 77384,
+     "raw_sha256": "07c55e68e60a6ccf5dd3d47724e48a20f8726ac2131b0ec8188dcdc93478196a",
+     "b64_size": 103180
+    }
+   ]
+  }
+ ],
+ "reassembly": "For each file: take its pieces in order, base64-decode EACH piece separately (base64 -d piece-XXXX.b64), concatenate the decoded bytes in piece order, then verify the whole-file sha256 in the manifest."
+}

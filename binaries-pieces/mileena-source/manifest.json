@@ -1,0 +1,55 @@
+{
+  "original_filename": "mileena_source.blend",
+  "total_size_bytes": 170644732,
+  "sha256": "9cdf5fd49464620fdcf562bf4e3db081528fc18429131317a6e3370400200432",
+  "piece_size_bytes": 20971520,
+  "piece_count": 9,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "26e78cfd4fb7fbdac08384b744d0370503732603d673ca6d7425db0126fce24e"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "8e3bb4e7d9e59dd0e5a2d910acd14c6abf8539d2b443e9f97d46d5b8c04877f7"
+    },
+    {
+      "name": "piece-002",
+      "size": 20971520,
+      "sha256": "cd5940d221ceb9d7810d02c4071020f6f54ab2abd9e6d812fadd9c0824f41420"
+    },
+    {
+      "name": "piece-003",
+      "size": 20971520,
+      "sha256": "7f02a848fe256c89d51264c3dc0432bae632a56bf043caffd994c6d8b85bed24"
+    },
+    {
+      "name": "piece-004",
+      "size": 20971520,
+      "sha256": "c09321e1dfa2cca520783f06afe9e2dbeac8b523c2ec884388ac37cc45244ff1"
+    },
+    {
+      "name": "piece-005",
+      "size": 20971520,
+      "sha256": "5098b1cfe8b575bdc3f2e5fe91356fc8094103e9c220fa9456f683feebcd4f69"
+    },
+    {
+      "name": "piece-006",
+      "size": 20971520,
+      "sha256": "1372349bd1a39fea90a16812dd9ca3a9206160880f331d55fbe2b16cf7c2b926"
+    },
+    {
+      "name": "piece-007",
+      "size": 20971520,
+      "sha256": "73e90b9839c66ab127e6037918208ff4aedb09f5b37b41572d4efafb31efe297"
+    },
+    {
+      "name": "piece-008",
+      "size": 2872572,
+      "sha256": "3405ef1ff03a9c75f2ebf9d7a6f0eb136be14bc13c3ae0af111f46268ffc656d"
+    }
+  ],
+  "reassembly": "cat piece-* > mileena_source.blend  # then verify: sha256sum mileena_source.blend == 9cdf5fd49464620fdcf562bf4e3db081528fc18429131317a6e3370400200432"
+}

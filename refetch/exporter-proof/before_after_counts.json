@@ -1,0 +1,35 @@
+{
+  "proof_model": "Mileena (MileenaMKX_v2.2.blend)",
+  "source_blend": "mileena_source.blend, reassembled from repo source_chunks/models/mileena.blend.parts/ (9 parts), SHA-256 9cdf5fd49464620fdcf562bf4e3db081528fc18429131317a6e3370400200432, size 170644732 bytes, Blender 3.0 file",
+  "source_counts_read_in_blender_4.2.0": {
+    "real_meshes": 18,
+    "shape_keys_non_basis": {"MileenaX_body": 77, "MileenaX_belt": 1, "MileenaX_mask": 1, "total": 79},
+    "shape_keys_incl_basis": 82,
+    "muted_shape_keys": 72,
+    "armature_bones": {"Mileena_Rig": 546, "Mileena_metarig": 159},
+    "unweighted_verts_on_skinned_meshes": 0
+  },
+  "repo_manifest_mileena_json": {
+    "meshes": 15, "bones_source": 546, "bones_glb": 212,
+    "shape_keys_source": 79, "shape_keys_carried": 7
+  },
+  "control_export_morph_OFF": {
+    "file": "mileena_morph_OFF.glb", "bytes": 3729904,
+    "meshes": 12, "joints": 212, "morph_targets_total": 0
+  },
+  "export_morph_ON_no_unmute": {
+    "file": "mileena_morph_ON.glb", "bytes": 4285692,
+    "meshes": 12, "joints": 212,
+    "morph_targets": {"MileenaX_body": 5, "MileenaX_belt": 1, "MileenaX_mask": 1, "total": 7},
+    "note": "exactly reproduces the repo manifest's 7 carried keys"
+  },
+  "fixed_export_unmute72_plus_morph_ON": {
+    "file": "mileena_morph_FIXED.glb", "bytes": 13174028,
+    "meshes": 12, "joints": 212,
+    "morph_targets": {"MileenaX_body": 77, "MileenaX_belt": 1, "MileenaX_mask": 1, "total": 79},
+    "morph_names_preserved": true,
+    "blender_reimport_check": {"MileenaX_body": 77, "MileenaX_belt": 1, "MileenaX_mask": 1, "armature_bones": 212},
+    "zero_weight_verts_in_glb": 0
+  },
+  "verdict": "PASS - 79 of 79 source shape keys survive in the fixed export, same count, names kept, bones 212 = manifest"
+}

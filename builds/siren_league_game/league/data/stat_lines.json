@@ -1,0 +1,6485 @@
+{
+ "_about": "FULL stat lines for every named girl on the roster - STATS_SYSTEM.md: the 8-stat core, the basketball set, the football set, a Potential ceiling per stat (decision 4) and a position-weighted Overall per sport (decision 3). The 36 Match 1 lines are the shipped lines verbatim; the rest are generated from each girl's body + role by league/stats/gen_stat_lines.py (deterministic, name-seeded). LeagueData loads this file; growth (league/systems/growth.gd) and Locker re-tunes layer on top, add-only - this file is the shipped truth and is never rewritten at runtime.",
+ "version": 1,
+ "girls": {
+  "Rosa Delgado": {
+   "team": "Atlanta Alphas",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.0,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "PG",
+    "football": "QB",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 55,
+    "Power": 58,
+    "Speed": 78,
+    "Agility": 80,
+    "Catch": 82,
+    "Tackle": 60,
+    "Grapple": 56,
+    "Stamina": 85
+   },
+   "basketball": {
+    "Shot": 80,
+    "Handles": 88,
+    "Defense": 74,
+    "Rebound": 55
+   },
+   "football": {
+    "Throw": 84,
+    "Route": 82,
+    "Block": 50,
+    "BreakTackle": 62
+   },
+   "potential": {
+    "Mass": 64,
+    "Power": 66,
+    "Speed": 85,
+    "Agility": 84,
+    "Catch": 90,
+    "Tackle": 63,
+    "Grapple": 59,
+    "Stamina": 92,
+    "Shot": 88,
+    "Handles": 99,
+    "Defense": 90,
+    "Rebound": 61,
+    "Throw": 99,
+    "Route": 88,
+    "Block": 58,
+    "BreakTackle": 72
+   },
+   "overall": {
+    "basketball": 79,
+    "football": 75
+   }
+  },
+  "Summer Brooks": {
+   "team": "Atlanta Alphas",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.0,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "SG",
+    "football": "WR",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 32,
+    "Power": 32,
+    "Speed": 92,
+    "Agility": 89,
+    "Catch": 53,
+    "Tackle": 41,
+    "Grapple": 38,
+    "Stamina": 84
+   },
+   "basketball": {
+    "Shot": 83,
+    "Handles": 72,
+    "Defense": 73,
+    "Rebound": 43
+   },
+   "football": {
+    "Throw": 57,
+    "Route": 89,
+    "Block": 38,
+    "BreakTackle": 51
+   },
+   "potential": {
+    "Mass": 42,
+    "Power": 35,
+    "Speed": 96,
+    "Agility": 95,
+    "Catch": 56,
+    "Tackle": 46,
+    "Grapple": 42,
+    "Stamina": 91,
+    "Shot": 99,
+    "Handles": 80,
+    "Defense": 85,
+    "Rebound": 54,
+    "Throw": 64,
+    "Route": 99,
+    "Block": 48,
+    "BreakTackle": 64
+   },
+   "overall": {
+    "basketball": 73,
+    "football": 73
+   }
+  },
+  "Coral Reyes": {
+   "team": "Atlanta Alphas",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Curvy-Thick",
+    "height_scale": 1.0,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "SF",
+    "football": "RB",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 65,
+    "Power": 68,
+    "Speed": 64,
+    "Agility": 65,
+    "Catch": 61,
+    "Tackle": 66,
+    "Grapple": 67,
+    "Stamina": 71
+   },
+   "basketball": {
+    "Shot": 71,
+    "Handles": 70,
+    "Defense": 71,
+    "Rebound": 68
+   },
+   "football": {
+    "Throw": 58,
+    "Route": 74,
+    "Block": 59,
+    "BreakTackle": 76
+   },
+   "potential": {
+    "Mass": 69,
+    "Power": 71,
+    "Speed": 68,
+    "Agility": 75,
+    "Catch": 64,
+    "Tackle": 69,
+    "Grapple": 73,
+    "Stamina": 83,
+    "Shot": 86,
+    "Handles": 82,
+    "Defense": 91,
+    "Rebound": 79,
+    "Throw": 64,
+    "Route": 83,
+    "Block": 67,
+    "BreakTackle": 96
+   },
+   "overall": {
+    "basketball": 68,
+    "football": 68
+   }
+  },
+  "Ruby Hart": {
+   "team": "Atlanta Alphas",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Curvy-Thick",
+    "height_scale": 1.02,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "PF",
+    "football": "TE",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 69,
+    "Power": 72,
+    "Speed": 67,
+    "Agility": 62,
+    "Catch": 61,
+    "Tackle": 69,
+    "Grapple": 70,
+    "Stamina": 72
+   },
+   "basketball": {
+    "Shot": 64,
+    "Handles": 60,
+    "Defense": 79,
+    "Rebound": 81
+   },
+   "football": {
+    "Throw": 51,
+    "Route": 64,
+    "Block": 80,
+    "BreakTackle": 84
+   },
+   "potential": {
+    "Mass": 73,
+    "Power": 81,
+    "Speed": 75,
+    "Agility": 70,
+    "Catch": 65,
+    "Tackle": 79,
+    "Grapple": 80,
+    "Stamina": 87,
+    "Shot": 71,
+    "Handles": 70,
+    "Defense": 85,
+    "Rebound": 91,
+    "Throw": 60,
+    "Route": 77,
+    "Block": 95,
+    "BreakTackle": 91
+   },
+   "overall": {
+    "basketball": 71,
+    "football": 71
+   }
+  },
+  "Brenda \"Brick\" Mason": {
+   "team": "Atlanta Alphas",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.03,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "C",
+    "football": "Line",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 82,
+    "Power": 95,
+    "Speed": 62,
+    "Agility": 55,
+    "Catch": 60,
+    "Tackle": 96,
+    "Grapple": 94,
+    "Stamina": 80
+   },
+   "basketball": {
+    "Shot": 55,
+    "Handles": 50,
+    "Defense": 90,
+    "Rebound": 92
+   },
+   "football": {
+    "Throw": 55,
+    "Route": 45,
+    "Block": 95,
+    "BreakTackle": 90
+   },
+   "potential": {
+    "Mass": 89,
+    "Power": 99,
+    "Speed": 69,
+    "Agility": 60,
+    "Catch": 67,
+    "Tackle": 99,
+    "Grapple": 99,
+    "Stamina": 91,
+    "Shot": 63,
+    "Handles": 65,
+    "Defense": 99,
+    "Rebound": 99,
+    "Throw": 66,
+    "Route": 58,
+    "Block": 99,
+    "BreakTackle": 99
+   },
+   "overall": {
+    "basketball": 82,
+    "football": 89
+   }
+  },
+  "Tara Vale": {
+   "team": "Atlanta Alphas",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 0.98,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 28,
+    "Power": 28,
+    "Speed": 90,
+    "Agility": 88,
+    "Catch": 51,
+    "Tackle": 37,
+    "Grapple": 34,
+    "Stamina": 86
+   },
+   "basketball": {
+    "Shot": 61,
+    "Handles": 60,
+    "Defense": 61,
+    "Rebound": 53
+   },
+   "football": {
+    "Throw": 59,
+    "Route": 62,
+    "Block": 48,
+    "BreakTackle": 56
+   },
+   "potential": {
+    "Mass": 32,
+    "Power": 33,
+    "Speed": 99,
+    "Agility": 97,
+    "Catch": 55,
+    "Tackle": 46,
+    "Grapple": 37,
+    "Stamina": 96,
+    "Shot": 71,
+    "Handles": 69,
+    "Defense": 75,
+    "Rebound": 64,
+    "Throw": 66,
+    "Route": 75,
+    "Block": 54,
+    "BreakTackle": 69
+   },
+   "overall": {
+    "basketball": 60,
+    "football": 57
+   }
+  },
+  "Diamond Cole": {
+   "team": "Atlanta Alphas",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Curvy-Thick",
+    "height_scale": 1.0,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 69,
+    "Power": 72,
+    "Speed": 66,
+    "Agility": 64,
+    "Catch": 61,
+    "Tackle": 70,
+    "Grapple": 70,
+    "Stamina": 70
+   },
+   "basketball": {
+    "Shot": 62,
+    "Handles": 55,
+    "Defense": 72,
+    "Rebound": 80
+   },
+   "football": {
+    "Throw": 49,
+    "Route": 59,
+    "Block": 74,
+    "BreakTackle": 78
+   },
+   "potential": {
+    "Mass": 78,
+    "Power": 79,
+    "Speed": 74,
+    "Agility": 74,
+    "Catch": 69,
+    "Tackle": 73,
+    "Grapple": 74,
+    "Stamina": 86,
+    "Shot": 70,
+    "Handles": 71,
+    "Defense": 87,
+    "Rebound": 95,
+    "Throw": 58,
+    "Route": 68,
+    "Block": 81,
+    "BreakTackle": 89
+   },
+   "overall": {
+    "basketball": 67,
+    "football": 67
+   }
+  },
+  "Lexi Lane": {
+   "team": "Atlanta Alphas",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 0.97,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "WR",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 26,
+    "Power": 26,
+    "Speed": 91,
+    "Agility": 90,
+    "Catch": 50,
+    "Tackle": 36,
+    "Grapple": 32,
+    "Stamina": 87
+   },
+   "basketball": {
+    "Shot": 78,
+    "Handles": 73,
+    "Defense": 68,
+    "Rebound": 43
+   },
+   "football": {
+    "Throw": 48,
+    "Route": 82,
+    "Block": 37,
+    "BreakTackle": 44
+   },
+   "potential": {
+    "Mass": 30,
+    "Power": 34,
+    "Speed": 99,
+    "Agility": 95,
+    "Catch": 53,
+    "Tackle": 40,
+    "Grapple": 39,
+    "Stamina": 99,
+    "Shot": 85,
+    "Handles": 88,
+    "Defense": 82,
+    "Rebound": 52,
+    "Throw": 64,
+    "Route": 99,
+    "Block": 48,
+    "BreakTackle": 51
+   },
+   "overall": {
+    "basketball": 63,
+    "football": 69
+   }
+  },
+  "Tifa Lockhart": {
+   "team": "Atlanta Alphas",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.0,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Line",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 59,
+    "Power": 73,
+    "Speed": 82,
+    "Agility": 80,
+    "Catch": 60,
+    "Tackle": 68,
+    "Grapple": 69,
+    "Stamina": 83
+   },
+   "basketball": {
+    "Shot": 58,
+    "Handles": 57,
+    "Defense": 77,
+    "Rebound": 79
+   },
+   "football": {
+    "Throw": 48,
+    "Route": 61,
+    "Block": 75,
+    "BreakTackle": 75
+   },
+   "potential": {
+    "Mass": 64,
+    "Power": 77,
+    "Speed": 86,
+    "Agility": 90,
+    "Catch": 64,
+    "Tackle": 77,
+    "Grapple": 77,
+    "Stamina": 97,
+    "Shot": 70,
+    "Handles": 70,
+    "Defense": 92,
+    "Rebound": 87,
+    "Throw": 57,
+    "Route": 69,
+    "Block": 86,
+    "BreakTackle": 81
+   },
+   "overall": {
+    "basketball": 71,
+    "football": 70
+   }
+  },
+  "Laura Matsuda": {
+   "team": "Atlanta Alphas",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.0,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 58,
+    "Power": 68,
+    "Speed": 79,
+    "Agility": 76,
+    "Catch": 60,
+    "Tackle": 65,
+    "Grapple": 65,
+    "Stamina": 89
+   },
+   "basketball": {
+    "Shot": 71,
+    "Handles": 69,
+    "Defense": 69,
+    "Rebound": 65
+   },
+   "football": {
+    "Throw": 51,
+    "Route": 74,
+    "Block": 51,
+    "BreakTackle": 71
+   },
+   "potential": {
+    "Mass": 68,
+    "Power": 75,
+    "Speed": 84,
+    "Agility": 82,
+    "Catch": 68,
+    "Tackle": 74,
+    "Grapple": 73,
+    "Stamina": 99,
+    "Shot": 77,
+    "Handles": 85,
+    "Defense": 83,
+    "Rebound": 76,
+    "Throw": 59,
+    "Route": 85,
+    "Block": 57,
+    "BreakTackle": 78
+   },
+   "overall": {
+    "basketball": 70,
+    "football": 68
+   }
+  },
+  "Bayonetta": {
+   "team": "Atlanta Alphas",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.1,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "TE",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 44,
+    "Power": 44,
+    "Speed": 90,
+    "Agility": 90,
+    "Catch": 67,
+    "Tackle": 51,
+    "Grapple": 49,
+    "Stamina": 81
+   },
+   "basketball": {
+    "Shot": 63,
+    "Handles": 54,
+    "Defense": 76,
+    "Rebound": 74
+   },
+   "football": {
+    "Throw": 48,
+    "Route": 56,
+    "Block": 72,
+    "BreakTackle": 70
+   },
+   "potential": {
+    "Mass": 52,
+    "Power": 47,
+    "Speed": 96,
+    "Agility": 99,
+    "Catch": 71,
+    "Tackle": 61,
+    "Grapple": 52,
+    "Stamina": 90,
+    "Shot": 78,
+    "Handles": 69,
+    "Defense": 89,
+    "Rebound": 82,
+    "Throw": 55,
+    "Route": 67,
+    "Block": 83,
+    "BreakTackle": 85
+   },
+   "overall": {
+    "basketball": 68,
+    "football": 63
+   }
+  },
+  "Menat": {
+   "team": "Atlanta Alphas",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 0.9,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 18,
+    "Power": 18,
+    "Speed": 89,
+    "Agility": 95,
+    "Catch": 45,
+    "Tackle": 30,
+    "Grapple": 26,
+    "Stamina": 84
+   },
+   "basketball": {
+    "Shot": 78,
+    "Handles": 72,
+    "Defense": 69,
+    "Rebound": 39
+   },
+   "football": {
+    "Throw": 52,
+    "Route": 84,
+    "Block": 36,
+    "BreakTackle": 42
+   },
+   "potential": {
+    "Mass": 24,
+    "Power": 28,
+    "Speed": 97,
+    "Agility": 98,
+    "Catch": 48,
+    "Tackle": 35,
+    "Grapple": 30,
+    "Stamina": 90,
+    "Shot": 85,
+    "Handles": 81,
+    "Defense": 76,
+    "Rebound": 52,
+    "Throw": 61,
+    "Route": 93,
+    "Block": 52,
+    "BreakTackle": 53
+   },
+   "overall": {
+    "basketball": 60,
+    "football": 53
+   }
+  },
+  "Master Raven": {
+   "team": "Atlanta Alphas",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.04,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 63,
+    "Power": 75,
+    "Speed": 77,
+    "Agility": 76,
+    "Catch": 63,
+    "Tackle": 70,
+    "Grapple": 71,
+    "Stamina": 89
+   },
+   "basketball": {
+    "Shot": 75,
+    "Handles": 67,
+    "Defense": 76,
+    "Rebound": 66
+   },
+   "football": {
+    "Throw": 56,
+    "Route": 74,
+    "Block": 59,
+    "BreakTackle": 73
+   },
+   "potential": {
+    "Mass": 71,
+    "Power": 83,
+    "Speed": 81,
+    "Agility": 84,
+    "Catch": 72,
+    "Tackle": 76,
+    "Grapple": 78,
+    "Stamina": 96,
+    "Shot": 90,
+    "Handles": 81,
+    "Defense": 90,
+    "Rebound": 77,
+    "Throw": 70,
+    "Route": 88,
+    "Block": 66,
+    "BreakTackle": 89
+   },
+   "overall": {
+    "basketball": 72,
+    "football": 71
+   }
+  },
+  "Black Widow": {
+   "team": "Atlanta Alphas",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.0,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 57,
+    "Power": 67,
+    "Speed": 82,
+    "Agility": 76,
+    "Catch": 57,
+    "Tackle": 64,
+    "Grapple": 64,
+    "Stamina": 89
+   },
+   "basketball": {
+    "Shot": 71,
+    "Handles": 67,
+    "Defense": 65,
+    "Rebound": 60
+   },
+   "football": {
+    "Throw": 61,
+    "Route": 68,
+    "Block": 52,
+    "BreakTackle": 60
+   },
+   "potential": {
+    "Mass": 62,
+    "Power": 73,
+    "Speed": 89,
+    "Agility": 80,
+    "Catch": 65,
+    "Tackle": 67,
+    "Grapple": 70,
+    "Stamina": 99,
+    "Shot": 79,
+    "Handles": 78,
+    "Defense": 75,
+    "Rebound": 73,
+    "Throw": 71,
+    "Route": 80,
+    "Block": 58,
+    "BreakTackle": 68
+   },
+   "overall": {
+    "basketball": 68,
+    "football": 66
+   }
+  },
+  "Wonder Woman": {
+   "team": "Atlanta Alphas",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.15,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 79,
+    "Power": 93,
+    "Speed": 73,
+    "Agility": 73,
+    "Catch": 74,
+    "Tackle": 84,
+    "Grapple": 86,
+    "Stamina": 84
+   },
+   "basketball": {
+    "Shot": 62,
+    "Handles": 60,
+    "Defense": 78,
+    "Rebound": 87
+   },
+   "football": {
+    "Throw": 52,
+    "Route": 62,
+    "Block": 79,
+    "BreakTackle": 86
+   },
+   "potential": {
+    "Mass": 83,
+    "Power": 99,
+    "Speed": 82,
+    "Agility": 76,
+    "Catch": 79,
+    "Tackle": 92,
+    "Grapple": 94,
+    "Stamina": 99,
+    "Shot": 76,
+    "Handles": 68,
+    "Defense": 93,
+    "Rebound": 99,
+    "Throw": 67,
+    "Route": 74,
+    "Block": 95,
+    "BreakTackle": 99
+   },
+   "overall": {
+    "basketball": 76,
+    "football": 77
+   }
+  },
+  "Marisa": {
+   "team": "Atlanta Alphas",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.06,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Line",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 76,
+    "Power": 94,
+    "Speed": 74,
+    "Agility": 72,
+    "Catch": 68,
+    "Tackle": 84,
+    "Grapple": 86,
+    "Stamina": 85
+   },
+   "basketball": {
+    "Shot": 57,
+    "Handles": 49,
+    "Defense": 82,
+    "Rebound": 90
+   },
+   "football": {
+    "Throw": 50,
+    "Route": 44,
+    "Block": 94,
+    "BreakTackle": 91
+   },
+   "potential": {
+    "Mass": 86,
+    "Power": 98,
+    "Speed": 77,
+    "Agility": 76,
+    "Catch": 73,
+    "Tackle": 94,
+    "Grapple": 90,
+    "Stamina": 94,
+    "Shot": 68,
+    "Handles": 57,
+    "Defense": 91,
+    "Rebound": 99,
+    "Throw": 61,
+    "Route": 54,
+    "Block": 99,
+    "BreakTackle": 99
+   },
+   "overall": {
+    "basketball": 75,
+    "football": 86
+   }
+  },
+  "Jinx": {
+   "team": "Atlanta Alphas",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 0.98,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 28,
+    "Power": 28,
+    "Speed": 89,
+    "Agility": 88,
+    "Catch": 53,
+    "Tackle": 37,
+    "Grapple": 34,
+    "Stamina": 81
+   },
+   "basketball": {
+    "Shot": 84,
+    "Handles": 77,
+    "Defense": 69,
+    "Rebound": 44
+   },
+   "football": {
+    "Throw": 56,
+    "Route": 88,
+    "Block": 38,
+    "BreakTackle": 51
+   },
+   "potential": {
+    "Mass": 35,
+    "Power": 32,
+    "Speed": 98,
+    "Agility": 92,
+    "Catch": 58,
+    "Tackle": 46,
+    "Grapple": 38,
+    "Stamina": 89,
+    "Shot": 99,
+    "Handles": 85,
+    "Defense": 80,
+    "Rebound": 58,
+    "Throw": 68,
+    "Route": 99,
+    "Block": 48,
+    "BreakTackle": 67
+   },
+   "overall": {
+    "basketball": 64,
+    "football": 57
+   }
+  },
+  "Lara Croft": {
+   "team": "Atlanta Alphas",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.0,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 57,
+    "Power": 67,
+    "Speed": 80,
+    "Agility": 77,
+    "Catch": 58,
+    "Tackle": 64,
+    "Grapple": 64,
+    "Stamina": 83
+   },
+   "basketball": {
+    "Shot": 70,
+    "Handles": 63,
+    "Defense": 65,
+    "Rebound": 58
+   },
+   "football": {
+    "Throw": 62,
+    "Route": 69,
+    "Block": 57,
+    "BreakTackle": 62
+   },
+   "potential": {
+    "Mass": 64,
+    "Power": 72,
+    "Speed": 87,
+    "Agility": 80,
+    "Catch": 66,
+    "Tackle": 71,
+    "Grapple": 67,
+    "Stamina": 99,
+    "Shot": 77,
+    "Handles": 75,
+    "Defense": 76,
+    "Rebound": 68,
+    "Throw": 69,
+    "Route": 79,
+    "Block": 66,
+    "BreakTackle": 73
+   },
+   "overall": {
+    "basketball": 67,
+    "football": 67
+   }
+  },
+  "Karlach": {
+   "team": "The HellHounds",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Heavy-Fat",
+    "height_scale": 1.15,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "PG",
+    "football": "QB",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 88,
+    "Power": 92,
+    "Speed": 70,
+    "Agility": 65,
+    "Catch": 80,
+    "Tackle": 90,
+    "Grapple": 88,
+    "Stamina": 88
+   },
+   "basketball": {
+    "Shot": 72,
+    "Handles": 85,
+    "Defense": 82,
+    "Rebound": 85
+   },
+   "football": {
+    "Throw": 92,
+    "Route": 60,
+    "Block": 80,
+    "BreakTackle": 85
+   },
+   "potential": {
+    "Mass": 92,
+    "Power": 99,
+    "Speed": 74,
+    "Agility": 72,
+    "Catch": 86,
+    "Tackle": 99,
+    "Grapple": 96,
+    "Stamina": 99,
+    "Shot": 86,
+    "Handles": 99,
+    "Defense": 92,
+    "Rebound": 92,
+    "Throw": 99,
+    "Route": 67,
+    "Block": 92,
+    "BreakTackle": 92
+   },
+   "overall": {
+    "basketball": 79,
+    "football": 82
+   }
+  },
+  "Mileena": {
+   "team": "The HellHounds",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.02,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "SG",
+    "football": "Flex",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 60,
+    "Power": 74,
+    "Speed": 78,
+    "Agility": 77,
+    "Catch": 62,
+    "Tackle": 69,
+    "Grapple": 69,
+    "Stamina": 87
+   },
+   "basketball": {
+    "Shot": 72,
+    "Handles": 69,
+    "Defense": 71,
+    "Rebound": 69
+   },
+   "football": {
+    "Throw": 57,
+    "Route": 76,
+    "Block": 58,
+    "BreakTackle": 75
+   },
+   "potential": {
+    "Mass": 64,
+    "Power": 83,
+    "Speed": 83,
+    "Agility": 86,
+    "Catch": 65,
+    "Tackle": 79,
+    "Grapple": 73,
+    "Stamina": 93,
+    "Shot": 92,
+    "Handles": 84,
+    "Defense": 78,
+    "Rebound": 81,
+    "Throw": 72,
+    "Route": 92,
+    "Block": 73,
+    "BreakTackle": 91
+   },
+   "overall": {
+    "basketball": 73,
+    "football": 70
+   }
+  },
+  "Malevola": {
+   "team": "The HellHounds",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.06,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "SF",
+    "football": "WR",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 65,
+    "Power": 75,
+    "Speed": 78,
+    "Agility": 77,
+    "Catch": 64,
+    "Tackle": 71,
+    "Grapple": 72,
+    "Stamina": 86
+   },
+   "basketball": {
+    "Shot": 82,
+    "Handles": 73,
+    "Defense": 69,
+    "Rebound": 48
+   },
+   "football": {
+    "Throw": 52,
+    "Route": 88,
+    "Block": 40,
+    "BreakTackle": 58
+   },
+   "potential": {
+    "Mass": 69,
+    "Power": 82,
+    "Speed": 85,
+    "Agility": 84,
+    "Catch": 73,
+    "Tackle": 81,
+    "Grapple": 75,
+    "Stamina": 99,
+    "Shot": 93,
+    "Handles": 85,
+    "Defense": 84,
+    "Rebound": 59,
+    "Throw": 65,
+    "Route": 99,
+    "Block": 49,
+    "BreakTackle": 74
+   },
+   "overall": {
+    "basketball": 72,
+    "football": 74
+   }
+  },
+  "Lilith (Diablo 4 v2.0)": {
+   "team": "The HellHounds",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Heavy-Fat",
+    "height_scale": 1.08,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "PF",
+    "football": "TE",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 81,
+    "Power": 84,
+    "Speed": 61,
+    "Agility": 60,
+    "Catch": 70,
+    "Tackle": 79,
+    "Grapple": 81,
+    "Stamina": 75
+   },
+   "basketball": {
+    "Shot": 64,
+    "Handles": 56,
+    "Defense": 81,
+    "Rebound": 82
+   },
+   "football": {
+    "Throw": 49,
+    "Route": 59,
+    "Block": 78,
+    "BreakTackle": 83
+   },
+   "potential": {
+    "Mass": 87,
+    "Power": 87,
+    "Speed": 66,
+    "Agility": 65,
+    "Catch": 73,
+    "Tackle": 89,
+    "Grapple": 90,
+    "Stamina": 83,
+    "Shot": 79,
+    "Handles": 68,
+    "Defense": 96,
+    "Rebound": 97,
+    "Throw": 58,
+    "Route": 73,
+    "Block": 88,
+    "BreakTackle": 96
+   },
+   "overall": {
+    "basketball": 75,
+    "football": 74
+   }
+  },
+  "Lilith REWORK (Diablo 4)": {
+   "team": "The HellHounds",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.16,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "C",
+    "football": "Line",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 88,
+    "Power": 99,
+    "Speed": 69,
+    "Agility": 70,
+    "Catch": 80,
+    "Tackle": 90,
+    "Grapple": 92,
+    "Stamina": 88
+   },
+   "basketball": {
+    "Shot": 53,
+    "Handles": 51,
+    "Defense": 81,
+    "Rebound": 96
+   },
+   "football": {
+    "Throw": 52,
+    "Route": 43,
+    "Block": 95,
+    "BreakTackle": 92
+   },
+   "potential": {
+    "Mass": 91,
+    "Power": 99,
+    "Speed": 73,
+    "Agility": 76,
+    "Catch": 83,
+    "Tackle": 99,
+    "Grapple": 99,
+    "Stamina": 96,
+    "Shot": 66,
+    "Handles": 65,
+    "Defense": 92,
+    "Rebound": 99,
+    "Throw": 61,
+    "Route": 54,
+    "Block": 99,
+    "BreakTackle": 99
+   },
+   "overall": {
+    "basketball": 85,
+    "football": 91
+   }
+  },
+  "Millie": {
+   "team": "The HellHounds",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 0.88,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "RB",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 55,
+    "Power": 58,
+    "Speed": 70,
+    "Agility": 73,
+    "Catch": 47,
+    "Tackle": 59,
+    "Grapple": 58,
+    "Stamina": 70
+   },
+   "basketball": {
+    "Shot": 65,
+    "Handles": 69,
+    "Defense": 73,
+    "Rebound": 61
+   },
+   "football": {
+    "Throw": 57,
+    "Route": 74,
+    "Block": 54,
+    "BreakTackle": 67
+   },
+   "potential": {
+    "Mass": 58,
+    "Power": 66,
+    "Speed": 80,
+    "Agility": 78,
+    "Catch": 55,
+    "Tackle": 65,
+    "Grapple": 68,
+    "Stamina": 81,
+    "Shot": 81,
+    "Handles": 77,
+    "Defense": 80,
+    "Rebound": 74,
+    "Throw": 69,
+    "Route": 82,
+    "Block": 67,
+    "BreakTackle": 77
+   },
+   "overall": {
+    "basketball": 65,
+    "football": 64
+   }
+  },
+  "Succubus 4K": {
+   "team": "The HellHounds",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Curvy-Thick",
+    "height_scale": 1.02,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "WR",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 71,
+    "Power": 74,
+    "Speed": 64,
+    "Agility": 65,
+    "Catch": 65,
+    "Tackle": 71,
+    "Grapple": 72,
+    "Stamina": 71
+   },
+   "basketball": {
+    "Shot": 81,
+    "Handles": 68,
+    "Defense": 68,
+    "Rebound": 44
+   },
+   "football": {
+    "Throw": 50,
+    "Route": 83,
+    "Block": 40,
+    "BreakTackle": 54
+   },
+   "potential": {
+    "Mass": 78,
+    "Power": 83,
+    "Speed": 71,
+    "Agility": 75,
+    "Catch": 71,
+    "Tackle": 77,
+    "Grapple": 77,
+    "Stamina": 84,
+    "Shot": 91,
+    "Handles": 79,
+    "Defense": 82,
+    "Rebound": 58,
+    "Throw": 64,
+    "Route": 93,
+    "Block": 54,
+    "BreakTackle": 70
+   },
+   "overall": {
+    "basketball": 67,
+    "football": 68
+   }
+  },
+  "Day of the Dead Baker": {
+   "team": "The HellHounds",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.0,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 30,
+    "Power": 30,
+    "Speed": 91,
+    "Agility": 86,
+    "Catch": 57,
+    "Tackle": 38,
+    "Grapple": 36,
+    "Stamina": 81
+   },
+   "basketball": {
+    "Shot": 66,
+    "Handles": 60,
+    "Defense": 67,
+    "Rebound": 50
+   },
+   "football": {
+    "Throw": 59,
+    "Route": 64,
+    "Block": 46,
+    "BreakTackle": 53
+   },
+   "potential": {
+    "Mass": 35,
+    "Power": 33,
+    "Speed": 95,
+    "Agility": 92,
+    "Catch": 62,
+    "Tackle": 45,
+    "Grapple": 42,
+    "Stamina": 93,
+    "Shot": 79,
+    "Handles": 70,
+    "Defense": 81,
+    "Rebound": 64,
+    "Throw": 69,
+    "Route": 79,
+    "Block": 59,
+    "BreakTackle": 66
+   },
+   "overall": {
+    "basketball": 61,
+    "football": 57
+   }
+  },
+  "Cerberus": {
+   "team": "The HellHounds",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 0.98,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 55,
+    "Power": 67,
+    "Speed": 84,
+    "Agility": 80,
+    "Catch": 59,
+    "Tackle": 64,
+    "Grapple": 64,
+    "Stamina": 88
+   },
+   "basketball": {
+    "Shot": 63,
+    "Handles": 65,
+    "Defense": 67,
+    "Rebound": 55
+   },
+   "football": {
+    "Throw": 58,
+    "Route": 65,
+    "Block": 49,
+    "BreakTackle": 58
+   },
+   "potential": {
+    "Mass": 65,
+    "Power": 74,
+    "Speed": 91,
+    "Agility": 85,
+    "Catch": 64,
+    "Tackle": 72,
+    "Grapple": 74,
+    "Stamina": 99,
+    "Shot": 77,
+    "Handles": 79,
+    "Defense": 73,
+    "Rebound": 67,
+    "Throw": 72,
+    "Route": 73,
+    "Block": 58,
+    "BreakTackle": 74
+   },
+   "overall": {
+    "basketball": 67,
+    "football": 66
+   }
+  },
+  "Lucifer": {
+   "team": "The HellHounds",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.06,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 37,
+    "Power": 37,
+    "Speed": 91,
+    "Agility": 89,
+    "Catch": 63,
+    "Tackle": 45,
+    "Grapple": 42,
+    "Stamina": 83
+   },
+   "basketball": {
+    "Shot": 76,
+    "Handles": 84,
+    "Defense": 71,
+    "Rebound": 45
+   },
+   "football": {
+    "Throw": 83,
+    "Route": 65,
+    "Block": 39,
+    "BreakTackle": 55
+   },
+   "potential": {
+    "Mass": 40,
+    "Power": 45,
+    "Speed": 95,
+    "Agility": 96,
+    "Catch": 69,
+    "Tackle": 51,
+    "Grapple": 47,
+    "Stamina": 99,
+    "Shot": 83,
+    "Handles": 96,
+    "Defense": 85,
+    "Rebound": 59,
+    "Throw": 98,
+    "Route": 79,
+    "Block": 51,
+    "BreakTackle": 65
+   },
+   "overall": {
+    "basketball": 67,
+    "football": 61
+   }
+  },
+  "Beelzebub": {
+   "team": "The HellHounds",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Curvy-Thick",
+    "height_scale": 1.0,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 69,
+    "Power": 72,
+    "Speed": 63,
+    "Agility": 64,
+    "Catch": 59,
+    "Tackle": 70,
+    "Grapple": 70,
+    "Stamina": 71
+   },
+   "basketball": {
+    "Shot": 58,
+    "Handles": 51,
+    "Defense": 76,
+    "Rebound": 81
+   },
+   "football": {
+    "Throw": 49,
+    "Route": 59,
+    "Block": 77,
+    "BreakTackle": 80
+   },
+   "potential": {
+    "Mass": 79,
+    "Power": 77,
+    "Speed": 66,
+    "Agility": 70,
+    "Catch": 65,
+    "Tackle": 73,
+    "Grapple": 75,
+    "Stamina": 83,
+    "Shot": 69,
+    "Handles": 57,
+    "Defense": 84,
+    "Rebound": 93,
+    "Throw": 60,
+    "Route": 73,
+    "Block": 87,
+    "BreakTackle": 87
+   },
+   "overall": {
+    "basketball": 67,
+    "football": 67
+   }
+  },
+  "Hsien-Ko": {
+   "team": "The HellHounds",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 0.99,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 54,
+    "Power": 68,
+    "Speed": 80,
+    "Agility": 80,
+    "Catch": 58,
+    "Tackle": 64,
+    "Grapple": 64,
+    "Stamina": 87
+   },
+   "basketball": {
+    "Shot": 64,
+    "Handles": 63,
+    "Defense": 62,
+    "Rebound": 57
+   },
+   "football": {
+    "Throw": 55,
+    "Route": 63,
+    "Block": 51,
+    "BreakTackle": 58
+   },
+   "potential": {
+    "Mass": 59,
+    "Power": 71,
+    "Speed": 85,
+    "Agility": 84,
+    "Catch": 64,
+    "Tackle": 71,
+    "Grapple": 68,
+    "Stamina": 98,
+    "Shot": 73,
+    "Handles": 73,
+    "Defense": 68,
+    "Rebound": 66,
+    "Throw": 62,
+    "Route": 76,
+    "Block": 60,
+    "BreakTackle": 65
+   },
+   "overall": {
+    "basketball": 66,
+    "football": 65
+   }
+  },
+  "She-Hulk": {
+   "team": "The HellHounds",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.12,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Line",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 82,
+    "Power": 99,
+    "Speed": 71,
+    "Agility": 70,
+    "Catch": 75,
+    "Tackle": 88,
+    "Grapple": 90,
+    "Stamina": 88
+   },
+   "basketball": {
+    "Shot": 50,
+    "Handles": 51,
+    "Defense": 83,
+    "Rebound": 89
+   },
+   "football": {
+    "Throw": 48,
+    "Route": 42,
+    "Block": 95,
+    "BreakTackle": 86
+   },
+   "potential": {
+    "Mass": 86,
+    "Power": 99,
+    "Speed": 76,
+    "Agility": 74,
+    "Catch": 81,
+    "Tackle": 92,
+    "Grapple": 98,
+    "Stamina": 99,
+    "Shot": 65,
+    "Handles": 62,
+    "Defense": 95,
+    "Rebound": 99,
+    "Throw": 57,
+    "Route": 58,
+    "Block": 99,
+    "BreakTackle": 95
+   },
+   "overall": {
+    "basketball": 75,
+    "football": 89
+   }
+  },
+  "Thrud": {
+   "team": "The HellHounds",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.14,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Line",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 82,
+    "Power": 98,
+    "Speed": 75,
+    "Agility": 72,
+    "Catch": 76,
+    "Tackle": 88,
+    "Grapple": 90,
+    "Stamina": 88
+   },
+   "basketball": {
+    "Shot": 65,
+    "Handles": 61,
+    "Defense": 77,
+    "Rebound": 85
+   },
+   "football": {
+    "Throw": 54,
+    "Route": 63,
+    "Block": 81,
+    "BreakTackle": 81
+   },
+   "potential": {
+    "Mass": 88,
+    "Power": 99,
+    "Speed": 85,
+    "Agility": 80,
+    "Catch": 83,
+    "Tackle": 96,
+    "Grapple": 94,
+    "Stamina": 99,
+    "Shot": 72,
+    "Handles": 74,
+    "Defense": 84,
+    "Rebound": 99,
+    "Throw": 68,
+    "Route": 69,
+    "Block": 96,
+    "BreakTackle": 95
+   },
+   "overall": {
+    "basketball": 77,
+    "football": 86
+   }
+  },
+  "Lady Dimitrescu": {
+   "team": "The HellHounds",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Heavy-Fat",
+    "height_scale": 1.28,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 98,
+    "Power": 99,
+    "Speed": 53,
+    "Agility": 58,
+    "Catch": 89,
+    "Tackle": 92,
+    "Grapple": 95,
+    "Stamina": 69
+   },
+   "basketball": {
+    "Shot": 59,
+    "Handles": 59,
+    "Defense": 77,
+    "Rebound": 89
+   },
+   "football": {
+    "Throw": 55,
+    "Route": 59,
+    "Block": 85,
+    "BreakTackle": 89
+   },
+   "potential": {
+    "Mass": 99,
+    "Power": 99,
+    "Speed": 56,
+    "Agility": 61,
+    "Catch": 98,
+    "Tackle": 95,
+    "Grapple": 99,
+    "Stamina": 83,
+    "Shot": 73,
+    "Handles": 69,
+    "Defense": 91,
+    "Rebound": 96,
+    "Throw": 65,
+    "Route": 71,
+    "Block": 98,
+    "BreakTackle": 99
+   },
+   "overall": {
+    "basketball": 75,
+    "football": 78
+   }
+  },
+  "Female Dark Esau (Shesau)": {
+   "team": "The HellHounds",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 0.98,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 28,
+    "Power": 28,
+    "Speed": 88,
+    "Agility": 87,
+    "Catch": 51,
+    "Tackle": 37,
+    "Grapple": 34,
+    "Stamina": 84
+   },
+   "basketball": {
+    "Shot": 85,
+    "Handles": 77,
+    "Defense": 71,
+    "Rebound": 42
+   },
+   "football": {
+    "Throw": 54,
+    "Route": 87,
+    "Block": 42,
+    "BreakTackle": 53
+   },
+   "potential": {
+    "Mass": 38,
+    "Power": 36,
+    "Speed": 91,
+    "Agility": 92,
+    "Catch": 57,
+    "Tackle": 44,
+    "Grapple": 40,
+    "Stamina": 98,
+    "Shot": 97,
+    "Handles": 85,
+    "Defense": 79,
+    "Rebound": 49,
+    "Throw": 68,
+    "Route": 99,
+    "Block": 51,
+    "BreakTackle": 59
+   },
+   "overall": {
+    "basketball": 64,
+    "football": 58
+   }
+  },
+  "Selene (Underworld)": {
+   "team": "The Cutters",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.02,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 32,
+    "Power": 32,
+    "Speed": 91,
+    "Agility": 87,
+    "Catch": 57,
+    "Tackle": 40,
+    "Grapple": 38,
+    "Stamina": 82
+   },
+   "basketball": {
+    "Shot": 70,
+    "Handles": 69,
+    "Defense": 65,
+    "Rebound": 60
+   },
+   "football": {
+    "Throw": 59,
+    "Route": 63,
+    "Block": 52,
+    "BreakTackle": 60
+   },
+   "potential": {
+    "Mass": 36,
+    "Power": 38,
+    "Speed": 97,
+    "Agility": 92,
+    "Catch": 65,
+    "Tackle": 48,
+    "Grapple": 41,
+    "Stamina": 90,
+    "Shot": 77,
+    "Handles": 75,
+    "Defense": 71,
+    "Rebound": 70,
+    "Throw": 75,
+    "Route": 73,
+    "Block": 67,
+    "BreakTackle": 72
+   },
+   "overall": {
+    "basketball": 64,
+    "football": 59
+   }
+  },
+  "Evelynn": {
+   "team": "The HellHounds",
+   "source": "match_001 - shipped line, preserved verbatim (STAT_LINES.md)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.0,
+    "evidence": "shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 32,
+    "Power": 32,
+    "Speed": 89,
+    "Agility": 86,
+    "Catch": 56,
+    "Tackle": 40,
+    "Grapple": 37,
+    "Stamina": 81
+   },
+   "basketball": {
+    "Shot": 83,
+    "Handles": 72,
+    "Defense": 73,
+    "Rebound": 46
+   },
+   "football": {
+    "Throw": 58,
+    "Route": 88,
+    "Block": 40,
+    "BreakTackle": 52
+   },
+   "potential": {
+    "Mass": 39,
+    "Power": 37,
+    "Speed": 95,
+    "Agility": 94,
+    "Catch": 60,
+    "Tackle": 49,
+    "Grapple": 40,
+    "Stamina": 96,
+    "Shot": 89,
+    "Handles": 82,
+    "Defense": 84,
+    "Rebound": 62,
+    "Throw": 72,
+    "Route": 95,
+    "Block": 47,
+    "BreakTackle": 67
+   },
+   "overall": {
+    "basketball": 65,
+    "football": 59
+   }
+  },
+  "Assumi": {
+   "team": "Sleepy Hollow Mythics",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.0,
+    "dials": {
+     "muscle": 0.415,
+     "size": 0.212,
+     "waist_small": 0.677,
+     "fitness": 0.752
+    },
+    "evidence": "override: Mustard original - slim build"
+   },
+   "positions": {
+    "basketball": "PG",
+    "football": "QB",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 18,
+    "Power": 15,
+    "Speed": 96,
+    "Agility": 94,
+    "Catch": 52,
+    "Tackle": 24,
+    "Grapple": 14,
+    "Stamina": 83
+   },
+   "basketball": {
+    "Shot": 70,
+    "Handles": 79,
+    "Defense": 69,
+    "Rebound": 25
+   },
+   "football": {
+    "Throw": 70,
+    "Route": 91,
+    "Block": 25,
+    "BreakTackle": 27
+   },
+   "potential": {
+    "Mass": 28,
+    "Power": 19,
+    "Speed": 99,
+    "Agility": 99,
+    "Catch": 62,
+    "Tackle": 29,
+    "Grapple": 19,
+    "Stamina": 98,
+    "Shot": 78,
+    "Handles": 91,
+    "Defense": 81,
+    "Rebound": 34,
+    "Throw": 88,
+    "Route": 99,
+    "Block": 38,
+    "BreakTackle": 43
+   },
+   "overall": {
+    "basketball": 72,
+    "football": 61
+   }
+  },
+  "FemHawke": {
+   "team": "Sleepy Hollow Mythics",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.02,
+    "dials": {
+     "muscle": 0.692,
+     "size": 0.609,
+     "waist_small": 0.704,
+     "fitness": 0.947
+    },
+    "evidence": "override: Hawke - warrior build"
+   },
+   "positions": {
+    "basketball": "SG",
+    "football": "WR",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 62,
+    "Power": 73,
+    "Speed": 71,
+    "Agility": 71,
+    "Catch": 58,
+    "Tackle": 69,
+    "Grapple": 69,
+    "Stamina": 88
+   },
+   "basketball": {
+    "Shot": 67,
+    "Handles": 63,
+    "Defense": 59,
+    "Rebound": 49
+   },
+   "football": {
+    "Throw": 54,
+    "Route": 77,
+    "Block": 69,
+    "BreakTackle": 68
+   },
+   "potential": {
+    "Mass": 66,
+    "Power": 82,
+    "Speed": 79,
+    "Agility": 80,
+    "Catch": 67,
+    "Tackle": 79,
+    "Grapple": 72,
+    "Stamina": 96,
+    "Shot": 85,
+    "Handles": 72,
+    "Defense": 72,
+    "Rebound": 63,
+    "Throw": 67,
+    "Route": 95,
+    "Block": 79,
+    "BreakTackle": 79
+   },
+   "overall": {
+    "basketball": 67,
+    "football": 70
+   }
+  },
+  "Huntress Lite": {
+   "team": "Sleepy Hollow Mythics",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.0,
+    "dials": {
+     "muscle": 0.833,
+     "size": 0.469,
+     "waist_small": 0.541,
+     "fitness": 0.824
+    },
+    "evidence": "override: huntress - athletic build"
+   },
+   "positions": {
+    "basketball": "SF",
+    "football": "RB",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 55,
+    "Power": 70,
+    "Speed": 74,
+    "Agility": 73,
+    "Catch": 55,
+    "Tackle": 66,
+    "Grapple": 68,
+    "Stamina": 88
+   },
+   "basketball": {
+    "Shot": 63,
+    "Handles": 52,
+    "Defense": 56,
+    "Rebound": 46
+   },
+   "football": {
+    "Throw": 49,
+    "Route": 74,
+    "Block": 60,
+    "BreakTackle": 64
+   },
+   "potential": {
+    "Mass": 63,
+    "Power": 73,
+    "Speed": 79,
+    "Agility": 80,
+    "Catch": 63,
+    "Tackle": 72,
+    "Grapple": 72,
+    "Stamina": 99,
+    "Shot": 78,
+    "Handles": 64,
+    "Defense": 68,
+    "Rebound": 59,
+    "Throw": 59,
+    "Route": 84,
+    "Block": 66,
+    "BreakTackle": 77
+   },
+   "overall": {
+    "basketball": 62,
+    "football": 68
+   }
+  },
+  "Female Draenei": {
+   "team": "Sleepy Hollow Mythics",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.14,
+    "dials": {
+     "muscle": 0.759,
+     "size": 0.62,
+     "waist_small": 0.662,
+     "fitness": 0.929
+    },
+    "evidence": "override: draenei - tall, powerful build"
+   },
+   "positions": {
+    "basketball": "PF",
+    "football": "TE",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 73,
+    "Power": 84,
+    "Speed": 68,
+    "Agility": 65,
+    "Catch": 62,
+    "Tackle": 78,
+    "Grapple": 77,
+    "Stamina": 90
+   },
+   "basketball": {
+    "Shot": 62,
+    "Handles": 46,
+    "Defense": 63,
+    "Rebound": 69
+   },
+   "football": {
+    "Throw": 51,
+    "Route": 70,
+    "Block": 86,
+    "BreakTackle": 72
+   },
+   "potential": {
+    "Mass": 82,
+    "Power": 93,
+    "Speed": 72,
+    "Agility": 73,
+    "Catch": 70,
+    "Tackle": 82,
+    "Grapple": 80,
+    "Stamina": 99,
+    "Shot": 73,
+    "Handles": 54,
+    "Defense": 73,
+    "Rebound": 85,
+    "Throw": 66,
+    "Route": 84,
+    "Block": 99,
+    "BreakTackle": 85
+   },
+   "overall": {
+    "basketball": 70,
+    "football": 75
+   }
+  },
+  "Sheeva": {
+   "team": "Sleepy Hollow Mythics",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.3,
+    "dials": {
+     "muscle": 0.95,
+     "size": 0.85,
+     "waist_small": 0.726,
+     "fitness": 0.79
+    },
+    "evidence": "override: roster notes: ~7'6\" four-armed Shokan - the giant slot (scale capped at the amazon band top, 1.30)"
+   },
+   "positions": {
+    "basketball": "C",
+    "football": "Line",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 95,
+    "Power": 98,
+    "Speed": 59,
+    "Agility": 51,
+    "Catch": 70,
+    "Tackle": 92,
+    "Grapple": 97,
+    "Stamina": 84
+   },
+   "basketball": {
+    "Shot": 50,
+    "Handles": 42,
+    "Defense": 57,
+    "Rebound": 97
+   },
+   "football": {
+    "Throw": 54,
+    "Route": 58,
+    "Block": 97,
+    "BreakTackle": 90
+   },
+   "potential": {
+    "Mass": 99,
+    "Power": 99,
+    "Speed": 69,
+    "Agility": 56,
+    "Catch": 79,
+    "Tackle": 99,
+    "Grapple": 99,
+    "Stamina": 92,
+    "Shot": 58,
+    "Handles": 56,
+    "Defense": 71,
+    "Rebound": 99,
+    "Throw": 68,
+    "Route": 74,
+    "Block": 99,
+    "BreakTackle": 99
+   },
+   "overall": {
+    "basketball": 80,
+    "football": 93
+   }
+  },
+  "Zero Gravity Alien": {
+   "team": "Sleepy Hollow Mythics",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.12,
+    "dials": {
+     "muscle": 0.309,
+     "size": 0.302,
+     "waist_small": 0.767,
+     "fitness": 0.723
+    },
+    "evidence": "override: alien girl - tall, slight build"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 35,
+    "Power": 33,
+    "Speed": 92,
+    "Agility": 92,
+    "Catch": 55,
+    "Tackle": 41,
+    "Grapple": 30,
+    "Stamina": 79
+   },
+   "basketball": {
+    "Shot": 55,
+    "Handles": 52,
+    "Defense": 80,
+    "Rebound": 36
+   },
+   "football": {
+    "Throw": 47,
+    "Route": 90,
+    "Block": 32,
+    "BreakTackle": 45
+   },
+   "potential": {
+    "Mass": 43,
+    "Power": 38,
+    "Speed": 99,
+    "Agility": 99,
+    "Catch": 60,
+    "Tackle": 50,
+    "Grapple": 37,
+    "Stamina": 95,
+    "Shot": 64,
+    "Handles": 66,
+    "Defense": 87,
+    "Rebound": 42,
+    "Throw": 62,
+    "Route": 99,
+    "Block": 39,
+    "BreakTackle": 56
+   },
+   "overall": {
+    "basketball": 60,
+    "football": 57
+   }
+  },
+  "Urbosa": {
+   "team": "Sleepy Hollow Mythics",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.19,
+    "dials": {
+     "muscle": 0.671,
+     "size": 0.44,
+     "waist_small": 0.669,
+     "fitness": 0.828
+    },
+    "evidence": "override: roster notes: Gerudo champion ~6'9\""
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Line",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 67,
+    "Power": 76,
+    "Speed": 69,
+    "Agility": 70,
+    "Catch": 62,
+    "Tackle": 71,
+    "Grapple": 70,
+    "Stamina": 87
+   },
+   "basketball": {
+    "Shot": 51,
+    "Handles": 51,
+    "Defense": 69,
+    "Rebound": 65
+   },
+   "football": {
+    "Throw": 57,
+    "Route": 69,
+    "Block": 77,
+    "BreakTackle": 70
+   },
+   "potential": {
+    "Mass": 70,
+    "Power": 82,
+    "Speed": 75,
+    "Agility": 75,
+    "Catch": 68,
+    "Tackle": 79,
+    "Grapple": 74,
+    "Stamina": 93,
+    "Shot": 66,
+    "Handles": 58,
+    "Defense": 83,
+    "Rebound": 81,
+    "Throw": 69,
+    "Route": 84,
+    "Block": 89,
+    "BreakTackle": 85
+   },
+   "overall": {
+    "basketball": 66,
+    "football": 73
+   }
+  },
+  "Gerudo Lady 1": {
+   "team": "Sleepy Hollow Mythics",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.13,
+    "dials": {
+     "muscle": 0.688,
+     "size": 0.479,
+     "waist_small": 0.581,
+     "fitness": 0.818
+    },
+    "evidence": "override: Gerudo build - tall, athletic (Open3DLab 'Gerudo ladies')"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "WR",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 66,
+    "Power": 77,
+    "Speed": 69,
+    "Agility": 68,
+    "Catch": 67,
+    "Tackle": 72,
+    "Grapple": 72,
+    "Stamina": 86
+   },
+   "basketball": {
+    "Shot": 51,
+    "Handles": 50,
+    "Defense": 62,
+    "Rebound": 53
+   },
+   "football": {
+    "Throw": 58,
+    "Route": 73,
+    "Block": 71,
+    "BreakTackle": 66
+   },
+   "potential": {
+    "Mass": 70,
+    "Power": 86,
+    "Speed": 78,
+    "Agility": 76,
+    "Catch": 70,
+    "Tackle": 79,
+    "Grapple": 82,
+    "Stamina": 99,
+    "Shot": 58,
+    "Handles": 61,
+    "Defense": 70,
+    "Rebound": 67,
+    "Throw": 65,
+    "Route": 88,
+    "Block": 80,
+    "BreakTackle": 80
+   },
+   "overall": {
+    "basketball": 63,
+    "football": 70
+   }
+  },
+  "Gerudo Lady 2": {
+   "team": "Sleepy Hollow Mythics",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.11,
+    "dials": {
+     "muscle": 0.82,
+     "size": 0.552,
+     "waist_small": 0.676,
+     "fitness": 0.886
+    },
+    "evidence": "override: Gerudo build - tall, athletic (Open3DLab 'Gerudo ladies')"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 66,
+    "Power": 78,
+    "Speed": 69,
+    "Agility": 72,
+    "Catch": 56,
+    "Tackle": 73,
+    "Grapple": 72,
+    "Stamina": 86
+   },
+   "basketball": {
+    "Shot": 49,
+    "Handles": 52,
+    "Defense": 62,
+    "Rebound": 58
+   },
+   "football": {
+    "Throw": 56,
+    "Route": 71,
+    "Block": 72,
+    "BreakTackle": 69
+   },
+   "potential": {
+    "Mass": 72,
+    "Power": 83,
+    "Speed": 74,
+    "Agility": 80,
+    "Catch": 61,
+    "Tackle": 78,
+    "Grapple": 78,
+    "Stamina": 95,
+    "Shot": 57,
+    "Handles": 59,
+    "Defense": 75,
+    "Rebound": 70,
+    "Throw": 68,
+    "Route": 81,
+    "Block": 80,
+    "BreakTackle": 79
+   },
+   "overall": {
+    "basketball": 64,
+    "football": 70
+   }
+  },
+  "Morrigan": {
+   "team": "Sleepy Hollow Mythics",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.06,
+    "dials": {
+     "muscle": 0.436,
+     "size": 0.45,
+     "waist_small": 0.734,
+     "fitness": 0.764
+    },
+    "evidence": "override: Dragon Age witch - tall, slim"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 31,
+    "Power": 28,
+    "Speed": 93,
+    "Agility": 94,
+    "Catch": 48,
+    "Tackle": 34,
+    "Grapple": 26,
+    "Stamina": 81
+   },
+   "basketball": {
+    "Shot": 51,
+    "Handles": 51,
+    "Defense": 77,
+    "Rebound": 28
+   },
+   "football": {
+    "Throw": 49,
+    "Route": 96,
+    "Block": 29,
+    "BreakTackle": 38
+   },
+   "potential": {
+    "Mass": 38,
+    "Power": 34,
+    "Speed": 99,
+    "Agility": 97,
+    "Catch": 51,
+    "Tackle": 43,
+    "Grapple": 36,
+    "Stamina": 87,
+    "Shot": 60,
+    "Handles": 64,
+    "Defense": 87,
+    "Rebound": 41,
+    "Throw": 58,
+    "Route": 99,
+    "Block": 36,
+    "BreakTackle": 44
+   },
+   "overall": {
+    "basketball": 57,
+    "football": 55
+   }
+  },
+  "Business 02": {
+   "team": "Carolina Clothed's",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.05,
+    "dials": {
+     "muscle": 0.378,
+     "size": 0.295,
+     "waist_small": 0.7,
+     "fitness": 0.747
+    },
+    "evidence": "stock ped: TYPES_ROSTER #11 skinny ped a_f_y_business_02"
+   },
+   "positions": {
+    "basketball": "PG",
+    "football": "Flex",
+    "basketball_starter": true,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 30,
+    "Power": 27,
+    "Speed": 92,
+    "Agility": 91,
+    "Catch": 52,
+    "Tackle": 35,
+    "Grapple": 24,
+    "Stamina": 81
+   },
+   "basketball": {
+    "Shot": 65,
+    "Handles": 78,
+    "Defense": 69,
+    "Rebound": 27
+   },
+   "football": {
+    "Throw": 59,
+    "Route": 95,
+    "Block": 29,
+    "BreakTackle": 39
+   },
+   "potential": {
+    "Mass": 34,
+    "Power": 37,
+    "Speed": 99,
+    "Agility": 99,
+    "Catch": 61,
+    "Tackle": 44,
+    "Grapple": 32,
+    "Stamina": 87,
+    "Shot": 76,
+    "Handles": 98,
+    "Defense": 80,
+    "Rebound": 38,
+    "Throw": 70,
+    "Route": 99,
+    "Block": 38,
+    "BreakTackle": 55
+   },
+   "overall": {
+    "basketball": 71,
+    "football": 56
+   }
+  },
+  "Runner": {
+   "team": "Carolina Clothed's",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.08,
+    "dials": {
+     "muscle": 0.395,
+     "size": 0.319,
+     "waist_small": 0.686,
+     "fitness": 0.797
+    },
+    "evidence": "stock ped: TYPES_ROSTER #10/#11 runner ped - tall, skinny speed"
+   },
+   "positions": {
+    "basketball": "SG",
+    "football": "Flex",
+    "basketball_starter": true,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 29,
+    "Power": 26,
+    "Speed": 92,
+    "Agility": 93,
+    "Catch": 59,
+    "Tackle": 35,
+    "Grapple": 22,
+    "Stamina": 85
+   },
+   "basketball": {
+    "Shot": 68,
+    "Handles": 59,
+    "Defense": 76,
+    "Rebound": 26
+   },
+   "football": {
+    "Throw": 49,
+    "Route": 91,
+    "Block": 29,
+    "BreakTackle": 40
+   },
+   "potential": {
+    "Mass": 33,
+    "Power": 36,
+    "Speed": 99,
+    "Agility": 99,
+    "Catch": 67,
+    "Tackle": 41,
+    "Grapple": 30,
+    "Stamina": 92,
+    "Shot": 80,
+    "Handles": 67,
+    "Defense": 82,
+    "Rebound": 41,
+    "Throw": 57,
+    "Route": 97,
+    "Block": 36,
+    "BreakTackle": 56
+   },
+   "overall": {
+    "basketball": 69,
+    "football": 56
+   }
+  },
+  "Fitness 01": {
+   "team": "Carolina Clothed's",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.1,
+    "dials": {
+     "muscle": 0.888,
+     "size": 0.412,
+     "waist_small": 0.528,
+     "fitness": 0.938
+    },
+    "evidence": "stock ped: TYPES_ROSTER #13 athletic ped a_f_y_fitness_01"
+   },
+   "positions": {
+    "basketball": "SF",
+    "football": "Flex",
+    "basketball_starter": true,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 59,
+    "Power": 78,
+    "Speed": 72,
+    "Agility": 71,
+    "Catch": 58,
+    "Tackle": 70,
+    "Grapple": 76,
+    "Stamina": 91
+   },
+   "basketball": {
+    "Shot": 60,
+    "Handles": 55,
+    "Defense": 59,
+    "Rebound": 53
+   },
+   "football": {
+    "Throw": 51,
+    "Route": 70,
+    "Block": 66,
+    "BreakTackle": 64
+   },
+   "potential": {
+    "Mass": 66,
+    "Power": 82,
+    "Speed": 76,
+    "Agility": 76,
+    "Catch": 64,
+    "Tackle": 79,
+    "Grapple": 81,
+    "Stamina": 99,
+    "Shot": 68,
+    "Handles": 68,
+    "Defense": 70,
+    "Rebound": 62,
+    "Throw": 61,
+    "Route": 79,
+    "Block": 72,
+    "BreakTackle": 77
+   },
+   "overall": {
+    "basketball": 65,
+    "football": 68
+   }
+  },
+  "SouCent 03": {
+   "team": "Carolina Clothed's",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Curvy-Thick",
+    "height_scale": 1.0,
+    "dials": {
+     "muscle": 0.561,
+     "size": 0.749,
+     "waist_small": 0.513,
+     "fitness": 0.666
+    },
+    "evidence": "stock ped: TYPES_ROSTER #6/#14 ped a_f_y_soucent_03 - BBL visual rep"
+   },
+   "positions": {
+    "basketball": "PF",
+    "football": "Flex",
+    "basketball_starter": true,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 72,
+    "Power": 73,
+    "Speed": 63,
+    "Agility": 62,
+    "Catch": 50,
+    "Tackle": 71,
+    "Grapple": 66,
+    "Stamina": 71
+   },
+   "basketball": {
+    "Shot": 62,
+    "Handles": 49,
+    "Defense": 54,
+    "Rebound": 59
+   },
+   "football": {
+    "Throw": 55,
+    "Route": 60,
+    "Block": 74,
+    "BreakTackle": 69
+   },
+   "potential": {
+    "Mass": 77,
+    "Power": 79,
+    "Speed": 68,
+    "Agility": 67,
+    "Catch": 53,
+    "Tackle": 77,
+    "Grapple": 74,
+    "Stamina": 84,
+    "Shot": 73,
+    "Handles": 62,
+    "Defense": 60,
+    "Rebound": 74,
+    "Throw": 61,
+    "Route": 74,
+    "Block": 81,
+    "BreakTackle": 85
+   },
+   "overall": {
+    "basketball": 63,
+    "football": 65
+   }
+  },
+  "FatBla 01": {
+   "team": "Carolina Clothed's",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Heavy-Fat",
+    "height_scale": 1.02,
+    "dials": {
+     "muscle": 0.527,
+     "size": 0.94,
+     "waist_small": 0.311,
+     "fitness": 0.494
+    },
+    "evidence": "stock ped: TYPES_ROSTER #9 fat/heavy ped a_f_m_fatbla_01"
+   },
+   "positions": {
+    "basketball": "C",
+    "football": "Flex",
+    "basketball_starter": true,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 98,
+    "Power": 98,
+    "Speed": 53,
+    "Agility": 39,
+    "Catch": 57,
+    "Tackle": 93,
+    "Grapple": 94,
+    "Stamina": 60
+   },
+   "basketball": {
+    "Shot": 53,
+    "Handles": 41,
+    "Defense": 38,
+    "Rebound": 81
+   },
+   "football": {
+    "Throw": 62,
+    "Route": 48,
+    "Block": 97,
+    "BreakTackle": 86
+   },
+   "potential": {
+    "Mass": 99,
+    "Power": 99,
+    "Speed": 58,
+    "Agility": 42,
+    "Catch": 65,
+    "Tackle": 99,
+    "Grapple": 99,
+    "Stamina": 66,
+    "Shot": 60,
+    "Handles": 53,
+    "Defense": 54,
+    "Rebound": 98,
+    "Throw": 74,
+    "Route": 61,
+    "Block": 99,
+    "BreakTackle": 92
+   },
+   "overall": {
+    "basketball": 71,
+    "football": 73
+   }
+  },
+  "Fitness 02": {
+   "team": "Carolina Clothed's",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.05,
+    "dials": {
+     "muscle": 0.773,
+     "size": 0.398,
+     "waist_small": 0.596,
+     "fitness": 0.839
+    },
+    "evidence": "stock ped: TYPES_ROSTER #13 athletic ped a_f_y_fitness_02"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Line",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 55,
+    "Power": 68,
+    "Speed": 77,
+    "Agility": 77,
+    "Catch": 51,
+    "Tackle": 64,
+    "Grapple": 63,
+    "Stamina": 86
+   },
+   "basketball": {
+    "Shot": 56,
+    "Handles": 49,
+    "Defense": 64,
+    "Rebound": 44
+   },
+   "football": {
+    "Throw": 49,
+    "Route": 79,
+    "Block": 70,
+    "BreakTackle": 59
+   },
+   "potential": {
+    "Mass": 65,
+    "Power": 71,
+    "Speed": 86,
+    "Agility": 86,
+    "Catch": 60,
+    "Tackle": 70,
+    "Grapple": 71,
+    "Stamina": 99,
+    "Shot": 72,
+    "Handles": 59,
+    "Defense": 80,
+    "Rebound": 58,
+    "Throw": 61,
+    "Route": 91,
+    "Block": 82,
+    "BreakTackle": 73
+   },
+   "overall": {
+    "basketball": 61,
+    "football": 66
+   }
+  },
+  "Vinewood 01": {
+   "team": "Carolina Clothed's",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Curvy-Thick",
+    "height_scale": 1.02,
+    "dials": {
+     "muscle": 0.458,
+     "size": 0.77,
+     "waist_small": 0.575,
+     "fitness": 0.544
+    },
+    "evidence": "stock ped: TYPES_ROSTER #2 adult-star build ped a_f_y_vinewood_01"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "WR",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 77,
+    "Power": 78,
+    "Speed": 60,
+    "Agility": 53,
+    "Catch": 60,
+    "Tackle": 76,
+    "Grapple": 74,
+    "Stamina": 74
+   },
+   "basketball": {
+    "Shot": 50,
+    "Handles": 48,
+    "Defense": 48,
+    "Rebound": 54
+   },
+   "football": {
+    "Throw": 55,
+    "Route": 67,
+    "Block": 75,
+    "BreakTackle": 71
+   },
+   "potential": {
+    "Mass": 86,
+    "Power": 86,
+    "Speed": 70,
+    "Agility": 59,
+    "Catch": 64,
+    "Tackle": 85,
+    "Grapple": 78,
+    "Stamina": 87,
+    "Shot": 64,
+    "Handles": 55,
+    "Defense": 55,
+    "Rebound": 64,
+    "Throw": 69,
+    "Route": 84,
+    "Block": 81,
+    "BreakTackle": 80
+   },
+   "overall": {
+    "basketball": 59,
+    "football": 64
+   }
+  },
+  "BevHills 01": {
+   "team": "Carolina Clothed's",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.08,
+    "dials": {
+     "muscle": 0.397,
+     "size": 0.222,
+     "waist_small": 0.651,
+     "fitness": 0.707
+    },
+    "evidence": "stock ped: TYPES_ROSTER #3 fashion-model ped - tall slim"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "WR",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 26,
+    "Power": 22,
+    "Speed": 92,
+    "Agility": 93,
+    "Catch": 54,
+    "Tackle": 29,
+    "Grapple": 19,
+    "Stamina": 82
+   },
+   "basketball": {
+    "Shot": 54,
+    "Handles": 52,
+    "Defense": 72,
+    "Rebound": 28
+   },
+   "football": {
+    "Throw": 44,
+    "Route": 97,
+    "Block": 28,
+    "BreakTackle": 33
+   },
+   "potential": {
+    "Mass": 35,
+    "Power": 27,
+    "Speed": 99,
+    "Agility": 99,
+    "Catch": 64,
+    "Tackle": 37,
+    "Grapple": 24,
+    "Stamina": 90,
+    "Shot": 67,
+    "Handles": 61,
+    "Defense": 79,
+    "Rebound": 37,
+    "Throw": 60,
+    "Route": 99,
+    "Block": 42,
+    "BreakTackle": 49
+   },
+   "overall": {
+    "basketball": 56,
+    "football": 72
+   }
+  },
+  "SpyActress": {
+   "team": "Carolina Clothed's",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.02,
+    "dials": {
+     "muscle": 0.438,
+     "size": 0.333,
+     "waist_small": 0.753,
+     "fitness": 0.779
+    },
+    "evidence": "stock ped: TYPES_ROSTER #4 actress ped u_f_y_spyactress"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "QB",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 27,
+    "Power": 24,
+    "Speed": 90,
+    "Agility": 93,
+    "Catch": 51,
+    "Tackle": 33,
+    "Grapple": 23,
+    "Stamina": 81
+   },
+   "basketball": {
+    "Shot": 56,
+    "Handles": 53,
+    "Defense": 74,
+    "Rebound": 25
+   },
+   "football": {
+    "Throw": 71,
+    "Route": 95,
+    "Block": 26,
+    "BreakTackle": 36
+   },
+   "potential": {
+    "Mass": 30,
+    "Power": 30,
+    "Speed": 97,
+    "Agility": 96,
+    "Catch": 60,
+    "Tackle": 36,
+    "Grapple": 28,
+    "Stamina": 97,
+    "Shot": 69,
+    "Handles": 67,
+    "Defense": 82,
+    "Rebound": 41,
+    "Throw": 91,
+    "Route": 99,
+    "Block": 42,
+    "BreakTackle": 43
+   },
+   "overall": {
+    "basketball": 56,
+    "football": 64
+   }
+  },
+  "Yoga": {
+   "team": "Carolina Clothed's",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 0.92,
+    "dials": {
+     "muscle": 0.266,
+     "size": 0.246,
+     "waist_small": 0.632,
+     "fitness": 0.677
+    },
+    "evidence": "stock ped: TYPES_ROSTER #8/#11 petite skinny ped a_f_y_yoga_01"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 15,
+    "Power": 10,
+    "Speed": 97,
+    "Agility": 98,
+    "Catch": 36,
+    "Tackle": 22,
+    "Grapple": 10,
+    "Stamina": 81
+   },
+   "basketball": {
+    "Shot": 59,
+    "Handles": 45,
+    "Defense": 74,
+    "Rebound": 25
+   },
+   "football": {
+    "Throw": 43,
+    "Route": 97,
+    "Block": 25,
+    "BreakTackle": 26
+   },
+   "potential": {
+    "Mass": 19,
+    "Power": 17,
+    "Speed": 99,
+    "Agility": 99,
+    "Catch": 40,
+    "Tackle": 29,
+    "Grapple": 19,
+    "Stamina": 89,
+    "Shot": 72,
+    "Handles": 52,
+    "Defense": 83,
+    "Rebound": 38,
+    "Throw": 58,
+    "Route": 99,
+    "Block": 33,
+    "BreakTackle": 32
+   },
+   "overall": {
+    "basketball": 53,
+    "football": 49
+   }
+  },
+  "Hipster 01": {
+   "team": "Carolina Clothed's",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 0.9,
+    "dials": {
+     "muscle": 0.361,
+     "size": 0.325,
+     "waist_small": 0.714,
+     "fitness": 0.727
+    },
+    "evidence": "stock ped: TYPES_ROSTER #8 petite ped a_f_y_hipster_01"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 15,
+    "Power": 10,
+    "Speed": 91,
+    "Agility": 95,
+    "Catch": 35,
+    "Tackle": 19,
+    "Grapple": 10,
+    "Stamina": 80
+   },
+   "basketball": {
+    "Shot": 57,
+    "Handles": 44,
+    "Defense": 67,
+    "Rebound": 25
+   },
+   "football": {
+    "Throw": 44,
+    "Route": 95,
+    "Block": 25,
+    "BreakTackle": 26
+   },
+   "potential": {
+    "Mass": 22,
+    "Power": 16,
+    "Speed": 96,
+    "Agility": 99,
+    "Catch": 42,
+    "Tackle": 25,
+    "Grapple": 14,
+    "Stamina": 86,
+    "Shot": 71,
+    "Handles": 52,
+    "Defense": 74,
+    "Rebound": 32,
+    "Throw": 51,
+    "Route": 99,
+    "Block": 33,
+    "BreakTackle": 35
+   },
+   "overall": {
+    "basketball": 51,
+    "football": 47
+   }
+  },
+  "FatCult 01": {
+   "team": "Carolina Clothed's",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Heavy-Fat",
+    "height_scale": 1.02,
+    "dials": {
+     "muscle": 0.526,
+     "size": 0.86,
+     "waist_small": 0.321,
+     "fitness": 0.493
+    },
+    "evidence": "stock ped: TYPES_ROSTER #9 fat/heavy ped a_f_m_fatcult_01"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Line",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 98,
+    "Power": 98,
+    "Speed": 51,
+    "Agility": 37,
+    "Catch": 52,
+    "Tackle": 91,
+    "Grapple": 93,
+    "Stamina": 62
+   },
+   "basketball": {
+    "Shot": 59,
+    "Handles": 49,
+    "Defense": 38,
+    "Rebound": 73
+   },
+   "football": {
+    "Throw": 53,
+    "Route": 47,
+    "Block": 97,
+    "BreakTackle": 85
+   },
+   "potential": {
+    "Mass": 99,
+    "Power": 99,
+    "Speed": 54,
+    "Agility": 46,
+    "Catch": 58,
+    "Tackle": 99,
+    "Grapple": 99,
+    "Stamina": 76,
+    "Shot": 67,
+    "Handles": 61,
+    "Defense": 44,
+    "Rebound": 81,
+    "Throw": 69,
+    "Route": 62,
+    "Block": 99,
+    "BreakTackle": 96
+   },
+   "overall": {
+    "basketball": 61,
+    "football": 91
+   }
+  },
+  "Skater": {
+   "team": "Carolina Clothed's",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 0.9,
+    "dials": {
+     "muscle": 0.42,
+     "size": 0.19,
+     "waist_small": 0.809,
+     "fitness": 0.869
+    },
+    "evidence": "stock ped: TYPES_ROSTER #8 petite ped a_f_y_skater_01"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "RB",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 15,
+    "Power": 12,
+    "Speed": 92,
+    "Agility": 98,
+    "Catch": 40,
+    "Tackle": 20,
+    "Grapple": 10,
+    "Stamina": 86
+   },
+   "basketball": {
+    "Shot": 50,
+    "Handles": 51,
+    "Defense": 68,
+    "Rebound": 25
+   },
+   "football": {
+    "Throw": 43,
+    "Route": 97,
+    "Block": 25,
+    "BreakTackle": 27
+   },
+   "potential": {
+    "Mass": 18,
+    "Power": 15,
+    "Speed": 95,
+    "Agility": 99,
+    "Catch": 47,
+    "Tackle": 23,
+    "Grapple": 13,
+    "Stamina": 92,
+    "Shot": 64,
+    "Handles": 62,
+    "Defense": 75,
+    "Rebound": 41,
+    "Throw": 52,
+    "Route": 99,
+    "Block": 37,
+    "BreakTackle": 39
+   },
+   "overall": {
+    "basketball": 52,
+    "football": 54
+   }
+  },
+  "Tennis": {
+   "team": "Carolina Clothed's",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.11,
+    "dials": {
+     "muscle": 0.315,
+     "size": 0.303,
+     "waist_small": 0.652,
+     "fitness": 0.83
+    },
+    "evidence": "stock ped: TYPES_ROSTER #10 tall ped a_f_y_tennis_01"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "TE",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 32,
+    "Power": 28,
+    "Speed": 88,
+    "Agility": 88,
+    "Catch": 56,
+    "Tackle": 35,
+    "Grapple": 23,
+    "Stamina": 81
+   },
+   "basketball": {
+    "Shot": 51,
+    "Handles": 52,
+    "Defense": 73,
+    "Rebound": 29
+   },
+   "football": {
+    "Throw": 44,
+    "Route": 89,
+    "Block": 33,
+    "BreakTackle": 40
+   },
+   "potential": {
+    "Mass": 40,
+    "Power": 33,
+    "Speed": 98,
+    "Agility": 95,
+    "Catch": 63,
+    "Tackle": 45,
+    "Grapple": 26,
+    "Stamina": 95,
+    "Shot": 61,
+    "Handles": 63,
+    "Defense": 86,
+    "Rebound": 37,
+    "Throw": 50,
+    "Route": 99,
+    "Block": 45,
+    "BreakTackle": 52
+   },
+   "overall": {
+    "basketball": 56,
+    "football": 50
+   }
+  },
+  "FatWhite 01": {
+   "team": "Carolina Clothed's",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Heavy-Fat",
+    "height_scale": 1.03,
+    "dials": {
+     "muscle": 0.415,
+     "size": 0.98,
+     "waist_small": 0.182,
+     "fitness": 0.359
+    },
+    "evidence": "stock ped: TYPES_ROSTER #9 fat/heavy ped a_f_m_fatwhite_01"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Line",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 98,
+    "Power": 98,
+    "Speed": 55,
+    "Agility": 40,
+    "Catch": 53,
+    "Tackle": 94,
+    "Grapple": 92,
+    "Stamina": 57
+   },
+   "basketball": {
+    "Shot": 55,
+    "Handles": 44,
+    "Defense": 36,
+    "Rebound": 74
+   },
+   "football": {
+    "Throw": 59,
+    "Route": 47,
+    "Block": 97,
+    "BreakTackle": 86
+   },
+   "potential": {
+    "Mass": 99,
+    "Power": 99,
+    "Speed": 63,
+    "Agility": 44,
+    "Catch": 62,
+    "Tackle": 99,
+    "Grapple": 95,
+    "Stamina": 73,
+    "Shot": 71,
+    "Handles": 51,
+    "Defense": 52,
+    "Rebound": 88,
+    "Throw": 67,
+    "Route": 54,
+    "Block": 99,
+    "BreakTackle": 92
+   },
+   "overall": {
+    "basketball": 60,
+    "football": 91
+   }
+  },
+  "SouCent M 01": {
+   "team": "Carolina Clothed's",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Curvy-Thick",
+    "height_scale": 1.02,
+    "dials": {
+     "muscle": 0.397,
+     "size": 0.81,
+     "waist_small": 0.658,
+     "fitness": 0.64
+    },
+    "evidence": "stock ped: TYPES_ROSTER #14 curvy street ped a_f_m_soucent_01"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Line",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 81,
+    "Power": 80,
+    "Speed": 61,
+    "Agility": 55,
+    "Catch": 52,
+    "Tackle": 78,
+    "Grapple": 73,
+    "Stamina": 72
+   },
+   "basketball": {
+    "Shot": 50,
+    "Handles": 48,
+    "Defense": 49,
+    "Rebound": 62
+   },
+   "football": {
+    "Throw": 53,
+    "Route": 58,
+    "Block": 90,
+    "BreakTackle": 76
+   },
+   "potential": {
+    "Mass": 85,
+    "Power": 90,
+    "Speed": 67,
+    "Agility": 62,
+    "Catch": 59,
+    "Tackle": 82,
+    "Grapple": 78,
+    "Stamina": 85,
+    "Shot": 64,
+    "Handles": 58,
+    "Defense": 65,
+    "Rebound": 72,
+    "Throw": 63,
+    "Route": 72,
+    "Block": 99,
+    "BreakTackle": 92
+   },
+   "overall": {
+    "basketball": 60,
+    "football": 80
+   }
+  },
+  "GenHot 01": {
+   "team": "Carolina Clothed's",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Curvy-Thick",
+    "height_scale": 1.0,
+    "dials": {
+     "muscle": 0.505,
+     "size": 0.772,
+     "waist_small": 0.489,
+     "fitness": 0.559
+    },
+    "evidence": "stock ped: TYPES_ROSTER #6 ped a_f_y_genhot_01 - BBL visual rep"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 72,
+    "Power": 77,
+    "Speed": 65,
+    "Agility": 63,
+    "Catch": 54,
+    "Tackle": 72,
+    "Grapple": 69,
+    "Stamina": 72
+   },
+   "basketball": {
+    "Shot": 59,
+    "Handles": 45,
+    "Defense": 50,
+    "Rebound": 49
+   },
+   "football": {
+    "Throw": 55,
+    "Route": 64,
+    "Block": 71,
+    "BreakTackle": 70
+   },
+   "potential": {
+    "Mass": 76,
+    "Power": 84,
+    "Speed": 71,
+    "Agility": 67,
+    "Catch": 63,
+    "Tackle": 82,
+    "Grapple": 79,
+    "Stamina": 85,
+    "Shot": 65,
+    "Handles": 52,
+    "Defense": 58,
+    "Rebound": 57,
+    "Throw": 69,
+    "Route": 78,
+    "Block": 86,
+    "BreakTackle": 79
+   },
+   "overall": {
+    "basketball": 59,
+    "football": 67
+   }
+  },
+  "EastSA 03": {
+   "team": "Carolina Clothed's",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Curvy-Thick",
+    "height_scale": 1.0,
+    "dials": {
+     "muscle": 0.438,
+     "size": 0.767,
+     "waist_small": 0.572,
+     "fitness": 0.627
+    },
+    "evidence": "stock ped: TYPES_ROSTER #6/#12 ped a_f_y_eastsa_03 - thick build"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 77,
+    "Power": 77,
+    "Speed": 62,
+    "Agility": 57,
+    "Catch": 49,
+    "Tackle": 75,
+    "Grapple": 73,
+    "Stamina": 76
+   },
+   "basketball": {
+    "Shot": 59,
+    "Handles": 47,
+    "Defense": 49,
+    "Rebound": 59
+   },
+   "football": {
+    "Throw": 56,
+    "Route": 63,
+    "Block": 76,
+    "BreakTackle": 74
+   },
+   "potential": {
+    "Mass": 84,
+    "Power": 85,
+    "Speed": 70,
+    "Agility": 67,
+    "Catch": 53,
+    "Tackle": 78,
+    "Grapple": 82,
+    "Stamina": 92,
+    "Shot": 74,
+    "Handles": 53,
+    "Defense": 57,
+    "Rebound": 73,
+    "Throw": 63,
+    "Route": 69,
+    "Block": 88,
+    "BreakTackle": 85
+   },
+   "overall": {
+    "basketball": 60,
+    "football": 68
+   }
+  },
+  "Princess": {
+   "team": "Carolina Clothed's",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.0,
+    "dials": {
+     "muscle": 0.451,
+     "size": 0.41,
+     "waist_small": 0.647,
+     "fitness": 0.753
+    },
+    "evidence": "stock ped: TYPES_ROSTER #4 actress ped u_f_y_princess"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 26,
+    "Power": 27,
+    "Speed": 90,
+    "Agility": 91,
+    "Catch": 41,
+    "Tackle": 35,
+    "Grapple": 22,
+    "Stamina": 79
+   },
+   "basketball": {
+    "Shot": 58,
+    "Handles": 48,
+    "Defense": 74,
+    "Rebound": 25
+   },
+   "football": {
+    "Throw": 43,
+    "Route": 89,
+    "Block": 28,
+    "BreakTackle": 40
+   },
+   "potential": {
+    "Mass": 29,
+    "Power": 34,
+    "Speed": 99,
+    "Agility": 99,
+    "Catch": 51,
+    "Tackle": 42,
+    "Grapple": 26,
+    "Stamina": 91,
+    "Shot": 68,
+    "Handles": 57,
+    "Defense": 86,
+    "Rebound": 31,
+    "Throw": 59,
+    "Route": 99,
+    "Block": 36,
+    "BreakTackle": 46
+   },
+   "overall": {
+    "basketball": 55,
+    "football": 52
+   }
+  },
+  "Golfer": {
+   "team": "Carolina Clothed's",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.15,
+    "dials": {
+     "muscle": 0.737,
+     "size": 0.493,
+     "waist_small": 0.719,
+     "fitness": 0.839
+    },
+    "evidence": "stock ped: TYPES_ROSTER #7 build ped a_f_y_golfer_01, scale 1.18 class"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 66,
+    "Power": 79,
+    "Speed": 73,
+    "Agility": 71,
+    "Catch": 62,
+    "Tackle": 73,
+    "Grapple": 75,
+    "Stamina": 84
+   },
+   "basketball": {
+    "Shot": 53,
+    "Handles": 44,
+    "Defense": 65,
+    "Rebound": 59
+   },
+   "football": {
+    "Throw": 53,
+    "Route": 75,
+    "Block": 72,
+    "BreakTackle": 72
+   },
+   "potential": {
+    "Mass": 73,
+    "Power": 82,
+    "Speed": 83,
+    "Agility": 80,
+    "Catch": 70,
+    "Tackle": 82,
+    "Grapple": 80,
+    "Stamina": 98,
+    "Shot": 65,
+    "Handles": 51,
+    "Defense": 72,
+    "Rebound": 70,
+    "Throw": 65,
+    "Route": 83,
+    "Block": 79,
+    "BreakTackle": 83
+   },
+   "overall": {
+    "basketball": 64,
+    "football": 71
+   }
+  },
+  "Ana Amari": {
+   "team": "Overwatch Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.02,
+    "dials": {
+     "muscle": 0.41,
+     "size": 0.219,
+     "waist_small": 0.74,
+     "fitness": 0.693
+    },
+    "evidence": "override: veteran sniper - slim build"
+   },
+   "positions": {
+    "basketball": "PG",
+    "football": "QB",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 23,
+    "Power": 22,
+    "Speed": 91,
+    "Agility": 95,
+    "Catch": 49,
+    "Tackle": 30,
+    "Grapple": 17,
+    "Stamina": 83
+   },
+   "basketball": {
+    "Shot": 76,
+    "Handles": 83,
+    "Defense": 76,
+    "Rebound": 25
+   },
+   "football": {
+    "Throw": 81,
+    "Route": 91,
+    "Block": 25,
+    "BreakTackle": 35
+   },
+   "potential": {
+    "Mass": 28,
+    "Power": 31,
+    "Speed": 97,
+    "Agility": 99,
+    "Catch": 56,
+    "Tackle": 40,
+    "Grapple": 23,
+    "Stamina": 90,
+    "Shot": 83,
+    "Handles": 99,
+    "Defense": 84,
+    "Rebound": 31,
+    "Throw": 97,
+    "Route": 99,
+    "Block": 33,
+    "BreakTackle": 45
+   },
+   "overall": {
+    "basketball": 74,
+    "football": 66
+   }
+  },
+  "Widowmaker": {
+   "team": "Overwatch Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.09,
+    "dials": {
+     "muscle": 0.311,
+     "size": 0.346,
+     "waist_small": 0.604,
+     "fitness": 0.728
+    },
+    "evidence": "override: tall, slim sniper build"
+   },
+   "positions": {
+    "basketball": "SG",
+    "football": "WR",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 34,
+    "Power": 30,
+    "Speed": 92,
+    "Agility": 90,
+    "Catch": 57,
+    "Tackle": 37,
+    "Grapple": 27,
+    "Stamina": 81
+   },
+   "basketball": {
+    "Shot": 72,
+    "Handles": 62,
+    "Defense": 74,
+    "Rebound": 34
+   },
+   "football": {
+    "Throw": 45,
+    "Route": 97,
+    "Block": 32,
+    "BreakTackle": 39
+   },
+   "potential": {
+    "Mass": 42,
+    "Power": 40,
+    "Speed": 99,
+    "Agility": 93,
+    "Catch": 65,
+    "Tackle": 45,
+    "Grapple": 32,
+    "Stamina": 97,
+    "Shot": 86,
+    "Handles": 69,
+    "Defense": 86,
+    "Rebound": 49,
+    "Throw": 59,
+    "Route": 99,
+    "Block": 43,
+    "BreakTackle": 46
+   },
+   "overall": {
+    "basketball": 69,
+    "football": 73
+   }
+  },
+  "Pharah": {
+   "team": "Overwatch Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.06,
+    "dials": {
+     "muscle": 0.804,
+     "size": 0.544,
+     "waist_small": 0.664,
+     "fitness": 0.868
+    },
+    "evidence": "override: armoured soldier build"
+   },
+   "positions": {
+    "basketball": "SF",
+    "football": "Line",
+    "basketball_starter": true,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 60,
+    "Power": 74,
+    "Speed": 70,
+    "Agility": 71,
+    "Catch": 56,
+    "Tackle": 69,
+    "Grapple": 69,
+    "Stamina": 88
+   },
+   "basketball": {
+    "Shot": 64,
+    "Handles": 53,
+    "Defense": 59,
+    "Rebound": 48
+   },
+   "football": {
+    "Throw": 53,
+    "Route": 67,
+    "Block": 72,
+    "BreakTackle": 63
+   },
+   "potential": {
+    "Mass": 66,
+    "Power": 80,
+    "Speed": 75,
+    "Agility": 75,
+    "Catch": 61,
+    "Tackle": 77,
+    "Grapple": 76,
+    "Stamina": 99,
+    "Shot": 73,
+    "Handles": 65,
+    "Defense": 70,
+    "Rebound": 54,
+    "Throw": 64,
+    "Route": 82,
+    "Block": 84,
+    "BreakTackle": 74
+   },
+   "overall": {
+    "basketball": 63,
+    "football": 70
+   }
+  },
+  "Brigitte": {
+   "team": "Overwatch Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.03,
+    "dials": {
+     "muscle": 0.8,
+     "size": 0.395,
+     "waist_small": 0.632,
+     "fitness": 0.751
+    },
+    "evidence": "override: armourer - strong build"
+   },
+   "positions": {
+    "basketball": "PF",
+    "football": "TE",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 53,
+    "Power": 64,
+    "Speed": 73,
+    "Agility": 72,
+    "Catch": 53,
+    "Tackle": 60,
+    "Grapple": 61,
+    "Stamina": 84
+   },
+   "basketball": {
+    "Shot": 59,
+    "Handles": 51,
+    "Defense": 57,
+    "Rebound": 46
+   },
+   "football": {
+    "Throw": 50,
+    "Route": 71,
+    "Block": 63,
+    "BreakTackle": 61
+   },
+   "potential": {
+    "Mass": 56,
+    "Power": 69,
+    "Speed": 76,
+    "Agility": 78,
+    "Catch": 62,
+    "Tackle": 68,
+    "Grapple": 67,
+    "Stamina": 93,
+    "Shot": 74,
+    "Handles": 63,
+    "Defense": 63,
+    "Rebound": 63,
+    "Throw": 65,
+    "Route": 81,
+    "Block": 80,
+    "BreakTackle": 77
+   },
+   "overall": {
+    "basketball": 58,
+    "football": 63
+   }
+  },
+  "Zarya": {
+   "team": "Overwatch Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.06,
+    "dials": {
+     "muscle": 0.97,
+     "size": 0.78,
+     "waist_small": 0.623,
+     "fitness": 0.91
+    },
+    "evidence": "override: roster notes: biggest build on the Overwatch squad"
+   },
+   "positions": {
+    "basketball": "C",
+    "football": "Line",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 69,
+    "Power": 89,
+    "Speed": 68,
+    "Agility": 65,
+    "Catch": 51,
+    "Tackle": 80,
+    "Grapple": 83,
+    "Stamina": 90
+   },
+   "basketball": {
+    "Shot": 49,
+    "Handles": 42,
+    "Defense": 55,
+    "Rebound": 69
+   },
+   "football": {
+    "Throw": 60,
+    "Route": 69,
+    "Block": 85,
+    "BreakTackle": 73
+   },
+   "potential": {
+    "Mass": 76,
+    "Power": 98,
+    "Speed": 72,
+    "Agility": 71,
+    "Catch": 59,
+    "Tackle": 90,
+    "Grapple": 88,
+    "Stamina": 99,
+    "Shot": 65,
+    "Handles": 56,
+    "Defense": 61,
+    "Rebound": 83,
+    "Throw": 74,
+    "Route": 75,
+    "Block": 99,
+    "BreakTackle": 88
+   },
+   "overall": {
+    "basketball": 67,
+    "football": 80
+   }
+  },
+  "Mercy": {
+   "team": "Overwatch Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.04,
+    "dials": {
+     "muscle": 0.312,
+     "size": 0.345,
+     "waist_small": 0.609,
+     "fitness": 0.817
+    },
+    "evidence": "override: slim build"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 25,
+    "Power": 21,
+    "Speed": 91,
+    "Agility": 90,
+    "Catch": 46,
+    "Tackle": 28,
+    "Grapple": 20,
+    "Stamina": 85
+   },
+   "basketball": {
+    "Shot": 54,
+    "Handles": 45,
+    "Defense": 74,
+    "Rebound": 25
+   },
+   "football": {
+    "Throw": 51,
+    "Route": 88,
+    "Block": 25,
+    "BreakTackle": 36
+   },
+   "potential": {
+    "Mass": 33,
+    "Power": 25,
+    "Speed": 99,
+    "Agility": 94,
+    "Catch": 53,
+    "Tackle": 31,
+    "Grapple": 24,
+    "Stamina": 94,
+    "Shot": 68,
+    "Handles": 60,
+    "Defense": 87,
+    "Rebound": 32,
+    "Throw": 61,
+    "Route": 99,
+    "Block": 41,
+    "BreakTackle": 47
+   },
+   "overall": {
+    "basketball": 54,
+    "football": 52
+   }
+  },
+  "Symmetra": {
+   "team": "Overwatch Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.05,
+    "dials": {
+     "muscle": 0.394,
+     "size": 0.388,
+     "waist_small": 0.714,
+     "fitness": 0.756
+    },
+    "evidence": "override: slim build"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 32,
+    "Power": 27,
+    "Speed": 92,
+    "Agility": 94,
+    "Catch": 45,
+    "Tackle": 34,
+    "Grapple": 25,
+    "Stamina": 83
+   },
+   "basketball": {
+    "Shot": 49,
+    "Handles": 46,
+    "Defense": 75,
+    "Rebound": 25
+   },
+   "football": {
+    "Throw": 49,
+    "Route": 97,
+    "Block": 27,
+    "BreakTackle": 41
+   },
+   "potential": {
+    "Mass": 41,
+    "Power": 37,
+    "Speed": 98,
+    "Agility": 97,
+    "Catch": 48,
+    "Tackle": 39,
+    "Grapple": 32,
+    "Stamina": 96,
+    "Shot": 65,
+    "Handles": 55,
+    "Defense": 81,
+    "Rebound": 33,
+    "Throw": 59,
+    "Route": 99,
+    "Block": 41,
+    "BreakTackle": 48
+   },
+   "overall": {
+    "basketball": 55,
+    "football": 55
+   }
+  },
+  "Sojourn": {
+   "team": "Overwatch Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.04,
+    "dials": {
+     "muscle": 0.849,
+     "size": 0.554,
+     "waist_small": 0.633,
+     "fitness": 0.883
+    },
+    "evidence": "override: soldier build"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "RB",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 63,
+    "Power": 79,
+    "Speed": 68,
+    "Agility": 67,
+    "Catch": 54,
+    "Tackle": 73,
+    "Grapple": 75,
+    "Stamina": 90
+   },
+   "basketball": {
+    "Shot": 49,
+    "Handles": 45,
+    "Defense": 56,
+    "Rebound": 46
+   },
+   "football": {
+    "Throw": 56,
+    "Route": 68,
+    "Block": 70,
+    "BreakTackle": 70
+   },
+   "potential": {
+    "Mass": 73,
+    "Power": 84,
+    "Speed": 78,
+    "Agility": 74,
+    "Catch": 61,
+    "Tackle": 83,
+    "Grapple": 79,
+    "Stamina": 97,
+    "Shot": 55,
+    "Handles": 53,
+    "Defense": 67,
+    "Rebound": 57,
+    "Throw": 64,
+    "Route": 80,
+    "Block": 85,
+    "BreakTackle": 85
+   },
+   "overall": {
+    "basketball": 60,
+    "football": 70
+   }
+  },
+  "Illari": {
+   "team": "Overwatch Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.03,
+    "dials": {
+     "muscle": 0.366,
+     "size": 0.198,
+     "waist_small": 0.755,
+     "fitness": 0.711
+    },
+    "evidence": "override: slim build"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 22,
+    "Power": 17,
+    "Speed": 93,
+    "Agility": 92,
+    "Catch": 46,
+    "Tackle": 27,
+    "Grapple": 16,
+    "Stamina": 83
+   },
+   "basketball": {
+    "Shot": 58,
+    "Handles": 49,
+    "Defense": 73,
+    "Rebound": 25
+   },
+   "football": {
+    "Throw": 44,
+    "Route": 95,
+    "Block": 25,
+    "BreakTackle": 34
+   },
+   "potential": {
+    "Mass": 26,
+    "Power": 20,
+    "Speed": 99,
+    "Agility": 99,
+    "Catch": 51,
+    "Tackle": 32,
+    "Grapple": 25,
+    "Stamina": 90,
+    "Shot": 67,
+    "Handles": 65,
+    "Defense": 89,
+    "Rebound": 32,
+    "Throw": 54,
+    "Route": 99,
+    "Block": 32,
+    "BreakTackle": 49
+   },
+   "overall": {
+    "basketball": 54,
+    "football": 51
+   }
+  },
+  "Junker Queen": {
+   "team": "Overwatch Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.13,
+    "dials": {
+     "muscle": 0.85,
+     "size": 0.441,
+     "waist_small": 0.723,
+     "fitness": 0.958
+    },
+    "evidence": "override: tall, muscular brawler"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Line",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 63,
+    "Power": 81,
+    "Speed": 71,
+    "Agility": 71,
+    "Catch": 58,
+    "Tackle": 76,
+    "Grapple": 76,
+    "Stamina": 89
+   },
+   "basketball": {
+    "Shot": 55,
+    "Handles": 48,
+    "Defense": 67,
+    "Rebound": 53
+   },
+   "football": {
+    "Throw": 57,
+    "Route": 71,
+    "Block": 82,
+    "BreakTackle": 69
+   },
+   "potential": {
+    "Mass": 69,
+    "Power": 88,
+    "Speed": 77,
+    "Agility": 80,
+    "Catch": 64,
+    "Tackle": 79,
+    "Grapple": 82,
+    "Stamina": 99,
+    "Shot": 67,
+    "Handles": 61,
+    "Defense": 82,
+    "Rebound": 64,
+    "Throw": 67,
+    "Route": 79,
+    "Block": 99,
+    "BreakTackle": 76
+   },
+   "overall": {
+    "basketball": 65,
+    "football": 76
+   }
+  },
+  "Sombra": {
+   "team": "Overwatch Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 0.98,
+    "dials": {
+     "muscle": 0.244,
+     "size": 0.329,
+     "waist_small": 0.794,
+     "fitness": 0.682
+    },
+    "evidence": "override: slim build"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "WR",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 19,
+    "Power": 12,
+    "Speed": 91,
+    "Agility": 91,
+    "Catch": 47,
+    "Tackle": 22,
+    "Grapple": 11,
+    "Stamina": 82
+   },
+   "basketball": {
+    "Shot": 53,
+    "Handles": 52,
+    "Defense": 72,
+    "Rebound": 25
+   },
+   "football": {
+    "Throw": 49,
+    "Route": 95,
+    "Block": 25,
+    "BreakTackle": 30
+   },
+   "potential": {
+    "Mass": 22,
+    "Power": 17,
+    "Speed": 94,
+    "Agility": 95,
+    "Catch": 51,
+    "Tackle": 28,
+    "Grapple": 15,
+    "Stamina": 95,
+    "Shot": 59,
+    "Handles": 67,
+    "Defense": 87,
+    "Rebound": 36,
+    "Throw": 60,
+    "Route": 99,
+    "Block": 40,
+    "BreakTackle": 41
+   },
+   "overall": {
+    "basketball": 53,
+    "football": 69
+   }
+  },
+  "Ayane": {
+   "team": "Dead or Alive Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 0.94,
+    "dials": {
+     "muscle": 0.452,
+     "size": 0.243,
+     "waist_small": 0.685,
+     "fitness": 0.9
+    },
+    "evidence": "override: roster notes: fastest on the DOA squad - petite, quick"
+   },
+   "positions": {
+    "basketball": "PG",
+    "football": "RB",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 16,
+    "Power": 18,
+    "Speed": 93,
+    "Agility": 96,
+    "Catch": 48,
+    "Tackle": 25,
+    "Grapple": 16,
+    "Stamina": 85
+   },
+   "basketball": {
+    "Shot": 71,
+    "Handles": 73,
+    "Defense": 68,
+    "Rebound": 25
+   },
+   "football": {
+    "Throw": 50,
+    "Route": 97,
+    "Block": 25,
+    "BreakTackle": 29
+   },
+   "potential": {
+    "Mass": 22,
+    "Power": 27,
+    "Speed": 99,
+    "Agility": 99,
+    "Catch": 55,
+    "Tackle": 30,
+    "Grapple": 19,
+    "Stamina": 97,
+    "Shot": 85,
+    "Handles": 90,
+    "Defense": 74,
+    "Rebound": 37,
+    "Throw": 58,
+    "Route": 99,
+    "Block": 37,
+    "BreakTackle": 49
+   },
+   "overall": {
+    "basketball": 70,
+    "football": 56
+   }
+  },
+  "Kasumi": {
+   "team": "Dead or Alive Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.0,
+    "dials": {
+     "muscle": 0.324,
+     "size": 0.246,
+     "waist_small": 0.704,
+     "fitness": 0.866
+    },
+    "evidence": "override: kunoichi - slim, athletic"
+   },
+   "positions": {
+    "basketball": "SG",
+    "football": "QB",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 18,
+    "Power": 12,
+    "Speed": 96,
+    "Agility": 95,
+    "Catch": 49,
+    "Tackle": 23,
+    "Grapple": 12,
+    "Stamina": 86
+   },
+   "basketball": {
+    "Shot": 77,
+    "Handles": 70,
+    "Defense": 70,
+    "Rebound": 25
+   },
+   "football": {
+    "Throw": 72,
+    "Route": 97,
+    "Block": 25,
+    "BreakTackle": 30
+   },
+   "potential": {
+    "Mass": 27,
+    "Power": 20,
+    "Speed": 99,
+    "Agility": 98,
+    "Catch": 52,
+    "Tackle": 31,
+    "Grapple": 18,
+    "Stamina": 99,
+    "Shot": 97,
+    "Handles": 79,
+    "Defense": 80,
+    "Rebound": 33,
+    "Throw": 91,
+    "Route": 99,
+    "Block": 38,
+    "BreakTackle": 46
+   },
+   "overall": {
+    "basketball": 70,
+    "football": 63
+   }
+  },
+  "Mila": {
+   "team": "Dead or Alive Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.02,
+    "dials": {
+     "muscle": 0.82,
+     "size": 0.397,
+     "waist_small": 0.52,
+     "fitness": 0.756
+    },
+    "evidence": "override: MMA fighter build"
+   },
+   "positions": {
+    "basketball": "SF",
+    "football": "WR",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 53,
+    "Power": 70,
+    "Speed": 78,
+    "Agility": 77,
+    "Catch": 58,
+    "Tackle": 64,
+    "Grapple": 67,
+    "Stamina": 84
+   },
+   "basketball": {
+    "Shot": 69,
+    "Handles": 57,
+    "Defense": 66,
+    "Rebound": 45
+   },
+   "football": {
+    "Throw": 50,
+    "Route": 86,
+    "Block": 61,
+    "BreakTackle": 61
+   },
+   "potential": {
+    "Mass": 61,
+    "Power": 73,
+    "Speed": 81,
+    "Agility": 85,
+    "Catch": 61,
+    "Tackle": 73,
+    "Grapple": 70,
+    "Stamina": 92,
+    "Shot": 80,
+    "Handles": 73,
+    "Defense": 78,
+    "Rebound": 58,
+    "Throw": 56,
+    "Route": 99,
+    "Block": 69,
+    "BreakTackle": 73
+   },
+   "overall": {
+    "basketball": 66,
+    "football": 73
+   }
+  },
+  "Tina Armstrong": {
+   "team": "Dead or Alive Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.05,
+    "dials": {
+     "muscle": 0.85,
+     "size": 0.576,
+     "waist_small": 0.698,
+     "fitness": 0.769
+    },
+    "evidence": "override: roster notes: wrestler power"
+   },
+   "positions": {
+    "basketball": "PF",
+    "football": "TE",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 60,
+    "Power": 75,
+    "Speed": 73,
+    "Agility": 71,
+    "Catch": 56,
+    "Tackle": 69,
+    "Grapple": 71,
+    "Stamina": 87
+   },
+   "basketball": {
+    "Shot": 59,
+    "Handles": 45,
+    "Defense": 58,
+    "Rebound": 55
+   },
+   "football": {
+    "Throw": 52,
+    "Route": 72,
+    "Block": 77,
+    "BreakTackle": 67
+   },
+   "potential": {
+    "Mass": 64,
+    "Power": 79,
+    "Speed": 78,
+    "Agility": 80,
+    "Catch": 62,
+    "Tackle": 73,
+    "Grapple": 77,
+    "Stamina": 99,
+    "Shot": 74,
+    "Handles": 60,
+    "Defense": 73,
+    "Rebound": 69,
+    "Throw": 61,
+    "Route": 86,
+    "Block": 89,
+    "BreakTackle": 77
+   },
+   "overall": {
+    "basketball": 63,
+    "football": 69
+   }
+  },
+  "Rachel": {
+   "team": "Dead or Alive Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.11,
+    "dials": {
+     "muscle": 0.716,
+     "size": 0.66,
+     "waist_small": 0.611,
+     "fitness": 0.815
+    },
+    "evidence": "override: roster notes: tallest on the DOA squad, demon-hunter build"
+   },
+   "positions": {
+    "basketball": "C",
+    "football": "Line",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 73,
+    "Power": 86,
+    "Speed": 67,
+    "Agility": 63,
+    "Catch": 58,
+    "Tackle": 78,
+    "Grapple": 81,
+    "Stamina": 84
+   },
+   "basketball": {
+    "Shot": 46,
+    "Handles": 37,
+    "Defense": 55,
+    "Rebound": 76
+   },
+   "football": {
+    "Throw": 53,
+    "Route": 61,
+    "Block": 91,
+    "BreakTackle": 71
+   },
+   "potential": {
+    "Mass": 79,
+    "Power": 92,
+    "Speed": 77,
+    "Agility": 73,
+    "Catch": 65,
+    "Tackle": 84,
+    "Grapple": 91,
+    "Stamina": 97,
+    "Shot": 53,
+    "Handles": 46,
+    "Defense": 66,
+    "Rebound": 95,
+    "Throw": 63,
+    "Route": 72,
+    "Block": 99,
+    "BreakTackle": 81
+   },
+   "overall": {
+    "basketball": 69,
+    "football": 81
+   }
+  },
+  "Honoka": {
+   "team": "Dead or Alive Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Curvy-Thick",
+    "height_scale": 0.97,
+    "dials": {
+     "muscle": 0.427,
+     "size": 0.86,
+     "waist_small": 0.508,
+     "fitness": 0.577
+    },
+    "evidence": "override: roster notes: BBL-type build (TYPES_ROSTER #6)"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 73,
+    "Power": 70,
+    "Speed": 65,
+    "Agility": 61,
+    "Catch": 48,
+    "Tackle": 72,
+    "Grapple": 64,
+    "Stamina": 70
+   },
+   "basketball": {
+    "Shot": 58,
+    "Handles": 44,
+    "Defense": 52,
+    "Rebound": 49
+   },
+   "football": {
+    "Throw": 53,
+    "Route": 61,
+    "Block": 74,
+    "BreakTackle": 68
+   },
+   "potential": {
+    "Mass": 80,
+    "Power": 74,
+    "Speed": 68,
+    "Agility": 66,
+    "Catch": 57,
+    "Tackle": 76,
+    "Grapple": 68,
+    "Stamina": 79,
+    "Shot": 66,
+    "Handles": 56,
+    "Defense": 59,
+    "Rebound": 58,
+    "Throw": 63,
+    "Route": 67,
+    "Block": 85,
+    "BreakTackle": 75
+   },
+   "overall": {
+    "basketball": 58,
+    "football": 65
+   }
+  },
+  "NiCo": {
+   "team": "Dead or Alive Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.0,
+    "dials": {
+     "muscle": 0.309,
+     "size": 0.389,
+     "waist_small": 0.798,
+     "fitness": 0.668
+    },
+    "evidence": "override: slim build"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 29,
+    "Power": 24,
+    "Speed": 92,
+    "Agility": 91,
+    "Catch": 46,
+    "Tackle": 31,
+    "Grapple": 24,
+    "Stamina": 78
+   },
+   "basketball": {
+    "Shot": 52,
+    "Handles": 46,
+    "Defense": 71,
+    "Rebound": 25
+   },
+   "football": {
+    "Throw": 52,
+    "Route": 88,
+    "Block": 25,
+    "BreakTackle": 36
+   },
+   "potential": {
+    "Mass": 36,
+    "Power": 33,
+    "Speed": 96,
+    "Agility": 95,
+    "Catch": 49,
+    "Tackle": 36,
+    "Grapple": 33,
+    "Stamina": 90,
+    "Shot": 58,
+    "Handles": 57,
+    "Defense": 82,
+    "Rebound": 36,
+    "Throw": 68,
+    "Route": 99,
+    "Block": 36,
+    "BreakTackle": 44
+   },
+   "overall": {
+    "basketball": 54,
+    "football": 53
+   }
+  },
+  "Momiji": {
+   "team": "Dead or Alive Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.02,
+    "dials": {
+     "muscle": 0.347,
+     "size": 0.277,
+     "waist_small": 0.797,
+     "fitness": 0.672
+    },
+    "evidence": "override: shrine-maiden fighter - slim, athletic"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "WR",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 21,
+    "Power": 16,
+    "Speed": 96,
+    "Agility": 97,
+    "Catch": 52,
+    "Tackle": 24,
+    "Grapple": 16,
+    "Stamina": 79
+   },
+   "basketball": {
+    "Shot": 55,
+    "Handles": 45,
+    "Defense": 77,
+    "Rebound": 25
+   },
+   "football": {
+    "Throw": 51,
+    "Route": 97,
+    "Block": 25,
+    "BreakTackle": 33
+   },
+   "potential": {
+    "Mass": 31,
+    "Power": 26,
+    "Speed": 99,
+    "Agility": 99,
+    "Catch": 56,
+    "Tackle": 28,
+    "Grapple": 23,
+    "Stamina": 85,
+    "Shot": 71,
+    "Handles": 57,
+    "Defense": 86,
+    "Rebound": 40,
+    "Throw": 65,
+    "Route": 99,
+    "Block": 41,
+    "BreakTackle": 49
+   },
+   "overall": {
+    "basketball": 55,
+    "football": 72
+   }
+  },
+  "Christie": {
+   "team": "Dead or Alive Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.04,
+    "dials": {
+     "muscle": 0.383,
+     "size": 0.367,
+     "waist_small": 0.799,
+     "fitness": 0.88
+    },
+    "evidence": "override: roster notes: assassin speed"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Line",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 31,
+    "Power": 28,
+    "Speed": 91,
+    "Agility": 91,
+    "Catch": 47,
+    "Tackle": 34,
+    "Grapple": 28,
+    "Stamina": 83
+   },
+   "basketball": {
+    "Shot": 57,
+    "Handles": 50,
+    "Defense": 71,
+    "Rebound": 26
+   },
+   "football": {
+    "Throw": 53,
+    "Route": 91,
+    "Block": 41,
+    "BreakTackle": 39
+   },
+   "potential": {
+    "Mass": 38,
+    "Power": 33,
+    "Speed": 94,
+    "Agility": 98,
+    "Catch": 56,
+    "Tackle": 44,
+    "Grapple": 37,
+    "Stamina": 92,
+    "Shot": 73,
+    "Handles": 56,
+    "Defense": 87,
+    "Rebound": 34,
+    "Throw": 68,
+    "Route": 99,
+    "Block": 57,
+    "BreakTackle": 55
+   },
+   "overall": {
+    "basketball": 56,
+    "football": 39
+   }
+  },
+  "Ada Wong": {
+   "team": "Resident Evil Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.03,
+    "dials": {
+     "muscle": 0.242,
+     "size": 0.289,
+     "waist_small": 0.767,
+     "fitness": 0.86
+    },
+    "evidence": "override: roster notes: spy speed"
+   },
+   "positions": {
+    "basketball": "PG",
+    "football": "QB",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 25,
+    "Power": 19,
+    "Speed": 91,
+    "Agility": 94,
+    "Catch": 55,
+    "Tackle": 29,
+    "Grapple": 18,
+    "Stamina": 82
+   },
+   "basketball": {
+    "Shot": 65,
+    "Handles": 73,
+    "Defense": 70,
+    "Rebound": 25
+   },
+   "football": {
+    "Throw": 76,
+    "Route": 92,
+    "Block": 25,
+    "BreakTackle": 37
+   },
+   "potential": {
+    "Mass": 28,
+    "Power": 29,
+    "Speed": 95,
+    "Agility": 99,
+    "Catch": 60,
+    "Tackle": 37,
+    "Grapple": 23,
+    "Stamina": 96,
+    "Shot": 72,
+    "Handles": 86,
+    "Defense": 83,
+    "Rebound": 31,
+    "Throw": 86,
+    "Route": 98,
+    "Block": 39,
+    "BreakTackle": 52
+   },
+   "overall": {
+    "basketball": 70,
+    "football": 65
+   }
+  },
+  "Jill Valentine": {
+   "team": "Resident Evil Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.02,
+    "dials": {
+     "muscle": 0.691,
+     "size": 0.417,
+     "waist_small": 0.516,
+     "fitness": 0.872
+    },
+    "evidence": "override: soldier build; squad captain"
+   },
+   "positions": {
+    "basketball": "SG",
+    "football": "RB",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 51,
+    "Power": 59,
+    "Speed": 75,
+    "Agility": 75,
+    "Catch": 59,
+    "Tackle": 57,
+    "Grapple": 57,
+    "Stamina": 89
+   },
+   "basketball": {
+    "Shot": 80,
+    "Handles": 68,
+    "Defense": 60,
+    "Rebound": 40
+   },
+   "football": {
+    "Throw": 57,
+    "Route": 79,
+    "Block": 56,
+    "BreakTackle": 55
+   },
+   "potential": {
+    "Mass": 55,
+    "Power": 63,
+    "Speed": 78,
+    "Agility": 79,
+    "Catch": 66,
+    "Tackle": 64,
+    "Grapple": 66,
+    "Stamina": 99,
+    "Shot": 95,
+    "Handles": 84,
+    "Defense": 75,
+    "Rebound": 48,
+    "Throw": 70,
+    "Route": 90,
+    "Block": 69,
+    "BreakTackle": 75
+   },
+   "overall": {
+    "basketball": 70,
+    "football": 66
+   }
+  },
+  "Claire Redfield": {
+   "team": "Resident Evil Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.0,
+    "dials": {
+     "muscle": 0.863,
+     "size": 0.578,
+     "waist_small": 0.651,
+     "fitness": 0.968
+    },
+    "evidence": "override: athletic build"
+   },
+   "positions": {
+    "basketball": "SF",
+    "football": "WR",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 55,
+    "Power": 71,
+    "Speed": 73,
+    "Agility": 69,
+    "Catch": 53,
+    "Tackle": 63,
+    "Grapple": 66,
+    "Stamina": 87
+   },
+   "basketball": {
+    "Shot": 63,
+    "Handles": 59,
+    "Defense": 57,
+    "Rebound": 42
+   },
+   "football": {
+    "Throw": 54,
+    "Route": 81,
+    "Block": 66,
+    "BreakTackle": 61
+   },
+   "potential": {
+    "Mass": 65,
+    "Power": 76,
+    "Speed": 77,
+    "Agility": 76,
+    "Catch": 60,
+    "Tackle": 72,
+    "Grapple": 69,
+    "Stamina": 98,
+    "Shot": 70,
+    "Handles": 67,
+    "Defense": 67,
+    "Rebound": 52,
+    "Throw": 65,
+    "Route": 99,
+    "Block": 74,
+    "BreakTackle": 71
+   },
+   "overall": {
+    "basketball": 62,
+    "football": 69
+   }
+  },
+  "Ashley Graham": {
+   "team": "Resident Evil Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 0.98,
+    "dials": {
+     "muscle": 0.344,
+     "size": 0.331,
+     "waist_small": 0.614,
+     "fitness": 0.684
+    },
+    "evidence": "override: slim build"
+   },
+   "positions": {
+    "basketball": "PF",
+    "football": "Flex",
+    "basketball_starter": true,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 24,
+    "Power": 18,
+    "Speed": 92,
+    "Agility": 88,
+    "Catch": 43,
+    "Tackle": 29,
+    "Grapple": 14,
+    "Stamina": 82
+   },
+   "basketball": {
+    "Shot": 61,
+    "Handles": 44,
+    "Defense": 70,
+    "Rebound": 25
+   },
+   "football": {
+    "Throw": 46,
+    "Route": 93,
+    "Block": 25,
+    "BreakTackle": 33
+   },
+   "potential": {
+    "Mass": 34,
+    "Power": 22,
+    "Speed": 95,
+    "Agility": 92,
+    "Catch": 48,
+    "Tackle": 38,
+    "Grapple": 21,
+    "Stamina": 97,
+    "Shot": 76,
+    "Handles": 56,
+    "Defense": 77,
+    "Rebound": 36,
+    "Throw": 61,
+    "Route": 99,
+    "Block": 40,
+    "BreakTackle": 39
+   },
+   "overall": {
+    "basketball": 46,
+    "football": 51
+   }
+  },
+  "Sheva Alomar": {
+   "team": "Resident Evil Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.03,
+    "dials": {
+     "muscle": 0.766,
+     "size": 0.429,
+     "waist_small": 0.576,
+     "fitness": 0.816
+    },
+    "evidence": "override: soldier build"
+   },
+   "positions": {
+    "basketball": "C",
+    "football": "TE",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 54,
+    "Power": 63,
+    "Speed": 72,
+    "Agility": 69,
+    "Catch": 54,
+    "Tackle": 62,
+    "Grapple": 62,
+    "Stamina": 88
+   },
+   "basketball": {
+    "Shot": 49,
+    "Handles": 46,
+    "Defense": 58,
+    "Rebound": 56
+   },
+   "football": {
+    "Throw": 57,
+    "Route": 76,
+    "Block": 68,
+    "BreakTackle": 56
+   },
+   "potential": {
+    "Mass": 63,
+    "Power": 68,
+    "Speed": 79,
+    "Agility": 72,
+    "Catch": 61,
+    "Tackle": 69,
+    "Grapple": 69,
+    "Stamina": 97,
+    "Shot": 55,
+    "Handles": 53,
+    "Defense": 70,
+    "Rebound": 71,
+    "Throw": 68,
+    "Route": 92,
+    "Block": 88,
+    "BreakTackle": 62
+   },
+   "overall": {
+    "basketball": 59,
+    "football": 64
+   }
+  },
+  "Reina": {
+   "team": "Fighting-Game Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.0,
+    "dials": {
+     "muscle": 0.8,
+     "size": 0.558,
+     "waist_small": 0.668,
+     "fitness": 0.756
+    },
+    "evidence": "override: Tekken fighter build"
+   },
+   "positions": {
+    "basketball": "PG",
+    "football": "RB",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 58,
+    "Power": 70,
+    "Speed": 74,
+    "Agility": 76,
+    "Catch": 55,
+    "Tackle": 66,
+    "Grapple": 68,
+    "Stamina": 82
+   },
+   "basketball": {
+    "Shot": 70,
+    "Handles": 72,
+    "Defense": 60,
+    "Rebound": 39
+   },
+   "football": {
+    "Throw": 55,
+    "Route": 79,
+    "Block": 60,
+    "BreakTackle": 64
+   },
+   "potential": {
+    "Mass": 66,
+    "Power": 73,
+    "Speed": 80,
+    "Agility": 84,
+    "Catch": 60,
+    "Tackle": 74,
+    "Grapple": 76,
+    "Stamina": 92,
+    "Shot": 76,
+    "Handles": 84,
+    "Defense": 70,
+    "Rebound": 50,
+    "Throw": 67,
+    "Route": 87,
+    "Block": 67,
+    "BreakTackle": 76
+   },
+   "overall": {
+    "basketball": 69,
+    "football": 69
+   }
+  },
+  "Cammy": {
+   "team": "Fighting-Game Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.02,
+    "dials": {
+     "muscle": 0.84,
+     "size": 0.599,
+     "waist_small": 0.667,
+     "fitness": 0.761
+    },
+    "evidence": "override: special-forces build (package girl; her package core was empty - this line fills it)"
+   },
+   "positions": {
+    "basketball": "SG",
+    "football": "WR",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 58,
+    "Power": 70,
+    "Speed": 74,
+    "Agility": 76,
+    "Catch": 55,
+    "Tackle": 66,
+    "Grapple": 68,
+    "Stamina": 85
+   },
+   "basketball": {
+    "Shot": 68,
+    "Handles": 64,
+    "Defense": 65,
+    "Rebound": 41
+   },
+   "football": {
+    "Throw": 49,
+    "Route": 86,
+    "Block": 61,
+    "BreakTackle": 64
+   },
+   "potential": {
+    "Mass": 62,
+    "Power": 80,
+    "Speed": 77,
+    "Agility": 81,
+    "Catch": 58,
+    "Tackle": 71,
+    "Grapple": 71,
+    "Stamina": 95,
+    "Shot": 84,
+    "Handles": 77,
+    "Defense": 81,
+    "Rebound": 55,
+    "Throw": 56,
+    "Route": 99,
+    "Block": 76,
+    "BreakTackle": 73
+   },
+   "overall": {
+    "basketball": 68,
+    "football": 72
+   }
+  },
+  "Chun-Li": {
+   "team": "Fighting-Game Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.03,
+    "dials": {
+     "muscle": 0.9,
+     "size": 0.466,
+     "waist_small": 0.558,
+     "fitness": 0.799
+    },
+    "evidence": "override: leg-built fighter build"
+   },
+   "positions": {
+    "basketball": "SF",
+    "football": "QB",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 56,
+    "Power": 72,
+    "Speed": 76,
+    "Agility": 73,
+    "Catch": 59,
+    "Tackle": 66,
+    "Grapple": 67,
+    "Stamina": 88
+   },
+   "basketball": {
+    "Shot": 71,
+    "Handles": 66,
+    "Defense": 57,
+    "Rebound": 44
+   },
+   "football": {
+    "Throw": 82,
+    "Route": 75,
+    "Block": 64,
+    "BreakTackle": 63
+   },
+   "potential": {
+    "Mass": 66,
+    "Power": 80,
+    "Speed": 80,
+    "Agility": 79,
+    "Catch": 65,
+    "Tackle": 73,
+    "Grapple": 75,
+    "Stamina": 99,
+    "Shot": 82,
+    "Handles": 78,
+    "Defense": 71,
+    "Rebound": 53,
+    "Throw": 97,
+    "Route": 85,
+    "Block": 75,
+    "BreakTackle": 78
+   },
+   "overall": {
+    "basketball": 66,
+    "football": 73
+   }
+  },
+  "Nina Williams": {
+   "team": "Fighting-Game Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.05,
+    "dials": {
+     "muscle": 0.458,
+     "size": 0.41,
+     "waist_small": 0.701,
+     "fitness": 0.781
+    },
+    "evidence": "override: assassin - slim, tall"
+   },
+   "positions": {
+    "basketball": "PF",
+    "football": "TE",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 33,
+    "Power": 32,
+    "Speed": 86,
+    "Agility": 89,
+    "Catch": 52,
+    "Tackle": 40,
+    "Grapple": 27,
+    "Stamina": 81
+   },
+   "basketball": {
+    "Shot": 61,
+    "Handles": 47,
+    "Defense": 75,
+    "Rebound": 34
+   },
+   "football": {
+    "Throw": 48,
+    "Route": 87,
+    "Block": 37,
+    "BreakTackle": 40
+   },
+   "potential": {
+    "Mass": 42,
+    "Power": 42,
+    "Speed": 92,
+    "Agility": 95,
+    "Catch": 55,
+    "Tackle": 45,
+    "Grapple": 30,
+    "Stamina": 91,
+    "Shot": 71,
+    "Handles": 53,
+    "Defense": 82,
+    "Rebound": 46,
+    "Throw": 62,
+    "Route": 97,
+    "Block": 52,
+    "BreakTackle": 51
+   },
+   "overall": {
+    "basketball": 52,
+    "football": 51
+   }
+  },
+  "Sindel": {
+   "team": "Fighting-Game Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.1,
+    "dials": {
+     "muscle": 0.291,
+     "size": 0.42,
+     "waist_small": 0.633,
+     "fitness": 0.656
+    },
+    "evidence": "override: roster notes: tall queen build"
+   },
+   "positions": {
+    "basketball": "C",
+    "football": "Line",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 34,
+    "Power": 27,
+    "Speed": 86,
+    "Agility": 84,
+    "Catch": 52,
+    "Tackle": 35,
+    "Grapple": 27,
+    "Stamina": 80
+   },
+   "basketball": {
+    "Shot": 48,
+    "Handles": 37,
+    "Defense": 73,
+    "Rebound": 45
+   },
+   "football": {
+    "Throw": 44,
+    "Route": 82,
+    "Block": 37,
+    "BreakTackle": 38
+   },
+   "potential": {
+    "Mass": 40,
+    "Power": 31,
+    "Speed": 95,
+    "Agility": 90,
+    "Catch": 55,
+    "Tackle": 38,
+    "Grapple": 31,
+    "Stamina": 90,
+    "Shot": 59,
+    "Handles": 52,
+    "Defense": 79,
+    "Rebound": 60,
+    "Throw": 59,
+    "Route": 98,
+    "Block": 55,
+    "BreakTackle": 46
+   },
+   "overall": {
+    "basketball": 50,
+    "football": 38
+   }
+  },
+  "Mai Shiranui": {
+   "team": "Fighting-Game Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Curvy-Thick",
+    "height_scale": 1.02,
+    "dials": {
+     "muscle": 0.504,
+     "size": 0.78,
+     "waist_small": 0.653,
+     "fitness": 0.682
+    },
+    "evidence": "override: kunoichi - curvy build"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "WR",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 79,
+    "Power": 82,
+    "Speed": 62,
+    "Agility": 56,
+    "Catch": 59,
+    "Tackle": 80,
+    "Grapple": 78,
+    "Stamina": 73
+   },
+   "basketball": {
+    "Shot": 53,
+    "Handles": 53,
+    "Defense": 50,
+    "Rebound": 62
+   },
+   "football": {
+    "Throw": 54,
+    "Route": 65,
+    "Block": 80,
+    "BreakTackle": 73
+   },
+   "potential": {
+    "Mass": 88,
+    "Power": 88,
+    "Speed": 70,
+    "Agility": 64,
+    "Catch": 69,
+    "Tackle": 90,
+    "Grapple": 85,
+    "Stamina": 79,
+    "Shot": 69,
+    "Handles": 62,
+    "Defense": 59,
+    "Rebound": 74,
+    "Throw": 67,
+    "Route": 85,
+    "Block": 92,
+    "BreakTackle": 87
+   },
+   "overall": {
+    "basketball": 62,
+    "football": 65
+   }
+  },
+  "Jade": {
+   "team": "Fighting-Game Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.06,
+    "dials": {
+     "muscle": 0.823,
+     "size": 0.48,
+     "waist_small": 0.681,
+     "fitness": 0.799
+    },
+    "evidence": "override: fighter build"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Line",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 60,
+    "Power": 74,
+    "Speed": 71,
+    "Agility": 68,
+    "Catch": 48,
+    "Tackle": 67,
+    "Grapple": 68,
+    "Stamina": 88
+   },
+   "basketball": {
+    "Shot": 54,
+    "Handles": 52,
+    "Defense": 61,
+    "Rebound": 44
+   },
+   "football": {
+    "Throw": 58,
+    "Route": 66,
+    "Block": 75,
+    "BreakTackle": 65
+   },
+   "potential": {
+    "Mass": 70,
+    "Power": 83,
+    "Speed": 76,
+    "Agility": 74,
+    "Catch": 56,
+    "Tackle": 76,
+    "Grapple": 71,
+    "Stamina": 98,
+    "Shot": 60,
+    "Handles": 58,
+    "Defense": 69,
+    "Rebound": 50,
+    "Throw": 65,
+    "Route": 76,
+    "Block": 89,
+    "BreakTackle": 78
+   },
+   "overall": {
+    "basketball": 61,
+    "football": 70
+   }
+  },
+  "Tanya": {
+   "team": "Fighting-Game Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.04,
+    "dials": {
+     "muscle": 0.735,
+     "size": 0.449,
+     "waist_small": 0.518,
+     "fitness": 0.855
+    },
+    "evidence": "override: fighter build"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Line",
+    "basketball_starter": false,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 56,
+    "Power": 69,
+    "Speed": 76,
+    "Agility": 76,
+    "Catch": 51,
+    "Tackle": 66,
+    "Grapple": 64,
+    "Stamina": 87
+   },
+   "basketball": {
+    "Shot": 53,
+    "Handles": 44,
+    "Defense": 60,
+    "Rebound": 46
+   },
+   "football": {
+    "Throw": 53,
+    "Route": 76,
+    "Block": 75,
+    "BreakTackle": 60
+   },
+   "potential": {
+    "Mass": 63,
+    "Power": 77,
+    "Speed": 83,
+    "Agility": 82,
+    "Catch": 54,
+    "Tackle": 76,
+    "Grapple": 73,
+    "Stamina": 97,
+    "Shot": 62,
+    "Handles": 59,
+    "Defense": 72,
+    "Rebound": 59,
+    "Throw": 67,
+    "Route": 88,
+    "Block": 86,
+    "BreakTackle": 66
+   },
+   "overall": {
+    "basketball": 60,
+    "football": 68
+   }
+  },
+  "Jacqui Briggs": {
+   "team": "Fighting-Game Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.03,
+    "dials": {
+     "muscle": 0.84,
+     "size": 0.462,
+     "waist_small": 0.663,
+     "fitness": 0.874
+    },
+    "evidence": "override: soldier/fighter build"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 55,
+    "Power": 69,
+    "Speed": 73,
+    "Agility": 72,
+    "Catch": 48,
+    "Tackle": 63,
+    "Grapple": 63,
+    "Stamina": 88
+   },
+   "basketball": {
+    "Shot": 52,
+    "Handles": 44,
+    "Defense": 57,
+    "Rebound": 41
+   },
+   "football": {
+    "Throw": 54,
+    "Route": 73,
+    "Block": 60,
+    "BreakTackle": 59
+   },
+   "potential": {
+    "Mass": 62,
+    "Power": 77,
+    "Speed": 79,
+    "Agility": 75,
+    "Catch": 54,
+    "Tackle": 72,
+    "Grapple": 70,
+    "Stamina": 98,
+    "Shot": 58,
+    "Handles": 56,
+    "Defense": 64,
+    "Rebound": 47,
+    "Throw": 67,
+    "Route": 81,
+    "Block": 67,
+    "BreakTackle": 68
+   },
+   "overall": {
+    "basketball": 58,
+    "football": 65
+   }
+  },
+  "Julia Chang": {
+   "team": "Fighting-Game Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.02,
+    "dials": {
+     "muscle": 0.882,
+     "size": 0.509,
+     "waist_small": 0.562,
+     "fitness": 0.952
+    },
+    "evidence": "override: fighter build"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 60,
+    "Power": 74,
+    "Speed": 70,
+    "Agility": 65,
+    "Catch": 52,
+    "Tackle": 68,
+    "Grapple": 71,
+    "Stamina": 90
+   },
+   "basketball": {
+    "Shot": 53,
+    "Handles": 46,
+    "Defense": 59,
+    "Rebound": 48
+   },
+   "football": {
+    "Throw": 58,
+    "Route": 71,
+    "Block": 70,
+    "BreakTackle": 61
+   },
+   "potential": {
+    "Mass": 65,
+    "Power": 83,
+    "Speed": 76,
+    "Agility": 72,
+    "Catch": 60,
+    "Tackle": 71,
+    "Grapple": 76,
+    "Stamina": 99,
+    "Shot": 63,
+    "Handles": 52,
+    "Defense": 67,
+    "Rebound": 62,
+    "Throw": 74,
+    "Route": 84,
+    "Block": 85,
+    "BreakTackle": 73
+   },
+   "overall": {
+    "basketball": 60,
+    "football": 67
+   }
+  },
+  "Cassie Cage": {
+   "team": "Fighting-Game Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Athletic-Buff",
+    "height_scale": 1.01,
+    "dials": {
+     "muscle": 0.735,
+     "size": 0.517,
+     "waist_small": 0.699,
+     "fitness": 0.81
+    },
+    "evidence": "override: soldier build"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 59,
+    "Power": 72,
+    "Speed": 70,
+    "Agility": 71,
+    "Catch": 48,
+    "Tackle": 68,
+    "Grapple": 65,
+    "Stamina": 84
+   },
+   "basketball": {
+    "Shot": 58,
+    "Handles": 50,
+    "Defense": 62,
+    "Rebound": 46
+   },
+   "football": {
+    "Throw": 55,
+    "Route": 68,
+    "Block": 68,
+    "BreakTackle": 64
+   },
+   "potential": {
+    "Mass": 66,
+    "Power": 75,
+    "Speed": 77,
+    "Agility": 78,
+    "Catch": 55,
+    "Tackle": 77,
+    "Grapple": 71,
+    "Stamina": 99,
+    "Shot": 67,
+    "Handles": 57,
+    "Defense": 75,
+    "Rebound": 55,
+    "Throw": 71,
+    "Route": 76,
+    "Block": 84,
+    "BreakTackle": 72
+   },
+   "overall": {
+    "basketball": 61,
+    "football": 66
+   }
+  },
+  "Juri Han": {
+   "team": "Fighting-Game Squad",
+   "source": "generated 2026-12-07 by league/stats/gen_stat_lines.py (STATS_SYSTEM.md Part 2)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 1.0,
+    "dials": {
+     "muscle": 0.409,
+     "size": 0.24,
+     "waist_small": 0.75,
+     "fitness": 0.756
+    },
+    "evidence": "override: slim fighter build"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 20,
+    "Power": 19,
+    "Speed": 97,
+    "Agility": 98,
+    "Catch": 41,
+    "Tackle": 27,
+    "Grapple": 18,
+    "Stamina": 82
+   },
+   "basketball": {
+    "Shot": 56,
+    "Handles": 53,
+    "Defense": 72,
+    "Rebound": 25
+   },
+   "football": {
+    "Throw": 42,
+    "Route": 97,
+    "Block": 25,
+    "BreakTackle": 34
+   },
+   "potential": {
+    "Mass": 28,
+    "Power": 25,
+    "Speed": 99,
+    "Agility": 99,
+    "Catch": 44,
+    "Tackle": 35,
+    "Grapple": 23,
+    "Stamina": 96,
+    "Shot": 68,
+    "Handles": 68,
+    "Defense": 84,
+    "Rebound": 38,
+    "Throw": 52,
+    "Route": 99,
+    "Block": 39,
+    "BreakTackle": 45
+   },
+   "overall": {
+    "basketball": 55,
+    "football": 52
+   }
+  }
+ }
+}

@@ -13,6 +13,11 @@ extends Node
 
 var roster: Array = []
 var stats: Dictionary = {}
+var stat_lines: Dictionary = {} # girl name -> full stat line (stat_lines.json)
+var growth_profiles: Dictionary = {} # girl name -> growth state (custom_growth.json)
+var growth_season := 1
+var medic: LeagueMedic = null # shared Wear & Tear book for growth/drills
+var _slug_by_league_name: Dictionary = {} # package identity.league_name -> slug
 var teams: Dictionary = {} # team name -> Array of roster rows (Dictionary)
 var packages: Dictionary = {} # slug -> unified character package (Dictionary)
 var morph_map: Dictionary = {} # slug -> region -> Array of dial entries
@@ -27,6 +32,8 @@ var locker_profiles: Dictionary = {} # slug -> Locker state (custom_locker.json)
 var series_lock := false # STATS_SYSTEM decision 5: builds lock in a series
 var pending_focus_slug := "" # screen-to-screen girl hand-off (Locker <-> Creation)
 
+const STAT_LINES_PATH := "res://league/data/stat_lines.json"
+const CUSTOM_GROWTH_PATH := "res://league/data/custom_growth.json"
 const CUSTOM_VARIANTS_PATH := "res://league/data/custom_variants.json"
 const CUSTOM_TEAMS_PATH := "res://league/data/custom_teams.json"
 const CUSTOM_OVERRIDES_PATH := "res://league/data/custom_roster_overrides.json"
@@ -43,6 +50,17 @@ func _ready() -> void:
 		for girl in pk.get("girls", []):
 			if girl is Dictionary and girl.has("slug"):
 				packages[String(girl["slug"])] = girl
+				var league_name := String((girl.get("identity", {}) as Dictionary).get("league_name", ""))
+				if league_name != "":
+					_slug_by_league_name[league_name] = String(girl["slug"])
+	var sl: Variant = _load_json_quiet(STAT_LINES_PATH)
+	if sl is Dictionary:
+		stat_lines = sl.get("girls", {})
+	var gr: Variant = _load_json_quiet(CUSTOM_GROWTH_PATH)
+	if gr is Dictionary:
+		growth_profiles = gr.get("girls", {})
+		growth_season = int(gr.get("season", 1))
+	medic = LeagueMedic.new()
 	var mm: Variant = _load_json("res://league/data/morph_map.json")
 	if mm is Dictionary:
 		morph_map = mm
@@ -70,7 +88,7 @@ func _ready() -> void:
 		locker_profiles = lk.get("girls", {})
 		series_lock = bool(lk.get("series_lock", false))
 	_rebuild_teams()
-	print("LeagueData: roster=%d teams=%d stat_lines=%d packages=%d variants=%d custom_teams=%d attire_girls=%d locker_profiles=%d morph_profiles=%d morph_packs=%d" % [roster.size(), teams.size(), stats.size(), packages.size(), custom_variants.size(), custom_teams.size(), attire_map.size(), locker_profiles.size(), morph_profiles.size(), morph_packs.size()])
+	print("LeagueData: roster=%d teams=%d stat_lines=%d contact_lines=%d packages=%d variants=%d custom_teams=%d attire_girls=%d locker_profiles=%d growth_profiles=%d morph_profiles=%d morph_packs=%d" % [roster.size(), teams.size(), stat_lines.size(), stats.size(), packages.size(), custom_variants.size(), custom_teams.size(), attire_map.size(), locker_profiles.size(), growth_profiles.size(), morph_profiles.size(), morph_packs.size()])
 
 func _rebuild_teams() -> void:
 	teams.clear()
@@ -131,7 +149,174 @@ func girls_of(team: String) -> Array:
 	return teams.get(team, [])
 
 func girl_stats(girl_name: String) -> Dictionary:
-	return stats.get(girl_name, {})
+	# The contact line every mode judges from: her effective 8-stat core
+	# (STATS_SYSTEM.md - one core, every sport). Falls back to the
+	# FiveM-mirror subset in stats.json, then to nothing (callers apply
+	# their own league-average policy, as league_contact does).
+	return contact_line(girl_name)
+
+## --- Full stat lines (league/data/stat_lines.json) -------------------
+## The shipped full card per girl: core 8 + basketball set + football
+## set + Potential ceilings + per-sport Overalls. Growth and Locker
+## re-tunes layer on top (add-only) in effective_stat_line().
+
+func stat_line(girl_name: String) -> Dictionary:
+	return stat_lines.get(girl_name, {})
+
+func growth_state(girl_name: String) -> Dictionary:
+	var p: Dictionary = growth_profiles.get(girl_name, {})
+	if p.is_empty():
+		p = LeagueGrowth.blank_state()
+		growth_profiles[girl_name] = p
+	return p
+
+func _save_growth() -> bool:
+	return _save_json(CUSTOM_GROWTH_PATH,
+		{"season": growth_season, "girls": growth_profiles})
+
+## Her LIVE full card: shipped line, growth-grown ratings laid over it,
+## then her Locker re-tune overrides (package girls), Overalls
+## recomputed from the result. This is the card every screen and mode
+## should read.
+func effective_stat_line(girl_name: String) -> Dictionary:
+	var shipped := stat_line(girl_name)
+	if shipped.is_empty():
+		return {}
+	var line: Dictionary = shipped.duplicate(true)
+	var state := growth_state(girl_name)
+	var ratings: Dictionary = state.get("ratings", {})
+	for stat in ratings.keys():
+		for section in ["core", "basketball", "football"]:
+			if (line.get(section, {}) as Dictionary).has(stat):
+				line[section][stat] = int(ratings[stat])
+	var slug := String(_slug_by_league_name.get(girl_name, ""))
+	if slug != "":
+		var overrides: Dictionary = locker_profile(slug).get("stat_overrides", {})
+		for k in overrides.keys():
+			if (line.get("core", {}) as Dictionary).has(k):
+				line["core"][k] = int(overrides[k])
+	return LeagueStats.refresh_overalls(line)
+
+## Her effective Potential ceiling for one stat (growth-aware: includes
+## cap-breaker steps). 100 when she has no line on file.
+func effective_ceiling(girl_name: String, stat: String) -> int:
+	var line := stat_line(girl_name)
+	if line.is_empty():
+		return 100
+	return LeagueGrowth.ceiling(line, growth_state(girl_name), stat)
+
+## The 8-stat core of her effective line ({} when she has no line).
+func contact_line(girl_name: String) -> Dictionary:
+	var line := effective_stat_line(girl_name)
+	if not line.is_empty():
+		var out := (line.get("core", {}) as Dictionary).duplicate()
+		# Seam fix (Route Battle completion pass, flagged for the stats
+		# job): the contact judge (LeagueContest, parity with the FiveM
+		# league_contact test) reads BreakTackle off this line, but the
+		# new stat model files BreakTackle under the football set, so
+		# the core-only line silently fed it 0 and broke all 9 parity
+		# cases in team_battle_test. A contact line carries the contact
+		# stats: fold BreakTackle in from her football set, same value
+		# her shipped line always had.
+		if not out.has("BreakTackle"):
+			var fb: Dictionary = line.get("football", {})
+			if fb.has("BreakTackle"):
+				out["BreakTackle"] = fb["BreakTackle"]
+		return out
+	return (stats.get(girl_name, {}) as Dictionary).duplicate()
+
+## {girl name: 8-stat core} for every girl with a line - the dict the
+## match modes consume (TeamMatch takes this in its constructor).
+func contact_stats() -> Dictionary:
+	var out := {}
+	for girl_name in stat_lines.keys():
+		out[girl_name] = contact_line(String(girl_name))
+	for girl_name in stats.keys():
+		if not out.has(girl_name):
+			out[girl_name] = (stats[girl_name] as Dictionary).duplicate()
+	return out
+
+## Team-rating rollups (decision 3's Overall, read at team level):
+## mean Overall of starters / bench / full squad per sport, from the
+## girls' EFFECTIVE lines - growth and re-tunes move the team number.
+func team_ratings(team_name: String) -> Dictionary:
+	var rows := girls_of(team_name)
+	var out := {"girls": rows.size()}
+	for sport in ["basketball", "football"]:
+		var starters: Array = []
+		var bench: Array = []
+		for row in rows:
+			var line := effective_stat_line(String((row as Dictionary).get("girl", "")))
+			if line.is_empty():
+				continue
+			var pos: Dictionary = line.get("positions", {})
+			var ov := int((line.get("overall", {}) as Dictionary).get(sport, 0))
+			if bool(pos.get(sport + "_starter", false)):
+				starters.append(ov)
+			else:
+				bench.append(ov)
+		var all: Array = starters + bench
+		out[sport] = {
+			"starters": _mean_round(starters), "bench": _mean_round(bench),
+			"overall": _mean_round(all),
+			"n_starters": starters.size(), "n_bench": bench.size(),
+		}
+	return out
+
+func _mean_round(values: Array) -> int:
+	if values.is_empty():
+		return 0
+	var total := 0
+	for v in values:
+		total += int(v)
+	return LeagueStats.pyround(float(total) / values.size())
+
+## --- Growth as play (decisions 4 + 6 + 7) -----------------------------
+## Modes report what a girl DID; LeagueGrowth turns it into XP and
+## bounded growth; the medic prices her fatigue into the learning.
+
+func _medic_for(girl_name: String) -> LeagueMedic:
+	if medic == null:
+		medic = LeagueMedic.new()
+	if not medic.has_girl(girl_name):
+		var line := effective_stat_line(girl_name)
+		medic.register_girl(girl_name,
+			LeagueStats.stat_of(line, "Stamina") if not line.is_empty() else 70)
+	return medic
+
+## Record one girl's match performance. perf: {reps, scores, breaks,
+## stops, catches, crowd} (LeagueGrowth.MATCH_XP). Also settles her
+## cap-breaker check. Returns {grew, cap_break} and saves.
+func record_match_growth(girl_name: String, perf: Dictionary) -> Dictionary:
+	var line := stat_line(girl_name)
+	if line.is_empty():
+		return {"grew": {}, "cap_break": ""}
+	var med := _medic_for(girl_name)
+	var state := growth_state(girl_name)
+	var grew := LeagueGrowth.award_match_xp(state, line, perf,
+		med.performance_scale(girl_name))
+	var broken := LeagueGrowth.maybe_cap_break(state, line, perf)
+	growth_profiles[girl_name] = state
+	_save_growth()
+	return {"grew": grew, "cap_break": broken}
+
+## Run one drill session for a girl (LeagueGrowth.DRILLS ids). The
+## shared medic gates and prices it. Returns LeagueGrowth's result
+## dict and saves on success.
+func run_drill(girl_name: String, drill_id: String) -> Dictionary:
+	var line := stat_line(girl_name)
+	if line.is_empty():
+		return {"ok": false, "reason": "no stat line on file", "grew": {}, "xp": {}}
+	var drill := LeagueGrowth.drill_by_id(drill_id)
+	if drill.is_empty():
+		return {"ok": false, "reason": "no such drill", "grew": {}, "xp": {}}
+	var med := _medic_for(girl_name)
+	var state := growth_state(girl_name)
+	var result := LeagueGrowth.run_drill(state, line, drill, med, girl_name)
+	if bool(result.get("ok", false)):
+		growth_profiles[girl_name] = state
+		_save_growth()
+	return result
 
 func find_girl(girl_name: String) -> Dictionary:
 	for row in roster:
@@ -275,12 +460,20 @@ func delete_locker_outfit(slug: String, outfit_name: String) -> bool:
 	p["outfits"] = old
 	return false
 
-## Her live core line: shipped package line with Locker re-tune overrides
-## laid over it. This is the line every screen should read.
+## Her live core line: the shipped FULL stat line's core (league/data/
+## stat_lines.json - the one core for every girl, package or not) with
+## Locker re-tune overrides laid over it. Falls back to the package's
+## own core for a girl with no stat line on file. This is the line
+## every screen should read.
 func effective_core(slug: String) -> Dictionary:
 	var pkg := package_of(slug)
-	var core: Dictionary = (pkg.get("stats", {}) as Dictionary).get("core", {})
-	var out := core.duplicate()
+	var league_name := String((pkg.get("identity", {}) as Dictionary).get("league_name", ""))
+	var line := effective_stat_line(league_name) if league_name != "" else {}
+	var out: Dictionary
+	if not line.is_empty():
+		out = (line.get("core", {}) as Dictionary).duplicate()
+	else:
+		out = ((pkg.get("stats", {}) as Dictionary).get("core", {}) as Dictionary).duplicate()
 	var overrides: Dictionary = locker_profile(slug).get("stat_overrides", {})
 	for k in overrides.keys():
 		out[k] = overrides[k]

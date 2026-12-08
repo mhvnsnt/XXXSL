@@ -1,14 +1,21 @@
 {
  "girl": "Tsukushi",
  "slug": "tsukushi",
- "source": "SmutBase \u00b7 Mustard",
+ "source": "SmutBase · Mustard",
  "source_archives": [],
  "source_loose_files": [
   {
    "file": "Tsukushi_model.blend",
    "entries": 1,
    "uncompressed_bytes": 722289412,
-   "note": "loose file"
+   "note": "loose file (boss-disk copy, per original manifest)"
+  },
+  {
+   "file": "tsukushi_v1a.blend",
+   "entries": 1,
+   "uncompressed_bytes": 722289412,
+   "sha256": "ecd70b2b75decc8f4b953a6fb552480758ed2ff637821365eed8a90791f5d0b9",
+   "note": "SmutBase download 2026-12-08 (project 73ff77d2), byte size identical to the boss-disk copy; held at ~/workspace/xxxsl-acquisition/tsukushi/ and in repo binaries-pieces/tsukushi/"
   }
  ],
  "working_copy": {
@@ -23,13 +30,13 @@
   ],
   "truncated": false
  },
- "rig_skeleton": "Blender original \u2014 maker rig (MustardUI/Rigify-class), shape keys from source",
- "textures": "complete per COMPLETENESS_AUDIT (except where gaps named)",
+ "rig_skeleton": "Tsukushi_rig — 759 bones (MustardUI/Rigify-class) incl. dedicated genital bones (vag.*, gen.mid, anus.*); body carries 290 shape keys incl. ~86 genital (full DAZ gens PBM set)",
+ "textures": "154 of 155 images packed in the .blend (verified at file inspection 2026-12-08); no separate textures file",
  "game_export": null,
  "readiness": "READY",
  "gaps": {
   "source_missing": [],
   "not_yet_filed": []
  },
- "notes": ""
+ "notes": "File-level inspection DONE 2026-12-08 (Blender 5.3.1): D0 PASS file-confirmed — bare Ts body mesh (17,479 v) with Genitalia material slot 1,450 polys + Anus slot 350 polys, genital keys displacement-measured (PBMGensOpen02 max 2.85 cm zone-localized), outfits fully separate in own collections, D0 render ~/workspace/xxxsl-review/signings2/d0-tsukushi.png, verdict in D0_CHECKS.md. Still owed: D0 GLB export + Godot load check."
 }

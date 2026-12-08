@@ -446,3 +446,11 @@ D0: PASS at file level: G8F body with Genitalia slots + full PBM genital morph s
 | katarin | Katarin-Full.zip | 347542427 | c85380ccbd90db284a28650e898f47510cde130c4ed975ce9bd671bac0baf4f6 | 17 | https://smutba.se/project/b454e4e6-07df-41f9-bc26-4a6b9afa3232/ (Keoming (listing: Eteeming)) | Not stated in listing records on hand — verify on the SmutBase project page before shipping |
 
 D0: PASS at file level: G8F body (in-file name Morrigan) with new_gens_V8 Genitalia slots + full genital morph set, full face FACS/visemes; Ice Outfit and Sexy Outfit fully separate objects; Katarin-Arm rig 308 bones.
+
+### Yennefer — landed 2026-12-08 (browser download batch)
+
+| Slug | Original file | Size (bytes) | SHA-256 | Pieces | Source | Licence |
+|---|---|---|---|---|---|---|
+| yennefer | yennefer_v5_EPLJYDq.zip | 564789189 | 5bc755b9ea49e1c228eae543661a2e7ecc104c2c1a75e5af9e73dc478fa960e4 | 27 | https://smutba.se/project/2874beed-2951-4cbf-af18-4c4c2e299191/ (coderestricted) | CC0 |
+
+D0: PASS at file level: body mesh carries the complete genital morph system in-body (383 shape keys) + FBM body-type dials (Bodybuilder/Fitness/Heavy/Pear/Thin/Voluptuous/Emaciated/Height); 15 outfit sets as separate objects; MHX rig 528 bones; CC0.

@@ -1,0 +1,131 @@
+{
+ "original_filename": "mandy.rar",
+ "total_size_bytes": 496893944,
+ "sha256": "2870fd4f71b3ccc538dcd5e6f9210ef85e86cb8877b2d6448a2c747e12dba35e",
+ "piece_size_bytes": 20971520,
+ "piece_count": 24,
+ "pieces": [
+  {
+   "name": "piece-000",
+   "size": 20971520,
+   "sha256": "a8172a323abf6a9ba7c6583ba4f5fd5080aaf8d091efc1ce4f6f3c633015832f"
+  },
+  {
+   "name": "piece-001",
+   "size": 20971520,
+   "sha256": "2910ec92354701b43c72f19a7abda04831f93d95962526fc51e0158c1307e8de"
+  },
+  {
+   "name": "piece-002",
+   "size": 20971520,
+   "sha256": "a619ed6c248efe918cdc56df9c7091ae4ac9e32606da256b04ebf50a435bb29e"
+  },
+  {
+   "name": "piece-003",
+   "size": 20971520,
+   "sha256": "c9fd976016ba5b8e9a48faddb78d2afc263fda59ceb7e64340b6fbabdc533638"
+  },
+  {
+   "name": "piece-004",
+   "size": 20971520,
+   "sha256": "514350a0ec604e17ce4b249bd439a344996ef4ee2ed0eef1a1cb2895520e3707"
+  },
+  {
+   "name": "piece-005",
+   "size": 20971520,
+   "sha256": "897cfa9b0ee16a85133ab29ea613a079c2f905e61b5906ccabe5b3be047b2bbc"
+  },
+  {
+   "name": "piece-006",
+   "size": 20971520,
+   "sha256": "14b2272b79bb076ef9987372ddc140985f4dd1af4472ca28c2b2f78c9b3d6fd3"
+  },
+  {
+   "name": "piece-007",
+   "size": 20971520,
+   "sha256": "358ed0139319ebca4ad04cec4ed586da89e28294af62526aa29f63c159650718"
+  },
+  {
+   "name": "piece-008",
+   "size": 20971520,
+   "sha256": "5faecc7f4fcead5a617407a0a0c5bb2a6df035c8b2ebbe44f1f88f18f0f75b66"
+  },
+  {
+   "name": "piece-009",
+   "size": 20971520,
+   "sha256": "61abf6b4530a06c4b1129d022aac36b957b55ae8fb183287101e3066ac768004"
+  },
+  {
+   "name": "piece-010",
+   "size": 20971520,
+   "sha256": "b32bd3752a4f1646c967d6b2c42f08ccbd55211726c62ed485b03890e75d4af7"
+  },
+  {
+   "name": "piece-011",
+   "size": 20971520,
+   "sha256": "5e561a3e080e2db42fc8bb1429cf86a656692e346b0155ded574a569e78eb67c"
+  },
+  {
+   "name": "piece-012",
+   "size": 20971520,
+   "sha256": "64189451e62982521d2b12a9f7b8850bca85c729e4ecec9b272185056e08398a"
+  },
+  {
+   "name": "piece-013",
+   "size": 20971520,
+   "sha256": "e373ad2b2c3935f6f05c90f750cfadda91c8c58ce87ef7d4babc4e4e1e12d6fd"
+  },
+  {
+   "name": "piece-014",
+   "size": 20971520,
+   "sha256": "dbd5a4d7d74a66c6fea3e921e704c3763d5e7c098f0f499f8fe5dcb385afb282"
+  },
+  {
+   "name": "piece-015",
+   "size": 20971520,
+   "sha256": "3fea0faf1df1b77cc444f04073eba8cb60558a93f156c564789dfe7e9f198c80"
+  },
+  {
+   "name": "piece-016",
+   "size": 20971520,
+   "sha256": "2c6dd431aa04df5ab67efc5b33745f8ef99ddca3a5d5fcffe1cf2ec9e00f082d"
+  },
+  {
+   "name": "piece-017",
+   "size": 20971520,
+   "sha256": "8b130d22ff8b496edcb2914e3632a06987ec26e1525061869ae4f88d387e94f1"
+  },
+  {
+   "name": "piece-018",
+   "size": 20971520,
+   "sha256": "2379ae8fa1a47819d81ae9b8799752f166e922ca338e91dd3b37b9a0b04a3188"
+  },
+  {
+   "name": "piece-019",
+   "size": 20971520,
+   "sha256": "653d3e54d36301c1ab76debdefe0c17bba8005f9414dbad498c34a43d48610b2"
+  },
+  {
+   "name": "piece-020",
+   "size": 20971520,
+   "sha256": "cb388bce269f2e3ea5711a7f4006f78628f490ee62555e6db4f47dbfe134a12f"
+  },
+  {
+   "name": "piece-021",
+   "size": 20971520,
+   "sha256": "2009fc4b9fd240b963640addfad438901188f9714b553fd20593c52091bc527c"
+  },
+  {
+   "name": "piece-022",
+   "size": 20971520,
+   "sha256": "495909f10f68ada2dccef384ba9424d51c9d7813286981d29a791687ebe70ec8"
+  },
+  {
+   "name": "piece-023",
+   "size": 14548984,
+   "sha256": "d8a630c9e4e9bef72dec2db08be4d8831165633a99e5b639602c2f7d8ed5f246"
+  }
+ ],
+ "girl": "mandy",
+ "reassembly": "cat piece-* > mandy.rar  # then verify: sha256sum mandy.rar == 2870fd4f71b3ccc538dcd5e6f9210ef85e86cb8877b2d6448a2c747e12dba35e"
+}

@@ -1,0 +1,75 @@
+{
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team.",
+ "girl": "Lilith (Vana3D)",
+ "slug": "lilith",
+ "team": null,
+ "team_status": "unassigned",
+ "maker": "Vana3D",
+ "licence": "CC BY 4.0",
+ "source_file": "~/workspace/xxxsl-acquisition/lilith/Lilith_V2.0.blend",
+ "measurements": {
+  "height_m": 1.65,
+  "measurement_basis": "source file in arbitrary units; normalized to a 1.65 m reference height",
+  "chest_circ_m": 0.838,
+  "waist_circ_m": 0.5905,
+  "hip_circ_m": 1.0569
+ },
+ "fit_method": "Per-model: tape values are section hulls of her own body mesh (inspect_girl.py); the uniform kit is lofted from her own mesh cross-sections at build time \u2014 no uniform scaling is used anywhere.",
+ "default_attire": {
+  "id": "d0",
+  "label": "D0 \u2014 Default (bare body + hair)",
+  "rule": "League default: bare body (layer 0) + hair + tattoos where the source has them; every other layer OFF.",
+  "body_objects": [
+   "Lilith_Body_Fem",
+   "Lilith_Eyes",
+   "Lilith_Mouth",
+   "Lilith_Eyelashes",
+   "Lilith_Spine",
+   "Lilith_Tail",
+   "Lilith_Wings"
+  ],
+  "hair": null,
+  "tattoos": "none present as a separate layer in her file"
+ },
+ "hair_variants": [],
+ "attires": [
+  {
+   "id": "diablo_gown",
+   "label": "Diablo Gown Set",
+   "kind": "source",
+   "layers_on": [
+    "Lilith_Corset",
+    "Lilith_Gown",
+    "Lilith_Loincloth",
+    "Lilith_Top",
+    "Lilith_Sleeves",
+    "Lilith_Shoulderpads",
+    "Lilith_Veil_Head",
+    "Lilith_Veil_Shoulders"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  }
+ ],
+ "flags": [
+  "ANATOMY_CLASS_B: clothes fully separate over a complete Fem body but no genital slot/keys/geometry on the Fem body (D0_CHECKS.md) \u2014 gens component build required before nude use",
+  "UNCONFIRMED_SIGNING: HellHounds pick-list alternative; boss has not confirmed her as the intended Lilith \u2014 team unassigned"
+ ],
+ "data_only": false,
+ "bikini": {
+  "status": "missing_from_source",
+  "note": "No bikini layer in her file \u2014 flagged for the kit build."
+ },
+ "excluded_from_build": "Lilith_Body_Futa (alternate body) and body_Original (duplicate) are not the league build \u2014 excluded from attires and exports. She has no separate hair mesh (horns/hair are part of the body build).",
+ "uniform": null,
+ "uniform_note": "Team unassigned \u2014 D0 + source attires + bikini built now; uniform attire is built when she is assigned.",
+ "export": {
+  "status": "verified",
+  "glb": "models/attires/lilith_attires.glb",
+  "glb_bytes": 15520796,
+  "sha256_16": "73f48b8275132e22",
+  "mesh_nodes": 16,
+  "layers_present": 15,
+  "layers_wanted": 15,
+  "missing": []
+ }
+}

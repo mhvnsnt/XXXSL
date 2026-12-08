@@ -1,5 +1,5 @@
 {
- "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team.",
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team. Her own wardrobe pieces are registered in piece_library as originals (source=original) plus team reskins (source=reskin-of-<piece>) per the boss rule of 2026-12-08.",
  "girl": "Vicki",
  "slug": "vicki",
  "team": null,
@@ -58,7 +58,8 @@
     "piercing",
     "spects"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "bikini",
@@ -74,11 +75,265 @@
     "necklacependant.001",
     "piercingsmulti"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   }
  ],
  "flags": [],
  "data_only": false,
+ "piece_library": [
+  {
+   "piece_id": "tanktop",
+   "objects": [
+    "tanktop"
+   ],
+   "from_attires": [
+    "tank_shorts"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "shortsjeans",
+   "objects": [
+    "Shortsjeans"
+   ],
+   "from_attires": [
+    "tank_shorts"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "shoe_l",
+   "objects": [
+    "Shoe.L"
+   ],
+   "from_attires": [
+    "tank_shorts",
+    "bikini"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "shoe_r",
+   "objects": [
+    "Shoe.R"
+   ],
+   "from_attires": [
+    "tank_shorts",
+    "bikini"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "bracelet",
+   "objects": [
+    "bracelet"
+   ],
+   "from_attires": [
+    "tank_shorts"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "necklace",
+   "objects": [
+    "necklace"
+   ],
+   "from_attires": [
+    "tank_shorts"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "piercing",
+   "objects": [
+    "piercing"
+   ],
+   "from_attires": [
+    "tank_shorts"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "spects",
+   "objects": [
+    "spects"
+   ],
+   "from_attires": [
+    "tank_shorts"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "brabikini",
+   "objects": [
+    "brabikini"
+   ],
+   "from_attires": [
+    "bikini"
+   ],
+   "kind": "bikini",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "gstringbikini",
+   "objects": [
+    "gstringbikini"
+   ],
+   "from_attires": [
+    "bikini"
+   ],
+   "kind": "bikini",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "braceletchain",
+   "objects": [
+    "braceletchain"
+   ],
+   "from_attires": [
+    "bikini"
+   ],
+   "kind": "bikini",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "necklacependant",
+   "objects": [
+    "necklacependant"
+   ],
+   "from_attires": [
+    "bikini"
+   ],
+   "kind": "bikini",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "necklacependant_001",
+   "objects": [
+    "necklacependant.001"
+   ],
+   "from_attires": [
+    "bikini"
+   ],
+   "kind": "bikini",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "piercingsmulti",
+   "objects": [
+    "piercingsmulti"
+   ],
+   "from_attires": [
+    "bikini"
+   ],
+   "kind": "bikini",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  }
+ ],
+ "piece_library_rule": "Boss rule (2026-12-08): a model's own wardrobe pieces are first-class bases \u2014 each piece already fits her, so it is registered in her personal piece library in two forms: the ORIGINAL (source=original, selectable as-is, never modified) and RESKINNED variants (source=reskin-of-<piece>) in her team kit colours/wordmark/decals, plus an alt colourway. All forms stay selectable alongside the shared uniform set and accessories.",
+ "reskin_status": "pending team assignment \u2014 her originals are selectable now; team reskins + reskin attires generate from this piece library the moment she is assigned",
+ "reskin_attires": [],
+ "selectable_summary": {
+  "original_attires": 2,
+  "original_pieces": 14,
+  "reskin_variants": 0,
+  "reskin_attires": 0,
+  "uniform": 0,
+  "pending_pieces": 0
+ },
  "bikini": {
   "status": "own_layer",
   "attire_id": "bikini"

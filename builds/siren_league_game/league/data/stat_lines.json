@@ -7247,6 +7247,65 @@
     "basketball": 74,
     "football": 70
    }
+  },
+  "Shadowheart": {
+   "team": "Salem Witches",
+   "source": "Lane A signing-wiring 2026-12-08: generated line, plausible ratings on the STATS_SYSTEM scale (cf. Laura Matsuda shipped line structure)",
+   "body": {
+    "type": "Athletic-Lean",
+    "height_scale": 1.02,
+    "evidence": "Shadowheart_model.blend Shadowheart Body 42,062 v, Genesis-9-based, 747 shape keys (D0_CHECKS)"
+   },
+   "positions": {
+    "basketball": "PG",
+    "football": "QB",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 54,
+    "Power": 60,
+    "Speed": 76,
+    "Agility": 80,
+    "Catch": 70,
+    "Tackle": 62,
+    "Grapple": 66,
+    "Stamina": 86
+   },
+   "basketball": {
+    "Shot": 78,
+    "Handles": 82,
+    "Defense": 76,
+    "Rebound": 60
+   },
+   "football": {
+    "Throw": 74,
+    "Route": 76,
+    "Block": 50,
+    "BreakTackle": 64
+   },
+   "potential": {
+    "Mass": 60,
+    "Power": 68,
+    "Speed": 84,
+    "Agility": 88,
+    "Catch": 78,
+    "Tackle": 70,
+    "Grapple": 74,
+    "Stamina": 93,
+    "Shot": 86,
+    "Handles": 89,
+    "Defense": 84,
+    "Rebound": 68,
+    "Throw": 82,
+    "Route": 84,
+    "Block": 57,
+    "BreakTackle": 72
+   },
+   "overall": {
+    "basketball": 74,
+    "football": 71
+   }
   }
  }
 }

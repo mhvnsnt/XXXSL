@@ -510,3 +510,11 @@ D0: Companion texture zip for Lilith v2.0: 57 files, 815 MB uncompressed UDIM PN
 | master-raven-shinteo | Master_Raven.zip | 20358288 | 041871e6b6a690fed148ccfc10222874ed6b5d53b79f65a4f4028cad3fccfe84 | 1 | https://www.deviantart.com/shinteo/art/Master-Raven-for-G8F-and-G8-1F-935979031 (Shinteo) | Maker's free-download terms ("All models are free to download") — no ND clause; DAZ G8F base content carries the open §4 Interactive Licence question |
 
 D0: DAZ character pack (115 files): presets load Genesis 8 Female / 8.1 Female base + Shinteo Body/Head Morph DSFs; T7 outfit as separate wardrobe DUFs (Suit/Cape/Glove/Mask/Scabbard/Sword) + hair/katana. Bare base YES (G8F base is a complete nude figure), rig = G8F skeleton via DAZ→Blender port. Anatomy stated plainly: NO genital morphs included in the pack and none referenced anywhere in it — anatomy leg rests on the separate DAZ G8F gens add-on, not this file. Replaces the ND-blocked AD-8 retail port (binaries-pieces/master-raven) as the league version.
+
+### Urbosa (Shinteo G8F version) — landed 2026-12-08 (DeviantArt download, alt-version hunt)
+
+| Slug | Original file | Size (bytes) | SHA-256 | Pieces | Source | Licence |
+|---|---|---|---|---|---|---|
+| urbosa-shinteo | Urbosa.zip | 12831180 | c5b0d278bc71886d6cc798ffe2e1c1d73b6f5aa97c5f6ce4b467e159b278d335 | 1 | https://www.deviantart.com/shinteo/art/Urbosa-for-G8F-and-G8-1F-891663970 (Shinteo) | Maker's free-download terms ("All models are free to download") — no ND clause; DAZ G8F base content carries the open §4 Interactive Licence question |
+
+D0: DAZ character pack (133 files): presets load Genesis 8 Female / 8.1 Female base + Shinteo Body/Head Morph DSFs; BOTW outfit as 11 separate clothing DUFs (Top/Skirt/Panty/Shoes/Shoulder Pads/Bracelet/Earring/Headband/Necklace/Rings/Sheath) + hair + 4 weapons. Bare base YES (G8F base is a complete nude figure), rig = G8F skeleton via DAZ→Blender port. Anatomy stated plainly: NO genital morphs included in the pack and none referenced anywhere in it — anatomy leg rests on the separate DAZ G8F gens add-on, not this file. Supersedes the smooth-bodied CC0 Gerudo pack as the Gerudo champion; the registry's Sketchfab Urbosa is the retail BOTW mesh (no nude body) and stays unfetched for league purposes.

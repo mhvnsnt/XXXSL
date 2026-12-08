@@ -83,7 +83,7 @@ Starters:
 Bench:
 - **Millie** (Helluva Boss) — IN FLIGHT (Batch D) · dual-sport: football RB — imp demon, shortstack build
 - **Succubus "4K SUCUBO NUDE"** (BRANDON-KRANAWAY, Sketchfab) — IN FLIGHT (Sketchfab/CGTrader run) · dual-sport: football WR
-- **Day of the Dead Baker** (Free3D) — OWNED (landed 2026-12-03) · skull face paint = skull-faced slot · dual-sport: football bench
+- **Day of the Dead Baker** (1DesignTool) — OWNED (landed 2026-12-03) · skull face paint = skull-faced slot · dual-sport: football bench
 - **Cerberus** (Helltaker) — IN FLIGHT (Sketchfab Helltaker grid, same run)
 - **Lucifer** (Helltaker) — IN FLIGHT (Sketchfab Helltaker grid, same run)
 - **Beelzebub** (Helltaker) — IN FLIGHT (Sketchfab Helltaker grid, same run)

@@ -30,8 +30,8 @@ DOWNLOAD_MANIFEST.md ("Stub-audit filing pass" sections):
 - Tzarina Katarin — Full (347.5 MB, SmutBase/Keoming; zip-tested clean)
 - Mai Shiranui V Dress add-on ped (GTAinside/SERGIO_VAN_DYK — the recovery
   run's KOF-dress Mai; archive-tested OK)
-- Free3D batch, all 4: Catwoman V3 catsuit, Nina T7, Selenne V3 Underworld,
-  Day of the Dead Baker GLB (Paloma Duarte)
+- Free3D batch, all 3: Catwoman V3 catsuit, Nina T7, Selenne V3 Underworld
+- 1DesignTool: Day of the Dead Baker GLB (Paloma Duarte)
 - GTAinside/LibertyCity batch leftovers: Vocaloid Skinpack (Hagane peds),
   2× LibertyCity female ped top+leggings sets, fan-made Lucia add-on ped
   (rostered as Bianca Serrano per the naming rule)

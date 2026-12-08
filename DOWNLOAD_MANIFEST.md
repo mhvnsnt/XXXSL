@@ -308,7 +308,7 @@ These files had landed in browser_downloads sessions but were never copied into 
 - Catwoman-V3-Catsuit_Free3D.zip — 21,563,594 B — Free3D batch (Catwoman V3 catsuit) — sha256 7db0c254e618b014e8ef750357dd5f594c0dcf1a615d315f32e9678e1404f744
 - Nina-T7_Free3D.rar — 33,724,507 B — Free3D batch (Nina Williams Tekken 7) — sha256 e2e5e093104b2607b89cd749f903e94bc25cd76cef134e7aee5f7a8e0cfbcb58
 - Selenne-V3-Underworld_Free3D.rar — 39,022,625 B — Free3D batch (Selenne V3 / Underworld) — sha256 4a8cc953859982f09aa75a10ee584060084683ecc6c3ab116e942b9f5f350052
-- Day-of-the-Dead-Baker_model.glb — 332,780 B — Free3D batch (Day of the Dead Baker GLB — Paloma Duarte) — sha256 f437c0a81b8705b515a6fbd4af1c2c5dae59f7ee68343dcb8953bba5e565b46c
+- Day-of-the-Dead-Baker_model.glb — 332,780 B — 1DesignTool (Day of the Dead Baker GLB — Paloma Duarte) — sha256 f437c0a81b8705b515a6fbd4af1c2c5dae59f7ee68343dcb8953bba5e565b46c
 - Tzarina-Katarin_Full.zip — 347,542,427 B — SmutBase, Keoming ("Tzarina Katarin — Total War"; Katarin.blend + textures; zip-tested clean, 51 entries) — sha256 c85380ccbd90db284a28650e898f47510cde130c4ed975ce9bd671bac0baf4f6
 - Mai-Shiranui-V-Dress_addon.rar — 25,603,607 B — GTAinside, SERGIO_VAN_DYK ("Mai Shiranui V Dress [Add-On Ped | Replace]", 2023-04-28; archive-tested OK — the recovery run's KOF-dress Mai) — sha256 ad37405a1aa81a6e5610a3f87de4b613e1d8259410f3f48f37c556aae9cff6d9
 - tools/MustardUI-master.zip — 128,836 B — MustardUI (Blender UI add-on for Mustard models) — sha256 64dd15125388a80e30fd27a497a4725575ef3f9f2f4b8d99115fa8be23fffc06

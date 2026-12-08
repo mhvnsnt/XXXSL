@@ -351,7 +351,7 @@ UNASSIGNED.
 |---|---|---|---|---|---|
 | Tzarina Katarin | SmutBase · Keoming | Tzarina Katarin — Total War (Katarin-Full.zip) | OWNED (unfiled) | YES (Blender rule) | UNASSIGNED |
 | Selene (Underworld) | Free3D | Selenne V3 / Selene (Underworld) — vampire. NOT the HXD Selene in §4 — different girl | OWNED (unfiled) | UNKNOWN | The Cutters — SIGNED 2026-12-04 (boss's ruling: the vampire goes to the blood team; the Cutters' first named signing; supersedes her provisional HellHounds Match 1 signing) |
-| Paloma Duarte ★ | Free3D | Day of the Dead Baker (GLB, Catrina skull face paint) — "La Catrina" | OWNED (unfiled) | UNKNOWN | HellHounds (skull-faced slot) |
+| Paloma Duarte ★ | 1DesignTool | Day of the Dead Baker (GLB, Catrina skull face paint) — "La Catrina" | OWNED (unfiled) | UNKNOWN | HellHounds (skull-faced slot) |
 
 ---
 

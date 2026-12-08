@@ -226,7 +226,7 @@ individually named in any record.
 |---|---|---|---|---|
 | Tzarina Katarin | SmutBase · Keoming | katarin/src/Katarin-Full/Katarin.blend | — | READY |
 | Selene (Underworld) | Free3D | selene_underworld/src/ full Poser pack, 78 files (new) | — | PARTIAL — NO skeleton in source; route: rig on the league skeleton. Team: the Cutters (2026-12-04 ruling) |
-| Paloma Duarte (Baker) | Free3D | downloads/Day-of-the-Dead-Baker_model.glb (loose) | baker.glb | READY (stylized 25-bone rig — can't take UAL clips) |
+| Paloma Duarte (Baker) | 1DesignTool | downloads/Day-of-the-Dead-Baker_model.glb (loose) | baker.glb | READY (stylized 25-bone rig — can't take UAL clips) |
 | Savera + Tamira (Gerudo Pack) | Open3DLab · deadvnytri | gerudo/Gerudo_Pack_deadvnytri.blend | — | PARTIAL — hair normal texture SOURCE-MISSING (absent from the maker's pack); pack may hold more ladies (archive check owed) |
 
 ---

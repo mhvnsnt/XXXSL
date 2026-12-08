@@ -24,6 +24,8 @@ var morph_map: Dictionary = {} # slug -> region -> Array of dial entries
 var morph_profiles: Dictionary = {} # slug -> morph bridge profile (role -> her own keys)
 var morph_roles: Dictionary = {} # canonical role -> {group, label, about}
 var morph_packs: Array = [] # shared preset packs (role -> value sets)
+var components: Array = [] # swappable component packs (league/data/components.json)
+var component_applications: Array = [] # recorded per-girl component dial settings (physique lock)
 var custom_variants: Array = []
 var custom_teams: Dictionary = {} # team name -> Array of girl names
 var roster_overrides: Dictionary = {} # girl name -> team name
@@ -73,6 +75,10 @@ func _ready() -> void:
 	var mpacks: Variant = _load_json_quiet("res://league/data/morph_packs.json")
 	if mpacks is Dictionary:
 		morph_packs = mpacks.get("packs", [])
+	var comp: Variant = _load_json_quiet("res://league/data/components.json")
+	if comp is Dictionary:
+		components = comp.get("components", [])
+		component_applications = comp.get("applications", [])
 	custom_variants = _load_json_array_quiet(CUSTOM_VARIANTS_PATH)
 	var ct: Variant = _load_json_quiet(CUSTOM_TEAMS_PATH)
 	if ct is Dictionary:
@@ -88,7 +94,7 @@ func _ready() -> void:
 		locker_profiles = lk.get("girls", {})
 		series_lock = bool(lk.get("series_lock", false))
 	_rebuild_teams()
-	print("LeagueData: roster=%d teams=%d stat_lines=%d contact_lines=%d packages=%d variants=%d custom_teams=%d attire_girls=%d locker_profiles=%d growth_profiles=%d morph_profiles=%d morph_packs=%d" % [roster.size(), teams.size(), stat_lines.size(), stats.size(), packages.size(), custom_variants.size(), custom_teams.size(), attire_map.size(), locker_profiles.size(), growth_profiles.size(), morph_profiles.size(), morph_packs.size()])
+	print("LeagueData: roster=%d teams=%d stat_lines=%d contact_lines=%d packages=%d variants=%d custom_teams=%d attire_girls=%d locker_profiles=%d growth_profiles=%d morph_profiles=%d morph_packs=%d components=%d" % [roster.size(), teams.size(), stat_lines.size(), stats.size(), packages.size(), custom_variants.size(), custom_teams.size(), attire_map.size(), locker_profiles.size(), growth_profiles.size(), morph_profiles.size(), morph_packs.size(), components.size()])
 
 func _rebuild_teams() -> void:
 	teams.clear()

@@ -502,3 +502,11 @@ D0: CONDITIONAL: outfit (corset/gown/loincloth/top/sleeves/shoulderpads/veils) +
 | lilith-textures | textures_v2.0_q1ffTxj.zip | 794349333 | 5336024a8d4ca46097c9ac56d0cd8df5904d64c769d0ba65e8fd52bf78e3d1e9 | 38 | https://smutba.se/project/b7d254c8-4704-4a3d-a103-4287a9ad4c63/ (Vana3D) | CC BY 4.0 |
 
 D0: Companion texture zip for Lilith v2.0: 57 files, 815 MB uncompressed UDIM PNG tiles (body/head/outfit maps).
+
+### Master Raven (Shinteo G8F version) — landed 2026-12-08 (DeviantArt download, alt-version hunt)
+
+| Slug | Original file | Size (bytes) | SHA-256 | Pieces | Source | Licence |
+|---|---|---|---|---|---|---|
+| master-raven-shinteo | Master_Raven.zip | 20358288 | 041871e6b6a690fed148ccfc10222874ed6b5d53b79f65a4f4028cad3fccfe84 | 1 | https://www.deviantart.com/shinteo/art/Master-Raven-for-G8F-and-G8-1F-935979031 (Shinteo) | Maker's free-download terms ("All models are free to download") — no ND clause; DAZ G8F base content carries the open §4 Interactive Licence question |
+
+D0: DAZ character pack (115 files): presets load Genesis 8 Female / 8.1 Female base + Shinteo Body/Head Morph DSFs; T7 outfit as separate wardrobe DUFs (Suit/Cape/Glove/Mask/Scabbard/Sword) + hair/katana. Bare base YES (G8F base is a complete nude figure), rig = G8F skeleton via DAZ→Blender port. Anatomy stated plainly: NO genital morphs included in the pack and none referenced anywhere in it — anatomy leg rests on the separate DAZ G8F gens add-on, not this file. Replaces the ND-blocked AD-8 retail port (binaries-pieces/master-raven) as the league version.

@@ -462,3 +462,11 @@ D0: PASS at file level: body mesh carries the complete genital morph system in-b
 | yennefer-textures | textures_1R4yQEv.zip | 735609787 | 4d61f515af68178f04e763df62b881dfc9288d66037e8eb3702ab1d0f2bffa5e | 36 | https://smutba.se/project/2874beed-2951-4cbf-af18-4c4c2e299191/ (coderestricted) | CC0 |
 
 D0: Companion texture zip for Yennefer v5: 355 files, 847 MB uncompressed (outfit/body texture sets for the 15 clothing sets).
+
+### Gerudo pack (Savera/Tamira) — landed 2026-12-08 (browser download batch)
+
+| Slug | Original file | Size (bytes) | SHA-256 | Pieces | Source | Licence |
+|---|---|---|---|---|---|---|
+| gerudo-pack | Gerudo_pack_JTFrLZu.blend | 29149191 | 262de9b96eb2c192d57d90db1d3eb637b4ec0d29487e8765347c1abe7521b2b7 | 2 | https://open3dlab.com/project/3044ff80-c967-4bbc-b64f-6864eba79843/ (deadvnytri) | CC0 |
+
+D0: CONDITIONAL: 5 complete girls, clothing fully separate objects, each with own armature + full rig (688-733 bones); bodies have NO genital geometry/morphs (smooth) — bare yes, nude-detailed no; gens component build needed. File names none of them — Savera/Tamira map to gerudo 1/gerudo 2 by adoption record only.

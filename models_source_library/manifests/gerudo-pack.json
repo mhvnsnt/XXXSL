@@ -1,0 +1,24 @@
+{
+  "original_filename": "Gerudo_pack_JTFrLZu.blend",
+  "total_size_bytes": 29149191,
+  "sha256": "262de9b96eb2c192d57d90db1d3eb637b4ec0d29487e8765347c1abe7521b2b7",
+  "piece_size_bytes": 20971520,
+  "piece_count": 2,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "e8115a01b99fa5356ce23b5493ff1c8fc05006b92596a2bde8c30a791948bec6"
+    },
+    {
+      "name": "piece-001",
+      "size": 8177671,
+      "sha256": "563467d553cab1a16636858881de70840fbceb52d69a22bb8edca96e9e5bc069"
+    }
+  ],
+  "girl": "Gerudo pack (Savera/Tamira)",
+  "source_url": "https://open3dlab.com/project/3044ff80-c967-4bbc-b64f-6864eba79843/",
+  "maker": "deadvnytri",
+  "licence": "CC0",
+  "reassembly": "cat piece-* > Gerudo_pack_JTFrLZu.blend  # then verify: sha256sum Gerudo_pack_JTFrLZu.blend == 262de9b96eb2c192d57d90db1d3eb637b4ec0d29487e8765347c1abe7521b2b7"
+}

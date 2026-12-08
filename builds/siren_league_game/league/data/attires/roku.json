@@ -1,0 +1,288 @@
+{
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team. Her own wardrobe pieces are registered in piece_library as originals (source=original) plus team reskins (source=reskin-of-<piece>) per the boss rule of 2026-12-08.",
+ "girl": "Roku (gifdoozer)",
+ "slug": "roku",
+ "team": null,
+ "team_status": "unassigned",
+ "maker": "gifdoozer",
+ "licence": "CC BY-NC-ND 4.0",
+ "source_file": "~/workspace/xxxsl-recovery/intake-2026-12-06/roku-gifdoozer-unpacked.blend",
+ "measurements": {
+  "height_m": null,
+  "measurement_basis": null,
+  "chest_circ_m": null,
+  "waist_circ_m": null,
+  "hip_circ_m": null
+ },
+ "fit_method": "Per-model: tape values are section hulls of her own body mesh (inspect_girl.py); the uniform kit is lofted from her own mesh cross-sections at build time \u2014 no uniform scaling is used anywhere.",
+ "default_attire": {
+  "id": "d0",
+  "label": "D0 \u2014 Default (bare body + hair)",
+  "rule": "League default: bare body (layer 0) + hair + tattoos where the source has them; every other layer OFF.",
+  "body_objects": [
+   "Roku Mesh.002",
+   "Roku_Eye.L",
+   "Roku_Eye.R",
+   "Roku_Mouth.T",
+   "Tongue",
+   "Roku Eyelashes",
+   "Roku 9 Tear line"
+  ],
+  "hair": {
+   "style": "default (back + front hair, scalp)",
+   "objects": [
+    "Back hair",
+    "Front hair",
+    "Scalp"
+   ]
+  },
+  "tattoos": "none present as a separate layer in her file"
+ },
+ "hair_variants": [
+  {
+   "style": "default (back + front hair, scalp)",
+   "objects": [
+    "Back hair",
+    "Front hair",
+    "Scalp"
+   ]
+  },
+  {
+   "style": "braids (L/R with accessories)",
+   "objects": [
+    "Braid.L",
+    "Braid.R",
+    "Braid.L acc",
+    "Braid.R acc"
+   ]
+  }
+ ],
+ "attires": [
+  {
+   "id": "accessory_wardrobe",
+   "label": "Accessory Wardrobe (choker, earrings, heels, piercings, thigh & wrist pieces)",
+   "kind": "accessory-set",
+   "layers_on": [
+    "Roku Acc Choker",
+    "Roku Acc Earring.L",
+    "Roku Acc Earring.R",
+    "Roku Acc Heels",
+    "Roku Acc Piercings",
+    "Roku Acc Thighs",
+    "Roku Acc Wrists"
+   ],
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
+  }
+ ],
+ "flags": [
+  "ND_LICENCE: CC BY-NC-ND \u2014 attire DATA only; no exports, no renders; cannot ship without maker permission",
+  "EXEMPLAR of the 2026-12-08 piece-library rule: her own pieces are first-class bases (originals + reskins). Her accessories ride SURFACE_DEFORM so they track her 1,144 body dials."
+ ],
+ "data_only": true,
+ "piece_library": [
+  {
+   "piece_id": "roku_acc_choker",
+   "objects": [
+    "Roku Acc Choker"
+   ],
+   "from_attires": [
+    "accessory_wardrobe"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "roku_acc_earring_l",
+   "objects": [
+    "Roku Acc Earring.L"
+   ],
+   "from_attires": [
+    "accessory_wardrobe"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "roku_acc_earring_r",
+   "objects": [
+    "Roku Acc Earring.R"
+   ],
+   "from_attires": [
+    "accessory_wardrobe"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "roku_acc_heels",
+   "objects": [
+    "Roku Acc Heels"
+   ],
+   "from_attires": [
+    "accessory_wardrobe"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "roku_acc_piercings",
+   "objects": [
+    "Roku Acc Piercings"
+   ],
+   "from_attires": [
+    "accessory_wardrobe"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "roku_acc_thighs",
+   "objects": [
+    "Roku Acc Thighs"
+   ],
+   "from_attires": [
+    "accessory_wardrobe"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "roku_acc_wrists",
+   "objects": [
+    "Roku Acc Wrists"
+   ],
+   "from_attires": [
+    "accessory_wardrobe"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "pending_bikini",
+   "objects": [],
+   "from_attires": [],
+   "kind": "source",
+   "status": "named_by_boss_not_in_file",
+   "original": null,
+   "reskin_eligible": true,
+   "reskins": [],
+   "note": "The boss named a bikini set in her wardrobe, but no bikini mesh exists in the file in hand (verified inventory). Registered as a pending piece-library entry: when the wardrobe package lands, the piece registers here and its original + team reskins generate from it automatically."
+  },
+  {
+   "piece_id": "pending_bunny",
+   "objects": [],
+   "from_attires": [],
+   "kind": "source",
+   "status": "named_by_boss_not_in_file",
+   "original": null,
+   "reskin_eligible": true,
+   "reskins": [],
+   "note": "The boss named a bunny set in her wardrobe, but no bunny mesh exists in the file in hand (verified inventory). Registered as a pending piece-library entry: when the wardrobe package lands, the piece registers here and its original + team reskins generate from it automatically."
+  },
+  {
+   "piece_id": "pending_sailor",
+   "objects": [],
+   "from_attires": [],
+   "kind": "source",
+   "status": "named_by_boss_not_in_file",
+   "original": null,
+   "reskin_eligible": true,
+   "reskins": [],
+   "note": "The boss named a sailor set in her wardrobe, but no sailor mesh exists in the file in hand (verified inventory). Registered as a pending piece-library entry: when the wardrobe package lands, the piece registers here and its original + team reskins generate from it automatically."
+  },
+  {
+   "piece_id": "pending_shibari",
+   "objects": [],
+   "from_attires": [],
+   "kind": "source",
+   "status": "named_by_boss_not_in_file",
+   "original": null,
+   "reskin_eligible": true,
+   "reskins": [],
+   "note": "The boss named a shibari set in her wardrobe, but no shibari mesh exists in the file in hand (verified inventory). Registered as a pending piece-library entry: when the wardrobe package lands, the piece registers here and its original + team reskins generate from it automatically."
+  },
+  {
+   "piece_id": "pending_pants",
+   "objects": [],
+   "from_attires": [],
+   "kind": "source",
+   "status": "named_by_boss_not_in_file",
+   "original": null,
+   "reskin_eligible": true,
+   "reskins": [],
+   "note": "The boss named a pants set in her wardrobe, but no pants mesh exists in the file in hand (verified inventory). Registered as a pending piece-library entry: when the wardrobe package lands, the piece registers here and its original + team reskins generate from it automatically."
+  }
+ ],
+ "piece_library_rule": "Boss rule (2026-12-08): a model's own wardrobe pieces are first-class bases \u2014 each piece already fits her, so it is registered in her personal piece library in two forms: the ORIGINAL (source=original, selectable as-is, never modified) and RESKINNED variants (source=reskin-of-<piece>) in her team kit colours/wordmark/decals, plus an alt colourway. All forms stay selectable alongside the shared uniform set and accessories.",
+ "reskin_status": "pending team assignment \u2014 her originals are selectable now; team reskins + reskin attires generate from this piece library the moment she is assigned",
+ "reskin_attires": [],
+ "selectable_summary": {
+  "original_attires": 1,
+  "original_pieces": 7,
+  "reskin_variants": 0,
+  "reskin_attires": 0,
+  "uniform": 0,
+  "pending_pieces": 5
+ },
+ "bikini": {
+  "status": "missing_from_source",
+  "note": "No bikini layer in the file in hand \u2014 flagged for the kit build. The boss-named wardrobe sets (bikini, bunny, sailor, shibari, pants) are NOT meshes in this file (verified 64-object inventory, INTAKE_INSPECTION.md \u00a76); they are registered in her piece library as pending entries and get originals + reskins the moment the wardrobe package lands."
+ },
+ "excluded_from_build": "GZM_* are MHX rig widgets; Bone|Armature.001/.002 are cloth-sim meshes (physics pieces, not worn layers); Plane is the author backdrop; Roku_Eyes.001 duplicates Roku_Eye.R. Team unassigned (open boss call) \u2014 uniform + reskins generate on assignment.",
+ "uniform": null,
+ "uniform_note": "Team unassigned \u2014 D0 + source attires + bikini built now; uniform attire is built when she is assigned.",
+ "export": {
+  "status": "data_only",
+  "note": "Data-only: CC BY-NC-ND ship-block, no export built. Attire data built from the verified 2026-12-06 intake inspection inventory of her file (the 1.24 GB unpacked blend OOM-kills a live load on this box)."
+ }
+}

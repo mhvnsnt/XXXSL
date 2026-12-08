@@ -382,3 +382,11 @@ SmutBase project pages serve the Anubis challenge to curl). Fetch queues
 with exact URLs/UIDs are in fetch-queues/ so the signed-in runs execute
 without re-research. Landing rhythm from here is per-girl: verify → hash →
 push → update ACQUISITION_INVENTORY + this ledger → next.
+
+### Mei — landed 2026-12-08 (browser download batch)
+
+| Slug | Original file | Size (bytes) | SHA-256 | Pieces | Source | Licence |
+|---|---|---|---|---|---|---|
+| mei | MEI_DEFINITIVE.rar | 78542644 | 8d05c61d2370eed83414b6d0042f472b370f60c4a3a1d1db51c4c5cf5080389e | 4 | https://smutba.se/project/c46e5ac2-fe7f-4e9b-bdd8-e97cd1729743/ (gorodork) | Not stated in listing records on hand — verify on the SmutBase project page before shipping |
+
+D0: PASS at file level: complete G8F body incl. Genitals material + pubic hair mesh; 5 outfit sets as separate objects/collections (Default, Gym, Micro Bikini, Pajamas, Sexy Dress); Rigify rig 710 bones. No body-type variant meshes — morphs are anatomy/cleavage keys only.

@@ -1,0 +1,236 @@
+{
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team.",
+ "girl": "Master Raven",
+ "slug": "master_raven",
+ "team": "Florida Fighters",
+ "team_status": "assigned",
+ "maker": "AD-8 Renders (Tekken 7 port)",
+ "licence": "CC BY-NC-ND 4.0",
+ "source_file": "~/workspace/xxxsl-acquisition/master-raven/Tekken 7 Master Raven Model/T7 Master Raven ARP rig.blend",
+ "measurements": {
+  "height_m": 1.65,
+  "measurement_basis": "source file in arbitrary units; normalized to a 1.65 m reference height",
+  "chest_circ_m": null,
+  "waist_circ_m": null,
+  "hip_circ_m": null
+ },
+ "fit_method": "Per-model: tape values are section hulls of her own body mesh (inspect_girl.py); the uniform kit is lofted from her own mesh cross-sections at build time \u2014 no uniform scaling is used anywhere.",
+ "default_attire": {
+  "id": "d0",
+  "label": "D0 \u2014 Default (bare body + hair)",
+  "rule": "League default: bare body (layer 0) + hair + tattoos where the source has them; every other layer OFF.",
+  "body_objects": [
+   "T7 Master Raven Body - Head",
+   "T7 Master Raven Body - Eyes",
+   "T7 Master Raven Body - Eyebrows",
+   "T7 Master Raven Body - Eyelashes",
+   "T7 Master Raven Body - Eyeshadow",
+   "T7 Master Raven Body - Lip",
+   "T7 Master Raven Body - Teeth",
+   "T7 Master Raven Body - Inner Mouth",
+   "upper.001",
+   "upper.002",
+   "upper.003",
+   "upper.006",
+   "Head.001",
+   "SK_CH_frv_bdu_1p.mo.001",
+   "SK_CH_frv_bdu_1p.mo.012"
+  ],
+  "hair": {
+   "style": "brown_dreads (default)",
+   "objects": [
+    "T7 Master Raven Hair - Main Hair - Brown Dreads",
+    "SK_CH_frv_bdu_1p.mo.019",
+    "SK_CH_frv_bdu_1p.mo.022",
+    "SK_CH_frv_bdu_1p.mo.024"
+   ]
+  },
+  "tattoos": "none present as a separate layer in her file"
+ },
+ "hair_variants": [
+  {
+   "style": "brown_dreads (default)",
+   "objects": [
+    "T7 Master Raven Hair - Main Hair - Brown Dreads",
+    "SK_CH_frv_bdu_1p.mo.019",
+    "SK_CH_frv_bdu_1p.mo.022",
+    "SK_CH_frv_bdu_1p.mo.024"
+   ]
+  },
+  {
+   "style": "blonde_dreads",
+   "objects": [
+    "T7 Master Raven Hair - Main Hair - Blonde Dreads"
+   ]
+  },
+  {
+   "style": "brown_cornrows",
+   "objects": [
+    "T7 Master Raven Hair - Main Hair - Brown Cornrows"
+   ]
+  },
+  {
+   "style": "blonde_cornrows",
+   "objects": [
+    "T7 Master Raven Hair - Main Hair - Blonde Cornrows"
+   ]
+  },
+  {
+   "style": "shaved",
+   "objects": [
+    "T7 Master Raven Hair - Main Hair - Shaved Hair"
+   ]
+  },
+  {
+   "style": "bobbed",
+   "objects": [
+    "T7 Master Raven Hair -  Bobbed Hair"
+   ]
+  },
+  {
+   "style": "emo_bobbed",
+   "objects": [
+    "T7 Master Raven Hair - Emo Bobbed Hair"
+   ]
+  },
+  {
+   "style": "wavy_ponytail",
+   "objects": [
+    "T7 Master Raven Hair - Wavy Ponytail"
+   ]
+  }
+ ],
+ "attires": [
+  {
+   "id": "main_outfit",
+   "label": "Main Outfit",
+   "kind": "source",
+   "layers_on": [
+    "T7 Master Raven Main Outfit - Body",
+    "T7 Master Raven Main Outfit - Arms",
+    "T7 Master Raven Main Outfit - Left Collarbone",
+    "T7 Master Raven Main Outfit - Right Collarbone",
+    "T7 Master Raven Main Outfit - Left Shoulder Guard",
+    "T7 Master Raven Main Outfit - Right Shoulder Guard",
+    "T7 Master Raven Main Outfit - Headpiece",
+    "T7 Master Raven Main Outfit - Cape"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "main_outfit_bare_arms",
+   "label": "Main Outfit (Bare Arms variant)",
+   "kind": "source",
+   "layers_on": [
+    "T7 Master Raven Main Outfit - Body",
+    "T7 Master Raven Main Outfit - Arms Bare",
+    "T7 Master Raven Main Outfit - Left Collarbone",
+    "T7 Master Raven Main Outfit - Right Collarbone",
+    "T7 Master Raven Main Outfit - Headpiece"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "suit",
+   "label": "Suit Outfit",
+   "kind": "source",
+   "layers_on": [
+    "T7 Master Raven Suit Outfit - Upper",
+    "T7 Master Raven Suit Outfit - Lower",
+    "T7 Master Raven Suit Outfit - Tie"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "futuristic",
+   "label": "Futuristic Outfit",
+   "kind": "source",
+   "layers_on": [
+    "T7 Master Raven Futuristic Outfit - Upper",
+    "T7 Master Raven Futuristic Outfit - Lower"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "bikini",
+   "label": "Bikini Outfit (her own bikini layer)",
+   "kind": "bikini",
+   "layers_on": [
+    "T7 Master Raven Bikini Outfit - Bra",
+    "T7 Master Raven Bikini Outfit - Upper",
+    "T7 Master Raven Bikini Outfit - Lower",
+    "T7 Master Raven Bikini Outfit - Sandals",
+    "T7 Master Raven Bikini Outfit - Necklaces",
+    "T7 Master Raven Bikini Outfit - Bracelet"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "glasses",
+   "label": "Glasses Variants (accessory set)",
+   "kind": "accessory-set",
+   "layers_on": [
+    "Aviator Glasses",
+    "Celeb Glasses",
+    "Oval Glasses",
+    "Rimless Glasses",
+    "Round Glasses"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "weapons",
+   "label": "Weapons (accessory set)",
+   "kind": "accessory-set",
+   "layers_on": [
+    "T7 Master Raven Weapon - Back Sheath",
+    "T7 Master Raven Weapon - Back Sword",
+    "T7 Master Raven Weapon - Sheath",
+    "T7 Master Raven Weapon - Sword"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  }
+ ],
+ "flags": [
+  "ND_LICENCE: CC BY-NC-ND \u2014 attire DATA only this pass; no exports, no renders; cannot ship without maker permission",
+  "PARTIAL_D0: retail game port \u2014 no nude body mesh / no genital geometry under the outfits (D0_CHECKS.md class B)"
+ ],
+ "data_only": true,
+ "bikini": {
+  "status": "own_layer",
+  "attire_id": "bikini"
+ },
+ "uniform": {
+  "team": "Florida Fighters",
+  "kit_ref": {
+   "kit_dir": "builds/kits/fighting_home",
+   "primary": "#D92323",
+   "numbers": "#FFFFFF",
+   "trim": "#F2B705",
+   "alt": "#2456C8"
+  },
+  "kit_source": "Team kit textures/pattern live in the repo kit folder (FiveM stream set + design spec UNIFORM_WARDROBE.md); the Godot-side kit is lofted per girl from her own sections (see fit_method).",
+  "variation": {
+   "top_style": "short sleeve",
+   "bottom_style": "shorts",
+   "pads": "no pads",
+   "arm_sleeve": "both",
+   "gloves": "gloves",
+   "wrist_tape": false,
+   "elbow_pads": false,
+   "helmet": "speed-style",
+   "visor": "clear",
+   "mouthpiece": "none",
+   "accessories": [
+    "hair variant"
+   ],
+   "face_paint": false,
+   "_seed_round": 0
+  },
+  "variation_rule": "Per PER_PLAYER_IDENTITY.md: same team colours and jersey family for everyone; the variation profile is hers alone (deterministic, sha256-seeded by slug, unique within the team)."
+ },
+ "export": {
+  "status": "data_only",
+  "note": "Data-only: CC BY-NC-ND ship-block (Tekken 7 retail port), no export built."
+ }
+}

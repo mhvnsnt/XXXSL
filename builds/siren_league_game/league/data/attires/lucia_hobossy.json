@@ -1,0 +1,128 @@
+{
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team.",
+ "girl": "Lucia (hobossy)",
+ "slug": "lucia_hobossy",
+ "team": null,
+ "team_status": "unassigned",
+ "maker": "hobossy",
+ "licence": "(intake package; see INTAKE_INSPECTION.md)",
+ "source_file": "~/workspace/xxxsl-recovery/intake-2026-12-06/ext-lucia-hobossy/Lucia.blend",
+ "measurements": {
+  "height_m": 1.6501,
+  "measurement_basis": "source file in arbitrary units; normalized to a 1.65 m reference height",
+  "chest_circ_m": null,
+  "waist_circ_m": null,
+  "hip_circ_m": null
+ },
+ "fit_method": "Per-model: tape values are section hulls of her own body mesh (inspect_girl.py); the uniform kit is lofted from her own mesh cross-sections at build time \u2014 no uniform scaling is used anywhere.",
+ "default_attire": {
+  "id": "d0",
+  "label": "D0 \u2014 Default (bare body + hair)",
+  "rule": "League default: bare body (layer 0) + hair + tattoos where the source has them; every other layer OFF.",
+  "body_objects": [
+   "Base female",
+   "Base_Cornea",
+   "Base_Eyes",
+   "Base_Teeth",
+   "eyebrow.s"
+  ],
+  "hair": {
+   "style": "ashley_01",
+   "objects": [
+    "Ashley_Hair_01"
+   ]
+  },
+  "tattoos": "none present as a separate layer in her file"
+ },
+ "hair_variants": [
+  {
+   "style": "ashley_01",
+   "objects": [
+    "Ashley_Hair_01"
+   ]
+  },
+  {
+   "style": "ashley_02",
+   "objects": [
+    "Ashley_Hair_02"
+   ]
+  },
+  {
+   "style": "ashley_03",
+   "objects": [
+    "Ashley_Hair_03"
+   ]
+  },
+  {
+   "style": "ashley_04",
+   "objects": [
+    "Ashley_Hair_04"
+   ]
+  },
+  {
+   "style": "ashley_05",
+   "objects": [
+    "Ashley_Hair_05"
+   ]
+  },
+  {
+   "style": "ashley_06",
+   "objects": [
+    "Ashley_Hair_06"
+   ]
+  },
+  {
+   "style": "ashley_07",
+   "objects": [
+    "Ashley_Hair_07"
+   ]
+  },
+  {
+   "style": "ashley_06_thicker_test (author test variant)",
+   "objects": [
+    "Ashley_Hair_06_Thicker_Test"
+   ]
+  },
+  {
+   "style": "source particle hair",
+   "objects": [
+    "head"
+   ]
+  }
+ ],
+ "attires": [
+  {
+   "id": "cropped_tank_jean_shorts",
+   "label": "Cropped Tank & Jean Shorts",
+   "kind": "source",
+   "layers_on": [
+    "ris_tanktopcropped",
+    "shortsjeans_",
+    "Shoe.L",
+    "Shoe.R",
+    "braceletchain_",
+    "piercingshoop_"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  }
+ ],
+ "flags": [],
+ "data_only": false,
+ "bikini": {
+  "status": "missing_from_source",
+  "note": "No bikini layer in her file \u2014 flagged for the kit build."
+ },
+ "excluded_from_build": "Root orphans Body_Military_Fatigues / Glasses_01 / PC_020_A_AGT_HEAD_003.001 / submesh_00_LOD_1_doubledd belong to another model \u2014 excluded. Default hair = ashley_01 (first of her 7 stacked hairstyles; the source stacks all 7 \u2014 defect-study finding).",
+ "uniform": null,
+ "uniform_note": "Team unassigned \u2014 D0 + source attires + bikini built now; uniform attire is built when she is assigned.",
+ "export": {
+  "status": "verified",
+  "glb": "models/attires/lucia_hobossy_attires.glb",
+  "glb_bytes": 52217668,
+  "sha256_16": "e6b3a20c9c1e6911",
+  "mesh_nodes": 21,
+  "layers_present": 20,
+  "layers_wanted": 20,
+  "missing": []
+ }
+}

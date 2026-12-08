@@ -1,0 +1,171 @@
+{
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team.",
+ "girl": "Laura Matsuda",
+ "slug": "laura",
+ "team": "Florida Fighters",
+ "team_status": "assigned",
+ "maker": "Darber",
+ "licence": "(SmutBase listing; see manifest)",
+ "source_file": "~/workspace/xxxsl-acquisition/laura/SFV_LAURA_BIKINI1.blend",
+ "measurements": {
+  "height_m": 1.4827,
+  "measurement_basis": "blend units treated as metres (DAZ-standard export)",
+  "chest_circ_m": 0.9568,
+  "waist_circ_m": 0.5793,
+  "hip_circ_m": 0.7838
+ },
+ "fit_method": "Per-model: tape values are section hulls of her own body mesh (inspect_girl.py); the uniform kit is lofted from her own mesh cross-sections at build time \u2014 no uniform scaling is used anywhere.",
+ "default_attire": {
+  "id": "d0",
+  "label": "D0 \u2014 Default (bare body + hair)",
+  "rule": "League default: bare body (layer 0) + hair + tattoos where the source has them; every other layer OFF.",
+  "body_objects": [
+   "Body ",
+   "Head",
+   "ProceduralEye",
+   "Eyeborwns",
+   "Eyelashes",
+   "Mouth",
+   "Tongue"
+  ],
+  "hair": {
+   "style": "default",
+   "objects": [
+    "Hair"
+   ]
+  },
+  "tattoos": "none present as a separate layer in her file"
+ },
+ "hair_variants": [
+  {
+   "style": "default",
+   "objects": [
+    "Hair"
+   ]
+  }
+ ],
+ "attires": [
+  {
+   "id": "original",
+   "label": "Original",
+   "kind": "source",
+   "layers_on": [
+    "L.Top",
+    "L.Pants",
+    "L.Socks",
+    "L.Bracelet"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "alternative",
+   "label": "Alternative",
+   "kind": "source",
+   "layers_on": [
+    "LA..Top",
+    "LA..Short",
+    "LA.Panty",
+    "LA..Shoes",
+    "LA..Neckless"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "bikini",
+   "label": "Bikini (her own bikini layers)",
+   "kind": "bikini",
+   "layers_on": [
+    "LB. Bra",
+    "LB.Panty",
+    "LB.Bikini"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "beach",
+   "label": "Beach Set",
+   "kind": "source",
+   "layers_on": [
+    "LB.Blouse",
+    "LB.Bra",
+    "LB.Shoes",
+    "LB.Bracelet",
+    "LB.Earrings",
+    "LB.Glasses",
+    "LB. Stomach"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "sport",
+   "label": "Sport",
+   "kind": "source",
+   "layers_on": [
+    "LS.Shirt",
+    "LS.Anklets",
+    "LS.Earrings"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "socks_extras",
+   "label": "Socks Variants (accessory set)",
+   "kind": "accessory-set",
+   "layers_on": [
+    "Socks",
+    "Short Socks",
+    "Long Socks",
+    "Socks Hole",
+    "Socks Holes",
+    "Chain"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  }
+ ],
+ "flags": [],
+ "data_only": false,
+ "bikini": {
+  "status": "own_layer",
+  "attire_id": "bikini"
+ },
+ "excluded_from_build": "Her file carries ~40 named body-type morphs (Thick legs, Voluptuous, Petite, Pear Figure, Heavy, Chubby, Bodybuilder...) \u2014 recorded in D0_CHECKS.md; attire fitting uses her base build.",
+ "uniform": {
+  "team": "Florida Fighters",
+  "kit_ref": {
+   "kit_dir": "builds/kits/fighting_home",
+   "primary": "#D92323",
+   "numbers": "#FFFFFF",
+   "trim": "#F2B705",
+   "alt": "#2456C8"
+  },
+  "kit_source": "Team kit textures/pattern live in the repo kit folder (FiveM stream set + design spec UNIFORM_WARDROBE.md); the Godot-side kit is lofted per girl from her own sections (see fit_method).",
+  "variation": {
+   "top_style": "long sleeve",
+   "bottom_style": "shorts",
+   "pads": "no pads",
+   "arm_sleeve": "none",
+   "gloves": "no gloves",
+   "wrist_tape": false,
+   "elbow_pads": false,
+   "helmet": "lineman-style",
+   "visor": "none",
+   "mouthpiece": "none",
+   "accessories": [
+    "face paint"
+   ],
+   "face_paint": true,
+   "_seed_round": 0
+  },
+  "variation_rule": "Per PER_PLAYER_IDENTITY.md: same team colours and jersey family for everyone; the variation profile is hers alone (deterministic, sha256-seeded by slug, unique within the team)."
+ },
+ "export": {
+  "status": "verified",
+  "glb": "models/attires/laura_attires.glb",
+  "glb_bytes": 23367996,
+  "sha256_16": "ef414340c563797a",
+  "mesh_nodes": 37,
+  "layers_present": 36,
+  "layers_wanted": 36,
+  "missing": []
+ }
+}

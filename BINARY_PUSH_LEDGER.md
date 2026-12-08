@@ -470,3 +470,11 @@ D0: Companion texture zip for Yennefer v5: 355 files, 847 MB uncompressed (outfi
 | gerudo-pack | Gerudo_pack_JTFrLZu.blend | 29149191 | 262de9b96eb2c192d57d90db1d3eb637b4ec0d29487e8765347c1abe7521b2b7 | 2 | https://open3dlab.com/project/3044ff80-c967-4bbc-b64f-6864eba79843/ (deadvnytri) | CC0 |
 
 D0: CONDITIONAL: 5 complete girls, clothing fully separate objects, each with own armature + full rig (688-733 bones); bodies have NO genital geometry/morphs (smooth) — bare yes, nude-detailed no; gens component build needed. File names none of them — Savera/Tamira map to gerudo 1/gerudo 2 by adoption record only.
+
+### Master Raven — landed 2026-12-08 (browser download batch)
+
+| Slug | Original file | Size (bytes) | SHA-256 | Pieces | Source | Licence |
+|---|---|---|---|---|---|---|
+| master-raven | Tekken_7_Master_Raven_Blender_Model_Ported_by_AD-8_Renders.zip | 215203943 | 266f8f9ea34155d76db62e78cac784c97c274f4d9989c07c670dd2794a58cfc2 | 11 | https://open3dlab.com/project/267c45d4-2125-40fc-b3f2-90f2251f859d/ (AD-8 Renders) | CC BY-NC-ND 4.0 — ND FLAG: cannot ship in game without maker permission (same status as the Rokus) |
+
+D0: PARTIAL: T7 retail port — Main/Suit/Futuristic/Bikini outfits fully separate objects, ARP rig 595 bones + game armature 260; NO nude body mesh or genital geometry (retail game model) — gens component build needed. SHIP-BLOCKED on ND licence.

@@ -361,3 +361,24 @@ LFS free quota (~1 GB) cannot hold these after batch B; they stay on the chunk r
 | vicki.glb (game export) | 302047052 | e96c3d3d8c45aa581692c507d32a85c54c7c69696164681d8e57e183dfebd50c |
 
 Chunk queue total: 3,391,449,367 bytes (4 intake giants 2,245,714,615 + 5 game exports 1,145,734,752).
+
+## Acquisition audit — 2026-12-07 (evening)
+
+Full per-girl truth table landed: `ACQUISITION_INVENTORY.md` (commit 9c60bae)
++ `fetch-queues/` (commit 51b8421). States for all 289 tracked girls,
+cross-checked against the actual repo filesystem and this machine:
+
+| State | Count |
+|---|---|
+| IN_REPO (file physically in this repo) | 6 — Karlach + Mileena + Sindel (source .blend pieces in source_chunks/models/), Petra (GLB in in-game-assets/sources/), Amira + Zuri (FBX sets in refetch/rocketbox-*/) |
+| LOCAL_HERE (on this VM, outside repo) | 0 registry girls (intake 7 + 5 game exports are supplementary, not registry girls) |
+| BOSS_DISK_ONLY | 179 — the Dec 2–4 downloads sit in downloads/ on the boss's machine only |
+| NOT_FETCHED | 97 — every one behind a verified gate: Sketchfab sign-in 37 (UIDs resolved, queue ready), SmutBase Anubis/live-browser 10, RenderHub account 33 + Dani Vega, DeviantArt sign-in 16 |
+| DENIED (in-registry) | 7 (+3 struck candidates never in the registry — Morrigan Aensland, Lilith Aensland, Aiwen) |
+
+No new girl binaries were fetched in this pass: every remaining source was
+re-verified as gated from this VM (Sketchfab download API 401 anonymous;
+SmutBase project pages serve the Anubis challenge to curl). Fetch queues
+with exact URLs/UIDs are in fetch-queues/ so the signed-in runs execute
+without re-research. Landing rhythm from here is per-girl: verify → hash →
+push → update ACQUISITION_INVENTORY + this ledger → next.

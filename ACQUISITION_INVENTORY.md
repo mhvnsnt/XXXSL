@@ -351,7 +351,7 @@ in the note) · DENIED = struck, never fetch.
 
 | Girl | Source + maker | Original model | State | Evidence / next step |
 |---|---|---|---|---|
-| Tzarina Katarin | SmutBase · Keoming | Tzarina Katarin — Total War (Katarin-Full.zip) | BOSS_DISK_ONLY | Registry OWNED — file in downloads/ on the boss's machine; not on this VM, not in the repo. Next step is a copy from his machine (or a re-download inside the signed-in source run). |
+| Tzarina Katarin | SmutBase · Keoming | Tzarina Katarin — Total War (Katarin-Full.zip) | IN_REPO | Re-downloaded via live browser 2026-12-08 (SmutBase project b454e4e6, listing maker Eteeming); Katarin-Full.zip sha256 c85380ccbd90db284a28650e898f47510cde130c4ed975ce9bd671bac0baf4f6. Landed as binaries-pieces/katarin. Inspected: G8F body with genitalia slots + full genital morph set, Ice + Sexy outfits separate, 308-bone rig — see D0_CHECKS. |
 | Selene (Underworld) | Free3D | Selenne V3 / Selene (Underworld) | BOSS_DISK_ONLY | Registry OWNED — file in downloads/ on the boss's machine; not on this VM, not in the repo. Next step is a copy from his machine (or a re-download inside the signed-in source run). |
 | Paloma Duarte | Free3D | Day of the Dead Baker (GLB, La Catrina) | BOSS_DISK_ONLY | Registry OWNED — file in downloads/ on the boss's machine; not on this VM, not in the repo. Next step is a copy from his machine (or a re-download inside the signed-in source run). |
 

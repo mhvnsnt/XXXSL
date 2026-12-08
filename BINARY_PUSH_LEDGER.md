@@ -438,3 +438,11 @@ D0: Companion texture rar for Marisa: 33 files, UDIM PNG tiles (Marisa_1 + FUTA 
 | menat | menatsf5.rar | 389152495 | 906d770bab2dae5aad2fab0b82012a33978945facf8397d8a2940d017760f2f4 | 19 | https://smutba.se/project/a92deda0-e54d-445c-9241-60f195e47b44/ (hobossy) | CC BY-NC-ND 4.0 — ND FLAG: cannot ship in game without maker permission (same status as the Rokus) |
 
 D0: PASS at file level: G8F body with Genitalia slots + full PBM genital morph set (~200 FACS/JCM keys); suit/belt/collar/crowns/glove/legging all separate objects; CP_Menat rig 719 bones. SHIP-BLOCKED on ND licence.
+
+### Katarin — landed 2026-12-08 (browser download batch)
+
+| Slug | Original file | Size (bytes) | SHA-256 | Pieces | Source | Licence |
+|---|---|---|---|---|---|---|
+| katarin | Katarin-Full.zip | 347542427 | c85380ccbd90db284a28650e898f47510cde130c4ed975ce9bd671bac0baf4f6 | 17 | https://smutba.se/project/b454e4e6-07df-41f9-bc26-4a6b9afa3232/ (Keoming (listing: Eteeming)) | Not stated in listing records on hand — verify on the SmutBase project page before shipping |
+
+D0: PASS at file level: G8F body (in-file name Morrigan) with new_gens_V8 Genitalia slots + full genital morph set, full face FACS/visemes; Ice Outfit and Sexy Outfit fully separate objects; Katarin-Arm rig 308 bones.

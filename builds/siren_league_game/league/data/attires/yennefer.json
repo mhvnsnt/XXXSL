@@ -1,5 +1,5 @@
 {
- "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team.",
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team. Her own wardrobe pieces are registered in piece_library as originals (source=original) plus team reskins (source=reskin-of-<piece>) per the boss rule of 2026-12-08.",
  "girl": "Yennefer",
  "slug": "yennefer",
  "team": "Salem Witches",
@@ -60,7 +60,8 @@
     "Yennefer Classic - Gloves",
     "Yennefer Classic - Necklace"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "dlc",
@@ -77,7 +78,8 @@
     "Yennefer DLC - Necklace",
     "Yennefer DLC - Scarf"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "destiny",
@@ -92,7 +94,8 @@
     "Yennefer Destiny -Shoulder Guard",
     "Yennefer Destiny - Jewel"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "elementa",
@@ -103,7 +106,8 @@
     "Yennefer Elementa - Boots",
     "Yennefer Elementa - Belt"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "fire_mage",
@@ -116,7 +120,8 @@
     "Yennefer Fire Mage - Choker",
     "Yennefer Fire Mage - Gloves"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "extras",
@@ -128,7 +133,8 @@
     "Yennefer Extras - Leather Shorts",
     "Yennefer Extras - Prisoner Hood"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "arenaria_lace",
@@ -142,7 +148,8 @@
     "Yennefer Arenaria Lace - Mask",
     "Yennefer Arenaria Lace - Necklace"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "lilac_lace",
@@ -153,7 +160,8 @@
     "Yennefer Lilac Lace - Panties",
     "Yennefer Lilac Lace - Stockings"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "nilf_lingerie",
@@ -165,7 +173,8 @@
     "Yennefer Nilf Lingerie - Garterbelt",
     "Yennefer Nilf Lingerie - Stockings"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "luxury",
@@ -175,7 +184,8 @@
     "Yennefer Luxury - Bra",
     "Yennefer Luxury - Panty"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "modesty",
@@ -185,7 +195,8 @@
     "Yennefer Modesty - Bra",
     "Yennefer Modesty - Panty"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "mystique",
@@ -200,7 +211,8 @@
     "Yennefer Mystique - Stockings",
     "Yennefer Mystique - Strappy Garter"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "wild",
@@ -210,7 +222,8 @@
     "Yennefer Wild - Bra",
     "Yennefer Wild - Thong"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "wolfsbane",
@@ -222,7 +235,8 @@
     "Yennefer Wolfsbane - Garter Belt",
     "Yennefer Wolfsbane - Stockings"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "bondage",
@@ -238,11 +252,3089 @@
     "Yennefer Bondage - Ball Gag",
     "Yennefer Bondage - Blindfold"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   }
  ],
  "flags": [],
  "data_only": false,
+ "piece_library": [
+  {
+   "piece_id": "yennefer_classic_shirt",
+   "objects": [
+    "Yennefer Classic - Shirt"
+   ],
+   "from_attires": [
+    "classic"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_classic_shirt__reskin_team",
+     "source": "reskin-of-yennefer_classic_shirt",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_classic_shirt__reskin_alt",
+     "source": "reskin-of-yennefer_classic_shirt",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_classic_pants",
+   "objects": [
+    "Yennefer Classic - Pants"
+   ],
+   "from_attires": [
+    "classic"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_classic_pants__reskin_team",
+     "source": "reskin-of-yennefer_classic_pants",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_classic_pants__reskin_alt",
+     "source": "reskin-of-yennefer_classic_pants",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_classic_boots",
+   "objects": [
+    "Yennefer Classic - Boots"
+   ],
+   "from_attires": [
+    "classic"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_classic_boots__reskin_team",
+     "source": "reskin-of-yennefer_classic_boots",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_classic_boots__reskin_alt",
+     "source": "reskin-of-yennefer_classic_boots",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_classic_gloves",
+   "objects": [
+    "Yennefer Classic - Gloves"
+   ],
+   "from_attires": [
+    "classic"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_classic_gloves__reskin_team",
+     "source": "reskin-of-yennefer_classic_gloves",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_classic_gloves__reskin_alt",
+     "source": "reskin-of-yennefer_classic_gloves",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_classic_necklace",
+   "objects": [
+    "Yennefer Classic - Necklace"
+   ],
+   "from_attires": [
+    "classic"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_classic_necklace__reskin_team",
+     "source": "reskin-of-yennefer_classic_necklace",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_classic_necklace__reskin_alt",
+     "source": "reskin-of-yennefer_classic_necklace",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_dlc_top",
+   "objects": [
+    "Yennefer DLC - Top"
+   ],
+   "from_attires": [
+    "dlc"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_dlc_top__reskin_team",
+     "source": "reskin-of-yennefer_dlc_top",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_dlc_top__reskin_alt",
+     "source": "reskin-of-yennefer_dlc_top",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_dlc_skirt",
+   "objects": [
+    "Yennefer DLC - Skirt"
+   ],
+   "from_attires": [
+    "dlc"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_dlc_skirt__reskin_team",
+     "source": "reskin-of-yennefer_dlc_skirt",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_dlc_skirt__reskin_alt",
+     "source": "reskin-of-yennefer_dlc_skirt",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_dlc_stockings",
+   "objects": [
+    "Yennefer DLC - Stockings"
+   ],
+   "from_attires": [
+    "dlc"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_dlc_stockings__reskin_team",
+     "source": "reskin-of-yennefer_dlc_stockings",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_dlc_stockings__reskin_alt",
+     "source": "reskin-of-yennefer_dlc_stockings",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_dlc_boots",
+   "objects": [
+    "Yennefer DLC - Boots"
+   ],
+   "from_attires": [
+    "dlc"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_dlc_boots__reskin_team",
+     "source": "reskin-of-yennefer_dlc_boots",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_dlc_boots__reskin_alt",
+     "source": "reskin-of-yennefer_dlc_boots",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_dlc_belt",
+   "objects": [
+    "Yennefer DLC - Belt"
+   ],
+   "from_attires": [
+    "dlc"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_dlc_belt__reskin_team",
+     "source": "reskin-of-yennefer_dlc_belt",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_dlc_belt__reskin_alt",
+     "source": "reskin-of-yennefer_dlc_belt",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_dlc_feathers",
+   "objects": [
+    "Yennefer DLC - Feathers"
+   ],
+   "from_attires": [
+    "dlc"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_dlc_feathers__reskin_team",
+     "source": "reskin-of-yennefer_dlc_feathers",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_dlc_feathers__reskin_alt",
+     "source": "reskin-of-yennefer_dlc_feathers",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_dlc_gloves",
+   "objects": [
+    "Yennefer DLC - Gloves"
+   ],
+   "from_attires": [
+    "dlc"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_dlc_gloves__reskin_team",
+     "source": "reskin-of-yennefer_dlc_gloves",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_dlc_gloves__reskin_alt",
+     "source": "reskin-of-yennefer_dlc_gloves",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_dlc_necklace",
+   "objects": [
+    "Yennefer DLC - Necklace"
+   ],
+   "from_attires": [
+    "dlc"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_dlc_necklace__reskin_team",
+     "source": "reskin-of-yennefer_dlc_necklace",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_dlc_necklace__reskin_alt",
+     "source": "reskin-of-yennefer_dlc_necklace",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_dlc_scarf",
+   "objects": [
+    "Yennefer DLC - Scarf"
+   ],
+   "from_attires": [
+    "dlc"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_dlc_scarf__reskin_team",
+     "source": "reskin-of-yennefer_dlc_scarf",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_dlc_scarf__reskin_alt",
+     "source": "reskin-of-yennefer_dlc_scarf",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_destiny_top",
+   "objects": [
+    "Yennefer Destiny - Top"
+   ],
+   "from_attires": [
+    "destiny"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_destiny_top__reskin_team",
+     "source": "reskin-of-yennefer_destiny_top",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_destiny_top__reskin_alt",
+     "source": "reskin-of-yennefer_destiny_top",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_destiny_corset",
+   "objects": [
+    "Yennefer Destiny - Corset"
+   ],
+   "from_attires": [
+    "destiny"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_destiny_corset__reskin_team",
+     "source": "reskin-of-yennefer_destiny_corset",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_destiny_corset__reskin_alt",
+     "source": "reskin-of-yennefer_destiny_corset",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_destiny_pants",
+   "objects": [
+    "Yennefer Destiny - Pants"
+   ],
+   "from_attires": [
+    "destiny"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_destiny_pants__reskin_team",
+     "source": "reskin-of-yennefer_destiny_pants",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_destiny_pants__reskin_alt",
+     "source": "reskin-of-yennefer_destiny_pants",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_destiny_shoes",
+   "objects": [
+    "Yennefer Destiny - Shoes"
+   ],
+   "from_attires": [
+    "destiny"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_destiny_shoes__reskin_team",
+     "source": "reskin-of-yennefer_destiny_shoes",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_destiny_shoes__reskin_alt",
+     "source": "reskin-of-yennefer_destiny_shoes",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_destiny_shin_guard",
+   "objects": [
+    "Yennefer Destiny - Shin Guard"
+   ],
+   "from_attires": [
+    "destiny"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_destiny_shin_guard__reskin_team",
+     "source": "reskin-of-yennefer_destiny_shin_guard",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_destiny_shin_guard__reskin_alt",
+     "source": "reskin-of-yennefer_destiny_shin_guard",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_destiny_shoulder_guard",
+   "objects": [
+    "Yennefer Destiny -Shoulder Guard"
+   ],
+   "from_attires": [
+    "destiny"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_destiny_shoulder_guard__reskin_team",
+     "source": "reskin-of-yennefer_destiny_shoulder_guard",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_destiny_shoulder_guard__reskin_alt",
+     "source": "reskin-of-yennefer_destiny_shoulder_guard",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_destiny_jewel",
+   "objects": [
+    "Yennefer Destiny - Jewel"
+   ],
+   "from_attires": [
+    "destiny"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_destiny_jewel__reskin_team",
+     "source": "reskin-of-yennefer_destiny_jewel",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_destiny_jewel__reskin_alt",
+     "source": "reskin-of-yennefer_destiny_jewel",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_elementa_outfit",
+   "objects": [
+    "Yennefer Elementa - Outfit"
+   ],
+   "from_attires": [
+    "elementa"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_elementa_outfit__reskin_team",
+     "source": "reskin-of-yennefer_elementa_outfit",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_elementa_outfit__reskin_alt",
+     "source": "reskin-of-yennefer_elementa_outfit",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_elementa_boots",
+   "objects": [
+    "Yennefer Elementa - Boots"
+   ],
+   "from_attires": [
+    "elementa"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_elementa_boots__reskin_team",
+     "source": "reskin-of-yennefer_elementa_boots",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_elementa_boots__reskin_alt",
+     "source": "reskin-of-yennefer_elementa_boots",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_elementa_belt",
+   "objects": [
+    "Yennefer Elementa - Belt"
+   ],
+   "from_attires": [
+    "elementa"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_elementa_belt__reskin_team",
+     "source": "reskin-of-yennefer_elementa_belt",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_elementa_belt__reskin_alt",
+     "source": "reskin-of-yennefer_elementa_belt",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_fire_mage_top",
+   "objects": [
+    "Yennefer Fire Mage - Top"
+   ],
+   "from_attires": [
+    "fire_mage"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_fire_mage_top__reskin_team",
+     "source": "reskin-of-yennefer_fire_mage_top",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_fire_mage_top__reskin_alt",
+     "source": "reskin-of-yennefer_fire_mage_top",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_fire_mage_shorts",
+   "objects": [
+    "Yennefer Fire Mage - Shorts"
+   ],
+   "from_attires": [
+    "fire_mage"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_fire_mage_shorts__reskin_team",
+     "source": "reskin-of-yennefer_fire_mage_shorts",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_fire_mage_shorts__reskin_alt",
+     "source": "reskin-of-yennefer_fire_mage_shorts",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_fire_mage_boots",
+   "objects": [
+    "Yennefer Fire Mage - Boots"
+   ],
+   "from_attires": [
+    "fire_mage"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_fire_mage_boots__reskin_team",
+     "source": "reskin-of-yennefer_fire_mage_boots",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_fire_mage_boots__reskin_alt",
+     "source": "reskin-of-yennefer_fire_mage_boots",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_fire_mage_choker",
+   "objects": [
+    "Yennefer Fire Mage - Choker"
+   ],
+   "from_attires": [
+    "fire_mage"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_fire_mage_choker__reskin_team",
+     "source": "reskin-of-yennefer_fire_mage_choker",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_fire_mage_choker__reskin_alt",
+     "source": "reskin-of-yennefer_fire_mage_choker",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_fire_mage_gloves",
+   "objects": [
+    "Yennefer Fire Mage - Gloves"
+   ],
+   "from_attires": [
+    "fire_mage"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_fire_mage_gloves__reskin_team",
+     "source": "reskin-of-yennefer_fire_mage_gloves",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_fire_mage_gloves__reskin_alt",
+     "source": "reskin-of-yennefer_fire_mage_gloves",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_extras_leather_halter",
+   "objects": [
+    "Yennefer Extras - Leather Halter"
+   ],
+   "from_attires": [
+    "extras"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_extras_leather_halter__reskin_team",
+     "source": "reskin-of-yennefer_extras_leather_halter",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_extras_leather_halter__reskin_alt",
+     "source": "reskin-of-yennefer_extras_leather_halter",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_extras_leather_pants",
+   "objects": [
+    "Yennefer Extras - Leather Pants"
+   ],
+   "from_attires": [
+    "extras"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_extras_leather_pants__reskin_team",
+     "source": "reskin-of-yennefer_extras_leather_pants",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_extras_leather_pants__reskin_alt",
+     "source": "reskin-of-yennefer_extras_leather_pants",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_extras_leather_shorts",
+   "objects": [
+    "Yennefer Extras - Leather Shorts"
+   ],
+   "from_attires": [
+    "extras"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_extras_leather_shorts__reskin_team",
+     "source": "reskin-of-yennefer_extras_leather_shorts",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_extras_leather_shorts__reskin_alt",
+     "source": "reskin-of-yennefer_extras_leather_shorts",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_extras_prisoner_hood",
+   "objects": [
+    "Yennefer Extras - Prisoner Hood"
+   ],
+   "from_attires": [
+    "extras"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_extras_prisoner_hood__reskin_team",
+     "source": "reskin-of-yennefer_extras_prisoner_hood",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_extras_prisoner_hood__reskin_alt",
+     "source": "reskin-of-yennefer_extras_prisoner_hood",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_arenaria_lace_corset",
+   "objects": [
+    "Yennefer Arenaria Lace - Corset"
+   ],
+   "from_attires": [
+    "arenaria_lace"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_arenaria_lace_corset__reskin_team",
+     "source": "reskin-of-yennefer_arenaria_lace_corset",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_arenaria_lace_corset__reskin_alt",
+     "source": "reskin-of-yennefer_arenaria_lace_corset",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_arenaria_lace_panty",
+   "objects": [
+    "Yennefer Arenaria Lace - Panty"
+   ],
+   "from_attires": [
+    "arenaria_lace"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_arenaria_lace_panty__reskin_team",
+     "source": "reskin-of-yennefer_arenaria_lace_panty",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_arenaria_lace_panty__reskin_alt",
+     "source": "reskin-of-yennefer_arenaria_lace_panty",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_arenaria_lace_stockings",
+   "objects": [
+    "Yennefer Arenaria Lace - Stockings"
+   ],
+   "from_attires": [
+    "arenaria_lace"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_arenaria_lace_stockings__reskin_team",
+     "source": "reskin-of-yennefer_arenaria_lace_stockings",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_arenaria_lace_stockings__reskin_alt",
+     "source": "reskin-of-yennefer_arenaria_lace_stockings",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_arenaria_lace_gloves",
+   "objects": [
+    "Yennefer Arenaria Lace - Gloves"
+   ],
+   "from_attires": [
+    "arenaria_lace"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_arenaria_lace_gloves__reskin_team",
+     "source": "reskin-of-yennefer_arenaria_lace_gloves",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_arenaria_lace_gloves__reskin_alt",
+     "source": "reskin-of-yennefer_arenaria_lace_gloves",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_arenaria_lace_mask",
+   "objects": [
+    "Yennefer Arenaria Lace - Mask"
+   ],
+   "from_attires": [
+    "arenaria_lace"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_arenaria_lace_mask__reskin_team",
+     "source": "reskin-of-yennefer_arenaria_lace_mask",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_arenaria_lace_mask__reskin_alt",
+     "source": "reskin-of-yennefer_arenaria_lace_mask",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_arenaria_lace_necklace",
+   "objects": [
+    "Yennefer Arenaria Lace - Necklace"
+   ],
+   "from_attires": [
+    "arenaria_lace"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_arenaria_lace_necklace__reskin_team",
+     "source": "reskin-of-yennefer_arenaria_lace_necklace",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_arenaria_lace_necklace__reskin_alt",
+     "source": "reskin-of-yennefer_arenaria_lace_necklace",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_lilac_lace_top",
+   "objects": [
+    "Yennefer Lilac Lace - Top"
+   ],
+   "from_attires": [
+    "lilac_lace"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_lilac_lace_top__reskin_team",
+     "source": "reskin-of-yennefer_lilac_lace_top",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_lilac_lace_top__reskin_alt",
+     "source": "reskin-of-yennefer_lilac_lace_top",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_lilac_lace_panties",
+   "objects": [
+    "Yennefer Lilac Lace - Panties"
+   ],
+   "from_attires": [
+    "lilac_lace"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_lilac_lace_panties__reskin_team",
+     "source": "reskin-of-yennefer_lilac_lace_panties",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_lilac_lace_panties__reskin_alt",
+     "source": "reskin-of-yennefer_lilac_lace_panties",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_lilac_lace_stockings",
+   "objects": [
+    "Yennefer Lilac Lace - Stockings"
+   ],
+   "from_attires": [
+    "lilac_lace"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_lilac_lace_stockings__reskin_team",
+     "source": "reskin-of-yennefer_lilac_lace_stockings",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_lilac_lace_stockings__reskin_alt",
+     "source": "reskin-of-yennefer_lilac_lace_stockings",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_nilf_lingerie_bra",
+   "objects": [
+    "Yennefer Nilf Lingerie - Bra"
+   ],
+   "from_attires": [
+    "nilf_lingerie"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_nilf_lingerie_bra__reskin_team",
+     "source": "reskin-of-yennefer_nilf_lingerie_bra",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_nilf_lingerie_bra__reskin_alt",
+     "source": "reskin-of-yennefer_nilf_lingerie_bra",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_nilf_lingerie_panties",
+   "objects": [
+    "Yennefer Nilf Lingerie - Panties"
+   ],
+   "from_attires": [
+    "nilf_lingerie"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_nilf_lingerie_panties__reskin_team",
+     "source": "reskin-of-yennefer_nilf_lingerie_panties",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_nilf_lingerie_panties__reskin_alt",
+     "source": "reskin-of-yennefer_nilf_lingerie_panties",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_nilf_lingerie_garterbelt",
+   "objects": [
+    "Yennefer Nilf Lingerie - Garterbelt"
+   ],
+   "from_attires": [
+    "nilf_lingerie"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_nilf_lingerie_garterbelt__reskin_team",
+     "source": "reskin-of-yennefer_nilf_lingerie_garterbelt",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_nilf_lingerie_garterbelt__reskin_alt",
+     "source": "reskin-of-yennefer_nilf_lingerie_garterbelt",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_nilf_lingerie_stockings",
+   "objects": [
+    "Yennefer Nilf Lingerie - Stockings"
+   ],
+   "from_attires": [
+    "nilf_lingerie"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_nilf_lingerie_stockings__reskin_team",
+     "source": "reskin-of-yennefer_nilf_lingerie_stockings",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_nilf_lingerie_stockings__reskin_alt",
+     "source": "reskin-of-yennefer_nilf_lingerie_stockings",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_luxury_bra",
+   "objects": [
+    "Yennefer Luxury - Bra"
+   ],
+   "from_attires": [
+    "luxury"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_luxury_bra__reskin_team",
+     "source": "reskin-of-yennefer_luxury_bra",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_luxury_bra__reskin_alt",
+     "source": "reskin-of-yennefer_luxury_bra",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_luxury_panty",
+   "objects": [
+    "Yennefer Luxury - Panty"
+   ],
+   "from_attires": [
+    "luxury"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_luxury_panty__reskin_team",
+     "source": "reskin-of-yennefer_luxury_panty",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_luxury_panty__reskin_alt",
+     "source": "reskin-of-yennefer_luxury_panty",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_modesty_bra",
+   "objects": [
+    "Yennefer Modesty - Bra"
+   ],
+   "from_attires": [
+    "modesty"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_modesty_bra__reskin_team",
+     "source": "reskin-of-yennefer_modesty_bra",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_modesty_bra__reskin_alt",
+     "source": "reskin-of-yennefer_modesty_bra",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_modesty_panty",
+   "objects": [
+    "Yennefer Modesty - Panty"
+   ],
+   "from_attires": [
+    "modesty"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_modesty_panty__reskin_team",
+     "source": "reskin-of-yennefer_modesty_panty",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_modesty_panty__reskin_alt",
+     "source": "reskin-of-yennefer_modesty_panty",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_mystique_bra",
+   "objects": [
+    "Yennefer Mystique - Bra"
+   ],
+   "from_attires": [
+    "mystique"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_mystique_bra__reskin_team",
+     "source": "reskin-of-yennefer_mystique_bra",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_mystique_bra__reskin_alt",
+     "source": "reskin-of-yennefer_mystique_bra",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_mystique_veil",
+   "objects": [
+    "Yennefer Mystique -  Veil"
+   ],
+   "from_attires": [
+    "mystique"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_mystique_veil__reskin_team",
+     "source": "reskin-of-yennefer_mystique_veil",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_mystique_veil__reskin_alt",
+     "source": "reskin-of-yennefer_mystique_veil",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_mystique_bra_bows",
+   "objects": [
+    "Yennefer Mystique - Bra Bows"
+   ],
+   "from_attires": [
+    "mystique"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_mystique_bra_bows__reskin_team",
+     "source": "reskin-of-yennefer_mystique_bra_bows",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_mystique_bra_bows__reskin_alt",
+     "source": "reskin-of-yennefer_mystique_bra_bows",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_mystique_corset_choker",
+   "objects": [
+    "Yennefer Mystique - Corset Choker"
+   ],
+   "from_attires": [
+    "mystique"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_mystique_corset_choker__reskin_team",
+     "source": "reskin-of-yennefer_mystique_corset_choker",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_mystique_corset_choker__reskin_alt",
+     "source": "reskin-of-yennefer_mystique_corset_choker",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_mystique_lace_gloves",
+   "objects": [
+    "Yennefer Mystique - Lace Gloves"
+   ],
+   "from_attires": [
+    "mystique"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_mystique_lace_gloves__reskin_team",
+     "source": "reskin-of-yennefer_mystique_lace_gloves",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_mystique_lace_gloves__reskin_alt",
+     "source": "reskin-of-yennefer_mystique_lace_gloves",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_mystique_stockings",
+   "objects": [
+    "Yennefer Mystique - Stockings"
+   ],
+   "from_attires": [
+    "mystique"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_mystique_stockings__reskin_team",
+     "source": "reskin-of-yennefer_mystique_stockings",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_mystique_stockings__reskin_alt",
+     "source": "reskin-of-yennefer_mystique_stockings",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_mystique_strappy_garter",
+   "objects": [
+    "Yennefer Mystique - Strappy Garter"
+   ],
+   "from_attires": [
+    "mystique"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_mystique_strappy_garter__reskin_team",
+     "source": "reskin-of-yennefer_mystique_strappy_garter",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_mystique_strappy_garter__reskin_alt",
+     "source": "reskin-of-yennefer_mystique_strappy_garter",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_wild_bra",
+   "objects": [
+    "Yennefer Wild - Bra"
+   ],
+   "from_attires": [
+    "wild"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_wild_bra__reskin_team",
+     "source": "reskin-of-yennefer_wild_bra",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_wild_bra__reskin_alt",
+     "source": "reskin-of-yennefer_wild_bra",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_wild_thong",
+   "objects": [
+    "Yennefer Wild - Thong"
+   ],
+   "from_attires": [
+    "wild"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_wild_thong__reskin_team",
+     "source": "reskin-of-yennefer_wild_thong",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_wild_thong__reskin_alt",
+     "source": "reskin-of-yennefer_wild_thong",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_wolfsbane_bra",
+   "objects": [
+    "Yennefer Wolfsbane - Bra"
+   ],
+   "from_attires": [
+    "wolfsbane"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_wolfsbane_bra__reskin_team",
+     "source": "reskin-of-yennefer_wolfsbane_bra",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_wolfsbane_bra__reskin_alt",
+     "source": "reskin-of-yennefer_wolfsbane_bra",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_wolfsbane_panty",
+   "objects": [
+    "Yennefer Wolfsbane - Panty"
+   ],
+   "from_attires": [
+    "wolfsbane"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_wolfsbane_panty__reskin_team",
+     "source": "reskin-of-yennefer_wolfsbane_panty",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_wolfsbane_panty__reskin_alt",
+     "source": "reskin-of-yennefer_wolfsbane_panty",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_wolfsbane_garter_belt",
+   "objects": [
+    "Yennefer Wolfsbane - Garter Belt"
+   ],
+   "from_attires": [
+    "wolfsbane"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_wolfsbane_garter_belt__reskin_team",
+     "source": "reskin-of-yennefer_wolfsbane_garter_belt",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_wolfsbane_garter_belt__reskin_alt",
+     "source": "reskin-of-yennefer_wolfsbane_garter_belt",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_wolfsbane_stockings",
+   "objects": [
+    "Yennefer Wolfsbane - Stockings"
+   ],
+   "from_attires": [
+    "wolfsbane"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "yennefer_wolfsbane_stockings__reskin_team",
+     "source": "reskin-of-yennefer_wolfsbane_stockings",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#0D0D0D",
+      "numbers": "#EDE6D6",
+      "trim": "#6E2FA0"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "yennefer_wolfsbane_stockings__reskin_alt",
+     "source": "reskin-of-yennefer_wolfsbane_stockings",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/salem_home",
+      "primary": "#6E2FA0",
+      "numbers": "#EDE6D6",
+      "trim": "#0D0D0D"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "yennefer_bondage_bodyharness",
+   "objects": [
+    "Yennefer Bondage - BodyHarness"
+   ],
+   "from_attires": [
+    "bondage"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "yennefer_bondage_collar_small_mesh",
+   "objects": [
+    "Yennefer Bondage - Collar Small Mesh"
+   ],
+   "from_attires": [
+    "bondage"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "yennefer_bondage_cuff_la_mesh",
+   "objects": [
+    "Yennefer Bondage - Cuff LA Mesh"
+   ],
+   "from_attires": [
+    "bondage"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "yennefer_bondage_cuff_ra_mesh",
+   "objects": [
+    "Yennefer Bondage - Cuff RA Mesh"
+   ],
+   "from_attires": [
+    "bondage"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "yennefer_bondage_cuff_ll_mesh",
+   "objects": [
+    "Yennefer Bondage - Cuff LL Mesh"
+   ],
+   "from_attires": [
+    "bondage"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "yennefer_bondage_cuff_rl_mesh",
+   "objects": [
+    "Yennefer Bondage - Cuff RL Mesh"
+   ],
+   "from_attires": [
+    "bondage"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "yennefer_bondage_ball_gag",
+   "objects": [
+    "Yennefer Bondage - Ball Gag"
+   ],
+   "from_attires": [
+    "bondage"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "yennefer_bondage_blindfold",
+   "objects": [
+    "Yennefer Bondage - Blindfold"
+   ],
+   "from_attires": [
+    "bondage"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  }
+ ],
+ "piece_library_rule": "Boss rule (2026-12-08): a model's own wardrobe pieces are first-class bases \u2014 each piece already fits her, so it is registered in her personal piece library in two forms: the ORIGINAL (source=original, selectable as-is, never modified) and RESKINNED variants (source=reskin-of-<piece>) in her team kit colours/wordmark/decals, plus an alt colourway. All forms stay selectable alongside the shared uniform set and accessories.",
+ "reskin_status": "generated \u2014 team reskin + alt colourway for every reskin-eligible piece",
+ "reskin_attires": [
+  {
+   "id": "classic__team_reskin",
+   "label": "Classic \u2014 Team Reskin",
+   "source": "reskin-of-classic",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/salem_home",
+    "primary": "#0D0D0D",
+    "numbers": "#EDE6D6",
+    "trim": "#6E2FA0"
+   },
+   "pieces": [
+    "yennefer_classic_shirt__reskin_team",
+    "yennefer_classic_pants__reskin_team",
+    "yennefer_classic_boots__reskin_team",
+    "yennefer_classic_gloves__reskin_team",
+    "yennefer_classic_necklace__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  },
+  {
+   "id": "dlc__team_reskin",
+   "label": "DLC \u2014 Team Reskin",
+   "source": "reskin-of-dlc",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/salem_home",
+    "primary": "#0D0D0D",
+    "numbers": "#EDE6D6",
+    "trim": "#6E2FA0"
+   },
+   "pieces": [
+    "yennefer_dlc_top__reskin_team",
+    "yennefer_dlc_skirt__reskin_team",
+    "yennefer_dlc_stockings__reskin_team",
+    "yennefer_dlc_boots__reskin_team",
+    "yennefer_dlc_belt__reskin_team",
+    "yennefer_dlc_feathers__reskin_team",
+    "yennefer_dlc_gloves__reskin_team",
+    "yennefer_dlc_necklace__reskin_team",
+    "yennefer_dlc_scarf__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  },
+  {
+   "id": "destiny__team_reskin",
+   "label": "Destiny \u2014 Team Reskin",
+   "source": "reskin-of-destiny",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/salem_home",
+    "primary": "#0D0D0D",
+    "numbers": "#EDE6D6",
+    "trim": "#6E2FA0"
+   },
+   "pieces": [
+    "yennefer_destiny_top__reskin_team",
+    "yennefer_destiny_corset__reskin_team",
+    "yennefer_destiny_pants__reskin_team",
+    "yennefer_destiny_shoes__reskin_team",
+    "yennefer_destiny_shin_guard__reskin_team",
+    "yennefer_destiny_shoulder_guard__reskin_team",
+    "yennefer_destiny_jewel__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  },
+  {
+   "id": "elementa__team_reskin",
+   "label": "Elementa \u2014 Team Reskin",
+   "source": "reskin-of-elementa",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/salem_home",
+    "primary": "#0D0D0D",
+    "numbers": "#EDE6D6",
+    "trim": "#6E2FA0"
+   },
+   "pieces": [
+    "yennefer_elementa_outfit__reskin_team",
+    "yennefer_elementa_boots__reskin_team",
+    "yennefer_elementa_belt__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  },
+  {
+   "id": "fire_mage__team_reskin",
+   "label": "Fire Mage \u2014 Team Reskin",
+   "source": "reskin-of-fire_mage",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/salem_home",
+    "primary": "#0D0D0D",
+    "numbers": "#EDE6D6",
+    "trim": "#6E2FA0"
+   },
+   "pieces": [
+    "yennefer_fire_mage_top__reskin_team",
+    "yennefer_fire_mage_shorts__reskin_team",
+    "yennefer_fire_mage_boots__reskin_team",
+    "yennefer_fire_mage_choker__reskin_team",
+    "yennefer_fire_mage_gloves__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  },
+  {
+   "id": "extras__team_reskin",
+   "label": "Extras (Leather) \u2014 Team Reskin",
+   "source": "reskin-of-extras",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/salem_home",
+    "primary": "#0D0D0D",
+    "numbers": "#EDE6D6",
+    "trim": "#6E2FA0"
+   },
+   "pieces": [
+    "yennefer_extras_leather_halter__reskin_team",
+    "yennefer_extras_leather_pants__reskin_team",
+    "yennefer_extras_leather_shorts__reskin_team",
+    "yennefer_extras_prisoner_hood__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  },
+  {
+   "id": "arenaria_lace__team_reskin",
+   "label": "Arenaria Lace (lingerie) \u2014 Team Reskin",
+   "source": "reskin-of-arenaria_lace",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/salem_home",
+    "primary": "#0D0D0D",
+    "numbers": "#EDE6D6",
+    "trim": "#6E2FA0"
+   },
+   "pieces": [
+    "yennefer_arenaria_lace_corset__reskin_team",
+    "yennefer_arenaria_lace_panty__reskin_team",
+    "yennefer_arenaria_lace_stockings__reskin_team",
+    "yennefer_arenaria_lace_gloves__reskin_team",
+    "yennefer_arenaria_lace_mask__reskin_team",
+    "yennefer_arenaria_lace_necklace__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  },
+  {
+   "id": "lilac_lace__team_reskin",
+   "label": "Lilac Lace (lingerie) \u2014 Team Reskin",
+   "source": "reskin-of-lilac_lace",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/salem_home",
+    "primary": "#0D0D0D",
+    "numbers": "#EDE6D6",
+    "trim": "#6E2FA0"
+   },
+   "pieces": [
+    "yennefer_lilac_lace_top__reskin_team",
+    "yennefer_lilac_lace_panties__reskin_team",
+    "yennefer_lilac_lace_stockings__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  },
+  {
+   "id": "nilf_lingerie__team_reskin",
+   "label": "Nilf Lingerie \u2014 Team Reskin",
+   "source": "reskin-of-nilf_lingerie",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/salem_home",
+    "primary": "#0D0D0D",
+    "numbers": "#EDE6D6",
+    "trim": "#6E2FA0"
+   },
+   "pieces": [
+    "yennefer_nilf_lingerie_bra__reskin_team",
+    "yennefer_nilf_lingerie_panties__reskin_team",
+    "yennefer_nilf_lingerie_garterbelt__reskin_team",
+    "yennefer_nilf_lingerie_stockings__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  },
+  {
+   "id": "luxury__team_reskin",
+   "label": "Luxury (bra & panty set) \u2014 Team Reskin",
+   "source": "reskin-of-luxury",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/salem_home",
+    "primary": "#0D0D0D",
+    "numbers": "#EDE6D6",
+    "trim": "#6E2FA0"
+   },
+   "pieces": [
+    "yennefer_luxury_bra__reskin_team",
+    "yennefer_luxury_panty__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  },
+  {
+   "id": "modesty__team_reskin",
+   "label": "Modesty (bra & panty set) \u2014 Team Reskin",
+   "source": "reskin-of-modesty",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/salem_home",
+    "primary": "#0D0D0D",
+    "numbers": "#EDE6D6",
+    "trim": "#6E2FA0"
+   },
+   "pieces": [
+    "yennefer_modesty_bra__reskin_team",
+    "yennefer_modesty_panty__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  },
+  {
+   "id": "mystique__team_reskin",
+   "label": "Mystique (lingerie) \u2014 Team Reskin",
+   "source": "reskin-of-mystique",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/salem_home",
+    "primary": "#0D0D0D",
+    "numbers": "#EDE6D6",
+    "trim": "#6E2FA0"
+   },
+   "pieces": [
+    "yennefer_mystique_bra__reskin_team",
+    "yennefer_mystique_veil__reskin_team",
+    "yennefer_mystique_bra_bows__reskin_team",
+    "yennefer_mystique_corset_choker__reskin_team",
+    "yennefer_mystique_lace_gloves__reskin_team",
+    "yennefer_mystique_stockings__reskin_team",
+    "yennefer_mystique_strappy_garter__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  },
+  {
+   "id": "wild__team_reskin",
+   "label": "Wild (bra & thong set) \u2014 Team Reskin",
+   "source": "reskin-of-wild",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/salem_home",
+    "primary": "#0D0D0D",
+    "numbers": "#EDE6D6",
+    "trim": "#6E2FA0"
+   },
+   "pieces": [
+    "yennefer_wild_bra__reskin_team",
+    "yennefer_wild_thong__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  },
+  {
+   "id": "wolfsbane__team_reskin",
+   "label": "Wolfsbane (lingerie) \u2014 Team Reskin",
+   "source": "reskin-of-wolfsbane",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/salem_home",
+    "primary": "#0D0D0D",
+    "numbers": "#EDE6D6",
+    "trim": "#6E2FA0"
+   },
+   "pieces": [
+    "yennefer_wolfsbane_bra__reskin_team",
+    "yennefer_wolfsbane_panty__reskin_team",
+    "yennefer_wolfsbane_garter_belt__reskin_team",
+    "yennefer_wolfsbane_stockings__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  }
+ ],
+ "selectable_summary": {
+  "original_attires": 15,
+  "original_pieces": 71,
+  "reskin_variants": 126,
+  "reskin_attires": 14,
+  "uniform": 1,
+  "pending_pieces": 0
+ },
  "bikini": {
   "status": "missing_from_source",
   "note": "No bikini/swim layer among her 15 sets (bra-and-panty and lingerie sets only) \u2014 bikini flagged for the kit build."

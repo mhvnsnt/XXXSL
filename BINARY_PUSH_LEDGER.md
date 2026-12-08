@@ -494,3 +494,11 @@ D0: PASS on package-level evidence (SFM format): nude reference mesh ref_caldret
 | lilith | Lilith_V2.0.blend | 107796896 | b72a60d8361b77078acb5b8397aa139a06b599a0a55ee195e7c46f0155098318 | 6 | https://smutba.se/project/b7d254c8-4704-4a3d-a103-4287a9ad4c63/ (Vana3D) | CC BY 4.0 |
 
 D0: CONDITIONAL: outfit (corset/gown/loincloth/top/sleeves/shoulderpads/veils) + wings/tail/spine fully separate objects over complete Lilith_Body_Fem; Lilith_RIG 697 bones; Fem body has NO genital slot/keys/geometry (smooth) — bare yes, nude-detailed no; gens component build needed. She is the Vana3D alternative, not the registry's broken-URL pinned Lilith.
+
+### Lilith (textures) — landed 2026-12-08 (browser download batch)
+
+| Slug | Original file | Size (bytes) | SHA-256 | Pieces | Source | Licence |
+|---|---|---|---|---|---|---|
+| lilith-textures | textures_v2.0_q1ffTxj.zip | 794349333 | 5336024a8d4ca46097c9ac56d0cd8df5904d64c769d0ba65e8fd52bf78e3d1e9 | 38 | https://smutba.se/project/b7d254c8-4704-4a3d-a103-4287a9ad4c63/ (Vana3D) | CC BY 4.0 |
+
+D0: Companion texture zip for Lilith v2.0: 57 files, 815 MB uncompressed UDIM PNG tiles (body/head/outfit maps).

@@ -2,7 +2,7 @@
 
 Per-model sheets: what she **has and comes with**, what she **doesn't have**, and what **we hold that can be added** (physics, clothes, hair, morphs/keys, face/features, makeup, tattoos, accessories) — evidence-based only, UNKNOWN where no evidence exists. Built 2026-12-08 on the boss's order. Evidence sources: `D0_CHECKS.md`, `INTAKE_INSPECTION.md`, `DECISIONS.md`, the hunt reports, repo manifests, attire/component data. Spectrum labels from `SPECTRUM_FILING.md`.
 
-Counts: **132 sheets** — 26 full entries (files in repo / in hand / downloaded), 17 queued or in-flight gets, 57 candidates, 26 rejected/background/paid-not-bought, 6 component entries.
+Counts: **133 sheets** — 27 full entries (files in repo / in hand / downloaded), 17 queued or in-flight gets, 57 candidates, 26 rejected/background/paid-not-bought, 6 component entries.
 
 ## Physics packages we hold (slated for ALL league models)
 
@@ -34,7 +34,8 @@ Per the standing work order in `ALL_MODELS_PHYSICS_RIGGING.md`; fetched + verifi
 - [roku-cabot-v2.md](roku-cabot-v2.md) — Roku (Cabot V2) — intake Tier B. Big outfit library, bikini default works; ⚠️ zero anatomy (layer build owed), ND.
 - [tsukushi.md](tsukushi.md) — Tsukushi — Beach Queens slot 1, signed. PASS at listing/maker level; ⚠️ file on boss's disk, mesh-level dump owed.
 - [mileena.md](mileena.md) — Mileena — HellHounds, in repo. Manifest-level only (READY, textures complete); ⚠️ no D0 inspection exists yet.
-- [helen-parr.md](helen-parr.md) — Helen Parr / Elastigirl — CC0. Downloaded (SFM original ×7 versions + GMod port), NOT yet converted/inspected; D0 owed.
+- [helen-parr.md](helen-parr.md) — Helen Parr / Elastigirl — two builds, both D0 PASS (file-confirmed): JawSFM SFM set (CC0, conversion owed) + gorodork Elastigirl Definitive in repo (924-bone Rigify, 6 outfit sets, MEI-class qualifier #12; ⚠️ ND ship-blocked).
+- [thicc-spooky.md](thicc-spooky.md) — Thicc Spooky — CC BY. In repo. D0 PASS (file-confirmed), 45 keys incl. 14 anatomy + physique dials, 529-bone Rigify; ghost build, no legs by design.
 - [master-raven-ad8.md](master-raven-ad8.md) — Master Raven (AD-8 port) — 🗑️ DELETED 2026-12-08 (anatomy rule; no nude body). Live replacement is the Shinteo G8F version. Sheet kept as the deleted version's record.
 
 ## Queued / in-flight gets (17)

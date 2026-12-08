@@ -7011,6 +7011,65 @@
     "basketball": 60,
     "football": 65
    }
+  },
+  "Mei": {
+   "team": "Cairo Sphinxes",
+   "source": "Lane A signing-wiring 2026-12-08: generated line, plausible ratings on the STATS_SYSTEM scale (cf. Laura Matsuda shipped line structure)",
+   "body": {
+    "type": "Soft-Curvy",
+    "height_scale": 0.94,
+    "evidence": "Mei_definitive.blend body mesh 15,167 v; attire mei.json height 1.5771 m, fixed soft/chubby build, no physique morph dials (D0_CHECKS)"
+   },
+   "positions": {
+    "basketball": "PG",
+    "football": "QB",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 62,
+    "Power": 55,
+    "Speed": 64,
+    "Agility": 68,
+    "Catch": 72,
+    "Tackle": 52,
+    "Grapple": 58,
+    "Stamina": 78
+   },
+   "basketball": {
+    "Shot": 74,
+    "Handles": 76,
+    "Defense": 62,
+    "Rebound": 60
+   },
+   "football": {
+    "Throw": 70,
+    "Route": 66,
+    "Block": 48,
+    "BreakTackle": 55
+   },
+   "potential": {
+    "Mass": 70,
+    "Power": 63,
+    "Speed": 72,
+    "Agility": 76,
+    "Catch": 80,
+    "Tackle": 60,
+    "Grapple": 66,
+    "Stamina": 86,
+    "Shot": 82,
+    "Handles": 84,
+    "Defense": 70,
+    "Rebound": 68,
+    "Throw": 78,
+    "Route": 74,
+    "Block": 55,
+    "BreakTackle": 62
+   },
+   "overall": {
+    "basketball": 68,
+    "football": 63
+   }
   }
  }
 }

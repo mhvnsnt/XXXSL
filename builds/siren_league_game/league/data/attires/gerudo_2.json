@@ -1,0 +1,104 @@
+{
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team.",
+ "girl": "Tamira (Gerudo 2, adoption record)",
+ "slug": "gerudo_2",
+ "team": "Sleepy Hollow Mythics",
+ "team_status": "assigned",
+ "maker": "deadvnytri",
+ "licence": "CC0",
+ "source_file": "~/workspace/xxxsl-acquisition/gerudo-pack/Gerudo_pack_JTFrLZu.blend",
+ "measurements": {
+  "height_m": 1.5025,
+  "measurement_basis": "blend units treated as metres (DAZ-standard export)",
+  "chest_circ_m": 0.6156,
+  "waist_circ_m": null,
+  "hip_circ_m": null
+ },
+ "fit_method": "Per-model: tape values are section hulls of her own body mesh (inspect_girl.py); the uniform kit is lofted from her own mesh cross-sections at build time \u2014 no uniform scaling is used anywhere.",
+ "default_attire": {
+  "id": "d0",
+  "label": "D0 \u2014 Default (bare body + hair)",
+  "rule": "League default: bare body (layer 0) + hair + tattoos where the source has them; every other layer OFF.",
+  "body_objects": [
+   "Skin_Body__Mt_Skin.001",
+   "Eye_Inner_1_L__Mt_Eye_Inner.001",
+   "Eyelash_10__Mt_Eyelash.001",
+   "Eyelid_Down__Mt_Face.001",
+   "Teeth_Under__Mt_Teeth.001"
+  ],
+  "hair": {
+   "style": "default",
+   "objects": [
+    "O_GSHair_Base_Out__Mt_Hair"
+   ]
+  },
+  "tattoos": "none present as a separate layer in her file"
+ },
+ "hair_variants": [
+  {
+   "style": "default",
+   "objects": [
+    "O_GSHair_Base_Out__Mt_Hair"
+   ]
+  }
+ ],
+ "attires": [
+  {
+   "id": "gerudo_pack_outfit",
+   "label": "Gerudo Pack Outfit",
+   "kind": "source",
+   "layers_on": [
+    "Acce_Parts__Mt_Metal_Alpha.001",
+    "Arm_Armor_Parts__Mt_Metal.001",
+    "Arm_Gaiter__Mt_Cloth.001",
+    "Nacklace_4__Mt_Gem",
+    "SeeThrough__Mt_SeeThrough.001"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  }
+ ],
+ "flags": [
+  "ANATOMY_CLASS_B: complete body under separate clothing but no genital anatomy in the file (D0_CHECKS.md) \u2014 D0 data built; gens component build required before nude use"
+ ],
+ "data_only": false,
+ "bikini": {
+  "status": "missing_from_source",
+  "note": "No bikini layer in the pack \u2014 flagged for the kit build."
+ },
+ "uniform": {
+  "team": "Sleepy Hollow Mythics",
+  "kit_ref": {
+   "kit_dir": "builds/kits/mythics_home",
+   "primary": "#1E3A2A",
+   "numbers": "#F2E8CF",
+   "trim": "#E8762C"
+  },
+  "kit_source": "Team kit textures/pattern live in the repo kit folder (FiveM stream set + design spec UNIFORM_WARDROBE.md); the Godot-side kit is lofted per girl from her own sections (see fit_method).",
+  "variation": {
+   "top_style": "tied-up shirt",
+   "bottom_style": "shorts",
+   "pads": "full pads",
+   "arm_sleeve": "left",
+   "gloves": "no gloves",
+   "wrist_tape": true,
+   "elbow_pads": false,
+   "helmet": "standard",
+   "visor": "none",
+   "mouthpiece": "none",
+   "accessories": [],
+   "face_paint": false,
+   "_seed_round": 0
+  },
+  "variation_rule": "Per PER_PLAYER_IDENTITY.md: same team colours and jersey family for everyone; the variation profile is hers alone (deterministic, sha256-seeded by slug, unique within the team)."
+ },
+ "export": {
+  "status": "verified",
+  "glb": "models/attires/gerudo_2_attires.glb",
+  "glb_bytes": 1405876,
+  "sha256_16": "012e8a0653320c48",
+  "mesh_nodes": 14,
+  "layers_present": 11,
+  "layers_wanted": 11,
+  "missing": []
+ }
+}

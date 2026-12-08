@@ -6716,6 +6716,65 @@
     "basketball": 68,
     "football": 64
    }
+  },
+  "Vicki": {
+   "team": "OPEN — free agent (boss pick)",
+   "source": "signing-wiring Lane C fragment 2026-12-08 — generated in the STAT_LINES.md shape from intake body evidence; parent to fold in via gen_stat_lines.py conventions at merge",
+   "body": {
+    "type": "Curvy-Thick",
+    "height_scale": 1.0,
+    "evidence": "intake §3: shared DAZ base, 557 body keys"
+   },
+   "positions": {
+    "basketball": "SF",
+    "football": "TE",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 63,
+    "Power": 61,
+    "Speed": 68,
+    "Agility": 70,
+    "Catch": 71,
+    "Tackle": 56,
+    "Grapple": 60,
+    "Stamina": 79
+   },
+   "basketball": {
+    "Shot": 73,
+    "Handles": 73,
+    "Defense": 67,
+    "Rebound": 67
+   },
+   "football": {
+    "Throw": 54,
+    "Route": 74,
+    "Block": 58,
+    "BreakTackle": 63
+   },
+   "potential": {
+    "Mass": 69,
+    "Power": 67,
+    "Speed": 74,
+    "Agility": 76,
+    "Catch": 77,
+    "Tackle": 62,
+    "Grapple": 66,
+    "Stamina": 91,
+    "Shot": 85,
+    "Handles": 85,
+    "Defense": 79,
+    "Rebound": 79,
+    "Throw": 66,
+    "Route": 86,
+    "Block": 70,
+    "BreakTackle": 75
+   },
+   "overall": {
+    "basketball": 67,
+    "football": 65
+   }
   }
  }
 }

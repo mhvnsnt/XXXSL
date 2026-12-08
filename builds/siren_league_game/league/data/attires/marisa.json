@@ -1,5 +1,5 @@
 {
- "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team.",
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team. Her own wardrobe pieces are registered in piece_library as originals (source=original) plus team reskins (source=reskin-of-<piece>) per the boss rule of 2026-12-08.",
  "girl": "Marisa",
  "slug": "marisa",
  "team": "Florida Fighters",
@@ -63,7 +63,8 @@
     "1.Gloves",
     "1.Footwear"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "suit",
@@ -79,13 +80,645 @@
     "2.Jewels",
     "2.Mocassini"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   }
  ],
  "flags": [
   "texture_gap: ~30 esf017_*.tga maps referenced by the blend are missing from the downloaded texture pack (see D0_CHECKS.md)"
  ],
  "data_only": false,
+ "piece_library": [
+  {
+   "piece_id": "1_top",
+   "objects": [
+    "1.Top"
+   ],
+   "from_attires": [
+    "ring_costume"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "1_top__reskin_team",
+     "source": "reskin-of-1_top",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "1_top__reskin_alt",
+     "source": "reskin-of-1_top",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "1_skirt",
+   "objects": [
+    "1.Skirt"
+   ],
+   "from_attires": [
+    "ring_costume"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "1_skirt__reskin_team",
+     "source": "reskin-of-1_skirt",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "1_skirt__reskin_alt",
+     "source": "reskin-of-1_skirt",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "1_pants",
+   "objects": [
+    "1.Pants"
+   ],
+   "from_attires": [
+    "ring_costume"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "1_pants__reskin_team",
+     "source": "reskin-of-1_pants",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "1_pants__reskin_alt",
+     "source": "reskin-of-1_pants",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "1_gloves",
+   "objects": [
+    "1.Gloves"
+   ],
+   "from_attires": [
+    "ring_costume"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "1_gloves__reskin_team",
+     "source": "reskin-of-1_gloves",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "1_gloves__reskin_alt",
+     "source": "reskin-of-1_gloves",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "1_footwear",
+   "objects": [
+    "1.Footwear"
+   ],
+   "from_attires": [
+    "ring_costume"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "1_footwear__reskin_team",
+     "source": "reskin-of-1_footwear",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "1_footwear__reskin_alt",
+     "source": "reskin-of-1_footwear",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "2_jacket",
+   "objects": [
+    "2.Jacket"
+   ],
+   "from_attires": [
+    "suit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "2_jacket__reskin_team",
+     "source": "reskin-of-2_jacket",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "2_jacket__reskin_alt",
+     "source": "reskin-of-2_jacket",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "2_shirt",
+   "objects": [
+    "2.Shirt"
+   ],
+   "from_attires": [
+    "suit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "2_shirt__reskin_team",
+     "source": "reskin-of-2_shirt",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "2_shirt__reskin_alt",
+     "source": "reskin-of-2_shirt",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "2_trousers",
+   "objects": [
+    "2.Trousers"
+   ],
+   "from_attires": [
+    "suit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "2_trousers__reskin_team",
+     "source": "reskin-of-2_trousers",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "2_trousers__reskin_alt",
+     "source": "reskin-of-2_trousers",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "2_scarf",
+   "objects": [
+    "2.Scarf"
+   ],
+   "from_attires": [
+    "suit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "2_scarf__reskin_team",
+     "source": "reskin-of-2_scarf",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "2_scarf__reskin_alt",
+     "source": "reskin-of-2_scarf",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "2_belt",
+   "objects": [
+    "2.Belt"
+   ],
+   "from_attires": [
+    "suit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "2_belt__reskin_team",
+     "source": "reskin-of-2_belt",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "2_belt__reskin_alt",
+     "source": "reskin-of-2_belt",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "2_glasses",
+   "objects": [
+    "2.Glasses"
+   ],
+   "from_attires": [
+    "suit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "2_glasses__reskin_team",
+     "source": "reskin-of-2_glasses",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "2_glasses__reskin_alt",
+     "source": "reskin-of-2_glasses",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "2_jewels",
+   "objects": [
+    "2.Jewels"
+   ],
+   "from_attires": [
+    "suit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "2_jewels__reskin_team",
+     "source": "reskin-of-2_jewels",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "2_jewels__reskin_alt",
+     "source": "reskin-of-2_jewels",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "2_mocassini",
+   "objects": [
+    "2.Mocassini"
+   ],
+   "from_attires": [
+    "suit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "2_mocassini__reskin_team",
+     "source": "reskin-of-2_mocassini",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "2_mocassini__reskin_alt",
+     "source": "reskin-of-2_mocassini",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  }
+ ],
+ "piece_library_rule": "Boss rule (2026-12-08): a model's own wardrobe pieces are first-class bases \u2014 each piece already fits her, so it is registered in her personal piece library in two forms: the ORIGINAL (source=original, selectable as-is, never modified) and RESKINNED variants (source=reskin-of-<piece>) in her team kit colours/wordmark/decals, plus an alt colourway. All forms stay selectable alongside the shared uniform set and accessories.",
+ "reskin_status": "generated \u2014 team reskin + alt colourway for every reskin-eligible piece",
+ "reskin_attires": [
+  {
+   "id": "ring_costume__team_reskin",
+   "label": "Ring Costume (Costume 1) \u2014 Team Reskin",
+   "source": "reskin-of-ring_costume",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/fighting_home",
+    "primary": "#D92323",
+    "numbers": "#FFFFFF",
+    "trim": "#F2B705",
+    "alt": "#2456C8"
+   },
+   "pieces": [
+    "1_top__reskin_team",
+    "1_skirt__reskin_team",
+    "1_pants__reskin_team",
+    "1_gloves__reskin_team",
+    "1_footwear__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  },
+  {
+   "id": "suit__team_reskin",
+   "label": "Suit (Costume 2) \u2014 Team Reskin",
+   "source": "reskin-of-suit",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/fighting_home",
+    "primary": "#D92323",
+    "numbers": "#FFFFFF",
+    "trim": "#F2B705",
+    "alt": "#2456C8"
+   },
+   "pieces": [
+    "2_jacket__reskin_team",
+    "2_shirt__reskin_team",
+    "2_trousers__reskin_team",
+    "2_scarf__reskin_team",
+    "2_belt__reskin_team",
+    "2_glasses__reskin_team",
+    "2_jewels__reskin_team",
+    "2_mocassini__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  }
+ ],
+ "selectable_summary": {
+  "original_attires": 2,
+  "original_pieces": 13,
+  "reskin_variants": 26,
+  "reskin_attires": 2,
+  "uniform": 1,
+  "pending_pieces": 0
+ },
  "bikini": {
   "status": "missing_from_source",
   "note": "No bikini layer in her file \u2014 flagged for the kit build."

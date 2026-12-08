@@ -1,0 +1,19 @@
+{
+  "original_filename": "SpookyV1.7z",
+  "total_size_bytes": 9018222,
+  "sha256": "410f7c667812605add2a0b71c1a58864b2791059489d7879b926b5bc4052b9f0",
+  "piece_size_bytes": 20971520,
+  "piece_count": 1,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 9018222,
+      "sha256": "410f7c667812605add2a0b71c1a58864b2791059489d7879b926b5bc4052b9f0"
+    }
+  ],
+  "girl": "Thicc Spooky",
+  "source_url": "https://smutba.se/project/417479ef-fdc3-4e19-bea9-d41d58ce7639/",
+  "maker": "VoidWillow",
+  "licence": "CC BY 4.0 (stated on the SmutBase project page at download, 2026-12-08)",
+  "reassembly": "cat piece-* > SpookyV1.7z  # then verify: sha256sum SpookyV1.7z == 410f7c667812605add2a0b71c1a58864b2791059489d7879b926b5bc4052b9f0"
+}

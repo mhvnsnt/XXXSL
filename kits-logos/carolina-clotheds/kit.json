@@ -1,0 +1,46 @@
+{
+  "team": "Carolina Clothed's",
+  "slug": "carolina-clotheds",
+  "colors": {
+    "home": {
+      "fabric": "#7BAFD4",
+      "trim": "#FFFFFF",
+      "numbers": "#13294B"
+    },
+    "away": {
+      "fabric": "#F4F4F2",
+      "trim": "#7BAFD4",
+      "numbers": "#13294B"
+    },
+    "accent": "#13294B"
+  },
+  "fonts": "Montserrat ExtraBold / Oswald (proposed)",
+  "logo": {
+    "primary": "logo_primary.png",
+    "secondary": "logo_secondary_monogram.png",
+    "source": "generated",
+    "original": "generated in kits-logos build (SVG source: logo_primary.svg)"
+  },
+  "pieces": [
+    "home_jersey_standard.png",
+    "home_jersey_tied.png",
+    "home_jersey_crop.png",
+    "home_jersey_longsleeve.png",
+    "home_pads_top.png",
+    "home_shorts.png",
+    "home_short_tights.png",
+    "away_jersey_standard.png",
+    "away_jersey_tied.png",
+    "away_jersey_crop.png",
+    "away_jersey_longsleeve.png",
+    "away_pads_top.png",
+    "away_shorts.png",
+    "away_short_tights.png"
+  ],
+  "decals": [
+    "decals_home.png",
+    "decals_away.png"
+  ],
+  "layers_note": "Pieces are separate layered textures (jersey standard/tied/crop/longsleeve, pads top, shorts, short tights) in home+away colourways for PER_PLAYER_IDENTITY composition; per-girl fitting is the attire lane's job.",
+  "note": "Logo GENERATED this pass: primary badge image file missing (JSON sidecar only). TEAM RULE: Carolina kits are warm-up/sideline sets worn over stock outfits; texture set built in the same piece library so the attire system can compose them."
+}

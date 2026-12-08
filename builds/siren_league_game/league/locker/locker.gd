@@ -659,33 +659,107 @@ func _on_reset_look() -> void:
 
 # ------------------------------------------------------------------ stats
 
+func _grid_header(text: String) -> void:
+	var l := Label.new()
+	l.text = text
+	l.add_theme_font_size_override("font_size", 15)
+	l.add_theme_color_override("font_color", Color(1, 0.85, 0.3))
+	stat_grid.add_child(l)
+	stat_grid.add_child(Label.new())
+	stat_grid.add_child(Label.new())
+
+func _grid_readonly_row(stat_name: String, value: int, ceiling: int) -> void:
+	var l := Label.new()
+	l.text = LeagueStats.display_name(stat_name)
+	stat_grid.add_child(l)
+	var v := Label.new()
+	v.text = "%d" % value
+	stat_grid.add_child(v)
+	var c := Label.new()
+	c.text = "(ceiling: %d)" % ceiling
+	stat_grid.add_child(c)
+
 func _build_stat_controls() -> void:
 	for c in stat_grid.get_children():
 		c.queue_free()
 	_stat_spins.clear()
-	_stat_base = (_focused.get("stats", {}) as Dictionary).get("core", {})
-	var effective: Dictionary = _ld.effective_core(String(_focused.get("slug", "")))
-	for stat_name in _stat_base.keys():
+	var slug := String(_focused.get("slug", ""))
+	var league_name := String((_focused.get("identity", {}) as Dictionary).get("league_name", ""))
+	# The full card comes from the ONE stat core (league/data/
+	# stat_lines.json): the shipped line is the base, her live values
+	# (growth + re-tunes) sit in the spins, and every spin is bounded
+	# by her Potential ceiling - her body sets it (decisions 4 + 5).
+	var line: Dictionary = _ld.stat_line(league_name)
+	var live: Dictionary = _ld.effective_stat_line(league_name)
+	if not line.is_empty():
+		_stat_base = (line.get("core", {}) as Dictionary).duplicate()
+	else:
+		_stat_base = (_focused.get("stats", {}) as Dictionary).get("core", {})
+	var effective: Dictionary = _ld.effective_core(slug)
+	_grid_header("CORE LINE - re-tune (free, ceiling-bound)")
+	for stat_name in LeagueStats.CORE_STATS:
+		if not _stat_base.has(stat_name):
+			continue
+		var ceiling: int = _ld.effective_ceiling(league_name, String(stat_name))
 		var l := Label.new()
-		l.text = String(stat_name)
+		l.text = LeagueStats.display_name(String(stat_name))
 		stat_grid.add_child(l)
 		var spin := SpinBox.new()
 		spin.min_value = 0
-		spin.max_value = 100
+		spin.max_value = ceiling
 		spin.step = 1
-		spin.value = float(effective.get(stat_name, _stat_base[stat_name]))
+		spin.value = clampf(float(effective.get(stat_name, _stat_base[stat_name])), 0.0, float(ceiling))
 		spin.editable = not _ld.series_lock
 		stat_grid.add_child(spin)
 		_stat_spins[stat_name] = spin
 		var base := Label.new()
-		base.text = "(shipped: %d)" % int(_stat_base[stat_name])
+		base.text = "(shipped: %d · ceiling: %d)" % [int(_stat_base[stat_name]), ceiling]
 		stat_grid.add_child(base)
 	if _stat_base.is_empty():
 		var l := Label.new()
 		l.text = "No stat line on file for her yet."
 		stat_grid.add_child(l)
-	lock_label.text = "Series lock: ON - builds are locked while a match series runs (STATS_SYSTEM.md)." if _ld.series_lock \
+	if not line.is_empty():
+		# Her sport lines are NOT spun here - they grow by play and
+		# drills (decision 6); the card shows them live with ceilings.
+		_grid_header("BASKETBALL LINE - grows by play + drills")
+		for stat_name in LeagueStats.BASKETBALL_STATS:
+			_grid_readonly_row(String(stat_name),
+				LeagueStats.stat_of(live, String(stat_name)),
+				_ld.effective_ceiling(league_name, String(stat_name)))
+		_grid_header("FOOTBALL LINE - grows by play + drills")
+		for stat_name in LeagueStats.FOOTBALL_STATS:
+			_grid_readonly_row(String(stat_name),
+				LeagueStats.stat_of(live, String(stat_name)),
+				_ld.effective_ceiling(league_name, String(stat_name)))
+		_grid_header("OVERALL (position-weighted - decision 3)")
+		var pos: Dictionary = live.get("positions", {})
+		var ov: Dictionary = live.get("overall", {})
+		var lb := Label.new()
+		lb.text = "Overall - Basketball (%s)" % String(pos.get("basketball", ""))
+		stat_grid.add_child(lb)
+		var vb := Label.new()
+		vb.text = "%d" % int(ov.get("basketball", 0))
+		stat_grid.add_child(vb)
+		stat_grid.add_child(Label.new())
+		var lf := Label.new()
+		lf.text = "Overall - Football (%s)" % String(pos.get("football", ""))
+		stat_grid.add_child(lf)
+		var vf := Label.new()
+		vf.text = "%d" % int(ov.get("football", 0))
+		stat_grid.add_child(vf)
+		stat_grid.add_child(Label.new())
+	var lock_text := "Series lock: ON - builds are locked while a match series runs (STATS_SYSTEM.md)." if _ld.series_lock \
 		else "Series lock: OFF - re-tune is free in the Locker."
+	var state: Dictionary = _ld.growth_state(league_name)
+	var ratings: Dictionary = state.get("ratings", {})
+	if not ratings.is_empty():
+		var grown := PackedStringArray()
+		for stat_name in ratings.keys():
+			grown.append("%s +%d" % [LeagueStats.display_name(String(stat_name)),
+				int(ratings[stat_name]) - LeagueStats.stat_of(line, String(stat_name))])
+		lock_text += "\nGrown by play: " + " · ".join(grown)
+	lock_label.text = lock_text
 	(%SaveStatsBtn as Button).disabled = _ld.series_lock
 	(%ResetStatsBtn as Button).disabled = _ld.series_lock
 
@@ -802,7 +876,7 @@ func _build_package_tab() -> void:
 	else:
 		var parts := PackedStringArray()
 		for k in core.keys():
-			parts.append("%s %d%s" % [String(k), int(core[k]), "*" if overrides.has(k) else ""])
+			parts.append("%s %d%s" % [LeagueStats.display_name(String(k)), int(core[k]), "*" if overrides.has(k) else ""])
 		_pkg_label(" · ".join(parts))
 	_pkg_label("DERIVED SPORT LINES (from her live core line)", true)
 	var derived := _derive(core, _focused_height())
@@ -814,6 +888,34 @@ func _build_package_tab() -> void:
 			for k in (derived[sport] as Dictionary).keys():
 				parts.append("%s %d" % [String(k), int(derived[sport][k])])
 			_pkg_label("%s: %s" % [sport.capitalize(), " · ".join(parts)])
+	var league_name := String(ident.get("league_name", ""))
+	var full_line: Dictionary = _ld.effective_stat_line(league_name)
+	if not full_line.is_empty():
+		_pkg_label("OVERALL + POTENTIAL (decisions 3 + 4)", true)
+		var pos: Dictionary = full_line.get("positions", {})
+		var ov: Dictionary = full_line.get("overall", {})
+		_pkg_label("Overall: Basketball %d (%s) · Football %d (%s)" % [
+			int(ov.get("basketball", 0)), String(pos.get("basketball", "")),
+			int(ov.get("football", 0)), String(pos.get("football", ""))])
+		var room := PackedStringArray()
+		for stat_name in LeagueStats.TRAINABLE:
+			var cur := LeagueStats.stat_of(full_line, String(stat_name))
+			var cap: int = _ld.effective_ceiling(league_name, String(stat_name))
+			if cap > cur:
+				room.append("%s %d -> %d" % [LeagueStats.display_name(String(stat_name)), cur, cap])
+		_pkg_label("Room to grow (play + drills fill toward the ceiling): " + (" · ".join(room) if not room.is_empty() else "none - she is at her ceilings"))
+		_pkg_label("Physical core (THICCness / Mass, Truck / Power, Run / Speed, Shake / Agility, Mitts / Catch-Hands, Wreck / Tackle, Catch / Grapple) never grows by reps: it moves only on a body change - a Locker build edit, up to the ceiling above.")
+		_pkg_label("GROWTH (decision 6)", true)
+		var gstate: Dictionary = _ld.growth_state(league_name)
+		var gratings: Dictionary = gstate.get("ratings", {})
+		if gratings.is_empty():
+			_pkg_label("No growth yet - match play and drills grow her sport lines toward the ceilings above.")
+		else:
+			var gparts := PackedStringArray()
+			for stat_name in gratings.keys():
+				gparts.append("%s +%d" % [LeagueStats.display_name(String(stat_name)),
+					int(gratings[stat_name]) - LeagueStats.stat_of(_ld.stat_line(league_name), String(stat_name))])
+			_pkg_label("Grown: " + " · ".join(gparts) + " · Cap breaks used: %d" % int(gstate.get("cap_breaks", 0)))
 	var moveset: Dictionary = _focused.get("moveset", {})
 	_pkg_label("MOVESET", true)
 	_pkg_label("3D Fighter character file + league grapple graph (%s). Situational slots per STATS_SYSTEM.md; edit in the Creation Suite." % String(moveset.get("grapple_graph", "league/grapple_graph.json")).get_file())

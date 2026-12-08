@@ -1,0 +1,323 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://league/locker/locker.gd" id="1_cr"]
+
+[sub_resource type="StyleBoxFlat" id="InfoPanel"]
+bg_color = Color(0.07, 0.07, 0.1, 0.94)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.45, 0.38, 0.2, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+content_margin_left = 14.0
+content_margin_top = 12.0
+content_margin_right = 14.0
+content_margin_bottom = 12.0
+
+[node name="Locker" type="Control"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_cr")
+
+[node name="Margin" type="MarginContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 18
+
+[node name="VBox" type="VBoxContainer" parent="Margin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Title" type="Label" parent="Margin/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "LOCKER"
+
+[node name="Hint" type="Label" parent="Margin/VBox"]
+layout_mode = 2
+text = "Choose a girl"
+
+[node name="Main" type="HBoxContainer" parent="Margin/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 12
+
+[node name="RosterScroll" type="ScrollContainer" parent="Margin/VBox/Main"]
+layout_mode = 2
+custom_minimum_size = Vector2(320, 0)
+size_flags_vertical = 3
+
+[node name="Roster" type="GridContainer" parent="Margin/VBox/Main/RosterScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/h_separation = 10
+theme_override_constants/v_separation = 10
+columns = 2
+
+[node name="Preview" type="SubViewportContainer" parent="Margin/VBox/Main"]
+layout_mode = 2
+custom_minimum_size = Vector2(340, 0)
+size_flags_horizontal = 3
+stretch = true
+
+[node name="Viewport" type="SubViewport" parent="Margin/VBox/Main/Preview"]
+unique_name_in_owner = true
+own_world_3d = true
+handle_input_locally = false
+size = Vector2i(680, 760)
+render_target_update_mode = 4
+
+[node name="InfoPanel" type="PanelContainer" parent="Margin/VBox/Main"]
+layout_mode = 2
+custom_minimum_size = Vector2(300, 0)
+theme_override_styles/panel = SubResource("InfoPanel")
+
+[node name="InfoBox" type="VBoxContainer" parent="Margin/VBox/Main/InfoPanel"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="NameLabel" type="Label" parent="Margin/VBox/Main/InfoPanel/InfoBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "NAME"
+
+[node name="ArchetypeLabel" type="Label" parent="Margin/VBox/Main/InfoPanel/InfoBox"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 2
+text = "Archetype - Team"
+
+[node name="DescriptionLabel" type="Label" parent="Margin/VBox/Main/InfoPanel/InfoBox"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 2
+
+[node name="PowerCap" type="Label" parent="Margin/VBox/Main/InfoPanel/InfoBox"]
+layout_mode = 2
+text = "Truck / Power"
+
+[node name="PowerBar" type="ProgressBar" parent="Margin/VBox/Main/InfoPanel/InfoBox"]
+unique_name_in_owner = true
+layout_mode = 2
+show_percentage = false
+
+[node name="SpeedCap" type="Label" parent="Margin/VBox/Main/InfoPanel/InfoBox"]
+layout_mode = 2
+text = "Run / Speed"
+
+[node name="SpeedBar" type="ProgressBar" parent="Margin/VBox/Main/InfoPanel/InfoBox"]
+unique_name_in_owner = true
+layout_mode = 2
+show_percentage = false
+
+[node name="HealthCap" type="Label" parent="Margin/VBox/Main/InfoPanel/InfoBox"]
+layout_mode = 2
+text = "Health pool (fighting bridge)"
+
+[node name="HealthBar" type="ProgressBar" parent="Margin/VBox/Main/InfoPanel/InfoBox"]
+unique_name_in_owner = true
+layout_mode = 2
+show_percentage = false
+
+[node name="SignatureLabel" type="Label" parent="Margin/VBox/Main/InfoPanel/InfoBox"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 2
+
+[node name="LockerPanel" type="PanelContainer" parent="Margin/VBox/Main"]
+layout_mode = 2
+custom_minimum_size = Vector2(430, 0)
+size_flags_horizontal = 3
+theme_override_styles/panel = SubResource("InfoPanel")
+
+[node name="LockerTabs" type="TabContainer" parent="Margin/VBox/Main/LockerPanel"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="Attire" type="VBoxContainer" parent="Margin/VBox/Main/LockerPanel/LockerTabs"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="AttireNote" type="Label" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Attire"]
+layout_mode = 2
+text = "System 1 of 3 - ATTIRE. A set dresses her in one look; every piece also toggles on its own below. Nude = attire off (accessories and gear stay as set)."
+autowrap_mode = 2
+
+[node name="SetsBox" type="HBoxContainer" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Attire"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="AttireScroll" type="ScrollContainer" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Attire"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="AttirePieces" type="VBoxContainer" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Attire/AttireScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="Accessories" type="VBoxContainer" parent="Margin/VBox/Main/LockerPanel/LockerTabs"]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="AccNote" type="Label" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Accessories"]
+layout_mode = 2
+text = "System 2 of 3 - ACCESSORIES. Its own system: jewelry, hats, glasses, belts, hair styles, weapons. Worn with any attire - including none."
+autowrap_mode = 2
+
+[node name="AccScroll" type="ScrollContainer" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Accessories"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="AccPieces" type="VBoxContainer" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Accessories/AccScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="Gear" type="VBoxContainer" parent="Margin/VBox/Main/LockerPanel/LockerTabs"]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="GearNote" type="Label" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Gear"]
+layout_mode = 2
+text = "System 3 of 3 - SPORTS GEAR. Separate from accessories: gloves, boots, shoulder pads, harness. Any piece with any attire - helmet with no uniform is legal."
+autowrap_mode = 2
+
+[node name="GearScroll" type="ScrollContainer" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Gear"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="GearPieces" type="VBoxContainer" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Gear/GearScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="Outfits" type="VBoxContainer" parent="Margin/VBox/Main/LockerPanel/LockerTabs"]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="OutfitNote" type="Label" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Outfits"]
+layout_mode = 2
+text = "A full outfit = one saved combination across all three systems. She can hold as many as you save."
+autowrap_mode = 2
+
+[node name="SaveRow" type="HBoxContainer" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Outfits"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="OutfitName" type="LineEdit" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Outfits/SaveRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Outfit name"
+
+[node name="SaveOutfitBtn" type="Button" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Outfits/SaveRow"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Save Outfit"
+
+[node name="OutfitList" type="ItemList" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Outfits"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ApplyRow" type="HBoxContainer" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Outfits"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="ApplyOutfitBtn" type="Button" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Outfits/ApplyRow"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Apply Selected"
+
+[node name="DeleteOutfitBtn" type="Button" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Outfits/ApplyRow"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Delete Selected"
+
+[node name="ResetLookBtn" type="Button" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Outfits/ApplyRow"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Shipped Look"
+
+[node name="OutfitState" type="Label" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Outfits"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 2
+
+[node name="Stats" type="VBoxContainer" parent="Margin/VBox/Main/LockerPanel/LockerTabs"]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="StatsNote" type="Label" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Stats"]
+layout_mode = 2
+text = "Re-tune is free in the Locker, bounded by her Potential ceiling (her body sets it - STATS_SYSTEM.md decisions 4 + 5). Her full card is below: the core re-tunes here; her sport lines, Overall and ceilings are the same card every mode reads. Her build locks while a match series runs. Saves land in her locker profile - the shipped line never changes."
+autowrap_mode = 2
+
+[node name="StatScroll" type="ScrollContainer" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Stats"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="StatGrid" type="GridContainer" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Stats/StatScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+columns = 3
+
+[node name="LockLabel" type="Label" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Stats"]
+unique_name_in_owner = true
+layout_mode = 2
+autowrap_mode = 2
+
+[node name="SaveStatsBtn" type="Button" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Stats"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Save Re-tune"
+
+[node name="ResetStatsBtn" type="Button" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Stats"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Back to Shipped Line"
+
+[node name="Package" type="VBoxContainer" parent="Margin/VBox/Main/LockerPanel/LockerTabs"]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="PackageScroll" type="ScrollContainer" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Package"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="PackageBox" type="VBoxContainer" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Package/PackageScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4
+
+[node name="OpenCreationBtn" type="Button" parent="Margin/VBox/Main/LockerPanel/LockerTabs/Package"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Open in Creation Suite (morphs / teams / roster)"

@@ -1,5 +1,5 @@
 {
- "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team.",
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team. Her own wardrobe pieces are registered in piece_library as originals (source=original) plus team reskins (source=reskin-of-<piece>) per the boss rule of 2026-12-08.",
  "girl": "Frieren",
  "slug": "frieren",
  "team": "Sleepy Hollow Mythics",
@@ -59,7 +59,8 @@
     "Pants",
     "boots"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "earrings",
@@ -69,11 +70,292 @@
     "earrings L",
     "earrings R"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   }
  ],
  "flags": [],
  "data_only": false,
+ "piece_library": [
+  {
+   "piece_id": "dress",
+   "objects": [
+    "Dress"
+   ],
+   "from_attires": [
+    "mage_dress"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "dress__reskin_team",
+     "source": "reskin-of-dress",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#1E3A2A",
+      "numbers": "#F2E8CF",
+      "trim": "#E8762C"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "dress__reskin_alt",
+     "source": "reskin-of-dress",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#E8762C",
+      "numbers": "#F2E8CF",
+      "trim": "#1E3A2A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "shirt",
+   "objects": [
+    "Shirt"
+   ],
+   "from_attires": [
+    "mage_dress"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "shirt__reskin_team",
+     "source": "reskin-of-shirt",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#1E3A2A",
+      "numbers": "#F2E8CF",
+      "trim": "#E8762C"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "shirt__reskin_alt",
+     "source": "reskin-of-shirt",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#E8762C",
+      "numbers": "#F2E8CF",
+      "trim": "#1E3A2A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "top_shirt",
+   "objects": [
+    "Top shirt"
+   ],
+   "from_attires": [
+    "mage_dress"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "top_shirt__reskin_team",
+     "source": "reskin-of-top_shirt",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#1E3A2A",
+      "numbers": "#F2E8CF",
+      "trim": "#E8762C"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "top_shirt__reskin_alt",
+     "source": "reskin-of-top_shirt",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#E8762C",
+      "numbers": "#F2E8CF",
+      "trim": "#1E3A2A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "pants",
+   "objects": [
+    "Pants"
+   ],
+   "from_attires": [
+    "mage_dress"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "pants__reskin_team",
+     "source": "reskin-of-pants",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#1E3A2A",
+      "numbers": "#F2E8CF",
+      "trim": "#E8762C"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "pants__reskin_alt",
+     "source": "reskin-of-pants",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#E8762C",
+      "numbers": "#F2E8CF",
+      "trim": "#1E3A2A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "boots",
+   "objects": [
+    "boots"
+   ],
+   "from_attires": [
+    "mage_dress"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "boots__reskin_team",
+     "source": "reskin-of-boots",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#1E3A2A",
+      "numbers": "#F2E8CF",
+      "trim": "#E8762C"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "boots__reskin_alt",
+     "source": "reskin-of-boots",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#E8762C",
+      "numbers": "#F2E8CF",
+      "trim": "#1E3A2A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "earrings_l",
+   "objects": [
+    "earrings L"
+   ],
+   "from_attires": [
+    "earrings"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "earrings_r",
+   "objects": [
+    "earrings R"
+   ],
+   "from_attires": [
+    "earrings"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  }
+ ],
+ "piece_library_rule": "Boss rule (2026-12-08): a model's own wardrobe pieces are first-class bases \u2014 each piece already fits her, so it is registered in her personal piece library in two forms: the ORIGINAL (source=original, selectable as-is, never modified) and RESKINNED variants (source=reskin-of-<piece>) in her team kit colours/wordmark/decals, plus an alt colourway. All forms stay selectable alongside the shared uniform set and accessories.",
+ "reskin_status": "generated \u2014 team reskin + alt colourway for every reskin-eligible piece",
+ "reskin_attires": [
+  {
+   "id": "mage_dress__team_reskin",
+   "label": "Mage Dress \u2014 Team Reskin",
+   "source": "reskin-of-mage_dress",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/mythics_home",
+    "primary": "#1E3A2A",
+    "numbers": "#F2E8CF",
+    "trim": "#E8762C"
+   },
+   "pieces": [
+    "dress__reskin_team",
+    "shirt__reskin_team",
+    "top_shirt__reskin_team",
+    "pants__reskin_team",
+    "boots__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  }
+ ],
+ "selectable_summary": {
+  "original_attires": 2,
+  "original_pieces": 7,
+  "reskin_variants": 10,
+  "reskin_attires": 1,
+  "uniform": 1,
+  "pending_pieces": 0
+ },
  "bikini": {
   "status": "missing_from_source",
   "note": "No bikini layer in her file \u2014 flagged for the kit build."

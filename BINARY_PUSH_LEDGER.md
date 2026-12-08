@@ -414,3 +414,11 @@ D0: PASS at file level (imp form): complete body with GenitalsAdjust/VagOpeness 
 | laura | SFV_LAURA_BIKINI1.blend | 209575878 | c5aaaa7d5482f7eaa925dc986bbbb1c1c73ba84de28a28021d3a2664f3de307b | 10 | https://smutba.se/project/c8eba649-c940-449a-838a-15d41cebbb67/ (Darber) | Not stated in listing records on hand — verify on the SmutBase project page before shipping |
 
 D0: PASS at file level: complete body with Vagina Shape/Open + AnusOpen keys and ~40 named body-type morphs (Bodybuilder, Fitness, Voluptuous, Petite, Mommy, Pear, Heavy, Chubby...); Original/Alternative/Beach-Bikini/Sport outfits all separate objects; Rig_2.0 949 bones.
+
+### Marisa — landed 2026-12-08 (browser download batch)
+
+| Slug | Original file | Size (bytes) | SHA-256 | Pieces | Source | Licence |
+|---|---|---|---|---|---|---|
+| marisa | SF6_Marisa_v1.0.blend | 79381953 | e1d1193a50d88d9398146e30f45bdd07b36dc78c2731b2be8452f4fdac22f532 | 4 | https://smutba.se/project/34a90aa7-5f2b-403f-84a7-760d547df4e7/ (Vana3d) | Not stated in listing records on hand — verify on the SmutBase project page before shipping |
+
+D0: PASS at file level: 0.Body.Female complete with VaginaOpen/AnusOpen keys; Costume 1 and Costume 2 fully separate objects; Rig.Body 877 bones. Texture gap: esf017_* maps referenced by the blend are absent from the downloaded texture rar.

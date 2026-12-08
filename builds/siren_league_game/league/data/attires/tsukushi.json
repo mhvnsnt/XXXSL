@@ -1,0 +1,59 @@
+{
+ "_about": "XXXSL attire set \u2014 staging copy built by signing-wiring Lane C 2026-12-08 from her listing's outfit-selector layers (D0_CHECKS 2026-12-07). MODEL FILE NOT ON THIS MACHINE \u2014 layer object names are listing-level, to be replaced with file object names after the file-level dump. Parent lands into league/data/attires/ at merge.",
+ "girl": "Tsukushi",
+ "slug": "tsukushi",
+ "team": "Beach Queens",
+ "team_status": "assigned \u2014 slot 1",
+ "maker": "Mustard",
+ "licence": "(SmutBase listing; see models_source_library/manifests/tsukushi.json)",
+ "source_file": "Tsukushi_model.blend (722,289,412 B) \u2014 NOT on this machine; boss-disk working copy renders/gallery_work/tsukushi/src/ per repo manifest",
+ "measurements": {},
+ "fit_method": "Per-model at kit build time once the file is on this machine.",
+ "default_attire": {
+  "id": "d0",
+  "label": "D0 \u2014 Default (bare body + hair)",
+  "rule": "League default: bare body (layer 0) + hair; every other layer OFF.",
+  "body_objects": [
+   "bare body base (nude, genital bones per listing \u2014 file-level object names owed)"
+  ],
+  "hair": {
+   "style": "default (original rigged hair, separate piece per listing)",
+   "objects": [
+    "rigged hair (file object name owed)"
+   ]
+  },
+  "tattoos": "unknown \u2014 file-level dump owed"
+ },
+ "hair_variants": [
+  {
+   "style": "default (original rigged hair)",
+   "objects": [
+    "rigged hair (file object name owed)"
+   ]
+  }
+ ],
+ "attires": [
+  {
+   "id": "original_outfit",
+   "label": "Original outfit (patterned bikini in maker's hero render)",
+   "kind": "source",
+   "layers_on": [
+    "Original outfit (MustardUI outfit selector)"
+   ],
+   "note": "Switchable via MustardUI outfit selector per listing."
+  },
+  {
+   "id": "additional_outfits",
+   "label": "Additional outfits (texture variants / customization options)",
+   "kind": "source",
+   "layers_on": [
+    "Additional outfits (MustardUI outfit selector)"
+   ],
+   "note": "Per listing: additional outfits with different textures and customization options; exact set named at file-level dump."
+  }
+ ],
+ "flags": [
+  "MODEL GAP: file not on this machine \u2014 file-level dump owed",
+  "D0 PASS at maker-standard/listing level only (D0_CHECKS 2026-12-07)"
+ ]
+}

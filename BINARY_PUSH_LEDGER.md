@@ -430,3 +430,11 @@ D0: PASS at file level: 0.Body.Female complete with VaginaOpen/AnusOpen keys; Co
 | marisa-textures | textures_pE7zcYu.rar | 235617820 | d2cd3877882d082b9fa233e5693a8cd4e5d8d12eaf0df09c9d2ba9e3e739aea6 | 12 | https://smutba.se/project/34a90aa7-5f2b-403f-84a7-760d547df4e7/ (Vana3d) | Not stated in listing records on hand — verify on the SmutBase project page before shipping |
 
 D0: Companion texture rar for Marisa: 33 files, UDIM PNG tiles (Marisa_1 + FUTA body diffuse/glossiness/normal, 1.3 GB uncompressed). Does NOT contain the esf017_* TGA set the blend references — see marisa D0 entry.
+
+### Menat — landed 2026-12-08 (browser download batch)
+
+| Slug | Original file | Size (bytes) | SHA-256 | Pieces | Source | Licence |
+|---|---|---|---|---|---|---|
+| menat | menatsf5.rar | 389152495 | 906d770bab2dae5aad2fab0b82012a33978945facf8397d8a2940d017760f2f4 | 19 | https://smutba.se/project/a92deda0-e54d-445c-9241-60f195e47b44/ (hobossy) | CC BY-NC-ND 4.0 — ND FLAG: cannot ship in game without maker permission (same status as the Rokus) |
+
+D0: PASS at file level: G8F body with Genitalia slots + full PBM genital morph set (~200 FACS/JCM keys); suit/belt/collar/crowns/glove/legging all separate objects; CP_Menat rig 719 bones. SHIP-BLOCKED on ND licence.

@@ -1,5 +1,5 @@
 {
- "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team.",
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team. Her own wardrobe pieces are registered in piece_library as originals (source=original) plus team reskins (source=reskin-of-<piece>) per the boss rule of 2026-12-08.",
  "girl": "Lilith (Vana3D)",
  "slug": "lilith",
  "team": null,
@@ -47,7 +47,8 @@
     "Lilith_Veil_Head",
     "Lilith_Veil_Shoulders"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   }
  ],
  "flags": [
@@ -55,6 +56,155 @@
   "UNCONFIRMED_SIGNING: HellHounds pick-list alternative; boss has not confirmed her as the intended Lilith \u2014 team unassigned"
  ],
  "data_only": false,
+ "piece_library": [
+  {
+   "piece_id": "lilith_corset",
+   "objects": [
+    "Lilith_Corset"
+   ],
+   "from_attires": [
+    "diablo_gown"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "lilith_gown",
+   "objects": [
+    "Lilith_Gown"
+   ],
+   "from_attires": [
+    "diablo_gown"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "lilith_loincloth",
+   "objects": [
+    "Lilith_Loincloth"
+   ],
+   "from_attires": [
+    "diablo_gown"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "lilith_top",
+   "objects": [
+    "Lilith_Top"
+   ],
+   "from_attires": [
+    "diablo_gown"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "lilith_sleeves",
+   "objects": [
+    "Lilith_Sleeves"
+   ],
+   "from_attires": [
+    "diablo_gown"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "lilith_shoulderpads",
+   "objects": [
+    "Lilith_Shoulderpads"
+   ],
+   "from_attires": [
+    "diablo_gown"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "lilith_veil_head",
+   "objects": [
+    "Lilith_Veil_Head"
+   ],
+   "from_attires": [
+    "diablo_gown"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "lilith_veil_shoulders",
+   "objects": [
+    "Lilith_Veil_Shoulders"
+   ],
+   "from_attires": [
+    "diablo_gown"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  }
+ ],
+ "piece_library_rule": "Boss rule (2026-12-08): a model's own wardrobe pieces are first-class bases \u2014 each piece already fits her, so it is registered in her personal piece library in two forms: the ORIGINAL (source=original, selectable as-is, never modified) and RESKINNED variants (source=reskin-of-<piece>) in her team kit colours/wordmark/decals, plus an alt colourway. All forms stay selectable alongside the shared uniform set and accessories.",
+ "reskin_status": "pending team assignment \u2014 her originals are selectable now; team reskins + reskin attires generate from this piece library the moment she is assigned",
+ "reskin_attires": [],
+ "selectable_summary": {
+  "original_attires": 1,
+  "original_pieces": 8,
+  "reskin_variants": 0,
+  "reskin_attires": 0,
+  "uniform": 0,
+  "pending_pieces": 0
+ },
  "bikini": {
   "status": "missing_from_source",
   "note": "No bikini layer in her file \u2014 flagged for the kit build."

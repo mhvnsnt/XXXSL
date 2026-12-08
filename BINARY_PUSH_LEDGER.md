@@ -454,3 +454,11 @@ D0: PASS at file level: G8F body (in-file name Morrigan) with new_gens_V8 Genita
 | yennefer | yennefer_v5_EPLJYDq.zip | 564789189 | 5bc755b9ea49e1c228eae543661a2e7ecc104c2c1a75e5af9e73dc478fa960e4 | 27 | https://smutba.se/project/2874beed-2951-4cbf-af18-4c4c2e299191/ (coderestricted) | CC0 |
 
 D0: PASS at file level: body mesh carries the complete genital morph system in-body (383 shape keys) + FBM body-type dials (Bodybuilder/Fitness/Heavy/Pear/Thin/Voluptuous/Emaciated/Height); 15 outfit sets as separate objects; MHX rig 528 bones; CC0.
+
+### Yennefer (textures) — landed 2026-12-08 (browser download batch)
+
+| Slug | Original file | Size (bytes) | SHA-256 | Pieces | Source | Licence |
+|---|---|---|---|---|---|---|
+| yennefer-textures | textures_1R4yQEv.zip | 735609787 | 4d61f515af68178f04e763df62b881dfc9288d66037e8eb3702ab1d0f2bffa5e | 36 | https://smutba.se/project/2874beed-2951-4cbf-af18-4c4c2e299191/ (coderestricted) | CC0 |
+
+D0: Companion texture zip for Yennefer v5: 355 files, 847 MB uncompressed (outfit/body texture sets for the 15 clothing sets).

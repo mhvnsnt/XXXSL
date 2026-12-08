@@ -30,11 +30,12 @@ const SWAP_EVERY := 2
 const TARGET_SCORE := 5
 const OVERTIME_JUMP_BALLS := 5
 
-# Safety net for a girl with no stat line (all 36 Match 1 girls have
-# one): league-average, same policy as league_contact's server.
+# Safety net for a girl with no stat line (every named roster girl
+# has one since the full-lines build): league-average across the full
+# 8-stat core, same policy as league_contact's server.
 const LEAGUE_AVERAGE := {
-	"Mass": 55, "Power": 60, "Speed": 70, "Agility": 70,
-	"Tackle": 60, "Grapple": 60, "BreakTackle": 60,
+	"Mass": 55, "Power": 60, "Speed": 70, "Agility": 70, "Catch": 60,
+	"Tackle": 60, "Grapple": 60, "Stamina": 70, "BreakTackle": 60,
 }
 
 var teams: Array = [] # [{team, display_name, captain, rotation: [{name, height_scale, football_position}]}]
@@ -168,17 +169,22 @@ func report_contact(outcome: String, detail: Dictionary = {}) -> void:
 				scores[0], scores[1], MAX_REPS])
 			print("[TeamMatch] ", log_lines[-1])
 
-## Resolve a jump ball from the two girls' stat lines: the catch is a
-## hands/agility contest (Catch proxy = Agility + Power off the 7-stat
-## line). A razor-thin margin is a dead ball — nobody secures it.
+## A jump ball, judged off the shared core (STATS_SYSTEM.md Part 2):
+## Mitts / Catch-Hands is the stat - reach and holding on through
+## contact - with Shake / Agility as the get-there share. (This
+## replaces the old Agility + Power proxy the 7-stat line forced.)
+## Static and seedless so the headless test can check the pure math.
+static func jump_ball_points(stats: Dictionary) -> int:
+	return int(stats.get("Catch", 0)) + int(round(float(stats.get("Agility", 0)) * 0.5))
+
+## Resolve a jump ball from the two girls' stat lines. A razor-thin
+## margin is a dead ball — nobody secures it.
 ## Returns "catch" | "stop" | "dead".
 func resolve_jump_ball() -> String:
 	var atk := girl_stats(String(_pairing["attacker"].get("name", "")))
 	var def := girl_stats(String(_pairing["defender"].get("name", "")))
-	var atk_catch := int(atk.get("Agility", 0)) + int(atk.get("Power", 0)) \
-		+ _rng.randi_range(-12, 12)
-	var def_catch := int(def.get("Agility", 0)) + int(def.get("Power", 0)) \
-		+ _rng.randi_range(-12, 12)
+	var atk_catch := jump_ball_points(atk) + _rng.randi_range(-12, 12)
+	var def_catch := jump_ball_points(def) + _rng.randi_range(-12, 12)
 	var margin := atk_catch - def_catch
 	if margin > 8:
 		return "catch"

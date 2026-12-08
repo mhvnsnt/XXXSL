@@ -24,10 +24,35 @@ const MODEL_BY_GIRL := {
 	"Malevola": "res://models/malevola.glb",
 }
 const BODY_CYCLE := [
+	# First stand-in slot is the first REAL game body: the Sk1p Lucia
+	# GLB (models/lucia_sk1p.glb, imported in-project). The older cycle
+	# entries stay behind her — their binaries are not in this project
+	# copy, so those slots still fall back to the disc + label.
+	"res://models/lucia_sk1p.glb",
 	"res://models/laura_matsuda.glb",
 	"res://models/malevola.glb",
 	"res://models/cammy.glb",
 ]
+const LUCIA_BODY_PATH := "res://models/lucia_sk1p.glb"
+## UAL1 shelf (now materialized — see modules/fighter3d/assets). Its
+## clips track Rigify DEF- bones; Lucia's MHX rig carries the same
+## base names unprefixed (plus DEF-spine/DEF-chest for the trunk), so
+## her clips are retargeted at runtime by bone-name map (below).
+const UAL1_LIBRARY: AnimationLibrary = preload("res://modules/fighter3d/assets/animations/UAL1_Standard.glb")
+const LUCIA_CLIPS := ["Idle", "Walk", "Jog_Fwd", "Hit_Chest"]
+const LUCIA_BONE_MAP := {
+	# NOTE: "DEF-hips" is deliberately NOT mapped. The first playthrough
+	# screenshot (2026-12-07) showed the UAL Idle driving her MHX hip
+	# bone into a full inversion (Rigify and MHX disagree on the hip's
+	# rest orientation by ~180 degrees): legs up, head at the disc. Her
+	# pelvis keeps its own rest orientation; the limbs animate under it.
+	"DEF-spine.002": "DEF-chest",
+	"DEF-spine.003": "DEF-chest-1",
+	"DEF-neck": "neck",
+	"DEF-head": "head",
+	"DEF-shoulder.L": "clavicle.L",
+	"DEF-shoulder.R": "clavicle.R",
+}
 # Atlanta navy / HellHounds black, with gold / hellfire accents.
 const TEAM_COLORS := [Color(0.13, 0.22, 0.48), Color(0.07, 0.07, 0.08)]
 const TEAM_ACCENTS := [Color(0.85, 0.66, 0.22), Color(1.0, 0.30, 0.11)]
@@ -71,14 +96,78 @@ var _camera: Camera3D
 var _hud: Dictionary = {}
 var _space_prev := false
 
+# --- Series + roster gate (MATCH_TYPES_AND_MODES.md §9) ---------------
+# Formats unlock per team by filled roster slots, read off LeagueData:
+#   1 girl -> duels/practice/ladder · 5 -> small-sided + series
+#   exhibition · 11+ -> full formats (Team Route Battle) · 18/18 ->
+#   league complete, season/tournament play.
+const GATE_SMALL_SIDED := 5
+const GATE_FULL_FORMAT := 11
+const GATE_LEAGUE_COMPLETE := 18
+const SERIES_TARGET := 2 # best-of-3: first to 2 match wins
+var series_active := false
+var series_wins := [0, 0]
+var series_over := false
+var _series_counted := false
+var _gate: Dictionary = {}
+var _lucia_lib: AnimationLibrary = null
+
 # ---------------------------------------------------------------- setup
 
 func _ready() -> void:
 	_parse_args()
+	_gate = _compute_gate()
+	print("[TeamBattle] roster gate: ", JSON.stringify(_gate))
 	_build_world()
 	_build_hud()
 	if human_team != -2:
 		_start_match()
+
+## Roster-gate state for the two Match 1 teams, counted live from
+## LeagueData's roster rows (team names as keyed in roster.json).
+func _compute_gate() -> Dictionary:
+	var counts := [0, 0]
+	var ld = get_node_or_null("/root/LeagueData")
+	if ld:
+		var tlist: Array = _load_lineups().get("teams", [])
+		for i in mini(2, tlist.size()):
+			var tname := String((tlist[i] as Dictionary).get("team", ""))
+			counts[i] = (ld.girls_of(tname) as Array).size()
+	return {
+		"counts": counts,
+		"small_ok": counts[0] >= GATE_SMALL_SIDED and counts[1] >= GATE_SMALL_SIDED,
+		"full_ok": counts[0] >= GATE_FULL_FORMAT and counts[1] >= GATE_FULL_FORMAT,
+		"season_ok": counts[0] >= GATE_LEAGUE_COMPLETE and counts[1] >= GATE_LEAGUE_COMPLETE,
+	}
+
+func _gate_text() -> String:
+	var c: Array = _gate.get("counts", [0, 0])
+	return "Roster gate: Alphas %d girls / HellHounds %d girls — full format %s (11+) - series %s (5+) - season %s (18/18)" % [
+		int(c[0]), int(c[1]),
+		"OPEN" if _gate.get("full_ok", false) else "LOCKED",
+		"OPEN" if _gate.get("small_ok", false) else "LOCKED",
+		"OPEN" if _gate.get("season_ok", false) else "LOCKED"]
+
+## Team-rating rollup line for the menu: football Overall of the
+## starters / full squad for both Match 1 teams, from LeagueData's
+## live rollups (league/data/team_ratings.json is the shipped
+## snapshot of the same math).
+func _ratings_text() -> String:
+	var ld = get_node_or_null("/root/LeagueData")
+	if ld == null:
+		return ""
+	var tlist: Array = _load_lineups().get("teams", [])
+	if tlist.size() < 2:
+		return ""
+	var parts: Array = []
+	for i in 2:
+		var tname := String((tlist[i] as Dictionary).get("team", ""))
+		var disp := String((tlist[i] as Dictionary).get("display_name", tname))
+		var r: Dictionary = ld.team_ratings(tname)
+		var fb: Dictionary = r.get("football", {})
+		parts.append("%s — Team Overall %d (starters %d)" % [
+			disp, int(fb.get("overall", 0)), int(fb.get("starters", 0))])
+	return "TEAM RATINGS  ·  ".join(parts)
 
 func _parse_args() -> void:
 	var args := OS.get_cmdline_user_args()
@@ -107,14 +196,48 @@ func _load_lineups() -> Dictionary:
 	return parsed if parsed is Dictionary else {}
 
 func _start_match() -> void:
+	# Roster gate (MATCH_TYPES §9): the full team format needs 11+
+	# girls available per team. With the live roster (18 / 17) this is
+	# open; if signings ever drop a team under the line the mode locks
+	# instead of fielding ghosts.
+	if not _gate.get("full_ok", false):
+		print("[TeamBattle] LOCKED by roster gate: ", JSON.stringify(_gate))
+		_banner("LOCKED — roster gate (11+ girls per team)")
+		return
 	_rng.seed = _seed
 	var ld = get_node_or_null("/root/LeagueData")
-	var stats: Dictionary = ld.stats if ld else {}
+	# The match judges off the shared 8-stat core (LeagueData's
+	# effective lines - growth and re-tunes included), not the old
+	# 7-stat FiveM-mirror subset.
+	var stats: Dictionary = ld.contact_stats() if ld else {}
 	tm = TeamMatch.new(_load_lineups(), stats, _seed)
+	_series_counted = false
 	_hud["menu"].visible = false
 	_hud["final"].visible = false
-	print("[TeamBattle] match start — mode=", human_team, " seed=", _seed)
+	# _show_final hid the in-play HUD lines; a rematch/next match
+	# restores them (name labels come back in _assign_body).
+	for k in ["score", "rep", "pairing", "force", "log"]:
+		(_hud[k] as Label).visible = true
+	print("[TeamBattle] match start — mode=", human_team, " seed=", _seed,
+		" series=", series_active, " ", series_wins)
 	_begin_rep()
+
+func _start_series(side: int) -> void:
+	series_active = true
+	series_wins = [0, 0]
+	series_over = false
+	human_team = side
+	_start_match()
+
+## REMATCH / NEXT MATCH / NEW SERIES — one flow behind the final
+## panel's advance button: same side, fresh seed, series state kept
+## (or reset once the series is decided).
+func _on_next_pressed() -> void:
+	if series_active and series_over:
+		series_wins = [0, 0]
+		series_over = false
+	_seed += 1
+	_start_match()
 
 func start_demo(seed_value: int) -> void:
 	# Entry point for the capture runner: same demo the menu offers.
@@ -228,6 +351,7 @@ func _assign_body(body: Dictionary, girl: Dictionary, team_idx: int) -> void:
 	if body["model"] != null:
 		(body["model"] as Node).queue_free()
 		body["model"] = null
+	body["anim"] = null
 	if not _model_cache.has(path):
 		_model_cache[path] = load(path)
 	var ps := _model_cache[path] as PackedScene
@@ -235,6 +359,8 @@ func _assign_body(body: Dictionary, girl: Dictionary, team_idx: int) -> void:
 		var inst := ps.instantiate()
 		body["root"].add_child(inst)
 		body["model"] = inst
+		if path == LUCIA_BODY_PATH:
+			_wire_lucia_anim(body, inst)
 	var hs := float(girl.get("height_scale", 1.0))
 	(body["root"] as Node3D).scale = Vector3.ONE * hs
 	# The disc under her feet carries the team she is fielding for.
@@ -243,6 +369,85 @@ func _assign_body(body: Dictionary, girl: Dictionary, team_idx: int) -> void:
 	dm.emission = TEAM_ACCENTS[team_idx]
 	(body["label"] as Label3D).text = girl_name
 	(body["label"] as Label3D).position.y = 2.3 * hs
+	(body["label"] as Label3D).visible = true
+
+func _find_skeleton(n: Node) -> Skeleton3D:
+	# Same policy as the hub: the body skeleton is the one with a
+	# pelvis bone, else the largest.
+	var best: Skeleton3D = null
+	var stack: Array[Node] = [n]
+	while not stack.is_empty():
+		var cur: Node = stack.pop_back()
+		if cur is Skeleton3D:
+			var s := cur as Skeleton3D
+			if s.find_bone("pelvis") != -1:
+				return s
+			if best == null or s.get_bone_count() > best.get_bone_count():
+				best = s
+		for c in cur.get_children():
+			stack.append(c)
+	return best
+
+## Build (once) the UAL1 library retargeted onto Lucia's MHX rig by
+## bone name: explicit map for the trunk/head, "strip the DEF- prefix"
+## for everything else her skeleton carries (upper_arm.L, thigh.L,
+## f_index.01.L, ...). Tracks whose bone she does not have — and the
+## source rig's root track — are dropped, never faked.
+func _build_lucia_library(skel: Skeleton3D, model: Node) -> AnimationLibrary:
+	if _lucia_lib != null:
+		return _lucia_lib
+	var lib := AnimationLibrary.new()
+	var rel := String(model.get_path_to(skel))
+	for clip in LUCIA_CLIPS:
+		if not UAL1_LIBRARY.has_animation(clip):
+			continue
+		var src := UAL1_LIBRARY.get_animation(clip)
+		var dst := Animation.new()
+		dst.length = src.length
+		dst.loop_mode = Animation.LOOP_LINEAR
+		for t in src.get_track_count():
+			var type := src.track_get_type(t)
+			if type != Animation.TYPE_POSITION_3D and type != Animation.TYPE_ROTATION_3D \
+					and type != Animation.TYPE_SCALE_3D:
+				continue
+			var path := String(src.track_get_path(t))
+			if not path.contains(":"):
+				continue
+			var bone := path.get_slice(":", path.get_slice_count(":") - 1)
+			if bone == "root":
+				continue
+			var mapped: String = LUCIA_BONE_MAP.get(bone, "")
+			if mapped == "" and bone.begins_with("DEF-"):
+				var stripped := bone.trim_prefix("DEF-")
+				if skel.find_bone(stripped) != -1:
+					mapped = stripped
+			if mapped == "" or skel.find_bone(mapped) == -1:
+				continue
+			var nt := dst.add_track(type)
+			dst.track_set_path(nt, NodePath(rel + ":" + mapped))
+			for k in src.track_get_key_count(t):
+				dst.track_insert_key(nt, src.track_get_key_time(t, k),
+					src.track_get_key_value(t, k), src.track_get_key_transition(t, k))
+		lib.add_animation(clip, dst)
+		print("[TeamBattle] Lucia retarget: ", clip, " -> ", dst.get_track_count(),
+			" tracks on her rig")
+	_lucia_lib = lib
+	return lib
+
+func _wire_lucia_anim(body: Dictionary, inst: Node) -> void:
+	var skel := _find_skeleton(inst)
+	if skel == null:
+		print("[TeamBattle] Lucia body: no Skeleton3D — UAL wiring skipped")
+		return
+	var lib := _build_lucia_library(skel, inst)
+	var ap := AnimationPlayer.new()
+	ap.name = "LuciaAnimPlayer"
+	inst.add_child(ap)
+	ap.root_node = ap.get_path_to(inst)
+	ap.add_animation_library("ual1r", lib)
+	body["anim"] = ap
+	ap.play("ual1r/Idle")
+	print("[TeamBattle] Lucia body wired with UAL clips (Idle playing)")
 
 func _set_facing(body: Dictionary, vel: Vector3) -> void:
 	if body["model"] == null or vel.length() < 0.2:
@@ -257,6 +462,13 @@ func _pose_body(body: Dictionary, running: bool, delta: float) -> void:
 		root.position.y = absf(sin(float(body["bob"]))) * 0.06
 	elif body == _atk:
 		root.position.y = 0.0
+	# The real body (Lucia) plays her retargeted UAL clips: jog while
+	# the rep runs, idle otherwise. Other bodies keep the disc bob.
+	var ap = body.get("anim")
+	if ap != null and is_instance_valid(ap):
+		var want := "ual1r/Jog_Fwd" if running else "ual1r/Idle"
+		if (ap as AnimationPlayer).current_animation != want:
+			(ap as AnimationPlayer).play(want)
 
 # ---------------------------------------------------------------- HUD
 
@@ -329,6 +541,24 @@ func _build_hud() -> void:
 			human_team = side
 			_start_match())
 		mv.add_child(b)
+	# Series play (best-of-3) — an exhibition wrapper per
+	# MATCH_TYPES_AND_MODES §9; gated at the small-sided line (5+).
+	for spec in [["SERIES — Atlanta Alphas (Best of 3)", 0],
+			["SERIES — Los Angeles HellHounds (Best of 3)", 1]]:
+		var b := Button.new()
+		b.text = spec[0]
+		b.add_theme_font_size_override("font_size", 20)
+		var side: int = spec[1]
+		b.pressed.connect(func() -> void: _start_series(side))
+		b.disabled = not _gate.get("small_ok", false)
+		mv.add_child(b)
+	var gate_note := _mk_label(mv, 14)
+	gate_note.text = _gate_text()
+	# Team-rating rollups (LeagueData.team_ratings - decision 3's
+	# Overall read at team level, live from the girls' effective lines).
+	var ratings_note := _mk_label(mv, 15)
+	ratings_note.text = _ratings_text()
+	_hud["ratings"] = ratings_note
 	var note := _mk_label(mv, 15)
 	note.text = "Steer: WASD / arrows / pad stick — Make your play: SPACE or J"
 	_hud["menu"] = menu
@@ -343,15 +573,23 @@ func _build_hud() -> void:
 	final.add_child(fv)
 	_hud["final_title"] = _mk_label(fv, 38)
 	_hud["final_detail"] = _mk_label(fv, 20)
+	_hud["final_series"] = _mk_label(fv, 20)
+	(_hud["final_series"] as Label).add_theme_color_override(
+		"font_color", Color(1.0, 0.75, 0.25))
 	var flog := _mk_label(fv, 15)
 	flog.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	flog.custom_minimum_size = Vector2(760, 0)
 	_hud["final_log"] = flog
-	var again := Button.new()
-	again.text = "PLAY AGAIN"
-	again.add_theme_font_size_override("font_size", 22)
-	again.pressed.connect(func() -> void: get_tree().reload_current_scene())
-	fv.add_child(again)
+	# One advance button, three jobs (see _on_next_pressed): REMATCH
+	# in single play, NEXT MATCH inside a series, NEW SERIES once a
+	# series is decided. (Replaces the old PLAY AGAIN scene reload,
+	# which threw the player's side away and landed back on the menu.)
+	var next_btn := Button.new()
+	next_btn.text = "REMATCH"
+	next_btn.add_theme_font_size_override("font_size", 22)
+	next_btn.pressed.connect(_on_next_pressed)
+	fv.add_child(next_btn)
+	_hud["next_btn"] = next_btn
 	var back := Button.new()
 	back.text = "BACK TO HUB"
 	back.add_theme_font_size_override("font_size", 22)
@@ -364,7 +602,10 @@ func _refresh_hud() -> void:
 	if tm == null:
 		return
 	var r := tm.result()
-	(_hud["score"] as Label).text = "%s  %d — %d  %s" % [
+	var prefix := ""
+	if series_active:
+		prefix = "SERIES %d-%d • " % [series_wins[0], series_wins[1]]
+	(_hud["score"] as Label).text = prefix + "%s  %d — %d  %s" % [
 		tm.team_display(0).to_upper(), r["scores"][0], r["scores"][1],
 		tm.team_display(1).to_upper()]
 	if _pairing.is_empty():
@@ -685,6 +926,35 @@ func _show_final() -> void:
 		title = "DRAW"
 	else:
 		title = "%s WIN" % String(r["winner_name"]).to_upper()
+	# Series bookkeeping (best-of-3): a drawn match scores no series
+	# point; the first side to SERIES_TARGET match wins takes it.
+	var series_line := ""
+	if series_active:
+		if not _series_counted:
+			_series_counted = true
+			if not r["draw"]:
+				series_wins[r["winner"]] += 1
+				if series_wins[r["winner"]] >= SERIES_TARGET:
+					series_over = true
+		if series_over:
+			title = "SERIES — %s TAKE IT %d-%d" % [
+				String(r["winner_name"]).to_upper(),
+				series_wins[0], series_wins[1]]
+			series_line = "Series final: %s %d — %d %s (best of 3)" % [
+				tm.team_display(0), series_wins[0], series_wins[1],
+				tm.team_display(1)]
+		else:
+			series_line = "Series: %s %d — %d %s (first to %d takes it)" % [
+				tm.team_display(0), series_wins[0], series_wins[1],
+				tm.team_display(1), SERIES_TARGET]
+	(_hud["final_series"] as Label).text = series_line
+	var nb := _hud["next_btn"] as Button
+	if series_active and series_over:
+		nb.text = "NEW SERIES"
+	elif series_active:
+		nb.text = "NEXT MATCH — SERIES %d-%d" % [series_wins[0], series_wins[1]]
+	else:
+		nb.text = "REMATCH"
 	# The final panel is a full-rect overlay: hide the in-play HUD lines
 	# (score / rep / pairing / force / log) so they don't print through
 	# the final text — and hide the two girls' floating 3D name labels,

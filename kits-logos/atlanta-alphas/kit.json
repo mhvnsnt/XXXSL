@@ -1,0 +1,46 @@
+{
+  "team": "Atlanta Alphas",
+  "slug": "atlanta-alphas",
+  "colors": {
+    "home": {
+      "fabric": "#14264C",
+      "trim": "#C9A227",
+      "numbers": "#FFFFFF"
+    },
+    "away": {
+      "fabric": "#F4F4F2",
+      "trim": "#14264C",
+      "numbers": "#C9A227"
+    },
+    "accent": "#8A9199"
+  },
+  "fonts": "Archivo Black / Oswald (proposed)",
+  "logo": {
+    "primary": "logo_primary.png",
+    "secondary": "logo_secondary_monogram.png",
+    "source": "generated",
+    "original": "generated in kits-logos build (SVG source: logo_primary.svg)"
+  },
+  "pieces": [
+    "home_jersey_standard.png",
+    "home_jersey_tied.png",
+    "home_jersey_crop.png",
+    "home_jersey_longsleeve.png",
+    "home_pads_top.png",
+    "home_shorts.png",
+    "home_short_tights.png",
+    "away_jersey_standard.png",
+    "away_jersey_tied.png",
+    "away_jersey_crop.png",
+    "away_jersey_longsleeve.png",
+    "away_pads_top.png",
+    "away_shorts.png",
+    "away_short_tights.png"
+  ],
+  "decals": [
+    "decals_home.png",
+    "decals_away.png"
+  ],
+  "layers_note": "Pieces are separate layered textures (jersey standard/tied/crop/longsleeve, pads top, shorts, short tights) in home+away colourways for PER_PLAYER_IDENTITY composition; per-girl fitting is the attire lane's job.",
+  "note": "Logo GENERATED this pass: no logo file existed anywhere (only a generation-metadata JSON in logos/). Navy/gold star shield per TEAM_IDENTITY."
+}

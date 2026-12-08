@@ -1,5 +1,5 @@
 {
- "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team.",
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team. Her own wardrobe pieces are registered in piece_library as originals (source=original) plus team reskins (source=reskin-of-<piece>) per the boss rule of 2026-12-08.",
  "girl": "Menat",
  "slug": "menat",
  "team": "Florida Fighters",
@@ -58,7 +58,8 @@
     "Menat Glove",
     "CP_Menat Crown"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "crowns",
@@ -68,13 +69,575 @@
     "Menat Crown 1",
     "Menat Crown 2"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   }
  ],
  "flags": [
   "ND_LICENCE: CC BY-NC-ND \u2014 attire DATA only this pass; no exports, no renders; cannot ship without maker permission"
  ],
  "data_only": true,
+ "piece_library": [
+  {
+   "piece_id": "menat_suit",
+   "objects": [
+    "Menat Suit"
+   ],
+   "from_attires": [
+    "fortune_teller"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "menat_suit__reskin_team",
+     "source": "reskin-of-menat_suit",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "menat_suit__reskin_alt",
+     "source": "reskin-of-menat_suit",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "menat_suit_top",
+   "objects": [
+    "Menat Suit Top"
+   ],
+   "from_attires": [
+    "fortune_teller"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "menat_suit_top__reskin_team",
+     "source": "reskin-of-menat_suit_top",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "menat_suit_top__reskin_alt",
+     "source": "reskin-of-menat_suit_top",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "menat_suit_bottom1",
+   "objects": [
+    "Menat Suit Bottom1"
+   ],
+   "from_attires": [
+    "fortune_teller"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "menat_suit_bottom1__reskin_team",
+     "source": "reskin-of-menat_suit_bottom1",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "menat_suit_bottom1__reskin_alt",
+     "source": "reskin-of-menat_suit_bottom1",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "menat_legging",
+   "objects": [
+    "Menat Legging"
+   ],
+   "from_attires": [
+    "fortune_teller"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "menat_legging__reskin_team",
+     "source": "reskin-of-menat_legging",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "menat_legging__reskin_alt",
+     "source": "reskin-of-menat_legging",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "menat_arm_shaw",
+   "objects": [
+    "Menat Arm Shaw"
+   ],
+   "from_attires": [
+    "fortune_teller"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "menat_arm_shaw__reskin_team",
+     "source": "reskin-of-menat_arm_shaw",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "menat_arm_shaw__reskin_alt",
+     "source": "reskin-of-menat_arm_shaw",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "cp_menat_cloth_01",
+   "objects": [
+    "CP_Menat Cloth 01"
+   ],
+   "from_attires": [
+    "fortune_teller"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "cp_menat_cloth_01__reskin_team",
+     "source": "reskin-of-cp_menat_cloth_01",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "cp_menat_cloth_01__reskin_alt",
+     "source": "reskin-of-cp_menat_cloth_01",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "cp_menat_cloth_02",
+   "objects": [
+    "CP_Menat Cloth 02"
+   ],
+   "from_attires": [
+    "fortune_teller"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "cp_menat_cloth_02__reskin_team",
+     "source": "reskin-of-cp_menat_cloth_02",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "cp_menat_cloth_02__reskin_alt",
+     "source": "reskin-of-cp_menat_cloth_02",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "menat_belt",
+   "objects": [
+    "Menat Belt"
+   ],
+   "from_attires": [
+    "fortune_teller"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "menat_belt__reskin_team",
+     "source": "reskin-of-menat_belt",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "menat_belt__reskin_alt",
+     "source": "reskin-of-menat_belt",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "menat_collar",
+   "objects": [
+    "Menat Collar"
+   ],
+   "from_attires": [
+    "fortune_teller"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "menat_collar__reskin_team",
+     "source": "reskin-of-menat_collar",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "menat_collar__reskin_alt",
+     "source": "reskin-of-menat_collar",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "menat_glove",
+   "objects": [
+    "Menat Glove"
+   ],
+   "from_attires": [
+    "fortune_teller"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "menat_glove__reskin_team",
+     "source": "reskin-of-menat_glove",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "menat_glove__reskin_alt",
+     "source": "reskin-of-menat_glove",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "cp_menat_crown",
+   "objects": [
+    "CP_Menat Crown"
+   ],
+   "from_attires": [
+    "fortune_teller"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "cp_menat_crown__reskin_team",
+     "source": "reskin-of-cp_menat_crown",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "cp_menat_crown__reskin_alt",
+     "source": "reskin-of-cp_menat_crown",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "menat_crown_1",
+   "objects": [
+    "Menat Crown 1"
+   ],
+   "from_attires": [
+    "crowns"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "menat_crown_2",
+   "objects": [
+    "Menat Crown 2"
+   ],
+   "from_attires": [
+    "crowns"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  }
+ ],
+ "piece_library_rule": "Boss rule (2026-12-08): a model's own wardrobe pieces are first-class bases \u2014 each piece already fits her, so it is registered in her personal piece library in two forms: the ORIGINAL (source=original, selectable as-is, never modified) and RESKINNED variants (source=reskin-of-<piece>) in her team kit colours/wordmark/decals, plus an alt colourway. All forms stay selectable alongside the shared uniform set and accessories.",
+ "reskin_status": "generated \u2014 team reskin + alt colourway for every reskin-eligible piece",
+ "reskin_attires": [
+  {
+   "id": "fortune_teller__team_reskin",
+   "label": "Fortune Teller Outfit \u2014 Team Reskin",
+   "source": "reskin-of-fortune_teller",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/fighting_home",
+    "primary": "#D92323",
+    "numbers": "#FFFFFF",
+    "trim": "#F2B705",
+    "alt": "#2456C8"
+   },
+   "pieces": [
+    "menat_suit__reskin_team",
+    "menat_suit_top__reskin_team",
+    "menat_suit_bottom1__reskin_team",
+    "menat_legging__reskin_team",
+    "menat_arm_shaw__reskin_team",
+    "cp_menat_cloth_01__reskin_team",
+    "cp_menat_cloth_02__reskin_team",
+    "menat_belt__reskin_team",
+    "menat_collar__reskin_team",
+    "menat_glove__reskin_team",
+    "cp_menat_crown__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  }
+ ],
+ "selectable_summary": {
+  "original_attires": 2,
+  "original_pieces": 13,
+  "reskin_variants": 22,
+  "reskin_attires": 1,
+  "uniform": 1,
+  "pending_pieces": 0
+ },
  "bikini": {
   "status": "missing_from_source",
   "note": "No bikini layer in her file \u2014 flagged for the kit build."

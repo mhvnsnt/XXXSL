@@ -1,0 +1,171 @@
+{
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team.",
+ "girl": "Mei",
+ "slug": "mei",
+ "team": "Cairo Sphinxes",
+ "team_status": "assigned",
+ "maker": "gorodork",
+ "licence": "(SmutBase listing; see manifest)",
+ "source_file": "~/workspace/xxxsl-acquisition/mei/Mei_definitive.blend",
+ "measurements": {
+  "height_m": 1.5771,
+  "measurement_basis": "blend units treated as metres (DAZ-standard export)",
+  "chest_circ_m": 1.1968,
+  "waist_circ_m": 0.8679,
+  "hip_circ_m": 1.1994
+ },
+ "fit_method": "Per-model: tape values are section hulls of her own body mesh (inspect_girl.py); the uniform kit is lofted from her own mesh cross-sections at build time \u2014 no uniform scaling is used anywhere.",
+ "default_attire": {
+  "id": "d0",
+  "label": "D0 \u2014 Default (bare body + hair)",
+  "rule": "League default: bare body (layer 0) + hair + tattoos where the source has them; every other layer OFF.",
+  "body_objects": [
+   "Body",
+   "Eye.L",
+   "Eye.R",
+   "Teeth_Lower",
+   "Teeth_Upper",
+   "Tongue",
+   "Pubic_Hair"
+  ],
+  "hair": {
+   "style": "default",
+   "objects": [
+    "Hair"
+   ]
+  },
+  "tattoos": "none present as a separate layer in her file"
+ },
+ "hair_variants": [
+  {
+   "style": "default",
+   "objects": [
+    "Hair"
+   ]
+  },
+  {
+   "style": "pajamei (Pajamas set hair)",
+   "objects": [
+    "Pajamei_Hair"
+   ]
+  }
+ ],
+ "attires": [
+  {
+   "id": "default_parka",
+   "label": "Default (Parka Set)",
+   "kind": "source",
+   "layers_on": [
+    "Default_Outfit",
+    "Default_Pants",
+    "Default_Boots",
+    "Default_Gloves",
+    "Default_Belts",
+    "Default_Neckfur",
+    "Default_Arms",
+    "Default_Backpack",
+    "Default_Glasses",
+    "HairPin"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "gym",
+   "label": "Gym",
+   "kind": "source",
+   "layers_on": [
+    "Gym_Top",
+    "Gym_Shorts",
+    "Gym_Socks",
+    "Gym_Gloves"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "micro_bikini",
+   "label": "Micro Bikini",
+   "kind": "bikini",
+   "layers_on": [
+    "Micro_Bikini_Top",
+    "Micro_Bikini_Bottom",
+    "Micro_Aviator",
+    "Micro_Bracelet",
+    "Micro_Flipflops",
+    "Micro_Nails"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "pajamas",
+   "label": "Pajamas",
+   "kind": "source",
+   "layers_on": [
+    "Pajamas_Shirt",
+    "Pajamas_Shorts"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "sexy_dress",
+   "label": "Sexy Dress",
+   "kind": "source",
+   "layers_on": [
+    "Sexy_Dress",
+    "Sexy_Panty",
+    "Sexy_Shoes",
+    "Sexy_Handbag",
+    "Sexy_Pearl_Earrings",
+    "Sexy_Pearl_Necklace",
+    "Sexy_Bracelet",
+    "Sexy_Glasses",
+    "Sexy_Nails"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  }
+ ],
+ "flags": [],
+ "data_only": false,
+ "bikini": {
+  "status": "own_layer",
+  "attire_id": "micro_bikini"
+ },
+ "excluded_from_build": "Gym_Weight_Bar is a held prop, not a worn layer \u2014 excluded from the Gym attire.",
+ "uniform": {
+  "team": "Cairo Sphinxes",
+  "kit_ref": {
+   "kit_dir": "builds/kits/overwatch_home",
+   "primary": "#F99E1A",
+   "numbers": "#FFFFFF",
+   "trim": "#3A3A3A"
+  },
+  "kit_source": "Team kit textures/pattern live in the repo kit folder (FiveM stream set + design spec UNIFORM_WARDROBE.md); the Godot-side kit is lofted per girl from her own sections (see fit_method).",
+  "variation": {
+   "top_style": "tied-up shirt",
+   "bottom_style": "short tights",
+   "pads": "full pads",
+   "arm_sleeve": "none",
+   "gloves": "no gloves",
+   "wrist_tape": false,
+   "elbow_pads": true,
+   "helmet": "speed-style",
+   "visor": "none",
+   "mouthpiece": "coloured",
+   "accessories": [
+    "earrings"
+   ],
+   "face_paint": false,
+   "_seed_round": 0
+  },
+  "variation_rule": "Per PER_PLAYER_IDENTITY.md: same team colours and jersey family for everyone; the variation profile is hers alone (deterministic, sha256-seeded by slug, unique within the team)."
+ },
+ "export": {
+  "status": "verified",
+  "glb": "models/attires/mei_attires.glb",
+  "glb_bytes": 21811256,
+  "sha256_16": "7586a3f198566f51",
+  "mesh_nodes": 44,
+  "layers_present": 40,
+  "layers_wanted": 40,
+  "missing": []
+ }
+}

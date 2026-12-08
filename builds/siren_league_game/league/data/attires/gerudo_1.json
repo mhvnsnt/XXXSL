@@ -1,5 +1,5 @@
 {
- "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team.",
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team. Her own wardrobe pieces are registered in piece_library as originals (source=original) plus team reskins (source=reskin-of-<piece>) per the boss rule of 2026-12-08.",
  "girl": "Savera (Gerudo 1, adoption record)",
  "slug": "gerudo_1",
  "team": "Sleepy Hollow Mythics",
@@ -61,13 +61,559 @@
     "SeeThrough__Mt_SeeThrough",
     "Sword_L__Mt_Sword"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   }
  ],
  "flags": [
   "ANATOMY_CLASS_B: complete body under separate clothing but no genital anatomy in the file (D0_CHECKS.md) \u2014 D0 data built; gens component build required before nude use"
  ],
  "data_only": false,
+ "piece_library": [
+  {
+   "piece_id": "acce_parts_mt_metal_alpha",
+   "objects": [
+    "Acce_Parts__Mt_Metal_Alpha"
+   ],
+   "from_attires": [
+    "gerudo_pack_outfit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "acce_parts_mt_metal_alpha__reskin_team",
+     "source": "reskin-of-acce_parts_mt_metal_alpha",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#1E3A2A",
+      "numbers": "#F2E8CF",
+      "trim": "#E8762C"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "acce_parts_mt_metal_alpha__reskin_alt",
+     "source": "reskin-of-acce_parts_mt_metal_alpha",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#E8762C",
+      "numbers": "#F2E8CF",
+      "trim": "#1E3A2A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "arm_armor_parts_mt_metal",
+   "objects": [
+    "Arm_Armor_Parts__Mt_Metal"
+   ],
+   "from_attires": [
+    "gerudo_pack_outfit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "arm_armor_parts_mt_metal__reskin_team",
+     "source": "reskin-of-arm_armor_parts_mt_metal",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#1E3A2A",
+      "numbers": "#F2E8CF",
+      "trim": "#E8762C"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "arm_armor_parts_mt_metal__reskin_alt",
+     "source": "reskin-of-arm_armor_parts_mt_metal",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#E8762C",
+      "numbers": "#F2E8CF",
+      "trim": "#1E3A2A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "arm_gaiter_mt_cloth",
+   "objects": [
+    "Arm_Gaiter__Mt_Cloth"
+   ],
+   "from_attires": [
+    "gerudo_pack_outfit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "arm_gaiter_mt_cloth__reskin_team",
+     "source": "reskin-of-arm_gaiter_mt_cloth",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#1E3A2A",
+      "numbers": "#F2E8CF",
+      "trim": "#E8762C"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "arm_gaiter_mt_cloth__reskin_alt",
+     "source": "reskin-of-arm_gaiter_mt_cloth",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#E8762C",
+      "numbers": "#F2E8CF",
+      "trim": "#1E3A2A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "armring_mt_metal",
+   "objects": [
+    "ArmRing__Mt_Metal"
+   ],
+   "from_attires": [
+    "gerudo_pack_outfit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "armring_mt_metal__reskin_team",
+     "source": "reskin-of-armring_mt_metal",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#1E3A2A",
+      "numbers": "#F2E8CF",
+      "trim": "#E8762C"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "armring_mt_metal__reskin_alt",
+     "source": "reskin-of-armring_mt_metal",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#E8762C",
+      "numbers": "#F2E8CF",
+      "trim": "#1E3A2A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "armring_pattern_mt_metal_alpha",
+   "objects": [
+    "ArmRing_Pattern__Mt_Metal_Alpha"
+   ],
+   "from_attires": [
+    "gerudo_pack_outfit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "armring_pattern_mt_metal_alpha__reskin_team",
+     "source": "reskin-of-armring_pattern_mt_metal_alpha",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#1E3A2A",
+      "numbers": "#F2E8CF",
+      "trim": "#E8762C"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "armring_pattern_mt_metal_alpha__reskin_alt",
+     "source": "reskin-of-armring_pattern_mt_metal_alpha",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#E8762C",
+      "numbers": "#F2E8CF",
+      "trim": "#1E3A2A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "circlet_jewelry_2_mt_gem2",
+   "objects": [
+    "Circlet_Jewelry_2__Mt_Gem2"
+   ],
+   "from_attires": [
+    "gerudo_pack_outfit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "circlet_jewelry_2_mt_gem2__reskin_team",
+     "source": "reskin-of-circlet_jewelry_2_mt_gem2",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#1E3A2A",
+      "numbers": "#F2E8CF",
+      "trim": "#E8762C"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "circlet_jewelry_2_mt_gem2__reskin_alt",
+     "source": "reskin-of-circlet_jewelry_2_mt_gem2",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#E8762C",
+      "numbers": "#F2E8CF",
+      "trim": "#1E3A2A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "faceveil_1_mt_cloth",
+   "objects": [
+    "FaceVeil_1__Mt_Cloth"
+   ],
+   "from_attires": [
+    "gerudo_pack_outfit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "faceveil_1_mt_cloth__reskin_team",
+     "source": "reskin-of-faceveil_1_mt_cloth",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#1E3A2A",
+      "numbers": "#F2E8CF",
+      "trim": "#E8762C"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "faceveil_1_mt_cloth__reskin_alt",
+     "source": "reskin-of-faceveil_1_mt_cloth",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#E8762C",
+      "numbers": "#F2E8CF",
+      "trim": "#1E3A2A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "faceveil_chain_mt_metal_alpha",
+   "objects": [
+    "FaceVeil_Chain__Mt_Metal_Alpha"
+   ],
+   "from_attires": [
+    "gerudo_pack_outfit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "faceveil_chain_mt_metal_alpha__reskin_team",
+     "source": "reskin-of-faceveil_chain_mt_metal_alpha",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#1E3A2A",
+      "numbers": "#F2E8CF",
+      "trim": "#E8762C"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "faceveil_chain_mt_metal_alpha__reskin_alt",
+     "source": "reskin-of-faceveil_chain_mt_metal_alpha",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#E8762C",
+      "numbers": "#F2E8CF",
+      "trim": "#1E3A2A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "faceveil_part_mt_metal",
+   "objects": [
+    "FaceVeil_Part__Mt_Metal"
+   ],
+   "from_attires": [
+    "gerudo_pack_outfit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "faceveil_part_mt_metal__reskin_team",
+     "source": "reskin-of-faceveil_part_mt_metal",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#1E3A2A",
+      "numbers": "#F2E8CF",
+      "trim": "#E8762C"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "faceveil_part_mt_metal__reskin_alt",
+     "source": "reskin-of-faceveil_part_mt_metal",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#E8762C",
+      "numbers": "#F2E8CF",
+      "trim": "#1E3A2A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "hair_acce_3_mt_gem1",
+   "objects": [
+    "Hair_Acce_3__Mt_Gem1"
+   ],
+   "from_attires": [
+    "gerudo_pack_outfit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "hair_acce_3_mt_gem1__reskin_team",
+     "source": "reskin-of-hair_acce_3_mt_gem1",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#1E3A2A",
+      "numbers": "#F2E8CF",
+      "trim": "#E8762C"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "hair_acce_3_mt_gem1__reskin_alt",
+     "source": "reskin-of-hair_acce_3_mt_gem1",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#E8762C",
+      "numbers": "#F2E8CF",
+      "trim": "#1E3A2A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "seethrough_mt_seethrough",
+   "objects": [
+    "SeeThrough__Mt_SeeThrough"
+   ],
+   "from_attires": [
+    "gerudo_pack_outfit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "seethrough_mt_seethrough__reskin_team",
+     "source": "reskin-of-seethrough_mt_seethrough",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#1E3A2A",
+      "numbers": "#F2E8CF",
+      "trim": "#E8762C"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "seethrough_mt_seethrough__reskin_alt",
+     "source": "reskin-of-seethrough_mt_seethrough",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#E8762C",
+      "numbers": "#F2E8CF",
+      "trim": "#1E3A2A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "sword_l_mt_sword",
+   "objects": [
+    "Sword_L__Mt_Sword"
+   ],
+   "from_attires": [
+    "gerudo_pack_outfit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "sword_l_mt_sword__reskin_team",
+     "source": "reskin-of-sword_l_mt_sword",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#1E3A2A",
+      "numbers": "#F2E8CF",
+      "trim": "#E8762C"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "sword_l_mt_sword__reskin_alt",
+     "source": "reskin-of-sword_l_mt_sword",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/mythics_home",
+      "primary": "#E8762C",
+      "numbers": "#F2E8CF",
+      "trim": "#1E3A2A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  }
+ ],
+ "piece_library_rule": "Boss rule (2026-12-08): a model's own wardrobe pieces are first-class bases \u2014 each piece already fits her, so it is registered in her personal piece library in two forms: the ORIGINAL (source=original, selectable as-is, never modified) and RESKINNED variants (source=reskin-of-<piece>) in her team kit colours/wordmark/decals, plus an alt colourway. All forms stay selectable alongside the shared uniform set and accessories.",
+ "reskin_status": "generated \u2014 team reskin + alt colourway for every reskin-eligible piece",
+ "reskin_attires": [
+  {
+   "id": "gerudo_pack_outfit__team_reskin",
+   "label": "Gerudo Pack Outfit \u2014 Team Reskin",
+   "source": "reskin-of-gerudo_pack_outfit",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/mythics_home",
+    "primary": "#1E3A2A",
+    "numbers": "#F2E8CF",
+    "trim": "#E8762C"
+   },
+   "pieces": [
+    "acce_parts_mt_metal_alpha__reskin_team",
+    "arm_armor_parts_mt_metal__reskin_team",
+    "arm_gaiter_mt_cloth__reskin_team",
+    "armring_mt_metal__reskin_team",
+    "armring_pattern_mt_metal_alpha__reskin_team",
+    "circlet_jewelry_2_mt_gem2__reskin_team",
+    "faceveil_1_mt_cloth__reskin_team",
+    "faceveil_chain_mt_metal_alpha__reskin_team",
+    "faceveil_part_mt_metal__reskin_team",
+    "hair_acce_3_mt_gem1__reskin_team",
+    "seethrough_mt_seethrough__reskin_team",
+    "sword_l_mt_sword__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  }
+ ],
+ "selectable_summary": {
+  "original_attires": 1,
+  "original_pieces": 12,
+  "reskin_variants": 24,
+  "reskin_attires": 1,
+  "uniform": 1,
+  "pending_pieces": 0
+ },
  "bikini": {
   "status": "missing_from_source",
   "note": "No bikini layer in the pack \u2014 flagged for the kit build."

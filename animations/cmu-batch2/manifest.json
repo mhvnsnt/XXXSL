@@ -2,7 +2,7 @@
  "batch": "cmu-batch2",
  "base": "quaternius-standard-female",
  "base_sha256": "d3c96c2af4423580cf8ebf07595a60f816c92280743a785e101acdfb943ebf39",
- "count": 82,
+ "count": 122,
  "clips": [
   {
    "file": "cmu_01_01_jump.glb",
@@ -740,6 +740,366 @@
    "desc": "walk",
    "sha256": "9f064e257f899c7495e68bae0f2801eb61d00edb423efea815352e809d6f61dc",
    "size": 1284796,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_08_10_walk.glb",
+   "clip": "08_10",
+   "category": "walk",
+   "desc": "walk",
+   "sha256": "77b785dd7a1fe8d2ccbd54a0ff3128719029d7bbcddcbe024e0314d97c4b946e",
+   "size": 1274364,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_08_11_walk.glb",
+   "clip": "08_11",
+   "category": "walk",
+   "desc": "slow walk/stride",
+   "sha256": "29703c445c17b63372ee1c56a2a7ee3073ee2c310ee7246427b4c5afa06e6cfa",
+   "size": 1339612,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_09_01_run.glb",
+   "clip": "09_01",
+   "category": "run",
+   "desc": "run",
+   "sha256": "2f7a85a5af4d94dc8b2bef2606f0cff2039d10b2e4dd983c5064206c6cbfe6fd",
+   "size": 1190988,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_09_02_run.glb",
+   "clip": "09_02",
+   "category": "run",
+   "desc": "run",
+   "sha256": "ce22cc0c23fa5c6325e934e9771563313c178495c71712e295f2be8f74ac8c4b",
+   "size": 1180556,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_09_03_run.glb",
+   "clip": "09_03",
+   "category": "run",
+   "desc": "run",
+   "sha256": "509ec0f0897aca3c12790d49b8da2391f563546c4ffa28122ede1cad0ab0f664",
+   "size": 1177968,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_09_04_run.glb",
+   "clip": "09_04",
+   "category": "run",
+   "desc": "run",
+   "sha256": "0ef85b40282dc21b7845f951f44f1201a218a6dbb5af211c854f4a43cd3ee751",
+   "size": 1183176,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_09_05_run.glb",
+   "clip": "09_05",
+   "category": "run",
+   "desc": "run",
+   "sha256": "a6e7dab1f597debc0e26a0e4c25e48b941d8be9de7324453b254534b20acbb84",
+   "size": 1188368,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_09_06_run.glb",
+   "clip": "09_06",
+   "category": "run",
+   "desc": "run",
+   "sha256": "1e127c8be71b14185ef8e21a7b6aca60ee34c9cb9983a5067a18f24cfb22c47a",
+   "size": 1185780,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_09_07_run.glb",
+   "clip": "09_07",
+   "category": "run",
+   "desc": "run",
+   "sha256": "b97184698be45f553a99e445d9ca4d7294425b4279acf686db73ffce35452096",
+   "size": 1185780,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_09_08_run.glb",
+   "clip": "09_08",
+   "category": "run",
+   "desc": "run",
+   "sha256": "3543b2bdb8caa318b1e9ec152ea5e7d9161f3b9f39d642f3ead45eb9613003e5",
+   "size": 1177968,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_09_09_run.glb",
+   "clip": "09_09",
+   "category": "run",
+   "desc": "run",
+   "sha256": "452b221fa811108d56e33de13d0d613c6abc71b429a0fcd356ea9c9f41d3bafc",
+   "size": 1193592,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_09_10_run.glb",
+   "clip": "09_10",
+   "category": "run",
+   "desc": "run",
+   "sha256": "a26142348346618a237c278cd94219e8beaa0a3737422ec1c0aa0f5bc8b748e2",
+   "size": 1177968,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_09_11_run.glb",
+   "clip": "09_11",
+   "category": "run",
+   "desc": "run",
+   "sha256": "5fe83c572760582e7e57630bec8c32f0eac917ac5eee7086fba2f5a4ba577edd",
+   "size": 1201404,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_09_12_walk.glb",
+   "clip": "09_12",
+   "category": "walk",
+   "desc": "navigate - walk forward, backward, sideways",
+   "sha256": "b09fe0e45a9b12042a6fb3d8b94e2f6f653eca6638a6d78bb088363dbb0db13b",
+   "size": 2344936,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_10_04_sport.glb",
+   "clip": "10_04",
+   "category": "sport",
+   "desc": "walk",
+   "sha256": "c379b13b94934aeddc0d36e04f40d6e1b51dd20deacc032470956e367f41a875",
+   "size": 1451776,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_11_01_kick.glb",
+   "clip": "11_01",
+   "category": "kick",
+   "desc": "soccer - kick ball",
+   "sha256": "bfd14deec8d7c9102eaefec25a22567a5b3f8b99c8d2bf18e7db649fe0cf5356",
+   "size": 1483024,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_12_01_walk.glb",
+   "clip": "12_01",
+   "category": "walk",
+   "desc": "walk",
+   "sha256": "6336f16e3925ad01dfb17101de8e44de99f3463de9bf18bdf9a5e2e9db36ad9f",
+   "size": 1436152,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_12_02_walk.glb",
+   "clip": "12_02",
+   "category": "walk",
+   "desc": "walk",
+   "sha256": "d86dcd556df3b937446fa0c4fd37730042a04db67b6efb8ae3a5ca13a3755caf",
+   "size": 1532488,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_12_03_walk.glb",
+   "clip": "12_03",
+   "category": "walk",
+   "desc": "walk",
+   "sha256": "215573cdd85c2d614ab2874254d9c037d10b5fd0753798fd358d3ca7e17d3aa6",
+   "size": 1462180,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_12_04_misc.glb",
+   "clip": "12_04",
+   "category": "misc",
+   "desc": "tai chi",
+   "sha256": "98e00eb70dc7b32df26b05ed345e79df45eb51ae8b531e213846d5b1884bb29d",
+   "size": 2316308,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_13_01_getup.glb",
+   "clip": "13_01",
+   "category": "getup",
+   "desc": "sit on high stool, stand up",
+   "sha256": "b55a6885217105d5785c7d4545f47fdf79a0d4a60d7e9a8302c3fbdb38578b3a",
+   "size": 2300684,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_13_02_getup.glb",
+   "clip": "13_02",
+   "category": "getup",
+   "desc": "sit on high stool, stand up",
+   "sha256": "6e1fd480b21132e2ea81f11c559d2ffced8619128c9ab2788990acfce2d80ef3",
+   "size": 2227756,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_13_03_getup.glb",
+   "clip": "13_03",
+   "category": "getup",
+   "desc": "sit on high stool, stand up",
+   "sha256": "276a2f997c4c7c3aa7b1248ba39b17df1ff68a2a54dbb209af86230a48b8eed7",
+   "size": 2305876,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_13_04_misc.glb",
+   "clip": "13_04",
+   "category": "misc",
+   "desc": "sit on stepstool, chin in hand",
+   "sha256": "47c08a0cb2f0c7648221805ff9c0dbe56bc2cd6307bfb191128d2a68bb9dada8",
+   "size": 2334536,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_13_05_getup.glb",
+   "clip": "13_05",
+   "category": "getup",
+   "desc": "sit on stepstool, hands against chin, fidget, stand up",
+   "sha256": "a6a0671cd3f214a7d1deb7be223b15641b06560821191d553da90a2d5aad821a",
+   "size": 2243380,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_13_06_getup.glb",
+   "clip": "13_06",
+   "category": "getup",
+   "desc": "sit on stepstool, hands against chin, elbow out, stand up",
+   "sha256": "20a2fd2373d8596578d56bf82ddf6c6f466f5c384ebac8d7b175d8e3510e2b10",
+   "size": 2246000,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_13_07_misc.glb",
+   "clip": "13_07",
+   "category": "misc",
+   "desc": "unscrew bottlecap, drink soda",
+   "sha256": "193d3aa0d90ba549490b4f0754b50a0a78a41ba6f2e697d1519c869648e83508",
+   "size": 2040268,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_13_08_misc.glb",
+   "clip": "13_08",
+   "category": "misc",
+   "desc": "unscrew bottlecap, drink soda, screw on bottlecap",
+   "sha256": "b62fe6450f2f550a16ad0dfb5dba00a11e5386e5bb3a49e924fd94f80c477939",
+   "size": 2139236,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_13_09_misc.glb",
+   "clip": "13_09",
+   "category": "misc",
+   "desc": "drink soda",
+   "sha256": "8a538fd2ea523223e2d7b9e1c3b504df7b2d2d0c93a6b53122e5f656c2d29e14",
+   "size": 1813720,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_13_10_jump.glb",
+   "clip": "13_10",
+   "category": "jump",
+   "desc": "jump up to grab, reach for, tiptoe",
+   "sha256": "f3712cc0d405ed22faee1aedd308b65cee5d35a0c7f7dec8a5f40a82dcbc9ed0",
+   "size": 2342348,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_13_11_jump.glb",
+   "clip": "13_11",
+   "category": "jump",
+   "desc": "forward jump",
+   "sha256": "99dc394bb0ea96463016147e3e9ffeb4d0dae0a34dd9348231e99a230dd13b2e",
+   "size": 1365844,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_13_12_jump.glb",
+   "clip": "13_12",
+   "category": "jump",
+   "desc": "jump up to grab, reach for, tiptoe",
+   "sha256": "513872dc8b7103193348562b88f7f1ac97ba643fac5f4f91610e3e5bc5ae2c92",
+   "size": 2214752,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_13_13_jump.glb",
+   "clip": "13_13",
+   "category": "jump",
+   "desc": "forward jump",
+   "sha256": "9cda0cd80efa8b57bb1908844484704652b4c6aea68a26c98ecd4450091a5045",
+   "size": 1381472,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_13_14_misc.glb",
+   "clip": "13_14",
+   "category": "misc",
+   "desc": "laugh",
+   "sha256": "89b31f4c551bd31d510cf5f53a727877fa1d84d592d9fefa1d6f4fbc83815044",
+   "size": 2147048,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_13_15_misc.glb",
+   "clip": "13_15",
+   "category": "misc",
+   "desc": "laugh",
+   "sha256": "f5bda0d2743c4fa44db9b4ca7193c1e40eac5e109d4091c6468a5fb5e204cbbb",
+   "size": 2337124,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_13_16_misc.glb",
+   "clip": "13_16",
+   "category": "misc",
+   "desc": "laugh",
+   "sha256": "d8a0f23cce1f2dad693eb770a326f54549557c2b589b507324eca3e1c65be0d7",
+   "size": 2279852,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_13_18_punch.glb",
+   "clip": "13_18",
+   "category": "punch",
+   "desc": "boxing",
+   "sha256": "0d5814b55fd04fdba033b289adddd0102deb42f42faf4da64631df933e1f5ce3",
+   "size": 2212132,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_13_19_jump.glb",
+   "clip": "13_19",
+   "category": "jump",
+   "desc": "forward jump",
+   "sha256": "9afbc0a876716e824c22da2af87985cda09cf335adefb974044431007787c3f0",
+   "size": 1373656,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_13_20_misc.glb",
+   "clip": "13_20",
+   "category": "misc",
+   "desc": "wash windows",
+   "sha256": "0b6aab40e9630b2598cbd5f830e0630079dab728a70c64201ee81637ef1a37f1",
+   "size": 2337124,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_13_21_misc.glb",
+   "clip": "13_21",
+   "category": "misc",
+   "desc": "wash windows",
+   "sha256": "bbf5300ce9990905ac03eeff844e5d0964bb466890785b0823e1d05481db3b70",
+   "size": 2277248,
    "verify": "PASS"
   }
  ]

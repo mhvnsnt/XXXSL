@@ -41,8 +41,10 @@ func _ready() -> void:
 	var roster_label: Label = hub.get_node_or_null("UI/Panel/VBox/RosterLabel")
 	check("hub RosterLabel present", roster_label != null)
 	if roster_label != null:
+		var ld = get_node_or_null("/root/LeagueData")
+		var want_prefix := "Roster loaded: %d girls" % (ld.roster.size() if ld else -1)
 		check("roster label shows live counts",
-			roster_label.text.begins_with("Roster loaded: 146 girls"),
+			roster_label.text.begins_with(want_prefix),
 			roster_label.text)
 	var tb_btn := _find_button(hub, "TEAM ROUTE BATTLE")
 	check("hub TEAM ROUTE BATTLE button present", tb_btn != null)

@@ -13,7 +13,7 @@ func check(label: String, ok: bool, detail: String = "") -> void:
 func _ready() -> void:
 	# --- League data layer ---
 	var ld = get_node("/root/LeagueData")
-	check("LeagueData roster rows", ld.roster.size() == 146, str(ld.roster.size()))
+	check("LeagueData roster rows", ld.roster.size() == 157, str(ld.roster.size())) # 157 after the 2026-12-08 signings (was 146)
 	var csv := FileAccess.get_file_as_string("res://league/data/roster.csv")
 	var csv_rows := 0
 	for line in csv.split("\n"):
@@ -22,8 +22,8 @@ func _ready() -> void:
 			csv_rows += 1
 	check("roster.csv rows == roster.json rows", csv_rows == ld.roster.size(),
 		"%d vs %d" % [csv_rows, ld.roster.size()])
-	check("LeagueData teams", ld.teams.size() == 9, str(ld.teams.size())) # roster.json carries 9 teams (was 8 at first wiring; a 9th team landed since)
-	check("LeagueData stat lines", ld.stats.size() == 36, str(ld.stats.size()))
+	check("LeagueData teams", ld.teams.size() == 11, str(ld.teams.size())) # roster.json carries 11 teams (was 9 before the 2026-12-08 roster rebuild)
+	check("LeagueData stat lines", ld.stats.size() == 103, str(ld.stats.size())) # stats.json contact set extended 36 -> 103 by gen_stat_lines.py (full 117 lines live in stat_lines.json)
 	var laura_stats: Dictionary = ld.girl_stats("Laura Matsuda")
 	check("Laura stat line", int(laura_stats.get("Grapple", 0)) == 65, str(laura_stats))
 

@@ -28,6 +28,24 @@ extends RefCounted
 const MAX_REPS := 8
 const SWAP_EVERY := 2
 const TARGET_SCORE := 5
+
+## Match formats (MATCH_TYPES_AND_MODES.md): the Route is the full
+## format above; the small-sided formats slice each team's rotation to
+## the first N girls and scale reps/target to the squad size. DUEL is
+## the 1v1 (alternating attacks, first to 2 of 3 reps), PAIRS the 2v2,
+## TRIOS the 3v3. Format ids are the CLI / menu vocabulary.
+const FORMATS := {
+	"duel": {"label": "DUEL 1v1", "girls": 1, "reps": 3, "target": 2, "swap": 1},
+	"pairs": {"label": "PAIRS 2v2", "girls": 2, "reps": 4, "target": 3, "swap": 2},
+	"trios": {"label": "TRIOS 3v3", "girls": 3, "reps": 6, "target": 4, "swap": 2},
+	"route": {"label": "ROUTE BATTLE", "girls": 0, "reps": MAX_REPS, "target": TARGET_SCORE, "swap": SWAP_EVERY},
+}
+
+var format_id := "route"
+var format_label := "ROUTE BATTLE"
+var max_reps := MAX_REPS
+var target_score := TARGET_SCORE
+var swap_every := SWAP_EVERY
 const OVERTIME_JUMP_BALLS := 5
 
 # Safety net for a girl with no stat line (every named roster girl
@@ -58,8 +76,20 @@ var _atk_ptr: Array = [0, 0] # per-team rotation pointer for attacking reps
 var _def_ptr: Array = [0, 0] # per-team rotation pointer for defending reps
 var _pairing: Dictionary = {} # the rep in play (set by start_rep)
 
-func _init(lineups: Dictionary, stats: Dictionary, rng_seed: int = 0) -> void:
-	teams = lineups.get("teams", [])
+func _init(lineups: Dictionary, stats: Dictionary, rng_seed: int = 0, fmt: String = "route") -> void:
+	format_id = fmt if FORMATS.has(fmt) else "route"
+	var spec: Dictionary = FORMATS[format_id]
+	format_label = String(spec["label"])
+	max_reps = int(spec["reps"])
+	target_score = int(spec["target"])
+	swap_every = int(spec["swap"])
+	teams = []
+	for t_v in (lineups.get("teams", []) as Array):
+		var t: Dictionary = (t_v as Dictionary).duplicate(true)
+		var n := int(spec["girls"])
+		if n > 0:
+			t["rotation"] = (t.get("rotation", []) as Array).slice(0, n)
+		teams.append(t)
 	_stats = stats
 	_rng.seed = rng_seed if rng_seed != 0 else 20261203
 
@@ -98,7 +128,7 @@ func start_rep() -> Dictionary:
 		return _pairing
 	if not overtime:
 		rep += 1
-		attacking_team = ((rep - 1) / SWAP_EVERY) % 2
+		attacking_team = ((rep - 1) / swap_every) % 2
 	var atk := _next_girl(attacking_team, "attack")
 	var def := _next_girl(1 - attacking_team, "defense")
 	_pairing = {
@@ -154,19 +184,19 @@ func report_contact(outcome: String, detail: Dictionary = {}) -> void:
 			return
 	log_lines.append(line)
 	print("[TeamMatch] ", line, " | ", scores[0], "-", scores[1])
-	if scorer >= 0 and scores[scorer] >= TARGET_SCORE:
-		_finish(scorer, "First to %d" % TARGET_SCORE)
+	if scorer >= 0 and scores[scorer] >= target_score:
+		_finish(scorer, "First to %d" % target_score)
 		return
-	if rep >= MAX_REPS:
+	if rep >= max_reps:
 		if scores[0] != scores[1]:
 			_finish(0 if scores[0] > scores[1] else 1,
-				"Most points after %d reps" % MAX_REPS)
+				"Most points after %d reps" % max_reps)
 		else:
 			overtime = true
 			ot_rep = 0
 			attacking_team = 0 # team 0 receives the first jump ball
 			log_lines.append("Tied %d-%d after %d reps — OVERTIME: sudden-death jump balls" % [
-				scores[0], scores[1], MAX_REPS])
+				scores[0], scores[1], max_reps])
 			print("[TeamMatch] ", log_lines[-1])
 
 ## A jump ball, judged off the shared core (STATS_SYSTEM.md Part 2):

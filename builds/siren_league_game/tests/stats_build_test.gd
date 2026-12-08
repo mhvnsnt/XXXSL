@@ -84,9 +84,12 @@ func _ready() -> void:
 			# +6..+20, compressed only by the 99 hard cap.
 			bands_ok = bands_ok and h <= 20 and (h >= 6 or cur + 6 >= 99)
 	check(bands_ok, "Potential headroom bands hold for every girl")
-	check(named == 103, "103 named girls covered (got %d)" % named)
-	check(gaps == 43, "43 GAP rows carry no lines (got %d)" % gaps)
-	check(ld.contact_stats().size() == 103, "contact_stats covers all 103")
+	# Counts track the live roster (117 named / 40 GAP as of the
+	# 2026-12-08 signings; was 103/43 before them). The invariant under
+	# test is coverage: every named girl has a line, no GAP row does.
+	check(named == 117, "117 named girls covered (got %d)" % named)
+	check(gaps == 40, "40 GAP rows carry no lines (got %d)" % gaps)
+	check(ld.contact_stats().size() == 117, "contact_stats covers all 117")
 
 	# ---- 2. the 36 Match 1 lines, preserved verbatim ------------------
 	var m1: Dictionary = _load_json("res://league/stats/match_001_lines.json")

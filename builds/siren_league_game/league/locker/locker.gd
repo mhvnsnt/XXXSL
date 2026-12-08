@@ -45,6 +45,7 @@ const WEARABLE := ["attire", "accessory", "gear"]
 @onready var stat_grid: GridContainer = %StatGrid
 @onready var lock_label: Label = %LockLabel
 @onready var package_box: VBoxContainer = %PackageBox
+@onready var comp_box: VBoxContainer = %CompBox
 
 var _ld # LeagueData autoload
 var _turntable: Node3D
@@ -258,6 +259,7 @@ func _show_details(pkg: Dictionary) -> void:
 	_refresh_outfit_list()
 	_build_stat_controls()
 	_build_package_tab()
+	_build_components_tab()
 	outfit_name_edit.text = String(pkg.get("display_name", "")) + " Look"
 
 func _refresh_info_bars() -> void:
@@ -937,6 +939,60 @@ func _build_package_tab() -> void:
 		_pkg_label("Belt: %s, %d stripe(s) · Gi record: %d W / %d L" % [String(bjj.get("belt", "White")), int(bjj.get("stripes", 0)), int(bjj.get("gi_wins", 0)), int(bjj.get("gi_losses", 0))])
 		_pkg_label(String(bjj.get("note", "")))
 	_pkg_label("BJJ Gi (the uniform attire for BJJ): not in her files - gi play unlocks when a gi mesh exists for her. Shown unavailable, never faked.")
+
+func _comp_label(text: String, header := false) -> void:
+	var l := Label.new()
+	l.text = text
+	l.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	if header:
+		l.add_theme_font_size_override("font_size", 16)
+		l.add_theme_color_override("font_color", Color(1, 0.85, 0.3))
+	comp_box.add_child(l)
+
+## Components tab: her recorded component applications (the physique-
+## lock record) + the full swappable library from components.json +
+## her attire file's piece-library / reskin summary (attires feed).
+func _build_components_tab() -> void:
+	for c in comp_box.get_children():
+		c.queue_free()
+	var slug := String(_focused.get("slug", ""))
+	_comp_label("HER COMPONENT APPLICATIONS", true)
+	var apps: Array = _ld.component_applications_for(slug)
+	if apps.is_empty():
+		_comp_label("None recorded for her. Applications are additive shape-key dials, proven per girl before they are recorded here (pilot: Menat).")
+	for app_v in apps:
+		var app: Dictionary = app_v
+		var comp: Dictionary = _ld.component_by_id(String(app.get("component_id", "")))
+		_comp_label("%s — dial %s at %.2f (range %s) · %s" % [
+			String(comp.get("name", app.get("component_id", ""))),
+			String(app.get("dial", "")), float(app.get("value", 0.0)),
+			str(app.get("range", [])), String(app.get("status", ""))])
+		_comp_label("  method: %s" % String(app.get("method", "")))
+	_comp_label("COMPONENT LIBRARY (%d packs)" % _ld.components.size(), true)
+	for c_v in _ld.components:
+		var c: Dictionary = c_v
+		var cats := PackedStringArray()
+		for cat_v in (c.get("category", []) as Array):
+			cats.append(String(cat_v))
+		var bases := PackedStringArray()
+		for b_v in (c.get("target_bases", []) as Array):
+			bases.append(String(b_v))
+		_comp_label("%s — %s · %s · bases %s · dial %s · %s" % [
+			String(c.get("name", "")), String(c.get("maker", "")),
+			"/".join(cats), "/".join(bases), str(c.get("dial_range", [])),
+			String(c.get("status", ""))])
+	var afile: Dictionary = _ld.attire_file_of(slug)
+	_comp_label("PIECE LIBRARY + RESKINS (her attire file)", true)
+	if afile.is_empty():
+		_comp_label("No per-girl attire file built for her yet (league/data/attires/). Her GLB attire map on the Attire tab is the record until it lands.")
+	else:
+		var sum: Dictionary = afile.get("selectable_summary", {})
+		_comp_label("Original attires: %d · original pieces: %d · reskin variants: %d · reskin attires: %d · team uniform: %d · pending pieces: %d" % [
+			int(sum.get("original_attires", 0)), int(sum.get("original_pieces", 0)),
+			int(sum.get("reskin_variants", 0)), int(sum.get("reskin_attires", 0)),
+			int(sum.get("uniform", 0)), int(sum.get("pending_pieces", 0))])
+		for ra_v in (afile.get("reskin_attires", []) as Array):
+			_comp_label("  reskin: %s" % String((ra_v as Dictionary).get("label", "")))
 
 func _on_open_creation() -> void:
 	_ld.pending_focus_slug = String(_focused.get("slug", ""))

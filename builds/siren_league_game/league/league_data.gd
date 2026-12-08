@@ -30,6 +30,8 @@ var custom_variants: Array = []
 var custom_teams: Dictionary = {} # team name -> Array of girl names
 var roster_overrides: Dictionary = {} # girl name -> team name
 var attire_map: Dictionary = {} # slug -> {sets, pieces, missing} (Locker)
+var attire_files: Dictionary = {} # slug -> per-girl attire file (league/data/attires/<slug>.json): piece library + reskins
+var attire_file_by_girl: Dictionary = {} # girl display name -> attire file (slug bridge: the attire lane's slugs differ from package slugs, e.g. laura vs laura_matsuda)
 var locker_profiles: Dictionary = {} # slug -> Locker state (custom_locker.json)
 var series_lock := false # STATS_SYSTEM decision 5: builds lock in a series
 var pending_focus_slug := "" # screen-to-screen girl hand-off (Locker <-> Creation)
@@ -89,12 +91,27 @@ func _ready() -> void:
 	var am: Variant = _load_json_quiet(ATTIRE_MAP_PATH)
 	if am is Dictionary:
 		attire_map = am.get("girls", {})
+	# Per-girl attire files (attire lane's feed): piece library with the
+	# original/reskin split. Loaded via the index so the Locker can show
+	# reskin variants next to the GLB-derived attire map.
+	var aidx: Variant = _load_json_quiet("res://league/data/attires/index.json")
+	if aidx is Dictionary:
+		for entry_v in (aidx.get("girls", []) as Array):
+			var slug := String((entry_v as Dictionary).get("slug", ""))
+			if slug == "":
+				continue
+			var af: Variant = _load_json_quiet("res://league/data/attires/%s.json" % slug)
+			if af is Dictionary:
+				attire_files[slug] = af
+				var gname := String((af as Dictionary).get("girl", ""))
+				if gname != "":
+					attire_file_by_girl[gname] = af
 	var lk: Variant = _load_json_quiet(CUSTOM_LOCKER_PATH)
 	if lk is Dictionary:
 		locker_profiles = lk.get("girls", {})
 		series_lock = bool(lk.get("series_lock", false))
 	_rebuild_teams()
-	print("LeagueData: roster=%d teams=%d stat_lines=%d contact_lines=%d packages=%d variants=%d custom_teams=%d attire_girls=%d locker_profiles=%d growth_profiles=%d morph_profiles=%d morph_packs=%d components=%d" % [roster.size(), teams.size(), stat_lines.size(), stats.size(), packages.size(), custom_variants.size(), custom_teams.size(), attire_map.size(), locker_profiles.size(), growth_profiles.size(), morph_profiles.size(), morph_packs.size(), components.size()])
+	print("LeagueData: roster=%d teams=%d stat_lines=%d contact_lines=%d packages=%d variants=%d custom_teams=%d attire_girls=%d locker_profiles=%d growth_profiles=%d morph_profiles=%d morph_packs=%d components=%d attire_files=%d" % [roster.size(), teams.size(), stat_lines.size(), stats.size(), packages.size(), custom_variants.size(), custom_teams.size(), attire_map.size(), locker_profiles.size(), growth_profiles.size(), morph_profiles.size(), morph_packs.size(), components.size(), attire_files.size()])
 
 func _rebuild_teams() -> void:
 	teams.clear()
@@ -401,6 +418,34 @@ func save_roster_override(girl_name: String, team_name: String) -> bool:
 
 func attire_of(slug: String) -> Dictionary:
 	return attire_map.get(slug, {})
+
+## The per-girl attire file (piece library + reskin variants), or {}
+## when the attire lane has not built one for her yet. Falls back to
+## the girl-name bridge when the caller's slug is a package slug.
+func attire_file_of(slug: String) -> Dictionary:
+	if attire_files.has(slug):
+		return attire_files[slug]
+	var pkg: Dictionary = packages.get(slug, {})
+	var league_name := String((pkg.get("identity", {}) as Dictionary).get("league_name", ""))
+	if league_name != "" and attire_file_by_girl.has(league_name):
+		return attire_file_by_girl[league_name]
+	return {}
+
+## Recorded component applications for one girl (slug), from
+## components.json — the physique-lock record the menus read.
+func component_applications_for(slug: String) -> Array:
+	var out: Array = []
+	for app_v in component_applications:
+		if String((app_v as Dictionary).get("girl", "")) == slug:
+			out.append(app_v)
+	return out
+
+## One component pack by id, or {}.
+func component_by_id(component_id: String) -> Dictionary:
+	for c_v in components:
+		if String((c_v as Dictionary).get("id", "")) == component_id:
+			return c_v
+	return {}
 
 func locker_profile(slug: String) -> Dictionary:
 	var p: Dictionary = locker_profiles.get(slug, {})

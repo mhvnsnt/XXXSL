@@ -34,25 +34,13 @@ const BODY_CYCLE := [
 	"res://models/cammy.glb",
 ]
 const LUCIA_BODY_PATH := "res://models/lucia_sk1p.glb"
-## UAL1 shelf (now materialized — see modules/fighter3d/assets). Its
-## clips track Rigify DEF- bones; Lucia's MHX rig carries the same
-## base names unprefixed (plus DEF-spine/DEF-chest for the trunk), so
-## her clips are retargeted at runtime by bone-name map (below).
-const UAL1_LIBRARY: AnimationLibrary = preload("res://modules/fighter3d/assets/animations/UAL1_Standard.glb")
-const LUCIA_CLIPS := ["Idle", "Walk", "Jog_Fwd", "Hit_Chest"]
-const LUCIA_BONE_MAP := {
-	# NOTE: "DEF-hips" is deliberately NOT mapped. The first playthrough
-	# screenshot (2026-12-07) showed the UAL Idle driving her MHX hip
-	# bone into a full inversion (Rigify and MHX disagree on the hip's
-	# rest orientation by ~180 degrees): legs up, head at the disc. Her
-	# pelvis keeps its own rest orientation; the limbs animate under it.
-	"DEF-spine.002": "DEF-chest",
-	"DEF-spine.003": "DEF-chest-1",
-	"DEF-neck": "neck",
-	"DEF-head": "head",
-	"DEF-shoulder.L": "clavicle.L",
-	"DEF-shoulder.R": "clavicle.R",
-}
+## Lucia's GLB carries her own BAKED animation library (Idle, Walk,
+## Jog_Fwd, Hit_Chest, Run, Fall): the UAL1 clips were retargeted onto
+## her MHX rig in Blender (world-delta method, hip included) and baked
+## into the GLB itself — see defect-study/BATTLE_FIX_REPORT.md. The old
+## runtime bone-name retarget that used to live here (with the hip
+## track deliberately unmapped, which broke her movement) is gone;
+## team_battle just plays the GLB's imported AnimationPlayer.
 # Atlanta navy / HellHounds black, with gold / hellfire accents.
 const TEAM_COLORS := [Color(0.13, 0.22, 0.48), Color(0.07, 0.07, 0.08)]
 const TEAM_ACCENTS := [Color(0.85, 0.66, 0.22), Color(1.0, 0.30, 0.11)]
@@ -110,12 +98,67 @@ var series_wins := [0, 0]
 var series_over := false
 var _series_counted := false
 var _gate: Dictionary = {}
-var _lucia_lib: AnimationLibrary = null
+
+# --- Formats + practice + ladder (MATCH_TYPES_AND_MODES.md) ----------
+# format_id selects the TeamMatch format (duel 1v1 / pairs 2v2 /
+# trios 3v3 / route). The menu's format buttons set it before PLAY;
+# --format does the same from the CLI. Practice is a no-record duel.
+# The ladder is a persistent run (user://ladder.json): win a Route
+# match to climb a rung; each rung the opposing squad's core line gets
+# +2 (cap +10) and the seed rotates, arcade-style.
+var format_id := "route"
+var practice_mode := false
+const LADDER_PATH := "user://ladder.json"
+var ladder_active := false
+var ladder_rung := 1
+var ladder_record := {"rung": 1, "wins": 0, "losses": 0, "best_rung": 1}
+var _ladder_counted := false
+
+func _ladder_load() -> void:
+	if FileAccess.file_exists(LADDER_PATH):
+		var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(LADDER_PATH))
+		if parsed is Dictionary:
+			for k in ladder_record.keys():
+				if (parsed as Dictionary).has(k):
+					ladder_record[k] = int((parsed as Dictionary)[k])
+	ladder_rung = int(ladder_record.get("rung", 1))
+
+func _ladder_save() -> void:
+	var f := FileAccess.open(LADDER_PATH, FileAccess.WRITE)
+	if f:
+		f.store_string(JSON.stringify(ladder_record, "\t"))
+
+func _ladder_bonus() -> int:
+	return mini(10, (ladder_rung - 1) * 2)
+
+## The opposing (non-human) team's core lines with the ladder bonus
+## applied. Returns the stats dict TeamMatch should judge with.
+func _ladder_stats(base: Dictionary, human_side: int) -> Dictionary:
+	var bonus := _ladder_bonus()
+	if bonus <= 0 or human_side < 0:
+		return base
+	var tlist: Array = _load_lineups().get("teams", [])
+	if tlist.size() < 2:
+		return base
+	var foe := String((tlist[1 - human_side] as Dictionary).get("team", ""))
+	var ld = get_node_or_null("/root/LeagueData")
+	if ld == null:
+		return base
+	var out := base.duplicate(true)
+	for row_v in (ld.girls_of(foe) as Array):
+		var gname := String((row_v as Dictionary).get("girl", ""))
+		if out.has(gname):
+			var line: Dictionary = (out[gname] as Dictionary).duplicate(true)
+			for k in line.keys():
+				line[k] = mini(99, int(line[k]) + bonus)
+			out[gname] = line
+	return out
 
 # ---------------------------------------------------------------- setup
 
 func _ready() -> void:
 	_parse_args()
+	_ladder_load()
 	_gate = _compute_gate()
 	print("[TeamBattle] roster gate: ", JSON.stringify(_gate))
 	_build_world()
@@ -185,6 +228,15 @@ func _parse_args() -> void:
 				if i + 1 < args.size():
 					_seed = int(args[i + 1])
 					i += 1
+			"--format":
+				if i + 1 < args.size():
+					format_id = String(args[i + 1])
+					i += 1
+			"--practice":
+				practice_mode = true
+				format_id = "duel"
+			"--ladder":
+				ladder_active = true
 			"--autoquit":
 				_autoquit = true
 				Engine.time_scale = 8.0
@@ -196,13 +248,26 @@ func _load_lineups() -> Dictionary:
 	return parsed if parsed is Dictionary else {}
 
 func _start_match() -> void:
-	# Roster gate (MATCH_TYPES §9): the full team format needs 11+
-	# girls available per team. With the live roster (18 / 17) this is
-	# open; if signings ever drop a team under the line the mode locks
+	# Roster gate (MATCH_TYPES §9): each format needs its own squad
+	# size per team — the small-sided formats (duel/pairs/trios) open
+	# at 1/2/3 girls, series at 5+, the full Route format at 11+. If
+	# signings ever drop a team under a format's line the format locks
 	# instead of fielding ghosts.
-	if not _gate.get("full_ok", false):
-		print("[TeamBattle] LOCKED by roster gate: ", JSON.stringify(_gate))
-		_banner("LOCKED — roster gate (11+ girls per team)")
+	var spec: Dictionary = TeamMatch.FORMATS.get(format_id, TeamMatch.FORMATS["route"])
+	var need := int(spec["girls"])
+	var counts: Array = _gate.get("counts", [0, 0])
+	var gate_ok := true
+	if practice_mode:
+		gate_ok = counts[0] >= 1 and counts[1] >= 1
+	elif ladder_active or format_id == "route":
+		gate_ok = bool(_gate.get("full_ok", false))
+		need = GATE_FULL_FORMAT
+	elif need > 0:
+		gate_ok = counts[0] >= need and counts[1] >= need
+	if not gate_ok:
+		print("[TeamBattle] LOCKED by roster gate: ", JSON.stringify(_gate),
+			" format=", format_id, " need=", need)
+		_banner("LOCKED — roster gate (%d+ girls per team)" % need)
 		return
 	_rng.seed = _seed
 	var ld = get_node_or_null("/root/LeagueData")
@@ -210,8 +275,12 @@ func _start_match() -> void:
 	# effective lines - growth and re-tunes included), not the old
 	# 7-stat FiveM-mirror subset.
 	var stats: Dictionary = ld.contact_stats() if ld else {}
-	tm = TeamMatch.new(_load_lineups(), stats, _seed)
+	if ladder_active:
+		stats = _ladder_stats(stats, human_team)
+		print("[TeamBattle] LADDER rung ", ladder_rung, " — opposing core bonus +", _ladder_bonus())
+	tm = TeamMatch.new(_load_lineups(), stats, _seed, format_id)
 	_series_counted = false
+	_ladder_counted = false
 	_hud["menu"].visible = false
 	_hud["final"].visible = false
 	# _show_final hid the in-play HUD lines; a rematch/next match
@@ -222,11 +291,49 @@ func _start_match() -> void:
 		" series=", series_active, " ", series_wins)
 	_begin_rep()
 
+func _start_exhibition(side: int) -> void:
+	series_active = false
+	ladder_active = false
+	practice_mode = false
+	human_team = side
+	_start_match()
+
+func _format_text() -> String:
+	var spec: Dictionary = TeamMatch.FORMATS.get(format_id, TeamMatch.FORMATS["route"])
+	return "Format: %s — PLAY fields this format" % String(spec["label"])
+
+func _ladder_text() -> String:
+	return "Ladder: rung %d — record %dW / %dL — best rung %d (win to climb; the other squad gets +%d core per rung)" % [
+		int(ladder_record.get("rung", 1)), int(ladder_record.get("wins", 0)),
+		int(ladder_record.get("losses", 0)), int(ladder_record.get("best_rung", 1)),
+		_ladder_bonus()]
+
 func _start_series(side: int) -> void:
 	series_active = true
 	series_wins = [0, 0]
 	series_over = false
+	ladder_active = false
+	practice_mode = false
+	format_id = "route" # a series is always the full Route format
 	human_team = side
+	_start_match()
+
+func _start_practice(side: int) -> void:
+	series_active = false
+	ladder_active = false
+	practice_mode = true
+	format_id = "duel"
+	human_team = side
+	_start_match()
+
+func _start_ladder(side: int) -> void:
+	series_active = false
+	practice_mode = false
+	ladder_active = true
+	format_id = "route"
+	ladder_rung = int(ladder_record.get("rung", 1))
+	human_team = side
+	_seed = 20261203 + ladder_rung * 77
 	_start_match()
 
 ## REMATCH / NEXT MATCH / NEW SERIES — one flow behind the final
@@ -236,6 +343,12 @@ func _on_next_pressed() -> void:
 	if series_active and series_over:
 		series_wins = [0, 0]
 		series_over = false
+	if ladder_active:
+		# NEXT RUNG (or retry after a loss): rung/seed already updated
+		# and saved by _show_final's ladder bookkeeping.
+		_seed = 20261203 + ladder_rung * 77
+		_start_match()
+		return
 	_seed += 1
 	_start_match()
 
@@ -315,6 +428,8 @@ func _build_world() -> void:
 func _make_body(team_idx: int) -> Dictionary:
 	var root := Node3D.new()
 	add_child(root)
+	# Stand-in indicator: the solid team disc. Shown ONLY while the
+	# slot has no real body (see _assign_body).
 	var disc := MeshInstance3D.new()
 	var cyl := CylinderMesh.new()
 	cyl.top_radius = 0.55
@@ -329,6 +444,23 @@ func _make_body(team_idx: int) -> Dictionary:
 	disc.mesh = cyl
 	disc.position.y = 0.02
 	root.add_child(disc)
+	# Real-body indicator: a thin glowing ring OUTLINE on the ground
+	# (the Madden/FIFA player marker) — no filled disc under a girl
+	# who has an actual body. Hidden until a model is assigned.
+	var ring := MeshInstance3D.new()
+	var torus := TorusMesh.new()
+	torus.inner_radius = 0.50
+	torus.outer_radius = 0.62
+	torus.rings = 48
+	torus.ring_segments = 12
+	var ring_mat := StandardMaterial3D.new()
+	ring_mat.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
+	ring_mat.albedo_color = TEAM_ACCENTS[team_idx]
+	torus.material = ring_mat
+	ring.mesh = torus
+	ring.position.y = 0.06
+	ring.visible = false
+	root.add_child(ring)
 
 	var label := Label3D.new()
 	label.pixel_size = 0.008
@@ -340,7 +472,8 @@ func _make_body(team_idx: int) -> Dictionary:
 	label.position.y = 2.3
 	root.add_child(label)
 	return {"root": root, "model": null, "label": label, "bob": 0.0,
-		"disc_mat": disc_mat}
+		"disc": disc, "disc_mat": disc_mat, "ring": ring, "ring_mat": ring_mat,
+		"fell": false, "hit_t": -1.0}
 
 func _assign_body(body: Dictionary, girl: Dictionary, team_idx: int) -> void:
 	var girl_name := String(girl.get("name", "?"))
@@ -352,6 +485,8 @@ func _assign_body(body: Dictionary, girl: Dictionary, team_idx: int) -> void:
 		(body["model"] as Node).queue_free()
 		body["model"] = null
 	body["anim"] = null
+	body["fell"] = false
+	body["hit_t"] = -1.0
 	if not _model_cache.has(path):
 		_model_cache[path] = load(path)
 	var ps := _model_cache[path] as PackedScene
@@ -363,13 +498,19 @@ func _assign_body(body: Dictionary, girl: Dictionary, team_idx: int) -> void:
 			_wire_lucia_anim(body, inst)
 	var hs := float(girl.get("height_scale", 1.0))
 	(body["root"] as Node3D).scale = Vector3.ONE * hs
-	# The disc under her feet carries the team she is fielding for.
+	# Indicator follows the slot's state: a real body gets the glowing
+	# ring outline only; a stand-in keeps the solid disc + name label.
+	# Both carry the colours of the team she is fielding for.
+	var has_model: bool = body["model"] != null
+	(body["disc"] as MeshInstance3D).visible = not has_model
+	(body["ring"] as MeshInstance3D).visible = has_model
 	var dm := body["disc_mat"] as StandardMaterial3D
 	dm.albedo_color = TEAM_COLORS[team_idx]
 	dm.emission = TEAM_ACCENTS[team_idx]
+	(body["ring_mat"] as StandardMaterial3D).albedo_color = TEAM_ACCENTS[team_idx]
 	(body["label"] as Label3D).text = girl_name
 	(body["label"] as Label3D).position.y = 2.3 * hs
-	(body["label"] as Label3D).visible = true
+	(body["label"] as Label3D).visible = not has_model
 
 func _find_skeleton(n: Node) -> Skeleton3D:
 	# Same policy as the hub: the body skeleton is the one with a
@@ -388,66 +529,30 @@ func _find_skeleton(n: Node) -> Skeleton3D:
 			stack.append(c)
 	return best
 
-## Build (once) the UAL1 library retargeted onto Lucia's MHX rig by
-## bone name: explicit map for the trunk/head, "strip the DEF- prefix"
-## for everything else her skeleton carries (upper_arm.L, thigh.L,
-## f_index.01.L, ...). Tracks whose bone she does not have — and the
-## source rig's root track — are dropped, never faked.
-func _build_lucia_library(skel: Skeleton3D, model: Node) -> AnimationLibrary:
-	if _lucia_lib != null:
-		return _lucia_lib
-	var lib := AnimationLibrary.new()
-	var rel := String(model.get_path_to(skel))
-	for clip in LUCIA_CLIPS:
-		if not UAL1_LIBRARY.has_animation(clip):
-			continue
-		var src := UAL1_LIBRARY.get_animation(clip)
-		var dst := Animation.new()
-		dst.length = src.length
-		dst.loop_mode = Animation.LOOP_LINEAR
-		for t in src.get_track_count():
-			var type := src.track_get_type(t)
-			if type != Animation.TYPE_POSITION_3D and type != Animation.TYPE_ROTATION_3D \
-					and type != Animation.TYPE_SCALE_3D:
-				continue
-			var path := String(src.track_get_path(t))
-			if not path.contains(":"):
-				continue
-			var bone := path.get_slice(":", path.get_slice_count(":") - 1)
-			if bone == "root":
-				continue
-			var mapped: String = LUCIA_BONE_MAP.get(bone, "")
-			if mapped == "" and bone.begins_with("DEF-"):
-				var stripped := bone.trim_prefix("DEF-")
-				if skel.find_bone(stripped) != -1:
-					mapped = stripped
-			if mapped == "" or skel.find_bone(mapped) == -1:
-				continue
-			var nt := dst.add_track(type)
-			dst.track_set_path(nt, NodePath(rel + ":" + mapped))
-			for k in src.track_get_key_count(t):
-				dst.track_insert_key(nt, src.track_get_key_time(t, k),
-					src.track_get_key_value(t, k), src.track_get_key_transition(t, k))
-		lib.add_animation(clip, dst)
-		print("[TeamBattle] Lucia retarget: ", clip, " -> ", dst.get_track_count(),
-			" tracks on her rig")
-	_lucia_lib = lib
-	return lib
+func _find_anim_player(n: Node) -> AnimationPlayer:
+	if n is AnimationPlayer:
+		return n as AnimationPlayer
+	for c in n.get_children():
+		var found := _find_anim_player(c)
+		if found != null:
+			return found
+	return null
 
+## Wire Lucia's BAKED clips: her GLB imports with its own
+## AnimationPlayer + library (Idle / Walk / Jog_Fwd / Hit_Chest /
+## Run / Fall, retargeted onto her MHX rig in Blender). glTF carries
+## no loop flags, so the looping clips are flagged here at runtime.
 func _wire_lucia_anim(body: Dictionary, inst: Node) -> void:
-	var skel := _find_skeleton(inst)
-	if skel == null:
-		print("[TeamBattle] Lucia body: no Skeleton3D — UAL wiring skipped")
+	var ap := _find_anim_player(inst)
+	if ap == null:
+		print("[TeamBattle] Lucia body: no AnimationPlayer in GLB — anim wiring skipped")
 		return
-	var lib := _build_lucia_library(skel, inst)
-	var ap := AnimationPlayer.new()
-	ap.name = "LuciaAnimPlayer"
-	inst.add_child(ap)
-	ap.root_node = ap.get_path_to(inst)
-	ap.add_animation_library("ual1r", lib)
+	for clip in ["Idle", "Walk", "Jog_Fwd", "Run"]:
+		if ap.has_animation(clip):
+			ap.get_animation(clip).loop_mode = Animation.LOOP_LINEAR
 	body["anim"] = ap
-	ap.play("ual1r/Idle")
-	print("[TeamBattle] Lucia body wired with UAL clips (Idle playing)")
+	ap.play("Idle")
+	print("[TeamBattle] Lucia body wired with baked GLB clips (Idle playing)")
 
 func _set_facing(body: Dictionary, vel: Vector3) -> void:
 	if body["model"] == null or vel.length() < 0.2:
@@ -462,11 +567,11 @@ func _pose_body(body: Dictionary, running: bool, delta: float) -> void:
 		root.position.y = absf(sin(float(body["bob"]))) * 0.06
 	elif body == _atk:
 		root.position.y = 0.0
-	# The real body (Lucia) plays her retargeted UAL clips: jog while
-	# the rep runs, idle otherwise. Other bodies keep the disc bob.
+	# The real body (Lucia) plays her baked GLB clips: jog while the
+	# rep runs, idle otherwise. Other bodies keep the disc bob.
 	var ap = body.get("anim")
 	if ap != null and is_instance_valid(ap):
-		var want := "ual1r/Jog_Fwd" if running else "ual1r/Idle"
+		var want := "Jog_Fwd" if running else "Idle"
 		if (ap as AnimationPlayer).current_animation != want:
 			(ap as AnimationPlayer).play(want)
 
@@ -537,10 +642,30 @@ func _build_hud() -> void:
 		b.text = spec[0]
 		b.add_theme_font_size_override("font_size", 24)
 		var side: int = spec[1]
-		b.pressed.connect(func() -> void:
-			human_team = side
-			_start_match())
+		b.pressed.connect(func() -> void: _start_exhibition(side))
 		mv.add_child(b)
+	# Format select (MATCH_TYPES_AND_MODES): PLAY fields the chosen
+	# format — DUEL 1v1 / PAIRS 2v2 / TRIOS 3v3 slice the squads,
+	# ROUTE BATTLE is the full format. Each format gates on its own
+	# squad size, so the small-sided formats stay open while rosters
+	# are still filling.
+	var fmt_row := HBoxContainer.new()
+	fmt_row.add_theme_constant_override("separation", 8)
+	fmt_row.alignment = BoxContainer.ALIGNMENT_CENTER
+	mv.add_child(fmt_row)
+	for fspec in [["DUEL 1v1", "duel"], ["PAIRS 2v2", "pairs"],
+			["TRIOS 3v3", "trios"], ["ROUTE", "route"]]:
+		var fb := Button.new()
+		fb.text = fspec[0]
+		fb.add_theme_font_size_override("font_size", 18)
+		var fid: String = fspec[1]
+		fb.pressed.connect(func() -> void:
+			format_id = fid
+			(_hud["format_note"] as Label).text = _format_text())
+		fmt_row.add_child(fb)
+	var format_note := _mk_label(mv, 15)
+	format_note.text = _format_text()
+	_hud["format_note"] = format_note
 	# Series play (best-of-3) — an exhibition wrapper per
 	# MATCH_TYPES_AND_MODES §9; gated at the small-sided line (5+).
 	for spec in [["SERIES — Atlanta Alphas (Best of 3)", 0],
@@ -552,6 +677,27 @@ func _build_hud() -> void:
 		b.pressed.connect(func() -> void: _start_series(side))
 		b.disabled = not _gate.get("small_ok", false)
 		mv.add_child(b)
+	# Practice (no record, duel format) + the persistent Ladder.
+	for spec in [["PRACTICE — Atlanta Alphas (Duel)", 0],
+			["PRACTICE — Los Angeles HellHounds (Duel)", 1]]:
+		var b := Button.new()
+		b.text = spec[0]
+		b.add_theme_font_size_override("font_size", 20)
+		var side: int = spec[1]
+		b.pressed.connect(func() -> void: _start_practice(side))
+		mv.add_child(b)
+	for spec in [["LADDER — Atlanta Alphas", 0],
+			["LADDER — Los Angeles HellHounds", 1]]:
+		var b := Button.new()
+		b.text = spec[0]
+		b.add_theme_font_size_override("font_size", 20)
+		var side: int = spec[1]
+		b.pressed.connect(func() -> void: _start_ladder(side))
+		b.disabled = not _gate.get("full_ok", false)
+		mv.add_child(b)
+	var ladder_note := _mk_label(mv, 14)
+	ladder_note.text = _ladder_text()
+	_hud["ladder_note"] = ladder_note
 	var gate_note := _mk_label(mv, 14)
 	gate_note.text = _gate_text()
 	# Team-rating rollups (LeagueData.team_ratings - decision 3's
@@ -645,7 +791,7 @@ func _begin_rep() -> void:
 		_def = _make_body(1)
 	_assign_body(_atk, _pairing["attacker"], _pairing["attacker_team"])
 	_assign_body(_def, _pairing["defender"], _pairing["defender_team"])
-	# Disc colors follow the team actually fielding the girl.
+	# Indicator colors follow the team actually fielding the girl.
 	_atk_vel = Vector3.ZERO
 	_def_vel = Vector3.ZERO
 	(_atk["root"] as Node3D).position = Vector3(_rng.randf_range(-2.0, 2.0), 0, START_Z)
@@ -878,6 +1024,24 @@ func _verdict_anim(delta: float) -> void:
 	_fall = move_toward(_fall, _fall_target, delta * 3.2)
 	if _atk.is_empty():
 		return
+	var ap = _atk.get("anim")
+	if _fall_target > 0.0 and ap != null and is_instance_valid(ap) \
+			and (ap as AnimationPlayer).has_animation("Fall"):
+		# Baked-clip fall: she takes the hit (Hit_Chest), then her
+		# skeleton does the falling (Fall). The old scene-level tip
+		# would double the rotation on top of the clip, so it is
+		# skipped for bodies that carry the clip.
+		var player := ap as AnimationPlayer
+		if not bool(_atk.get("fell", false)):
+			if float(_atk.get("hit_t", -1.0)) < 0.0:
+				_atk["hit_t"] = 0.0
+				if player.has_animation("Hit_Chest"):
+					player.play("Hit_Chest")
+			_atk["hit_t"] = float(_atk["hit_t"]) + delta
+			if float(_atk["hit_t"]) >= 0.3:
+				_atk["fell"] = true
+				player.play("Fall")
+		return
 	var m := _atk["model"] as Node3D
 	if m != null:
 		m.rotation.x = -1.35 * _fall
@@ -947,9 +1111,35 @@ func _show_final() -> void:
 			series_line = "Series: %s %d — %d %s (first to %d takes it)" % [
 				tm.team_display(0), series_wins[0], series_wins[1],
 				tm.team_display(1), SERIES_TARGET]
-	(_hud["final_series"] as Label).text = series_line
+	# Ladder bookkeeping: a win climbs a rung, a loss holds the rung;
+	# either way the record persists (user://ladder.json). A draw
+	# changes nothing. Practice never touches the record.
+	var ladder_line := ""
+	if ladder_active and not _ladder_counted:
+		_ladder_counted = true
+		if r["draw"]:
+			ladder_line = "Ladder rung %d — drawn match, no climb" % ladder_rung
+		elif int(r["winner"]) == human_team:
+			ladder_record["wins"] = int(ladder_record.get("wins", 0)) + 1
+			ladder_rung += 1
+			ladder_record["rung"] = ladder_rung
+			ladder_record["best_rung"] = maxi(int(ladder_record.get("best_rung", 1)), ladder_rung)
+			ladder_line = "Ladder: WIN — you climb to rung %d (record %dW / %dL)" % [
+				ladder_rung, int(ladder_record["wins"]), int(ladder_record.get("losses", 0))]
+		else:
+			ladder_record["losses"] = int(ladder_record.get("losses", 0)) + 1
+			ladder_line = "Ladder rung %d — loss. The rung holds; run it back (record %dW / %dL)" % [
+				ladder_rung, int(ladder_record.get("wins", 0)), int(ladder_record["losses"])]
+		_ladder_save()
+		if _hud.has("ladder_note"):
+			(_hud["ladder_note"] as Label).text = _ladder_text()
+	if practice_mode:
+		ladder_line = "Practice duel — no record kept"
+	(_hud["final_series"] as Label).text = series_line if series_line != "" else ladder_line
 	var nb := _hud["next_btn"] as Button
-	if series_active and series_over:
+	if ladder_active:
+		nb.text = "NEXT RUNG %d" % ladder_rung
+	elif series_active and series_over:
 		nb.text = "NEW SERIES"
 	elif series_active:
 		nb.text = "NEXT MATCH — SERIES %d-%d" % [series_wins[0], series_wins[1]]

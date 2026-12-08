@@ -7188,6 +7188,65 @@
     "basketball": 71,
     "football": 68
    }
+  },
+  "Yennefer": {
+   "team": "Salem Witches",
+   "source": "Lane A signing-wiring 2026-12-08: generated line, plausible ratings on the STATS_SYSTEM scale (cf. Laura Matsuda shipped line structure)",
+   "body": {
+    "type": "Tall-Slim Athletic",
+    "height_scale": 1.12,
+    "evidence": "yennefer_v5.blend body 18,675 v; attire yennefer.json height 1.8783 m; FBM dials incl. Thin/Fitness/Voluptuous on the body mesh (D0_CHECKS)"
+   },
+   "positions": {
+    "basketball": "SG",
+    "football": "WR",
+    "basketball_starter": true,
+    "football_starter": true
+   },
+   "core": {
+    "Mass": 52,
+    "Power": 58,
+    "Speed": 78,
+    "Agility": 84,
+    "Catch": 74,
+    "Tackle": 55,
+    "Grapple": 60,
+    "Stamina": 82
+   },
+   "basketball": {
+    "Shot": 82,
+    "Handles": 80,
+    "Defense": 70,
+    "Rebound": 58
+   },
+   "football": {
+    "Throw": 62,
+    "Route": 84,
+    "Block": 46,
+    "BreakTackle": 60
+   },
+   "potential": {
+    "Mass": 58,
+    "Power": 66,
+    "Speed": 85,
+    "Agility": 90,
+    "Catch": 82,
+    "Tackle": 63,
+    "Grapple": 68,
+    "Stamina": 90,
+    "Shot": 89,
+    "Handles": 87,
+    "Defense": 78,
+    "Rebound": 66,
+    "Throw": 70,
+    "Route": 91,
+    "Block": 53,
+    "BreakTackle": 68
+   },
+   "overall": {
+    "basketball": 74,
+    "football": 70
+   }
   }
  }
 }

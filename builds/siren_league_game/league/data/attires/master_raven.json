@@ -1,5 +1,5 @@
 {
- "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team.",
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team. Her own wardrobe pieces are registered in piece_library as originals (source=original) plus team reskins (source=reskin-of-<piece>) per the boss rule of 2026-12-08.",
  "girl": "Master Raven",
  "slug": "master_raven",
  "team": "Florida Fighters",
@@ -115,7 +115,8 @@
     "T7 Master Raven Main Outfit - Headpiece",
     "T7 Master Raven Main Outfit - Cape"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "main_outfit_bare_arms",
@@ -128,7 +129,8 @@
     "T7 Master Raven Main Outfit - Right Collarbone",
     "T7 Master Raven Main Outfit - Headpiece"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "suit",
@@ -139,7 +141,8 @@
     "T7 Master Raven Suit Outfit - Lower",
     "T7 Master Raven Suit Outfit - Tie"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "futuristic",
@@ -149,7 +152,8 @@
     "T7 Master Raven Futuristic Outfit - Upper",
     "T7 Master Raven Futuristic Outfit - Lower"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "bikini",
@@ -163,7 +167,8 @@
     "T7 Master Raven Bikini Outfit - Necklaces",
     "T7 Master Raven Bikini Outfit - Bracelet"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "glasses",
@@ -176,7 +181,8 @@
     "Rimless Glasses",
     "Round Glasses"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "weapons",
@@ -188,7 +194,8 @@
     "T7 Master Raven Weapon - Sheath",
     "T7 Master Raven Weapon - Sword"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   }
  ],
  "flags": [
@@ -196,6 +203,1170 @@
   "PARTIAL_D0: retail game port \u2014 no nude body mesh / no genital geometry under the outfits (D0_CHECKS.md class B)"
  ],
  "data_only": true,
+ "piece_library": [
+  {
+   "piece_id": "t7_master_raven_main_outfit_body",
+   "objects": [
+    "T7 Master Raven Main Outfit - Body"
+   ],
+   "from_attires": [
+    "main_outfit",
+    "main_outfit_bare_arms"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "t7_master_raven_main_outfit_body__reskin_team",
+     "source": "reskin-of-t7_master_raven_main_outfit_body",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "t7_master_raven_main_outfit_body__reskin_alt",
+     "source": "reskin-of-t7_master_raven_main_outfit_body",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "t7_master_raven_main_outfit_arms",
+   "objects": [
+    "T7 Master Raven Main Outfit - Arms"
+   ],
+   "from_attires": [
+    "main_outfit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "t7_master_raven_main_outfit_arms__reskin_team",
+     "source": "reskin-of-t7_master_raven_main_outfit_arms",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "t7_master_raven_main_outfit_arms__reskin_alt",
+     "source": "reskin-of-t7_master_raven_main_outfit_arms",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "t7_master_raven_main_outfit_left_collarbone",
+   "objects": [
+    "T7 Master Raven Main Outfit - Left Collarbone"
+   ],
+   "from_attires": [
+    "main_outfit",
+    "main_outfit_bare_arms"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "t7_master_raven_main_outfit_left_collarbone__reskin_team",
+     "source": "reskin-of-t7_master_raven_main_outfit_left_collarbone",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "t7_master_raven_main_outfit_left_collarbone__reskin_alt",
+     "source": "reskin-of-t7_master_raven_main_outfit_left_collarbone",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "t7_master_raven_main_outfit_right_collarbone",
+   "objects": [
+    "T7 Master Raven Main Outfit - Right Collarbone"
+   ],
+   "from_attires": [
+    "main_outfit",
+    "main_outfit_bare_arms"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "t7_master_raven_main_outfit_right_collarbone__reskin_team",
+     "source": "reskin-of-t7_master_raven_main_outfit_right_collarbone",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "t7_master_raven_main_outfit_right_collarbone__reskin_alt",
+     "source": "reskin-of-t7_master_raven_main_outfit_right_collarbone",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "t7_master_raven_main_outfit_left_shoulder_guard",
+   "objects": [
+    "T7 Master Raven Main Outfit - Left Shoulder Guard"
+   ],
+   "from_attires": [
+    "main_outfit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "t7_master_raven_main_outfit_left_shoulder_guard__reskin_team",
+     "source": "reskin-of-t7_master_raven_main_outfit_left_shoulder_guard",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "t7_master_raven_main_outfit_left_shoulder_guard__reskin_alt",
+     "source": "reskin-of-t7_master_raven_main_outfit_left_shoulder_guard",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "t7_master_raven_main_outfit_right_shoulder_guard",
+   "objects": [
+    "T7 Master Raven Main Outfit - Right Shoulder Guard"
+   ],
+   "from_attires": [
+    "main_outfit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "t7_master_raven_main_outfit_right_shoulder_guard__reskin_team",
+     "source": "reskin-of-t7_master_raven_main_outfit_right_shoulder_guard",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "t7_master_raven_main_outfit_right_shoulder_guard__reskin_alt",
+     "source": "reskin-of-t7_master_raven_main_outfit_right_shoulder_guard",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "t7_master_raven_main_outfit_headpiece",
+   "objects": [
+    "T7 Master Raven Main Outfit - Headpiece"
+   ],
+   "from_attires": [
+    "main_outfit",
+    "main_outfit_bare_arms"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "t7_master_raven_main_outfit_headpiece__reskin_team",
+     "source": "reskin-of-t7_master_raven_main_outfit_headpiece",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "t7_master_raven_main_outfit_headpiece__reskin_alt",
+     "source": "reskin-of-t7_master_raven_main_outfit_headpiece",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "t7_master_raven_main_outfit_cape",
+   "objects": [
+    "T7 Master Raven Main Outfit - Cape"
+   ],
+   "from_attires": [
+    "main_outfit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "t7_master_raven_main_outfit_cape__reskin_team",
+     "source": "reskin-of-t7_master_raven_main_outfit_cape",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "t7_master_raven_main_outfit_cape__reskin_alt",
+     "source": "reskin-of-t7_master_raven_main_outfit_cape",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "t7_master_raven_main_outfit_arms_bare",
+   "objects": [
+    "T7 Master Raven Main Outfit - Arms Bare"
+   ],
+   "from_attires": [
+    "main_outfit_bare_arms"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "t7_master_raven_main_outfit_arms_bare__reskin_team",
+     "source": "reskin-of-t7_master_raven_main_outfit_arms_bare",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "t7_master_raven_main_outfit_arms_bare__reskin_alt",
+     "source": "reskin-of-t7_master_raven_main_outfit_arms_bare",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "t7_master_raven_suit_outfit_upper",
+   "objects": [
+    "T7 Master Raven Suit Outfit - Upper"
+   ],
+   "from_attires": [
+    "suit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "t7_master_raven_suit_outfit_upper__reskin_team",
+     "source": "reskin-of-t7_master_raven_suit_outfit_upper",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "t7_master_raven_suit_outfit_upper__reskin_alt",
+     "source": "reskin-of-t7_master_raven_suit_outfit_upper",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "t7_master_raven_suit_outfit_lower",
+   "objects": [
+    "T7 Master Raven Suit Outfit - Lower"
+   ],
+   "from_attires": [
+    "suit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "t7_master_raven_suit_outfit_lower__reskin_team",
+     "source": "reskin-of-t7_master_raven_suit_outfit_lower",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "t7_master_raven_suit_outfit_lower__reskin_alt",
+     "source": "reskin-of-t7_master_raven_suit_outfit_lower",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "t7_master_raven_suit_outfit_tie",
+   "objects": [
+    "T7 Master Raven Suit Outfit - Tie"
+   ],
+   "from_attires": [
+    "suit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "t7_master_raven_suit_outfit_tie__reskin_team",
+     "source": "reskin-of-t7_master_raven_suit_outfit_tie",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "t7_master_raven_suit_outfit_tie__reskin_alt",
+     "source": "reskin-of-t7_master_raven_suit_outfit_tie",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "t7_master_raven_futuristic_outfit_upper",
+   "objects": [
+    "T7 Master Raven Futuristic Outfit - Upper"
+   ],
+   "from_attires": [
+    "futuristic"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "t7_master_raven_futuristic_outfit_upper__reskin_team",
+     "source": "reskin-of-t7_master_raven_futuristic_outfit_upper",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "t7_master_raven_futuristic_outfit_upper__reskin_alt",
+     "source": "reskin-of-t7_master_raven_futuristic_outfit_upper",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "t7_master_raven_futuristic_outfit_lower",
+   "objects": [
+    "T7 Master Raven Futuristic Outfit - Lower"
+   ],
+   "from_attires": [
+    "futuristic"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "t7_master_raven_futuristic_outfit_lower__reskin_team",
+     "source": "reskin-of-t7_master_raven_futuristic_outfit_lower",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "t7_master_raven_futuristic_outfit_lower__reskin_alt",
+     "source": "reskin-of-t7_master_raven_futuristic_outfit_lower",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "t7_master_raven_bikini_outfit_bra",
+   "objects": [
+    "T7 Master Raven Bikini Outfit - Bra"
+   ],
+   "from_attires": [
+    "bikini"
+   ],
+   "kind": "bikini",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "t7_master_raven_bikini_outfit_bra__reskin_team",
+     "source": "reskin-of-t7_master_raven_bikini_outfit_bra",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "t7_master_raven_bikini_outfit_bra__reskin_alt",
+     "source": "reskin-of-t7_master_raven_bikini_outfit_bra",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "t7_master_raven_bikini_outfit_upper",
+   "objects": [
+    "T7 Master Raven Bikini Outfit - Upper"
+   ],
+   "from_attires": [
+    "bikini"
+   ],
+   "kind": "bikini",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "t7_master_raven_bikini_outfit_upper__reskin_team",
+     "source": "reskin-of-t7_master_raven_bikini_outfit_upper",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "t7_master_raven_bikini_outfit_upper__reskin_alt",
+     "source": "reskin-of-t7_master_raven_bikini_outfit_upper",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "t7_master_raven_bikini_outfit_lower",
+   "objects": [
+    "T7 Master Raven Bikini Outfit - Lower"
+   ],
+   "from_attires": [
+    "bikini"
+   ],
+   "kind": "bikini",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "t7_master_raven_bikini_outfit_lower__reskin_team",
+     "source": "reskin-of-t7_master_raven_bikini_outfit_lower",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "t7_master_raven_bikini_outfit_lower__reskin_alt",
+     "source": "reskin-of-t7_master_raven_bikini_outfit_lower",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "t7_master_raven_bikini_outfit_sandals",
+   "objects": [
+    "T7 Master Raven Bikini Outfit - Sandals"
+   ],
+   "from_attires": [
+    "bikini"
+   ],
+   "kind": "bikini",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "t7_master_raven_bikini_outfit_sandals__reskin_team",
+     "source": "reskin-of-t7_master_raven_bikini_outfit_sandals",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "t7_master_raven_bikini_outfit_sandals__reskin_alt",
+     "source": "reskin-of-t7_master_raven_bikini_outfit_sandals",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "t7_master_raven_bikini_outfit_necklaces",
+   "objects": [
+    "T7 Master Raven Bikini Outfit - Necklaces"
+   ],
+   "from_attires": [
+    "bikini"
+   ],
+   "kind": "bikini",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "t7_master_raven_bikini_outfit_necklaces__reskin_team",
+     "source": "reskin-of-t7_master_raven_bikini_outfit_necklaces",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "t7_master_raven_bikini_outfit_necklaces__reskin_alt",
+     "source": "reskin-of-t7_master_raven_bikini_outfit_necklaces",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "t7_master_raven_bikini_outfit_bracelet",
+   "objects": [
+    "T7 Master Raven Bikini Outfit - Bracelet"
+   ],
+   "from_attires": [
+    "bikini"
+   ],
+   "kind": "bikini",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "t7_master_raven_bikini_outfit_bracelet__reskin_team",
+     "source": "reskin-of-t7_master_raven_bikini_outfit_bracelet",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#D92323",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "t7_master_raven_bikini_outfit_bracelet__reskin_alt",
+     "source": "reskin-of-t7_master_raven_bikini_outfit_bracelet",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/fighting_home",
+      "primary": "#2456C8",
+      "numbers": "#FFFFFF",
+      "trim": "#F2B705",
+      "alt": "#2456C8"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "aviator_glasses",
+   "objects": [
+    "Aviator Glasses"
+   ],
+   "from_attires": [
+    "glasses"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "celeb_glasses",
+   "objects": [
+    "Celeb Glasses"
+   ],
+   "from_attires": [
+    "glasses"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "oval_glasses",
+   "objects": [
+    "Oval Glasses"
+   ],
+   "from_attires": [
+    "glasses"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "rimless_glasses",
+   "objects": [
+    "Rimless Glasses"
+   ],
+   "from_attires": [
+    "glasses"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "round_glasses",
+   "objects": [
+    "Round Glasses"
+   ],
+   "from_attires": [
+    "glasses"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "t7_master_raven_weapon_back_sheath",
+   "objects": [
+    "T7 Master Raven Weapon - Back Sheath"
+   ],
+   "from_attires": [
+    "weapons"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "t7_master_raven_weapon_back_sword",
+   "objects": [
+    "T7 Master Raven Weapon - Back Sword"
+   ],
+   "from_attires": [
+    "weapons"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "t7_master_raven_weapon_sheath",
+   "objects": [
+    "T7 Master Raven Weapon - Sheath"
+   ],
+   "from_attires": [
+    "weapons"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  },
+  {
+   "piece_id": "t7_master_raven_weapon_sword",
+   "objects": [
+    "T7 Master Raven Weapon - Sword"
+   ],
+   "from_attires": [
+    "weapons"
+   ],
+   "kind": "accessory-set",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": false,
+   "reskins": [],
+   "reskin_note": "Accessory-set piece (metal/jewellery/hard goods): kept original-only; team branding does not apply."
+  }
+ ],
+ "piece_library_rule": "Boss rule (2026-12-08): a model's own wardrobe pieces are first-class bases \u2014 each piece already fits her, so it is registered in her personal piece library in two forms: the ORIGINAL (source=original, selectable as-is, never modified) and RESKINNED variants (source=reskin-of-<piece>) in her team kit colours/wordmark/decals, plus an alt colourway. All forms stay selectable alongside the shared uniform set and accessories.",
+ "reskin_status": "generated \u2014 team reskin + alt colourway for every reskin-eligible piece",
+ "reskin_attires": [
+  {
+   "id": "main_outfit__team_reskin",
+   "label": "Main Outfit \u2014 Team Reskin",
+   "source": "reskin-of-main_outfit",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/fighting_home",
+    "primary": "#D92323",
+    "numbers": "#FFFFFF",
+    "trim": "#F2B705",
+    "alt": "#2456C8"
+   },
+   "pieces": [
+    "t7_master_raven_main_outfit_body__reskin_team",
+    "t7_master_raven_main_outfit_arms__reskin_team",
+    "t7_master_raven_main_outfit_left_collarbone__reskin_team",
+    "t7_master_raven_main_outfit_right_collarbone__reskin_team",
+    "t7_master_raven_main_outfit_left_shoulder_guard__reskin_team",
+    "t7_master_raven_main_outfit_right_shoulder_guard__reskin_team",
+    "t7_master_raven_main_outfit_headpiece__reskin_team",
+    "t7_master_raven_main_outfit_cape__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  },
+  {
+   "id": "main_outfit_bare_arms__team_reskin",
+   "label": "Main Outfit (Bare Arms variant) \u2014 Team Reskin",
+   "source": "reskin-of-main_outfit_bare_arms",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/fighting_home",
+    "primary": "#D92323",
+    "numbers": "#FFFFFF",
+    "trim": "#F2B705",
+    "alt": "#2456C8"
+   },
+   "pieces": [
+    "t7_master_raven_main_outfit_body__reskin_team",
+    "t7_master_raven_main_outfit_arms_bare__reskin_team",
+    "t7_master_raven_main_outfit_left_collarbone__reskin_team",
+    "t7_master_raven_main_outfit_right_collarbone__reskin_team",
+    "t7_master_raven_main_outfit_headpiece__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  },
+  {
+   "id": "suit__team_reskin",
+   "label": "Suit Outfit \u2014 Team Reskin",
+   "source": "reskin-of-suit",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/fighting_home",
+    "primary": "#D92323",
+    "numbers": "#FFFFFF",
+    "trim": "#F2B705",
+    "alt": "#2456C8"
+   },
+   "pieces": [
+    "t7_master_raven_suit_outfit_upper__reskin_team",
+    "t7_master_raven_suit_outfit_lower__reskin_team",
+    "t7_master_raven_suit_outfit_tie__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  },
+  {
+   "id": "futuristic__team_reskin",
+   "label": "Futuristic Outfit \u2014 Team Reskin",
+   "source": "reskin-of-futuristic",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/fighting_home",
+    "primary": "#D92323",
+    "numbers": "#FFFFFF",
+    "trim": "#F2B705",
+    "alt": "#2456C8"
+   },
+   "pieces": [
+    "t7_master_raven_futuristic_outfit_upper__reskin_team",
+    "t7_master_raven_futuristic_outfit_lower__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  },
+  {
+   "id": "bikini__team_reskin",
+   "label": "Bikini Outfit (her own bikini layer) \u2014 Team Reskin",
+   "source": "reskin-of-bikini",
+   "kind": "bikini",
+   "kit_ref": {
+    "kit_dir": "builds/kits/fighting_home",
+    "primary": "#D92323",
+    "numbers": "#FFFFFF",
+    "trim": "#F2B705",
+    "alt": "#2456C8"
+   },
+   "pieces": [
+    "t7_master_raven_bikini_outfit_bra__reskin_team",
+    "t7_master_raven_bikini_outfit_upper__reskin_team",
+    "t7_master_raven_bikini_outfit_lower__reskin_team",
+    "t7_master_raven_bikini_outfit_sandals__reskin_team",
+    "t7_master_raven_bikini_outfit_necklaces__reskin_team",
+    "t7_master_raven_bikini_outfit_bracelet__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  }
+ ],
+ "selectable_summary": {
+  "original_attires": 7,
+  "original_pieces": 29,
+  "reskin_variants": 40,
+  "reskin_attires": 5,
+  "uniform": 1,
+  "pending_pieces": 0
+ },
  "bikini": {
   "status": "own_layer",
   "attire_id": "bikini"

@@ -11,7 +11,9 @@ Evidence basis: listing/maker-level check 2026-12-07 (`D0_CHECKS.md`) + repo man
 
 ## 2. Comes with (listing/maker evidence)
 - **Body + anatomy:** bare body base with **dedicated bones for the genitals** (her listing's own feature list) — genital bones exist to drive genital geometry on the bare body. Maker standard, documented in this project's own records: Mustard's builds carry modeled, openable genitals (MustardUI genital controls documented on his models' pages; his Gen 1 line's feature list includes the nude body). MustardUI itself supports outfit switching over a persistent body (mix parts from different outfits, automatic mask + armature-layer switching). **D0 verdict: PASS at listing/maker level; mesh-level confirmation still owed (§3).**
-- **Rig:** MustardUI rig (manifest: "Blender original — maker rig (MustardUI/Rigify-class), shape keys from source"); genital bones per the listing. Bone count UNKNOWN.
+- **Rig / toolchain:** MustardUI rig (manifest: "Blender original — maker rig (MustardUI/Rigify-class), shape keys from source"); genital bones per the listing. Bone count UNKNOWN.
+- **Animations / poses shipped:** UNKNOWN — her file has not been opened on this machine (see §1/§3).
+- **Physics package shipped:** UNKNOWN — same reason.
 - **Shape keys / morphs:** present per the manifest (maker rig, shape keys from source); inventory UNKNOWN until the file is opened here.
 - **FACS / expressions:** UNKNOWN at this evidence level.
 - **Physics in file:** UNKNOWN.
@@ -30,6 +32,19 @@ Evidence basis: listing/maker-level check 2026-12-07 (`D0_CHECKS.md`) + repo man
 - **Animations:** CMU batches via the universal retarget system; UAL1 battle set.
 - **Donor features (additive, physique-locked):** the standard donor pool (expressions Valentina/Roku; physics Roku BoneDynamics standard) once her file is inspected and her own sets are inventoried.
 - **Components:** component library not yet landed in repo — PROVISIONAL.
+
+- **Physics packages we hold (addendum 2026-12-08) — slated for ALL league models** per the standing work order in `ALL_MODELS_PHYSICS_RIGGING.md` ("special physics for all models"), fetched + verified in `LANE2_PHYSICS.md` and held at `~/workspace/xxxsl-work/refetch/physics/` unless noted in-repo:
+  - **Jolt 5.5.0** (MIT) — the physics engine inside Godot 4.7: rigid bodies, ragdolls, contacts at runtime in the game.
+  - **Wiggle Bones** (Hans_Xwh Wiggle 2 refactor, Blender 5.x, GPL-3.0) — springy rigid-body bones with mesh collision; bakes to keyframes for export.
+  - **EXea Jiggle** (asnise, GPL-3.0) — spring dynamics on bone chains (hair/tails/clothes/breasts), per-layer stiffness/damping/gravity, clean bake.
+  - **Jiggle Physics for Blender** (naelstrof, GPL-3.0) — Wiggle 2 fork, Verlet solver, live viewport jiggle.
+  - **JiggleArmature** (cheece, MIT) — the original jiggle-bone tool (reference implementation).
+  - **JiggleKit Free** (mendbox, GPL-3.0) — one-click jiggle bones + weights + colliders (free edition caps: 8 bones / 250-frame bake).
+  - **Molecular+** (u3dreal, GPL-3.0) — particle solver: cloth-like sheets, springs, self-collision.
+  - **MMD 9.32 + blender_mmd_tools** — Bullet physics for PMX models, imported into Blender with rigid bodies + joints.
+  - **In-repo:** active-ragdoll addon + ragdoll demo, bounded_buoyancy (swimming), VRM spring_bone1 (hair/breast jiggle), DAZ soft-body data (Genesis 3/8/9, MHX, Rigify2), cloth_drape tool, ragdoll-kitten; plus the boss's own blend-physics-playground set (wiggle_2_ultimate, Gravity Collider bone-physics addon, auto jiggle setup script).
+  - **In-library donor setup:** Roku (gifdoozer)'s shipped BoneDynamics configuration — the donor standard these packages are tuned against. Drive targets are the league skeleton's breast bones (`SPR_L/R_Breast`, `builds/league_skeleton/`).
+  - **Her fit:** Mustard-line standard would be assessed at her layer dump; Blender-chain packages + Jolt are the slated route.
 
 ## 5. Spectrum filing
 - **Lane:** slim petite · short · **Ethnicity presentation:** East Asian — `SPECTRUM_FILING.md`, picture-judged (maker's hero render). PASS (listing/maker level; mesh confirm owed).

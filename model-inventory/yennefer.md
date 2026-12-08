@@ -11,7 +11,9 @@ Evidence basis: file-level inspection 2026-12-08 (`D0_CHECKS.md`), attire data `
 
 ## 2. Comes with (file evidence)
 - **Body + anatomy:** body mesh `Yennefer of Vengerberg 8.1_HD` (18,675 v) carries **383 shape keys including the complete genital system modeled in the body itself** (LabiaMajora/LabiaMinora full sets, Vagina Open/Gape set, Anus Open/Gape set, clitoral set, prolapse set) — no separate gens object needed. **D0 bare: PASS (file level).**
-- **Rig:** `Yennefer` MHX armature, 528 bones. Standing/Laying pose actions included.
+- **Rig / toolchain:** `Yennefer` MHX armature, 528 bones. Standing/Laying pose actions included.
+- **Animations / poses shipped:** **pose actions ship in the file: Standing and Laying poses.**
+- **Physics package shipped:** none recorded in the file.
 - **Shape keys / morphs:** 383 total. FBM body-type dials on the body mesh: BodySize, BodyTone, BodybuilderSize/Details, FitnessSize/Details, Heavy, PearFigure, Thin, Emaciated, Voluptuous, Height — plus the genital system above.
 - **FACS / expressions:** included within the 383-key set; itemized FACS count not recorded — UNKNOWN beyond presence.
 - **Physics in file:** none recorded.
@@ -30,6 +32,19 @@ Evidence basis: file-level inspection 2026-12-08 (`D0_CHECKS.md`), attire data `
 - **Animations:** CMU batches via the universal retarget system (batch 1 complete; batch 2 landing); UAL1 battle set; her own Standing/Laying poses ship in-file.
 - **Donor features (additive, physique-locked):** physics standard from Roku (gifdoozer) BoneDynamics; expression donors Valentina (207 FACS) / Roku (205). Her own 383-key set (full genital system + FBM range, CC0) makes her a clean-licence donor candidate under the harvest standard.
 - **Components:** component library not yet landed in repo — PROVISIONAL.
+
+- **Physics packages we hold (addendum 2026-12-08) — slated for ALL league models** per the standing work order in `ALL_MODELS_PHYSICS_RIGGING.md` ("special physics for all models"), fetched + verified in `LANE2_PHYSICS.md` and held at `~/workspace/xxxsl-work/refetch/physics/` unless noted in-repo:
+  - **Jolt 5.5.0** (MIT) — the physics engine inside Godot 4.7: rigid bodies, ragdolls, contacts at runtime in the game.
+  - **Wiggle Bones** (Hans_Xwh Wiggle 2 refactor, Blender 5.x, GPL-3.0) — springy rigid-body bones with mesh collision; bakes to keyframes for export.
+  - **EXea Jiggle** (asnise, GPL-3.0) — spring dynamics on bone chains (hair/tails/clothes/breasts), per-layer stiffness/damping/gravity, clean bake.
+  - **Jiggle Physics for Blender** (naelstrof, GPL-3.0) — Wiggle 2 fork, Verlet solver, live viewport jiggle.
+  - **JiggleArmature** (cheece, MIT) — the original jiggle-bone tool (reference implementation).
+  - **JiggleKit Free** (mendbox, GPL-3.0) — one-click jiggle bones + weights + colliders (free edition caps: 8 bones / 250-frame bake).
+  - **Molecular+** (u3dreal, GPL-3.0) — particle solver: cloth-like sheets, springs, self-collision.
+  - **MMD 9.32 + blender_mmd_tools** — Bullet physics for PMX models, imported into Blender with rigid bodies + joints.
+  - **In-repo:** active-ragdoll addon + ragdoll demo, bounded_buoyancy (swimming), VRM spring_bone1 (hair/breast jiggle), DAZ soft-body data (Genesis 3/8/9, MHX, Rigify2), cloth_drape tool, ragdoll-kitten; plus the boss's own blend-physics-playground set (wiggle_2_ultimate, Gravity Collider bone-physics addon, auto jiggle setup script).
+  - **In-library donor setup:** Roku (gifdoozer)'s shipped BoneDynamics configuration — the donor standard these packages are tuned against. Drive targets are the league skeleton's breast bones (`SPR_L/R_Breast`, `builds/league_skeleton/`).
+  - **Her fit:** Blender-chain packages apply at her build (her Mega Updo hair system is a natural jiggle chain); Jolt at runtime.
 
 ## 5. Spectrum filing
 - **Lane:** slim athletic · **Ethnicity presentation:** white/European — `SPECTRUM_FILING.md`, picture-judged. PASS (file), CC0.

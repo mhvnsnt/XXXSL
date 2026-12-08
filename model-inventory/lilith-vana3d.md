@@ -11,7 +11,9 @@ Evidence basis: file-level inspection 2026-12-08 (`D0_CHECKS.md`), attire data `
 
 ## 2. Comes with (file evidence)
 - **Body:** complete `Lilith_Body_Fem` (24,339 v) under a fully separate outfit. **Bare: YES. Nude-detailed: NO** (see §3).
-- **Rig:** `Lilith_RIG`, 697 bones (MHX-style, GZM widget set). Not a statue.
+- **Rig / toolchain:** `Lilith_RIG`, 697 bones (MHX-style, GZM widget set). Not a statue.
+- **Animations / poses shipped:** none recorded in the file.
+- **Physics package shipped:** none recorded in the file (breast movement is JCM keys, not simulation).
 - **Shape keys / morphs:** face FACS, breast JCMs, and Thin_Shape / Top_Squish_THICC body keys. No genital keys (see §3).
 - **FACS / expressions:** face FACS present (itemized count UNKNOWN).
 - **Physics in file:** none recorded (breast movement is JCM keys, not simulation).
@@ -32,6 +34,19 @@ Evidence basis: file-level inspection 2026-12-08 (`D0_CHECKS.md`), attire data `
 - **Animations:** CMU batches via the universal retarget system (batch 1 complete; batch 2 landing); UAL1 battle set.
 - **Donor features (additive, physique-locked):** physics standard from Roku (gifdoozer) BoneDynamics; expression depth from Valentina/Roku donors if her FACS set proves thin at wiring.
 - **Components:** component library not yet landed in repo — PROVISIONAL.
+
+- **Physics packages we hold (addendum 2026-12-08) — slated for ALL league models** per the standing work order in `ALL_MODELS_PHYSICS_RIGGING.md` ("special physics for all models"), fetched + verified in `LANE2_PHYSICS.md` and held at `~/workspace/xxxsl-work/refetch/physics/` unless noted in-repo:
+  - **Jolt 5.5.0** (MIT) — the physics engine inside Godot 4.7: rigid bodies, ragdolls, contacts at runtime in the game.
+  - **Wiggle Bones** (Hans_Xwh Wiggle 2 refactor, Blender 5.x, GPL-3.0) — springy rigid-body bones with mesh collision; bakes to keyframes for export.
+  - **EXea Jiggle** (asnise, GPL-3.0) — spring dynamics on bone chains (hair/tails/clothes/breasts), per-layer stiffness/damping/gravity, clean bake.
+  - **Jiggle Physics for Blender** (naelstrof, GPL-3.0) — Wiggle 2 fork, Verlet solver, live viewport jiggle.
+  - **JiggleArmature** (cheece, MIT) — the original jiggle-bone tool (reference implementation).
+  - **JiggleKit Free** (mendbox, GPL-3.0) — one-click jiggle bones + weights + colliders (free edition caps: 8 bones / 250-frame bake).
+  - **Molecular+** (u3dreal, GPL-3.0) — particle solver: cloth-like sheets, springs, self-collision.
+  - **MMD 9.32 + blender_mmd_tools** — Bullet physics for PMX models, imported into Blender with rigid bodies + joints.
+  - **In-repo:** active-ragdoll addon + ragdoll demo, bounded_buoyancy (swimming), VRM spring_bone1 (hair/breast jiggle), DAZ soft-body data (Genesis 3/8/9, MHX, Rigify2), cloth_drape tool, ragdoll-kitten; plus the boss's own blend-physics-playground set (wiggle_2_ultimate, Gravity Collider bone-physics addon, auto jiggle setup script).
+  - **In-library donor setup:** Roku (gifdoozer)'s shipped BoneDynamics configuration — the donor standard these packages are tuned against. Drive targets are the league skeleton's breast bones (`SPR_L/R_Breast`, `builds/league_skeleton/`).
+  - **Her fit:** Blender-chain packages apply at build (wings/tail chains included); Jolt at runtime.
 
 ## 5. Spectrum filing
 - **Lane:** VISUAL UNVERIFIED for build (head/shoulders close-up only on file — `SPECTRUM_FILING.md` §2); demon/succubus type (horns, wings, tail in-file). CONDITIONAL class B — bare body yes, smooth underneath, gens owed. CC BY.

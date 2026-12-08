@@ -1,0 +1,746 @@
+{
+ "batch": "cmu-batch2",
+ "base": "quaternius-standard-female",
+ "base_sha256": "d3c96c2af4423580cf8ebf07595a60f816c92280743a785e101acdfb943ebf39",
+ "count": 82,
+ "clips": [
+  {
+   "file": "cmu_01_01_jump.glb",
+   "clip": "01_01",
+   "category": "jump",
+   "desc": "playground - forward jumps, turn around",
+   "sha256": "f81ec9500c19b9e4993959f65ecf7827e5780b12156daacd3c67af6c072e4f6a",
+   "size": 2290252,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_01_02_misc.glb",
+   "clip": "01_02",
+   "category": "misc",
+   "desc": "playground - climb",
+   "sha256": "b0dcf50f3d4b870076d5a8e3ed8a7faf8e4b389cde12fc9a870723b7d12c73db",
+   "size": 2227756,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_01_03_misc.glb",
+   "clip": "01_03",
+   "category": "misc",
+   "desc": "playground - climb, hang, swing",
+   "sha256": "7b335ec632a488d450c48a66cc1136a142d9c05e0892c43a93632300f08d48e1",
+   "size": 2269436,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_01_04_misc.glb",
+   "clip": "01_04",
+   "category": "misc",
+   "desc": "playground - climb",
+   "sha256": "b114b8faf8d607b8e528d6790a797337d8413df4556ba2b5746a5cd7f1938177",
+   "size": 2339744,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_01_06_misc.glb",
+   "clip": "01_06",
+   "category": "misc",
+   "desc": "playground - climb, sit, dangle legs, descend",
+   "sha256": "43398abbac82ea448497b8c707d4344c2bc1208858c00bd3e661042350380c38",
+   "size": 2311100,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_01_07_jump.glb",
+   "clip": "01_07",
+   "category": "jump",
+   "desc": "playground - climb, sit, dangle legs, jump down",
+   "sha256": "f4e448109018d36e9503c48f6cf4c53d542070631ab07c928fd9e7f24b8a0bbb",
+   "size": 2240792,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_01_08_misc.glb",
+   "clip": "01_08",
+   "category": "misc",
+   "desc": "playground - climb, sit, dangle legs, rock back, lower self to ground",
+   "sha256": "163a3cd3182524eda09d5a0fd1c07f2bb67479d071760e43c944a0557f658a63",
+   "size": 2227756,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_01_09_misc.glb",
+   "clip": "01_09",
+   "category": "misc",
+   "desc": "playground - climb, hang, hold self up with arms straight, swing, drop, sit, dangle legs, go under",
+   "sha256": "8fa25aca13f407e3ae6e889e0bac4ad8c0d8d6f300501be6501dc1acacfc78f9",
+   "size": 2324120,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_01_10_misc.glb",
+   "clip": "01_10",
+   "category": "misc",
+   "desc": "playground - climb, swing, lean back, drop",
+   "sha256": "d4860eb9e0957ec12b1ee4302644ff95b1b0c1417e50e91e74a9ecbe5b618df9",
+   "size": 2311100,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_01_11_jump.glb",
+   "clip": "01_11",
+   "category": "jump",
+   "desc": "playground - climb, hang, lean over, jump down",
+   "sha256": "a315019e8126b707e373dad4affd788d41ab9a9eedc0aeda34783b096cf9e045",
+   "size": 2308496,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_01_12_misc.glb",
+   "clip": "01_12",
+   "category": "misc",
+   "desc": "playground - climb, pull up, dangle, sit, lower self to ground",
+   "sha256": "3edf05fe7b18c1fd2a44fab6bf1c408b282e686439d481b08d1a383849516708",
+   "size": 2285060,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_01_13_jump.glb",
+   "clip": "01_13",
+   "category": "jump",
+   "desc": "playground - climb, go under, jump down",
+   "sha256": "01153d6e8025cfefa15bca4d0a56bf0ec3f78723f081f22e65301d215db5c1a6",
+   "size": 2196508,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_01_14_contact.glb",
+   "clip": "01_14",
+   "category": "contact",
+   "desc": "playground - climb, jump down, dangle, legs push off against",
+   "sha256": "6d5bd960af8aa4ad4dd816df3d0fdcfffeda38ea41871b5f23b3a5bf9d4a9f24",
+   "size": 2313688,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_02_02_walk.glb",
+   "clip": "02_02",
+   "category": "walk",
+   "desc": "walk",
+   "sha256": "eed8dea6889fd9b2d19b178313b58677103f60f7f4183080c1b9d17f12af2c4e",
+   "size": 1289988,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_02_03_run.glb",
+   "clip": "02_03",
+   "category": "run",
+   "desc": "run/jog",
+   "sha256": "0b96ae598326e3898022804a52c9511fd46c2d8a157bbddef8de97f08a5c7450",
+   "size": 1206612,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_02_04_jump.glb",
+   "clip": "02_04",
+   "category": "jump",
+   "desc": "jump, balance",
+   "sha256": "b63ef91379085b97a9b9e5c4a482d36b82898805123c31ab1df4c038d996e273",
+   "size": 1410112,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_02_05_punch.glb",
+   "clip": "02_05",
+   "category": "punch",
+   "desc": "punch/strike",
+   "sha256": "f493279c50f8d7c09c1f2247988e3a8e8e22a7d6bf304f0dee8ab730218bd991",
+   "size": 2303288,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_02_06_misc.glb",
+   "clip": "02_06",
+   "category": "misc",
+   "desc": "bend over, scoop up, rise, lift arm",
+   "sha256": "2af0c686de57953aff6a4eccde4da6064eebd2a724e74b8e4bb00b85b8cfb2a6",
+   "size": 2259004,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_02_07_misc.glb",
+   "clip": "02_07",
+   "category": "misc",
+   "desc": "swordplay",
+   "sha256": "0ac7e383d5073e96c31cefd0ca9ea45f6561b4d87bd5abc568a126644e1738ea",
+   "size": 2266816,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_02_08_misc.glb",
+   "clip": "02_08",
+   "category": "misc",
+   "desc": "swordplay",
+   "sha256": "b97826147670d230df0a67fd9dc4cf66680a16f6a9ba0600bbd5e5805142cfa1",
+   "size": 2071516,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_02_09_misc.glb",
+   "clip": "02_09",
+   "category": "misc",
+   "desc": "swordplay",
+   "sha256": "ac7e036e4c7f6cc21a0bd6c43715ba15980d35139fef4d3c59ea55fa66cb51c1",
+   "size": 1766848,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_02_10_misc.glb",
+   "clip": "02_10",
+   "category": "misc",
+   "desc": "wash self",
+   "sha256": "ade271dfc1617be1d7ea216c7a253447fcb746e99f7cd177e5fa69492fe40f79",
+   "size": 2243380,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_03_01_walk.glb",
+   "clip": "03_01",
+   "category": "walk",
+   "desc": "walk on uneven terrain",
+   "sha256": "e5783e0ef5387e9c9b0d592b51855dd8e97df4f83948a6c30455fc316d9bf765",
+   "size": 1376248,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_03_02_walk.glb",
+   "clip": "03_02",
+   "category": "walk",
+   "desc": "walk on uneven terrain",
+   "sha256": "53ccc7bec9b0a0955867d7d76fc04d156c83550876997179c91883633e103df1",
+   "size": 1331796,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_03_03_walk.glb",
+   "clip": "03_03",
+   "category": "walk",
+   "desc": "walk on uneven terrain",
+   "sha256": "b18b71757740ed431fe9b003a1774709fd31256985ba9b9365c910c646a64d3f",
+   "size": 2285060,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_03_04_walk.glb",
+   "clip": "03_04",
+   "category": "walk",
+   "desc": "walk on uneven terrain",
+   "sha256": "de7f5754a421c21c429c4526b75dae55c53076cf72b3bb3ec29f3a2373c2c470",
+   "size": 2326724,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_05_01_walk.glb",
+   "clip": "05_01",
+   "category": "walk",
+   "desc": "walk",
+   "sha256": "43f376c280fd0be478fd1c187e2508a197cbc4073eb8b2edeb838ef3377c6577",
+   "size": 1485612,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_05_02_dance.glb",
+   "clip": "05_02",
+   "category": "dance",
+   "desc": "dance - expressive arms, pirouette",
+   "sha256": "ebadb827ec3af56cb21d902c53721bb9d91f861ddd65744489cfc16823b1fd1c",
+   "size": 1826756,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_05_03_dance.glb",
+   "clip": "05_03",
+   "category": "dance",
+   "desc": "dance - sideways arabesque, turn step, folding arms",
+   "sha256": "937558473b624b4e752bd50fa209b6d9b1dde6884415dee9f1c198d3574851c6",
+   "size": 1378868,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_05_04_dance.glb",
+   "clip": "05_04",
+   "category": "dance",
+   "desc": "dance - sideways arabesque, folding arms, bending back",
+   "sha256": "57fd3e5b90a6f0316770810ddc96b580d79276c0f3e5966aedfab93700f58b1c",
+   "size": 1876216,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_05_05_dance.glb",
+   "clip": "05_05",
+   "category": "dance",
+   "desc": "dance - quasi-cou-de-pied, raised leg above hip-height, jete en tourant",
+   "sha256": "a557f6e65f363e074225eb7c1e842a9524fee282d22ed49e8289d8e3b9c91395",
+   "size": 1691344,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_05_06_dance.glb",
+   "clip": "05_06",
+   "category": "dance",
+   "desc": "dance - cartwheel-like start, pirouettes, jete",
+   "sha256": "b705e5938c95fb2b6ea1b863eb5bd111b4f1f670e7b121acf5d342789d8a150d",
+   "size": 1670512,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_05_07_dance.glb",
+   "clip": "05_07",
+   "category": "dance",
+   "desc": "dance - small jetes, attitude/arabesque, shifted-axis pirouette, turn",
+   "sha256": "e60073d619d4f3bba3d5a97f14417e40453254ff0879bf56ddca8557e9077e90",
+   "size": 1871024,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_05_08_dance.glb",
+   "clip": "05_08",
+   "category": "dance",
+   "desc": "dance - rond de jambe in the air, jete, turn",
+   "sha256": "8d3ff48d48747ad3f06e2d1447373cfe0b257c61327b94e094f1035d35055ebe",
+   "size": 1563732,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_05_09_dance.glb",
+   "clip": "05_09",
+   "category": "dance",
+   "desc": "dance - glissade devant, glissade derriere, attitude/arabesque",
+   "sha256": "533e5a9e1cdc70534023d23e078be458e2504824ee901740478756c80cfc2a3c",
+   "size": 1839776,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_05_10_dance.glb",
+   "clip": "05_10",
+   "category": "dance",
+   "desc": "dance - glissade devant, glissade derriere, attitude/arabesque",
+   "sha256": "f6fe159e90aec52c35454891b91190e31db35900e1de0d2d788e7ced7d521c3e",
+   "size": 1626232,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_05_11_dance.glb",
+   "clip": "05_11",
+   "category": "dance",
+   "desc": "dance - sideways steps, pirouette",
+   "sha256": "177094a98bcd9e46e02933db966149e0b9f7e893abb2bbe1dd195843e89d3a45",
+   "size": 1480420,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_05_12_dance.glb",
+   "clip": "05_12",
+   "category": "dance",
+   "desc": "dance - arms held high, pointe tendue a terre, upper body rotation",
+   "sha256": "e3056e9f6c49f7f68e8b59eda5ddc1d6ed247a9e4ba5abf2529af538c2e757e3",
+   "size": 1977772,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_05_13_dance.glb",
+   "clip": "05_13",
+   "category": "dance",
+   "desc": "dance - small jetes, pirouette",
+   "sha256": "44347e65ff7ab54ea6422eed36225799a2ffcfa7c3ee9902152c781179b07265",
+   "size": 1808528,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_05_14_dance.glb",
+   "clip": "05_14",
+   "category": "dance",
+   "desc": "dance - retire derriere, attitude/arabesque",
+   "sha256": "480d6f0de8afceab086c6c774132375693b689b905f3cd701a54cebf957effd2",
+   "size": 1514272,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_05_15_dance.glb",
+   "clip": "05_15",
+   "category": "dance",
+   "desc": "dance - retire derriere, attitude/arabesque",
+   "sha256": "2db738aa91db81a2698851ec6e0770412e0e02ff2c10f49f6ac44c3b270d734e",
+   "size": 1446556,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_05_16_dance.glb",
+   "clip": "05_16",
+   "category": "dance",
+   "desc": "dance - coupe dessous, jete en tourant",
+   "sha256": "ed26a7d226c146e479693e190e9d186803c5088da15787562aa0eff5431a7661",
+   "size": 1436152,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_05_17_dance.glb",
+   "clip": "05_17",
+   "category": "dance",
+   "desc": "dance - coupe dessous, grand jete en tourant",
+   "sha256": "52804d4730bee82e5a45c835cbd0126d6dcfcf8eee63f383ffe86e53e1a9c8e7",
+   "size": 1774660,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_05_18_dance.glb",
+   "clip": "05_18",
+   "category": "dance",
+   "desc": "dance - attitude/arabesque, jete en tourant, bending back",
+   "sha256": "1be59e1a575718a4b58ca48bec55e5444302546357ce938d7ace87c4f3d652e0",
+   "size": 2285060,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_05_19_dance.glb",
+   "clip": "05_19",
+   "category": "dance",
+   "desc": "dance - attitude/arabesque, jete en tourant, bending back",
+   "sha256": "3dd7e82a1aaa8a6e5916c3da5a5ee648c1205c03a006c85c3e5ed6925901188c",
+   "size": 1654888,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_05_20_dance.glb",
+   "clip": "05_20",
+   "category": "dance",
+   "desc": "dance - attitude/arabesque, jete en tourant, bending back",
+   "sha256": "d4c55b44d37b3755d41e791e222a5725223021b5917326e660435342e4b06984",
+   "size": 1808528,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_06_01_sport.glb",
+   "clip": "06_01",
+   "category": "sport",
+   "desc": "walk",
+   "sha256": "03e8bc17a58c0c96e4b00c590a3812d3783ec05b70f052e62cbddaaaff74b36c",
+   "size": 1417924,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_06_02_sport.glb",
+   "clip": "06_02",
+   "category": "sport",
+   "desc": "basketball - forward dribble",
+   "sha256": "64a51aa688f4ce9ee9bf98931c44484866a4a5c24481961032f4e0146c4fc438",
+   "size": 1563732,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_06_03_sport.glb",
+   "clip": "06_03",
+   "category": "sport",
+   "desc": "basketball - forward dribble",
+   "sha256": "93515ca3eb4e64450df8bfa7ecb6fa165a81113fabcb78960e43aab39bcd93a9",
+   "size": 1438744,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_06_04_sport.glb",
+   "clip": "06_04",
+   "category": "sport",
+   "desc": "basketball - forward dribble",
+   "sha256": "5981a8a29fcaf5bac6268943b9cc95cbaeb6abb6f432ef450a5a4e0c7e043ee4",
+   "size": 1352812,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_06_05_sport.glb",
+   "clip": "06_05",
+   "category": "sport",
+   "desc": "basketball - forward dribble",
+   "sha256": "11c0e93b5a8be3dbb92c9068996b24fa6bdd4f923be5d92f52da393decfd49a4",
+   "size": 1344804,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_06_06_sport.glb",
+   "clip": "06_06",
+   "category": "sport",
+   "desc": "basketball - backward dribble",
+   "sha256": "2e92b828d88f48e79f3994996f6d0490fc24149544c3711d15160ce83303e1dc",
+   "size": 1358036,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_06_07_sport.glb",
+   "clip": "06_07",
+   "category": "sport",
+   "desc": "basketball - backward dribble",
+   "sha256": "58d4000d62f796701b05062c174ddddc301a71a3043b0c254a428380eff8962d",
+   "size": 1469992,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_06_08_sport.glb",
+   "clip": "06_08",
+   "category": "sport",
+   "desc": "basketball - sideways dribble",
+   "sha256": "660f015145fd62655a2e74681d8a384d5aa654581e51a8b112e2b44101698f78",
+   "size": 1318780,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_06_09_sport.glb",
+   "clip": "06_09",
+   "category": "sport",
+   "desc": "basketball - sideways dribble",
+   "sha256": "30fcf0543f60d16320332beca7c2aeb6eefe57557261ca4b81848b6f04795abf",
+   "size": 1289988,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_06_10_sport.glb",
+   "clip": "06_10",
+   "category": "sport",
+   "desc": "basketball - forward dribble, 90-degree left turns",
+   "sha256": "b1353cdbb08ffbdec885466bf292267e4ce3bb40f2442ec865deacc62ff5e5e2",
+   "size": 1818944,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_06_11_sport.glb",
+   "clip": "06_11",
+   "category": "sport",
+   "desc": "basketball - forward dribble, 90-degree right turns",
+   "sha256": "8585d6e6a20306e17c8bc44cfc86740c488ac86f7b2b429b242f253117f0d10c",
+   "size": 1842380,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_06_12_sport.glb",
+   "clip": "06_12",
+   "category": "sport",
+   "desc": "basketball - forward dribble, 90-degree right turns, crossover dribble",
+   "sha256": "c8793ec8747c3d245e4be658e79b85039c8230704e2a5526de54218ef3233811",
+   "size": 1891840,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_06_13_sport.glb",
+   "clip": "06_13",
+   "category": "sport",
+   "desc": "basketball - low, fast free style dribble, dribble through legs",
+   "sha256": "5df49345e9a764f114d5d3df3f4dcaf37e86b4d553c59837cd397ab2c7719824",
+   "size": 2256416,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_06_14_sport.glb",
+   "clip": "06_14",
+   "category": "sport",
+   "desc": "basketball - crossover dribble, shoot",
+   "sha256": "63243f741d74febdeca64c17ece5a53ebc79f37ee8d83901575f36c20bf97c3b",
+   "size": 1407492,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_06_15_sport.glb",
+   "clip": "06_15",
+   "category": "sport",
+   "desc": "basketball - dribble, shoot",
+   "sha256": "27966660820d74f57d8daca0029d845f7142390f213fda8f10a17b8717e19444",
+   "size": 1449172,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_07_01_walk.glb",
+   "clip": "07_01",
+   "category": "walk",
+   "desc": "walk",
+   "sha256": "906add765ac4f61228846fc46e39acd4422f8fbc5e7ed3b354d1adad22086111",
+   "size": 1300420,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_07_02_walk.glb",
+   "clip": "07_02",
+   "category": "walk",
+   "desc": "walk",
+   "sha256": "68a1abfd4a7e914cee13e0806b1be5b09189523f73640a328015f2ed3c1add30",
+   "size": 1308232,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_07_03_walk.glb",
+   "clip": "07_03",
+   "category": "walk",
+   "desc": "walk",
+   "sha256": "1db8b9cf6f91a6a8dc32d6c5131b5956a040442a8fcd574e8be7622d8905e3d3",
+   "size": 1365844,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_07_04_walk.glb",
+   "clip": "07_04",
+   "category": "walk",
+   "desc": "slow walk",
+   "sha256": "2e6a21a8a2905f785342fd49706c969f92457cc603b624759c697138c193e97d",
+   "size": 1386680,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_07_05_walk.glb",
+   "clip": "07_05",
+   "category": "walk",
+   "desc": "slow walk",
+   "sha256": "0ce525b7bf4e7285991e790c2e5e13f6034c6fd8730d2f7c34b34e926d14ce15",
+   "size": 1430932,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_07_06_walk.glb",
+   "clip": "07_06",
+   "category": "walk",
+   "desc": "walk",
+   "sha256": "9ba846658a6508a7ff0f5b4c15bff874eddceaa43556eee72d97f248ba9435d4",
+   "size": 1365844,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_07_07_walk.glb",
+   "clip": "07_07",
+   "category": "walk",
+   "desc": "walk",
+   "sha256": "cacd3fac31409019a501ae8f7920090b4e659f45e8845b7747c2b35373eeeb50",
+   "size": 1342216,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_07_08_walk.glb",
+   "clip": "07_08",
+   "category": "walk",
+   "desc": "walk",
+   "sha256": "19a15dc7ddc577a6d686e3b371bb5f3c66a21220d69e1635ef168480e40ba2f8",
+   "size": 1331796,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_07_09_walk.glb",
+   "clip": "07_09",
+   "category": "walk",
+   "desc": "walk",
+   "sha256": "a969e1e916adae289c6d2afde6d52d332a041e016a851309221b3d17f0f443ef",
+   "size": 1295212,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_07_10_walk.glb",
+   "clip": "07_10",
+   "category": "walk",
+   "desc": "walk",
+   "sha256": "e96b2d747e0eaf5306d8ade84e23121b73a99c1a467b02f551d3d5a03f359410",
+   "size": 1289988,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_07_11_walk.glb",
+   "clip": "07_11",
+   "category": "walk",
+   "desc": "walk",
+   "sha256": "d3f67e593b61045e3253d7f8b27780504fe6b142fe61b001faaead942264dcab",
+   "size": 1300420,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_07_12_walk.glb",
+   "clip": "07_12",
+   "category": "walk",
+   "desc": "brisk walk",
+   "sha256": "5bf05d83bae9bd6456b037195cae08d61f2b2fa7ae73860b0b089b2547660536",
+   "size": 1263964,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_08_01_walk.glb",
+   "clip": "08_01",
+   "category": "walk",
+   "desc": "walk",
+   "sha256": "374780142d2509beb7edeaf4a1d58f82cc76aae532a97d4cfe7788722f56dcf8",
+   "size": 1274364,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_08_02_walk.glb",
+   "clip": "08_02",
+   "category": "walk",
+   "desc": "walk",
+   "sha256": "02a78d2eef0de4a58190e974cb7ed8b509b1bc88636307eb9d3d6a5318817856",
+   "size": 1295212,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_08_03_walk.glb",
+   "clip": "08_03",
+   "category": "walk",
+   "desc": "walk",
+   "sha256": "aac7923f6e15f241880b289aced7f06a8f73c7c265a4fea2283a0ea99599b755",
+   "size": 1323984,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_08_04_walk.glb",
+   "clip": "08_04",
+   "category": "walk",
+   "desc": "slow walk",
+   "sha256": "a5692e3608de4ae73306dc1e49fd20d29fc1e9ce476b683380b5f20f86fe8081",
+   "size": 1410112,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_08_05_walk.glb",
+   "clip": "08_05",
+   "category": "walk",
+   "desc": "walk/stride",
+   "sha256": "6c12415db87d47aae8152406767526131f7af4a65e3d22babedd38e6f20dd6dd",
+   "size": 1289988,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_08_06_walk.glb",
+   "clip": "08_06",
+   "category": "walk",
+   "desc": "walk",
+   "sha256": "0c5b32e09b228cbd2517f303f1be619071fbd191624daca0ff9a785eb0a09512",
+   "size": 1287400,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_08_07_walk.glb",
+   "clip": "08_07",
+   "category": "walk",
+   "desc": "walk, exaggerated stride",
+   "sha256": "6e19dba2ca32ea4218e19f36f2a7cb06f5cfa1176db7e54a93b6dd485f9ae5a1",
+   "size": 1292608,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_08_08_walk.glb",
+   "clip": "08_08",
+   "category": "walk",
+   "desc": "walk",
+   "sha256": "7602c6e1b3fc77ccd143314c0390ffd4d7f723f5dc486ba47ec53e607bc45c77",
+   "size": 1279588,
+   "verify": "PASS"
+  },
+  {
+   "file": "cmu_08_09_walk.glb",
+   "clip": "08_09",
+   "category": "walk",
+   "desc": "walk",
+   "sha256": "9f064e257f899c7495e68bae0f2801eb61d00edb423efea815352e809d6f61dc",
+   "size": 1284796,
+   "verify": "PASS"
+  }
+ ]
+}

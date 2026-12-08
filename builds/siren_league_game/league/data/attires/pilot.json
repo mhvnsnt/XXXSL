@@ -1,0 +1,39 @@
+{
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team.",
+ "girl": "Pilot (Quaternius base)",
+ "slug": "pilot",
+ "team": null,
+ "team_status": "unassigned",
+ "maker": "Quaternius (CC0)",
+ "licence": "CC0",
+ "source_file": "~/workspace/xxxsl-recovery/pilot/pilot_female_walkloop.glb",
+ "measurements": {},
+ "fit_method": "Per-model: tape values are section hulls of her own body mesh (inspect_girl.py); the uniform kit is lofted from her own mesh cross-sections at build time \u2014 no uniform scaling is used anywhere.",
+ "default_attire": {
+  "id": "d0",
+  "label": "D0 \u2014 Default (bare body + hair)",
+  "rule": "League default: bare body (layer 0) + hair + tattoos where the source has them; every other layer OFF.",
+  "body_objects": [
+   "Superhero_Female",
+   "Eyes",
+   "Eyebrows"
+  ],
+  "hair": null,
+  "tattoos": "none present as a separate layer in her file"
+ },
+ "hair_variants": [],
+ "attires": [],
+ "flags": [],
+ "data_only": false,
+ "bikini": {
+  "status": "missing_from_source",
+  "note": "No clothing layers at all \u2014 single body mesh; her bikini in the pilot texture is painted into the texture, not a layer. All attires flagged for the kit build."
+ },
+ "uniform": null,
+ "uniform_note": "Team unassigned \u2014 D0 + source attires + bikini built now; uniform attire is built when she is assigned.",
+ "export": {
+  "status": "verified_glb_import",
+  "note": "Pilot ships as a single-mesh GLB (Superhero_Female + Eyes + Eyebrows, verified by import); her bikini is painted into the body texture, no separate layers exist to toggle.",
+  "glb": "xxxsl-recovery/pilot/recovered_from_blendswap/pilot_woman_superhero_fixed.glb"
+ }
+}

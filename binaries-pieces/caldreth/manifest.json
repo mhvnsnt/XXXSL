@@ -1,0 +1,34 @@
+{
+  "original_filename": "Caldreth_DazV4_v1-0-0.7z",
+  "total_size_bytes": 66845918,
+  "sha256": "00e6ed926b1c00db9b107752a9623ea70f531df25f99da32142c55bee794a8eb",
+  "piece_size_bytes": 20971520,
+  "piece_count": 4,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "512262ac2c9690b08af7530fd856df866795f596bebad6a0fbb88ead568f790e"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "d6ca666d32407d923e90293dba46c8c97147f1e263e33e969b3da65f04507f3c"
+    },
+    {
+      "name": "piece-002",
+      "size": 20971520,
+      "sha256": "f446f87784ca1b13149bac99e2592243c82736f1579f6df070f9879943593a61"
+    },
+    {
+      "name": "piece-003",
+      "size": 3931358,
+      "sha256": "17dd17804123716f71d1d5914016314ea180f5f7092d3e7f3bc8ad05ca1df0c9"
+    }
+  ],
+  "girl": "Caldreth",
+  "source_url": "https://sfmlab.com/project/37f82c83-f19e-4829-b697-e495cdc41c8c/",
+  "maker": "LordAardvark",
+  "licence": "CC0",
+  "reassembly": "cat piece-* > Caldreth_DazV4_v1-0-0.7z  # then verify: sha256sum Caldreth_DazV4_v1-0-0.7z == 00e6ed926b1c00db9b107752a9623ea70f531df25f99da32142c55bee794a8eb"
+}

@@ -486,3 +486,11 @@ D0: PARTIAL: T7 retail port — Main/Suit/Futuristic/Bikini outfits fully separa
 | caldreth | Caldreth_DazV4_v1-0-0.7z | 66845918 | 00e6ed926b1c00db9b107752a9623ea70f531df25f99da32142c55bee794a8eb | 4 | https://sfmlab.com/project/37f82c83-f19e-4829-b697-e495cdc41c8c/ (LordAardvark) | CC0 |
 
 D0: PASS on package-level evidence (SFM format): nude reference mesh ref_caldreth_nude_dazv4.smd is the base; genitals modeled with interior/exterior texture sets + flex controllers (anus_open, legs_*_genitals); outfit material-separated; 230-bone ValveBiped rig incl. breast jiggle; 2 skin variants. Needs SFM-to-Blender conversion for league use.
+
+### Lilith (Vana3D) — landed 2026-12-08 (browser download batch)
+
+| Slug | Original file | Size (bytes) | SHA-256 | Pieces | Source | Licence |
+|---|---|---|---|---|---|---|
+| lilith | Lilith_V2.0.blend | 107796896 | b72a60d8361b77078acb5b8397aa139a06b599a0a55ee195e7c46f0155098318 | 6 | https://smutba.se/project/b7d254c8-4704-4a3d-a103-4287a9ad4c63/ (Vana3D) | CC BY 4.0 |
+
+D0: CONDITIONAL: outfit (corset/gown/loincloth/top/sleeves/shoulderpads/veils) + wings/tail/spine fully separate objects over complete Lilith_Body_Fem; Lilith_RIG 697 bones; Fem body has NO genital slot/keys/geometry (smooth) — bare yes, nude-detailed no; gens component build needed. She is the Vana3D alternative, not the registry's broken-URL pinned Lilith.

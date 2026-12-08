@@ -1,0 +1,44 @@
+{
+  "original_filename": "Lilith_V2.0.blend",
+  "total_size_bytes": 107796896,
+  "sha256": "b72a60d8361b77078acb5b8397aa139a06b599a0a55ee195e7c46f0155098318",
+  "piece_size_bytes": 20971520,
+  "piece_count": 6,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "162ff7c27ece6cafd19eb364fdb38fe0210662437cadf25696e87738dd330912"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "6be8d17b56cc6360a7970cf11d3d0016e9a55e8074e252e9e57f224aaa23d1e2"
+    },
+    {
+      "name": "piece-002",
+      "size": 20971520,
+      "sha256": "420a8d02a766a05bac9ad779b3b85441594b620933c018f2ff62602e9f40f5f8"
+    },
+    {
+      "name": "piece-003",
+      "size": 20971520,
+      "sha256": "19566cf59f54121bb73faf3c5fefd73d29b0e3183b5b877744ac972f92be5dce"
+    },
+    {
+      "name": "piece-004",
+      "size": 20971520,
+      "sha256": "7d5becdb7ae22f8cdc48d8f9e6f4f257501fd29ba95700120b1b3b70d3ed4f37"
+    },
+    {
+      "name": "piece-005",
+      "size": 2939296,
+      "sha256": "7425bbe487c3590dff61e2d9a3342e01661aff4235762770ec86f9d663d36575"
+    }
+  ],
+  "girl": "Lilith (Vana3D)",
+  "source_url": "https://smutba.se/project/b7d254c8-4704-4a3d-a103-4287a9ad4c63/",
+  "maker": "Vana3D",
+  "licence": "CC BY 4.0",
+  "reassembly": "cat piece-* > Lilith_V2.0.blend  # then verify: sha256sum Lilith_V2.0.blend == b72a60d8361b77078acb5b8397aa139a06b599a0a55ee195e7c46f0155098318"
+}

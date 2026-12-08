@@ -25,7 +25,7 @@ follows that order.
 | 2 | FiveM Route Battle / league_core / league_contact | **60%** | All the match code is written and passes headless tests (routebattle state machine 27 checks, contact contest 9 cases, all Lua compiles). Never run inside a live server with players. One scoring rule still needs the boss's ruling. |
 | 3 | Godot game — Team Route Battle | **70%** | A full AI-vs-AI team match has been played start to finish (Match 1: HellHounds 5–1) with screenshots. Not yet a mode a player picks up and plays through menus end-to-end. |
 | 4 | Models in the game | **35%** | 15 girls exported as game models with manifests — that is 15 of 36 Match 1 slots (42%) and 15 of 198 owned girls (8%). Most carry full animation bones; a few named defects remain. |
-| 5 | Animations | **30%** | The shared clip library (46 clips) plays on the exported girls today — idles proven on screen. The big shelves (2,514 real mocap clips, the paired throw clips) sit on disk with ZERO retargeted onto our girls yet. |
+| 5 | Animations | **30%** | The shared clip library (46 clips) plays on the exported girls today — idles proven on screen. CMU mocap shelf: **247 of 2,548 mirror clips retargeted + independently verified** on the canonical base and on main (batch 1: 114, `animations/cmu-batch1/`; batch 2 landing incrementally, `animations/cmu-batch2/` + manifest.json) — the retarget run is still going; in-engine (Godot) playback proof at scale is still owed, so this row's % does not move on file counts alone. The paired throw clips remain unconverted. |
 | 6 | Physics | **35%** | The Jolt engine runs everything in the Godot game and the ragdoll demo is proven — on demo puppets. No league girl yet carries the special/soft-body physics in a match. |
 | 7 | Combat (fighting + grapple + wrestling) | **45%** | Standing fighting works — Laura fights for real, on camera. The grapple/ground game exists as tested data (11 positions, 28 transitions) but no playable scene drives it yet. Wrestling flavor is design references only. |
 | 8 | Sports modes (all) | **25%** | Route Battle is the one real mode. Swimming has working water but no swimmer or race. Basketball is paperwork and stats, no mode. A standalone soccer game plays, but it is not our league. Golf is a physics stub. |
@@ -134,15 +134,20 @@ and plays on every exported girl through the shared bone-name bridge —
 hub idles proven on screen (Laura, Malevola, Cammy standing in the
 hub, animated). The fighter's own clip set plays on the girls in
 fights. The active-ragdoll layer gives procedural motion to any rig.
-**Missing:** the CMU mocap shelf — 2,514 real motion clips — has had
-ZERO clips converted or retargeted; the paired throw clips (suplexes
-and throws, thrower + victim together) likewise zero; KayKit packs
-not landed (itch claim blocked); no per-girl signature finisher clips
-exist yet; FiveM celebration .ycd clips: zero produced.
-**Steps to 100%:** KayKit lands → CMU conversion pipeline
-(.amc/.asf → BVH via the vid2anim tooling, already test-proven) →
-retarget onto the shared bone names → signature finishers per girl →
-paired-clip pass (celebrations, synced slams) → .ycd exports for FiveM.
+**Missing:** the CMU mocap shelf is mid-conversion — 247 of the
+mirror's 2,548 BVH clips retargeted + verified so far (batch 1: 114;
+batch 2 in progress, landing in verified groups to
+`animations/cmu-batch2/`), and NONE of the CMU shelf has had
+in-engine playback proof at scale yet; the paired throw clips
+(suplexes and throws, thrower + victim together) still zero; KayKit
+packs not landed (itch claim blocked); no per-girl signature
+finisher clips exist yet; FiveM celebration .ycd clips: zero
+produced.
+**Steps to 100%:** KayKit lands → CMU batch-2 run finishes (driver
+is resumable; per-clip status in `~/workspace/xxxsl-recovery/cmu-batch2/work/`)
+→ in-engine playback proof of the CMU shelf at scale → signature
+finishers per girl → paired-clip pass (celebrations, synced slams)
+→ .ycd exports for FiveM.
 
 ### 6. Physics — 35%
 

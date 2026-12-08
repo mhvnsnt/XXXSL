@@ -18,7 +18,7 @@ Per the standing work order in `ALL_MODELS_PHYSICS_RIGGING.md`; fetched + verifi
 - [menat.md](menat.md) — Menat — Florida slot 5. D0 PASS, full DAZ gens set, ~200 FACS; ⚠️ ND ship-blocked.
 - [katarin.md](katarin.md) — Katarin — signed, bench depth. D0 PASS, full gens + FACS, component-system pilot girl.
 - [yennefer.md](yennefer.md) — Yennefer — Salem slot 2, signed. CC0. 383 keys incl. full genital system, 15 attire sets, Standing/Laying poses.
-- [gerudo-pack.md](gerudo-pack.md) — Gerudo pack (5 girls: gerudo 1–5; Savera/Tamira by adoption) — CC0, rigged ×5; ⚠️ class B: smooth bodies, gens build owed.
+- [gerudo-pack.md](gerudo-pack.md) — Gerudo pack (5 girls: gerudo 1–5; Savera/Tamira by adoption) — 🗑️ DELETED 2026-12-08 (anatomy rule; body was patches, no anatomy). Slot is a GAP; only Shinteo Urbosa remains, hunts continue. Sheet kept as the deleted version's record.
 - [master-raven-shinteo.md](master-raven-shinteo.md) — Master Raven (Shinteo G8F) — Florida slot 6, the league build. Bare base PASS; ⚠️ no gens in pack (DAZ add-on at port).
 - [urbosa-shinteo.md](urbosa-shinteo.md) — Urbosa (Shinteo G8F) — Gerudo champion. Bare base PASS, 11 wardrobe pieces, 4 weapons; ⚠️ no gens in pack.
 - [caldreth.md](caldreth.md) — Caldreth — Mythics adoption. CC0, D0 PASS (package evidence), 2 skin variants; SFM format, conversion owed.
@@ -35,7 +35,7 @@ Per the standing work order in `ALL_MODELS_PHYSICS_RIGGING.md`; fetched + verifi
 - [tsukushi.md](tsukushi.md) — Tsukushi — Beach Queens slot 1, signed. PASS at listing/maker level; ⚠️ file on boss's disk, mesh-level dump owed.
 - [mileena.md](mileena.md) — Mileena — HellHounds, in repo. Manifest-level only (READY, textures complete); ⚠️ no D0 inspection exists yet.
 - [helen-parr.md](helen-parr.md) — Helen Parr / Elastigirl — CC0. Downloaded (SFM original ×7 versions + GMod port), NOT yet converted/inspected; D0 owed.
-- [master-raven-ad8.md](master-raven-ad8.md) — Master Raven (AD-8 port) — superseded by the Shinteo version. Layers+rig PASS; ⚠️ no nude body, ND ship-blocked.
+- [master-raven-ad8.md](master-raven-ad8.md) — Master Raven (AD-8 port) — 🗑️ DELETED 2026-12-08 (anatomy rule; no nude body). Live replacement is the Shinteo G8F version. Sheet kept as the deleted version's record.
 
 ## Queued / in-flight gets (17)
 

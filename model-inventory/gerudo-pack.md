@@ -1,5 +1,7 @@
 # Gerudo pack (5 girls) — model inventory
 
+> 🗑️ **DELETED 2026-12-08** under the anatomy rule (boss order 11:01: versions without anatomy / with missing parts are deleted). Repo binaries and manifests git-rm'd in commit `b55898f`; local files moved to recoverable trash. **The Gerudo slot is now a GAP:** the only Gerudo-family model remaining is Shinteo Urbosa (complete G8F body, genital morphs only via the DAZ gens add-on at port), and hunts for an anatomy-complete Gerudo continue. Everything below is the historical inspection record of the deleted version, kept as the record of what the file was. ⚠️ Correction (2026-12-08): the corrected D0 render superseded the object-list inspection in §2 — the "body" was disconnected patches (upper arms, abdomen/pelvis section, feet; no chest, thighs or calves in the skin mesh), not a complete body; see `ANATOMY_SWAP_REPORT.md` and `DECISIONS.md`.
+
 Evidence basis: file-level inspection 2026-12-08 (`D0_CHECKS.md`), attire data `league/data/attires/gerudo_1.json` … `gerudo_5.json`. One file covers all five girls in the pack; per-girl differences beyond body/rig copies are not distinguished in the file.
 
 ## 1. Identity
@@ -7,7 +9,7 @@ Evidence basis: file-level inspection 2026-12-08 (`D0_CHECKS.md`), attire data `
 - **Maker / source:** deadvnytri · Open3DLab project 3044ff80-c967-4bbc-b64f-6864eba79843, "Gerudo Girls Pack - Ocarina of Time Remake" (`Gerudo_pack_JTFrLZu.blend`)
 - **Licence:** **CC0** — clean to ship
 - **Base family:** custom builds (Blender), one body + rig copy per girl
-- **State:** in repo (`binaries-pieces/gerudo-pack`) — Mythics adoption batch (attire data: Sleepy Hollow Mythics, gerudo_1–5)
+- **State:** 🗑️ **DELETED 2026-12-08** (commit `b55898f`; local copies in recoverable trash) — was a Mythics adoption batch (attire data: Sleepy Hollow Mythics, gerudo_1–5). The Gerudo slot is a **GAP**; only Shinteo Urbosa remains in the family (complete body, gens-at-port) and hunts continue
 
 ## 2. Comes with (file evidence, per girl)
 - **Body:** complete `Skin_Body` mesh (9,543–14,374 v); every garment a separate object — hiding clothing leaves a complete body. **Bare: YES. Nude-detailed: NO** (see §3).
@@ -30,7 +32,9 @@ Evidence basis: file-level inspection 2026-12-08 (`D0_CHECKS.md`), attire data `
 - ⚠️ The D0 render on file (`d0-gerudo.png`) is broken (disassembled parts) per the spectrum-filing audit — not usable as body evidence; re-run owed.
 
 ## 4. Can be added (from what we hold)
-- **Gens component build (the named fix):** the class-B gens graft — component library not yet landed in repo, so the graft source is PROVISIONAL; the in-library anatomy donors with complete genital systems are Yennefer (383 keys incl. full genital system, **CC0** — cleanest licence for a graft source), Shadowheart (747 keys, 66 genital) and Roku (gifdoozer) (122 anatomy keys, ND-flagged — provenance rule bars silent spread of ND features).
+> Historical — the pack is deleted; no additions will be built on this version. The gens graft below was the planned fix and is moot; the slot is a GAP and hunts continue (see banner).
+
+- **Gens component build (the named fix, moot — pack deleted):** the class-B gens graft — component library not yet landed in repo, so the graft source is PROVISIONAL; the in-library anatomy donors with complete genital systems are Yennefer (383 keys incl. full genital system, **CC0** — cleanest licence for a graft source), Shadowheart (747 keys, 66 genital) and Roku (gifdoozer) (122 anatomy keys, ND-flagged — provenance rule bars silent spread of ND features).
 - **Attire system:** `league/data/attires/gerudo_1.json` … `gerudo_5.json` — 1 attire set each registered (originals + team reskins); Mythics kit set in `kits-logos/sleepy-hollow-mythics/`.
 - **Animations:** CMU batches via the universal retarget system (batch 1 complete; batch 2 landing); UAL1 battle set.
 - **Donor features (additive, physique-locked):** expressions + dials from the G8F-class donors do not map directly onto these custom bases; harvest-standard delta mapping applies. Physics standard: Roku (gifdoozer) BoneDynamics.

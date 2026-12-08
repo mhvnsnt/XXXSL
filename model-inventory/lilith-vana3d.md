@@ -10,7 +10,7 @@ Evidence basis: file-level inspection 2026-12-08 (`D0_CHECKS.md`), attire data `
 - **State:** in repo (`binaries-pieces/lilith` + `binaries-pieces/lilith-textures`) — HellHounds pick-list alternative (roster record: Lilith (Diablo 4 v2.0), The HellHounds, IN FLIGHT → landed)
 
 ## 2. Comes with (file evidence)
-- **Body:** complete `Lilith_Body_Fem` (24,339 v) under a fully separate outfit. **Bare: YES. Nude-detailed: NO** (see §3).
+- **Body:** complete `Lilith_Body_Fem` (24,339 v) under a fully separate outfit. **Bare: YES. Anatomy geometry: PRESENT at vertex-group level** (≈2,700 verts of modeled genital geometry — verdict corrected by the 2026-12-08 toolchain audit; see §3). Nude-*detailed* (genital material/morph layer): NO.
 - **Rig / toolchain:** `Lilith_RIG`, 697 bones (MHX-style, GZM widget set). Not a statue.
 - **Animations / poses shipped:** none recorded in the file.
 - **Physics package shipped:** none recorded in the file (breast movement is JCM keys, not simulation).
@@ -24,12 +24,12 @@ Evidence basis: file-level inspection 2026-12-08 (`D0_CHECKS.md`), attire data `
 - **Skins / textures:** 57 UDIM texture files landed (`binaries-pieces/lilith-textures`).
 
 ## 3. Doesn't have
-- **No genital anatomy on the Fem body** — no genital material slot, no genital shape keys, no gens object; underneath is smooth. Same maker as Marisa, whose Fem body *does* carry VaginaOpen/AnusOpen keys, so the omission is real, not a maker habit. League class **B**: playable after a gens component build; as-is, bikini-standard only. **Verdict: layers + rig PASS, nude-anatomy FAIL on the Fem body as downloaded.**
+- **CORRECTED (toolchain audit, 2026-12-08): the Fem body HAS modeled genital anatomy at vertex-group level** — Vagina 947 v, Clitoris 368, Labia Majora 96+56 (L) / 89+53 (R), Small Labia 270/132/108/92 (L) and 229/127/93/77 (R), ≈2,700 verts in one tight pelvis volume; the same groups on `Lilith_Body_Futa` are ~empty (0–4 v), proving the Fem assignments are real geometry. The earlier "no genital anatomy / smooth underneath" line was a method error (material slots, shape keys and objects were checked; vertex groups never were — and the modeled state is closed and flush, so renders read smooth). What she genuinely lacks: **no genital material slot** (pelvis polys use the Torso/Legs skin materials) and **no genital shape keys**, plus **193 invalid DAZ drivers** referencing genital morph properties that do not exist in the file — the morph control layer was never included. League class **B** on the missing material/morph layer only. **Verdict: layers + rig PASS; anatomy geometry PRESENT, materials/morphs ABSENT.** A gens build for her is a texture + morph upgrade on existing geometry, not a from-zero graft.
 - No shipped physics.
 - ⚠️ Her D0 render on file (`d0-lilith.png`) would not render in the spectrum-filing audit — build filing rests on the group picture, not that render.
 
 ## 4. Can be added (from what we hold)
-- **Gens component build (the named fix):** class-B graft — repo component library not yet landed, PROVISIONAL. Cleanest in-library anatomy donor by licence: Yennefer's CC0 full genital system (383 keys); also Shadowheart (747 keys, 66 genital) and the G8F DAZ gens set carried in-file by Katarin/Menat.
+- **Gens detail build (the named fix):** NOT a graft — her genital geometry already exists (see §3). The build is the missing material/morph layer: a dedicated genital material slot + texture, genital shape keys (open/close set) driven on her existing vertex groups, and working controls replacing the 193 dead DAZ drivers. Donor references for the morph layer: Yennefer's CC0 genital key set (383 keys), Shadowheart (747 keys, 66 genital), and the G8F DAZ gens set carried in-file by Katarin/Menat.
 - **Attire system:** `league/data/attires/lilith.json` — 1 attire set registered (originals + team reskins); HellHounds kit set in `kits-logos/hellhounds/`.
 - **Animations:** CMU batches via the universal retarget system (batch 1 complete; batch 2 landing); UAL1 battle set.
 - **Donor features (additive, physique-locked):** physics standard from Roku (gifdoozer) BoneDynamics; expression depth from Valentina/Roku donors if her FACS set proves thin at wiring.
@@ -49,4 +49,4 @@ Evidence basis: file-level inspection 2026-12-08 (`D0_CHECKS.md`), attire data `
   - **Her fit:** Blender-chain packages apply at build (wings/tail chains included); Jolt at runtime.
 
 ## 5. Spectrum filing
-- **Lane:** VISUAL UNVERIFIED for build (head/shoulders close-up only on file — `SPECTRUM_FILING.md` §2); demon/succubus type (horns, wings, tail in-file). CONDITIONAL class B — bare body yes, smooth underneath, gens owed. CC BY.
+- **Lane:** VISUAL UNVERIFIED for build (head/shoulders close-up only on file — `SPECTRUM_FILING.md` §2); demon/succubus type (horns, wings, tail in-file). CONDITIONAL class B — bare body yes, anatomy geometry present (vertex-group proven, toolchain audit 2026-12-08), genital material/morph layer owed. CC BY.

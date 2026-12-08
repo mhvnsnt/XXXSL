@@ -12,7 +12,7 @@ Evidence basis: file-level inspection 2026-12-08 (`D0_CHECKS.md`), attire data `
 - **State:** 🗑️ **DELETED 2026-12-08** (commit `b55898f`; local copies in recoverable trash) — was a Mythics adoption batch (attire data: Sleepy Hollow Mythics, gerudo_1–5). The Gerudo slot is a **GAP**; only Shinteo Urbosa remains in the family (complete body, gens-at-port) and hunts continue
 
 ## 2. Comes with (file evidence, per girl)
-- **Body:** complete `Skin_Body` mesh (9,543–14,374 v); every garment a separate object — hiding clothing leaves a complete body. **Bare: YES. Nude-detailed: NO** (see §3).
+- **Body:** `Skin_Body` mesh (9,543–14,374 v) per girl, every garment a separate object — but **NOT a complete body**: connectivity analysis (toolchain audit, 2026-12-08, `TOOLCHAIN_AUDIT.md`) shows gerudo 1's Skin_Body (9,543 v, only 3,428 polys / 5,542 edges) fragments into **230+ disconnected islands** at any weld tolerance (largest island 194 v: two upper-arm sections, an abdomen/pelvis section, feet, finger fragments; **no chest, thighs, calves or forearms are modeled**). As published it is a set of exposed-skin patches, not a continuous body. **Bare: NO (no complete body). Nude-detailed: NO** (see §3).
 - **Rig / toolchain:** fully rigged ×5 — each girl has her own armature (179–224 bones) plus a full rig copy (688–733 bones). Not statues.
 - **Animations / poses shipped:** none recorded in the files.
 - **Physics package shipped:** none recorded in the files.
@@ -26,7 +26,7 @@ Evidence basis: file-level inspection 2026-12-08 (`D0_CHECKS.md`), attire data `
 - **Skins / textures:** landed with the file; per-girl texture detail UNKNOWN beyond the pack inventory.
 
 ## 3. Doesn't have (the pack's defining gap)
-- **No genital anatomy anywhere in the file** — no genital material slot, no genital geometry, zero shape keys. Underneath the clothes is a smooth, un-detailed body. League class **B**: playable after a **gens component build**; as-is they meet the bikini/swimsuit standard only. **CONDITIONAL verdict: layers + rigs PASS, nude-anatomy FAIL.**
+- **No complete body and no genital anatomy anywhere in the file** — the Skin_Body is disconnected skin patches (230+ islands, see §2), and there is no genital material slot, no genital geometry, zero shape keys. A gens component build cannot fix this: there is no continuous body to graft onto. As-is they meet the bikini/swimsuit standard only (the patches cover what the outfits expose). **Verdict: layers + rigs PASS; bare-body FAIL, nude-anatomy FAIL.**
 - No morphs or expressions of any kind.
 - No shipped physics.
 - ⚠️ The D0 render on file (`d0-gerudo.png`) is broken (disassembled parts) per the spectrum-filing audit — not usable as body evidence; re-run owed.

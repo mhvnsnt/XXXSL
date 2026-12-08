@@ -421,7 +421,7 @@ D0: PASS at file level: complete body with Vagina Shape/Open + AnusOpen keys and
 |---|---|---|---|---|---|---|
 | marisa | SF6_Marisa_v1.0.blend | 79381953 | e1d1193a50d88d9398146e30f45bdd07b36dc78c2731b2be8452f4fdac22f532 | 4 | https://smutba.se/project/34a90aa7-5f2b-403f-84a7-760d547df4e7/ (Vana3d) | Not stated in listing records on hand — verify on the SmutBase project page before shipping |
 
-D0: PASS at file level: 0.Body.Female complete with VaginaOpen/AnusOpen keys; Costume 1 and Costume 2 fully separate objects; Rig.Body 877 bones. Texture gap: esf017_* maps referenced by the blend are absent from the downloaded texture rar.
+D0: PASS at file level: 0.Body.Female complete with VaginaOpen/AnusOpen keys; Costume 1 and Costume 2 fully separate objects; Rig.Body 877 bones. Texture gap: esf017_* maps referenced by the blend are absent from the downloaded texture rar. — **CORRECTED 2026-12-08: there is no texture gap. All 26 esf017_* maps the blend references are in the rar and resolve on disk (verified by headless datablock dump + archive listing); the gap claim was a misread of the archive listing. See the Marisa entry in D0_CHECKS.md.**
 
 ### Marisa (textures) — landed 2026-12-08 (browser download batch)
 
@@ -429,7 +429,7 @@ D0: PASS at file level: 0.Body.Female complete with VaginaOpen/AnusOpen keys; Co
 |---|---|---|---|---|---|---|
 | marisa-textures | textures_pE7zcYu.rar | 235617820 | d2cd3877882d082b9fa233e5693a8cd4e5d8d12eaf0df09c9d2ba9e3e739aea6 | 12 | https://smutba.se/project/34a90aa7-5f2b-403f-84a7-760d547df4e7/ (Vana3d) | Not stated in listing records on hand — verify on the SmutBase project page before shipping |
 
-D0: Companion texture rar for Marisa: 33 files, UDIM PNG tiles (Marisa_1 + FUTA body diffuse/glossiness/normal, 1.3 GB uncompressed). Does NOT contain the esf017_* TGA set the blend references — see marisa D0 entry.
+D0: Companion texture rar for Marisa: 33 files, UDIM PNG tiles (Marisa_1 + FUTA body diffuse/glossiness/normal, 1.3 GB uncompressed). Does NOT contain the esf017_* TGA set the blend references — see marisa D0 entry. — **CORRECTED 2026-12-08: the rar DOES contain the esf017_* TGA set — all 26 maps, alongside the UDIM tiles and the cayley HDR (33 files total). The sentence above was wrong; see the correction in D0_CHECKS.md.**
 
 ### Menat — landed 2026-12-08 (browser download batch)
 

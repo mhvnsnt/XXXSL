@@ -23,10 +23,9 @@ Evidence basis: file-level inspection 2026-12-08 (`D0_CHECKS.md`), attire data `
   2. **Costume 2**: jacket, shirt, trousers, scarf, belt, glasses, jewels, mocassini (loafers), hair
 - **Accessories:** glasses, jewels, scarf, belt (Costume 2).
 - **Makeup:** UNKNOWN. **Tattoos:** none recorded.
-- **Skins / textures:** ⚠️ **partial as downloaded** — the texture rar carries only the Marisa_1/FUTA UDIM PNG tiles (33 files, 1.3 GB uncompressed); the ~30 `esf017_*.tga` maps the .blend references (head/cloth/hair/eye albedo, masks, normals) are **not in the download**. Re-pull or the maker's full texture pack is owed.
+- **Skins / textures:** ✅ **complete as downloaded** (corrected 2026-12-08 — an earlier "partial / esf017 maps missing" note was a misread of the archive listing and does not reproduce). The texture rar (33 files, 1.3 GB uncompressed) carries the Marisa_1/FUTA UDIM PNG tiles **and** all 26 `esf017_*.tga` maps the .blend references (head/cloth/hair/eye albedo, masks, normals) plus the `cayley_interior_4k.hdr`. Verified by a Blender 5.3.1 headless dump of the .blend's image datablocks (every referenced file resolves on disk) and by listing the landed rar itself (sha256 d2cd3877…ea6). No re-pull owed.
 
 ## 3. Doesn't have
-- Complete authored texture set (gap above — geometry, rig and morphs are complete).
 - No shipped physics recorded.
 - No recorded expression set.
 
@@ -50,4 +49,4 @@ Evidence basis: file-level inspection 2026-12-08 (`D0_CHECKS.md`), attire data `
   - **Her fit:** Blender-chain packages apply at her build; Jolt at runtime.
 
 ## 5. Spectrum filing
-- **Lane:** VISUAL UNVERIFIED for build (her own-file render would not render in the filing audit — `SPECTRUM_FILING.md` §2). Bare status PASS (file) carried from D0 evidence; texture gap flagged.
+- **Lane:** VISUAL UNVERIFIED for build (her own-file render would not render in the filing audit — `SPECTRUM_FILING.md` §2). Bare status PASS (file) carried from D0 evidence; texture set verified complete 2026-12-08 (see §2).

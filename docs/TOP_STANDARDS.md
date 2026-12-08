@@ -125,7 +125,7 @@ catalogues, hunt coverage, sources.
 - **Body / anatomy:** `0.Body.Female` (23,399 v) with `VaginaOpen` / `AnusOpen` keys (+ Costume1/2 fit keys); head/eyes/lashes/mouth separate.
 - **Rig:** 877 bones. **Outfits:** 2 full costumes, each with its own hair.
 - **State:** IN REPO (`binaries-pieces/marisa` + textures), signed — Florida Fighters slot 4.
-- **WHY (with the flag):** meets anatomy/rig/layers traits and exceeds the reference's bone count. **Misses on polish/completeness:** ~30 authored `esf017_*.tga` maps referenced by the .blend are missing from the downloaded texture archive — geometry/rig/morphs complete, texture set partial as downloaded; a re-pull or the maker's full texture pack closes it. Qualifies on build, flagged on finish.
+- **WHY:** meets anatomy/rig/layers traits and exceeds the reference's bone count, with the complete authored texture set. (An earlier flag claiming ~30 `esf017_*.tga` maps were missing from the downloaded texture archive was corrected 2026-12-08: all 26 esf017 maps the .blend references are present in the landed archive and resolve on disk — verified by headless datablock dump and archive listing. Qualifies on build and finish, no flag.)
 
 ### #10 — Female Draenei Gen 1 v7 (Mustard)
 - **Source / format:** SmutBase project e28f008c-192f-4e74-afbe-aab49b5667a3 · `female_draenei_v7.blend`, 305.9 MB, SHA-256 re-verified on disk against the listing.

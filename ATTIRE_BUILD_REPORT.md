@@ -66,7 +66,7 @@ Everything stays selectable: her originals, her reskins, the shared team uniform
 - **Caldreth — SFM format**: layer sets are material groups on the MDL; Crowbar/SMD → Blender conversion required before exports/renders. Two skin variants (pale/dark) recorded in her data.
 - **Class B anatomy** (Gerudo ×5, Lilith): clothes separate over complete bodies but no genital anatomy in file — gens component build required before nude use; D0 data stands.
 - **Midna**: imp form only — Twili true form is a separate source still owed.
-- **Marisa texture gap**: ~30 referenced `esf017_*.tga` maps missing from her texture pack — re-pull owed (her renders use base-material colours until then).
+- **Marisa texture gap**: ~30 referenced `esf017_*.tga` maps missing from her texture pack — re-pull owed (her renders use base-material colours until then). — **CORRECTED 2026-12-08: no gap. All 26 esf017 maps are in her texture pack and resolve on disk (verified); no re-pull owed. See D0_CHECKS.md.**
 - **Unassigned girls** (Mandy, Vicki, Lucia ×2, Valentina, Katarin, Lilith, Roku, Pilot): D0 + source attires + bikini (where present) built; uniform + reskins generate on assignment — the data model makes that a pure generation step, no re-inspection needed.
 - **Heavy GLBs**: Yennefer 88 MB, Lucia-hobossy 52 MB, Lucia-Sk1p 35 MB (morphs-off exports still carry dense geometry) — the known optimization pass (decimation/LOD) is owed before engine load targets are met; the 5 fixed intake girls' GLBs from the defect-study lane remain the in-engine set.
 

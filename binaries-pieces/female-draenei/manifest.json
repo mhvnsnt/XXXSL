@@ -1,0 +1,97 @@
+{
+  "original_filename": "female_draenei_v7.blend",
+  "total_size_bytes": 305856824,
+  "sha256": "122ef0f8c1538a5215c5cdc943ef7fecdf0791a3f3e83ecb005f27d66512cded",
+  "piece_size_bytes": 20971520,
+  "piece_count": 15,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "b33d33cba7bcdc8f0495c0e1541edbbe397b5270fc8ec2920ee942ad5164842e"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "110bb6e387143580f2ccc645ff138a55211d0fda09f5af517c4b876b0a711dea"
+    },
+    {
+      "name": "piece-002",
+      "size": 20971520,
+      "sha256": "0d562cfe58259aad01484174023e8295de072be48b62ec243f94f54ea100a3d2"
+    },
+    {
+      "name": "piece-003",
+      "size": 20971520,
+      "sha256": "31718125d8e8ad76a9a290fc3533ae245029579a4e97ccd87501edf9e1815bc6"
+    },
+    {
+      "name": "piece-004",
+      "size": 20971520,
+      "sha256": "0484a59930850cde2c8af71639a421051cd0ff9486131b6bf76caefceab5c577"
+    },
+    {
+      "name": "piece-005",
+      "size": 20971520,
+      "sha256": "21dcd20c935e83064c7c0012c2ab5671e313692f88af534d982d97fc66864bed"
+    },
+    {
+      "name": "piece-006",
+      "size": 20971520,
+      "sha256": "0326953c425b3826999999469163b9f3887ddfd3db2a550364af385fa58164cb"
+    },
+    {
+      "name": "piece-007",
+      "size": 20971520,
+      "sha256": "3c6868608ebff7f294fdfcda7be5d7ef9bfb558f4eb6af3439ec24408bf0f004"
+    },
+    {
+      "name": "piece-008",
+      "size": 20971520,
+      "sha256": "31cf8ae48c133fe52e5f81fa0fbe37233bb461f84ed21970e512d097b7688dc4"
+    },
+    {
+      "name": "piece-009",
+      "size": 20971520,
+      "sha256": "c3d7dd7aedb2f30b6e71cede3e01b35fc4f7367c76d8f79e67c8c6f9ee6884d0"
+    },
+    {
+      "name": "piece-010",
+      "size": 20971520,
+      "sha256": "a5cd938afaf4934614263918de03b1cc933442a2f2c2c4479e64942b32921b2b"
+    },
+    {
+      "name": "piece-011",
+      "size": 20971520,
+      "sha256": "be1c6c032d967ce28bd140900e66f04a301648c4ea05179d22b6e3356e0a5271"
+    },
+    {
+      "name": "piece-012",
+      "size": 20971520,
+      "sha256": "39516f405b61e0e12b7ade32d168524269a0f804fc665891c6baa065a1406e46"
+    },
+    {
+      "name": "piece-013",
+      "size": 20971520,
+      "sha256": "8a45a99b000cfab861cac1103ac1b16e15270089ba5535c983aa15a9dab92b1e"
+    },
+    {
+      "name": "piece-014",
+      "size": 12255544,
+      "sha256": "85c1893f4faa34e62301591517423144ae9d4b80bff0f170fe9bac09db80be74"
+    }
+  ],
+  "girl": "Female Draenei",
+  "source_url": "https://smutba.se/project/e28f008c-192f-4e74-afbe-aab49b5667a3/",
+  "maker": "Mustard",
+  "licence": "CC BY-NC-ND 4.0 \u2014 ND FLAG: wires and plays locally, cannot ship in game without maker permission (same status as Menat and the Rokus)",
+  "extra_files": [
+    {
+      "name": "rig_tools.zip",
+      "size": 17436,
+      "sha256": "5ab5f00f334e4d17e08f2d601d4b4a0fb632a784b96ae8ff3a5f852304e75fcb",
+      "note": "Mustard rig-tools Blender addon shipped alongside the model on the listing (17.03 KB, created 2020-01-10); published SHA-256 5ab5f00f334e4d17e08f2d601d4b4a0fb632a784b96ae8ff3a5f852304e75fcb"
+    }
+  ],
+  "reassembly": "cat piece-* > female_draenei_v7.blend  # then verify: sha256sum female_draenei_v7.blend == 122ef0f8c1538a5215c5cdc943ef7fecdf0791a3f3e83ecb005f27d66512cded"
+}

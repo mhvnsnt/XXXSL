@@ -1,0 +1,95 @@
+{
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team.",
+ "girl": "Mandy",
+ "slug": "mandy",
+ "team": null,
+ "team_status": "unassigned",
+ "maker": "hobossy",
+ "licence": "(intake package; see INTAKE_INSPECTION.md)",
+ "source_file": "~/workspace/xxxsl-recovery/intake-2026-12-06/ext-mandy/mandy.blend",
+ "measurements": {
+  "height_m": 1.793,
+  "measurement_basis": "blend units treated as metres (DAZ-standard export)",
+  "chest_circ_m": 1.1356,
+  "waist_circ_m": 0.7372,
+  "hip_circ_m": 0.9854
+ },
+ "fit_method": "Per-model: tape values are section hulls of her own body mesh (inspect_girl.py); the uniform kit is lofted from her own mesh cross-sections at build time \u2014 no uniform scaling is used anywhere.",
+ "default_attire": {
+  "id": "d0",
+  "label": "D0 \u2014 Default (bare body + hair)",
+  "rule": "League default: bare body (layer 0) + hair + tattoos where the source has them; every other layer OFF.",
+  "body_objects": [
+   "Base female",
+   "Base_Cornea",
+   "Base_Eyes",
+   "Base_Teeth"
+  ],
+  "hair": {
+   "style": "default (particle hair in source; card twin in D0 export)",
+   "objects": [
+    "head",
+    "brows.001"
+   ]
+  },
+  "tattoos": "none present as a separate layer in her file"
+ },
+ "hair_variants": [
+  {
+   "style": "default (particle hair in source; card twin in D0 export)",
+   "objects": [
+    "head",
+    "brows.001"
+   ]
+  }
+ ],
+ "attires": [
+  {
+   "id": "cropped_tank_jean_shorts",
+   "label": "Cropped Tank & Jean Shorts",
+   "kind": "source",
+   "layers_on": [
+    "tanktopcropped_fr1_004_slim_un_full/geom00_0",
+    "shortsjeans_fr1_004_regular_mw_high_full/geom00_0",
+    "shoesflipflops_fr1_002_slider_fh_full/geom00_0",
+    "shoesflipflops_fr1_002_slider_fh_full/geom00_0.001",
+    "braceletbangle_fr1_007_regular_ws00_full/geom00_0",
+    "necklacependant_fr1_005_small_ws02_full/geom00_0",
+    "watchsmart_fr1_000_regular_ws00_full/geom00_0",
+    "undiesgstring_.001"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "bikini",
+   "label": "Bikini (her own bikini layer; OctoStash Mandy Bikini is the league bikini-uniform base pattern)",
+   "kind": "bikini",
+   "layers_on": [
+    "brabikini_",
+    "undiesgstring_",
+    "shoesflipflops_",
+    "shoesflipflops_.001"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  }
+ ],
+ "flags": [],
+ "data_only": false,
+ "bikini": {
+  "status": "own_layer",
+  "attire_id": "bikini"
+ },
+ "excluded_from_build": "Root orphans Body_Military_Fatigues / Glasses_01 / PC_020_A_AGT_HEAD_003.001 / submesh_00_LOD_1_doubledd belong to another model (defect-study finding) \u2014 excluded from attires and exports.",
+ "uniform": null,
+ "uniform_note": "Team unassigned \u2014 D0 + source attires + bikini built now; uniform attire is built when she is assigned.",
+ "export": {
+  "status": "verified",
+  "glb": "models/attires/mandy_attires.glb",
+  "glb_bytes": 9695592,
+  "sha256_16": "17fdbb0da7cc0f78",
+  "mesh_nodes": 19,
+  "layers_present": 18,
+  "layers_wanted": 18,
+  "missing": []
+ }
+}

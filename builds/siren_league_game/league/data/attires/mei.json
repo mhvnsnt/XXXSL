@@ -1,5 +1,5 @@
 {
- "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team.",
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team. Her own wardrobe pieces are registered in piece_library as originals (source=original) plus team reskins (source=reskin-of-<piece>) per the boss rule of 2026-12-08.",
  "girl": "Mei",
  "slug": "mei",
  "team": "Cairo Sphinxes",
@@ -67,7 +67,8 @@
     "Default_Glasses",
     "HairPin"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "gym",
@@ -79,7 +80,8 @@
     "Gym_Socks",
     "Gym_Gloves"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "micro_bikini",
@@ -93,7 +95,8 @@
     "Micro_Flipflops",
     "Micro_Nails"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "pajamas",
@@ -103,7 +106,8 @@
     "Pajamas_Shirt",
     "Pajamas_Shorts"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   },
   {
    "id": "sexy_dress",
@@ -120,11 +124,1434 @@
     "Sexy_Glasses",
     "Sexy_Nails"
    ],
-   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md). Her original, kept exactly as authored."
   }
  ],
  "flags": [],
  "data_only": false,
+ "piece_library": [
+  {
+   "piece_id": "default_outfit",
+   "objects": [
+    "Default_Outfit"
+   ],
+   "from_attires": [
+    "default_parka"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "default_outfit__reskin_team",
+     "source": "reskin-of-default_outfit",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "default_outfit__reskin_alt",
+     "source": "reskin-of-default_outfit",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "default_pants",
+   "objects": [
+    "Default_Pants"
+   ],
+   "from_attires": [
+    "default_parka"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "default_pants__reskin_team",
+     "source": "reskin-of-default_pants",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "default_pants__reskin_alt",
+     "source": "reskin-of-default_pants",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "default_boots",
+   "objects": [
+    "Default_Boots"
+   ],
+   "from_attires": [
+    "default_parka"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "default_boots__reskin_team",
+     "source": "reskin-of-default_boots",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "default_boots__reskin_alt",
+     "source": "reskin-of-default_boots",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "default_gloves",
+   "objects": [
+    "Default_Gloves"
+   ],
+   "from_attires": [
+    "default_parka"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "default_gloves__reskin_team",
+     "source": "reskin-of-default_gloves",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "default_gloves__reskin_alt",
+     "source": "reskin-of-default_gloves",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "default_belts",
+   "objects": [
+    "Default_Belts"
+   ],
+   "from_attires": [
+    "default_parka"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "default_belts__reskin_team",
+     "source": "reskin-of-default_belts",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "default_belts__reskin_alt",
+     "source": "reskin-of-default_belts",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "default_neckfur",
+   "objects": [
+    "Default_Neckfur"
+   ],
+   "from_attires": [
+    "default_parka"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "default_neckfur__reskin_team",
+     "source": "reskin-of-default_neckfur",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "default_neckfur__reskin_alt",
+     "source": "reskin-of-default_neckfur",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "default_arms",
+   "objects": [
+    "Default_Arms"
+   ],
+   "from_attires": [
+    "default_parka"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "default_arms__reskin_team",
+     "source": "reskin-of-default_arms",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "default_arms__reskin_alt",
+     "source": "reskin-of-default_arms",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "default_backpack",
+   "objects": [
+    "Default_Backpack"
+   ],
+   "from_attires": [
+    "default_parka"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "default_backpack__reskin_team",
+     "source": "reskin-of-default_backpack",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "default_backpack__reskin_alt",
+     "source": "reskin-of-default_backpack",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "default_glasses",
+   "objects": [
+    "Default_Glasses"
+   ],
+   "from_attires": [
+    "default_parka"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "default_glasses__reskin_team",
+     "source": "reskin-of-default_glasses",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "default_glasses__reskin_alt",
+     "source": "reskin-of-default_glasses",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "hairpin",
+   "objects": [
+    "HairPin"
+   ],
+   "from_attires": [
+    "default_parka"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "hairpin__reskin_team",
+     "source": "reskin-of-hairpin",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "hairpin__reskin_alt",
+     "source": "reskin-of-hairpin",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "gym_top",
+   "objects": [
+    "Gym_Top"
+   ],
+   "from_attires": [
+    "gym"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "gym_top__reskin_team",
+     "source": "reskin-of-gym_top",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "gym_top__reskin_alt",
+     "source": "reskin-of-gym_top",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "gym_shorts",
+   "objects": [
+    "Gym_Shorts"
+   ],
+   "from_attires": [
+    "gym"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "gym_shorts__reskin_team",
+     "source": "reskin-of-gym_shorts",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "gym_shorts__reskin_alt",
+     "source": "reskin-of-gym_shorts",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "gym_socks",
+   "objects": [
+    "Gym_Socks"
+   ],
+   "from_attires": [
+    "gym"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "gym_socks__reskin_team",
+     "source": "reskin-of-gym_socks",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "gym_socks__reskin_alt",
+     "source": "reskin-of-gym_socks",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "gym_gloves",
+   "objects": [
+    "Gym_Gloves"
+   ],
+   "from_attires": [
+    "gym"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "gym_gloves__reskin_team",
+     "source": "reskin-of-gym_gloves",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "gym_gloves__reskin_alt",
+     "source": "reskin-of-gym_gloves",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "micro_bikini_top",
+   "objects": [
+    "Micro_Bikini_Top"
+   ],
+   "from_attires": [
+    "micro_bikini"
+   ],
+   "kind": "bikini",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "micro_bikini_top__reskin_team",
+     "source": "reskin-of-micro_bikini_top",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "micro_bikini_top__reskin_alt",
+     "source": "reskin-of-micro_bikini_top",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "micro_bikini_bottom",
+   "objects": [
+    "Micro_Bikini_Bottom"
+   ],
+   "from_attires": [
+    "micro_bikini"
+   ],
+   "kind": "bikini",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "micro_bikini_bottom__reskin_team",
+     "source": "reskin-of-micro_bikini_bottom",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "micro_bikini_bottom__reskin_alt",
+     "source": "reskin-of-micro_bikini_bottom",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "micro_aviator",
+   "objects": [
+    "Micro_Aviator"
+   ],
+   "from_attires": [
+    "micro_bikini"
+   ],
+   "kind": "bikini",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "micro_aviator__reskin_team",
+     "source": "reskin-of-micro_aviator",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "micro_aviator__reskin_alt",
+     "source": "reskin-of-micro_aviator",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "micro_bracelet",
+   "objects": [
+    "Micro_Bracelet"
+   ],
+   "from_attires": [
+    "micro_bikini"
+   ],
+   "kind": "bikini",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "micro_bracelet__reskin_team",
+     "source": "reskin-of-micro_bracelet",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "micro_bracelet__reskin_alt",
+     "source": "reskin-of-micro_bracelet",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "micro_flipflops",
+   "objects": [
+    "Micro_Flipflops"
+   ],
+   "from_attires": [
+    "micro_bikini"
+   ],
+   "kind": "bikini",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "micro_flipflops__reskin_team",
+     "source": "reskin-of-micro_flipflops",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "micro_flipflops__reskin_alt",
+     "source": "reskin-of-micro_flipflops",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "micro_nails",
+   "objects": [
+    "Micro_Nails"
+   ],
+   "from_attires": [
+    "micro_bikini"
+   ],
+   "kind": "bikini",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "micro_nails__reskin_team",
+     "source": "reskin-of-micro_nails",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "micro_nails__reskin_alt",
+     "source": "reskin-of-micro_nails",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "pajamas_shirt",
+   "objects": [
+    "Pajamas_Shirt"
+   ],
+   "from_attires": [
+    "pajamas"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "pajamas_shirt__reskin_team",
+     "source": "reskin-of-pajamas_shirt",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "pajamas_shirt__reskin_alt",
+     "source": "reskin-of-pajamas_shirt",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "pajamas_shorts",
+   "objects": [
+    "Pajamas_Shorts"
+   ],
+   "from_attires": [
+    "pajamas"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "pajamas_shorts__reskin_team",
+     "source": "reskin-of-pajamas_shorts",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "pajamas_shorts__reskin_alt",
+     "source": "reskin-of-pajamas_shorts",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "sexy_dress",
+   "objects": [
+    "Sexy_Dress"
+   ],
+   "from_attires": [
+    "sexy_dress"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "sexy_dress__reskin_team",
+     "source": "reskin-of-sexy_dress",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "sexy_dress__reskin_alt",
+     "source": "reskin-of-sexy_dress",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "sexy_panty",
+   "objects": [
+    "Sexy_Panty"
+   ],
+   "from_attires": [
+    "sexy_dress"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "sexy_panty__reskin_team",
+     "source": "reskin-of-sexy_panty",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "sexy_panty__reskin_alt",
+     "source": "reskin-of-sexy_panty",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "sexy_shoes",
+   "objects": [
+    "Sexy_Shoes"
+   ],
+   "from_attires": [
+    "sexy_dress"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "sexy_shoes__reskin_team",
+     "source": "reskin-of-sexy_shoes",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "sexy_shoes__reskin_alt",
+     "source": "reskin-of-sexy_shoes",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "sexy_handbag",
+   "objects": [
+    "Sexy_Handbag"
+   ],
+   "from_attires": [
+    "sexy_dress"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "sexy_handbag__reskin_team",
+     "source": "reskin-of-sexy_handbag",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "sexy_handbag__reskin_alt",
+     "source": "reskin-of-sexy_handbag",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "sexy_pearl_earrings",
+   "objects": [
+    "Sexy_Pearl_Earrings"
+   ],
+   "from_attires": [
+    "sexy_dress"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "sexy_pearl_earrings__reskin_team",
+     "source": "reskin-of-sexy_pearl_earrings",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "sexy_pearl_earrings__reskin_alt",
+     "source": "reskin-of-sexy_pearl_earrings",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "sexy_pearl_necklace",
+   "objects": [
+    "Sexy_Pearl_Necklace"
+   ],
+   "from_attires": [
+    "sexy_dress"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "sexy_pearl_necklace__reskin_team",
+     "source": "reskin-of-sexy_pearl_necklace",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "sexy_pearl_necklace__reskin_alt",
+     "source": "reskin-of-sexy_pearl_necklace",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "sexy_bracelet",
+   "objects": [
+    "Sexy_Bracelet"
+   ],
+   "from_attires": [
+    "sexy_dress"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "sexy_bracelet__reskin_team",
+     "source": "reskin-of-sexy_bracelet",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "sexy_bracelet__reskin_alt",
+     "source": "reskin-of-sexy_bracelet",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "sexy_glasses",
+   "objects": [
+    "Sexy_Glasses"
+   ],
+   "from_attires": [
+    "sexy_dress"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "sexy_glasses__reskin_team",
+     "source": "reskin-of-sexy_glasses",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "sexy_glasses__reskin_alt",
+     "source": "reskin-of-sexy_glasses",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  },
+  {
+   "piece_id": "sexy_nails",
+   "objects": [
+    "Sexy_Nails"
+   ],
+   "from_attires": [
+    "sexy_dress"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": [
+    {
+     "id": "sexy_nails__reskin_team",
+     "source": "reskin-of-sexy_nails",
+     "kind": "team_kit_reskin",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#F99E1A",
+      "numbers": "#FFFFFF",
+      "trim": "#3A3A3A"
+     },
+     "treatment": "Same fitted mesh as her original piece (the original is NOT modified); materials reskinned to team primary with trim accents, team wordmark and her number decals per the kits-logos piece library."
+    },
+    {
+     "id": "sexy_nails__reskin_alt",
+     "source": "reskin-of-sexy_nails",
+     "kind": "team_kit_alt_colourway",
+     "kit_ref": {
+      "kit_dir": "builds/kits/overwatch_home",
+      "primary": "#3A3A3A",
+      "numbers": "#FFFFFF",
+      "trim": "#F99E1A"
+     },
+     "treatment": "Second version: same fitted mesh in the kit alt colourway (P2/away palette); original untouched."
+    }
+   ]
+  }
+ ],
+ "piece_library_rule": "Boss rule (2026-12-08): a model's own wardrobe pieces are first-class bases \u2014 each piece already fits her, so it is registered in her personal piece library in two forms: the ORIGINAL (source=original, selectable as-is, never modified) and RESKINNED variants (source=reskin-of-<piece>) in her team kit colours/wordmark/decals, plus an alt colourway. All forms stay selectable alongside the shared uniform set and accessories.",
+ "reskin_status": "generated \u2014 team reskin + alt colourway for every reskin-eligible piece",
+ "reskin_attires": [
+  {
+   "id": "default_parka__team_reskin",
+   "label": "Default (Parka Set) \u2014 Team Reskin",
+   "source": "reskin-of-default_parka",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/overwatch_home",
+    "primary": "#F99E1A",
+    "numbers": "#FFFFFF",
+    "trim": "#3A3A3A"
+   },
+   "pieces": [
+    "default_outfit__reskin_team",
+    "default_pants__reskin_team",
+    "default_boots__reskin_team",
+    "default_gloves__reskin_team",
+    "default_belts__reskin_team",
+    "default_neckfur__reskin_team",
+    "default_arms__reskin_team",
+    "default_backpack__reskin_team",
+    "default_glasses__reskin_team",
+    "hairpin__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  },
+  {
+   "id": "gym__team_reskin",
+   "label": "Gym \u2014 Team Reskin",
+   "source": "reskin-of-gym",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/overwatch_home",
+    "primary": "#F99E1A",
+    "numbers": "#FFFFFF",
+    "trim": "#3A3A3A"
+   },
+   "pieces": [
+    "gym_top__reskin_team",
+    "gym_shorts__reskin_team",
+    "gym_socks__reskin_team",
+    "gym_gloves__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  },
+  {
+   "id": "micro_bikini__team_reskin",
+   "label": "Micro Bikini \u2014 Team Reskin",
+   "source": "reskin-of-micro_bikini",
+   "kind": "bikini",
+   "kit_ref": {
+    "kit_dir": "builds/kits/overwatch_home",
+    "primary": "#F99E1A",
+    "numbers": "#FFFFFF",
+    "trim": "#3A3A3A"
+   },
+   "pieces": [
+    "micro_bikini_top__reskin_team",
+    "micro_bikini_bottom__reskin_team",
+    "micro_aviator__reskin_team",
+    "micro_bracelet__reskin_team",
+    "micro_flipflops__reskin_team",
+    "micro_nails__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  },
+  {
+   "id": "pajamas__team_reskin",
+   "label": "Pajamas \u2014 Team Reskin",
+   "source": "reskin-of-pajamas",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/overwatch_home",
+    "primary": "#F99E1A",
+    "numbers": "#FFFFFF",
+    "trim": "#3A3A3A"
+   },
+   "pieces": [
+    "pajamas_shirt__reskin_team",
+    "pajamas_shorts__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  },
+  {
+   "id": "sexy_dress__team_reskin",
+   "label": "Sexy Dress \u2014 Team Reskin",
+   "source": "reskin-of-sexy_dress",
+   "kind": "source",
+   "kit_ref": {
+    "kit_dir": "builds/kits/overwatch_home",
+    "primary": "#F99E1A",
+    "numbers": "#FFFFFF",
+    "trim": "#3A3A3A"
+   },
+   "pieces": [
+    "sexy_dress__reskin_team",
+    "sexy_panty__reskin_team",
+    "sexy_shoes__reskin_team",
+    "sexy_handbag__reskin_team",
+    "sexy_pearl_earrings__reskin_team",
+    "sexy_pearl_necklace__reskin_team",
+    "sexy_bracelet__reskin_team",
+    "sexy_glasses__reskin_team",
+    "sexy_nails__reskin_team"
+   ],
+   "note": "Her own fitted set, reskinned to the team kit; the original set stays selectable untouched."
+  }
+ ],
+ "selectable_summary": {
+  "original_attires": 5,
+  "original_pieces": 31,
+  "reskin_variants": 62,
+  "reskin_attires": 5,
+  "uniform": 1,
+  "pending_pieces": 0
+ },
  "bikini": {
   "status": "own_layer",
   "attire_id": "micro_bikini"

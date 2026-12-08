@@ -142,9 +142,14 @@ catalogues, hunt coverage, sources.
 - **State:** IN REPO (`binaries-pieces/caldreth`).
 - **WHY (conditional):** meets the anatomy/layers bar on package evidence with a clean CC0 licence. **Misses** the format trait — SFM-native; league use needs the standard Crowbar → SMD → Blender/Godot conversion. Filed as qualifying-with-conversion, not as a Blender-ready build.
 
-### Candidate (same line, unproven) — Elastigirl Definitive (gorodork)
-- **Source:** SmutBase, published 2023-06-22 (~13,900 views) — the only other "Definitive" build by the reference maker.
-- **Status:** NOT yet file-inspected by us (the Helen Parr pipeline currently holds the JawSFM SFM sets + a GMod port, not gorodork's Blender original). By line and maker she is the presumptive second qualifier in this class; **she is filed as a candidate, not a qualifier, until her file gets the same inspection** — the standard does not run on branding.
+#### #12 — Elastigirl Definitive (gorodork) — the second gorodork qualifier
+- **Source / format:** SmutBase project 2af2a877-5d9c-4ef6-baf8-e47b59ea3c73, published 2023-06-22 (~13,900 views) · `SKD_HELEN_DEFINITIVE_V1.blend`, 135.5 MB from an 87.4 MB RAR, SHA-256 `3f73a07b…f1aed9e6a9` — **exact match with the listing checksum**. Inspected headless in Blender 5.3.1, 2026-12-08 (inspection promoted her from the candidate line below this entry's history — the standard does not run on branding, and now it doesn't have to).
+- **Body / anatomy:** one `Body` mesh (17,234 v) with material slots Head / Torso / Legs / Arms / **Genitalia** — the Genitalia slot carries **1,840 polys of modeled genital geometry**. Two anatomy shape keys, displacement-verified: `Vagina_Gape` (1,185 verts, pelvis-localized), `Anus_Gape` (1,525 verts). Hiding all six outfit collections leaves the full nude body (D0 render-proven).
+- **Rig:** Rigify `Rig`, **924 bones** (full face-rig widget set) + metarig (174) + hair micro-rigs (ChinaHair 20 bones, Ponytail 2 bones). Eyes/lashes/brows/teeth/tongue are separate meshes.
+- **Outfits:** **6 complete sets** (Red Suit 8 pc, China Dress 5 pc, Comfy 3 pc, Shadbase Gym 3 pc, Micro Bikini 2 pc, Swimsuit 1 pc), each its own collection of separate meshes, + **3 glasses styles** and **3 hairstyles** (Default, Chinese with its own rig + bun, Ponytail with its own rig). 58 images, 57 packed.
+- **Licence: CC BY-NC-ND 4.0 — ND: SHIP-BLOCKED without maker permission** (build quality and ship status recorded separately, per the Menat precedent).
+- **State:** IN REPO (`binaries-pieces/elastigirl-definitive`).
+- **WHY:** she is the reference maker's only other Definitive build and she earns the class on file evidence, not branding. Meets trait 1 outright (dedicated Genitalia slot + modeled geometry, nothing fused) and trait 5 (single clean hash-verified `.blend`). **Exceeds the reference** on trait 3 (924 vs 710 bones, plus two hair micro-rigs) and trait 4 (6 outfit sets + 3 hair styles + 3 glasses vs 5 sets). **Below the reference on trait 2 only:** 2 anatomy keys (`Vagina_Gape`, `Anus_Gape`), not propagated to sub-meshes and with no pubic-hair mesh, vs Mei's 7 keys propagated build-wide. Like the reference: no physique dials, no shipped physics, no baked animations. Filed as qualifier #12 — the second gorodork entry in this class.
 
 ## Near-misses — MEI class (what they lacked)
 - **Gerudo pack (deadvnytri, CC0)** — layers + 5 full rigs PASS; **no genital geometry, no genital material slot, zero shape keys** — smooth bodies. Anatomy trait failed outright.

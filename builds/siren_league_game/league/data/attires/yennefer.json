@@ -1,0 +1,287 @@
+{
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team.",
+ "girl": "Yennefer",
+ "slug": "yennefer",
+ "team": "Salem Witches",
+ "team_status": "assigned",
+ "maker": "coderestricted",
+ "licence": "CC0",
+ "source_file": "~/workspace/xxxsl-acquisition/yennefer/yennefer_v5.blend",
+ "measurements": {
+  "height_m": 1.8783,
+  "measurement_basis": "blend units treated as metres (DAZ-standard export)",
+  "chest_circ_m": 1.3024,
+  "waist_circ_m": 0.7933,
+  "hip_circ_m": 1.0912
+ },
+ "fit_method": "Per-model: tape values are section hulls of her own body mesh (inspect_girl.py); the uniform kit is lofted from her own mesh cross-sections at build time \u2014 no uniform scaling is used anywhere.",
+ "default_attire": {
+  "id": "d0",
+  "label": "D0 \u2014 Default (bare body + hair)",
+  "rule": "League default: bare body (layer 0) + hair + tattoos where the source has them; every other layer OFF.",
+  "body_objects": [
+   "Yennefer of Vengerberg 8.1_HD",
+   "Eyelashes.002",
+   "Victoria 8.1 Eyebrows"
+  ],
+  "hair": {
+   "style": "loose (default)",
+   "objects": [
+    "Hair.001"
+   ]
+  },
+  "tattoos": "none present as a separate layer in her file"
+ },
+ "hair_variants": [
+  {
+   "style": "loose (default)",
+   "objects": [
+    "Hair.001"
+   ]
+  },
+  {
+   "style": "mega_updo",
+   "objects": [
+    "Mega Updo Hair 2 Base.001",
+    "Mega Updo Hair 2 Bangs 3.001",
+    "Mega Updo Hair 2 Bun 4.001"
+   ]
+  }
+ ],
+ "attires": [
+  {
+   "id": "classic",
+   "label": "Classic",
+   "kind": "source",
+   "layers_on": [
+    "Yennefer Classic - Shirt",
+    "Yennefer Classic - Pants",
+    "Yennefer Classic - Boots",
+    "Yennefer Classic - Gloves",
+    "Yennefer Classic - Necklace"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "dlc",
+   "label": "DLC",
+   "kind": "source",
+   "layers_on": [
+    "Yennefer DLC - Top",
+    "Yennefer DLC - Skirt",
+    "Yennefer DLC - Stockings",
+    "Yennefer DLC - Boots",
+    "Yennefer DLC - Belt",
+    "Yennefer DLC - Feathers",
+    "Yennefer DLC - Gloves",
+    "Yennefer DLC - Necklace",
+    "Yennefer DLC - Scarf"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "destiny",
+   "label": "Destiny",
+   "kind": "source",
+   "layers_on": [
+    "Yennefer Destiny - Top",
+    "Yennefer Destiny - Corset",
+    "Yennefer Destiny - Pants",
+    "Yennefer Destiny - Shoes",
+    "Yennefer Destiny - Shin Guard",
+    "Yennefer Destiny -Shoulder Guard",
+    "Yennefer Destiny - Jewel"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "elementa",
+   "label": "Elementa",
+   "kind": "source",
+   "layers_on": [
+    "Yennefer Elementa - Outfit",
+    "Yennefer Elementa - Boots",
+    "Yennefer Elementa - Belt"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "fire_mage",
+   "label": "Fire Mage",
+   "kind": "source",
+   "layers_on": [
+    "Yennefer Fire Mage - Top",
+    "Yennefer Fire Mage - Shorts",
+    "Yennefer Fire Mage - Boots",
+    "Yennefer Fire Mage - Choker",
+    "Yennefer Fire Mage - Gloves"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "extras",
+   "label": "Extras (Leather)",
+   "kind": "source",
+   "layers_on": [
+    "Yennefer Extras - Leather Halter",
+    "Yennefer Extras - Leather Pants",
+    "Yennefer Extras - Leather Shorts",
+    "Yennefer Extras - Prisoner Hood"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "arenaria_lace",
+   "label": "Arenaria Lace (lingerie)",
+   "kind": "source",
+   "layers_on": [
+    "Yennefer Arenaria Lace - Corset",
+    "Yennefer Arenaria Lace - Panty",
+    "Yennefer Arenaria Lace - Stockings",
+    "Yennefer Arenaria Lace - Gloves",
+    "Yennefer Arenaria Lace - Mask",
+    "Yennefer Arenaria Lace - Necklace"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "lilac_lace",
+   "label": "Lilac Lace (lingerie)",
+   "kind": "source",
+   "layers_on": [
+    "Yennefer Lilac Lace - Top",
+    "Yennefer Lilac Lace - Panties",
+    "Yennefer Lilac Lace - Stockings"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "nilf_lingerie",
+   "label": "Nilf Lingerie",
+   "kind": "source",
+   "layers_on": [
+    "Yennefer Nilf Lingerie - Bra",
+    "Yennefer Nilf Lingerie - Panties",
+    "Yennefer Nilf Lingerie - Garterbelt",
+    "Yennefer Nilf Lingerie - Stockings"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "luxury",
+   "label": "Luxury (bra & panty set)",
+   "kind": "source",
+   "layers_on": [
+    "Yennefer Luxury - Bra",
+    "Yennefer Luxury - Panty"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "modesty",
+   "label": "Modesty (bra & panty set)",
+   "kind": "source",
+   "layers_on": [
+    "Yennefer Modesty - Bra",
+    "Yennefer Modesty - Panty"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "mystique",
+   "label": "Mystique (lingerie)",
+   "kind": "source",
+   "layers_on": [
+    "Yennefer Mystique - Bra",
+    "Yennefer Mystique -  Veil",
+    "Yennefer Mystique - Bra Bows",
+    "Yennefer Mystique - Corset Choker",
+    "Yennefer Mystique - Lace Gloves",
+    "Yennefer Mystique - Stockings",
+    "Yennefer Mystique - Strappy Garter"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "wild",
+   "label": "Wild (bra & thong set)",
+   "kind": "source",
+   "layers_on": [
+    "Yennefer Wild - Bra",
+    "Yennefer Wild - Thong"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "wolfsbane",
+   "label": "Wolfsbane (lingerie)",
+   "kind": "source",
+   "layers_on": [
+    "Yennefer Wolfsbane - Bra",
+    "Yennefer Wolfsbane - Panty",
+    "Yennefer Wolfsbane - Garter Belt",
+    "Yennefer Wolfsbane - Stockings"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "bondage",
+   "label": "Bondage (accessory set)",
+   "kind": "accessory-set",
+   "layers_on": [
+    "Yennefer Bondage - BodyHarness",
+    "Yennefer Bondage - Collar Small Mesh",
+    "Yennefer Bondage - Cuff LA Mesh",
+    "Yennefer Bondage - Cuff RA Mesh",
+    "Yennefer Bondage - Cuff LL Mesh",
+    "Yennefer Bondage - Cuff RL Mesh",
+    "Yennefer Bondage - Ball Gag",
+    "Yennefer Bondage - Blindfold"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  }
+ ],
+ "flags": [],
+ "data_only": false,
+ "bikini": {
+  "status": "missing_from_source",
+  "note": "No bikini/swim layer among her 15 sets (bra-and-panty and lingerie sets only) \u2014 bikini flagged for the kit build."
+ },
+ "excluded_from_build": "The loose-hair collection also holds a second Eyelashes object (in [Yennefer] collection) belonging to the alternate head setup \u2014 D0 uses Eyelashes.002 on the HD body.",
+ "uniform": {
+  "team": "Salem Witches",
+  "kit_ref": {
+   "kit_dir": "builds/kits/salem_home",
+   "primary": "#0D0D0D",
+   "numbers": "#EDE6D6",
+   "trim": "#6E2FA0"
+  },
+  "kit_source": "Team kit textures/pattern live in the repo kit folder (FiveM stream set + design spec UNIFORM_WARDROBE.md); the Godot-side kit is lofted per girl from her own sections (see fit_method).",
+  "variation": {
+   "top_style": "short sleeve",
+   "bottom_style": "leggings",
+   "pads": "full pads",
+   "arm_sleeve": "right",
+   "gloves": "no gloves",
+   "wrist_tape": false,
+   "elbow_pads": true,
+   "helmet": "standard",
+   "visor": "clear",
+   "mouthpiece": "none",
+   "accessories": [],
+   "face_paint": false,
+   "_seed_round": 0
+  },
+  "variation_rule": "Per PER_PLAYER_IDENTITY.md: same team colours and jersey family for everyone; the variation profile is hers alone (deterministic, sha256-seeded by slug, unique within the team)."
+ },
+ "export": {
+  "status": "verified",
+  "glb": "models/attires/yennefer_attires.glb",
+  "glb_bytes": 87972696,
+  "sha256_16": "6fc0f725662d3845",
+  "mesh_nodes": 88,
+  "layers_present": 78,
+  "layers_wanted": 78,
+  "missing": []
+ }
+}

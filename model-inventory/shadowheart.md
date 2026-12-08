@@ -1,13 +1,13 @@
 # Shadowheart — model inventory
 
-Evidence basis: file-level inspection 2026-12-08 (`D0_CHECKS.md`, priority check). ⚠️ Version note: the free SmutBase file is **Alpha 5**; the maker's latest (Gen 4 **Alpha 7**) is Patreon-gated. The companion "Textures - Alpha 2 and 3" file (453.85 MB) was not downloaded — owed for landing completeness only, not needed for the anatomy verdict.
+Evidence basis: file-level inspection 2026-12-08 (`D0_CHECKS.md`, priority check). ⚠️ Version note: the free SmutBase file is **Alpha 5**; the maker's latest (Gen 4 **Alpha 7**) is Patreon-gated. The companion "Textures - Alpha 2 and 3" file (453.85 MB) **was downloaded 2026-12-08 (later session)** and applied — see §2/§3 updates below.
 
 ## 1. Identity
 - **Name:** Shadowheart (Baldur's Gate 3)
 - **Maker / source:** Mustard · SmutBase project 93fd304a-56bb-486e-b050-8575bf7ce6bc, "[Baldur's Gate 3] Shadowheart", file entry "Model - Alpha 5" (`Shadowheart_model.blend`, SHA-256 verified against the listing's own published hash; size matches the repo manifest's boss-disk copy byte for byte)
 - **Licence:** not recorded in the inspection evidence — UNKNOWN (no ND flag recorded)
 - **Base family:** Genesis 9-based body, Mustard Blender build (MHX/GZM widget rig)
-- **State:** in repo (`binaries-pieces/shadowheart`, commit `4cc7e7b`) — proposed for **Salem Witches slot 1**; repo count moved 19 → 20 of 289 at her landing
+- **State:** in repo (`binaries-pieces/shadowheart`, commit `4cc7e7b`; textures companion in `binaries-pieces/shadowheart-textures`, landed 2026-12-08) — **Salem Witches slot 1, SIGNED**; repo count moved 19 → 20 of 289 at her landing
 
 ## 2. Comes with (file evidence)
 - **Body + anatomy:** one `Shadowheart Body` mesh (42,062 v) with material slots Fingernails / Legs / Mouth Cavity / Arms / Head / Body / **Shadowheart Genitals** — a complete body with a dedicated genital material zone. **Anatomy CONFIRMED, modeled in the body mesh** (key set below). **D0 bare: PASS (file level).** Nothing fused.
@@ -21,15 +21,15 @@ Evidence basis: file-level inspection 2026-12-08 (`D0_CHECKS.md`, priority check
 - **Outfits / attires (all separate objects, own collections):** **BG Camp Outfit** (Pants, Shirt, Shoes), **BG Underwear** (Bra, Panties), **Lingerie** (Bra, Panties), **Extras** (Heels, Stockings A, Stockings B).
 - **Accessories:** heels, stockings ×2 — itemized above.
 - **Makeup:** UNKNOWN. **Tattoos:** none recorded.
-- **Skins / textures:** ⚠️ the 453.85 MB companion textures file is **not yet downloaded** (owed for landing completeness).
+- **Skins / textures:** ✅ companion textures file **downloaded 2026-12-08** (`shadowheart_textures_alpha1_TSiglvk.zip`, 475,897,476 B, sha256 82b78c2541167a3148a2a30c2915ad1d1838722438994d2e3786e076fab90f9c; 105 files) — extracted beside the model; all 71 images in the export copy resolve, 0 missing. In repo at `binaries-pieces/shadowheart-textures/` (23 pieces + manifest).
+- **Game wiring (updated 2026-12-08, later session):** D0 GLB **re-exported with the real textures** — project `models/shadowheart.glb` is now 202,907,600 B with **24 real images embedded** (was a 64.6 MB grey-placeholder build, 4 images). Preservation re-verified on the new GLB: 516/516 joints; shape keys Body 746 / Eyebrows 52 / Eyelashes 76 / Eyes 1 / Mouth 6 / Tear 52 / Hair 0 = 933 MATCH. **Godot import PASS** (`.glb.import` exists). In-engine capture: `ingame-d0-shadowheart.png` — textures live in-engine; two engine-side defects open with the wiring lane: skin reads flat glossy pink + white eyes in-engine (Blender render with the same textures is correct), and the arms rest rotated behind the body plane in-engine vs a correct A-pose in the file.
 
 ## 3. Doesn't have
-- The companion textures file in hand (above).
 - Alpha 7 (latest) — Patreon-gated; the league file is Alpha 5.
-- No attire-system JSON yet (the attire lane's index has no shadowheart entry as of this inventory) — wiring owed.
+- An in-engine material/rest-pose fix (above) — engine-side, with the wiring lane.
 
 ## 4. Can be added (from what we hold)
-- **Attire system:** registration owed (above); Salem Witches kit set exists in `kits-logos/salem-witches/` ready for her reskins.
+- **Attire system:** registered — `league/data/attires/shadowheart.json` exists (D0 + BG Camp / BG Underwear / Lingerie / Extras as separate swappable sets, built by the signing-wiring lane); Salem Witches kit set exists in `kits-logos/salem-witches/` ready for her reskins.
 - **Animations:** CMU batches via the universal retarget system (batch 1 complete; batch 2 landing); UAL1 battle set.
 - **Donor value:** her 747-key set with the full GP genital system makes her an anatomy/dial donor candidate under the harvest standard (alongside Yennefer CC0 and Roku gifdoozer ND-flagged).
 - **Donor features (additive, physique-locked):** physics settings from the Roku (gifdoozer) BoneDynamics standard to drive her collision cage.

@@ -6893,6 +6893,65 @@
     "basketball": 69,
     "football": 66
    }
+  },
+  "Frieren": {
+   "team": "OPEN — free agent (boss pick)",
+   "source": "generated - signing-wiring 2026-12-08 via league/stats/gen_stat_lines.py (deterministic, name-seeded; same derivation as the 67 generated lines)",
+   "body": {
+    "type": "Slim",
+    "height_scale": 0.94,
+    "evidence": "override: signing-wiring 2026-12-08: slim petite elf build; attire measurements normalised to a 1.65 m reference height (attires/frieren.json); D0 body mesh 29,964 v"
+   },
+   "positions": {
+    "basketball": "Flex",
+    "football": "Flex",
+    "basketball_starter": false,
+    "football_starter": false
+   },
+   "core": {
+    "Mass": 16,
+    "Power": 16,
+    "Speed": 96,
+    "Agility": 96,
+    "Catch": 40,
+    "Tackle": 24,
+    "Grapple": 11,
+    "Stamina": 79
+   },
+   "basketball": {
+    "Shot": 53,
+    "Handles": 52,
+    "Defense": 73,
+    "Rebound": 25
+   },
+   "football": {
+    "Throw": 43,
+    "Route": 94,
+    "Block": 25,
+    "BreakTackle": 32
+   },
+   "potential": {
+    "Mass": 26,
+    "Power": 24,
+    "Speed": 99,
+    "Agility": 99,
+    "Catch": 44,
+    "Tackle": 28,
+    "Grapple": 19,
+    "Stamina": 91,
+    "Shot": 68,
+    "Handles": 60,
+    "Defense": 81,
+    "Rebound": 34,
+    "Throw": 55,
+    "Route": 99,
+    "Block": 41,
+    "BreakTackle": 43
+   },
+   "overall": {
+    "basketball": 53,
+    "football": 50
+   }
   }
  }
 }

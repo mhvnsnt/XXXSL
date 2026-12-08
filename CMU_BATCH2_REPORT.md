@@ -34,16 +34,16 @@ run stopped at that gate.
 
 ## Tally at this report (run still going)
 
-- Attempted so far: 135 · **exported + verified PASS: 133** ·
+- Attempted so far: 148 · **exported + verified PASS: 147** ·
   failed: 1 · in flight: 1.
 - Failure: `01_05` (playground climb-under) — the driver's own sanity
   gate rejects it: pelvis below floor, min z −0.345 m. Recorded, not
   fake-fixed; the proven gates were not loosened for the scale-up.
-- Landed on main so far: **133 batch-2 clips** (groups 1–3, commits
-  `d0ca0b5`, `9825780`, plus the group-3 commit carrying this report),
+- Landed on main so far: **143 batch-2 clips** (groups 1–4, commits
+  `d0ca0b5`, `9825780`, `fbf8a07`, `55c7f82`),
   each with a SHA-256 row in `animations/cmu-batch2/manifest.json`.
-- **Combined verified total on main: 114 (batch 1) + 133 (batch 2) =
-  247 of 2,548 (9.7%).** GAME_STATUS_AND_PHASES.md Animations row
+- **Combined verified total on main: 114 (batch 1) + 143 (batch 2) =
+  257 of 2,548 (10.1%).** GAME_STATUS_AND_PHASES.md Animations row
   updated to match; its % stays 30% — in-engine playback proof at
   scale is still owed and file counts alone do not move it.
 - Remaining: ~2,300 clips. The driver is **still running** on this

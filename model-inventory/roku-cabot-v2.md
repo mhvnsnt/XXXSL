@@ -1,0 +1,36 @@
+# Roku (Cabot V2.0) — model inventory
+
+Evidence basis: intake inspection 2026-12-06 (`INTAKE_INSPECTION.md`, Tier **B** partial). **Not** Roku (gifdoozer) — a different model (`roku-gifdoozer.md`).
+
+## 1. Identity
+- **Name:** Roku (Cabot V2.0 version)
+- **Maker / source:** Cabot · SmutBase (`roku-cabot-v2.blend`, 145,954,540 B; SHA-256 matched; unpacked copy 223,669,487 B)
+- **Licence:** ⚠️ **ND licence** (per the project record: both Roku models in the intake carry the ND licence) — **ship-blocked** without maker permission
+- **Base family:** game-model port (custom skeletons per outfit)
+- **State:** in repo (intake; `binaries-pieces/roku-cabot-v2`)
+
+## 2. Comes with (file evidence)
+- **Body:** complete game body mesh (SK_Roku_v3_LOD0, 75,980 v) and a bikini outfit (BIKINI1_LOD0, 59,185 v) ship in the file, so **bikini default works**. **Bare default: PARTIAL** — see §3.
+- **Rig:** game-model port — master "rig" 633 bones; body skeleton SK_Roku_v3_LOD0 (217 bones) plus a 186-bone LOD0 skeleton duplicated per outfit (bikini, bunny corset/ears/upper, sailor top/skirt, shibari, pants, tongue), braid armatures (44 ×2), hair skeletons (22 ×2). Face controllers present (65 face-ish bones per skeleton).
+- **Shape keys / morphs:** only **36 in file**. Body has 27: 11 expression keys (S_smile, S_pout, S_cheeksfull, S_ulipup, S_lipbite, S_gulp, S_lipsuck…) + CS_/CSD_ pose correctives. **No body dials.**
+- **FACS / expressions:** the 11 S_ keys + face bones.
+- **Physics in file:** 2 small CLOTH-modifier meshes (90 v each); no soft-body.
+- **Hair:** braid + hair skeletons per outfit (above).
+- **Outfits / attires:** large outfit library included — bunny (corset/ears/upper), sailor (top/skirt), shibari, bikini, pants sets, each with its own duplicated skeleton.
+- **Accessories:** bunny ears (outfit set, above); further itemization UNKNOWN.
+- **Makeup:** UNKNOWN. **Tattoos:** none recorded.
+- **Skins / textures:** 55/57 images packed.
+
+## 3. Doesn't have
+- **Zero genital/anatomy keys or geometry** — matching the maker's own page note. **Anatomy layer build required before she can pass the bare default** (intake open item #3); her bikini default already works.
+- No body morph dials at all.
+- Ship rights — ND licence (above).
+
+## 4. Can be added (from what we hold)
+- **Anatomy layer build (the named fix):** a gens/anatomy component build on her complete game body — repo component library not yet landed, PROVISIONAL. In-library anatomy donors: Yennefer (CC0 full genital system), Shadowheart (GP set), Roku (gifdoozer) (ND-flagged — provenance rule applies).
+- **Attire system:** no cabot-specific attire JSON in the attire index (the `roku.json` entry is the gifdoozer girl's, data-only) — registration owed if she is wired.
+- **Animations:** CMU batches via the universal retarget system; UAL1 battle set. Her per-outfit duplicated skeletons make retarget mapping heavier than the MHX girls — noted, not costed.
+- **Donor features (additive, physique-locked):** expressions/dials from the library donors (Valentina 207 FACS / Roku gifdoozer 1,144 keys) as mapped deltas; physics standard from Roku (gifdoozer) BoneDynamics (her own cloth bits are second in the intake).
+
+## 5. Spectrum filing
+- **Lane:** slim petite + monster-girl (horns) · **Ethnicity presentation:** pale (clay render) — `SPECTRUM_FILING.md`, picture-judged. Bare NO — zero genital keys/geometry; anatomy layer owed. ND, ship-blocked.

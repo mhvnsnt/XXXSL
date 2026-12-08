@@ -398,3 +398,11 @@ D0: PASS at file level: complete G8F body incl. Genitals material + pubic hair m
 | frieren | Frieren_xmXanim.rar | 26240197 | 842933268639c8c2302c8af7484acfcf93828a1c1e76533f0be61caa2b8a0f40 | 2 | https://smutba.se/project/d6dbdd92-f39e-4ddf-a0bc-ee48971a32f8/ (CatDreamer) | Not stated in listing records on hand — verify on the SmutBase project page before shipping |
 
 D0: PASS at file level: single complete body mesh with genital shape keys (vag open / anus open); outfit (dress/shirt/pants/boots) and hair as separate objects; Rigify rig 712 bones; full expression/viseme key set.
+
+### Midna — landed 2026-12-08 (browser download batch)
+
+| Slug | Original file | Size (bytes) | SHA-256 | Pieces | Source | Licence |
+|---|---|---|---|---|---|---|
+| midna | Midna2.3.rar | 184499624 | e0dd0e8994c3aade1016b3662bb03ec3398a00b3107b0d13e5ed3b737c9de4da | 9 | https://smutba.se/project/e4bff253-4a43-43b9-9f4b-67da186bec1c/ (Uncle_Lu91) | Not stated in listing records on hand — verify on the SmutBase project page before shipping |
+
+D0: PASS at file level (imp form): complete body with GenitalsAdjust/VagOpeness keys + genital control widgets; Shirt/Panties/TubeTop separate objects; 1,208-bone rig with baked float-idle actions. Twili true form not in this package.

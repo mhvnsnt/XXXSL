@@ -390,3 +390,11 @@ push → update ACQUISITION_INVENTORY + this ledger → next.
 | mei | MEI_DEFINITIVE.rar | 78542644 | 8d05c61d2370eed83414b6d0042f472b370f60c4a3a1d1db51c4c5cf5080389e | 4 | https://smutba.se/project/c46e5ac2-fe7f-4e9b-bdd8-e97cd1729743/ (gorodork) | Not stated in listing records on hand — verify on the SmutBase project page before shipping |
 
 D0: PASS at file level: complete G8F body incl. Genitals material + pubic hair mesh; 5 outfit sets as separate objects/collections (Default, Gym, Micro Bikini, Pajamas, Sexy Dress); Rigify rig 710 bones. No body-type variant meshes — morphs are anatomy/cleavage keys only.
+
+### Frieren — landed 2026-12-08 (browser download batch)
+
+| Slug | Original file | Size (bytes) | SHA-256 | Pieces | Source | Licence |
+|---|---|---|---|---|---|---|
+| frieren | Frieren_xmXanim.rar | 26240197 | 842933268639c8c2302c8af7484acfcf93828a1c1e76533f0be61caa2b8a0f40 | 2 | https://smutba.se/project/d6dbdd92-f39e-4ddf-a0bc-ee48971a32f8/ (CatDreamer) | Not stated in listing records on hand — verify on the SmutBase project page before shipping |
+
+D0: PASS at file level: single complete body mesh with genital shape keys (vag open / anus open); outfit (dress/shirt/pants/boots) and hair as separate objects; Rigify rig 712 bones; full expression/viseme key set.

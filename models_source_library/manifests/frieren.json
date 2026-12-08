@@ -1,130 +1,24 @@
 {
- "girl": "Frieren",
- "slug": "frieren",
- "source": "SmutBase",
- "source_archives": [
-  {
-   "file": "Frieren_model.rar",
-   "entries": 28,
-   "uncompressed_bytes": 0
-  }
- ],
- "source_loose_files": [],
- "working_copy": {
-  "dir": "renders/gallery_work/frieren/",
-  "file_count": 25,
-  "total_bytes": 114632385,
-  "files": [
-   {
-    "path": "src/Frieren rig.blend",
-    "bytes": 50758921
-   },
-   {
-    "path": "src/Textures/PNG/6.bmp",
-    "bytes": 786488
-   },
-   {
-    "path": "src/Textures/PNG/7.bmp",
-    "bytes": 786488
-   },
-   {
-    "path": "src/Textures/PNG/9.bmp",
-    "bytes": 786488
-   },
-   {
-    "path": "src/Textures/PNG/Face frieren.png",
-    "bytes": 1315998
-   },
-   {
-    "path": "src/Textures/PNG/tex_body.png",
-    "bytes": 1547486
-   },
-   {
-    "path": "src/Textures/PNG/tex_eyes2.png",
-    "bytes": 145406
-   },
-   {
-    "path": "src/Textures/PNG/tex_fuku.png",
-    "bytes": 1108445
-   },
-   {
-    "path": "src/Textures/PNG/tex_fuku1.png",
-    "bytes": 1122229
-   },
-   {
-    "path": "src/Textures/PNG/tex_fuku2.png",
-    "bytes": 1153491
-   },
-   {
-    "path": "src/Textures/PNG/tex_kami0.png",
-    "bytes": 865319
-   },
-   {
-    "path": "src/Textures/PNG/tex_kao.png",
-    "bytes": 1542688
-   },
-   {
-    "path": "src/Textures/PNG/tex_matuge.png",
-    "bytes": 307295
-   },
-   {
-    "path": "src/Textures/PNG/tex_suitcase.png",
-    "bytes": 1328151
-   },
-   {
-    "path": "src/Textures/PNG/tex_tue.png",
-    "bytes": 745404
-   },
-   {
-    "path": "src/Textures/TGA/tex_body.tga",
-    "bytes": 12582956
-   },
-   {
-    "path": "src/Textures/TGA/tex_eyes2.tga",
-    "bytes": 3145772
-   },
-   {
-    "path": "src/Textures/TGA/tex_fuku0.tga",
-    "bytes": 3145772
-   },
-   {
-    "path": "src/Textures/TGA/tex_fuku1.tga",
-    "bytes": 3145772
-   },
-   {
-    "path": "src/Textures/TGA/tex_fuku2.tga",
-    "bytes": 3145772
-   },
-   {
-    "path": "src/Textures/TGA/tex_kami0.tga",
-    "bytes": 3145772
-   },
-   {
-    "path": "src/Textures/TGA/tex_kao.tga",
-    "bytes": 12582956
-   },
-   {
-    "path": "src/Textures/TGA/tex_matuge.tga",
-    "bytes": 3145772
-   },
-   {
-    "path": "src/Textures/TGA/tex_suitcase.tga",
-    "bytes": 3145772
-   },
-   {
-    "path": "src/Textures/TGA/tex_tue.tga",
-    "bytes": 3145772
-   }
+  "original_filename": "Frieren_xmXanim.rar",
+  "total_size_bytes": 26240197,
+  "sha256": "842933268639c8c2302c8af7484acfcf93828a1c1e76533f0be61caa2b8a0f40",
+  "piece_size_bytes": 20971520,
+  "piece_count": 2,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "02c9e6168dba0e5e84763bb4cc2c6b25cafe74b48a82dd7f27fa0ce8e316ff34"
+    },
+    {
+      "name": "piece-001",
+      "size": 5268677,
+      "sha256": "c098b1611e9c68288ec03ecfc2e8ffb44d4a1ec970edd899ba9257d5669aad9c"
+    }
   ],
-  "truncated": false
- },
- "rig_skeleton": "Blender rig (maker)",
- "textures": "complete (in archive inventory)",
- "game_export": null,
- "readiness": "READY",
- "gaps": {
-  "source_missing": [],
-  "not_yet_filed": []
- },
- "notes": "Working copy extracted 2026-12-04: Frieren rig.blend."
+  "girl": "Frieren",
+  "source_url": "https://smutba.se/project/d6dbdd92-f39e-4ddf-a0bc-ee48971a32f8/",
+  "maker": "CatDreamer",
+  "licence": "Not stated in listing records on hand \u2014 verify on the SmutBase project page before shipping",
+  "reassembly": "cat piece-* > Frieren_xmXanim.rar  # then verify: sha256sum Frieren_xmXanim.rar == 842933268639c8c2302c8af7484acfcf93828a1c1e76533f0be61caa2b8a0f40"
 }

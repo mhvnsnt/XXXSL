@@ -1,0 +1,105 @@
+{
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team.",
+ "girl": "Valentina",
+ "slug": "valentina",
+ "team": null,
+ "team_status": "unassigned",
+ "maker": "Aviamorra",
+ "licence": "(intake package; see INTAKE_INSPECTION.md)",
+ "source_file": "~/workspace/xxxsl-recovery/intake-2026-12-06/valentina-unpacked.blend",
+ "measurements": {
+  "height_m": 1.6989,
+  "measurement_basis": "blend units treated as metres (DAZ-standard export)",
+  "chest_circ_m": 1.0655,
+  "waist_circ_m": 0.6834,
+  "hip_circ_m": null
+ },
+ "fit_method": "Per-model: tape values are section hulls of her own body mesh (inspect_girl.py); the uniform kit is lofted from her own mesh cross-sections at build time \u2014 no uniform scaling is used anywhere.",
+ "default_attire": {
+  "id": "d0",
+  "label": "D0 \u2014 Default (bare body + hair)",
+  "rule": "League default: bare body (layer 0) + hair + tattoos where the source has them; every other layer OFF.",
+  "body_objects": [
+   "Genesis 9 Mesh",
+   "Genesis 9 Eyes Mesh",
+   "Genesis 9 Eyelashes Mesh",
+   "Genesis 9 Mouth Mesh",
+   "Genesis 9 Tear Mesh",
+   "G9 Eyebrows Fiber Style 02 Mesh"
+  ],
+  "hair": {
+   "style": "default (curve hair in source; card twin in D0 export)",
+   "objects": [
+    "hair_107679010_V31",
+    "hair_1076a8010_V31",
+    "hair_1076b7010_V31",
+    "hair_1076cc010_V31",
+    "hair_1076dd010_V31"
+   ]
+  },
+  "tattoos": "none present as a separate layer in her file"
+ },
+ "hair_variants": [
+  {
+   "style": "default (curve hair in source; card twin in D0 export)",
+   "objects": [
+    "hair_107679010_V31",
+    "hair_1076a8010_V31",
+    "hair_1076b7010_V31",
+    "hair_1076cc010_V31",
+    "hair_1076dd010_V31"
+   ]
+  }
+ ],
+ "attires": [
+  {
+   "id": "valentina_dress",
+   "label": "Valentina Dress",
+   "kind": "source",
+   "layers_on": [
+    "Valentina Outfit - Dress",
+    "Valentina Outfit - Shoes"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "valentina_accessories",
+   "label": "Piercing, Ring & Watches (accessory set)",
+   "kind": "accessory-set",
+   "layers_on": [
+    "Valentina Outfit - Piercing",
+    "Valentina Outfit - Ring",
+    "Valentina Outfit - Watches"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  }
+ ],
+ "flags": [],
+ "data_only": false,
+ "bikini": {
+  "status": "missing_from_source",
+  "note": "No bikini layer in her file \u2014 flagged for the kit build."
+ },
+ "measurement_notes": [
+  "one or more section-tape values failed plausibility checks and were nulled; the kit fit itself is a scale-free loft from her own mesh sections, so fitting does not depend on the nulled numbers"
+ ],
+ "uniform": null,
+ "uniform_note": "Team unassigned \u2014 D0 + source attires + bikini built now; uniform attire is built when she is assigned.",
+ "export": {
+  "status": "verified",
+  "glb": "models/attires/valentina_attires.glb",
+  "glb_bytes": 10518652,
+  "sha256_16": "09adfaa8f228851d",
+  "mesh_nodes": 12,
+  "layers_present": 11,
+  "layers_wanted": 16,
+  "missing": [
+   "hair_107679010_V31",
+   "hair_1076a8010_V31",
+   "hair_1076b7010_V31",
+   "hair_1076cc010_V31",
+   "hair_1076dd010_V31"
+  ],
+  "note": "5 missing layers are her curve-hair objects (hair_1076*_V31): glTF cannot carry curves; card-twin hair already exists in her verified D0 export from the defect-study lane."
+ }
+}

@@ -96,3 +96,8 @@ Lane start: catalogue pass over the unworked free sources (CGTrader free, TurboS
 - LANDED on origin/main: `binaries-pieces/binaries-pieces/stylized-female-katana2070/` — original RAR (62,292,547 B) in 3 pieces + manifest.json; reassembly from origin/main reproduces sha256 `6cf9f264578130f48612c730d04c5e5878128d6cc182f5d304272e8b932e78ab` exactly.
 - Pack: "Stylized Female Character Game Ready Free" by KATANA2070, CGTrader $0.00 free download 2026-12-09 (account Fmmgmars), CGTrader Royalty Free License. Archive holds one file: Blend/Freya.blend (85,475,528 B) — rigged, animated low-poly stylized female ("Freya" in-file).
 - NOT yet D0-checked: bare/anatomy unknown until the .blend is opened and inspected. No signing talk until the file check runs. Inventory record: ACQUISITION_INVENTORY §22.
+
+### [CGTrader landing lane → all] Dec 9, 2026 — CARTOON HAIR 50+ PACK (ThisisACTING) landed as hairstyle pieces
+- LANDED on origin/main: `binaries-pieces/binaries-pieces/cartoon-hair-50plus-thisisacting/` — original OBJ (122,710,903 B) in 6 pieces + manifest.json; reassembly from origin/main reproduces sha256 `1d6c71dd76c84d4df5685c8053aa995b26f13737440dbd3f22cb30a2e5348e84` exactly.
+- Pack: "Cartoon hair low poly game ready 50 plus FREE" by ThisisACTING, CGTrader $0.00 free download 2026-12-09 (account Fmmgmars), CGTrader Royalty Free License. Single OBJ (cm units): 210 groups, 744,455 verts / 395,617 faces — 50+ hairstyles stored as groups in one file. The referenced "nv toufa.mtl" was NOT included in the download.
+- Registered as a HAIRSTYLE PIECE LIBRARY in components/cartoon-hair-50plus.json: styles split out per group at fitting time and fitted per model (per-player identity hair pool). Inventory record: ACQUISITION_INVENTORY §22.

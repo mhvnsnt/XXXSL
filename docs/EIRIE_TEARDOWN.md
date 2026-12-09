@@ -433,3 +433,302 @@ above — the league's level target for future in-house modelling:
   pending in the browser lane.
 - 2026-12-08 ~23:20 CST: archive landed via the download watch
   (Order 430601); this teardown executed on the real files.
+
+---
+
+# EXPANSION — FULL WORKUP (2026-12-09)
+
+Sections 9–14 extend the teardown above into the complete record: every morph
+and key measured from the files, every texture with its measured resolution
+and channel role, the complete file catalogue, her customization map, her
+physics specification, and the exact rebuild record. Machine evidence:
+`docs/EIRIE_INVENTORY_FULL.json` (full parse of the .dsf/.duf files + measured
+image sizes + SHA-256 of every file), produced by
+`~/workspace/xxxsl-eirie-build/analyze_eirie.py` run 2026-12-09 against the
+archive reassembled from origin/main pieces (SHA-256 verified,
+`c1252a25…ea007c`).
+
+## 9. FULL MORPH & KEY INVENTORY (every morph/key in the pack, by name)
+
+The pack contains exactly **2 morph .dsf files** (proven by the complete file
+catalogue, §11). The character preset additionally dials **3 stock base
+morphs** that live in the Genesis 8 Starter Essentials pack, not in hers.
+There are no other morphs, keys, or dials anywhere in her package.
+
+### 9.1 Eirie Kimotahla Body Morph (her own .dsf)
+
+- **File:** `data/Daz 3D/Genesis 8/Female/Morphs/Grimmspring/Eirie Kimotahla Body Morph/Eirie Kimotahla Body Morph.dsf` (260,043 bytes, SHA-256 `45c1ad8748e9c5f0…`)
+- **Channel:** float, id `value`, label "Eirie Kimotahla Body Morph", group
+  `/Morphs/ZBrush`, **range 0.0–1.0, clamped, step 0.01, displayed as
+  percent, auto-follow on**. Preset value: **1.0**. DSF default: 0.
+- **What it changes:** the whole body sculpt — belly shelf, buttocks, thighs,
+  breasts, upper arms, back mass (see §3). Applied to the base body mesh
+  only; face geometry is the head morph's territory.
+- **Measured displacement (recomputed 2026-12-09 from the .dsf deltas):**
+  16,556 deltas = every vertex of the base mesh. Magnitude (DAZ cm):
+  min 0.3175, p50 3.1245, p99 15.5567, max 17.7752, mean 4.006.
+  Per-axis mean |d| / max |d|: X 1.402 / 17.235, Y 2.936 / 9.541,
+  Z 1.087 / 16.762 (Y-dominant = mass hung vertically, §3).
+- **Most-displaced vertices (index: magnitude cm):** 10145: 17.775,
+  1721: 17.604, 7312: 17.579, 1726: 17.566, 3566: 17.564, 8231: 17.561,
+  7311: 17.384, 8230: 17.378, 10107: 17.351, 3616: 17.341. The top of the
+  field clusters in mirrored pairs (1721/1726, 7311/7312, 8230/8231) — a
+  symmetric two-sided mass (buttocks/thighs), as expected from the sculpt.
+- **ERC joint-following:** 1,020 formula outputs across all 170 base bones
+  (center_point + end_point corrections), so the skeleton follows the mass.
+
+### 9.2 Eirie Kimotahla Head Morph (her own .dsf)
+
+- **File:** `data/Daz 3D/Genesis 8/Female/Morphs/Grimmspring/Eirie Kimotahla Head Morph/Eirie Kimotahla Head Morph.dsf` (130,318 bytes, SHA-256 `bc1a618f1eaeabb3…`). Preset references it under the id `XBMEirie Kimotahla Head Morph`.
+- **Channel:** float, same limits as the body morph (0.0–1.0, clamped,
+  step 0.01, percent, auto-follow). Preset value: **1.0**.
+- **What it changes:** the mature face sculpt only (head/face vertex region).
+- **Measured displacement:** 6,106 deltas. Magnitude: min 0.0007,
+  p50 0.4414, p99 1.6222, max 2.1789, mean 0.555. Per-axis mean |d|:
+  X 0.162, Y 0.222, Z 0.398 (Z-dominant = face pushed forward/back in
+  profile, not widened). Most-displaced vertices cluster at 2544–2720 and
+  9054–9230 (mirrored face regions).
+- **ERC:** 1,019 formula outputs across all 170 bones.
+
+### 9.3 Stock lash dials (base pack, dialed by her preset at 1.0)
+
+| Dial | Acts on | In her pack? | Preset value |
+|---|---|---|---|
+| PHMEyelashesLengthUpper | G8F eyelash geometry, upper lashes | NO — Genesis 8 Starter Essentials | 1.0 |
+| PHMEyelashesLengthLower | G8F eyelash geometry, lower lashes | NO — Starter Essentials | 1.0 |
+| PHMEyelashesCurl | G8F eyelash geometry, curl | NO — Starter Essentials | 1.0 |
+
+### 9.4 The sixth preset entry (not a dial)
+
+`SkinBinding` in the preset's modifier list is the skin-binding entry
+pointing at `/data/DAZ 3D/Genesis 8/Female/Genesis8Female.dsf` — the base
+figure itself. It carries no value and changes no shape; it is the
+dependency that blocks the build until Starter Essentials lands.
+
+### 9.5 Poses (the pack's only other "keys")
+
+Each pose .duf is a single-frame animation: **2,965 channel entries across
+186 bones** (translation + rotation channels for the full skeleton).
+Non-zero keyed channels: Pose 01 = 790, Pose 02 = 846, Pose 03 = 821. Bone
+rotations only in effect (translations keyed at 0); **zero morph content**
+in all three. The three poses are duplicated identically under
+`Characters/…` and `Poses/…` (same SHA-256, §11).
+
+### 9.6 What is NOT in the pack (key-level, exhaustive)
+
+No FACS units, no expressions, no visemes, no JCMs of her own, no HD
+morphs, no genital/anatomy morphs, no corrective morphs. Every other key
+her in-game build will carry (base FACS, base JCMs, base body dials) ships
+with the Genesis 8 base figure, not with Eirie.
+
+## 10. COMPLETE TEXTURE TABLE (measured resolutions, channel roles)
+
+Channel roles are parsed from the main character .duf's `scene.materials`
+(16 Uber Iray surfaces). "Own" = file ships in her pack; "BASE" = file ships
+with Genesis 8 Starter Essentials and is only referenced.
+
+### 10.1 Her own texture files
+
+| File | Res | Format | Bytes | Body zone | Channel roles |
+|---|---|---|---|---|---|
+| Eirie_Kimotahla_face_10.png | 4096×4096 | PNG | 12,369,437 | Head | Face/Lips/Ears: Diffuse + Translucency Color |
+| Eirie_Kimotahla_torso_05.png | 4096×4096 | PNG | 10,389,073 | Torso | Torso: Diffuse + Translucency Color |
+| Eirie_Kimotahla_legs.png | 4096×4096 | PNG | 9,857,223 | Legs | Legs/Toenails: Diffuse + Translucency Color |
+| Eirie_Kimotahla_arms.png | 4096×4096 | PNG | 10,282,938 | Arms | Arms/Fingernails: Diffuse + Translucency Color |
+| Eirie_Kimotahla_eyes.png | 2048×2048 | PNG | 3,317,841 | Eye socket | EyeSocket: Diffuse + Translucency Color |
+| EirieMouthMapD.jpg | 2048×2048 | JPEG | 236,285 | Mouth/teeth | Mouth/Teeth: Diffuse + Translucency Color |
+| EirieMouthMapB.jpg | 2048×2048 | JPEG | 285,811 | Mouth/teeth | Mouth/Teeth: Bump Strength 1.0 |
+| Eirie_eyes_Iris.jpg | 2000×2000 | JPEG | 658,390 | Iris | Irises: Diffuse + Translucency Color |
+| Eirie_eyes_Iris_bump.jpg | 2000×2000 | JPEG | 652,068 | Iris | Irises: Bump Strength 2.0 |
+| Eirie_eyes_Sclera.jpg | 2000×2000 | JPEG | 1,312,172 | Sclera/pupil | Sclera + Pupils: Diffuse + Translucency Color |
+| Eirie_eyes_Sclera_bump.jpg | 2000×2000 | JPEG | 1,128,520 | Sclera/pupil | Sclera: Bump 1.0; Pupils: Bump 2.0 |
+
+### 10.2 Base-pack maps she references (NOT in her pack)
+
+| File (per surface) | Surfaces | Channel roles |
+|---|---|---|
+| G8FBaseFaceMapB_1001.jpg / G8FBaseFaceMapS_1001.jpg | Face, Lips, Ears, EyeSocket | Bump 1.5 / Glossy Layered Weight 1.0 + Top Coat Weight 0.4146 |
+| G8FBaseTorsoMapB_1002.jpg / G8FBaseTorsoMapS_1002.jpg | Torso | same as above |
+| G8FBaseLegsMapB_1003.jpg / G8FBaseLegsMapS_1003.jpg | Legs, Toenails | same as above |
+| G8FBaseArmsMapB_1004.jpg / G8FBaseArmsMapS_1004.jpg | Arms, Fingernails | same; Fingernails also binds Top Coat Color to the S map |
+| G8FBaseEyes01_1007.jpg / G8FBaseEyesB_1007.jpg | Cornea | Translucency Color / Bump 0.25 |
+| — (no map) | EyeMoisture | no image bound on any channel |
+
+### 10.3 UI art (not skin)
+
+Preset icons at 400×400 PNG (character, skin, 3 poses — each duplicated
+under both folders) and vendor folder icons at 200×200 PNG
+(`Grimmspring.png` ×2). These are DAZ Content Library thumbnails only.
+
+## 11. COMPLETE FILE CATALOGUE (all 33 archive files)
+
+Archive: `eirie_kimotahla_for_genesis_8_female.zip`, 51,443,640 bytes,
+SHA-256 `c1252a250be3a5fc39f7de108f7e050ef04480a15cb9738e1ecf65a863ea007c`.
+Uncompressed total 52,522,338 bytes = 1,947 (Instructions.txt, archive root)
++ 52,520,391 (32 library files below). Full SHA-256 per file is in
+`docs/EIRIE_INVENTORY_FULL.json`; §1 of the teardown carries the same table
+with truncated hashes. Duplicates (identical hash, shipped twice): the 3
+pose .duf, the 3 pose icons, the character icon, the vendor icon.
+
+## 12. CUSTOMIZATION MAP (what can be changed, swapped, combined)
+
+### 12.1 Her own dials
+
+- **Body Morph and Head Morph are independent percent dials (0–100%, step
+  1%).** Any partial value is a valid linear blend: e.g. Body 0.5 = half
+  her mass with the base figure's proportions showing through; Head and
+  Body can be mixed independently (her face on a lighter body, her body
+  with the base face). As authored both channels are clamped at 1.0 in
+  DAZ; in the Blender port the shape-key value can be driven past 1.0 —
+  any value used in a build must be recorded in §14.
+- **Lash dials** (base pack) are independent of both morphs.
+- Nothing on her is fused or locked: the preset is 5 dials on a stock base
+  figure, so every layer (morphs, skin, lashes) can be re-dialed or
+  replaced without touching the others.
+
+### 12.2 Stacking with the component library (additive dials)
+
+All G8F morphs are deltas against the same 16,556-vertex base in DAZ
+vertex order, so they add: final shape = base + Σ (dial value × delta).
+Her two morphs therefore stack with every G8F component the league holds,
+as additive dials, never overwrites:
+
+- **SY 200 Free Morphs G8** (in repo, `binaries-pieces/sy200-g8-morphs/`):
+  the full dial set applies to her unchanged; body dials add mass/shape on
+  top of her sculpt, face dials add to her head morph.
+- **Gymbo pair** (Fantasy Sized + Female Bodybuilder HD morphs, in repo):
+  stack mechanically; artistically they pull her toward muscle mass over
+  fat mass — a different body read, the boss's dial call, recorded per
+  build.
+- **Bimbo Lips** (in repo components feed): a lip-focused morph; stacks on
+  her head morph without conflict (different vertex region emphasis).
+- ERC note: in DAZ, every stacked morph's joint-following formulas apply
+  together; in the Blender/Diffeomorphic port each morph lands as its own
+  shape key and the stack is the sum of key values — the same additive
+  rule the component system already proved on the Menat pilot.
+
+### 12.3 Hair (she ships none)
+
+- Her D0 is **bald by source truth**: no hair mesh, material, or preset
+  exists in her pack. The vendor's promo hair is Cleo Hair for Genesis 3
+  and 8 Female (named in the listing; NOT in the league library).
+- Library route: any G8F-fit hair from the league's donor pool conforms to
+  her head with minimal work — her head morph's displacement is small
+  (max 2.18 cm), so hair fitted to the stock G8F head sits correctly on
+  her morphed head via DAZ Auto-Follow in DAZ, or the wrap-transfer step
+  of `docs/FITTING_SYSTEM.md` in the port. No hair is assigned to her yet;
+  assignment is a boss pick from the donor pool.
+
+### 12.4 Attire fitting notes (her body class)
+
+- She ships **no clothing at all**; every attire is a league fit job.
+- Her mass is far outside stock G8F clothing fits (belly shelf overhang,
+  thigh/buttock volume; the vendor's own instructions warn of clipping in
+  stock poses). DAZ Auto-Follow alone is not the league standard for her:
+  fitted pieces go through the `docs/FITTING_SYSTEM.md` pipeline (wrap
+  transfer + per-physique authored variants), with the belly and thigh
+  regions treated as the heavy-stack case. Fitted variants register as
+  ADDITIONAL attire entries; source pieces stay untouched.
+- Bikini base pattern for her class: the boss's pick, OctoStash Mandy
+  Bikini, refit per-body like every other piece.
+- Parts-taxonomy slots (`docs/PARTS_TAXONOMY.md`): every slot is open on
+  her — she arrives bare, so headwear, tops/bras, pants/shorts/tights,
+  pads, gloves, footwear and team kit are all add-ons, nothing to strip
+  or unfuse.
+
+## 13. PHYSICS SPECIFICATION (project standard, scaled to her mass class)
+
+Two layers, both the project's existing standards — no new systems.
+
+### 13.1 Ragdoll layer (Jolt + active_ragdoll)
+
+`addons/active_ragdoll` (ActiveRagdoll + RagdollBuilder + RagdollProfile)
+on the project's Jolt physics, exactly as proven on the Frieren / Katarin /
+Lucia (Sk1p) pilots (`tests/physics_ragdoll_pilot_test.gd`, 27 PASS / 0
+FAIL): 15 humanoid physical bones built on her own skeleton's bone names.
+Her rig is the DAZ G8F chain, so her slot map follows the Katarin (DAZ)
+pattern — Hips `pelvis`, Spine `abdomenLower`, Chest `abdomenUpper`,
+UpperChest `chestLower`, Neck `neckLower`, Head `head`, arms
+`lShldrBend/lForearmBend/lHand` (+R), legs `lThighBend/leftShin/lFoot/lToe`
+(+R) — verified against her imported skeleton at build time, and the map
+actually used is recorded in §14. Preservation gate: bone names/rests and
+morph lists byte-identical before/after wiring; the layer is additive
+nodes only.
+
+### 13.2 Spring-bone soft-body layer (SpringBoneSimulator3D via NaturalMotion)
+
+The fighter layer (`modules/fighter3d/scripts/fighter/natural_motion.gd`)
+hands soft-tissue bones to Godot's SpringBoneSimulator3D (VRM spring
+logic). Slim-girl defaults in that code: **stiffness 2.4, drag 0.4,
+gravity 0.5, radius 0.05**.
+
+Rig reality for G8F: the base skeleton HAS pectoral bones
+(`lPectoral`/`rPectoral`) — the breast chains use them as-is. It has NO
+glute or belly bones. Butt and belly chains therefore use **build-time
+additive spring bones** (added in the Blender build, recorded in §14,
+nothing removed or renamed): two glute bones parented to `pelvis`, one
+belly bone parented to `abdomenLower`, weighted to their regions (weights
+derived from her body-morph delta field — the high-displacement posterior
+and abdominal vertex sets), so the mass itself carries the spring.
+
+Heavy-class parameters (per region; heavier mass = lower stiffness for
+more travel, higher drag to kill oscillation, stronger gravity pull,
+larger collision radius — scaled from the slim defaults, not copied):
+
+| Chain | Bones | Stiffness | Drag | Gravity | Radius |
+|---|---|---|---|---|---|
+| Breast | lPectoral / rPectoral (base rig) | 1.4 | 0.50 | 0.8 | 0.07 |
+| Butt | added glute spring bones (L/R) | 1.1 | 0.55 | 0.9 | 0.09 |
+| Belly | added belly spring bone | 0.9 | 0.60 | 1.0 | 0.10 |
+| (slim-girl defaults, for contrast) | — | 2.4 | 0.40 | 0.5 | 0.05 |
+
+### 13.3 Proof owed with the build
+
+(a) A physics test in the pilot pattern: preservation before/after,
+15/15 physical bones, hips fall and settle, thigh body travels.
+(b) A motion proof: her GLB in a game scene playing a walk clip and one
+UAL2/CMU clip through the retarget layer with NaturalMotion active,
+frames captured at intervals to a contact sheet at
+`~/workspace/xxxsl-review/signings2/physics-eirie-contact.png`, so the
+spring motion is visible across frames. Used parameter values (if tuned
+during proof) replace the spec values in §14 and this section is updated
+to match.
+
+## 14. REBUILD RECORD (exact recipe — any agent can rebuild her)
+
+1. **Libraries.** DAZ content dirs, in order: (1) Genesis 8 Starter
+   Essentials library (the IM00042071-01 archive extracted; its `Content/`
+   folder is the library root), (2) her pack library (the archive's
+   `My Library/` contents as root). Source archives: Starter Essentials
+   from the DAZ account (SKU 42071, free); her zip from repo
+   `binaries-pieces/binaries-pieces/eirie/` (reassemble `cat piece-*`,
+   verify SHA-256 `c1252a25…ea007c`).
+2. **Import.** Blender 5.3.1, Diffeomorphic import_daz v5.3.0.
+   Global settings: content dirs as above, **material method BSDF**
+   (plain Principled — the DAZ "Cycles Only" node groups are the known
+   in-engine defect root cause and are not used). Operator:
+   `bpy.ops.daz.easy_import_daz(filepath="<lib2>/People/Genesis 8 Female/Characters/Grimmspring/Eirie Kimotahla/Eirie Kimotahla.duf")`.
+   Script: `~/workspace/xxxsl-eirie-build/build_eirie.py`.
+3. **Dial state.** Head Morph 1.0, Body Morph 1.0, PHMEyelashesLengthUpper
+   1.0, PHMEyelashesLengthLower 1.0, PHMEyelashesCurl 1.0 — nothing else.
+4. **Materials.** Diffeomorphic BSDF import of the main .duf's bindings
+   (§10): her diffuse maps as base colour; base bump at strength 1.5;
+   base specular maps for glossy/top-coat; NO normal map, NO SSS
+   (vendor ships none — do not invent either).
+5. **Render (D0).** Cycles, 800×1200, 128 samples + denoise, front,
+   full body, bare (her D0: no hair exists to add). Output:
+   `~/workspace/xxxsl-review/signings2/d0-eirie.png`.
+6. **Export.** Official Khronos glTF exporter, GLB, embedded images,
+   morphs + skins on, no Draco. Output `eirie.glb` → repo pieces +
+   manifest.
+7. **In-game capture.** Copy the GLB to the Godot project `models/`,
+   add the `eirie` entry to `shoot_d0.gd`'s MODELS list, run
+   `xvfb-run godot --display-driver x11 --rendering-driver opengl3 --resolution 800x1200 --path . -s res://shoot_d0.gd -- eirie`.
+   Output: `~/workspace/xxxsl-review/signings2/ingame-d0-eirie.png`.
+8. **Preservation checks.** Body mesh 16,556 verts before and after every
+   step; her two morphs present as shape keys at 1.0 in the GLB; joint
+   count recorded from the imported armature and matched in the GLB.
+9. **Physics.** §13 values; additive spring bones listed here once built:
+   _(pending build)_.
+10. **Build outcome.** _(filled by the build lane on completion: GLB size
+    + SHA-256, landing commit, capture paths.)_

@@ -84,3 +84,32 @@ listing.
 ## 5. Spectrum filing
 - Lane: BBW fat-soft + mature filing · white/European — `SPECTRUM_FILING.md`
   (picture-judged where a picture exists; otherwise VISUAL UNVERIFIED).
+
+## 5. Customization map (2026-12-09, full record in docs/EIRIE_TEARDOWN.md §12)
+
+- **Her dials:** Body Morph and Head Morph are independent percent dials
+  (0–100%, step 1%, clamped as authored; Blender shape-key values can pass
+  1.0 — record any value used). Lash dials (base pack) independent.
+  Nothing fused; morphs, skin and lashes re-dial or replace separately.
+- **Stacking:** all G8F morphs are deltas on the same 16,556-vert base, so
+  component dials add on top of her sculpt, never overwrite: SY 200 G8 set
+  (in repo), Gymbo pair (in repo — pulls her toward muscle over fat, the
+  boss's call), Bimbo Lips (in repo components feed). Same additive rule
+  as the Menat component pilot.
+- **Hair:** she ships NONE — her D0 is bald by source truth. Vendor promo
+  hair is Cleo Hair for G3/G8F (not in the library). Her head morph is
+  small (max 2.18 cm), so any G8F-fit donor hair conforms via Auto-Follow
+  / wrap transfer (docs/FITTING_SYSTEM.md). No hair assigned yet — boss
+  pick from the donor pool.
+- **Attire:** she ships no clothing; every piece is a per-physique fit job
+  through docs/FITTING_SYSTEM.md (heavy-stack case: belly shelf + thigh
+  volume; vendor warns of clipping in stock poses). Bikini base pattern:
+  OctoStash Mandy Bikini (boss's pick), refit per body. All
+  PARTS_TAXONOMY slots open on her; fitted variants register as additional
+  attire entries, originals untouched.
+- **Physics spec:** docs/EIRIE_TEARDOWN.md §13 — Jolt/active_ragdoll
+  15-bone layer (DAZ slot map) + SpringBoneSimulator3D soft-body chains
+  scaled to her mass class (breast via base-rig pectorals; butt/belly via
+  build-time additive spring bones; stiffness/drag/gravity/radius table
+  in the teardown). Proof (pilot-pattern test + motion contact sheet)
+  lands with her build.

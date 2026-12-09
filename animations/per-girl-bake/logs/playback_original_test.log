@@ -1,0 +1,216 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Error opening file 'res://modules/fighter3d/assets/ui/splash.png'.
+   at: load_image (core/io/image_loader.cpp:91)
+ERROR: Non-existing or invalid boot splash at 'res://modules/fighter3d/assets/ui/splash.png'.  Loading default splash.
+   at: setup_boot_logo (main/main.cpp:3958)
+ERROR: Cannot open file 'res://.godot/imported/UAL2_Standard.glb-7248bfac2407bd0e108990eaf0adf6ae.scn'.
+   at: load (core/io/resource_format_binary.cpp:1156)
+ERROR: Failed loading resource: res://.godot/imported/UAL2_Standard.glb-7248bfac2407bd0e108990eaf0adf6ae.scn.
+   at: _load (core/io/resource_loader.cpp:317)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/animations/UAL2_Standard.glb.
+   at: _load (core/io/resource_loader.cpp:317)
+SCRIPT ERROR: Parse Error: Preload file "res://modules/fighter3d/assets/animations/fight_anims.res" does not exist.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:9)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://modules/fighter3d/assets/animations/UAL2_Standard.glb".
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:15)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "SOURCE_RIG" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:15)
+SCRIPT ERROR: Parse Error: Preload file "res://modules/fighter3d/scripts/fighter/hit_flash.gdshader" does not exist.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:115)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "FLASH_SHADER" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:115)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_controller.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/ai/ai_controller.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/arcade/arcade_run.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/autoload/game_state.gd:0)
+ERROR: Failed to load script "res://modules/fighter3d/scripts/autoload/game_state.gd" with error "Compilation failed".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+LeagueData: roster=157 teams=11 stat_lines=117 contact_lines=103 packages=26 variants=0 custom_teams=0 attire_girls=16 locker_profiles=0 growth_profiles=0 morph_profiles=16 morph_packs=9 components=25 attire_files=25
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPunch_medium_000.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPunch_medium_001.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPunch_medium_002.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPunch_medium_003.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPunch_medium_004.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPunch_heavy_000.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPunch_heavy_001.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPunch_heavy_002.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPunch_heavy_003.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPunch_heavy_004.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPlate_light_000.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPlate_light_001.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPlate_light_002.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPlate_light_003.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPlate_light_004.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactSoft_heavy_000.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactSoft_heavy_001.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactSoft_heavy_002.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactSoft_heavy_003.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactSoft_heavy_004.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactBell_heavy_000.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactBell_heavy_001.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPlate_light_000.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPlate_light_002.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPlate_light_004.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Cannot open file 'res://.godot/imported/swing_light.wav-3999a6f71d2207e136a69f8a48f6f0d6.sample'.
+   at: load (core/io/resource_format_binary.cpp:1156)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://.godot/imported/swing_light.wav-3999a6f71d2207e136a69f8a48f6f0d6.sample.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/swing_light.wav.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Cannot open file 'res://.godot/imported/swing_heavy.wav-378d6a79b5a53929a38b9446961e7e30.sample'.
+   at: load (core/io/resource_format_binary.cpp:1156)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://.godot/imported/swing_heavy.wav-378d6a79b5a53929a38b9446961e7e30.sample.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/swing_heavy.wav.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Cannot open file 'res://.godot/imported/energy.wav-af5fe6a0526cc81ffbdabd6c3d42bb18.sample'.
+   at: load (core/io/resource_format_binary.cpp:1156)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://.godot/imported/energy.wav-af5fe6a0526cc81ffbdabd6c3d42bb18.sample.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/energy.wav.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Cannot open file 'res://.godot/imported/super.wav-7fb09653116bd8ae4e3e6419c6d250cf.sample'.
+   at: load (core/io/resource_format_binary.cpp:1156)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://.godot/imported/super.wav-7fb09653116bd8ae4e3e6419c6d250cf.sample.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/super.wav.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/select_001.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/select_002.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/select_003.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/confirmation_001.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/back_001.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+PASS CMU walk: GLB loads | res://models/anims/cmu/cmu_02_02_walk.glb
+PASS CMU walk: has AnimationPlayer + Skeleton3D | bones=65
+PASS CMU walk: has a playable clip | ["CMU_02_02_on_QuaterniusFemale"]
+PASS CMU walk: clip 'CMU_02_02_on_QuaterniusFemale' moves the skeleton | pos_delta=45.9386 rot_delta=0.0523 len=2.50s
+PASS CMU punch: GLB loads | res://models/anims/cmu/cmu_02_05_punch.glb
+PASS CMU punch: has AnimationPlayer + Skeleton3D | bones=65
+PASS CMU punch: has a playable clip | ["CMU_02_05_on_QuaterniusFemale"]
+PASS CMU punch: clip 'CMU_02_05_on_QuaterniusFemale' moves the skeleton | pos_delta=16.1244 rot_delta=0.1570 len=15.47s
+PASS UAL on Lucia (in-game body): GLB loads | res://models/lucia_sk1p.glb
+PASS UAL on Lucia (in-game body): has AnimationPlayer + Skeleton3D | bones=339
+PASS UAL on Lucia (in-game body): has a playable clip | ["Fall", "Hit_Chest", "Idle", "Jog_Fwd", "Run", "Walk"]
+PASS UAL on Lucia (in-game body): clip 'Fall' moves the skeleton | pos_delta=63.5109 rot_delta=0.3142 len=2.38s
+ANIM PLAYBACK TEST DONE failures=0

@@ -1,0 +1,340 @@
+{
+ "log": [
+  "target: Frieren rig 712 bones, 8 meshes",
+  "baseline: 712 bones, 38 shape keys (excl basis)",
+  "constraints removed: 0",
+  "disconnected bones: 0",
+  "UAL rig: Rig 53 bones; 46 actions",
+  "clips to bake: 45",
+  "mapped target bones: 63",
+  "leg ratio src 0.830 tgt 2.683 scale 3.234",
+  "Crouch_Fwd_Loop: evaluated-pose verification max error 6.68e-06",
+  "baked Crouch_Fwd_Loop: frames 0-48, 63 bones keyed",
+  "Crouch_Idle_Loop: evaluated-pose verification max error 6.68e-06",
+  "baked Crouch_Idle_Loop: frames 0-70, 63 bones keyed",
+  "Dance_Loop: evaluated-pose verification max error 5.48e-06",
+  "baked Dance_Loop: frames 0-24, 63 bones keyed",
+  "Death01: evaluated-pose verification max error 1.95e-05",
+  "baked Death01: frames 0-57, 63 bones keyed",
+  "Driving_Loop: evaluated-pose verification max error 4.77e-06",
+  "baked Driving_Loop: frames 0-40, 63 bones keyed",
+  "Fixing_Kneeling: evaluated-pose verification max error 7.51e-06",
+  "baked Fixing_Kneeling: frames 0-124, 63 bones keyed",
+  "Hit_Chest: evaluated-pose verification max error 8.58e-06",
+  "baked Hit_Chest: frames 0-8, 63 bones keyed",
+  "Hit_Head: evaluated-pose verification max error 8.58e-06",
+  "baked Hit_Head: frames 0-10, 63 bones keyed",
+  "Idle_Loop: evaluated-pose verification max error 7.99e-06",
+  "baked Idle_Loop: frames 0-60, 63 bones keyed",
+  "Idle_Talking_Loop: evaluated-pose verification max error 7.27e-06",
+  "baked Idle_Talking_Loop: frames 0-70, 63 bones keyed",
+  "Idle_Torch_Loop: evaluated-pose verification max error 9.54e-06",
+  "baked Idle_Torch_Loop: frames 0-30, 63 bones keyed",
+  "Interact: evaluated-pose verification max error 7.87e-06",
+  "baked Interact: frames 0-48, 63 bones keyed",
+  "Jog_Fwd_Loop: evaluated-pose verification max error 8.82e-06",
+  "baked Jog_Fwd_Loop: frames 0-22, 63 bones keyed",
+  "Jump_Land: evaluated-pose verification max error 8.46e-06",
+  "baked Jump_Land: frames 0-30, 63 bones keyed",
+  "Jump_Loop: evaluated-pose verification max error 6.68e-06",
+  "baked Jump_Loop: frames 0-60, 63 bones keyed",
+  "Jump_Start: evaluated-pose verification max error 6.68e-06",
+  "baked Jump_Start: frames 0-32, 63 bones keyed",
+  "PickUp_Table: evaluated-pose verification max error 7.87e-06",
+  "baked PickUp_Table: frames 0-20, 63 bones keyed",
+  "Pistol_Aim_Down: evaluated-pose verification max error 7.15e-06",
+  "baked Pistol_Aim_Down: frames 0-4, 63 bones keyed",
+  "Pistol_Aim_Neutral: evaluated-pose verification max error 7.63e-06",
+  "baked Pistol_Aim_Neutral: frames 0-4, 63 bones keyed",
+  "Pistol_Aim_Up: evaluated-pose verification max error 7.63e-06",
+  "baked Pistol_Aim_Up: frames 0-4, 63 bones keyed",
+  "Pistol_Idle_Loop: evaluated-pose verification max error 8.58e-06",
+  "baked Pistol_Idle_Loop: frames 0-40, 63 bones keyed",
+  "Pistol_Reload: evaluated-pose verification max error 7.63e-06",
+  "baked Pistol_Reload: frames 0-40, 63 bones keyed",
+  "Pistol_Shoot: evaluated-pose verification max error 8.58e-06",
+  "baked Pistol_Shoot: frames 0-15, 63 bones keyed",
+  "Punch_Cross: evaluated-pose verification max error 8.40e-06",
+  "baked Punch_Cross: frames 0-24, 63 bones keyed",
+  "Punch_Enter: evaluated-pose verification max error 8.40e-06",
+  "baked Punch_Enter: frames 0-20, 63 bones keyed",
+  "Punch_Jab: evaluated-pose verification max error 8.05e-06",
+  "baked Punch_Jab: frames 0-20, 63 bones keyed",
+  "Push_Loop: evaluated-pose verification max error 1.00e-05",
+  "baked Push_Loop: frames 0-64, 63 bones keyed",
+  "Roll: evaluated-pose verification max error 1.03e-05",
+  "baked Roll: frames 0-35, 63 bones keyed",
+  "Roll_RM: evaluated-pose verification max error 1.03e-05",
+  "baked Roll_RM: frames 0-35, 63 bones keyed",
+  "Sitting_Enter: evaluated-pose verification max error 2.00e-05",
+  "baked Sitting_Enter: frames 0-31, 63 bones keyed",
+  "Sitting_Exit: evaluated-pose verification max error 9.42e-06",
+  "baked Sitting_Exit: frames 0-24, 63 bones keyed",
+  "Sitting_Idle_Loop: evaluated-pose verification max error 7.63e-06",
+  "baked Sitting_Idle_Loop: frames 0-40, 63 bones keyed",
+  "Sitting_Talking_Loop: evaluated-pose verification max error 6.20e-06",
+  "baked Sitting_Talking_Loop: frames 0-70, 63 bones keyed",
+  "Spell_Simple_Enter: evaluated-pose verification max error 5.72e-06",
+  "baked Spell_Simple_Enter: frames 0-12, 63 bones keyed",
+  "Spell_Simple_Exit: evaluated-pose verification max error 6.68e-06",
+  "baked Spell_Simple_Exit: frames 0-10, 63 bones keyed",
+  "Spell_Simple_Idle_Loop: evaluated-pose verification max error 6.20e-06",
+  "baked Spell_Simple_Idle_Loop: frames 0-50, 63 bones keyed",
+  "Spell_Simple_Shoot: evaluated-pose verification max error 8.58e-06",
+  "baked Spell_Simple_Shoot: frames 0-12, 63 bones keyed",
+  "Sprint_Loop: evaluated-pose verification max error 8.82e-06",
+  "baked Sprint_Loop: frames 0-16, 63 bones keyed",
+  "Swim_Fwd_Loop: evaluated-pose verification max error 1.67e-05",
+  "baked Swim_Fwd_Loop: frames 0-32, 63 bones keyed",
+  "Swim_Idle_Loop: evaluated-pose verification max error 7.99e-06",
+  "baked Swim_Idle_Loop: frames 0-80, 63 bones keyed",
+  "Sword_Attack: evaluated-pose verification max error 9.06e-06",
+  "baked Sword_Attack: frames 0-36, 63 bones keyed",
+  "Sword_Attack_RM: evaluated-pose verification max error 1.07e-05",
+  "baked Sword_Attack_RM: frames 0-36, 63 bones keyed",
+  "Sword_Idle: evaluated-pose verification max error 7.27e-06",
+  "baked Sword_Idle: frames 0-40, 63 bones keyed",
+  "Walk_Formal_Loop: evaluated-pose verification max error 8.58e-06",
+  "baked Walk_Formal_Loop: frames 0-32, 63 bones keyed",
+  "Walk_Loop: evaluated-pose verification max error 9.06e-06",
+  "baked Walk_Loop: frames 0-32, 63 bones keyed",
+  "actions shipping: 45",
+  "verify Crouch_Fwd_Loop: max bone swing 1.838 rad over frames 0-48",
+  "verify Crouch_Idle_Loop: max bone swing 0.319 rad over frames 0-70",
+  "verify Dance_Loop: max bone swing 0.968 rad over frames 0-24",
+  "verify Death01: max bone swing 3.141 rad over frames 0-57",
+  "verify Driving_Loop: max bone swing 0.070 rad over frames 0-40",
+  "verify Fixing_Kneeling: max bone swing 3.142 rad over frames 0-124",
+  "verify Hit_Chest: max bone swing 1.290 rad over frames 0-8",
+  "verify Hit_Head: max bone swing 1.319 rad over frames 0-10",
+  "verify Idle_Loop: max bone swing 0.106 rad over frames 0-60",
+  "verify Idle_Talking_Loop: max bone swing 3.087 rad over frames 0-70",
+  "verify Idle_Torch_Loop: max bone swing 0.182 rad over frames 0-30",
+  "verify Interact: max bone swing 3.059 rad over frames 0-48",
+  "verify Jog_Fwd_Loop: max bone swing 2.332 rad over frames 0-22",
+  "verify Jump_Land: max bone swing 3.140 rad over frames 0-30",
+  "verify Jump_Loop: max bone swing 0.227 rad over frames 0-60",
+  "verify Jump_Start: max bone swing 3.140 rad over frames 0-32",
+  "verify PickUp_Table: max bone swing 3.016 rad over frames 0-20",
+  "verify Pistol_Aim_Down: max bone swing 0.000 rad over frames 0-4",
+  "verify Pistol_Aim_Down: source swing 0.000 rad",
+  "verify Pistol_Aim_Down: static on source too \u2014 faithful hold pose, keeping",
+  "verify Pistol_Aim_Neutral: max bone swing 0.000 rad over frames 0-4",
+  "verify Pistol_Aim_Neutral: source swing 0.000 rad",
+  "verify Pistol_Aim_Neutral: static on source too \u2014 faithful hold pose, keeping",
+  "verify Pistol_Aim_Up: max bone swing 0.000 rad over frames 0-4",
+  "verify Pistol_Aim_Up: source swing 0.000 rad",
+  "verify Pistol_Aim_Up: static on source too \u2014 faithful hold pose, keeping",
+  "verify Pistol_Idle_Loop: max bone swing 0.107 rad over frames 0-40",
+  "verify Pistol_Reload: max bone swing 2.264 rad over frames 0-40",
+  "verify Pistol_Shoot: max bone swing 0.276 rad over frames 0-15",
+  "verify Punch_Cross: max bone swing 1.779 rad over frames 0-24",
+  "verify Punch_Enter: max bone swing 2.660 rad over frames 0-20",
+  "verify Punch_Jab: max bone swing 1.459 rad over frames 0-20",
+  "verify Push_Loop: max bone swing 1.218 rad over frames 0-64",
+  "verify Roll: max bone swing 3.134 rad over frames 0-35",
+  "verify Roll_RM: max bone swing 3.134 rad over frames 0-35",
+  "verify Sitting_Enter: max bone swing 3.141 rad over frames 0-31",
+  "verify Sitting_Exit: max bone swing 3.130 rad over frames 0-24",
+  "verify Sitting_Idle_Loop: max bone swing 0.149 rad over frames 0-40",
+  "verify Sitting_Talking_Loop: max bone swing 3.087 rad over frames 0-70",
+  "verify Spell_Simple_Enter: max bone swing 3.107 rad over frames 0-12",
+  "verify Spell_Simple_Exit: max bone swing 3.140 rad over frames 0-10",
+  "verify Spell_Simple_Idle_Loop: max bone swing 0.175 rad over frames 0-50",
+  "verify Spell_Simple_Shoot: max bone swing 0.578 rad over frames 0-12",
+  "verify Sprint_Loop: max bone swing 2.344 rad over frames 0-16",
+  "verify Swim_Fwd_Loop: max bone swing 3.104 rad over frames 0-32",
+  "verify Swim_Idle_Loop: max bone swing 1.002 rad over frames 0-80",
+  "verify Sword_Attack: max bone swing 3.103 rad over frames 0-36",
+  "verify Sword_Attack_RM: max bone swing 3.103 rad over frames 0-36",
+  "verify Sword_Idle: max bone swing 0.304 rad over frames 0-40",
+  "verify Walk_Formal_Loop: max bone swing 1.919 rad over frames 0-32",
+  "verify Walk_Loop: max bone swing 1.919 rad over frames 0-32",
+  "inherit_scale set to FULL on all target bones",
+  "EXPORTED /home/hatch/workspace/xxxsl-game/siren_league_game/models/frieren_baked.glb 62430432",
+  "GLB animations: 45"
+ ],
+ "baked": {
+  "Crouch_Fwd_Loop": [
+   0,
+   48
+  ],
+  "Crouch_Idle_Loop": [
+   0,
+   70
+  ],
+  "Dance_Loop": [
+   0,
+   24
+  ],
+  "Death01": [
+   0,
+   57
+  ],
+  "Driving_Loop": [
+   0,
+   40
+  ],
+  "Fixing_Kneeling": [
+   0,
+   124
+  ],
+  "Hit_Chest": [
+   0,
+   8
+  ],
+  "Hit_Head": [
+   0,
+   10
+  ],
+  "Idle_Loop": [
+   0,
+   60
+  ],
+  "Idle_Talking_Loop": [
+   0,
+   70
+  ],
+  "Idle_Torch_Loop": [
+   0,
+   30
+  ],
+  "Interact": [
+   0,
+   48
+  ],
+  "Jog_Fwd_Loop": [
+   0,
+   22
+  ],
+  "Jump_Land": [
+   0,
+   30
+  ],
+  "Jump_Loop": [
+   0,
+   60
+  ],
+  "Jump_Start": [
+   0,
+   32
+  ],
+  "PickUp_Table": [
+   0,
+   20
+  ],
+  "Pistol_Aim_Down": [
+   0,
+   4
+  ],
+  "Pistol_Aim_Neutral": [
+   0,
+   4
+  ],
+  "Pistol_Aim_Up": [
+   0,
+   4
+  ],
+  "Pistol_Idle_Loop": [
+   0,
+   40
+  ],
+  "Pistol_Reload": [
+   0,
+   40
+  ],
+  "Pistol_Shoot": [
+   0,
+   15
+  ],
+  "Punch_Cross": [
+   0,
+   24
+  ],
+  "Punch_Enter": [
+   0,
+   20
+  ],
+  "Punch_Jab": [
+   0,
+   20
+  ],
+  "Push_Loop": [
+   0,
+   64
+  ],
+  "Roll": [
+   0,
+   35
+  ],
+  "Roll_RM": [
+   0,
+   35
+  ],
+  "Sitting_Enter": [
+   0,
+   31
+  ],
+  "Sitting_Exit": [
+   0,
+   24
+  ],
+  "Sitting_Idle_Loop": [
+   0,
+   40
+  ],
+  "Sitting_Talking_Loop": [
+   0,
+   70
+  ],
+  "Spell_Simple_Enter": [
+   0,
+   12
+  ],
+  "Spell_Simple_Exit": [
+   0,
+   10
+  ],
+  "Spell_Simple_Idle_Loop": [
+   0,
+   50
+  ],
+  "Spell_Simple_Shoot": [
+   0,
+   12
+  ],
+  "Sprint_Loop": [
+   0,
+   16
+  ],
+  "Swim_Fwd_Loop": [
+   0,
+   32
+  ],
+  "Swim_Idle_Loop": [
+   0,
+   80
+  ],
+  "Sword_Attack": [
+   0,
+   36
+  ],
+  "Sword_Attack_RM": [
+   0,
+   36
+  ],
+  "Sword_Idle": [
+   0,
+   40
+  ],
+  "Walk_Formal_Loop": [
+   0,
+   32
+  ],
+  "Walk_Loop": [
+   0,
+   32
+  ]
+ },
+ "girl": "frieren"
+}

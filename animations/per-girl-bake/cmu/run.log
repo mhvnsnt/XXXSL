@@ -1,0 +1,148 @@
+04:35:25 | INFO: Data are loaded, start creating Blender stuff
+04:35:25 | INFO: Blender create Mesh node Frieren 240116 0.005
+04:35:26 | INFO: Blender create Mesh node Frieren 240116 0.008
+04:35:26 | INFO: Blender create Mesh node Frieren 240116 0.013
+04:35:26 | INFO: Blender create Mesh node Frieren 240116 0.009
+04:35:26 | INFO: Blender create Mesh node Frieren 240116 0.007
+04:35:27 | INFO: Blender create Mesh node Enokorogusa v2.055
+04:35:27 | INFO: Blender create Mesh node Frieren 240116 0.012
+04:35:27 | INFO: glTF import finished in 1.51s
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+	parsing bvh '/home/hatch/workspace/xxxsl-recovery/cmu-full/src/data/002/02_02.bvh'...	zero length node found: Hips
+	zero length node found: Spine1
+	zero length node found: LeftHand
+	zero length node found: RightHand
+0.0941
+	importing to blender...Done in 0.1320
+
+CMU-GIRL-RETARGET FAIL: exploded pose suspected: joint radius 15.81 m from pelvis
+done frieren 02_02 rc=3
+04:35:28 | INFO: Data are loaded, start creating Blender stuff
+04:35:28 | INFO: Blender create Mesh node Frieren 240116 0.005
+04:35:29 | INFO: Blender create Mesh node Frieren 240116 0.008
+04:35:29 | INFO: Blender create Mesh node Frieren 240116 0.013
+04:35:29 | INFO: Blender create Mesh node Frieren 240116 0.009
+04:35:30 | INFO: Blender create Mesh node Frieren 240116 0.007
+04:35:30 | INFO: Blender create Mesh node Enokorogusa v2.055
+04:35:30 | INFO: Blender create Mesh node Frieren 240116 0.012
+04:35:30 | INFO: glTF import finished in 1.75s
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+	parsing bvh '/home/hatch/workspace/xxxsl-recovery/cmu-full/src/data/002/02_03.bvh'...	zero length node found: Hips
+	zero length node found: Spine1
+	zero length node found: LeftHand
+	zero length node found: RightHand
+0.0203
+	importing to blender...Done in 0.0822
+
+CMU-GIRL-RETARGET FAIL: exploded pose suspected: joint radius 15.15 m from pelvis
+done frieren 02_03 rc=3
+04:35:31 | INFO: Data are loaded, start creating Blender stuff
+04:35:31 | INFO: Blender create Mesh node Frieren 240116 0.005
+04:35:32 | INFO: Blender create Mesh node Frieren 240116 0.008
+04:35:32 | INFO: Blender create Mesh node Frieren 240116 0.013
+04:35:32 | INFO: Blender create Mesh node Frieren 240116 0.009
+04:35:32 | INFO: Blender create Mesh node Frieren 240116 0.007
+04:35:33 | INFO: Blender create Mesh node Enokorogusa v2.055
+04:35:33 | INFO: Blender create Mesh node Frieren 240116 0.012
+04:35:33 | INFO: glTF import finished in 1.58s
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+	parsing bvh '/home/hatch/workspace/xxxsl-recovery/cmu-full/src/data/009/09_01.bvh'...	zero length node found: Hips
+	zero length node found: Spine1
+	zero length node found: LeftHand
+	zero length node found: RightHand
+0.0223
+	importing to blender...Done in 0.0735
+
+CMU-GIRL-RETARGET FAIL: exploded pose suspected: joint radius 16.24 m from pelvis
+done frieren 09_01 rc=3
+04:35:34 | INFO: Data are loaded, start creating Blender stuff
+04:35:34 | INFO: Blender create Mesh node Genesis8Female.011
+04:35:37 | INFO: Blender create Mesh node hair_sky116_mat_lod1
+04:35:37 | INFO: glTF import finished in 2.29s
+	parsing bvh '/home/hatch/workspace/xxxsl-recovery/cmu-full/src/data/002/02_02.bvh'...	zero length node found: Hips
+	zero length node found: Spine1
+	zero length node found: LeftHand
+	zero length node found: RightHand
+0.0110
+	importing to blender...Done in 0.1143
+
+INFO Draco is available, use library at /home/hatch/workspace/tools/blender-5.3.1-linux-x64/lib/libbf_intern_draco_bridge.so
+INFO MeshOptimizer is available, use library at /home/hatch/workspace/tools/blender-5.3.1-linux-x64/lib/libbf_intern_meshopt_bridge.so
+04:35:37 | INFO: Starting glTF 2.0 export
+04:35:38 | INFO: Extracting primitive: Genesis8Female.011
+04:35:54 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+04:35:54 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+04:35:54 | WARNING: glTF specification does not allow this case (multiple materials with different Vertex Color)
+04:35:59 | INFO: Primitives created: 10
+04:36:00 | INFO: Extracting primitive: hair_sky116_mat_lod1
+04:36:00 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+04:36:00 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+04:36:00 | INFO: Primitives created: 1
+04:36:05 | INFO: Finished glTF 2.0 export in 27.820027112960815 s
+
+CMU-GIRL EXPORT DONE: /home/hatch/workspace/xxxsl-game/siren_league_game/models/anims/cmu_girls/katarin_cmu_02_02_walk.glb keys: 76
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit
+done katarin 02_02 rc=0
+04:36:09 | INFO: Data are loaded, start creating Blender stuff
+04:36:09 | INFO: Blender create Mesh node Genesis8Female.011
+04:36:10 | INFO: Blender create Mesh node hair_sky116_mat_lod1
+04:36:10 | INFO: glTF import finished in 1.57s
+	parsing bvh '/home/hatch/workspace/xxxsl-recovery/cmu-full/src/data/002/02_03.bvh'...	zero length node found: Hips
+	zero length node found: Spine1
+	zero length node found: LeftHand
+	zero length node found: RightHand
+0.0067
+	importing to blender...Done in 0.0729
+
+INFO Draco is available, use library at /home/hatch/workspace/tools/blender-5.3.1-linux-x64/lib/libbf_intern_draco_bridge.so
+INFO MeshOptimizer is available, use library at /home/hatch/workspace/tools/blender-5.3.1-linux-x64/lib/libbf_intern_meshopt_bridge.so
+04:36:10 | INFO: Starting glTF 2.0 export
+04:36:10 | INFO: Extracting primitive: Genesis8Female.011
+04:36:27 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+04:36:27 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+04:36:27 | WARNING: glTF specification does not allow this case (multiple materials with different Vertex Color)
+04:36:32 | INFO: Primitives created: 10
+04:36:33 | INFO: Extracting primitive: hair_sky116_mat_lod1
+04:36:33 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+04:36:33 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+04:36:33 | INFO: Primitives created: 1
+04:36:38 | INFO: Finished glTF 2.0 export in 27.321582794189453 s
+
+CMU-GIRL EXPORT DONE: /home/hatch/workspace/xxxsl-game/siren_league_game/models/anims/cmu_girls/katarin_cmu_02_03_run.glb keys: 44
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit
+done katarin 02_03 rc=0
+04:36:41 | INFO: Data are loaded, start creating Blender stuff
+04:36:41 | INFO: Blender create Mesh node Genesis8Female.011
+04:36:43 | INFO: Blender create Mesh node hair_sky116_mat_lod1
+04:36:43 | INFO: glTF import finished in 1.58s
+	parsing bvh '/home/hatch/workspace/xxxsl-recovery/cmu-full/src/data/009/09_01.bvh'...	zero length node found: Hips
+	zero length node found: Spine1
+	zero length node found: LeftHand
+	zero length node found: RightHand
+0.0056
+	importing to blender...Done in 0.0671
+
+INFO Draco is available, use library at /home/hatch/workspace/tools/blender-5.3.1-linux-x64/lib/libbf_intern_draco_bridge.so
+INFO MeshOptimizer is available, use library at /home/hatch/workspace/tools/blender-5.3.1-linux-x64/lib/libbf_intern_meshopt_bridge.so
+04:36:43 | INFO: Starting glTF 2.0 export
+04:36:43 | INFO: Extracting primitive: Genesis8Female.011
+04:37:01 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+04:37:01 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+04:37:01 | WARNING: glTF specification does not allow this case (multiple materials with different Vertex Color)
+04:37:05 | INFO: Primitives created: 10
+04:37:06 | INFO: Extracting primitive: hair_sky116_mat_lod1
+04:37:06 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+04:37:06 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+04:37:06 | INFO: Primitives created: 1
+04:37:11 | INFO: Finished glTF 2.0 export in 28.176504135131836 s
+
+CMU-GIRL EXPORT DONE: /home/hatch/workspace/xxxsl-game/siren_league_game/models/anims/cmu_girls/katarin_cmu_09_01_run.glb keys: 38
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit
+done katarin 09_01 rc=0
+ALL_CMU_GIRL_RUNS_DONE

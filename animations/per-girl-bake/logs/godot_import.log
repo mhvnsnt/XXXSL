@@ -1,0 +1,727 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Error opening file 'res://modules/fighter3d/assets/ui/splash.png'.
+   at: load_image (core/io/image_loader.cpp:91)
+ERROR: Non-existing or invalid boot splash at 'res://modules/fighter3d/assets/ui/splash.png'.  Loading default splash.
+   at: setup_boot_logo (main/main.cpp:3958)
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Started Project initialization (5 steps)[39m[0m
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Scanning file structure...[39m[0m
+WARNING: Detected another project.godot at res://modules/fighter3d/standalone. The folder will be ignored.
+     at: _should_skip_directory (editor/file_system/editor_file_system.cpp:3497)
+[  16% ] [90m[1mfirst_scan_filesystem[22m | Loading global class names...[39m[0m
+[  33% ] [90m[1mfirst_scan_filesystem[22m | Verifying GDExtensions...[39m[0m
+[  50% ] [90m[1mfirst_scan_filesystem[22m | Creating autoload scripts...[39m[0m
+ERROR: Failed loading resource: res://modules/fighter3d/assets/animations/UAL2_Standard.glb. The file doesn't seem to exist.
+   at: _load_resource_on_startup (editor/file_system/editor_file_system.cpp:3472)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/animations/UAL2_Standard.glb.
+   at: _load (core/io/resource_loader.cpp:317)
+SCRIPT ERROR: Parse Error: Preload file "res://modules/fighter3d/assets/animations/fight_anims.res" does not exist.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:9)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://modules/fighter3d/assets/animations/UAL2_Standard.glb".
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:15)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "SOURCE_RIG" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:15)
+SCRIPT ERROR: Parse Error: Preload file "res://modules/fighter3d/scripts/fighter/hit_flash.gdshader" does not exist.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:115)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "FLASH_SHADER" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:115)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_controller.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/ai/ai_controller.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/arcade/arcade_run.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/autoload/game_state.gd:0)
+ERROR: Failed to load script "res://modules/fighter3d/scripts/autoload/game_state.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+[  66% ] [90m[1mfirst_scan_filesystem[22m | Initializing plugins...[39m[0m
+[  83% ] [90m[1mfirst_scan_filesystem[22m | Starting file scan...[39m[0m
+[92m[ DONE ][39m [1mfirst_scan_filesystem[22m
+[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | Started Registering global classes... (14 steps)[39m[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   6% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  13% ] [90m[1mupdate_scripts_classes[22m | TeamMatch[39m[0m
+[  20% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  26% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  33% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  40% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  46% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  53% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  60% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  66% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  73% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  80% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  86% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[92m[ DONE ][39m [1mupdate_scripts_classes[22m
+[0m
+[   0% ] [90m[1m_update_scan_actions[22m | Started Scanning actions... (124 steps)[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | cmu_02_02_walk.glb[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | cmu_02_05_punch.glb[39m[0m
+[   1% ] [90m[1m_update_scan_actions[22m | frieren_cmu_02_02_walk.glb[39m[0m
+[   2% ] [90m[1m_update_scan_actions[22m | frieren_cmu_02_03_run.glb[39m[0m
+[   3% ] [90m[1m_update_scan_actions[22m | frieren_cmu_09_01_run.glb[39m[0m
+[   4% ] [90m[1m_update_scan_actions[22m | katarin_cmu_02_02_walk.glb[39m[0m
+[   4% ] [90m[1m_update_scan_actions[22m | katarin_cmu_02_03_run.glb[39m[0m
+[   5% ] [90m[1m_update_scan_actions[22m | katarin_cmu_09_01_run.glb[39m[0m
+[   6% ] [90m[1m_update_scan_actions[22m | frieren_baked.glb[39m[0m
+[   7% ] [90m[1m_update_scan_actions[22m | katarin.glb[39m[0m
+[   8% ] [90m[1m_update_scan_actions[22m | katarin_baked.glb[39m[0m
+[   8% ] [90m[1m_update_scan_actions[22m | katarin_GensMapD1_Default_P_1009.png[39m[0m
+[   9% ] [90m[1m_update_scan_actions[22m | katarin_GensMapNM_Default_1009.png[39m[0m
+[  10% ] [90m[1m_update_scan_actions[22m | katarin_hf_hed_mor_d.png[39m[0m
+[  11% ] [90m[1m_update_scan_actions[22m | katarin_hf_hed_mor_n.png[39m[0m
+[  12% ] [90m[1m_update_scan_actions[22m | katarin_katarin_white_queen_0.png[39m[0m
+[  12% ] [90m[1m_update_scan_actions[22m | katarin_katarin_white_queen_2.png[39m[0m
+[  13% ] [90m[1m_update_scan_actions[22m | katarin_katarin_white_queen_9.png[39m[0m
+[  14% ] [90m[1m_update_scan_actions[22m | katarin_katarin_white_queen_10.png[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | katarin_katarin_white_queen_11.png[39m[0m
+[  16% ] [90m[1m_update_scan_actions[22m | katarin_TrishArmsMapD_1004.png[39m[0m
+[  16% ] [90m[1m_update_scan_actions[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  17% ] [90m[1m_update_scan_actions[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  18% ] [90m[1m_update_scan_actions[22m | katarin_TrishLegs_NM_1003.png[39m[0m
+[  19% ] [90m[1m_update_scan_actions[22m | katarin_TrishTorsoMapD_1002.png[39m[0m
+[  20% ] [90m[1m_update_scan_actions[22m | katarin_TrishTorso_NM_1002.png[39m[0m
+[  20% ] [90m[1m_update_scan_actions[22m | katarin_uh_eye_dark_d.png[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | laura_matsuda.glb[39m[0m
+[  22% ] [90m[1m_update_scan_actions[22m | laura_matsuda_Body.png[39m[0m
+[  23% ] [90m[1m_update_scan_actions[22m | laura_matsuda_Body_3.png[39m[0m
+[  24% ] [90m[1m_update_scan_actions[22m | laura_matsuda_Body_4.png[39m[0m
+[  24% ] [90m[1m_update_scan_actions[22m | laura_matsuda_Body_5.png[39m[0m
+[  25% ] [90m[1m_update_scan_actions[22m | laura_matsuda_Body_6.png[39m[0m
+[  26% ] [90m[1m_update_scan_actions[22m | laura_matsuda_CT_LAR_02_COLOH2.jpg[39m[0m
+[  27% ] [90m[1m_update_scan_actions[22m | laura_matsuda_CT_LAR_02_COLOR2.png[39m[0m
+[  28% ] [90m[1m_update_scan_actions[22m | laura_matsuda_CT_LAR_02_NORMAH.jpg[39m[0m
+[  28% ] [90m[1m_update_scan_actions[22m | laura_matsuda_CT_LAR_02_NORMAL.png[39m[0m
+[  29% ] [90m[1m_update_scan_actions[22m | laura_matsuda_SSS.png[39m[0m
+[  30% ] [90m[1m_update_scan_actions[22m | laura_matsuda_SSS_3.png[39m[0m
+[  31% ] [90m[1m_update_scan_actions[22m | laura_matsuda_SSS_4.png[39m[0m
+[  32% ] [90m[1m_update_scan_actions[22m | laura_matsuda_SSS_5.png[39m[0m
+[  32% ] [90m[1m_update_scan_actions[22m | laura_matsuda_tedxaboc_1024_Roughness.png[39m[0m
+[  33% ] [90m[1m_update_scan_actions[22m | laura_matsuda_watter_drop.jpg[39m[0m
+[  34% ] [90m[1m_update_scan_actions[22m | laura_matsuda_watter_drop_2.png[39m[0m
+[  35% ] [90m[1m_update_scan_actions[22m | mandy.glb[39m[0m
+[  36% ] [90m[1m_update_scan_actions[22m | mandy_1e15a50629e7a7fe.png[39m[0m
+[  36% ] [90m[1m_update_scan_actions[22m | mandy_arms tattooed.jpg[39m[0m
+[  37% ] [90m[1m_update_scan_actions[22m | mandy_Ashley_Williams_D.png[39m[0m
+[  38% ] [90m[1m_update_scan_actions[22m | mandy_Ashley_Williams_D_9.png[39m[0m
+[  39% ] [90m[1m_update_scan_actions[22m | mandy_Ashley_Williams_D_11.png[39m[0m
+[  40% ] [90m[1m_update_scan_actions[22m | mandy_Ashley_Williams_D_14.png[39m[0m
+[  40% ] [90m[1m_update_scan_actions[22m | mandy_Ashley_Williams_N.png[39m[0m
+[  41% ] [90m[1m_update_scan_actions[22m | mandy_Ashley_Williams_N_4.png[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | mandy_Ashley_Williams_N_6.png[39m[0m
+[  43% ] [90m[1m_update_scan_actions[22m | mandy_Ashley_Williams_N_8.png[39m[0m
+[  44% ] [90m[1m_update_scan_actions[22m | mandy_dd22d536fb38b8a8_deco61b087ca39aab42a.png[39m[0m
+[  44% ] [90m[1m_update_scan_actions[22m | mandy_droplets01_norm.png[39m[0m
+[  45% ] [90m[1m_update_scan_actions[22m | mandy_Eyelashes.png[39m[0m
+[  46% ] [90m[1m_update_scan_actions[22m | mandy_Eyelashes_15.png[39m[0m
+[  47% ] [90m[1m_update_scan_actions[22m | mandy_Eyes_D.png[39m[0m
+[  48% ] [90m[1m_update_scan_actions[22m | mandy_Eyes_D.tif.png[39m[0m
+[  48% ] [90m[1m_update_scan_actions[22m | mandy_Eyes_D.tif_16.png[39m[0m
+[  49% ] [90m[1m_update_scan_actions[22m | mandy_Eyes_N.png[39m[0m
+[  50% ] [90m[1m_update_scan_actions[22m | mandy_face normal.jpg[39m[0m
+[  51% ] [90m[1m_update_scan_actions[22m | mandy_face.jpg[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | mandy_Gens_D.png[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | mandy_Gens_N.png[39m[0m
+[  53% ] [90m[1m_update_scan_actions[22m | mandy_hh_long01_alpha01_r.png[39m[0m
+[  54% ] [90m[1m_update_scan_actions[22m | mandy_hh_long01_id01_r.png[39m[0m
+[  55% ] [90m[1m_update_scan_actions[22m | mandy_legs.jpg[39m[0m
+[  56% ] [90m[1m_update_scan_actions[22m | mandy_Material_ramp.png[39m[0m
+[  56% ] [90m[1m_update_scan_actions[22m | mandy_Meredith_Stout_Hair_D.png[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | mandy_Microdetail_n01.png[39m[0m
+[  58% ] [90m[1m_update_scan_actions[22m | mandy_Mouth_D.png[39m[0m
+[  59% ] [90m[1m_update_scan_actions[22m | mandy_Mouth_D_6.png[39m[0m
+[  60% ] [90m[1m_update_scan_actions[22m | mandy_torso.jpg[39m[0m
+[  60% ] [90m[1m_update_scan_actions[22m | marisa.glb[39m[0m
+[  61% ] [90m[1m_update_scan_actions[22m | marisa_esf017_000_00_eyeshadow_alba.png[39m[0m
+[  62% ] [90m[1m_update_scan_actions[22m | marisa_esf017_000_00_eyeshadow_alba.texout.png[39m[0m
+[  63% ] [90m[1m_update_scan_actions[22m | marisa_esf017_000_00_eye_1_cmask.png[39m[0m
+[  64% ] [90m[1m_update_scan_actions[22m | marisa_esf017_000_00_eye_albd.texout.png[39m[0m
+[  64% ] [90m[1m_update_scan_actions[22m | marisa_esf017_000_00_head_2_cmask.png[39m[0m
+[  65% ] [90m[1m_update_scan_actions[22m | marisa_esf017_000_00_head_albd.png[39m[0m
+[  66% ] [90m[1m_update_scan_actions[22m | marisa_esf017_000_00_head_albd.texout.png[39m[0m
+[  67% ] [90m[1m_update_scan_actions[22m | marisa_esf017_000_00_head_nrrc.texout.png[39m[0m
+[  68% ] [90m[1m_update_scan_actions[22m | marisa_esf017_000_00_head_nrrc_10.png[39m[0m
+[  68% ] [90m[1m_update_scan_actions[22m | marisa_esf017_001_02_hair_albd.texout-esf017_001_02_hair_atos.png[39m[0m
+[  69% ] [90m[1m_update_scan_actions[22m | marisa_esf017_001_02_hair_albd.texout.png[39m[0m
+[  70% ] [90m[1m_update_scan_actions[22m | marisa_esf017_001_02_hair_albd_tinted.png[39m[0m
+[  71% ] [90m[1m_update_scan_actions[22m | marisa_esf017_001_02_hair_nrrc.texout.png[39m[0m
+[  72% ] [90m[1m_update_scan_actions[22m | marisa_esf017_001_02_hair_nrrc_5.png[39m[0m
+[  72% ] [90m[1m_update_scan_actions[22m | marisa_Marisa_1_DefaultMaterial_Diffuse.png[39m[0m
+[  73% ] [90m[1m_update_scan_actions[22m | marisa_Marisa_1_DefaultMaterial_Glossiness.png[39m[0m
+[  74% ] [90m[1m_update_scan_actions[22m | midna.glb[39m[0m
+[  75% ] [90m[1m_update_scan_actions[22m | midna_Body_BaseColor.png[39m[0m
+[  76% ] [90m[1m_update_scan_actions[22m | midna_Body_Metallic-Body_Roughness.png[39m[0m
+[  76% ] [90m[1m_update_scan_actions[22m | midna_Body_Normal.png[39m[0m
+[  77% ] [90m[1m_update_scan_actions[22m | midna_Crown_BaseColor.png[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | midna_Crown_Normal.png[39m[0m
+[  79% ] [90m[1m_update_scan_actions[22m | midna_Crown_Roughness.png[39m[0m
+[  80% ] [90m[1m_update_scan_actions[22m | midna_inner_mouth_BaseColor.png[39m[0m
+[  80% ] [90m[1m_update_scan_actions[22m | midna_inner_mouth_Mask.jpg[39m[0m
+[  81% ] [90m[1m_update_scan_actions[22m | midna_Midna-Hair_BaseColor.png[39m[0m
+[  82% ] [90m[1m_update_scan_actions[22m | midna_Midna-Hair_Emissive.png[39m[0m
+[  83% ] [90m[1m_update_scan_actions[22m | midna_Midna-Hair_Normal.png[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | midna_Midna-Hair_Roughness.png[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | midna_midna_eyes_baked.png[39m[0m
+[  85% ] [90m[1m_update_scan_actions[22m | shadowheart.glb[39m[0m
+[  86% ] [90m[1m_update_scan_actions[22m | shadowheart_ArmsD.jpg[39m[0m
+[  87% ] [90m[1m_update_scan_actions[22m | shadowheart_ArmsN.jpg[39m[0m
+[  88% ] [90m[1m_update_scan_actions[22m | shadowheart_BodyD.jpg[39m[0m
+[  88% ] [90m[1m_update_scan_actions[22m | shadowheart_BodyN.jpg[39m[0m
+[  89% ] [90m[1m_update_scan_actions[22m | shadowheart_EyesD.jpg[39m[0m
+[  90% ] [90m[1m_update_scan_actions[22m | shadowheart_G9GP_NormalMap.jpg[39m[0m
+[  91% ] [90m[1m_update_scan_actions[22m | shadowheart_GenitalsColor.jpg[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | shadowheart_GenitalsColor.png[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | shadowheart_HeadD.jpg[39m[0m
+[  93% ] [90m[1m_update_scan_actions[22m | shadowheart_HeadD_12.jpg[39m[0m
+[  94% ] [90m[1m_update_scan_actions[22m | shadowheart_HeadN.jpg[39m[0m
+[  95% ] [90m[1m_update_scan_actions[22m | shadowheart_HeadN_13.jpg[39m[0m
+[  96% ] [90m[1m_update_scan_actions[22m | shadowheart_LegsD.jpg[39m[0m
+[  96% ] [90m[1m_update_scan_actions[22m | shadowheart_LegsN.jpg[39m[0m
+[  97% ] [90m[1m_update_scan_actions[22m | shadowheart_nails_d.jpg[39m[0m
+[  98% ] [90m[1m_update_scan_actions[22m | gsp_SoT.csv[39m[0m
+[92m[ DONE ][39m [1m_update_scan_actions[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importing Assets (29 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   3% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   6% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  10% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  13% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  16% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  20% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  23% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  26% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  30% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  33% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  36% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  40% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  43% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  46% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  50% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  53% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  56% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  60% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  63% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  66% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  70% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  73% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  76% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  80% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  83% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  86% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  90% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  93% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   0% ] [90m[1mreimport[22m | Executing pre-reimport operations...[39m[0m
+[   0% ] [90m[1mpreload_reimporting_scene[22m | Started Preparing scenes for reload (1 steps)[39m[0m
+[   0% ] [90m[1mpreload_reimporting_scene[22m | Analyzing scene [empty][39m[0m
+[  50% ] [90m[1mpreload_reimporting_scene[22m | Preparation done.[39m[0m
+[92m[ DONE ][39m [1mpreload_reimporting_scene[22m
+[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   3% ] [90m[1mreimport[22m | shadowheart_LegsD.jpg[39m[0m
+[   6% ] [90m[1mreimport[22m | mandy_Ashley_Williams_N.png[39m[0m
+[   6% ] [90m[1mreimport[22m | mandy_Ashley_Williams_N.png[39m[0m
+[  10% ] [90m[1mreimport[22m | katarin_katarin_white_queen_0.png[39m[0m
+[  13% ] [90m[1mreimport[22m | katarin_katarin_white_queen_2.png[39m[0m
+[  13% ] [90m[1mreimport[22m | katarin_katarin_white_queen_2.png[39m[0m
+[  16% ] [90m[1mreimport[22m | katarin_uh_eye_dark_d.png[39m[0m
+[  20% ] [90m[1mreimport[22m | katarin_hf_hed_mor_n.png[39m[0m
+[  20% ] [90m[1mreimport[22m | katarin_hf_hed_mor_n.png[39m[0m
+[  20% ] [90m[1mreimport[22m | katarin_hf_hed_mor_n.png[39m[0m
+[  20% ] [90m[1mreimport[22m | katarin_hf_hed_mor_n.png[39m[0m
+[  23% ] [90m[1mreimport[22m | katarin_hf_hed_mor_d.png[39m[0m
+[  23% ] [90m[1mreimport[22m | katarin_hf_hed_mor_d.png[39m[0m
+[  26% ] [90m[1mreimport[22m | katarin_GensMapNM_Default_1009.png[39m[0m
+[  30% ] [90m[1mreimport[22m | katarin_GensMapD1_Default_P_1009.png[39m[0m
+[  30% ] [90m[1mreimport[22m | katarin_GensMapD1_Default_P_1009.png[39m[0m
+[  33% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  33% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  33% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  33% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  33% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  33% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  33% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  33% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  33% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  33% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  33% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  33% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  33% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  33% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  33% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  36% ] [90m[1mreimport[22m | katarin_TrishArmsMapD_1004.png[39m[0m
+[  36% ] [90m[1mreimport[22m | katarin_TrishArmsMapD_1004.png[39m[0m
+[  36% ] [90m[1mreimport[22m | katarin_TrishArmsMapD_1004.png[39m[0m
+[  36% ] [90m[1mreimport[22m | katarin_TrishArmsMapD_1004.png[39m[0m
+[  40% ] [90m[1mreimport[22m | katarin_TrishLegs_NM_1003.png[39m[0m
+[  40% ] [90m[1mreimport[22m | katarin_TrishLegs_NM_1003.png[39m[0m
+[  40% ] [90m[1mreimport[22m | katarin_TrishLegs_NM_1003.png[39m[0m
+[  43% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  43% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  43% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  43% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  43% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  43% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  43% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  43% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  43% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  43% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  43% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  43% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  43% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  43% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  46% ] [90m[1mreimport[22m | katarin_TrishTorso_NM_1002.png[39m[0m
+[  50% ] [90m[1mreimport[22m | katarin_TrishTorsoMapD_1002.png[39m[0m
+[  53% ] [90m[1mreimport[22m | katarin_katarin_white_queen_9.png[39m[0m
+[  56% ] [90m[1mreimport[22m | katarin_katarin_white_queen_11.png[39m[0m
+[  60% ] [90m[1mreimport[22m | katarin_katarin_white_queen_10.png[39m[0m
+[  60% ] [90m[1mreimport[22m | katarin_katarin_white_queen_10.png[39m[0m
+[  63% ] [90m[1mreimport[22m | katarin.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  66% ] [90m[1mreimport[22m | frieren_baked.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  70% ] [90m[1mreimport[22m | katarin_cmu_09_01_run.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  73% ] [90m[1mreimport[22m | katarin_cmu_02_03_run.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Error opening file 'res://modules/fighter3d/assets/ui/splash.png'.
+   at: load_image (core/io/image_loader.cpp:91)
+ERROR: Non-existing or invalid boot splash at 'res://modules/fighter3d/assets/ui/splash.png'.  Loading default splash.
+   at: setup_boot_logo (main/main.cpp:3958)
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Started Project initialization (5 steps)[39m[0m
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Scanning file structure...[39m[0m
+WARNING: Detected another project.godot at res://modules/fighter3d/standalone. The folder will be ignored.
+     at: _should_skip_directory (editor/file_system/editor_file_system.cpp:3497)
+[  16% ] [90m[1mfirst_scan_filesystem[22m | Loading global class names...[39m[0m
+[  33% ] [90m[1mfirst_scan_filesystem[22m | Verifying GDExtensions...[39m[0m
+[  50% ] [90m[1mfirst_scan_filesystem[22m | Creating autoload scripts...[39m[0m
+ERROR: Failed loading resource: res://modules/fighter3d/assets/animations/UAL2_Standard.glb. The file doesn't seem to exist.
+   at: _load_resource_on_startup (editor/file_system/editor_file_system.cpp:3472)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/animations/UAL2_Standard.glb.
+   at: _load (core/io/resource_loader.cpp:317)
+SCRIPT ERROR: Parse Error: Preload file "res://modules/fighter3d/assets/animations/fight_anims.res" does not exist.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:9)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://modules/fighter3d/assets/animations/UAL2_Standard.glb".
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:15)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "SOURCE_RIG" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:15)
+SCRIPT ERROR: Parse Error: Preload file "res://modules/fighter3d/scripts/fighter/hit_flash.gdshader" does not exist.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:115)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "FLASH_SHADER" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:115)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_controller.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/ai/ai_controller.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/arcade/arcade_run.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/autoload/game_state.gd:0)
+ERROR: Failed to load script "res://modules/fighter3d/scripts/autoload/game_state.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+[  66% ] [90m[1mfirst_scan_filesystem[22m | Initializing plugins...[39m[0m
+[  83% ] [90m[1mfirst_scan_filesystem[22m | Starting file scan...[39m[0m
+[92m[ DONE ][39m [1mfirst_scan_filesystem[22m
+[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | Started Registering global classes... (14 steps)[39m[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[   6% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  13% ] [90m[1mupdate_scripts_classes[22m | TeamMatch[39m[0m
+[  20% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  26% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  33% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  40% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  46% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  53% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  60% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  66% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  73% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  80% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  86% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[92m[ DONE ][39m [1mupdate_scripts_classes[22m
+[0m
+[   0% ] [90m[1m_update_scan_actions[22m | Started Scanning actions... (151 steps)[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | cmu_02_02_walk.glb[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | cmu_02_05_punch.glb[39m[0m
+[   1% ] [90m[1m_update_scan_actions[22m | frieren_cmu_02_02_walk.glb[39m[0m
+[   1% ] [90m[1m_update_scan_actions[22m | frieren_cmu_02_03_run.glb[39m[0m
+[   2% ] [90m[1m_update_scan_actions[22m | frieren_cmu_09_01_run.glb[39m[0m
+[   3% ] [90m[1m_update_scan_actions[22m | katarin_cmu_02_02_walk.glb[39m[0m
+[   3% ] [90m[1m_update_scan_actions[22m | katarin_cmu_02_03_run.glb[39m[0m
+[   4% ] [90m[1m_update_scan_actions[22m | katarin_cmu_02_03_run_TrishArmsMapD_1004.png[39m[0m
+[   5% ] [90m[1m_update_scan_actions[22m | katarin_cmu_02_03_run_TrishArms_NM_1004.png[39m[0m
+[   5% ] [90m[1m_update_scan_actions[22m | katarin_cmu_02_03_run_TrishLegsMapD_1003.png[39m[0m
+[   6% ] [90m[1m_update_scan_actions[22m | katarin_cmu_02_03_run_TrishLegs_NM_1003.png[39m[0m
+[   7% ] [90m[1m_update_scan_actions[22m | katarin_cmu_02_03_run_TrishTorsoMapD_1002.png[39m[0m
+[   7% ] [90m[1m_update_scan_actions[22m | katarin_cmu_02_03_run_TrishTorso_NM_1002.png[39m[0m
+[   8% ] [90m[1m_update_scan_actions[22m | katarin_cmu_09_01_run.glb[39m[0m
+[   9% ] [90m[1m_update_scan_actions[22m | katarin_cmu_09_01_run_GensMapD1_Default_P_1009.png[39m[0m
+[   9% ] [90m[1m_update_scan_actions[22m | katarin_cmu_09_01_run_GensMapNM_Default_1009.png[39m[0m
+[  10% ] [90m[1m_update_scan_actions[22m | katarin_cmu_09_01_run_hf_hed_mor_d.png[39m[0m
+[  11% ] [90m[1m_update_scan_actions[22m | katarin_cmu_09_01_run_hf_hed_mor_n.png[39m[0m
+[  11% ] [90m[1m_update_scan_actions[22m | katarin_cmu_09_01_run_katarin_white_queen_0.png[39m[0m
+[  12% ] [90m[1m_update_scan_actions[22m | katarin_cmu_09_01_run_katarin_white_queen_2.png[39m[0m
+[  13% ] [90m[1m_update_scan_actions[22m | katarin_cmu_09_01_run_katarin_white_queen_9.png[39m[0m
+[  13% ] [90m[1m_update_scan_actions[22m | katarin_cmu_09_01_run_katarin_white_queen_10.png[39m[0m
+[  14% ] [90m[1m_update_scan_actions[22m | katarin_cmu_09_01_run_katarin_white_queen_11.png[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | katarin_cmu_09_01_run_TrishArmsMapD_1004.png[39m[0m
+[  15% ] [90m[1m_update_scan_actions[22m | katarin_cmu_09_01_run_TrishArms_NM_1004.png[39m[0m
+[  16% ] [90m[1m_update_scan_actions[22m | katarin_cmu_09_01_run_TrishLegsMapD_1003.png[39m[0m
+[  17% ] [90m[1m_update_scan_actions[22m | katarin_cmu_09_01_run_TrishLegs_NM_1003.png[39m[0m
+[  17% ] [90m[1m_update_scan_actions[22m | katarin_cmu_09_01_run_TrishTorsoMapD_1002.png[39m[0m
+[  18% ] [90m[1m_update_scan_actions[22m | katarin_cmu_09_01_run_TrishTorso_NM_1002.png[39m[0m
+[  19% ] [90m[1m_update_scan_actions[22m | katarin_cmu_09_01_run_uh_eye_dark_d.png[39m[0m
+[  19% ] [90m[1m_update_scan_actions[22m | frieren_baked.glb[39m[0m
+[  20% ] [90m[1m_update_scan_actions[22m | frieren_baked_Face frieren.png[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | frieren_baked_tex_body.png[39m[0m
+[  21% ] [90m[1m_update_scan_actions[22m | frieren_baked_tex_eyes2.png[39m[0m
+[  22% ] [90m[1m_update_scan_actions[22m | frieren_baked_tex_kami0.png[39m[0m
+[  23% ] [90m[1m_update_scan_actions[22m | frieren_baked_tex_matuge.png[39m[0m
+[  23% ] [90m[1m_update_scan_actions[22m | katarin.glb[39m[0m
+[  24% ] [90m[1m_update_scan_actions[22m | katarin_baked.glb[39m[0m
+[  25% ] [90m[1m_update_scan_actions[22m | katarin_GensMapD1_Default_P_1009.png[39m[0m
+[  25% ] [90m[1m_update_scan_actions[22m | katarin_GensMapNM_Default_1009.png[39m[0m
+[  26% ] [90m[1m_update_scan_actions[22m | katarin_hf_hed_mor_d.png[39m[0m
+[  26% ] [90m[1m_update_scan_actions[22m | katarin_hf_hed_mor_n.png[39m[0m
+[  27% ] [90m[1m_update_scan_actions[22m | katarin_katarin_white_queen_0.png[39m[0m
+[  28% ] [90m[1m_update_scan_actions[22m | katarin_katarin_white_queen_2.png[39m[0m
+[  28% ] [90m[1m_update_scan_actions[22m | katarin_katarin_white_queen_9.png[39m[0m
+[  29% ] [90m[1m_update_scan_actions[22m | katarin_katarin_white_queen_10.png[39m[0m
+[  30% ] [90m[1m_update_scan_actions[22m | katarin_katarin_white_queen_11.png[39m[0m
+[  30% ] [90m[1m_update_scan_actions[22m | katarin_TrishArmsMapD_1004.png[39m[0m
+[  31% ] [90m[1m_update_scan_actions[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  32% ] [90m[1m_update_scan_actions[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  32% ] [90m[1m_update_scan_actions[22m | katarin_TrishLegs_NM_1003.png[39m[0m
+[  33% ] [90m[1m_update_scan_actions[22m | katarin_TrishTorsoMapD_1002.png[39m[0m
+[  34% ] [90m[1m_update_scan_actions[22m | katarin_TrishTorso_NM_1002.png[39m[0m
+[  34% ] [90m[1m_update_scan_actions[22m | katarin_uh_eye_dark_d.png[39m[0m
+[  35% ] [90m[1m_update_scan_actions[22m | laura_matsuda.glb[39m[0m
+[  36% ] [90m[1m_update_scan_actions[22m | laura_matsuda_Body.png[39m[0m
+[  36% ] [90m[1m_update_scan_actions[22m | laura_matsuda_Body_3.png[39m[0m
+[  37% ] [90m[1m_update_scan_actions[22m | laura_matsuda_Body_4.png[39m[0m
+[  38% ] [90m[1m_update_scan_actions[22m | laura_matsuda_Body_5.png[39m[0m
+[  38% ] [90m[1m_update_scan_actions[22m | laura_matsuda_Body_6.png[39m[0m
+[  39% ] [90m[1m_update_scan_actions[22m | laura_matsuda_CT_LAR_02_COLOH2.jpg[39m[0m
+[  40% ] [90m[1m_update_scan_actions[22m | laura_matsuda_CT_LAR_02_COLOR2.png[39m[0m
+[  40% ] [90m[1m_update_scan_actions[22m | laura_matsuda_CT_LAR_02_NORMAH.jpg[39m[0m
+[  41% ] [90m[1m_update_scan_actions[22m | laura_matsuda_CT_LAR_02_NORMAL.png[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | laura_matsuda_SSS.png[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | laura_matsuda_SSS_3.png[39m[0m
+[  43% ] [90m[1m_update_scan_actions[22m | laura_matsuda_SSS_4.png[39m[0m
+[  44% ] [90m[1m_update_scan_actions[22m | laura_matsuda_SSS_5.png[39m[0m
+[  44% ] [90m[1m_update_scan_actions[22m | laura_matsuda_tedxaboc_1024_Roughness.png[39m[0m
+[  45% ] [90m[1m_update_scan_actions[22m | laura_matsuda_watter_drop.jpg[39m[0m
+[  46% ] [90m[1m_update_scan_actions[22m | laura_matsuda_watter_drop_2.png[39m[0m
+[  46% ] [90m[1m_update_scan_actions[22m | mandy.glb[39m[0m
+[  47% ] [90m[1m_update_scan_actions[22m | mandy_1e15a50629e7a7fe.png[39m[0m
+[  48% ] [90m[1m_update_scan_actions[22m | mandy_arms tattooed.jpg[39m[0m
+[  48% ] [90m[1m_update_scan_actions[22m | mandy_Ashley_Williams_D.png[39m[0m
+[  49% ] [90m[1m_update_scan_actions[22m | mandy_Ashley_Williams_D_9.png[39m[0m
+[  50% ] [90m[1m_update_scan_actions[22m | mandy_Ashley_Williams_D_11.png[39m[0m
+[  50% ] [90m[1m_update_scan_actions[22m | mandy_Ashley_Williams_D_14.png[39m[0m
+[  51% ] [90m[1m_update_scan_actions[22m | mandy_Ashley_Williams_N.png[39m[0m
+[  51% ] [90m[1m_update_scan_actions[22m | mandy_Ashley_Williams_N_4.png[39m[0m
+[  52% ] [90m[1m_update_scan_actions[22m | mandy_Ashley_Williams_N_6.png[39m[0m
+[  53% ] [90m[1m_update_scan_actions[22m | mandy_Ashley_Williams_N_8.png[39m[0m
+[  53% ] [90m[1m_update_scan_actions[22m | mandy_dd22d536fb38b8a8_deco61b087ca39aab42a.png[39m[0m
+[  54% ] [90m[1m_update_scan_actions[22m | mandy_droplets01_norm.png[39m[0m
+[  55% ] [90m[1m_update_scan_actions[22m | mandy_Eyelashes.png[39m[0m
+[  55% ] [90m[1m_update_scan_actions[22m | mandy_Eyelashes_15.png[39m[0m
+[  56% ] [90m[1m_update_scan_actions[22m | mandy_Eyes_D.png[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | mandy_Eyes_D.tif.png[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | mandy_Eyes_D.tif_16.png[39m[0m
+[  58% ] [90m[1m_update_scan_actions[22m | mandy_Eyes_N.png[39m[0m
+[  59% ] [90m[1m_update_scan_actions[22m | mandy_face normal.jpg[39m[0m
+[  59% ] [90m[1m_update_scan_actions[22m | mandy_face.jpg[39m[0m
+[  60% ] [90m[1m_update_scan_actions[22m | mandy_Gens_D.png[39m[0m
+[  61% ] [90m[1m_update_scan_actions[22m | mandy_Gens_N.png[39m[0m
+[  61% ] [90m[1m_update_scan_actions[22m | mandy_hh_long01_alpha01_r.png[39m[0m
+[  62% ] [90m[1m_update_scan_actions[22m | mandy_hh_long01_id01_r.png[39m[0m
+[  63% ] [90m[1m_update_scan_actions[22m | mandy_legs.jpg[39m[0m
+[  63% ] [90m[1m_update_scan_actions[22m | mandy_Material_ramp.png[39m[0m
+[  64% ] [90m[1m_update_scan_actions[22m | mandy_Meredith_Stout_Hair_D.png[39m[0m
+[  65% ] [90m[1m_update_scan_actions[22m | mandy_Microdetail_n01.png[39m[0m
+[  65% ] [90m[1m_update_scan_actions[22m | mandy_Mouth_D.png[39m[0m
+[  66% ] [90m[1m_update_scan_actions[22m | mandy_Mouth_D_6.png[39m[0m
+[  67% ] [90m[1m_update_scan_actions[22m | mandy_torso.jpg[39m[0m
+[  67% ] [90m[1m_update_scan_actions[22m | marisa.glb[39m[0m
+[  68% ] [90m[1m_update_scan_actions[22m | marisa_esf017_000_00_eyeshadow_alba.png[39m[0m
+[  69% ] [90m[1m_update_scan_actions[22m | marisa_esf017_000_00_eyeshadow_alba.texout.png[39m[0m
+[  69% ] [90m[1m_update_scan_actions[22m | marisa_esf017_000_00_eye_1_cmask.png[39m[0m
+[  70% ] [90m[1m_update_scan_actions[22m | marisa_esf017_000_00_eye_albd.texout.png[39m[0m
+[  71% ] [90m[1m_update_scan_actions[22m | marisa_esf017_000_00_head_2_cmask.png[39m[0m
+[  71% ] [90m[1m_update_scan_actions[22m | marisa_esf017_000_00_head_albd.png[39m[0m
+[  72% ] [90m[1m_update_scan_actions[22m | marisa_esf017_000_00_head_albd.texout.png[39m[0m
+[  73% ] [90m[1m_update_scan_actions[22m | marisa_esf017_000_00_head_nrrc.texout.png[39m[0m
+[  73% ] [90m[1m_update_scan_actions[22m | marisa_esf017_000_00_head_nrrc_10.png[39m[0m
+[  74% ] [90m[1m_update_scan_actions[22m | marisa_esf017_001_02_hair_albd.texout-esf017_001_02_hair_atos.png[39m[0m
+[  75% ] [90m[1m_update_scan_actions[22m | marisa_esf017_001_02_hair_albd.texout.png[39m[0m
+[  75% ] [90m[1m_update_scan_actions[22m | marisa_esf017_001_02_hair_albd_tinted.png[39m[0m
+[  76% ] [90m[1m_update_scan_actions[22m | marisa_esf017_001_02_hair_nrrc.texout.png[39m[0m
+[  76% ] [90m[1m_update_scan_actions[22m | marisa_esf017_001_02_hair_nrrc_5.png[39m[0m
+[  77% ] [90m[1m_update_scan_actions[22m | marisa_Marisa_1_DefaultMaterial_Diffuse.png[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | marisa_Marisa_1_DefaultMaterial_Glossiness.png[39m[0m
+[  78% ] [90m[1m_update_scan_actions[22m | midna.glb[39m[0m
+[  79% ] [90m[1m_update_scan_actions[22m | midna_Body_BaseColor.png[39m[0m
+[  80% ] [90m[1m_update_scan_actions[22m | midna_Body_Metallic-Body_Roughness.png[39m[0m
+[  80% ] [90m[1m_update_scan_actions[22m | midna_Body_Normal.png[39m[0m
+[  81% ] [90m[1m_update_scan_actions[22m | midna_Crown_BaseColor.png[39m[0m
+[  82% ] [90m[1m_update_scan_actions[22m | midna_Crown_Normal.png[39m[0m
+[  82% ] [90m[1m_update_scan_actions[22m | midna_Crown_Roughness.png[39m[0m
+[  83% ] [90m[1m_update_scan_actions[22m | midna_inner_mouth_BaseColor.png[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | midna_inner_mouth_Mask.jpg[39m[0m
+[  84% ] [90m[1m_update_scan_actions[22m | midna_Midna-Hair_BaseColor.png[39m[0m
+[  85% ] [90m[1m_update_scan_actions[22m | midna_Midna-Hair_Emissive.png[39m[0m
+[  86% ] [90m[1m_update_scan_actions[22m | midna_Midna-Hair_Normal.png[39m[0m
+[  86% ] [90m[1m_update_scan_actions[22m | midna_Midna-Hair_Roughness.png[39m[0m
+[  87% ] [90m[1m_update_scan_actions[22m | midna_midna_eyes_baked.png[39m[0m
+[  88% ] [90m[1m_update_scan_actions[22m | shadowheart.glb[39m[0m
+[  88% ] [90m[1m_update_scan_actions[22m | shadowheart_ArmsD.jpg[39m[0m
+[  89% ] [90m[1m_update_scan_actions[22m | shadowheart_ArmsN.jpg[39m[0m
+[  90% ] [90m[1m_update_scan_actions[22m | shadowheart_BodyD.jpg[39m[0m
+[  90% ] [90m[1m_update_scan_actions[22m | shadowheart_BodyN.jpg[39m[0m
+[  91% ] [90m[1m_update_scan_actions[22m | shadowheart_EyesD.jpg[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | shadowheart_G9GP_NormalMap.jpg[39m[0m
+[  92% ] [90m[1m_update_scan_actions[22m | shadowheart_GenitalsColor.jpg[39m[0m
+[  93% ] [90m[1m_update_scan_actions[22m | shadowheart_GenitalsColor.png[39m[0m
+[  94% ] [90m[1m_update_scan_actions[22m | shadowheart_HeadD.jpg[39m[0m
+[  94% ] [90m[1m_update_scan_actions[22m | shadowheart_HeadD_12.jpg[39m[0m
+[  95% ] [90m[1m_update_scan_actions[22m | shadowheart_HeadN.jpg[39m[0m
+[  96% ] [90m[1m_update_scan_actions[22m | shadowheart_HeadN_13.jpg[39m[0m
+[  96% ] [90m[1m_update_scan_actions[22m | shadowheart_LegsD.jpg[39m[0m
+[  97% ] [90m[1m_update_scan_actions[22m | shadowheart_LegsN.jpg[39m[0m
+[  98% ] [90m[1m_update_scan_actions[22m | shadowheart_nails_d.jpg[39m[0m
+[  98% ] [90m[1m_update_scan_actions[22m | gsp_SoT.csv[39m[0m
+[92m[ DONE ][39m [1m_update_scan_actions[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importing Assets (28 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   3% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   6% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  10% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  13% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  17% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  20% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  24% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  27% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  31% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  34% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  37% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  41% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  44% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  48% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  51% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  55% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  58% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  62% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  65% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  68% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  72% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  75% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  79% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  82% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  86% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  89% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  93% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   0% ] [90m[1mreimport[22m | Executing pre-reimport operations...[39m[0m
+[   0% ] [90m[1mpreload_reimporting_scene[22m | Started Preparing scenes for reload (1 steps)[39m[0m
+[   0% ] [90m[1mpreload_reimporting_scene[22m | Analyzing scene [empty][39m[0m
+[  50% ] [90m[1mpreload_reimporting_scene[22m | Preparation done.[39m[0m
+[92m[ DONE ][39m [1mpreload_reimporting_scene[22m
+[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   0% ] [90m[1mreimport[22m | shadowheart_nails_d.jpg[39m[0m
+[   3% ] [90m[1mreimport[22m | shadowheart_LegsD.jpg[39m[0m
+[   3% ] [90m[1mreimport[22m | shadowheart_LegsD.jpg[39m[0m
+[   3% ] [90m[1mreimport[22m | shadowheart_LegsD.jpg[39m[0m
+[   6% ] [90m[1mreimport[22m | mandy_Ashley_Williams_N.png[39m[0m
+[  10% ] [90m[1mreimport[22m | katarin_katarin_white_queen_0.png[39m[0m
+[  10% ] [90m[1mreimport[22m | katarin_katarin_white_queen_0.png[39m[0m
+[  13% ] [90m[1mreimport[22m | katarin_katarin_white_queen_2.png[39m[0m
+[  17% ] [90m[1mreimport[22m | katarin_uh_eye_dark_d.png[39m[0m
+[  17% ] [90m[1mreimport[22m | katarin_uh_eye_dark_d.png[39m[0m
+[  20% ] [90m[1mreimport[22m | katarin_hf_hed_mor_n.png[39m[0m
+[  20% ] [90m[1mreimport[22m | katarin_hf_hed_mor_n.png[39m[0m
+[  20% ] [90m[1mreimport[22m | katarin_hf_hed_mor_n.png[39m[0m
+[  20% ] [90m[1mreimport[22m | katarin_hf_hed_mor_n.png[39m[0m
+[  24% ] [90m[1mreimport[22m | katarin_hf_hed_mor_d.png[39m[0m
+[  24% ] [90m[1mreimport[22m | katarin_hf_hed_mor_d.png[39m[0m
+[  27% ] [90m[1mreimport[22m | katarin_GensMapNM_Default_1009.png[39m[0m
+[  31% ] [90m[1mreimport[22m | katarin_GensMapD1_Default_P_1009.png[39m[0m
+[  34% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  34% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  34% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  34% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  34% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  34% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  34% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  34% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  34% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  34% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  34% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  34% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  34% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  34% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  34% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  34% ] [90m[1mreimport[22m | katarin_TrishArms_NM_1004.png[39m[0m
+[  37% ] [90m[1mreimport[22m | katarin_TrishArmsMapD_1004.png[39m[0m
+[  37% ] [90m[1mreimport[22m | katarin_TrishArmsMapD_1004.png[39m[0m
+[  41% ] [90m[1mreimport[22m | katarin_TrishLegs_NM_1003.png[39m[0m
+[  41% ] [90m[1mreimport[22m | katarin_TrishLegs_NM_1003.png[39m[0m
+[  41% ] [90m[1mreimport[22m | katarin_TrishLegs_NM_1003.png[39m[0m
+[  41% ] [90m[1mreimport[22m | katarin_TrishLegs_NM_1003.png[39m[0m
+[  41% ] [90m[1mreimport[22m | katarin_TrishLegs_NM_1003.png[39m[0m
+[  41% ] [90m[1mreimport[22m | katarin_TrishLegs_NM_1003.png[39m[0m
+[  44% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  44% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  44% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  44% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  44% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  44% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  44% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  44% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  44% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  44% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  44% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  44% ] [90m[1mreimport[22m | katarin_TrishLegsMapD_1003.png[39m[0m
+[  48% ] [90m[1mreimport[22m | katarin_TrishTorso_NM_1002.png[39m[0m
+[  51% ] [90m[1mreimport[22m | katarin_TrishTorsoMapD_1002.png[39m[0m
+[  55% ] [90m[1mreimport[22m | katarin_katarin_white_queen_9.png[39m[0m
+[  55% ] [90m[1mreimport[22m | katarin_katarin_white_queen_9.png[39m[0m
+[  58% ] [90m[1mreimport[22m | katarin_katarin_white_queen_11.png[39m[0m
+[  62% ] [90m[1mreimport[22m | katarin_katarin_white_queen_10.png[39m[0m
+[  62% ] [90m[1mreimport[22m | katarin_katarin_white_queen_10.png[39m[0m
+[  62% ] [90m[1mreimport[22m | katarin_katarin_white_queen_10.png[39m[0m
+[  62% ] [90m[1mreimport[22m | katarin_katarin_white_queen_10.png[39m[0m
+[  65% ] [90m[1mreimport[22m | katarin_cmu_02_03_run_TrishArmsMapD_1004.png[39m[0m
+[  65% ] [90m[1mreimport[22m | katarin_cmu_02_03_run_TrishArmsMapD_1004.png[39m[0m
+[  65% ] [90m[1mreimport[22m | katarin_cmu_02_03_run_TrishArmsMapD_1004.png[39m[0m
+[  65% ] [90m[1mreimport[22m | katarin_cmu_02_03_run_TrishArmsMapD_1004.png[39m[0m
+[  65% ] [90m[1mreimport[22m | katarin_cmu_02_03_run_TrishArmsMapD_1004.png[39m[0m
+[  65% ] [90m[1mreimport[22m | katarin_cmu_02_03_run_TrishArmsMapD_1004.png[39m[0m
+[  68% ] [90m[1mreimport[22m | katarin.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  72% ] [90m[1mreimport[22m | katarin_cmu_02_03_run.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  75% ] [90m[1mreimport[22m | katarin_cmu_02_02_walk.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  79% ] [90m[1mreimport[22m | katarin_baked.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  82% ] [90m[1mreimport[22m | frieren_cmu_09_01_run.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  86% ] [90m[1mreimport[22m | shadowheart.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  89% ] [90m[1mreimport[22m | frieren_cmu_02_03_run.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  93% ] [90m[1mreimport[22m | frieren_cmu_02_02_walk.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  96% ] [90m[1mreimport[22m | Finalizing Asset Import...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importing Assets (28 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Executing post-reimport operations...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Started Loading editor (5 steps)[39m[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Loading editor layout...[39m[0m
+[  16% ] [90m[1mloading_editor_layout[22m | Loading docks...[39m[0m
+[92m[ DONE ][39m [1mloading_editor_layout[22m
+[0m

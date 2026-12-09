@@ -1,0 +1,326 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Error opening file 'res://modules/fighter3d/assets/ui/splash.png'.
+   at: load_image (core/io/image_loader.cpp:91)
+ERROR: Non-existing or invalid boot splash at 'res://modules/fighter3d/assets/ui/splash.png'.  Loading default splash.
+   at: setup_boot_logo (main/main.cpp:3958)
+ERROR: Cannot open file 'res://.godot/imported/UAL2_Standard.glb-7248bfac2407bd0e108990eaf0adf6ae.scn'.
+   at: load (core/io/resource_format_binary.cpp:1156)
+ERROR: Failed loading resource: res://.godot/imported/UAL2_Standard.glb-7248bfac2407bd0e108990eaf0adf6ae.scn.
+   at: _load (core/io/resource_loader.cpp:317)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/animations/UAL2_Standard.glb.
+   at: _load (core/io/resource_loader.cpp:317)
+SCRIPT ERROR: Parse Error: Preload file "res://modules/fighter3d/assets/animations/fight_anims.res" does not exist.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:9)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://modules/fighter3d/assets/animations/UAL2_Standard.glb".
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:15)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "SOURCE_RIG" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:15)
+SCRIPT ERROR: Parse Error: Preload file "res://modules/fighter3d/scripts/fighter/hit_flash.gdshader" does not exist.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:115)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "FLASH_SHADER" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:115)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_controller.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/ai/ai_controller.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/arcade/arcade_run.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/autoload/game_state.gd:0)
+ERROR: Failed to load script "res://modules/fighter3d/scripts/autoload/game_state.gd" with error "Compilation failed".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+LeagueData: roster=157 teams=11 stat_lines=117 contact_lines=103 packages=26 variants=0 custom_teams=0 attire_girls=16 locker_profiles=0 growth_profiles=0 morph_profiles=16 morph_packs=9 components=25 attire_files=25
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPunch_medium_000.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPunch_medium_001.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPunch_medium_002.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPunch_medium_003.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPunch_medium_004.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPunch_heavy_000.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPunch_heavy_001.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPunch_heavy_002.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPunch_heavy_003.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPunch_heavy_004.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPlate_light_000.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPlate_light_001.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPlate_light_002.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPlate_light_003.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPlate_light_004.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactSoft_heavy_000.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactSoft_heavy_001.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactSoft_heavy_002.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactSoft_heavy_003.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactSoft_heavy_004.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactBell_heavy_000.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactBell_heavy_001.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPlate_light_000.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPlate_light_002.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/impactPlate_light_004.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Cannot open file 'res://.godot/imported/swing_light.wav-3999a6f71d2207e136a69f8a48f6f0d6.sample'.
+   at: load (core/io/resource_format_binary.cpp:1156)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://.godot/imported/swing_light.wav-3999a6f71d2207e136a69f8a48f6f0d6.sample.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/swing_light.wav.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Cannot open file 'res://.godot/imported/swing_heavy.wav-378d6a79b5a53929a38b9446961e7e30.sample'.
+   at: load (core/io/resource_format_binary.cpp:1156)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://.godot/imported/swing_heavy.wav-378d6a79b5a53929a38b9446961e7e30.sample.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/swing_heavy.wav.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Cannot open file 'res://.godot/imported/energy.wav-af5fe6a0526cc81ffbdabd6c3d42bb18.sample'.
+   at: load (core/io/resource_format_binary.cpp:1156)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://.godot/imported/energy.wav-af5fe6a0526cc81ffbdabd6c3d42bb18.sample.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/energy.wav.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Cannot open file 'res://.godot/imported/super.wav-7fb09653116bd8ae4e3e6419c6d250cf.sample'.
+   at: load (core/io/resource_format_binary.cpp:1156)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://.godot/imported/super.wav-7fb09653116bd8ae4e3e6419c6d250cf.sample.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/super.wav.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/select_001.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/select_002.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/select_003.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/confirmation_001.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/audio/sfx/back_001.ogg.
+   at: _load (core/io/resource_loader.cpp:317)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://modules/fighter3d/scripts/autoload/audio.gd:77)
+PASS Frieren (baked): GLB loads | res://models/frieren_baked.glb
+PASS Frieren (baked): has AnimationPlayer + Skeleton3D | bones=712
+PASS Frieren (baked): clip count | 45 clips
+PASS Frieren (baked) 'Crouch_Fwd' moves the skeleton | pos_delta=2.0052 rot_delta=0.0000 len=2.00s
+PASS Frieren (baked) 'Crouch_Idle' moves the skeleton | pos_delta=23.8089 rot_delta=0.0000 len=2.92s
+PASS Frieren (baked) 'Dance' moves the skeleton | pos_delta=189.7016 rot_delta=0.0000 len=1.00s
+PASS Frieren (baked) 'Death01' moves the skeleton | pos_delta=851.4198 rot_delta=0.0000 len=2.38s
+PASS Frieren (baked) 'Driving' moves the skeleton | pos_delta=19.3467 rot_delta=0.0000 len=1.67s
+PASS Frieren (baked) 'Fixing_Kneeling' moves the skeleton | pos_delta=143.5706 rot_delta=0.0000 len=5.17s
+PASS Frieren (baked) 'Hit_Chest' moves the skeleton | pos_delta=81.9449 rot_delta=0.0000 len=0.33s
+PASS Frieren (baked) 'Hit_Head' moves the skeleton | pos_delta=35.1959 rot_delta=0.0000 len=0.42s
+PASS Frieren (baked) 'Idle' moves the skeleton | pos_delta=1.6977 rot_delta=0.0000 len=2.50s
+PASS Frieren (baked) 'Idle_Talking' moves the skeleton | pos_delta=62.9248 rot_delta=0.0000 len=2.92s
+PASS Frieren (baked) 'Idle_Torch' moves the skeleton | pos_delta=62.1219 rot_delta=0.0000 len=1.25s
+PASS Frieren (baked) 'Interact' moves the skeleton | pos_delta=327.3397 rot_delta=0.0000 len=2.00s
+PASS Frieren (baked) 'Jog_Fwd' moves the skeleton | pos_delta=288.9058 rot_delta=0.0000 len=0.92s
+PASS Frieren (baked) 'Jump' moves the skeleton | pos_delta=49.7357 rot_delta=0.0000 len=2.50s
+PASS Frieren (baked) 'Jump_Land' moves the skeleton | pos_delta=65.4776 rot_delta=0.0000 len=1.25s
+PASS Frieren (baked) 'Jump_Start' moves the skeleton | pos_delta=206.0287 rot_delta=0.0000 len=1.33s
+PASS Frieren (baked) 'PickUp_Table' moves the skeleton | pos_delta=207.4421 rot_delta=0.0000 len=0.83s
+PASS Frieren (baked) 'Pistol_Aim_Down' moves the skeleton | pos_delta=0.0000 rot_delta=0.0000 len=0.17s (static on source too)
+PASS Frieren (baked) 'Pistol_Aim_Neutral' moves the skeleton | pos_delta=0.0000 rot_delta=0.0000 len=0.17s (static on source too)
+PASS Frieren (baked) 'Pistol_Aim_Up' moves the skeleton | pos_delta=0.0000 rot_delta=0.0000 len=0.17s (static on source too)
+PASS Frieren (baked) 'Pistol_Idle' moves the skeleton | pos_delta=26.7260 rot_delta=0.0000 len=1.67s
+PASS Frieren (baked) 'Pistol_Reload' moves the skeleton | pos_delta=285.1784 rot_delta=0.0000 len=1.67s
+PASS Frieren (baked) 'Pistol_Shoot' moves the skeleton | pos_delta=14.9938 rot_delta=0.0000 len=0.62s
+PASS Frieren (baked) 'Punch_Cross' moves the skeleton | pos_delta=359.6760 rot_delta=0.0000 len=1.00s
+PASS Frieren (baked) 'Punch_Enter' moves the skeleton | pos_delta=529.2452 rot_delta=0.0000 len=0.83s
+PASS Frieren (baked) 'Punch_Jab' moves the skeleton | pos_delta=364.8046 rot_delta=0.0000 len=0.83s
+PASS Frieren (baked) 'Push' moves the skeleton | pos_delta=36.7084 rot_delta=0.0000 len=2.67s
+PASS Frieren (baked) 'Roll' moves the skeleton | pos_delta=785.8145 rot_delta=0.0000 len=1.46s
+PASS Frieren (baked) 'Roll_RM' moves the skeleton | pos_delta=785.8145 rot_delta=0.0000 len=1.46s
+PASS Frieren (baked) 'Sitting_Enter' moves the skeleton | pos_delta=166.7843 rot_delta=0.0000 len=1.29s
+PASS Frieren (baked) 'Sitting_Exit' moves the skeleton | pos_delta=362.3439 rot_delta=0.0000 len=1.00s
+PASS Frieren (baked) 'Sitting_Idle' moves the skeleton | pos_delta=28.9609 rot_delta=0.0000 len=1.67s
+PASS Frieren (baked) 'Sitting_Talking' moves the skeleton | pos_delta=47.3018 rot_delta=0.0000 len=2.92s
+PASS Frieren (baked) 'Spell_Simple_Enter' moves the skeleton | pos_delta=174.5641 rot_delta=0.0000 len=0.50s
+PASS Frieren (baked) 'Spell_Simple_Exit' moves the skeleton | pos_delta=172.2335 rot_delta=0.0000 len=0.42s
+PASS Frieren (baked) 'Spell_Simple_Idle' moves the skeleton | pos_delta=26.0296 rot_delta=0.0000 len=2.08s
+PASS Frieren (baked) 'Spell_Simple_Shoot' moves the skeleton | pos_delta=62.3194 rot_delta=0.0000 len=0.50s
+PASS Frieren (baked) 'Sprint' moves the skeleton | pos_delta=295.2994 rot_delta=0.0000 len=0.67s
+PASS Frieren (baked) 'Swim_Fwd' moves the skeleton | pos_delta=371.7429 rot_delta=0.0000 len=1.33s
+PASS Frieren (baked) 'Swim_Idle' moves the skeleton | pos_delta=193.2111 rot_delta=0.0000 len=3.33s
+PASS Frieren (baked) 'Sword_Attack' moves the skeleton | pos_delta=499.6583 rot_delta=0.0000 len=1.50s
+PASS Frieren (baked) 'Sword_Attack_RM' moves the skeleton | pos_delta=499.6583 rot_delta=0.0000 len=1.50s
+PASS Frieren (baked) 'Sword_Idle' moves the skeleton | pos_delta=20.0521 rot_delta=0.0000 len=1.67s
+PASS Frieren (baked) 'Walk' moves the skeleton | pos_delta=37.9417 rot_delta=0.0000 len=1.33s
+PASS Frieren (baked) 'Walk_Formal' moves the skeleton | pos_delta=10.3007 rot_delta=0.0000 len=1.33s
+SUBJECT Frieren (baked): 42/45 clips move
+PASS Katarin (baked): GLB loads | res://models/katarin_baked.glb
+PASS Katarin (baked): has AnimationPlayer + Skeleton3D | bones=308
+PASS Katarin (baked): clip count | 45 clips
+PASS Katarin (baked) 'Crouch_Fwd' moves the skeleton | pos_delta=6.3068 rot_delta=0.0000 len=2.00s
+PASS Katarin (baked) 'Crouch_Idle' moves the skeleton | pos_delta=1.1525 rot_delta=0.0000 len=2.92s
+PASS Katarin (baked) 'Dance' moves the skeleton | pos_delta=7.7652 rot_delta=0.0000 len=1.00s
+PASS Katarin (baked) 'Death01' moves the skeleton | pos_delta=137.1941 rot_delta=0.0000 len=2.38s
+PASS Katarin (baked) 'Driving' moves the skeleton | pos_delta=0.7758 rot_delta=0.0000 len=1.67s
+PASS Katarin (baked) 'Fixing_Kneeling' moves the skeleton | pos_delta=121.4475 rot_delta=0.0000 len=5.17s
+PASS Katarin (baked) 'Hit_Chest' moves the skeleton | pos_delta=12.3025 rot_delta=0.0000 len=0.33s
+PASS Katarin (baked) 'Hit_Head' moves the skeleton | pos_delta=5.4289 rot_delta=0.0000 len=0.42s
+PASS Katarin (baked) 'Idle' moves the skeleton | pos_delta=0.3939 rot_delta=0.0000 len=2.50s
+PASS Katarin (baked) 'Idle_Talking' moves the skeleton | pos_delta=2.6210 rot_delta=0.0000 len=2.92s
+PASS Katarin (baked) 'Idle_Torch' moves the skeleton | pos_delta=1.2214 rot_delta=0.0000 len=1.25s
+PASS Katarin (baked) 'Interact' moves the skeleton | pos_delta=8.5384 rot_delta=0.0000 len=2.00s
+PASS Katarin (baked) 'Jog_Fwd' moves the skeleton | pos_delta=16.4103 rot_delta=0.0000 len=0.92s
+PASS Katarin (baked) 'Jump' moves the skeleton | pos_delta=1.6315 rot_delta=0.0000 len=2.50s
+PASS Katarin (baked) 'Jump_Land' moves the skeleton | pos_delta=39.5185 rot_delta=0.0000 len=1.25s
+PASS Katarin (baked) 'Jump_Start' moves the skeleton | pos_delta=87.4759 rot_delta=0.0000 len=1.33s
+PASS Katarin (baked) 'PickUp_Table' moves the skeleton | pos_delta=5.3689 rot_delta=0.0000 len=0.83s
+PASS Katarin (baked) 'Pistol_Aim_Down' moves the skeleton | pos_delta=0.0000 rot_delta=0.0000 len=0.17s (static on source too)
+PASS Katarin (baked) 'Pistol_Aim_Neutral' moves the skeleton | pos_delta=0.0000 rot_delta=0.0000 len=0.17s (static on source too)
+PASS Katarin (baked) 'Pistol_Aim_Up' moves the skeleton | pos_delta=0.0000 rot_delta=0.0000 len=0.17s (static on source too)
+PASS Katarin (baked) 'Pistol_Idle' moves the skeleton | pos_delta=2.4563 rot_delta=0.0000 len=1.67s
+PASS Katarin (baked) 'Pistol_Reload' moves the skeleton | pos_delta=10.4090 rot_delta=0.0000 len=1.67s
+PASS Katarin (baked) 'Pistol_Shoot' moves the skeleton | pos_delta=0.9000 rot_delta=0.0000 len=0.62s
+PASS Katarin (baked) 'Punch_Cross' moves the skeleton | pos_delta=18.3149 rot_delta=0.0000 len=1.00s
+PASS Katarin (baked) 'Punch_Enter' moves the skeleton | pos_delta=5.9403 rot_delta=0.0000 len=0.83s
+PASS Katarin (baked) 'Punch_Jab' moves the skeleton | pos_delta=10.6412 rot_delta=0.0000 len=0.83s
+PASS Katarin (baked) 'Push' moves the skeleton | pos_delta=2.5565 rot_delta=0.0000 len=2.67s
+PASS Katarin (baked) 'Roll' moves the skeleton | pos_delta=41.6168 rot_delta=0.0000 len=1.46s
+PASS Katarin (baked) 'Roll_RM' moves the skeleton | pos_delta=41.6168 rot_delta=0.0000 len=1.46s
+PASS Katarin (baked) 'Sitting_Enter' moves the skeleton | pos_delta=47.7631 rot_delta=0.0000 len=1.29s
+PASS Katarin (baked) 'Sitting_Exit' moves the skeleton | pos_delta=15.3197 rot_delta=0.0000 len=1.00s
+PASS Katarin (baked) 'Sitting_Idle' moves the skeleton | pos_delta=0.9344 rot_delta=0.0000 len=1.67s
+PASS Katarin (baked) 'Sitting_Talking' moves the skeleton | pos_delta=2.3701 rot_delta=0.0000 len=2.92s
+PASS Katarin (baked) 'Spell_Simple_Enter' moves the skeleton | pos_delta=8.1152 rot_delta=0.0000 len=0.50s
+PASS Katarin (baked) 'Spell_Simple_Exit' moves the skeleton | pos_delta=5.8433 rot_delta=0.0000 len=0.42s
+PASS Katarin (baked) 'Spell_Simple_Idle' moves the skeleton | pos_delta=1.7258 rot_delta=0.0000 len=2.08s
+PASS Katarin (baked) 'Spell_Simple_Shoot' moves the skeleton | pos_delta=3.2879 rot_delta=0.0000 len=0.50s
+PASS Katarin (baked) 'Sprint' moves the skeleton | pos_delta=8.8189 rot_delta=0.0000 len=0.67s
+PASS Katarin (baked) 'Swim_Fwd' moves the skeleton | pos_delta=12.9736 rot_delta=0.0000 len=1.33s
+PASS Katarin (baked) 'Swim_Idle' moves the skeleton | pos_delta=27.2203 rot_delta=0.0000 len=3.33s
+PASS Katarin (baked) 'Sword_Attack' moves the skeleton | pos_delta=49.1541 rot_delta=0.0000 len=1.50s
+PASS Katarin (baked) 'Sword_Attack_RM' moves the skeleton | pos_delta=49.1541 rot_delta=0.0000 len=1.50s
+PASS Katarin (baked) 'Sword_Idle' moves the skeleton | pos_delta=2.2890 rot_delta=0.0000 len=1.67s
+PASS Katarin (baked) 'Walk' moves the skeleton | pos_delta=4.5896 rot_delta=0.0000 len=1.33s
+PASS Katarin (baked) 'Walk_Formal' moves the skeleton | pos_delta=0.1284 rot_delta=0.0000 len=1.33s
+SUBJECT Katarin (baked): 42/45 clips move
+PASS CMU 02_02_walk on frieren: GLB loads | res://models/anims/cmu_girls/frieren_cmu_02_02_walk.glb
+PASS CMU 02_02_walk on frieren: has AnimationPlayer + Skeleton3D | bones=712
+PASS CMU 02_02_walk on frieren: has a playable clip | ["CMU_02_02_on_frieren"]
+PASS CMU 02_02_walk on frieren 'CMU_02_02_on_frieren' moves the skeleton | pos_delta=45.4568 rot_delta=0.0000 len=2.50s
+PASS CMU 02_03_run on frieren: GLB loads | res://models/anims/cmu_girls/frieren_cmu_02_03_run.glb
+PASS CMU 02_03_run on frieren: has AnimationPlayer + Skeleton3D | bones=712
+PASS CMU 02_03_run on frieren: has a playable clip | ["CMU_02_03_on_frieren"]
+PASS CMU 02_03_run on frieren 'CMU_02_03_on_frieren' moves the skeleton | pos_delta=29.4884 rot_delta=0.0000 len=1.43s
+PASS CMU 09_01_run on frieren: GLB loads | res://models/anims/cmu_girls/frieren_cmu_09_01_run.glb
+PASS CMU 09_01_run on frieren: has AnimationPlayer + Skeleton3D | bones=712
+PASS CMU 09_01_run on frieren: has a playable clip | ["CMU_09_01_on_frieren"]
+PASS CMU 09_01_run on frieren 'CMU_09_01_on_frieren' moves the skeleton | pos_delta=76.9360 rot_delta=0.0000 len=1.23s
+PASS CMU 02_02_walk on katarin: GLB loads | res://models/anims/cmu_girls/katarin_cmu_02_02_walk.glb
+PASS CMU 02_02_walk on katarin: has AnimationPlayer + Skeleton3D | bones=308
+PASS CMU 02_02_walk on katarin: has a playable clip | ["CMU_02_02_on_katarin"]
+PASS CMU 02_02_walk on katarin 'CMU_02_02_on_katarin' moves the skeleton | pos_delta=431.6599 rot_delta=0.0000 len=2.50s
+PASS CMU 02_03_run on katarin: GLB loads | res://models/anims/cmu_girls/katarin_cmu_02_03_run.glb
+PASS CMU 02_03_run on katarin: has AnimationPlayer + Skeleton3D | bones=308
+PASS CMU 02_03_run on katarin: has a playable clip | ["CMU_02_03_on_katarin"]
+PASS CMU 02_03_run on katarin 'CMU_02_03_on_katarin' moves the skeleton | pos_delta=392.1096 rot_delta=0.0000 len=1.43s
+PASS CMU 09_01_run on katarin: GLB loads | res://models/anims/cmu_girls/katarin_cmu_09_01_run.glb
+PASS CMU 09_01_run on katarin: has AnimationPlayer + Skeleton3D | bones=308
+PASS CMU 09_01_run on katarin: has a playable clip | ["CMU_09_01_on_katarin"]
+PASS CMU 09_01_run on katarin 'CMU_09_01_on_katarin' moves the skeleton | pos_delta=475.4324 rot_delta=0.0000 len=1.23s
+ANIM PLAYBACK GIRLS TEST DONE failures=0

@@ -1,0 +1,2944 @@
+{
+ "bones": [
+  {
+   "name": "root",
+   "parent": null
+  },
+  {
+   "name": "MCH-eyes_parent",
+   "parent": "root"
+  },
+  {
+   "name": "eyes",
+   "parent": "MCH-eyes_parent"
+  },
+  {
+   "name": "eye.L",
+   "parent": "eyes"
+  },
+  {
+   "name": "eye.R",
+   "parent": "eyes"
+  },
+  {
+   "name": "DEF-spine",
+   "parent": "root"
+  },
+  {
+   "name": "DEF-spine.001",
+   "parent": "DEF-spine"
+  },
+  {
+   "name": "DEF-spine.002",
+   "parent": "DEF-spine.001"
+  },
+  {
+   "name": "DEF-spine.003",
+   "parent": "DEF-spine.002"
+  },
+  {
+   "name": "DEF-spine.004",
+   "parent": "DEF-spine.003"
+  },
+  {
+   "name": "DEF-spine.005",
+   "parent": "DEF-spine.004"
+  },
+  {
+   "name": "DEF-spine.006",
+   "parent": "DEF-spine.005"
+  },
+  {
+   "name": "VIS_upper_arm_ik_pole.L",
+   "parent": "root"
+  },
+  {
+   "name": "VIS_upper_arm_ik_pole.R",
+   "parent": "root"
+  },
+  {
+   "name": "VIS_thigh_ik_pole.L",
+   "parent": "root"
+  },
+  {
+   "name": "VIS_thigh_ik_pole.R",
+   "parent": "root"
+  },
+  {
+   "name": "MCH-torso.parent",
+   "parent": null
+  },
+  {
+   "name": "torso",
+   "parent": "MCH-torso.parent"
+  },
+  {
+   "name": "hips",
+   "parent": "torso"
+  },
+  {
+   "name": "chest",
+   "parent": "torso"
+  },
+  {
+   "name": "MCH-spine.001",
+   "parent": "torso"
+  },
+  {
+   "name": "spine_fk.001",
+   "parent": "MCH-spine.001"
+  },
+  {
+   "name": "MCH-spine",
+   "parent": "spine_fk.001"
+  },
+  {
+   "name": "spine_fk",
+   "parent": "MCH-spine"
+  },
+  {
+   "name": "tweak_spine",
+   "parent": "spine_fk"
+  },
+  {
+   "name": "ORG-spine",
+   "parent": "tweak_spine"
+  },
+  {
+   "name": "ORG-pelvis.L",
+   "parent": "ORG-spine"
+  },
+  {
+   "name": "DEF-pelvis.L",
+   "parent": "ORG-pelvis.L"
+  },
+  {
+   "name": "ORG-pelvis.R",
+   "parent": "ORG-spine"
+  },
+  {
+   "name": "DEF-pelvis.R",
+   "parent": "ORG-pelvis.R"
+  },
+  {
+   "name": "ORG-thigh.L",
+   "parent": "ORG-spine"
+  },
+  {
+   "name": "ORG-shin.L",
+   "parent": "ORG-thigh.L"
+  },
+  {
+   "name": "ORG-foot.L",
+   "parent": "ORG-shin.L"
+  },
+  {
+   "name": "ORG-toe.L",
+   "parent": "ORG-foot.L"
+  },
+  {
+   "name": "ORG-heel.02.L",
+   "parent": "ORG-foot.L"
+  },
+  {
+   "name": "MCH-foot_tweak.L",
+   "parent": "ORG-foot.L"
+  },
+  {
+   "name": "foot_tweak.L",
+   "parent": "MCH-foot_tweak.L"
+  },
+  {
+   "name": "MCH-shin_tweak.L",
+   "parent": "ORG-shin.L"
+  },
+  {
+   "name": "shin_tweak.L",
+   "parent": "MCH-shin_tweak.L"
+  },
+  {
+   "name": "MCH-shin_tweak.L.001",
+   "parent": "ORG-shin.L"
+  },
+  {
+   "name": "shin_tweak.L.001",
+   "parent": "MCH-shin_tweak.L.001"
+  },
+  {
+   "name": "MCH-thigh_parent_widget.L",
+   "parent": "ORG-thigh.L"
+  },
+  {
+   "name": "MCH-thigh_tweak.L.001",
+   "parent": "ORG-thigh.L"
+  },
+  {
+   "name": "thigh_tweak.L.001",
+   "parent": "MCH-thigh_tweak.L.001"
+  },
+  {
+   "name": "ORG-thigh.R",
+   "parent": "ORG-spine"
+  },
+  {
+   "name": "ORG-shin.R",
+   "parent": "ORG-thigh.R"
+  },
+  {
+   "name": "ORG-foot.R",
+   "parent": "ORG-shin.R"
+  },
+  {
+   "name": "ORG-toe.R",
+   "parent": "ORG-foot.R"
+  },
+  {
+   "name": "ORG-heel.02.R",
+   "parent": "ORG-foot.R"
+  },
+  {
+   "name": "MCH-foot_tweak.R",
+   "parent": "ORG-foot.R"
+  },
+  {
+   "name": "foot_tweak.R",
+   "parent": "MCH-foot_tweak.R"
+  },
+  {
+   "name": "MCH-shin_tweak.R",
+   "parent": "ORG-shin.R"
+  },
+  {
+   "name": "shin_tweak.R",
+   "parent": "MCH-shin_tweak.R"
+  },
+  {
+   "name": "MCH-shin_tweak.R.001",
+   "parent": "ORG-shin.R"
+  },
+  {
+   "name": "shin_tweak.R.001",
+   "parent": "MCH-shin_tweak.R.001"
+  },
+  {
+   "name": "MCH-thigh_parent_widget.R",
+   "parent": "ORG-thigh.R"
+  },
+  {
+   "name": "MCH-thigh_tweak.R.001",
+   "parent": "ORG-thigh.R"
+  },
+  {
+   "name": "thigh_tweak.R.001",
+   "parent": "MCH-thigh_tweak.R.001"
+  },
+  {
+   "name": "thigh_parent.L",
+   "parent": "ORG-spine"
+  },
+  {
+   "name": "MCH-thigh_parent.L",
+   "parent": "ORG-spine"
+  },
+  {
+   "name": "thigh_fk.L",
+   "parent": "MCH-thigh_parent.L"
+  },
+  {
+   "name": "shin_fk.L",
+   "parent": "thigh_fk.L"
+  },
+  {
+   "name": "MCH-foot_fk.L",
+   "parent": "shin_fk.L"
+  },
+  {
+   "name": "foot_fk.L",
+   "parent": "MCH-foot_fk.L"
+  },
+  {
+   "name": "MCH-toe_fk.L",
+   "parent": "foot_fk.L"
+  },
+  {
+   "name": "toe_fk.L",
+   "parent": "MCH-toe_fk.L"
+  },
+  {
+   "name": "MCH-thigh_ik_swing.L",
+   "parent": "MCH-thigh_parent.L"
+  },
+  {
+   "name": "thigh_ik.L",
+   "parent": "MCH-thigh_ik_swing.L"
+  },
+  {
+   "name": "MCH-shin_ik.L",
+   "parent": "thigh_ik.L"
+  },
+  {
+   "name": "MCH-thigh_tweak.L",
+   "parent": "ORG-spine"
+  },
+  {
+   "name": "thigh_tweak.L",
+   "parent": "MCH-thigh_tweak.L"
+  },
+  {
+   "name": "DEF-thigh.L",
+   "parent": "ORG-spine"
+  },
+  {
+   "name": "DEF-thigh.L.001",
+   "parent": "DEF-thigh.L"
+  },
+  {
+   "name": "DEF-shin.L",
+   "parent": "DEF-thigh.L.001"
+  },
+  {
+   "name": "DEF-shin.L.001",
+   "parent": "DEF-shin.L"
+  },
+  {
+   "name": "DEF-foot.L",
+   "parent": "DEF-shin.L.001"
+  },
+  {
+   "name": "DEF-toe.L",
+   "parent": "DEF-foot.L"
+  },
+  {
+   "name": "thigh_parent.R",
+   "parent": "ORG-spine"
+  },
+  {
+   "name": "MCH-thigh_parent.R",
+   "parent": "ORG-spine"
+  },
+  {
+   "name": "thigh_fk.R",
+   "parent": "MCH-thigh_parent.R"
+  },
+  {
+   "name": "shin_fk.R",
+   "parent": "thigh_fk.R"
+  },
+  {
+   "name": "MCH-foot_fk.R",
+   "parent": "shin_fk.R"
+  },
+  {
+   "name": "foot_fk.R",
+   "parent": "MCH-foot_fk.R"
+  },
+  {
+   "name": "MCH-toe_fk.R",
+   "parent": "foot_fk.R"
+  },
+  {
+   "name": "toe_fk.R",
+   "parent": "MCH-toe_fk.R"
+  },
+  {
+   "name": "MCH-thigh_ik_swing.R",
+   "parent": "MCH-thigh_parent.R"
+  },
+  {
+   "name": "thigh_ik.R",
+   "parent": "MCH-thigh_ik_swing.R"
+  },
+  {
+   "name": "MCH-shin_ik.R",
+   "parent": "thigh_ik.R"
+  },
+  {
+   "name": "MCH-thigh_tweak.R",
+   "parent": "ORG-spine"
+  },
+  {
+   "name": "thigh_tweak.R",
+   "parent": "MCH-thigh_tweak.R"
+  },
+  {
+   "name": "DEF-thigh.R",
+   "parent": "ORG-spine"
+  },
+  {
+   "name": "DEF-thigh.R.001",
+   "parent": "DEF-thigh.R"
+  },
+  {
+   "name": "DEF-shin.R",
+   "parent": "DEF-thigh.R.001"
+  },
+  {
+   "name": "DEF-shin.R.001",
+   "parent": "DEF-shin.R"
+  },
+  {
+   "name": "DEF-foot.R",
+   "parent": "DEF-shin.R.001"
+  },
+  {
+   "name": "DEF-toe.R",
+   "parent": "DEF-foot.R"
+  },
+  {
+   "name": "Bone_vag open",
+   "parent": "tweak_spine"
+  },
+  {
+   "name": "Bone_anus open",
+   "parent": "tweak_spine"
+  },
+  {
+   "name": "tweak_spine.001",
+   "parent": "spine_fk"
+  },
+  {
+   "name": "ORG-spine.001",
+   "parent": "tweak_spine.001"
+  },
+  {
+   "name": "MCH-WGT-hips",
+   "parent": "spine_fk"
+  },
+  {
+   "name": "MCH-spine.002",
+   "parent": "torso"
+  },
+  {
+   "name": "spine_fk.002",
+   "parent": "MCH-spine.002"
+  },
+  {
+   "name": "MCH-pivot",
+   "parent": "spine_fk.002"
+  },
+  {
+   "name": "tweak_spine.002",
+   "parent": "MCH-pivot"
+  },
+  {
+   "name": "ORG-spine.002",
+   "parent": "tweak_spine.002"
+  },
+  {
+   "name": "MCH-spine.003",
+   "parent": "spine_fk.002"
+  },
+  {
+   "name": "spine_fk.003",
+   "parent": "MCH-spine.003"
+  },
+  {
+   "name": "ORG-spine.004",
+   "parent": "spine_fk.003"
+  },
+  {
+   "name": "ORG-spine.005",
+   "parent": "ORG-spine.004"
+  },
+  {
+   "name": "ORG-spine.006",
+   "parent": "ORG-spine.005"
+  },
+  {
+   "name": "ORG-face",
+   "parent": "ORG-spine.006"
+  },
+  {
+   "name": "ORG-lip.T.L",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-lip.B.L",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-ear.L",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-ear.L.001",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-ear.R",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-ear.R.001",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-lip.T.R",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-lip.B.R",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-forehead.L",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-forehead.L.001",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-forehead.L.002",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-temple.L",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-cheek.B.L",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-forehead.R",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-forehead.R.001",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-forehead.R.002",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-temple.R",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-cheek.B.R",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-cheek.T.L",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-cheek.T.R",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-teeth.T",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-teeth.B",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "DEF-forehead.L",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "DEF-forehead.R",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "DEF-forehead.L.001",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "DEF-forehead.R.001",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "DEF-forehead.L.002",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "DEF-forehead.R.002",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "DEF-temple.L",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "DEF-temple.R",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "master_eye.L",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-brow.B.L",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "DEF-brow.B.L",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "ORG-brow.B.L.001",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "DEF-brow.B.L.001",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "ORG-brow.B.L.002",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "DEF-brow.B.L.002",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "ORG-brow.B.L.003",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "DEF-brow.B.L.003",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "ORG-lid.B.L",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "ORG-lid.B.L.001",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "ORG-lid.B.L.002",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "ORG-lid.B.L.003",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "ORG-lid.T.L",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "ORG-lid.T.L.001",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "ORG-lid.T.L.002",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "ORG-lid.T.L.003",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "MCH-eye.L",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "ORG-eye.L",
+   "parent": "MCH-eye.L"
+  },
+  {
+   "name": "MCH-eye.L.001",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "MCH-lid.B.L",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "DEF-lid.B.L",
+   "parent": "MCH-lid.B.L"
+  },
+  {
+   "name": "MCH-lid.B.L.001",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "DEF-lid.B.L.001",
+   "parent": "MCH-lid.B.L.001"
+  },
+  {
+   "name": "MCH-lid.B.L.002",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "DEF-lid.B.L.002",
+   "parent": "MCH-lid.B.L.002"
+  },
+  {
+   "name": "MCH-lid.B.L.003",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "DEF-lid.B.L.003",
+   "parent": "MCH-lid.B.L.003"
+  },
+  {
+   "name": "MCH-lid.T.L",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "DEF-lid.T.L",
+   "parent": "MCH-lid.T.L"
+  },
+  {
+   "name": "MCH-lid.T.L.001",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "DEF-lid.T.L.001",
+   "parent": "MCH-lid.T.L.001"
+  },
+  {
+   "name": "MCH-lid.T.L.002",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "DEF-lid.T.L.002",
+   "parent": "MCH-lid.T.L.002"
+  },
+  {
+   "name": "MCH-lid.T.L.003",
+   "parent": "master_eye.L"
+  },
+  {
+   "name": "DEF-lid.T.L.003",
+   "parent": "MCH-lid.T.L.003"
+  },
+  {
+   "name": "master_eye.R",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-brow.B.R",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "DEF-brow.B.R",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "ORG-brow.B.R.001",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "DEF-brow.B.R.001",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "ORG-brow.B.R.002",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "DEF-brow.B.R.002",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "ORG-brow.B.R.003",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "DEF-brow.B.R.003",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "ORG-lid.B.R",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "ORG-lid.B.R.001",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "ORG-lid.B.R.002",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "ORG-lid.B.R.003",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "ORG-lid.T.R",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "lid.T.R.001",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "ORG-lid.T.R.001",
+   "parent": "lid.T.R.001"
+  },
+  {
+   "name": "ORG-lid.T.R.002",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "ORG-lid.T.R.003",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "MCH-eye.R",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "ORG-eye.R",
+   "parent": "MCH-eye.R"
+  },
+  {
+   "name": "MCH-eye.R.001",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "MCH-lid.B.R",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "DEF-lid.B.R",
+   "parent": "MCH-lid.B.R"
+  },
+  {
+   "name": "MCH-lid.B.R.001",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "DEF-lid.B.R.001",
+   "parent": "MCH-lid.B.R.001"
+  },
+  {
+   "name": "MCH-lid.B.R.002",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "DEF-lid.B.R.002",
+   "parent": "MCH-lid.B.R.002"
+  },
+  {
+   "name": "MCH-lid.B.R.003",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "DEF-lid.B.R.003",
+   "parent": "MCH-lid.B.R.003"
+  },
+  {
+   "name": "MCH-lid.T.R",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "DEF-lid.T.R",
+   "parent": "MCH-lid.T.R"
+  },
+  {
+   "name": "MCH-lid.T.R.001",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "DEF-lid.T.R.001",
+   "parent": "MCH-lid.T.R.001"
+  },
+  {
+   "name": "MCH-lid.T.R.002",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "DEF-lid.T.R.002",
+   "parent": "MCH-lid.T.R.002"
+  },
+  {
+   "name": "MCH-lid.T.R.003",
+   "parent": "master_eye.R"
+  },
+  {
+   "name": "DEF-lid.T.R.003",
+   "parent": "MCH-lid.T.R.003"
+  },
+  {
+   "name": "ear.L",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "DEF-ear.L",
+   "parent": "ear.L"
+  },
+  {
+   "name": "DEF-ear.L.001",
+   "parent": "ear.L"
+  },
+  {
+   "name": "ear.L.002",
+   "parent": "ear.L"
+  },
+  {
+   "name": "ORG-ear.L.002",
+   "parent": "ear.L.002"
+  },
+  {
+   "name": "DEF-ear.L.002",
+   "parent": "ear.L.002"
+  },
+  {
+   "name": "ear.L.003",
+   "parent": "ear.L"
+  },
+  {
+   "name": "ORG-ear.L.003",
+   "parent": "ear.L.003"
+  },
+  {
+   "name": "DEF-ear.L.003",
+   "parent": "ear.L.003"
+  },
+  {
+   "name": "ear.L.004",
+   "parent": "ear.L"
+  },
+  {
+   "name": "ORG-ear.L.004",
+   "parent": "ear.L.004"
+  },
+  {
+   "name": "DEF-ear.L.004",
+   "parent": "ear.L.004"
+  },
+  {
+   "name": "ear.R",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "DEF-ear.R",
+   "parent": "ear.R"
+  },
+  {
+   "name": "DEF-ear.R.001",
+   "parent": "ear.R"
+  },
+  {
+   "name": "ear.R.002",
+   "parent": "ear.R"
+  },
+  {
+   "name": "ORG-ear.R.002",
+   "parent": "ear.R.002"
+  },
+  {
+   "name": "DEF-ear.R.002",
+   "parent": "ear.R.002"
+  },
+  {
+   "name": "ear.R.003",
+   "parent": "ear.R"
+  },
+  {
+   "name": "ORG-ear.R.003",
+   "parent": "ear.R.003"
+  },
+  {
+   "name": "DEF-ear.R.003",
+   "parent": "ear.R.003"
+  },
+  {
+   "name": "ear.R.004",
+   "parent": "ear.R"
+  },
+  {
+   "name": "ORG-ear.R.004",
+   "parent": "ear.R.004"
+  },
+  {
+   "name": "DEF-ear.R.004",
+   "parent": "ear.R.004"
+  },
+  {
+   "name": "ORG-tongue",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "DEF-tongue",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-chin",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "DEF-chin",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-chin.001",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "DEF-chin.001",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "chin.L",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-chin.L",
+   "parent": "chin.L"
+  },
+  {
+   "name": "DEF-chin.L",
+   "parent": "chin.L"
+  },
+  {
+   "name": "chin.R",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-chin.R",
+   "parent": "chin.R"
+  },
+  {
+   "name": "DEF-chin.R",
+   "parent": "chin.R"
+  },
+  {
+   "name": "ORG-jaw",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "DEF-jaw",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "jaw.L.001",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-jaw.L.001",
+   "parent": "jaw.L.001"
+  },
+  {
+   "name": "DEF-jaw.L.001",
+   "parent": "jaw.L.001"
+  },
+  {
+   "name": "jaw.R.001",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-jaw.R.001",
+   "parent": "jaw.R.001"
+  },
+  {
+   "name": "DEF-jaw.R.001",
+   "parent": "jaw.R.001"
+  },
+  {
+   "name": "MCH-tongue.001",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-tongue.001",
+   "parent": "MCH-tongue.001"
+  },
+  {
+   "name": "DEF-tongue.001",
+   "parent": "MCH-tongue.001"
+  },
+  {
+   "name": "MCH-tongue.002",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-tongue.002",
+   "parent": "MCH-tongue.002"
+  },
+  {
+   "name": "DEF-tongue.002",
+   "parent": "MCH-tongue.002"
+  },
+  {
+   "name": "brow.T.L",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-brow.T.L",
+   "parent": "brow.T.L"
+  },
+  {
+   "name": "DEF-cheek.T.L",
+   "parent": "brow.T.L"
+  },
+  {
+   "name": "DEF-brow.T.L",
+   "parent": "brow.T.L"
+  },
+  {
+   "name": "brow.T.L.001",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-brow.T.L.001",
+   "parent": "brow.T.L.001"
+  },
+  {
+   "name": "DEF-brow.T.L.001",
+   "parent": "brow.T.L.001"
+  },
+  {
+   "name": "brow.T.L.002",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-brow.T.L.002",
+   "parent": "brow.T.L.002"
+  },
+  {
+   "name": "DEF-brow.T.L.002",
+   "parent": "brow.T.L.002"
+  },
+  {
+   "name": "brow.T.L.003",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-brow.T.L.003",
+   "parent": "brow.T.L.003"
+  },
+  {
+   "name": "DEF-brow.T.L.003",
+   "parent": "brow.T.L.003"
+  },
+  {
+   "name": "brow.T.R",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-brow.T.R",
+   "parent": "brow.T.R"
+  },
+  {
+   "name": "DEF-cheek.T.R",
+   "parent": "brow.T.R"
+  },
+  {
+   "name": "DEF-brow.T.R",
+   "parent": "brow.T.R"
+  },
+  {
+   "name": "brow.T.R.001",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-brow.T.R.001",
+   "parent": "brow.T.R.001"
+  },
+  {
+   "name": "DEF-brow.T.R.001",
+   "parent": "brow.T.R.001"
+  },
+  {
+   "name": "brow.T.R.002",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-brow.T.R.002",
+   "parent": "brow.T.R.002"
+  },
+  {
+   "name": "DEF-brow.T.R.002",
+   "parent": "brow.T.R.002"
+  },
+  {
+   "name": "brow.T.R.003",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-brow.T.R.003",
+   "parent": "brow.T.R.003"
+  },
+  {
+   "name": "DEF-brow.T.R.003",
+   "parent": "brow.T.R.003"
+  },
+  {
+   "name": "jaw.L",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-jaw.L",
+   "parent": "jaw.L"
+  },
+  {
+   "name": "DEF-jaw.L",
+   "parent": "jaw.L"
+  },
+  {
+   "name": "jaw.R",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-jaw.R",
+   "parent": "jaw.R"
+  },
+  {
+   "name": "DEF-jaw.R",
+   "parent": "jaw.R"
+  },
+  {
+   "name": "nose",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-nose",
+   "parent": "nose"
+  },
+  {
+   "name": "DEF-nose",
+   "parent": "nose"
+  },
+  {
+   "name": "nose.L",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-nose.L",
+   "parent": "nose.L"
+  },
+  {
+   "name": "DEF-nose.L",
+   "parent": "nose.L"
+  },
+  {
+   "name": "nose.R",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-nose.R",
+   "parent": "nose.R"
+  },
+  {
+   "name": "DEF-nose.R",
+   "parent": "nose.R"
+  },
+  {
+   "name": "MCH-mouth_lock",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "MCH-jaw_master",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "DEF-lip.B.L",
+   "parent": "MCH-jaw_master"
+  },
+  {
+   "name": "DEF-lip.B.R",
+   "parent": "MCH-jaw_master"
+  },
+  {
+   "name": "MCH-jaw_master.001",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-lip.B.L.001",
+   "parent": "MCH-jaw_master.001"
+  },
+  {
+   "name": "DEF-lip.B.L.001",
+   "parent": "MCH-jaw_master.001"
+  },
+  {
+   "name": "ORG-lip.B.R.001",
+   "parent": "MCH-jaw_master.001"
+  },
+  {
+   "name": "DEF-lip.B.R.001",
+   "parent": "MCH-jaw_master.001"
+  },
+  {
+   "name": "MCH-jaw_master.002",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "cheek.B.L.001",
+   "parent": "MCH-jaw_master.002"
+  },
+  {
+   "name": "ORG-cheek.B.L.001",
+   "parent": "cheek.B.L.001"
+  },
+  {
+   "name": "DEF-cheek.B.L.001",
+   "parent": "cheek.B.L.001"
+  },
+  {
+   "name": "cheek.B.R.001",
+   "parent": "MCH-jaw_master.002"
+  },
+  {
+   "name": "ORG-cheek.B.R.001",
+   "parent": "cheek.B.R.001"
+  },
+  {
+   "name": "DEF-cheek.B.R.001",
+   "parent": "cheek.B.R.001"
+  },
+  {
+   "name": "DEF-cheek.B.L",
+   "parent": "MCH-jaw_master.002"
+  },
+  {
+   "name": "DEF-cheek.B.R",
+   "parent": "MCH-jaw_master.002"
+  },
+  {
+   "name": "MCH-jaw_master.003",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "ORG-lip.T.L.001",
+   "parent": "MCH-jaw_master.003"
+  },
+  {
+   "name": "DEF-lip.T.L.001",
+   "parent": "MCH-jaw_master.003"
+  },
+  {
+   "name": "ORG-lip.T.R.001",
+   "parent": "MCH-jaw_master.003"
+  },
+  {
+   "name": "DEF-lip.T.R.001",
+   "parent": "MCH-jaw_master.003"
+  },
+  {
+   "name": "DEF-lip.T.L",
+   "parent": "MCH-jaw_master.003"
+  },
+  {
+   "name": "DEF-lip.T.R",
+   "parent": "MCH-jaw_master.003"
+  },
+  {
+   "name": "nose.005",
+   "parent": "MCH-jaw_master.003"
+  },
+  {
+   "name": "MCH-jaw_master.004",
+   "parent": "ORG-face"
+  },
+  {
+   "name": "nose_master",
+   "parent": "MCH-jaw_master.004"
+  },
+  {
+   "name": "nose.002",
+   "parent": "nose_master"
+  },
+  {
+   "name": "ORG-nose.002",
+   "parent": "nose.002"
+  },
+  {
+   "name": "DEF-nose.002",
+   "parent": "nose.002"
+  },
+  {
+   "name": "nose.001",
+   "parent": "nose.002"
+  },
+  {
+   "name": "ORG-nose.001",
+   "parent": "nose.001"
+  },
+  {
+   "name": "DEF-nose.001",
+   "parent": "nose.001"
+  },
+  {
+   "name": "nose.003",
+   "parent": "nose.002"
+  },
+  {
+   "name": "ORG-nose.003",
+   "parent": "nose.003"
+  },
+  {
+   "name": "DEF-nose.003",
+   "parent": "nose.003"
+  },
+  {
+   "name": "nose.004",
+   "parent": "nose_master"
+  },
+  {
+   "name": "ORG-nose.004",
+   "parent": "nose.004"
+  },
+  {
+   "name": "DEF-nose.004",
+   "parent": "nose.004"
+  },
+  {
+   "name": "nose.L.001",
+   "parent": "nose_master"
+  },
+  {
+   "name": "ORG-nose.L.001",
+   "parent": "nose.L.001"
+  },
+  {
+   "name": "DEF-nose.L.001",
+   "parent": "nose.L.001"
+  },
+  {
+   "name": "nose.R.001",
+   "parent": "nose_master"
+  },
+  {
+   "name": "ORG-nose.R.001",
+   "parent": "nose.R.001"
+  },
+  {
+   "name": "DEF-nose.R.001",
+   "parent": "nose.R.001"
+  },
+  {
+   "name": "cheek.T.L.001",
+   "parent": "MCH-jaw_master.004"
+  },
+  {
+   "name": "ORG-cheek.T.L.001",
+   "parent": "cheek.T.L.001"
+  },
+  {
+   "name": "DEF-cheek.T.L.001",
+   "parent": "cheek.T.L.001"
+  },
+  {
+   "name": "cheek.T.R.001",
+   "parent": "MCH-jaw_master.004"
+  },
+  {
+   "name": "ORG-cheek.T.R.001",
+   "parent": "cheek.T.R.001"
+  },
+  {
+   "name": "DEF-cheek.T.R.001",
+   "parent": "cheek.T.R.001"
+  },
+  {
+   "name": "MCH-ROT-neck",
+   "parent": "spine_fk.003"
+  },
+  {
+   "name": "neck",
+   "parent": "MCH-ROT-neck"
+  },
+  {
+   "name": "MCH-ROT-head",
+   "parent": "neck"
+  },
+  {
+   "name": "head",
+   "parent": "MCH-ROT-head"
+  },
+  {
+   "name": "Bone_mouth",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_eyes closed",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_eyes close.L",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_eyes close.R",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_brows serious 2",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_eyes surprised",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_Stare 1",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_Stare 2",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_brows serious 1",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_brows sadness",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_brows upper",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_angry mouth",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_sad mouth",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_smile mouth",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_grin mouth",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_kiss mouth",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_happy mouth",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_eye happy.L",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_eye happy.R",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_happy eyes",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_neko face 3",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_neko face 2",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_neko face 1",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_neko face 4",
+   "parent": "head"
+  },
+  {
+   "name": "Bone_hair base",
+   "parent": "head"
+  },
+  {
+   "name": "Bone",
+   "parent": "Bone_hair base"
+  },
+  {
+   "name": "Bone.001",
+   "parent": "Bone"
+  },
+  {
+   "name": "Bone.002",
+   "parent": "Bone.001"
+  },
+  {
+   "name": "Bone.003",
+   "parent": "Bone.002"
+  },
+  {
+   "name": "Bone.004",
+   "parent": "Bone_hair base"
+  },
+  {
+   "name": "Bone.005",
+   "parent": "Bone.004"
+  },
+  {
+   "name": "Bone.006",
+   "parent": "Bone.005"
+  },
+  {
+   "name": "Bone.007",
+   "parent": "Bone.006"
+  },
+  {
+   "name": "Bone.008",
+   "parent": "Bone_hair base"
+  },
+  {
+   "name": "Bone.009",
+   "parent": "Bone.008"
+  },
+  {
+   "name": "Bone.010",
+   "parent": "Bone.009"
+  },
+  {
+   "name": "Bone.011",
+   "parent": "Bone.010"
+  },
+  {
+   "name": "Bone.012",
+   "parent": "Bone.011"
+  },
+  {
+   "name": "Bone.013",
+   "parent": "Bone_hair base"
+  },
+  {
+   "name": "Bone.014",
+   "parent": "Bone.013"
+  },
+  {
+   "name": "Bone.015",
+   "parent": "Bone.014"
+  },
+  {
+   "name": "Bone.016",
+   "parent": "Bone.015"
+  },
+  {
+   "name": "Bone.017",
+   "parent": "Bone.016"
+  },
+  {
+   "name": "Bone.020",
+   "parent": "Bone_hair base"
+  },
+  {
+   "name": "Bone.021",
+   "parent": "Bone.020"
+  },
+  {
+   "name": "Bone.022",
+   "parent": "Bone.021"
+  },
+  {
+   "name": "Bone.023",
+   "parent": "Bone.022"
+  },
+  {
+   "name": "Bone.018",
+   "parent": "head"
+  },
+  {
+   "name": "Bone.019",
+   "parent": "head"
+  },
+  {
+   "name": "tweak_spine.004",
+   "parent": "neck"
+  },
+  {
+   "name": "MCH-STR-neck",
+   "parent": "neck"
+  },
+  {
+   "name": "MCH-spine.005",
+   "parent": "MCH-STR-neck"
+  },
+  {
+   "name": "tweak_spine.005",
+   "parent": "MCH-spine.005"
+  },
+  {
+   "name": "tweak_spine.003",
+   "parent": "spine_fk.003"
+  },
+  {
+   "name": "ORG-spine.003",
+   "parent": "tweak_spine.003"
+  },
+  {
+   "name": "ORG-shoulder.L",
+   "parent": "ORG-spine.003"
+  },
+  {
+   "name": "ORG-upper_arm.L",
+   "parent": "ORG-shoulder.L"
+  },
+  {
+   "name": "ORG-forearm.L",
+   "parent": "ORG-upper_arm.L"
+  },
+  {
+   "name": "ORG-hand.L",
+   "parent": "ORG-forearm.L"
+  },
+  {
+   "name": "MCH-hand_tweak.L",
+   "parent": "ORG-hand.L"
+  },
+  {
+   "name": "hand_tweak.L",
+   "parent": "MCH-hand_tweak.L"
+  },
+  {
+   "name": "MCH-forearm_tweak.L",
+   "parent": "ORG-forearm.L"
+  },
+  {
+   "name": "forearm_tweak.L",
+   "parent": "MCH-forearm_tweak.L"
+  },
+  {
+   "name": "MCH-forearm_tweak.L.001",
+   "parent": "ORG-forearm.L"
+  },
+  {
+   "name": "forearm_tweak.L.001",
+   "parent": "MCH-forearm_tweak.L.001"
+  },
+  {
+   "name": "MCH-upper_arm_parent_widget.L",
+   "parent": "ORG-upper_arm.L"
+  },
+  {
+   "name": "MCH-upper_arm_tweak.L.001",
+   "parent": "ORG-upper_arm.L"
+  },
+  {
+   "name": "upper_arm_tweak.L.001",
+   "parent": "MCH-upper_arm_tweak.L.001"
+  },
+  {
+   "name": "DEF-shoulder.L",
+   "parent": "ORG-shoulder.L"
+  },
+  {
+   "name": "upper_arm_parent.L",
+   "parent": "ORG-shoulder.L"
+  },
+  {
+   "name": "MCH-upper_arm_parent.L",
+   "parent": "ORG-shoulder.L"
+  },
+  {
+   "name": "upper_arm_fk.L",
+   "parent": "MCH-upper_arm_parent.L"
+  },
+  {
+   "name": "forearm_fk.L",
+   "parent": "upper_arm_fk.L"
+  },
+  {
+   "name": "MCH-hand_fk.L",
+   "parent": "forearm_fk.L"
+  },
+  {
+   "name": "hand_fk.L",
+   "parent": "MCH-hand_fk.L"
+  },
+  {
+   "name": "MCH-upper_arm_ik_swing.L",
+   "parent": "MCH-upper_arm_parent.L"
+  },
+  {
+   "name": "upper_arm_ik.L",
+   "parent": "MCH-upper_arm_ik_swing.L"
+  },
+  {
+   "name": "MCH-forearm_ik.L",
+   "parent": "upper_arm_ik.L"
+  },
+  {
+   "name": "MCH-upper_arm_tweak.L",
+   "parent": "ORG-shoulder.L"
+  },
+  {
+   "name": "upper_arm_tweak.L",
+   "parent": "MCH-upper_arm_tweak.L"
+  },
+  {
+   "name": "DEF-upper_arm.L",
+   "parent": "ORG-shoulder.L"
+  },
+  {
+   "name": "DEF-upper_arm.L.001",
+   "parent": "DEF-upper_arm.L"
+  },
+  {
+   "name": "DEF-forearm.L",
+   "parent": "DEF-upper_arm.L.001"
+  },
+  {
+   "name": "DEF-forearm.L.001",
+   "parent": "DEF-forearm.L"
+  },
+  {
+   "name": "DEF-hand.L",
+   "parent": "DEF-forearm.L.001"
+  },
+  {
+   "name": "ORG-palm.01.L",
+   "parent": "DEF-hand.L"
+  },
+  {
+   "name": "ORG-f_index.01.L",
+   "parent": "ORG-palm.01.L"
+  },
+  {
+   "name": "ORG-f_index.02.L",
+   "parent": "ORG-f_index.01.L"
+  },
+  {
+   "name": "ORG-f_index.03.L",
+   "parent": "ORG-f_index.02.L"
+  },
+  {
+   "name": "ORG-thumb.01.L",
+   "parent": "ORG-palm.01.L"
+  },
+  {
+   "name": "ORG-thumb.02.L",
+   "parent": "ORG-thumb.01.L"
+  },
+  {
+   "name": "ORG-thumb.03.L",
+   "parent": "ORG-thumb.02.L"
+  },
+  {
+   "name": "DEF-f_index.01.L",
+   "parent": "ORG-palm.01.L"
+  },
+  {
+   "name": "DEF-f_index.02.L",
+   "parent": "DEF-f_index.01.L"
+  },
+  {
+   "name": "DEF-f_index.03.L",
+   "parent": "DEF-f_index.02.L"
+  },
+  {
+   "name": "f_index.01_master.L",
+   "parent": "ORG-palm.01.L"
+  },
+  {
+   "name": "DEF-thumb.01.L",
+   "parent": "ORG-palm.01.L"
+  },
+  {
+   "name": "DEF-thumb.02.L",
+   "parent": "DEF-thumb.01.L"
+  },
+  {
+   "name": "DEF-thumb.03.L",
+   "parent": "DEF-thumb.02.L"
+  },
+  {
+   "name": "thumb.01_master.L",
+   "parent": "ORG-palm.01.L"
+  },
+  {
+   "name": "DEF-palm.01.L",
+   "parent": "ORG-palm.01.L"
+  },
+  {
+   "name": "MCH-f_index.01_drv.L",
+   "parent": "ORG-palm.01.L"
+  },
+  {
+   "name": "f_index.01.L",
+   "parent": "MCH-f_index.01_drv.L"
+  },
+  {
+   "name": "MCH-f_index.02_drv.L",
+   "parent": "f_index.01.L"
+  },
+  {
+   "name": "f_index.02.L",
+   "parent": "MCH-f_index.02_drv.L"
+  },
+  {
+   "name": "MCH-f_index.03_drv.L",
+   "parent": "f_index.02.L"
+  },
+  {
+   "name": "f_index.03.L",
+   "parent": "MCH-f_index.03_drv.L"
+  },
+  {
+   "name": "f_index.01.L.001",
+   "parent": "f_index.03.L"
+  },
+  {
+   "name": "MCH-f_index.03.L",
+   "parent": "f_index.03.L"
+  },
+  {
+   "name": "MCH-f_index.02.L",
+   "parent": "f_index.02.L"
+  },
+  {
+   "name": "MCH-f_index.01.L",
+   "parent": "ORG-palm.01.L"
+  },
+  {
+   "name": "MCH-thumb.01_drv.L",
+   "parent": "ORG-palm.01.L"
+  },
+  {
+   "name": "thumb.01.L",
+   "parent": "MCH-thumb.01_drv.L"
+  },
+  {
+   "name": "MCH-thumb.02_drv.L",
+   "parent": "thumb.01.L"
+  },
+  {
+   "name": "thumb.02.L",
+   "parent": "MCH-thumb.02_drv.L"
+  },
+  {
+   "name": "MCH-thumb.03_drv.L",
+   "parent": "thumb.02.L"
+  },
+  {
+   "name": "thumb.03.L",
+   "parent": "MCH-thumb.03_drv.L"
+  },
+  {
+   "name": "thumb.01.L.001",
+   "parent": "thumb.03.L"
+  },
+  {
+   "name": "MCH-thumb.03.L",
+   "parent": "thumb.03.L"
+  },
+  {
+   "name": "MCH-thumb.02.L",
+   "parent": "thumb.02.L"
+  },
+  {
+   "name": "MCH-thumb.01.L",
+   "parent": "ORG-palm.01.L"
+  },
+  {
+   "name": "ORG-palm.02.L",
+   "parent": "DEF-hand.L"
+  },
+  {
+   "name": "ORG-f_middle.01.L",
+   "parent": "ORG-palm.02.L"
+  },
+  {
+   "name": "ORG-f_middle.02.L",
+   "parent": "ORG-f_middle.01.L"
+  },
+  {
+   "name": "ORG-f_middle.03.L",
+   "parent": "ORG-f_middle.02.L"
+  },
+  {
+   "name": "DEF-f_middle.01.L",
+   "parent": "ORG-palm.02.L"
+  },
+  {
+   "name": "DEF-f_middle.02.L",
+   "parent": "DEF-f_middle.01.L"
+  },
+  {
+   "name": "DEF-f_middle.03.L",
+   "parent": "DEF-f_middle.02.L"
+  },
+  {
+   "name": "f_middle.01_master.L",
+   "parent": "ORG-palm.02.L"
+  },
+  {
+   "name": "DEF-palm.02.L",
+   "parent": "ORG-palm.02.L"
+  },
+  {
+   "name": "MCH-f_middle.01_drv.L",
+   "parent": "ORG-palm.02.L"
+  },
+  {
+   "name": "f_middle.01.L",
+   "parent": "MCH-f_middle.01_drv.L"
+  },
+  {
+   "name": "MCH-f_middle.02_drv.L",
+   "parent": "f_middle.01.L"
+  },
+  {
+   "name": "f_middle.02.L",
+   "parent": "MCH-f_middle.02_drv.L"
+  },
+  {
+   "name": "MCH-f_middle.03_drv.L",
+   "parent": "f_middle.02.L"
+  },
+  {
+   "name": "f_middle.03.L",
+   "parent": "MCH-f_middle.03_drv.L"
+  },
+  {
+   "name": "f_middle.01.L.001",
+   "parent": "f_middle.03.L"
+  },
+  {
+   "name": "MCH-f_middle.03.L",
+   "parent": "f_middle.03.L"
+  },
+  {
+   "name": "MCH-f_middle.02.L",
+   "parent": "f_middle.02.L"
+  },
+  {
+   "name": "MCH-f_middle.01.L",
+   "parent": "ORG-palm.02.L"
+  },
+  {
+   "name": "ORG-palm.03.L",
+   "parent": "DEF-hand.L"
+  },
+  {
+   "name": "ORG-f_ring.01.L",
+   "parent": "ORG-palm.03.L"
+  },
+  {
+   "name": "ORG-f_ring.02.L",
+   "parent": "ORG-f_ring.01.L"
+  },
+  {
+   "name": "ORG-f_ring.03.L",
+   "parent": "ORG-f_ring.02.L"
+  },
+  {
+   "name": "DEF-f_ring.01.L",
+   "parent": "ORG-palm.03.L"
+  },
+  {
+   "name": "DEF-f_ring.02.L",
+   "parent": "DEF-f_ring.01.L"
+  },
+  {
+   "name": "DEF-f_ring.03.L",
+   "parent": "DEF-f_ring.02.L"
+  },
+  {
+   "name": "f_ring.01_master.L",
+   "parent": "ORG-palm.03.L"
+  },
+  {
+   "name": "DEF-palm.03.L",
+   "parent": "ORG-palm.03.L"
+  },
+  {
+   "name": "MCH-f_ring.01_drv.L",
+   "parent": "ORG-palm.03.L"
+  },
+  {
+   "name": "f_ring.01.L",
+   "parent": "MCH-f_ring.01_drv.L"
+  },
+  {
+   "name": "MCH-f_ring.02_drv.L",
+   "parent": "f_ring.01.L"
+  },
+  {
+   "name": "f_ring.02.L",
+   "parent": "MCH-f_ring.02_drv.L"
+  },
+  {
+   "name": "MCH-f_ring.03_drv.L",
+   "parent": "f_ring.02.L"
+  },
+  {
+   "name": "f_ring.03.L",
+   "parent": "MCH-f_ring.03_drv.L"
+  },
+  {
+   "name": "f_ring.01.L.001",
+   "parent": "f_ring.03.L"
+  },
+  {
+   "name": "MCH-f_ring.03.L",
+   "parent": "f_ring.03.L"
+  },
+  {
+   "name": "MCH-f_ring.02.L",
+   "parent": "f_ring.02.L"
+  },
+  {
+   "name": "MCH-f_ring.01.L",
+   "parent": "ORG-palm.03.L"
+  },
+  {
+   "name": "ORG-palm.04.L",
+   "parent": "DEF-hand.L"
+  },
+  {
+   "name": "ORG-f_pinky.01.L",
+   "parent": "ORG-palm.04.L"
+  },
+  {
+   "name": "ORG-f_pinky.02.L",
+   "parent": "ORG-f_pinky.01.L"
+  },
+  {
+   "name": "ORG-f_pinky.03.L",
+   "parent": "ORG-f_pinky.02.L"
+  },
+  {
+   "name": "DEF-f_pinky.01.L",
+   "parent": "ORG-palm.04.L"
+  },
+  {
+   "name": "DEF-f_pinky.02.L",
+   "parent": "DEF-f_pinky.01.L"
+  },
+  {
+   "name": "DEF-f_pinky.03.L",
+   "parent": "DEF-f_pinky.02.L"
+  },
+  {
+   "name": "f_pinky.01_master.L",
+   "parent": "ORG-palm.04.L"
+  },
+  {
+   "name": "DEF-palm.04.L",
+   "parent": "ORG-palm.04.L"
+  },
+  {
+   "name": "MCH-f_pinky.01_drv.L",
+   "parent": "ORG-palm.04.L"
+  },
+  {
+   "name": "f_pinky.01.L",
+   "parent": "MCH-f_pinky.01_drv.L"
+  },
+  {
+   "name": "MCH-f_pinky.02_drv.L",
+   "parent": "f_pinky.01.L"
+  },
+  {
+   "name": "f_pinky.02.L",
+   "parent": "MCH-f_pinky.02_drv.L"
+  },
+  {
+   "name": "MCH-f_pinky.03_drv.L",
+   "parent": "f_pinky.02.L"
+  },
+  {
+   "name": "f_pinky.03.L",
+   "parent": "MCH-f_pinky.03_drv.L"
+  },
+  {
+   "name": "f_pinky.01.L.001",
+   "parent": "f_pinky.03.L"
+  },
+  {
+   "name": "MCH-f_pinky.03.L",
+   "parent": "f_pinky.03.L"
+  },
+  {
+   "name": "MCH-f_pinky.02.L",
+   "parent": "f_pinky.02.L"
+  },
+  {
+   "name": "MCH-f_pinky.01.L",
+   "parent": "ORG-palm.04.L"
+  },
+  {
+   "name": "palm.L",
+   "parent": "DEF-hand.L"
+  },
+  {
+   "name": "ORG-shoulder.R",
+   "parent": "ORG-spine.003"
+  },
+  {
+   "name": "ORG-upper_arm.R",
+   "parent": "ORG-shoulder.R"
+  },
+  {
+   "name": "ORG-forearm.R",
+   "parent": "ORG-upper_arm.R"
+  },
+  {
+   "name": "ORG-hand.R",
+   "parent": "ORG-forearm.R"
+  },
+  {
+   "name": "MCH-hand_tweak.R",
+   "parent": "ORG-hand.R"
+  },
+  {
+   "name": "hand_tweak.R",
+   "parent": "MCH-hand_tweak.R"
+  },
+  {
+   "name": "MCH-forearm_tweak.R",
+   "parent": "ORG-forearm.R"
+  },
+  {
+   "name": "forearm_tweak.R",
+   "parent": "MCH-forearm_tweak.R"
+  },
+  {
+   "name": "MCH-forearm_tweak.R.001",
+   "parent": "ORG-forearm.R"
+  },
+  {
+   "name": "forearm_tweak.R.001",
+   "parent": "MCH-forearm_tweak.R.001"
+  },
+  {
+   "name": "MCH-upper_arm_parent_widget.R",
+   "parent": "ORG-upper_arm.R"
+  },
+  {
+   "name": "MCH-upper_arm_tweak.R.001",
+   "parent": "ORG-upper_arm.R"
+  },
+  {
+   "name": "upper_arm_tweak.R.001",
+   "parent": "MCH-upper_arm_tweak.R.001"
+  },
+  {
+   "name": "DEF-shoulder.R",
+   "parent": "ORG-shoulder.R"
+  },
+  {
+   "name": "upper_arm_parent.R",
+   "parent": "ORG-shoulder.R"
+  },
+  {
+   "name": "MCH-upper_arm_parent.R",
+   "parent": "ORG-shoulder.R"
+  },
+  {
+   "name": "upper_arm_fk.R",
+   "parent": "MCH-upper_arm_parent.R"
+  },
+  {
+   "name": "forearm_fk.R",
+   "parent": "upper_arm_fk.R"
+  },
+  {
+   "name": "MCH-hand_fk.R",
+   "parent": "forearm_fk.R"
+  },
+  {
+   "name": "hand_fk.R",
+   "parent": "MCH-hand_fk.R"
+  },
+  {
+   "name": "MCH-upper_arm_ik_swing.R",
+   "parent": "MCH-upper_arm_parent.R"
+  },
+  {
+   "name": "upper_arm_ik.R",
+   "parent": "MCH-upper_arm_ik_swing.R"
+  },
+  {
+   "name": "MCH-forearm_ik.R",
+   "parent": "upper_arm_ik.R"
+  },
+  {
+   "name": "MCH-upper_arm_tweak.R",
+   "parent": "ORG-shoulder.R"
+  },
+  {
+   "name": "upper_arm_tweak.R",
+   "parent": "MCH-upper_arm_tweak.R"
+  },
+  {
+   "name": "DEF-upper_arm.R",
+   "parent": "ORG-shoulder.R"
+  },
+  {
+   "name": "DEF-upper_arm.R.001",
+   "parent": "DEF-upper_arm.R"
+  },
+  {
+   "name": "DEF-forearm.R",
+   "parent": "DEF-upper_arm.R.001"
+  },
+  {
+   "name": "DEF-forearm.R.001",
+   "parent": "DEF-forearm.R"
+  },
+  {
+   "name": "DEF-hand.R",
+   "parent": "DEF-forearm.R.001"
+  },
+  {
+   "name": "ORG-palm.01.R",
+   "parent": "DEF-hand.R"
+  },
+  {
+   "name": "ORG-f_index.01.R",
+   "parent": "ORG-palm.01.R"
+  },
+  {
+   "name": "ORG-f_index.02.R",
+   "parent": "ORG-f_index.01.R"
+  },
+  {
+   "name": "ORG-f_index.03.R",
+   "parent": "ORG-f_index.02.R"
+  },
+  {
+   "name": "ORG-thumb.01.R",
+   "parent": "ORG-palm.01.R"
+  },
+  {
+   "name": "ORG-thumb.02.R",
+   "parent": "ORG-thumb.01.R"
+  },
+  {
+   "name": "ORG-thumb.03.R",
+   "parent": "ORG-thumb.02.R"
+  },
+  {
+   "name": "DEF-f_index.01.R",
+   "parent": "ORG-palm.01.R"
+  },
+  {
+   "name": "DEF-f_index.02.R",
+   "parent": "DEF-f_index.01.R"
+  },
+  {
+   "name": "DEF-f_index.03.R",
+   "parent": "DEF-f_index.02.R"
+  },
+  {
+   "name": "f_index.01_master.R",
+   "parent": "ORG-palm.01.R"
+  },
+  {
+   "name": "DEF-thumb.01.R",
+   "parent": "ORG-palm.01.R"
+  },
+  {
+   "name": "DEF-thumb.02.R",
+   "parent": "DEF-thumb.01.R"
+  },
+  {
+   "name": "DEF-thumb.03.R",
+   "parent": "DEF-thumb.02.R"
+  },
+  {
+   "name": "thumb.01_master.R",
+   "parent": "ORG-palm.01.R"
+  },
+  {
+   "name": "DEF-palm.01.R",
+   "parent": "ORG-palm.01.R"
+  },
+  {
+   "name": "MCH-f_index.01_drv.R",
+   "parent": "ORG-palm.01.R"
+  },
+  {
+   "name": "f_index.01.R",
+   "parent": "MCH-f_index.01_drv.R"
+  },
+  {
+   "name": "MCH-f_index.02_drv.R",
+   "parent": "f_index.01.R"
+  },
+  {
+   "name": "f_index.02.R",
+   "parent": "MCH-f_index.02_drv.R"
+  },
+  {
+   "name": "MCH-f_index.03_drv.R",
+   "parent": "f_index.02.R"
+  },
+  {
+   "name": "f_index.03.R",
+   "parent": "MCH-f_index.03_drv.R"
+  },
+  {
+   "name": "f_index.01.R.001",
+   "parent": "f_index.03.R"
+  },
+  {
+   "name": "MCH-f_index.03.R",
+   "parent": "f_index.03.R"
+  },
+  {
+   "name": "MCH-f_index.02.R",
+   "parent": "f_index.02.R"
+  },
+  {
+   "name": "MCH-f_index.01.R",
+   "parent": "ORG-palm.01.R"
+  },
+  {
+   "name": "MCH-thumb.01_drv.R",
+   "parent": "ORG-palm.01.R"
+  },
+  {
+   "name": "thumb.01.R",
+   "parent": "MCH-thumb.01_drv.R"
+  },
+  {
+   "name": "MCH-thumb.02_drv.R",
+   "parent": "thumb.01.R"
+  },
+  {
+   "name": "thumb.02.R",
+   "parent": "MCH-thumb.02_drv.R"
+  },
+  {
+   "name": "MCH-thumb.03_drv.R",
+   "parent": "thumb.02.R"
+  },
+  {
+   "name": "thumb.03.R",
+   "parent": "MCH-thumb.03_drv.R"
+  },
+  {
+   "name": "thumb.01.R.001",
+   "parent": "thumb.03.R"
+  },
+  {
+   "name": "MCH-thumb.03.R",
+   "parent": "thumb.03.R"
+  },
+  {
+   "name": "MCH-thumb.02.R",
+   "parent": "thumb.02.R"
+  },
+  {
+   "name": "MCH-thumb.01.R",
+   "parent": "ORG-palm.01.R"
+  },
+  {
+   "name": "ORG-palm.02.R",
+   "parent": "DEF-hand.R"
+  },
+  {
+   "name": "ORG-f_middle.01.R",
+   "parent": "ORG-palm.02.R"
+  },
+  {
+   "name": "ORG-f_middle.02.R",
+   "parent": "ORG-f_middle.01.R"
+  },
+  {
+   "name": "ORG-f_middle.03.R",
+   "parent": "ORG-f_middle.02.R"
+  },
+  {
+   "name": "DEF-f_middle.01.R",
+   "parent": "ORG-palm.02.R"
+  },
+  {
+   "name": "DEF-f_middle.02.R",
+   "parent": "DEF-f_middle.01.R"
+  },
+  {
+   "name": "DEF-f_middle.03.R",
+   "parent": "DEF-f_middle.02.R"
+  },
+  {
+   "name": "f_middle.01_master.R",
+   "parent": "ORG-palm.02.R"
+  },
+  {
+   "name": "DEF-palm.02.R",
+   "parent": "ORG-palm.02.R"
+  },
+  {
+   "name": "MCH-f_middle.01_drv.R",
+   "parent": "ORG-palm.02.R"
+  },
+  {
+   "name": "f_middle.01.R",
+   "parent": "MCH-f_middle.01_drv.R"
+  },
+  {
+   "name": "MCH-f_middle.02_drv.R",
+   "parent": "f_middle.01.R"
+  },
+  {
+   "name": "f_middle.02.R",
+   "parent": "MCH-f_middle.02_drv.R"
+  },
+  {
+   "name": "MCH-f_middle.03_drv.R",
+   "parent": "f_middle.02.R"
+  },
+  {
+   "name": "f_middle.03.R",
+   "parent": "MCH-f_middle.03_drv.R"
+  },
+  {
+   "name": "f_middle.01.R.001",
+   "parent": "f_middle.03.R"
+  },
+  {
+   "name": "MCH-f_middle.03.R",
+   "parent": "f_middle.03.R"
+  },
+  {
+   "name": "MCH-f_middle.02.R",
+   "parent": "f_middle.02.R"
+  },
+  {
+   "name": "MCH-f_middle.01.R",
+   "parent": "ORG-palm.02.R"
+  },
+  {
+   "name": "ORG-palm.03.R",
+   "parent": "DEF-hand.R"
+  },
+  {
+   "name": "ORG-f_ring.01.R",
+   "parent": "ORG-palm.03.R"
+  },
+  {
+   "name": "ORG-f_ring.02.R",
+   "parent": "ORG-f_ring.01.R"
+  },
+  {
+   "name": "ORG-f_ring.03.R",
+   "parent": "ORG-f_ring.02.R"
+  },
+  {
+   "name": "DEF-f_ring.01.R",
+   "parent": "ORG-palm.03.R"
+  },
+  {
+   "name": "DEF-f_ring.02.R",
+   "parent": "DEF-f_ring.01.R"
+  },
+  {
+   "name": "DEF-f_ring.03.R",
+   "parent": "DEF-f_ring.02.R"
+  },
+  {
+   "name": "f_ring.01_master.R",
+   "parent": "ORG-palm.03.R"
+  },
+  {
+   "name": "DEF-palm.03.R",
+   "parent": "ORG-palm.03.R"
+  },
+  {
+   "name": "MCH-f_ring.01_drv.R",
+   "parent": "ORG-palm.03.R"
+  },
+  {
+   "name": "f_ring.01.R",
+   "parent": "MCH-f_ring.01_drv.R"
+  },
+  {
+   "name": "MCH-f_ring.02_drv.R",
+   "parent": "f_ring.01.R"
+  },
+  {
+   "name": "f_ring.02.R",
+   "parent": "MCH-f_ring.02_drv.R"
+  },
+  {
+   "name": "MCH-f_ring.03_drv.R",
+   "parent": "f_ring.02.R"
+  },
+  {
+   "name": "f_ring.03.R",
+   "parent": "MCH-f_ring.03_drv.R"
+  },
+  {
+   "name": "f_ring.01.R.001",
+   "parent": "f_ring.03.R"
+  },
+  {
+   "name": "MCH-f_ring.03.R",
+   "parent": "f_ring.03.R"
+  },
+  {
+   "name": "MCH-f_ring.02.R",
+   "parent": "f_ring.02.R"
+  },
+  {
+   "name": "MCH-f_ring.01.R",
+   "parent": "ORG-palm.03.R"
+  },
+  {
+   "name": "ORG-palm.04.R",
+   "parent": "DEF-hand.R"
+  },
+  {
+   "name": "ORG-f_pinky.01.R",
+   "parent": "ORG-palm.04.R"
+  },
+  {
+   "name": "ORG-f_pinky.02.R",
+   "parent": "ORG-f_pinky.01.R"
+  },
+  {
+   "name": "ORG-f_pinky.03.R",
+   "parent": "ORG-f_pinky.02.R"
+  },
+  {
+   "name": "DEF-f_pinky.01.R",
+   "parent": "ORG-palm.04.R"
+  },
+  {
+   "name": "DEF-f_pinky.02.R",
+   "parent": "DEF-f_pinky.01.R"
+  },
+  {
+   "name": "DEF-f_pinky.03.R",
+   "parent": "DEF-f_pinky.02.R"
+  },
+  {
+   "name": "f_pinky.01_master.R",
+   "parent": "ORG-palm.04.R"
+  },
+  {
+   "name": "DEF-palm.04.R",
+   "parent": "ORG-palm.04.R"
+  },
+  {
+   "name": "MCH-f_pinky.01_drv.R",
+   "parent": "ORG-palm.04.R"
+  },
+  {
+   "name": "f_pinky.01.R",
+   "parent": "MCH-f_pinky.01_drv.R"
+  },
+  {
+   "name": "MCH-f_pinky.02_drv.R",
+   "parent": "f_pinky.01.R"
+  },
+  {
+   "name": "f_pinky.02.R",
+   "parent": "MCH-f_pinky.02_drv.R"
+  },
+  {
+   "name": "MCH-f_pinky.03_drv.R",
+   "parent": "f_pinky.02.R"
+  },
+  {
+   "name": "f_pinky.03.R",
+   "parent": "MCH-f_pinky.03_drv.R"
+  },
+  {
+   "name": "f_pinky.01.R.001",
+   "parent": "f_pinky.03.R"
+  },
+  {
+   "name": "MCH-f_pinky.03.R",
+   "parent": "f_pinky.03.R"
+  },
+  {
+   "name": "MCH-f_pinky.02.R",
+   "parent": "f_pinky.02.R"
+  },
+  {
+   "name": "MCH-f_pinky.01.R",
+   "parent": "ORG-palm.04.R"
+  },
+  {
+   "name": "palm.R",
+   "parent": "DEF-hand.R"
+  },
+  {
+   "name": "ORG-breast.L",
+   "parent": "ORG-spine.003"
+  },
+  {
+   "name": "DEF-breast.L",
+   "parent": "ORG-breast.L"
+  },
+  {
+   "name": "ORG-breast.R",
+   "parent": "ORG-spine.003"
+  },
+  {
+   "name": "DEF-breast.R",
+   "parent": "ORG-breast.R"
+  },
+  {
+   "name": "breast.L",
+   "parent": "ORG-spine.003"
+  },
+  {
+   "name": "breast.R",
+   "parent": "ORG-spine.003"
+  },
+  {
+   "name": "shoulder.L",
+   "parent": "ORG-spine.003"
+  },
+  {
+   "name": "shoulder.R",
+   "parent": "ORG-spine.003"
+  },
+  {
+   "name": "MCH-WGT-chest",
+   "parent": "spine_fk.003"
+  },
+  {
+   "name": "MCH-hand_ik.parent.L",
+   "parent": null
+  },
+  {
+   "name": "hand_ik.L",
+   "parent": "MCH-hand_ik.parent.L"
+  },
+  {
+   "name": "MCH-upper_arm_ik_target.L",
+   "parent": "hand_ik.L"
+  },
+  {
+   "name": "MCH-upper_arm_ik_target.parent.L",
+   "parent": null
+  },
+  {
+   "name": "upper_arm_ik_target.L",
+   "parent": "MCH-upper_arm_ik_target.parent.L"
+  },
+  {
+   "name": "MCH-hand_ik.parent.R",
+   "parent": null
+  },
+  {
+   "name": "hand_ik.R",
+   "parent": "MCH-hand_ik.parent.R"
+  },
+  {
+   "name": "MCH-upper_arm_ik_target.R",
+   "parent": "hand_ik.R"
+  },
+  {
+   "name": "MCH-upper_arm_ik_target.parent.R",
+   "parent": null
+  },
+  {
+   "name": "upper_arm_ik_target.R",
+   "parent": "MCH-upper_arm_ik_target.parent.R"
+  },
+  {
+   "name": "MCH-foot_ik.parent.L",
+   "parent": null
+  },
+  {
+   "name": "foot_ik.L",
+   "parent": "MCH-foot_ik.parent.L"
+  },
+  {
+   "name": "foot_spin_ik.L",
+   "parent": "foot_ik.L"
+  },
+  {
+   "name": "foot_heel_ik.L",
+   "parent": "foot_spin_ik.L"
+  },
+  {
+   "name": "MCH-heel.02_rock2.L",
+   "parent": "foot_spin_ik.L"
+  },
+  {
+   "name": "MCH-heel.02_rock1.L",
+   "parent": "MCH-heel.02_rock2.L"
+  },
+  {
+   "name": "MCH-heel.02_roll2.L",
+   "parent": "MCH-heel.02_rock1.L"
+  },
+  {
+   "name": "MCH-heel.02_roll1.L",
+   "parent": "MCH-heel.02_roll2.L"
+  },
+  {
+   "name": "MCH-foot_roll.L",
+   "parent": "MCH-heel.02_roll1.L"
+  },
+  {
+   "name": "MCH-thigh_ik_target.L",
+   "parent": "MCH-foot_roll.L"
+  },
+  {
+   "name": "MCH-toe_ik_parent.L",
+   "parent": "MCH-thigh_ik_target.L"
+  },
+  {
+   "name": "toe_ik.L",
+   "parent": "MCH-toe_ik_parent.L"
+  },
+  {
+   "name": "MCH-thigh_ik_target.parent.L",
+   "parent": null
+  },
+  {
+   "name": "thigh_ik_target.L",
+   "parent": "MCH-thigh_ik_target.parent.L"
+  },
+  {
+   "name": "MCH-foot_ik.parent.R",
+   "parent": null
+  },
+  {
+   "name": "foot_ik.R",
+   "parent": "MCH-foot_ik.parent.R"
+  },
+  {
+   "name": "foot_spin_ik.R",
+   "parent": "foot_ik.R"
+  },
+  {
+   "name": "foot_heel_ik.R",
+   "parent": "foot_spin_ik.R"
+  },
+  {
+   "name": "MCH-heel.02_rock2.R",
+   "parent": "foot_spin_ik.R"
+  },
+  {
+   "name": "MCH-heel.02_rock1.R",
+   "parent": "MCH-heel.02_rock2.R"
+  },
+  {
+   "name": "MCH-heel.02_roll2.R",
+   "parent": "MCH-heel.02_rock1.R"
+  },
+  {
+   "name": "MCH-heel.02_roll1.R",
+   "parent": "MCH-heel.02_roll2.R"
+  },
+  {
+   "name": "MCH-foot_roll.R",
+   "parent": "MCH-heel.02_roll1.R"
+  },
+  {
+   "name": "MCH-thigh_ik_target.R",
+   "parent": "MCH-foot_roll.R"
+  },
+  {
+   "name": "MCH-toe_ik_parent.R",
+   "parent": "MCH-thigh_ik_target.R"
+  },
+  {
+   "name": "toe_ik.R",
+   "parent": "MCH-toe_ik_parent.R"
+  },
+  {
+   "name": "MCH-thigh_ik_target.parent.R",
+   "parent": null
+  },
+  {
+   "name": "thigh_ik_target.R",
+   "parent": "MCH-thigh_ik_target.parent.R"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "eyes",
+   "verts": 1028,
+   "polys": 2048,
+   "shape_keys": [
+    "Basis",
+    "left",
+    "right",
+    "up",
+    "down"
+   ]
+  },
+  {
+   "name": "Frieren body",
+   "verts": 33250,
+   "polys": 59541,
+   "shape_keys": [
+    "Basis",
+    "Ah",
+    "I",
+    "U",
+    "Oh",
+    "Smile",
+    "Sad mouth",
+    "Angry mouth",
+    "Happy mouth",
+    "Kiss",
+    "Grin",
+    "Neko face 1",
+    "Relax neko face 2",
+    "Relax neko face 3",
+    "Relax neko face 4",
+    "Surprised",
+    "Stare",
+    "Stare2",
+    "happy eyes",
+    "happy eye.L",
+    "happy eye.R",
+    "Brows Upper",
+    "Brows Sadness",
+    "Brows serious 1",
+    "Brows serious 2",
+    "eyes closed",
+    "eye close.L",
+    "eye close.R",
+    "Brows Lower",
+    "left",
+    "right",
+    "up",
+    "down",
+    "vag open",
+    "anus open"
+   ]
+  },
+  {
+   "name": "Hair",
+   "verts": 6029,
+   "polys": 11162,
+   "shape_keys": []
+  },
+  {
+   "name": "hair back",
+   "verts": 4226,
+   "polys": 7953,
+   "shape_keys": []
+  },
+  {
+   "name": "Hair Locks front",
+   "verts": 8013,
+   "polys": 15110,
+   "shape_keys": []
+  },
+  {
+   "name": "Icosphere",
+   "verts": 42,
+   "polys": 80,
+   "shape_keys": []
+  },
+  {
+   "name": "Locks back",
+   "verts": 7845,
+   "polys": 14806,
+   "shape_keys": []
+  },
+  {
+   "name": "long hair",
+   "verts": 4159,
+   "polys": 5828,
+   "shape_keys": []
+  }
+ ]
+}

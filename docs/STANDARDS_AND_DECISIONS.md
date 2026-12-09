@@ -203,6 +203,26 @@ the current record.
   unreadable pictures are filed **VISUAL UNVERIFIED** — no build label stands
   on a picture that cannot support it.
 
+## 6. Export Pipeline Standard (2026-12-08, in-engine fix pass)
+
+- **The UDIM-merge export step is REMOVED from the pipeline.** It dropped
+  Shadowheart's Arms and Mouth-Cavity primitives (42,042 source faces →
+  33,998 shipped); it was a Cycles-rendering preparation step, not a glTF
+  step, and it must not be used on export copies.
+- **Standard export path:** Diffeomorphic-informed Principled rewire (the
+  maker's true diffuse/normal texture sets, scalar roughness ≈ 0.5–0.55, no
+  SSS/translucency/droplet maps in any slot, eye-moisture/cornea as
+  transparent blend, stray emissive zeroed) → official Blender 5.3.1 Khronos
+  glTF exporter with embedded images → official Godot import.
+- **Exports run on blends in their ORIGINAL folders.** Copied blends break
+  relative texture paths and the exporter silently drops the images.
+- **Hand-rolled GLB texture injection is superseded and does not count.**
+- **Root cause on record:** DAZ 'Cycles Only' group shaders carry no
+  Principled core, so the glTF exporter mis-wires them (wrong maps in the
+  base-color slot, stray emissive carried, the rest dropped). Diffeomorphic
+  `import_daz` v5.3.0 (official release) is installed as the reference
+  standard.
+
 ---
 
 ## Sources

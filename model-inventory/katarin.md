@@ -8,6 +8,7 @@ Evidence basis: file-level inspection 2026-12-08 (`D0_CHECKS.md`), attire data `
 - **Licence:** not recorded in the inspection evidence — UNKNOWN
 - **Base family:** Genesis 8 Female base (the body mesh is named `Morrigan` in-file — the maker's shared G8F base)
 - **State:** in repo (`binaries-pieces/katarin`) — boss signed her 2026-12-08 ("Katarin IN"); filed as bench depth, no team in attire data yet.
+- **IN GAME 2026-12-08 (in-engine fix pass):** standard Principled rewire + official Blender 5.3.1 Khronos export; in-engine D0 capture PASS (`ingame-d0-katarin.png`); fixed GLB at `binaries-pieces/katarin-std-glb/` (252,814,668 B, sha256 `9a0a3e67b2757bb1c83642ccc382a68013f8cfdbf20f4045fe42d019dfb426a7`), preservation 308 joints / 270 morph targets. Clean in-engine count is now 3 (Frieren, Lucia-Sk1p, Katarin). Minor note: faint seam at the torso/legs zone boundary — inherent to the per-zone texture sets; every acceptance criterion met.
 
 ## 2. Comes with (file evidence)
 - **Body + anatomy:** body mesh (19,573 v) with Torso/Legs/Arms **and new_gens_V8 Genitalia material slots**, plus the full genital morph set (PBMGensSize/Close/Position/PullOut, PBMAnusStyle01–03, Vag/Anus Gape set, labia/clitoral controls). **D0 bare: PASS (file level).**

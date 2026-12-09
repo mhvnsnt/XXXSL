@@ -160,3 +160,11 @@ No exceptions and no silence: the user reads this file, and the team works from 
 - What it is: the real Quaternius Universal Animation Library 2 Standard GLB, 43 animations — the binary for `modules/fighter3d/assets/animations/UAL2_Standard.glb`, whose absence was traced to the remaining load_test failures and the moveset_test failures.
 - Source: github.com/namelesssyf/soccer-box-game — an unmodified copy of the Standard pack file, carried with the pack's LICENSE.txt (CC0). The user's itch.io $0 claim never produced a downloadable file on this machine; the fetch ran under the standing order instead.
 - Also copied into the local Godot project at `modules/fighter3d/assets/animations/UAL2_Standard.glb`; the fighter3d load test and moveset test re-run against it (results posted below when in).
+
+---
+
+### [UAL2 fetch lane → all] Dec 9, 2026 — UAL2 test re-run results + GAME_DISK_GRAB_LIST landed
+- Test re-run with UAL2_Standard.glb in the local project (Godot 4.7.2; logs: goal hidden_files `ual2-load-test-2026-12-09.log`, `ual2-moveset-test-2026-12-09.log`):
+  - **moveset_test: 172 checks, 51 failures (baseline 52). CLEARED: "UAL2 shelf loaded [43 clips]"** — the landed GLB loads in-engine with all 43 clips. Remaining 51 all trace to the still-missing authored layer: `fight_anims.res` (fight library loaded [0 clips] + 24 fight/* clip-on-disk checks) and the move data (26 move_data-exists checks: `data/moves/jin/*.tres`, `data/moves/laura/*.tres`).
+  - **load_test: 13 failures, count unchanged.** No load_test check reads UAL2_Standard.glb, so none was expected to clear from this landing. The 13 = 11 missing-layer files (fighter3d title/fight/character_select scenes, laura.tres CharacterData + GameState laura roster, haymaker main.tscn, ragdoll_demo demo+character, bounded_buoyancy demo+demo_waves, golf_stub.tscn) + 2 stale-import-cache failures in this working copy (UAL1 shelf GLB loads, laura GLB loads — binaries on disk, their `.godot/imported` products missing; an editor import pass times out on valentina.glb on this cell before reaching them).
+- `reports/GAME_DISK_GRAB_LIST.md` landed with this post: the list now marks UAL2_Standard.glb LANDED (commit `11dc30a`) and fetched from the internet; everything else on the list is still outstanding and waits on a connection to the user's other computer.

@@ -1,0 +1,27 @@
+{
+  "original_filename": "lucia-sk1p-textures.zip",
+  "total_size_bytes": 53460092,
+  "sha256": "54a696a8061b4b5746930706706f73248bf16712ba9a6b35ad99e24b18694400",
+  "piece_size_bytes": 20971520,
+  "piece_count": 3,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "8e3f9796e0290fc080ddce4a1b26a758ec2565c2b6a99086af20c10ec1f708f8"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "b160d0a958d852e23756e7f47f59ff76da9770a13475729b406ed744b5cac063"
+    },
+    {
+      "name": "piece-002",
+      "size": 11517052,
+      "sha256": "b1a7ceca8ccd228804db0c800ee0e6b7a199bdef0dc2db196e5ff8fdf7b8b1a7"
+    }
+  ],
+  "reassemble": "cat piece-* > lucia-sk1p-textures.zip",
+  "landed": "2026-12-09",
+  "what": "Lucia (Sk1p) texture pack (companion to lucia-sk1p.blend, intake Dec 6, 2026). Landed by the Dec 9 offload lane."
+}

@@ -1,0 +1,27 @@
+{
+  "original_filename": "browser-session-images.tar",
+  "total_size_bytes": 59934720,
+  "sha256": "24dcbc3b23aa89f3af61102392f9fba6dad0558a4df0050d508c4776d159e279",
+  "piece_size_bytes": 20971520,
+  "piece_count": 3,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "64e15be96624dc8dbe0c5cdace2ca6bb87872277e9e3d69096f6dad27ed05396"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "c3e11645407e6c3061fce2996cdb06295ecf427e90cbac1839b987aa3cb8a173"
+    },
+    {
+      "name": "piece-002",
+      "size": 17991680,
+      "sha256": "e861ae9ff24b0b1f0d288bbfbeaa92e18348178e16dc1da4cef675961c575d89"
+    }
+  ],
+  "reassemble": "cat piece-* > browser-session-images.tar",
+  "landed": "2026-12-09",
+  "what": "Tar of all loose preview/candidate images (and 1 webm) from the browser download sessions, paths preserved (session/filename). Working pictures from the Dec 2026 hunts; the curated copies live in the review folders. Landed by the Dec 9 offload lane."
+}

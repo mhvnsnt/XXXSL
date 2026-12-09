@@ -1,0 +1,57 @@
+{
+  "original_filename": "valentina-textures.zip",
+  "total_size_bytes": 176820857,
+  "sha256": "402009be090dd2a46848d621ceca95feaf998505cd85be354987282e1b78e421",
+  "piece_size_bytes": 20971520,
+  "piece_count": 9,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "c1f48eba383400cc623f6fcfd0bdf5251138d14f18668c06f3a93aebb325deca"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "f8c7fb188a3991a53c59fe0af6ad881597301bb3ff86356b8600d845ca9b9449"
+    },
+    {
+      "name": "piece-002",
+      "size": 20971520,
+      "sha256": "1ff9bda0a85e9faeffe2894185d4d365e8ff6217472db299e7706294acbfe41c"
+    },
+    {
+      "name": "piece-003",
+      "size": 20971520,
+      "sha256": "3415c5c948e741ba70cf17a317c28f89cb03208ca4ac2c3d87218819c2b80d5c"
+    },
+    {
+      "name": "piece-004",
+      "size": 20971520,
+      "sha256": "d8a98028a0395d990a8f5106b6f92611bea4c3ce78ba2e84043fe96bb43a903e"
+    },
+    {
+      "name": "piece-005",
+      "size": 20971520,
+      "sha256": "e9444485fccbb8626db722dea4c45b061550ec81d43f8c862374b8e369262cae"
+    },
+    {
+      "name": "piece-006",
+      "size": 20971520,
+      "sha256": "56df1989547f665eb34397a3da2407c942772f06ec8b27066f4e8694ab388aa4"
+    },
+    {
+      "name": "piece-007",
+      "size": 20971520,
+      "sha256": "9b89bbf81511de4be4cfe0aa0287ebf3be1fead2c8b8e8a5c6963a2918d3bf49"
+    },
+    {
+      "name": "piece-008",
+      "size": 9048697,
+      "sha256": "e9e52247f56369b25705d71b94fa76199e8677f2d25e911002b3680ea91e5256"
+    }
+  ],
+  "reassemble": "cat piece-* > valentina-textures.zip",
+  "landed": "2026-12-09",
+  "what": "Valentina texture pack (companion to valentina.blend, Hobossy intake Dec 6, 2026). Landed by the Dec 9 offload lane."
+}

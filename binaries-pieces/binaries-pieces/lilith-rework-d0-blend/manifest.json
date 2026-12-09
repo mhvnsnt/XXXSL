@@ -1,0 +1,22 @@
+{
+  "original_filename": "lilith_rework_d0.blend",
+  "total_size_bytes": 26540964,
+  "sha256": "c8c53e8aa58455af0b377e5231f8235cfd3289159d9e4a8c1698dfdef3d668fc",
+  "piece_size_bytes": 20971520,
+  "piece_count": 2,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "de78203f0bca9fbeb016e2ab4a06e67bdea1b288d056e4eb5d4cec5450aeb209"
+    },
+    {
+      "name": "piece-001",
+      "size": 5569444,
+      "sha256": "4442b5dbd3c50ef4f5c9aa8c8150603ba0eb13e6d87a93046350800d8c84c738"
+    }
+  ],
+  "reassemble": "cat piece-* > lilith_rework_d0.blend",
+  "landed": "2026-12-09",
+  "what": "Lilith REWORK D0 working .blend (teardown/render setup by the acquisition lane, Dec 8, 2026). Derived from Lilith.rar (landed as lilith-rework). Landed by the Dec 9 offload lane."
+}

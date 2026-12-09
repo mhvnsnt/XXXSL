@@ -268,3 +268,38 @@ Repo landing still owed: Katarin's fixed GLB (in the Godot project +
 fix-pass/work/katarin_std.glb, sha256 above) and this report — the land clone
 was fetched current; the 253 MB GLB goes in as binaries-pieces per repo
 precedent (20 MB pieces + manifest).
+
+---
+
+## SESSION 3 (2026-12-08 evening – 2026-12-09 ~02:45 CST) — Midna, Marisa, Mandy, Laura
+
+Queue reordered per the boss so Laura did not block the others. Same standard
+recipe throughout (Principled rewire with the maker's own maps, official
+Blender 5.3.1 Khronos export with embedded images, preservation check,
+official Godot import, D0 capture). New tooling in fix-pass/: diag_dump.py,
+names_probe.py (light inventory — the full diag dump OOMs on the 700 MB+
+packed hobossy blends because reading packed-image sizes decodes them),
+mat_images.py, uv_probe.py, prep_and_export.py (strips variant hide-drivers
+AND links keep objects into the scene collection — see Mandy), laura_prep.py
++ laura_isolate.py (Laura's UDIM repair), land_glb.py (20 MiB pieces +
+manifest staging).
+
+| Girl | State | Evidence / exact remaining cause |
+|---|---|---|
+| Midna | **PASS with one named minor defect** | midna_std.glb 43,704,004 B (sha256 0055076d…): stray emissive zeroed everywhere, true diffuse/normal sets, hair bangs restored (the bangs/pin objects carry Mustard-style hide DRIVERS that re-hid them after a plain unhide; prep_and_export strips the drivers in the working copy only). Preservation: Midna.rig 1208 + Dolly_Rig 5 joints (plus the source's third rig, 532, exported as an extra skin — superset, nothing lost), morphs body 11 / eyes 12 / brows 8 = shipped baseline, IBM clean. Capture ingame-d0-midna.png: red glow gone, Twili pattern correct, body complete. Hair reads lemon-yellow in-engine because the maker's own diffuse IS flat (253,206,15) — the promo's orange gradient is shader work, not a texture defect. MINOR DEFECT (eyes): the painted iris/pupil detail is procedural in the Tiny Eye group shader and cannot be carried by a Principled conversion — proven three ways (the sclera diffuse bake IS the maker's layout but its front samples land on the painted pupil disc and render black; the iris diffuse bake is pure black because the visible red comes from non-diffuse shading). Eyes ship in the maker's own sclera colour [0.815,0.584,0.05] with the iris disc in flat red. |
+| Marisa | **PASS** | marisa_std.glb 99,397,536 B (sha256 c9cc330f…): head/eye materials now carry the true albd diffuse instead of the cmask colour-masks (black face / glowing eyes fixed); hair uses a colourized bake of the maker's own shader tint (MixRGB COLOR [0.125,0.009,0.001] over the grayscale hair_albd, colourized in LINEAR space — an sRGB-space pass and an HSV sector bug each produced wrong colours first, both caught by capture). Preservation: Rig.Body 877 joints, body targets 4, IBM clean. Capture ingame-d0-marisa.png: complete textured muscular body, real face, normal eyes, signature red hair, gens textured. Minor: she floats slightly above the floor plane (rig origin, cosmetic). |
+| Laura | **PASS — torso restored, mechanism isolated** | laura_std.glb 46,429,648 B (sha256 de077f98…). MECHANISM (proven by bisection): with images embedded (export_image_format AUTO), the Khronos exporter splits a material that uses a UDIM image into per-tile materials (Body.1001…1004) and DROPS faces in the process — Body fell 47,755 → 37,536 tris, losses concentrated in UDIM tile 1001 (14,409 tris in slot 0; the pelvis/breast/nipple zones) and part of tile 1003. Images-off, solo, and skinned-solo exports all return the full 47,755, so the mesh data was never broken. REPAIR (laura_prep.py, working copy only): the tile split is done by hand — BodyT1001…1004 Principled materials with each tile's own image, 21,557 slot-0 faces reassigned by UVMap tile; geometry, shape keys, vertex groups untouched (only material indices changed). Result: Body 47,755/47,755 tris, 36 morph targets per prim (parity with shipped), skins metarig 174 + Rig_2.0 949, IBM clean. FRONT capture ingame-d0-laura.png replaces the mislabeled back view: complete torso, textured skin/hair, real face. The bright green fingernails/toenails are the source file's own authored polish colour ([0.024,0.337,0.009], no texture) — not a defect. Also done: the probe_*.gd / shoot_back.gd scripts left in the Godot project root are deleted (shoot_d0.gd, shoot_showcase.gd, models_showcase.gd kept). |
+| Mandy | **IN PROGRESS — body PASS in capture, brow fix export pending a RAM window** | mandy_std.glb (304,964,648 B) exported from a slim working copy (full blend OOMs the exporter on this cell even at 6.4 GB free; slim copy + quiet machine works). Rewire per the trio recipe: roughness 0 → 0.55 on all Base_* skin materials, NO droplet normal anywhere (the droplet tiling normal with KHR_texture_transform scale [90,90] on the gens was the speckle source), gens/anus on Gens_D/Gens_N via the Gens_UV layer (the only layer where gens faces have a full-tile layout — in G8F_UV they sprawl across tiles). Preservation: Female Rig 387 joints (+ PC_020 head rig 36 as an extra skin), 555 morph targets on every body prim, IBM clean. Two exporter traps found and fixed in prep_and_export: (1) objects in the unlinked 'particle hair' collection silently refuse selection and are skipped — keep objects are now linked into the scene collection unconditionally; (2) the brows geometry exports under its mesh-datablock name (head_fr1…geom00_0.002). Capture ingame-d0-mandy.png: speckle GONE, skin textured, gens textured (not a flat triangle). REMAINING DEFECT in that capture: brows render WHITE — the 'brows' and 'Material' (head hair) materials are Hair-Principled shaders whose colour ([0.018,0.006,0.002], near-black brown, read from the file) the exporter drops to a white default. Fix is written into cfg_mandy.json (flat base_color at the file's own values); the re-export has OOM'd twice under other lanes' load and is queued behind the next quiet RAM window, then re-import + re-capture. |
+| Lucia (hobossy) / Vicki | QUEUED — recipe proven on Mandy | Same DAZ base, same cfg pattern (their own head/hair objects + brows values to be read per file). Lucia's blend is 1.0 GB — expect the slim-copy route + a quiet window per girl. |
+
+Machine note for the whole session: this cell's ~6 GB cap is the binding
+constraint — exports succeed only in quiet windows (one Blender job at a time,
+nothing else large running); the Godot full-project --import reimports every
+lane's pending files and takes 4–8 minutes to reach the target GLB, so each
+girl's .scn timestamp is the import proof, not the process exit.
+
+Landings from this session (binaries-pieces, 20 MiB pieces + manifest):
+midna-std-glb (sha256 0055076d…), marisa-std-glb (c9cc330f…),
+laura-std-glb (de077f98…) — staged in the fix2 clone, pushed to main with
+this report. Katarin's GLB was already landed by another lane at
+binaries-pieces/katarin-std-glb/ (verified on main), so it is not duplicated.

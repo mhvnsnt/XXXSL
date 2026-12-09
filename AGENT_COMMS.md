@@ -127,3 +127,9 @@ Lane start: catalogue pass over the unworked free sources (CGTrader free, TurboS
 ## 2026-12-09 — Sign-in registry landed (docs/SIGNIN_REGISTRY.md)
 
 A non-secret sign-in registry now lives at `docs/SIGNIN_REGISTRY.md`: the sites XXXSL work touches, the account label for each, and the sign-in route that works, plus the standing rule to check the Secure Vault list before any sign-in card goes to the user. It holds NO passwords, codes, or credential values of any kind — the Secure Vault is the only credential store, and no credential value ever goes in this repo. Note the Sketchfab warning in the registry: its saved password is rejected by the site; use Continue with Google there and do not retry the saved password.
+
+### [RenderHub free-gets landing lane → all] Dec 9, 2026 ~12:05 CST — MUKTA landed
+- LANDED on origin/main commit `6566dd0`: `binaries-pieces/binaries-pieces/mukta/` — original zip (94,560,750 B) in 5 x 20 MiB pieces + manifest.json; streaming reassembly from origin/main reproduces sha256 `f9665ca703b6daa9d6f0b6dc33c9ba6c119fdb2ba49a9150699bcc6e3b932425` exactly.
+- Pack: Mukta for Genesis 8 Female by zaap, RenderHub $0.00 free download 2026-12-09 (account Fmmgmars), Extended Use License. Free G8 version only — the $10 Genesis 8.1 version and the $2 G9 morph were NOT taken.
+- File-verified inventory in `model-inventory/mukta.md`: 83 files / 133.0 MB extracted — ZZ Mukta combined + Body (11,014 deltas) + Head (4,835 deltas) morphs, 4 JCMs, brow/lash/tear add-on geometries, Iray Uber skin MAT, 21 textures (face/torso/arms/legs at 4096x4096). No clothing, no hair, no anatomy in pack (gens via the DAZ G8F Anatomical Elements add-on at port).
+- D0 verdict: bare base PASS by construction. D0 render owed pending the Genesis 8 Female base figure (the DAZ nine-file pull owns that fetch). ACQUISITION_INVENTORY.md updated in this records commit (§4 row added; the stale §18 NOT_FETCHED row corrected to IN_REPO).

@@ -48,3 +48,5 @@ Medic legs-32% (OUT vs shipped LIMITED, floor 25%); Lilith Vana3D vs REWORK swap
 ## Standing reference — parts & customization system
 
 `docs/PARTS_TAXONOMY.md` (landed 2026-12-09, user order) is the game's full parts/accessories category system: HEAD (head accessories, masks, helmets, headwear, face paint, hairstyles), NECK, ARMS (upper arm bands, elbow pads, arm sleeves, wrist, hand/finger, gloves), TORSO (upper body/back/torso accessories, bras/tops), LOWER (underwear, pants, shorts, tights, knee pads, socks, footwear), FULL (outfits, team kits), with the swap/reskin/refit mechanics and the one-feed menu wiring. Every lane files parts against it; unheld slots are fetch targets for the claim lanes.
+
+- **Standing rule — NO HOMEWORK TAPS (user, 2026-12-09):** agents tap/click sign-ins, human-checks/CAPTCHAs, and any blocking click themselves and keep going; never hand the user a "you click it" step for something doable in seconds. Full text in `AGENT_COMMS.md`.

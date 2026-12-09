@@ -330,14 +330,9 @@ print("TRIS FINAL", tri_count(body) + tri_count(eyes), "verts", len(body.data.ve
 for o in bpy.context.scene.objects:
     o.select_set(o in (skel, body, eyes))
 bpy.context.view_layer.objects.active = skel
-# Unmute every shape key so the exporter carries them (LANE3 procedure, Dec 8).
-for o in bpy.context.scene.objects:
-    if o.type == 'MESH' and o.data.shape_keys:
-        for kb in o.data.shape_keys.key_blocks:
-            kb.mute = False
 bpy.ops.export_scene.gltf(filepath=f"{OUT_DIR}/aelia.gltf", export_format="GLTF_SEPARATE", use_selection=True,
                           export_animations=False, export_skins=True, export_yup=True, export_apply=False,
-                          export_texture_dir="textures", export_image_format="AUTO", export_morph=True)
+                          export_texture_dir="textures", export_image_format="AUTO", export_morph=False)
 print("EXPORTED", f"{OUT_DIR}/aelia.gltf")
 
 # A T-pose preview for checking by eye.

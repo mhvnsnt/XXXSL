@@ -205,8 +205,11 @@ func _process(_delta: float) -> void:
 					var atk: Dictionary = sc.get("_atk")
 					check("rep 1 attacker body is a real model (Lucia GLB)",
 						atk.get("model") != null)
-					check("Lucia UAL retarget library built",
-						sc.get("_lucia_lib") != null)
+					var lucia_ap = atk.get("anim")
+					check("Lucia baked GLB animation library wired",
+						lucia_ap != null and is_instance_valid(lucia_ap)
+						and (lucia_ap as AnimationPlayer).has_animation("Jog_Fwd")
+						and (lucia_ap as AnimationPlayer).has_animation("Fall"))
 					_save("pt_lucia")
 				if not _shot.has("pt_mid_match") and int(tm.rep) >= 3 and rep_phase == "run":
 					_save("pt_mid_match")

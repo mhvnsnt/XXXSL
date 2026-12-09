@@ -2,6 +2,8 @@
 
 Every named girl on the roster: her CURRENT ratings under STATS_SYSTEM.md (0-100, 50 = league average). The 36 Match 1 lines are the shipped lines verbatim (matches/match_001/STAT_LINES.md); the other 67 are generated from each girl's body + role by `league/stats/gen_stat_lines.py` - body type, height scale and the evidence for both are listed per girl, and the generator is deterministic (name-seeded), so this file reproduces exactly. Potential = her ceiling per stat (decision 4): Stamina and the sport lines grow toward theirs through play and drills (decision 6); the physical core never grows by reps - its smaller headroom is the Locker build-edit window, the body-change surface. Overall = the position-weighted rollup (decision 3).
 
+**POSITION-PRIOR FALLBACKS (no body evidence on file - needs a body ruling):** Caldreth, Frieren, Katarin, Lucia (Sk1p), Lucia (hobossy), Mandy, Mei, Midna, Roku (gifdoozer), Shadowheart, Valentina, Vicki, Yennefer
+
 ## Atlanta Alphas
 
 | Girl | Mass | Power | Speed | Agility | Catch/Hands | Tackle | Grapple | Stamina | OVR-BB | OVR-FB |
@@ -66,6 +68,94 @@ Every named girl on the roster: her CURRENT ratings under STATS_SYSTEM.md (0-100
 | Marisa | Athletic-Buff | 1.06 | shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape |
 | Jinx | Slim | 0.98 | shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape |
 | Lara Croft | Athletic-Buff | 1.00 | shipped Match 1 line (STATS_SYSTEM.md formula, 2026-12-03); type read off the shipped Mass/Power shape |
+
+## Beach Queens
+
+| Girl | Mass | Power | Speed | Agility | Catch/Hands | Tackle | Grapple | Stamina | OVR-BB | OVR-FB |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Ayane | 16 | 18 | 93 | 96 | 48 | 25 | 16 | 85 | 70 | 56 |
+| Kasumi | 18 | 12 | 96 | 95 | 49 | 23 | 12 | 86 | 70 | 63 |
+| Mila | 53 | 70 | 78 | 77 | 58 | 64 | 67 | 84 | 66 | 73 |
+| Tina Armstrong | 60 | 75 | 73 | 71 | 56 | 69 | 71 | 87 | 63 | 69 |
+| Rachel | 73 | 86 | 67 | 63 | 58 | 78 | 81 | 84 | 69 | 81 |
+| Honoka | 73 | 70 | 65 | 61 | 48 | 72 | 64 | 70 | 58 | 65 |
+| NiCo | 29 | 24 | 92 | 91 | 46 | 31 | 24 | 78 | 54 | 53 |
+| Momiji | 21 | 16 | 96 | 97 | 52 | 24 | 16 | 79 | 55 | 72 |
+| Christie | 31 | 28 | 91 | 91 | 47 | 34 | 28 | 83 | 56 | 39 |
+| Tsukushi | 71 | 74 | 63 | 58 | 58 | 70 | 70 | 72 | 64 | 64 |
+
+| Girl | Shot | Handles | Defense | Rebound | Throw | Route | Block | Break-tackle |
+|---|---|---|---|---|---|---|---|---|
+| Ayane | 71 | 73 | 68 | 25 | 50 | 97 | 25 | 29 |
+| Kasumi | 77 | 70 | 70 | 25 | 72 | 97 | 25 | 30 |
+| Mila | 69 | 57 | 66 | 45 | 50 | 86 | 61 | 61 |
+| Tina Armstrong | 59 | 45 | 58 | 55 | 52 | 72 | 77 | 67 |
+| Rachel | 46 | 37 | 55 | 76 | 53 | 61 | 91 | 71 |
+| Honoka | 58 | 44 | 52 | 49 | 53 | 61 | 74 | 68 |
+| NiCo | 52 | 46 | 71 | 25 | 52 | 88 | 25 | 36 |
+| Momiji | 55 | 45 | 77 | 25 | 51 | 97 | 25 | 33 |
+| Christie | 57 | 50 | 71 | 26 | 53 | 91 | 41 | 39 |
+| Tsukushi | 74 | 61 | 50 | 54 | 54 | 65 | 74 | 68 |
+
+| Girl | Body | Scale | Evidence |
+|---|---|---|---|
+| Ayane | Slim | 0.94 | override: roster notes: fastest on the DOA squad - petite, quick |
+| Kasumi | Slim | 1.00 | override: kunoichi - slim, athletic |
+| Mila | Athletic-Buff | 1.02 | override: MMA fighter build |
+| Tina Armstrong | Athletic-Buff | 1.05 | override: roster notes: wrestler power |
+| Rachel | Athletic-Buff | 1.11 | override: roster notes: tallest on the DOA squad, demon-hunter build |
+| Honoka | Curvy-Thick | 0.97 | override: roster notes: BBL-type build (TYPES_ROSTER #6) |
+| NiCo | Slim | 1.00 | override: slim build |
+| Momiji | Slim | 1.02 | override: shrine-maiden fighter - slim, athletic |
+| Christie | Slim | 1.04 | override: roster notes: assassin speed |
+| Tsukushi | Curvy-Thick | 1.00 | stock ped: TYPES_ROSTER #12 sexy-thick ped a_f_y_beach_01/02 |
+
+## Cairo Sphinxes
+
+| Girl | Mass | Power | Speed | Agility | Catch/Hands | Tackle | Grapple | Stamina | OVR-BB | OVR-FB |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Ana Amari | 23 | 22 | 91 | 95 | 49 | 30 | 17 | 83 | 74 | 66 |
+| Widowmaker | 34 | 30 | 92 | 90 | 57 | 37 | 27 | 81 | 69 | 73 |
+| Pharah | 60 | 74 | 70 | 71 | 56 | 69 | 69 | 88 | 63 | 70 |
+| Brigitte | 53 | 64 | 73 | 72 | 53 | 60 | 61 | 84 | 58 | 63 |
+| Zarya | 69 | 89 | 68 | 65 | 51 | 80 | 83 | 90 | 67 | 80 |
+| Mercy | 25 | 21 | 91 | 90 | 46 | 28 | 20 | 85 | 54 | 52 |
+| Symmetra | 32 | 27 | 92 | 94 | 45 | 34 | 25 | 83 | 55 | 55 |
+| Sojourn | 63 | 79 | 68 | 67 | 54 | 73 | 75 | 90 | 60 | 70 |
+| Illari | 22 | 17 | 93 | 92 | 46 | 27 | 16 | 83 | 54 | 51 |
+| Junker Queen | 63 | 81 | 71 | 71 | 58 | 76 | 76 | 89 | 65 | 76 |
+| Sombra | 19 | 12 | 91 | 91 | 47 | 22 | 11 | 82 | 53 | 69 |
+| Mei | 15 | 10 | 96 | 95 | 46 | 20 | 11 | 82 | 72 | 62 |
+
+| Girl | Shot | Handles | Defense | Rebound | Throw | Route | Block | Break-tackle |
+|---|---|---|---|---|---|---|---|---|
+| Ana Amari | 76 | 83 | 76 | 25 | 81 | 91 | 25 | 35 |
+| Widowmaker | 72 | 62 | 74 | 34 | 45 | 97 | 32 | 39 |
+| Pharah | 64 | 53 | 59 | 48 | 53 | 67 | 72 | 63 |
+| Brigitte | 59 | 51 | 57 | 46 | 50 | 71 | 63 | 61 |
+| Zarya | 49 | 42 | 55 | 69 | 60 | 69 | 85 | 73 |
+| Mercy | 54 | 45 | 74 | 25 | 51 | 88 | 25 | 36 |
+| Symmetra | 49 | 46 | 75 | 25 | 49 | 97 | 27 | 41 |
+| Sojourn | 49 | 45 | 56 | 46 | 56 | 68 | 70 | 70 |
+| Illari | 58 | 49 | 73 | 25 | 44 | 95 | 25 | 34 |
+| Junker Queen | 55 | 48 | 67 | 53 | 57 | 71 | 82 | 69 |
+| Sombra | 53 | 52 | 72 | 25 | 49 | 95 | 25 | 30 |
+| Mei | 66 | 82 | 72 | 25 | 75 | 95 | 25 | 27 |
+
+| Girl | Body | Scale | Evidence |
+|---|---|---|---|
+| Ana Amari | Slim | 1.02 | override: veteran sniper - slim build |
+| Widowmaker | Slim | 1.09 | override: tall, slim sniper build |
+| Pharah | Athletic-Buff | 1.06 | override: armoured soldier build |
+| Brigitte | Athletic-Buff | 1.03 | override: armourer - strong build |
+| Zarya | Athletic-Buff | 1.06 | override: roster notes: biggest build on the Overwatch squad |
+| Mercy | Slim | 1.04 | override: slim build |
+| Symmetra | Slim | 1.05 | override: slim build |
+| Sojourn | Athletic-Buff | 1.04 | override: soldier build |
+| Illari | Slim | 1.03 | override: slim build |
+| Junker Queen | Athletic-Buff | 1.13 | override: tall, muscular brawler |
+| Sombra | Slim | 0.98 | override: slim build |
+| Mei | Slim | 0.98 | FALLBACK position prior (no body evidence on file) |
 
 ## Carolina Clothed's
 
@@ -138,45 +228,7 @@ Every named girl on the roster: her CURRENT ratings under STATS_SYSTEM.md (0-100
 | Princess | Slim | 1.00 | stock ped: TYPES_ROSTER #4 actress ped u_f_y_princess |
 | Golfer | Athletic-Buff | 1.15 | stock ped: TYPES_ROSTER #7 build ped a_f_y_golfer_01, scale 1.18 class |
 
-## Dead or Alive Squad
-
-| Girl | Mass | Power | Speed | Agility | Catch/Hands | Tackle | Grapple | Stamina | OVR-BB | OVR-FB |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Ayane | 16 | 18 | 93 | 96 | 48 | 25 | 16 | 85 | 70 | 56 |
-| Kasumi | 18 | 12 | 96 | 95 | 49 | 23 | 12 | 86 | 70 | 63 |
-| Mila | 53 | 70 | 78 | 77 | 58 | 64 | 67 | 84 | 66 | 73 |
-| Tina Armstrong | 60 | 75 | 73 | 71 | 56 | 69 | 71 | 87 | 63 | 69 |
-| Rachel | 73 | 86 | 67 | 63 | 58 | 78 | 81 | 84 | 69 | 81 |
-| Honoka | 73 | 70 | 65 | 61 | 48 | 72 | 64 | 70 | 58 | 65 |
-| NiCo | 29 | 24 | 92 | 91 | 46 | 31 | 24 | 78 | 54 | 53 |
-| Momiji | 21 | 16 | 96 | 97 | 52 | 24 | 16 | 79 | 55 | 72 |
-| Christie | 31 | 28 | 91 | 91 | 47 | 34 | 28 | 83 | 56 | 39 |
-
-| Girl | Shot | Handles | Defense | Rebound | Throw | Route | Block | Break-tackle |
-|---|---|---|---|---|---|---|---|---|
-| Ayane | 71 | 73 | 68 | 25 | 50 | 97 | 25 | 29 |
-| Kasumi | 77 | 70 | 70 | 25 | 72 | 97 | 25 | 30 |
-| Mila | 69 | 57 | 66 | 45 | 50 | 86 | 61 | 61 |
-| Tina Armstrong | 59 | 45 | 58 | 55 | 52 | 72 | 77 | 67 |
-| Rachel | 46 | 37 | 55 | 76 | 53 | 61 | 91 | 71 |
-| Honoka | 58 | 44 | 52 | 49 | 53 | 61 | 74 | 68 |
-| NiCo | 52 | 46 | 71 | 25 | 52 | 88 | 25 | 36 |
-| Momiji | 55 | 45 | 77 | 25 | 51 | 97 | 25 | 33 |
-| Christie | 57 | 50 | 71 | 26 | 53 | 91 | 41 | 39 |
-
-| Girl | Body | Scale | Evidence |
-|---|---|---|---|
-| Ayane | Slim | 0.94 | override: roster notes: fastest on the DOA squad - petite, quick |
-| Kasumi | Slim | 1.00 | override: kunoichi - slim, athletic |
-| Mila | Athletic-Buff | 1.02 | override: MMA fighter build |
-| Tina Armstrong | Athletic-Buff | 1.05 | override: roster notes: wrestler power |
-| Rachel | Athletic-Buff | 1.11 | override: roster notes: tallest on the DOA squad, demon-hunter build |
-| Honoka | Curvy-Thick | 0.97 | override: roster notes: BBL-type build (TYPES_ROSTER #6) |
-| NiCo | Slim | 1.00 | override: slim build |
-| Momiji | Slim | 1.02 | override: shrine-maiden fighter - slim, athletic |
-| Christie | Slim | 1.04 | override: roster notes: assassin speed |
-
-## Fighting-Game Squad
+## Florida Fighters
 
 | Girl | Mass | Power | Speed | Agility | Catch/Hands | Tackle | Grapple | Stamina | OVR-BB | OVR-FB |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -223,51 +275,59 @@ Every named girl on the roster: her CURRENT ratings under STATS_SYSTEM.md (0-100
 | Cassie Cage | Athletic-Buff | 1.01 | override: soldier build |
 | Juri Han | Slim | 1.00 | override: slim fighter build |
 
-## Overwatch Squad
+## OPEN — free agent (boss pick)
 
 | Girl | Mass | Power | Speed | Agility | Catch/Hands | Tackle | Grapple | Stamina | OVR-BB | OVR-FB |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Ana Amari | 23 | 22 | 91 | 95 | 49 | 30 | 17 | 83 | 74 | 66 |
-| Widowmaker | 34 | 30 | 92 | 90 | 57 | 37 | 27 | 81 | 69 | 73 |
-| Pharah | 60 | 74 | 70 | 71 | 56 | 69 | 69 | 88 | 63 | 70 |
-| Brigitte | 53 | 64 | 73 | 72 | 53 | 60 | 61 | 84 | 58 | 63 |
-| Zarya | 69 | 89 | 68 | 65 | 51 | 80 | 83 | 90 | 67 | 80 |
-| Mercy | 25 | 21 | 91 | 90 | 46 | 28 | 20 | 85 | 54 | 52 |
-| Symmetra | 32 | 27 | 92 | 94 | 45 | 34 | 25 | 83 | 55 | 55 |
-| Sojourn | 63 | 79 | 68 | 67 | 54 | 73 | 75 | 90 | 60 | 70 |
-| Illari | 22 | 17 | 93 | 92 | 46 | 27 | 16 | 83 | 54 | 51 |
-| Junker Queen | 63 | 81 | 71 | 71 | 58 | 76 | 76 | 89 | 65 | 76 |
-| Sombra | 19 | 12 | 91 | 91 | 47 | 22 | 11 | 82 | 53 | 69 |
+| Valentina | 52 | 63 | 72 | 71 | 55 | 59 | 56 | 87 | 62 | 68 |
+| Lucia (Sk1p) | 22 | 22 | 90 | 87 | 47 | 29 | 22 | 82 | 66 | 56 |
+| Mandy | 18 | 15 | 97 | 98 | 48 | 24 | 12 | 85 | 69 | 52 |
+| Vicki | 56 | 62 | 73 | 74 | 51 | 62 | 60 | 90 | 62 | 64 |
+| Lucia (hobossy) | 19 | 13 | 92 | 92 | 49 | 24 | 10 | 84 | 69 | 70 |
+| Roku (gifdoozer) | 20 | 11 | 95 | 94 | 47 | 23 | 10 | 79 | 68 | 70 |
+| Frieren | 53 | 70 | 75 | 73 | 50 | 65 | 63 | 84 | 60 | 65 |
+| Caldreth | 56 | 67 | 73 | 71 | 48 | 63 | 63 | 88 | 59 | 65 |
 
 | Girl | Shot | Handles | Defense | Rebound | Throw | Route | Block | Break-tackle |
 |---|---|---|---|---|---|---|---|---|
-| Ana Amari | 76 | 83 | 76 | 25 | 81 | 91 | 25 | 35 |
-| Widowmaker | 72 | 62 | 74 | 34 | 45 | 97 | 32 | 39 |
-| Pharah | 64 | 53 | 59 | 48 | 53 | 67 | 72 | 63 |
-| Brigitte | 59 | 51 | 57 | 46 | 50 | 71 | 63 | 61 |
-| Zarya | 49 | 42 | 55 | 69 | 60 | 69 | 85 | 73 |
-| Mercy | 54 | 45 | 74 | 25 | 51 | 88 | 25 | 36 |
-| Symmetra | 49 | 46 | 75 | 25 | 49 | 97 | 27 | 41 |
-| Sojourn | 49 | 45 | 56 | 46 | 56 | 68 | 70 | 70 |
-| Illari | 58 | 49 | 73 | 25 | 44 | 95 | 25 | 34 |
-| Junker Queen | 55 | 48 | 67 | 53 | 57 | 71 | 82 | 69 |
-| Sombra | 53 | 52 | 72 | 25 | 49 | 95 | 25 | 30 |
+| Valentina | 70 | 59 | 59 | 41 | 53 | 78 | 59 | 57 |
+| Lucia (Sk1p) | 75 | 59 | 64 | 25 | 44 | 89 | 25 | 36 |
+| Mandy | 73 | 60 | 77 | 25 | 44 | 97 | 25 | 32 |
+| Vicki | 64 | 59 | 59 | 40 | 49 | 76 | 68 | 59 |
+| Lucia (hobossy) | 64 | 74 | 71 | 25 | 50 | 97 | 25 | 32 |
+| Roku (gifdoozer) | 76 | 61 | 73 | 25 | 45 | 97 | 25 | 26 |
+| Frieren | 53 | 52 | 61 | 39 | 50 | 72 | 61 | 63 |
+| Caldreth | 52 | 49 | 62 | 37 | 55 | 74 | 60 | 64 |
 
 | Girl | Body | Scale | Evidence |
 |---|---|---|---|
-| Ana Amari | Slim | 1.02 | override: veteran sniper - slim build |
-| Widowmaker | Slim | 1.09 | override: tall, slim sniper build |
-| Pharah | Athletic-Buff | 1.06 | override: armoured soldier build |
-| Brigitte | Athletic-Buff | 1.03 | override: armourer - strong build |
-| Zarya | Athletic-Buff | 1.06 | override: roster notes: biggest build on the Overwatch squad |
-| Mercy | Slim | 1.04 | override: slim build |
-| Symmetra | Slim | 1.05 | override: slim build |
-| Sojourn | Athletic-Buff | 1.04 | override: soldier build |
-| Illari | Slim | 1.03 | override: slim build |
-| Junker Queen | Athletic-Buff | 1.13 | override: tall, muscular brawler |
-| Sombra | Slim | 0.98 | override: slim build |
+| Valentina | Athletic-Buff | 1.00 | FALLBACK position prior (no body evidence on file) |
+| Lucia (Sk1p) | Slim | 0.98 | FALLBACK position prior (no body evidence on file) |
+| Mandy | Slim | 0.98 | FALLBACK position prior (no body evidence on file) |
+| Vicki | Athletic-Buff | 1.00 | FALLBACK position prior (no body evidence on file) |
+| Lucia (hobossy) | Slim | 0.98 | FALLBACK position prior (no body evidence on file) |
+| Roku (gifdoozer) | Slim | 0.98 | FALLBACK position prior (no body evidence on file) |
+| Frieren | Athletic-Buff | 1.00 | FALLBACK position prior (no body evidence on file) |
+| Caldreth | Athletic-Buff | 1.00 | FALLBACK position prior (no body evidence on file) |
 
-## Resident Evil Squad
+## Salem Witches
+
+| Girl | Mass | Power | Speed | Agility | Catch/Hands | Tackle | Grapple | Stamina | OVR-BB | OVR-FB |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Yennefer | 22 | 20 | 94 | 95 | 50 | 28 | 16 | 87 | 69 | 72 |
+| Shadowheart | 24 | 18 | 94 | 96 | 52 | 26 | 18 | 82 | 72 | 66 |
+
+| Girl | Shot | Handles | Defense | Rebound | Throw | Route | Block | Break-tackle |
+|---|---|---|---|---|---|---|---|---|
+| Yennefer | 75 | 63 | 70 | 25 | 43 | 97 | 25 | 33 |
+| Shadowheart | 71 | 79 | 70 | 25 | 77 | 97 | 25 | 37 |
+
+| Girl | Body | Scale | Evidence |
+|---|---|---|---|
+| Yennefer | Slim | 0.98 | FALLBACK position prior (no body evidence on file) |
+| Shadowheart | Slim | 0.98 | FALLBACK position prior (no body evidence on file) |
+
+## San Antonio Stars
 
 | Girl | Mass | Power | Speed | Agility | Catch/Hands | Tackle | Grapple | Stamina | OVR-BB | OVR-FB |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -307,6 +367,8 @@ Every named girl on the roster: her CURRENT ratings under STATS_SYSTEM.md (0-100
 | Gerudo Lady 1 | 66 | 77 | 69 | 68 | 67 | 72 | 72 | 86 | 63 | 70 |
 | Gerudo Lady 2 | 66 | 78 | 69 | 72 | 56 | 73 | 72 | 86 | 64 | 70 |
 | Morrigan | 31 | 28 | 93 | 94 | 48 | 34 | 26 | 81 | 57 | 55 |
+| Midna | 75 | 72 | 67 | 62 | 50 | 71 | 67 | 73 | 63 | 73 |
+| Katarin | 53 | 62 | 74 | 71 | 47 | 59 | 57 | 87 | 58 | 63 |
 
 | Girl | Shot | Handles | Defense | Rebound | Throw | Route | Block | Break-tackle |
 |---|---|---|---|---|---|---|---|---|
@@ -320,6 +382,8 @@ Every named girl on the roster: her CURRENT ratings under STATS_SYSTEM.md (0-100
 | Gerudo Lady 1 | 51 | 50 | 62 | 53 | 58 | 73 | 71 | 66 |
 | Gerudo Lady 2 | 49 | 52 | 62 | 58 | 56 | 71 | 72 | 69 |
 | Morrigan | 51 | 51 | 77 | 28 | 49 | 96 | 29 | 38 |
+| Midna | 47 | 36 | 53 | 65 | 58 | 66 | 79 | 71 |
+| Katarin | 54 | 45 | 57 | 41 | 57 | 73 | 59 | 58 |
 
 | Girl | Body | Scale | Evidence |
 |---|---|---|---|
@@ -333,6 +397,8 @@ Every named girl on the roster: her CURRENT ratings under STATS_SYSTEM.md (0-100
 | Gerudo Lady 1 | Athletic-Buff | 1.13 | override: Gerudo build - tall, athletic (Open3DLab 'Gerudo ladies') |
 | Gerudo Lady 2 | Athletic-Buff | 1.11 | override: Gerudo build - tall, athletic (Open3DLab 'Gerudo ladies') |
 | Morrigan | Slim | 1.06 | override: Dragon Age witch - tall, slim |
+| Midna | Curvy-Thick | 1.02 | FALLBACK position prior (no body evidence on file) |
+| Katarin | Athletic-Buff | 1.00 | FALLBACK position prior (no body evidence on file) |
 
 ## The Cutters
 

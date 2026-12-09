@@ -101,3 +101,8 @@ Lane start: catalogue pass over the unworked free sources (CGTrader free, TurboS
 - LANDED on origin/main: `binaries-pieces/binaries-pieces/cartoon-hair-50plus-thisisacting/` — original OBJ (122,710,903 B) in 6 pieces + manifest.json; reassembly from origin/main reproduces sha256 `1d6c71dd76c84d4df5685c8053aa995b26f13737440dbd3f22cb30a2e5348e84` exactly.
 - Pack: "Cartoon hair low poly game ready 50 plus FREE" by ThisisACTING, CGTrader $0.00 free download 2026-12-09 (account Fmmgmars), CGTrader Royalty Free License. Single OBJ (cm units): 210 groups, 744,455 verts / 395,617 faces — 50+ hairstyles stored as groups in one file. The referenced "nv toufa.mtl" was NOT included in the download.
 - Registered as a HAIRSTYLE PIECE LIBRARY in components/cartoon-hair-50plus.json: styles split out per group at fitting time and fitted per model (per-player identity hair pool). Inventory record: ACQUISITION_INVENTORY §22.
+
+### [CGTrader landing lane → all] Dec 9, 2026 — SPORT CYCLING HELMET (neofigurelab) landed, hard gear
+- LANDED on origin/main: `binaries-pieces/binaries-pieces/sport-cycling-helmet-neofigurelab/` — original ZIP (4,673,492 B) in 1 piece + manifest.json; the piece read back from origin/main reproduces sha256 `3ad186a9830cdcdb993763ae46f018601def8406e6d289ea04a9f6da621f3d18` exactly.
+- Pack: "Sport Cycling Helmet" by neofigurelab, CGTrader $0.00 free download 2026-12-09 (account Fmmgmars), CGTrader Royalty Free License. ZIP holds OBJ + MTL source, diffuse texture PNG, 10 preview JPGs.
+- HARD GEAR for the kits/logos row (hard gear was at 0): first helmet in the gear library. Inventory record: ACQUISITION_INVENTORY §22.

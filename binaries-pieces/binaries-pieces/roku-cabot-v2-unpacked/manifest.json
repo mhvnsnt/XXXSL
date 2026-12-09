@@ -1,0 +1,67 @@
+{
+  "original_filename": "roku-cabot-v2-unpacked.blend",
+  "total_size_bytes": 223669487,
+  "sha256": "fdb1634c5d0c7dd64a322a5cadf2d972bb9b3f50be3c861dfbcb8a4cdfc82b7b",
+  "piece_size_bytes": 20971520,
+  "piece_count": 11,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "082e703b74dd0edd5033c2db502a615fac99f13a1cd3781734ef5e538c685c85"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "9f3e79e1b4f2407d59970cf5ab74bbff6b6b4a7c527f26fbb19c70b16318e70a"
+    },
+    {
+      "name": "piece-002",
+      "size": 20971520,
+      "sha256": "ea580909af4cb1d78677bf8f0b60cf39fea8896ca0a3629a48f09f3473b60506"
+    },
+    {
+      "name": "piece-003",
+      "size": 20971520,
+      "sha256": "9d5fc8547ffdb6fe48055264af06db17fb4dd24f5142a50167283d1f4fb5b238"
+    },
+    {
+      "name": "piece-004",
+      "size": 20971520,
+      "sha256": "ff7e2a344376dd4ad83e61eb1a191b7eb9dd23bde2b19b842ee52bd28658b349"
+    },
+    {
+      "name": "piece-005",
+      "size": 20971520,
+      "sha256": "3671ccc8c48e7302319761261ea50ebe4cae9ddc7360b60112f25c46ee2cca49"
+    },
+    {
+      "name": "piece-006",
+      "size": 20971520,
+      "sha256": "f467797dc274af49e7fa6cc8cb2afcb025084233161992ea09eb55f80fbf0bc1"
+    },
+    {
+      "name": "piece-007",
+      "size": 20971520,
+      "sha256": "b19c7bef6666ab616456fb6e1f58e99962843048525c026d93920a644ab84045"
+    },
+    {
+      "name": "piece-008",
+      "size": 20971520,
+      "sha256": "95b0b59105d2d6a2446246d87f8120be79bb7c180b9209f72d6483ffdbe75f49"
+    },
+    {
+      "name": "piece-009",
+      "size": 20971520,
+      "sha256": "4bad09c774092cad763b57ce3fcd3db816ae33d789f0f5db7b5089eea8df1296"
+    },
+    {
+      "name": "piece-010",
+      "size": 13954287,
+      "sha256": "0118a8c5196d2c8ea39a6cb84e0669bea06aedbcaa33059b95dd4852c9bd8f32"
+    }
+  ],
+  "reassemble": "cat piece-* > roku-cabot-v2-unpacked.blend",
+  "landed": "2026-12-09",
+  "what": "Roku Cabot v2 intake blend with textures unpacked, derived working file; source landed as roku-cabot-v2 slug"
+}

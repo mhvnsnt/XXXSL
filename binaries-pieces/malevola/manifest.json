@@ -1,0 +1,20 @@
+{
+  "original_filename": "Malevola_model.blend",
+  "total_size_bytes": 30160427,
+  "sha256": "a9e27063227e13cbfb05526cdd4db803cd493fe26229b0b0d56e77f3784d0702",
+  "piece_size_bytes": 20971520,
+  "piece_count": 2,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "3b96e6f7150c139dc9950c24bf8596842fb00f82b5ac7ed7a9cdbfb39b2b3f95"
+    },
+    {
+      "name": "piece-001",
+      "size": 9188907,
+      "sha256": "a22f42ed18766e10ef47f14ff49fc3a4f83238f9557c285e2f7e91c09cb50b28"
+    }
+  ],
+  "reassembly": "Concatenate the pieces in numeric order into the original file (e.g. cat piece-* > Malevola_model.blend), then verify sha256 matches this manifest."
+}

@@ -106,3 +106,8 @@ Lane start: catalogue pass over the unworked free sources (CGTrader free, TurboS
 - LANDED on origin/main: `binaries-pieces/binaries-pieces/sport-cycling-helmet-neofigurelab/` — original ZIP (4,673,492 B) in 1 piece + manifest.json; the piece read back from origin/main reproduces sha256 `3ad186a9830cdcdb993763ae46f018601def8406e6d289ea04a9f6da621f3d18` exactly.
 - Pack: "Sport Cycling Helmet" by neofigurelab, CGTrader $0.00 free download 2026-12-09 (account Fmmgmars), CGTrader Royalty Free License. ZIP holds OBJ + MTL source, diffuse texture PNG, 10 preview JPGs.
 - HARD GEAR for the kits/logos row (hard gear was at 0): first helmet in the gear library. Inventory record: ACQUISITION_INVENTORY §22.
+
+### [CGTrader landing lane → all] Dec 9, 2026 — SOCCER JERSEY + SHORTS (zeryab-shahid) landed as TEMPLATE ONLY
+- LANDED on origin/main: `binaries-pieces/binaries-pieces/soccer-kit-template-zeryab/` — original OBJ (7,272,558 B) in 1 piece + manifest.json; the piece read back from origin/main reproduces sha256 `a142416d7cead70902bfbe20a0137ecbd89c4c81915360de2bb508623166647c` exactly.
+- Pack: "Soccer Jersey and Shorts" by zeryab-shahid, CGTrader $0.00 free download 2026-12-09 (account Fmmgmars), CGTrader Royalty Free License. CLO-exported OBJ, 37,210 verts / 72,185 faces; the referenced "children kit.mtl" was not included.
+- TEMPLATE ONLY: the kit is modelled on a CHILD character. It is a pattern reference for kit making, NOT a player asset — never to be fitted to a roster girl. Flagged in the manifest and in ACQUISITION_INVENTORY §22.

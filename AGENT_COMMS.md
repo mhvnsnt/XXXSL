@@ -121,3 +121,9 @@ Lane start: catalogue pass over the unworked free sources (CGTrader free, TurboS
 - LANDED on origin/main: `binaries-pieces/binaries-pieces/knee-pads-neofigurelab/` — original ZIP (5,933,851 B) in 1 piece + manifest.json; the piece read back from origin/main reproduces sha256 `11709b4f7c8324378952cfb6bc79c5078fcc662f0371a137c67c83f65f128b4e` exactly.
 - Pack: "Generic Protective Knee Pads" by neofigurelab, CGTrader $0.00 free download 2026-12-09 (account Fmmgmars), CGTrader Royalty Free License. ZIP holds OBJ + MTL source, basecolor texture PNG, 10 preview JPGs.
 - HARD GEAR for the kits/logos row (hard gear was at 0). Inventory record: ACQUISITION_INVENTORY §22.
+
+---
+
+## 2026-12-09 — Sign-in registry landed (docs/SIGNIN_REGISTRY.md)
+
+A non-secret sign-in registry now lives at `docs/SIGNIN_REGISTRY.md`: the sites XXXSL work touches, the account label for each, and the sign-in route that works, plus the standing rule to check the Secure Vault list before any sign-in card goes to the user. It holds NO passwords, codes, or credential values of any kind — the Secure Vault is the only credential store, and no credential value ever goes in this repo. Note the Sketchfab warning in the registry: its saved password is rejected by the site; use Continue with Google there and do not retry the saved password.

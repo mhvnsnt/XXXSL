@@ -371,6 +371,14 @@ in the note) · DENIED = struck, never fetch.
 | Petra Kovacs | 1DesignTool | 'Boxer' GLB, 65-bone Mixamo rig | IN_REPO | Working-copy GLB IN REPO: in-game-assets/sources/onedesigntool-boxer-petra/boxer.glb (8,588,288 B). Original zip (1DesignTool-Petra-Kovacs_model.zip) on boss's disk |
 | Holly Kringle | Grab3D (CC0 1.0) | 'Mrs. Claus' — slim zip 57,567,292 B on boss's disk; FULL formats zip 173,489,111 B (SHA-256 c49fd8aa…) was staged at /root/holly on another machine, not here | BOSS_DISK_ONLY | Registry OWNED — file in downloads/ on the boss's machine; not on this VM, not in the repo. Next step is a copy from his machine (or a re-download inside the signed-in source run). |
 
+### §22 CGTrader free assets (OWNED)
+
+Free CGTrader downloads claimed by the free-claim sweep (account Fmmgmars, $0.00 each), landed as pieces + manifest under binaries-pieces/binaries-pieces/<slug>/.
+
+| Girl | Source + maker | Original model | State | Evidence / next step |
+|---|---|---|---|---|
+| Stylized Female Character ("Freya") | CGTrader · KATANA2070 | Stylized Female Character Game Ready Free | IN_REPO | Landed 2026-12-09 as binaries-pieces/binaries-pieces/stylized-female-katana2070/ (RAR 62,292,547 B, 3 pieces + manifest, sha256 6cf9f264578130f48612c730d04c5e5878128d6cc182f5d304272e8b932e78ab). Archive holds Blend/Freya.blend (85,475,528 B): rigged, animated low-poly stylized female. CGTrader Royalty Free, $0. D0 file check (bare/anatomy) still owed before any signing talk. |
+
 ### §17 IN FLIGHT — Batch D, direct-route SmutBase run
 
 | Girl | Source + maker | Original model | State | Evidence / next step |

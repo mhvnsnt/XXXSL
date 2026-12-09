@@ -1,0 +1,76 @@
+=== recovery group 3dassets-cleats ===
+recovery-3dassets-cleats manifest -> fdc9bf06ee92
+recovery-3dassets-cleats batch x1 -> 418d2318c3ab (1/1)
+- **Recovery library: 3dassets-cleats (1 files)** (`recovery-3dassets-cleats`): 1 pieces, 60116 bytes total. Commits: fdc9bf06ee92, 418d2318c3ab. Verified: YES — all 2 files size-match; manifest sha verified
+=== recovery group 3dassets-hockey-gloves ===
+recovery-3dassets-hockey-gloves manifest -> 470bff6bbc3c
+recovery-3dassets-hockey-gloves batch x1 -> 7241ea7cb5dd (1/1)
+- **Recovery library: 3dassets-hockey-gloves (1 files)** (`recovery-3dassets-hockey-gloves`): 1 pieces, 77384 bytes total. Commits: 470bff6bbc3c, 7241ea7cb5dd. Verified: YES — all 2 files size-match; manifest sha verified
+=== recovery group 3dassets-knee-elbow-pads ===
+recovery-3dassets-knee-elbow-pads manifest -> 47e315af628e
+recovery-3dassets-knee-elbow-pads batch x1 -> 8be52b9b9113 (1/1)
+- **Recovery library: 3dassets-knee-elbow-pads (1 files)** (`recovery-3dassets-knee-elbow-pads`): 1 pieces, 28740 bytes total. Commits: 47e315af628e, 8be52b9b9113. Verified: YES — all 2 files size-match; manifest sha verified
+=== recovery group 3dassets-mouthguard ===
+recovery-3dassets-mouthguard manifest -> 0aa22b799722
+recovery-3dassets-mouthguard batch x1 -> fffeeef8e9c0 (1/1)
+- **Recovery library: 3dassets-mouthguard (1 files)** (`recovery-3dassets-mouthguard`): 1 pieces, 11588 bytes total. Commits: 0aa22b799722, fffeeef8e9c0. Verified: YES — all 2 files size-match; manifest sha verified
+=== recovery group 3dassets-receiver-gloves ===
+recovery-3dassets-receiver-gloves manifest -> c775070dc3eb
+recovery-3dassets-receiver-gloves batch x1 -> e390aa3603cf (1/1)
+- **Recovery library: 3dassets-receiver-gloves (1 files)** (`recovery-3dassets-receiver-gloves`): 1 pieces, 8732 bytes total. Commits: c775070dc3eb, e390aa3603cf. Verified: YES — all 2 files size-match; manifest sha verified
+=== recovery group 3dassets-shin-guards ===
+=== recovery group 3dassets-cleats ===
+=== recovery group 3dassets-hockey-gloves ===
+=== recovery group 3dassets-knee-elbow-pads ===
+=== recovery group 3dassets-mouthguard ===
+=== recovery group 3dassets-receiver-gloves ===
+=== recovery group 3dassets-shin-guards ===
+- **Recovery library: 3dassets-shin-guards (1 files)** (`recovery-3dassets-shin-guards`): MANIFEST FAILED
+=== recovery group 3dassets-shoulder-pads ===
+Traceback (most recent call last):
+  File "/home/hatch/workspace/xxxsl-binpush/work/run_all.py", line 222, in <module>
+    main()
+  File "/home/hatch/workspace/xxxsl-binpush/work/run_all.py", line 202, in main
+    do_recovery_group(group, groups[group], state)
+  File "/home/hatch/workspace/xxxsl-binpush/work/run_all.py", line 138, in do_recovery_group
+    sha, err = push_retry([f'binaries-chunks/{slug}/manifest.json'],
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/xxxsl-binpush/work/run_all.py", line 33, in push_retry
+    sha, err = push(relpaths, message)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/xxxsl-binpush/work/run_all.py", line 28, in push
+    rc, out, err = drive.run(cmd, timeout=420)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/xxxsl-binpush/work/drive.py", line 26, in run
+    p = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 2116, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/usr/lib/python3.12/subprocess.py", line 1253, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['/opt/hatch/bin/github', 'push-files', '--owner', 'mhvnsnt', '--repo', 'XXXSL', '--branch', 'main', '--message', 'Binary liberation stage 2: manifest for recovery-3dassets-shoulder-pads', '--source-dir', '/home/hatch/workspace/xxxsl-binpush', '--paths-file', '/home/hatch/workspace/xxxsl-binpush/work/paths.bin']' timed out after 420 seconds
+##### PASS 1 (complete 5/44) #####
+=== recovery group 3dassets-cleats ===
+=== recovery group 3dassets-hockey-gloves ===
+=== recovery group 3dassets-knee-elbow-pads ===
+=== recovery group 3dassets-mouthguard ===
+=== recovery group 3dassets-receiver-gloves ===
+=== recovery group 3dassets-shin-guards ===
+- **Recovery library: 3dassets-shin-guards (1 files)** (`recovery-3dassets-shin-guards`): MANIFEST FAILED
+=== recovery group 3dassets-shoulder-pads ===
+- **Recovery library: 3dassets-shoulder-pads (1 files)** (`recovery-3dassets-shoulder-pads`): MANIFEST FAILED
+=== recovery group 3dassets-stadium-helmet ===
+- **Recovery library: 3dassets-stadium-helmet (1 files)** (`recovery-3dassets-stadium-helmet`): MANIFEST FAILED
+=== recovery group ashlane-footwear ===
+- **Recovery library: ashlane-footwear (8 files)** (`recovery-ashlane-footwear`): MANIFEST FAILED
+=== recovery group ashlane-gloves ===
+- **Recovery library: ashlane-gloves (8 files)** (`recovery-ashlane-gloves`): MANIFEST FAILED
+=== recovery group ashlane-hair ===
+- **Recovery library: ashlane-hair (4 files)** (`recovery-ashlane-hair`): MANIFEST FAILED
+=== recovery group ashlane-hoods ===

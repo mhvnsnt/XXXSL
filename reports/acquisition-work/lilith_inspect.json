@@ -1,0 +1,717 @@
+{
+ "file": "/home/hatch/workspace/xxxsl-acquisition/lilith/Lilith_V2.0.blend",
+ "objects": [
+  {
+   "name": "Area",
+   "type": "LIGHT"
+  },
+  {
+   "name": "Area.001",
+   "type": "LIGHT"
+  },
+  {
+   "name": "Area.002",
+   "type": "LIGHT"
+  },
+  {
+   "name": "Area.003",
+   "type": "LIGHT"
+  },
+  {
+   "name": "Area.004",
+   "type": "LIGHT"
+  },
+  {
+   "name": "body_Original",
+   "type": "MESH",
+   "verts": 13150,
+   "polys": 13699,
+   "materials": [
+    "orig_Body"
+   ],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "MIRROR"
+   ]
+  },
+  {
+   "name": "Camera",
+   "type": "CAMERA"
+  },
+  {
+   "name": "Camera.001",
+   "type": "CAMERA"
+  },
+  {
+   "name": "GZM_Ball",
+   "type": "EMPTY"
+  },
+  {
+   "name": "GZM_Ball010End",
+   "type": "MESH",
+   "verts": 26,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_Ball025",
+   "type": "MESH",
+   "verts": 26,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_Ball025End",
+   "type": "MESH",
+   "verts": 26,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_Circle",
+   "type": "EMPTY"
+  },
+  {
+   "name": "GZM_Circle025",
+   "type": "MESH",
+   "verts": 38,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_CircleChest",
+   "type": "MESH",
+   "verts": 68,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_CircleHips",
+   "type": "MESH",
+   "verts": 68,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_CircleSpine",
+   "type": "MESH",
+   "verts": 68,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_Cone",
+   "type": "EMPTY"
+  },
+  {
+   "name": "GZM_CrownHips",
+   "type": "MESH",
+   "verts": 64,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_Cube",
+   "type": "EMPTY"
+  },
+  {
+   "name": "GZM_Cube025",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_Ellipse",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_FaceHead",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_FaceJaw",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_Foot",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_FootIK",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_FootRev",
+   "type": "MESH",
+   "verts": 4,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_Gaze",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_Hand",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_HandIK",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_Head",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_Jaw",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_Knuckle",
+   "type": "MESH",
+   "verts": 18,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_LoLid",
+   "type": "MESH",
+   "verts": 12,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_Master",
+   "type": "MESH",
+   "verts": 43,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_Neck",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_Pectoral",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_Root",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_Shoulder",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_Toe",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_ToeRev",
+   "type": "MESH",
+   "verts": 4,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_Tongue",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GZM_UpLid",
+   "type": "MESH",
+   "verts": 12,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "Lilith_Body_Fem",
+   "type": "MESH",
+   "verts": 24339,
+   "polys": 25724,
+   "materials": [
+    "Head",
+    "Torso",
+    "Legs",
+    "Arms",
+    "Nails",
+    "Tearduckts"
+   ],
+   "shape_keys": [
+    "Basic",
+    "DAZ",
+    "Thin_Shape",
+    "Top_Squish_THICC",
+    "PHMBrowCompression_HD_div2",
+    "ePHMCheekCreaseL",
+    "ePHMCheekCreaseR",
+    "PHMCheeksDimpleCreaseL_HD_div2",
+    "PHMCheeksDimpleCreaseR_HD_div2",
+    "PHMNoseCompression_HD_div2",
+    "eJCMAfraid_HD_div2",
+    "eJCMAngry_HD_div2",
+    "eJCMFlirting_HD_div2",
+    "eJCMFrown_HD_div2",
+    "eJCMShock_HD_div2",
+    "eJCMSmileFullFace_HD_div2",
+    "eJCMSmileOpenFullFace_HD_div2",
+    "eJCMSurprise_HD_div2",
+    "pPBMlBreastsFlatten",
+    "pPBMlBreastsHangForward",
+    "pPBMrBreastsFlatten",
+    "pPBMrBreastsHangForward"
+   ],
+   "vertex_groups_count": 194,
+   "parent": "Lilith_RIG",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Lilith_Body_Futa",
+   "type": "MESH",
+   "verts": 24401,
+   "polys": 25792,
+   "materials": [
+    "Head",
+    "Torso",
+    "Dick",
+    "Legs",
+    "Arms",
+    "Nails",
+    "Tearduckts"
+   ],
+   "shape_keys": [
+    "Basic",
+    "DONOTDELETE",
+    "Thin_Shape",
+    "Top_Squish_THICC",
+    "PHMBrowCompression_HD_div2",
+    "ePHMCheekCreaseL",
+    "ePHMCheekCreaseR",
+    "PHMCheeksDimpleCreaseL_HD_div2",
+    "PHMCheeksDimpleCreaseR_HD_div2",
+    "PHMNoseCompression_HD_div2",
+    "eJCMAfraid_HD_div2",
+    "eJCMAngry_HD_div2",
+    "eJCMFlirting_HD_div2",
+    "eJCMFrown_HD_div2",
+    "eJCMShock_HD_div2",
+    "eJCMSmileFullFace_HD_div2",
+    "eJCMSmileOpenFullFace_HD_div2",
+    "eJCMSurprise_HD_div2",
+    "pPBMlBreastsFlatten",
+    "pPBMlBreastsHangForward",
+    "pPBMrBreastsFlatten",
+    "pPBMrBreastsHangForward"
+   ],
+   "vertex_groups_count": 209,
+   "parent": "Lilith_RIG",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "Lilith_Corset",
+   "type": "MESH",
+   "verts": 10543,
+   "polys": 11322,
+   "materials": [
+    "Metal"
+   ],
+   "shape_keys": [
+    "Basis",
+    "SurfaceDeform"
+   ],
+   "vertex_groups_count": 14,
+   "parent": "Lilith_RIG",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Lilith_Eyelashes",
+   "type": "MESH",
+   "verts": 284,
+   "polys": 198,
+   "materials": [
+    "mat_28"
+   ],
+   "vertex_groups_count": 194,
+   "parent": "Lilith_RIG",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Lilith_Eyes",
+   "type": "MESH",
+   "verts": 2056,
+   "polys": 2176,
+   "materials": [
+    "Eyes.001",
+    "Eyeglass"
+   ],
+   "vertex_groups_count": 2,
+   "parent": "Lilith_RIG",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Lilith_Gown",
+   "type": "MESH",
+   "verts": 1862,
+   "polys": 1738,
+   "materials": [
+    "Gown"
+   ],
+   "shape_keys": [
+    "Basis",
+    "SurfaceDeform"
+   ],
+   "vertex_groups_count": 15,
+   "parent": "Lilith_RIG",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Lilith_Loincloth",
+   "type": "MESH",
+   "verts": 1691,
+   "polys": 1888,
+   "materials": [
+    "Cloth"
+   ],
+   "shape_keys": [
+    "Basis",
+    "SurfaceDeform"
+   ],
+   "vertex_groups_count": 8,
+   "parent": "Lilith_RIG",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Lilith_Mouth",
+   "type": "MESH",
+   "verts": 973,
+   "polys": 1201,
+   "materials": [
+    "Mouth"
+   ],
+   "vertex_groups_count": 6,
+   "parent": "Lilith_RIG",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Lilith_RIG",
+   "type": "ARMATURE"
+  },
+  {
+   "name": "Lilith_Shoulderpads",
+   "type": "MESH",
+   "verts": 3208,
+   "polys": 3236,
+   "materials": [
+    "Metal",
+    "Cloth"
+   ],
+   "shape_keys": [
+    "Basis",
+    "SurfaceDeform"
+   ],
+   "vertex_groups_count": 4,
+   "parent": "Lilith_RIG",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Lilith_Sleeves",
+   "type": "MESH",
+   "verts": 2072,
+   "polys": 2274,
+   "materials": [
+    "Cloth",
+    "Metal"
+   ],
+   "shape_keys": [
+    "Basis",
+    "SurfaceDeform"
+   ],
+   "vertex_groups_count": 7,
+   "parent": "Lilith_RIG",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Lilith_Spine",
+   "type": "MESH",
+   "verts": 4155,
+   "polys": 3988,
+   "materials": [
+    "orig_Body"
+   ],
+   "shape_keys": [
+    "Basis",
+    "SurfaceDeform"
+   ],
+   "vertex_groups_count": 194,
+   "parent": "Lilith_RIG",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Lilith_Tail",
+   "type": "MESH",
+   "verts": 7812,
+   "polys": 8973,
+   "materials": [
+    "orig_Body"
+   ],
+   "shape_keys": [
+    "Basis",
+    "SurfaceDeform"
+   ],
+   "vertex_groups_count": 16,
+   "parent": "Lilith_RIG",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Lilith_Top",
+   "type": "MESH",
+   "verts": 2457,
+   "polys": 2324,
+   "materials": [
+    "Top"
+   ],
+   "shape_keys": [
+    "Basis",
+    "SurfaceDeform"
+   ],
+   "vertex_groups_count": 15,
+   "parent": "Lilith_RIG",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Lilith_Veil_Head",
+   "type": "MESH",
+   "verts": 1034,
+   "polys": 882,
+   "materials": [
+    "Cloth"
+   ],
+   "vertex_groups_count": 5,
+   "parent": "Lilith_RIG",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Lilith_Veil_Shoulders",
+   "type": "MESH",
+   "verts": 693,
+   "polys": 638,
+   "materials": [
+    "Cloth"
+   ],
+   "shape_keys": [
+    "Basis",
+    "SurfaceDeform"
+   ],
+   "vertex_groups_count": 12,
+   "parent": "Lilith_RIG",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Lilith_Wings",
+   "type": "MESH",
+   "verts": 22388,
+   "polys": 28073,
+   "materials": [
+    "Wings"
+   ],
+   "shape_keys": [
+    "Basis",
+    "SurfaceDeform"
+   ],
+   "vertex_groups_count": 45,
+   "parent": "Lilith_RIG",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Sun",
+   "type": "LIGHT"
+  }
+ ],
+ "armatures": [
+  {
+   "name": "Lilith_RIG",
+   "bone_count": 697,
+   "bones_sample": [
+    "master",
+    "hip",
+    "spine",
+    "spine.twk",
+    "R_Flap",
+    "L_Flap",
+    "Loincloth",
+    "Loincloth.001",
+    "Loincloth.002",
+    "Loincloth.003",
+    "Loincloth.004",
+    "Loincloth.005",
+    "Loincloth.006",
+    "Bone",
+    "Bone.001",
+    "Bone.002",
+    "Bone.003",
+    "Bone.004",
+    "Bone.005",
+    "Bone.006",
+    "Bone.007",
+    "Bone.008",
+    "Bone.009",
+    "Bone.010",
+    "Bone.011",
+    "Bone.012",
+    "Bone.013",
+    "spine-1",
+    "spine-1.twk",
+    "R_Flap.002",
+    "L_Flap.002",
+    "R_Flap.003",
+    "R_Flap.004",
+    "L_Flap.003",
+    "L_Flap.004",
+    "R_Flap.001",
+    "L_Flap.001",
+    "chest",
+    "chest.twk",
+    "lPectoral(drv)"
+   ],
+   "has_root": true
+  }
+ ],
+ "collections": [
+  "Clothes",
+  "Lilith_v1.0",
+  "Main Body",
+  "Scene",
+  "WGT"
+ ],
+ "actions": [],
+ "images_count": 63
+}

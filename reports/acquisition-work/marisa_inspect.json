@@ -1,0 +1,521 @@
+{
+ "file": "/home/hatch/workspace/xxxsl-acquisition/marisa/SF6_Marisa_v1.0.blend",
+ "objects": [
+  {
+   "name": "0.Body.Female",
+   "type": "MESH",
+   "verts": 23399,
+   "polys": 23601,
+   "materials": [
+    "Body"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Costume1",
+    "Costume2",
+    "AnusOpen",
+    "VaginaOpen"
+   ],
+   "vertex_groups_count": 450,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE",
+    "MASK",
+    "SUBSURF",
+    "TRIANGULATE"
+   ]
+  },
+  {
+   "name": "0.Body.Futa",
+   "type": "MESH",
+   "verts": 23490,
+   "polys": 23681,
+   "materials": [
+    "Body",
+    "Cock"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Costume1",
+    "Costume2",
+    "AnusOpen"
+   ],
+   "vertex_groups_count": 450,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE",
+    "MASK",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "0.Eyebrows",
+   "type": "MESH",
+   "verts": 1152,
+   "polys": 772,
+   "materials": [
+    "esf_Hair01"
+   ],
+   "vertex_groups_count": 13,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "0.EyeLash",
+   "type": "MESH",
+   "verts": 1340,
+   "polys": 1108,
+   "materials": [
+    "esf_EyeLash00"
+   ],
+   "vertex_groups_count": 42,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "0.Eyes",
+   "type": "MESH",
+   "verts": 948,
+   "polys": 1792,
+   "materials": [
+    "esf_Eye00"
+   ],
+   "vertex_groups_count": 4,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "0.EyeShadow",
+   "type": "MESH",
+   "verts": 84,
+   "polys": 104,
+   "materials": [
+    "esf_EyeShadow00"
+   ],
+   "vertex_groups_count": 18,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "0.EyeTear",
+   "type": "MESH",
+   "verts": 414,
+   "polys": 672,
+   "materials": [
+    "esf_EyeTear00"
+   ],
+   "vertex_groups_count": 26,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "0.Head",
+   "type": "MESH",
+   "verts": 9513,
+   "polys": 10117,
+   "materials": [
+    "esf_Head00"
+   ],
+   "vertex_groups_count": 118,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "0.Mouth",
+   "type": "MESH",
+   "verts": 5204,
+   "polys": 9395,
+   "materials": [
+    "esf_Mouth00"
+   ],
+   "vertex_groups_count": 6,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "1.Footwear",
+   "type": "MESH",
+   "verts": 4640,
+   "polys": 3777,
+   "materials": [
+    "esf_Costume00",
+    "esf_Costume01"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Key 1"
+   ],
+   "vertex_groups_count": 154,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "1.Gloves",
+   "type": "MESH",
+   "verts": 11952,
+   "polys": 9684,
+   "materials": [
+    "esf_Costume00",
+    "esf_Costume01"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Key 1"
+   ],
+   "vertex_groups_count": 154,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "1.Hair",
+   "type": "MESH",
+   "verts": 28544,
+   "polys": 16174,
+   "materials": [
+    "esf_Hair01"
+   ],
+   "vertex_groups_count": 16,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "1.Pants",
+   "type": "MESH",
+   "verts": 3484,
+   "polys": 2900,
+   "materials": [
+    "esf_Costume00"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Key 1"
+   ],
+   "vertex_groups_count": 25,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "1.Skirt",
+   "type": "MESH",
+   "verts": 5494,
+   "polys": 5382,
+   "materials": [
+    "esf_Costume01",
+    "esf_Costume00"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Key 1"
+   ],
+   "vertex_groups_count": 1,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "1.Top",
+   "type": "MESH",
+   "verts": 15223,
+   "polys": 15480,
+   "materials": [
+    "esf_Costume00",
+    "esf_Costume01"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Key 1"
+   ],
+   "vertex_groups_count": 154,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "2.Belt",
+   "type": "MESH",
+   "verts": 1845,
+   "polys": 1884,
+   "materials": [
+    "ClothB_Belt"
+   ],
+   "shape_keys": [
+    "Basis",
+    "SurfaceDeform"
+   ],
+   "vertex_groups_count": 56,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "2.Glasses",
+   "type": "MESH",
+   "verts": 4702,
+   "polys": 6728,
+   "materials": [
+    "ClothB_Glasses"
+   ],
+   "vertex_groups_count": 1,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "2.Hair",
+   "type": "MESH",
+   "verts": 34195,
+   "polys": 15132,
+   "materials": [
+    "esf_Hair01"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Key 1"
+   ],
+   "vertex_groups_count": 65,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "2.Jacket",
+   "type": "MESH",
+   "verts": 12662,
+   "polys": 13130,
+   "materials": [
+    "ClothA_Jacket",
+    "ClothB_Jewels"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Key 1"
+   ],
+   "vertex_groups_count": 226,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "2.Jewels",
+   "type": "MESH",
+   "verts": 13970,
+   "polys": 14595,
+   "materials": [
+    "ClothB_Jewels",
+    "ClothA_Shirt"
+   ],
+   "shape_keys": [
+    "Basis"
+   ],
+   "vertex_groups_count": 131,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "2.Mocassini",
+   "type": "MESH",
+   "verts": 1830,
+   "polys": 1928,
+   "materials": [
+    "ClothB_Mocassini"
+   ],
+   "shape_keys": [
+    "Basis"
+   ],
+   "vertex_groups_count": 56,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "2.Scarf",
+   "type": "MESH",
+   "verts": 10558,
+   "polys": 11854,
+   "materials": [
+    "ClothB_Scarf"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Key 1"
+   ],
+   "vertex_groups_count": 84,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "2.Shirt",
+   "type": "MESH",
+   "verts": 9883,
+   "polys": 11163,
+   "materials": [
+    "ClothA_Shirt",
+    "ClothB_Jewels"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Key 1"
+   ],
+   "vertex_groups_count": 283,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "2.Trousers",
+   "type": "MESH",
+   "verts": 4457,
+   "polys": 4481,
+   "materials": [
+    "ClothB_Pants"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Key 1"
+   ],
+   "vertex_groups_count": 59,
+   "parent": "Rig.Body",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Area",
+   "type": "LIGHT"
+  },
+  {
+   "name": "Area.001",
+   "type": "LIGHT"
+  },
+  {
+   "name": "Area.002",
+   "type": "LIGHT"
+  },
+  {
+   "name": "Camera",
+   "type": "CAMERA"
+  },
+  {
+   "name": "Plane",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 37,
+   "materials": [
+    "Material"
+   ],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "Rig.Body",
+   "type": "ARMATURE"
+  }
+ ],
+ "armatures": [
+  {
+   "name": "Rig.Body",
+   "bone_count": 877,
+   "bones_sample": [
+    "C_Spine1",
+    "C_Hip",
+    "L_Pelvis2_HJ_01",
+    "L_Pelvis2_HJ_02",
+    "L_Pelvis4_HJ_04",
+    "L_Pelvis4_HJ_05",
+    "L_Pelvis4_HJ_01",
+    "L_Pelvis4_HJ_02",
+    "R_Hip",
+    "R_Hip_HJ_02",
+    "R_Hip_HJ",
+    "R_Pelvis2_HJ_01",
+    "R_Pelvis2_HJ_02",
+    "R_Pelvis4_HJ_01",
+    "R_Pelvis4_HJ_02",
+    "R_Pelvis4_HJ_04",
+    "R_Pelvis4_HJ_05",
+    "R_Thigh",
+    "R_Thigh_rotY_HJ",
+    "R_Thigh_rotY_HJ1",
+    "R_Thigh_rotY_00_00",
+    "R_Thigh_rotY_HJ2",
+    "R_Thigh_rotY_01_00",
+    "R_Knee",
+    "R_Foot",
+    "R_Ankle",
+    "R_Foot_back_HJ_01",
+    "R_Foot_back_HJ_02",
+    "R_Metatarsal",
+    "R_Toe",
+    "R_Footindex",
+    "R_Footindex1",
+    "R_Footindex2",
+    "R_Footmiddle",
+    "R_Footmiddle1",
+    "R_Footmiddle2",
+    "R_Innerfoot",
+    "R_Innerfoot2",
+    "R_Footthumb",
+    "R_Footthumb1"
+   ],
+   "has_root": true
+  }
+ ],
+ "collections": [
+  "Base",
+  "Costume 1",
+  "Costume 2",
+  "Hair",
+  "Marisa",
+  "Scene"
+ ],
+ "actions": [
+  "CameraAction",
+  "CameraAction.001",
+  "PlaneAction"
+ ],
+ "images_count": 36
+}

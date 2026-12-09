@@ -1,0 +1,4894 @@
+{
+ "file": "/home/hatch/workspace/xxxsl-acquisition/midna/3D/Midna-2.3.blend",
+ "objects": [
+  {
+   "name": "3 Point Color",
+   "type": "EMPTY"
+  },
+  {
+   "name": "Area 1",
+   "type": "LIGHT",
+   "parent": "3 Point Color"
+  },
+  {
+   "name": "Area 1_Mesh",
+   "type": "MESH",
+   "verts": 550,
+   "polys": 514,
+   "materials": [
+    "Studio_Light_01"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Sphere",
+    "Disk",
+    "Plane",
+    "Sun"
+   ],
+   "vertex_groups_count": 0,
+   "parent": "Area 1"
+  },
+  {
+   "name": "Area 1_Target",
+   "type": "EMPTY",
+   "parent": "3 Point Color"
+  },
+  {
+   "name": "Area 2",
+   "type": "LIGHT",
+   "parent": "3 Point Color"
+  },
+  {
+   "name": "Area 2_Mesh",
+   "type": "MESH",
+   "verts": 550,
+   "polys": 514,
+   "materials": [
+    "Studio_Light_02"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Sphere",
+    "Disk",
+    "Plane",
+    "Sun"
+   ],
+   "vertex_groups_count": 0,
+   "parent": "Area 2"
+  },
+  {
+   "name": "Area 2_Target",
+   "type": "EMPTY",
+   "parent": "3 Point Color"
+  },
+  {
+   "name": "Breasts_Cage",
+   "type": "MESH",
+   "verts": 98,
+   "polys": 96,
+   "materials": [],
+   "vertex_groups_count": 355,
+   "parent": "Midna.rig",
+   "modifiers": [
+    "MIRROR",
+    "ARMATURE",
+    "SUBSURF",
+    "CLOTH"
+   ]
+  },
+  {
+   "name": "Butt_Cage",
+   "type": "MESH",
+   "verts": 98,
+   "polys": 94,
+   "materials": [],
+   "vertex_groups_count": 355,
+   "parent": "Midna.rig",
+   "modifiers": [
+    "MIRROR",
+    "ARMATURE",
+    "SUBSURF",
+    "CLOTH"
+   ]
+  },
+  {
+   "name": "B\u00e9zierCircle",
+   "type": "MESH",
+   "verts": 96,
+   "polys": 48,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "B\u00e9zierCircle.001",
+   "type": "MESH",
+   "verts": 96,
+   "polys": 48,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "B\u00e9zierCircle.002",
+   "type": "CURVE"
+  },
+  {
+   "name": "B\u00e9zierCircle.003",
+   "type": "CURVE"
+  },
+  {
+   "name": "B\u00e9zierCircle.004",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 1,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "B\u00e9zierCircle.005",
+   "type": "CURVE"
+  },
+  {
+   "name": "B\u00e9zierCircle.006",
+   "type": "CURVE"
+  },
+  {
+   "name": "Circle",
+   "type": "MESH",
+   "verts": 26,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "Circle.002",
+   "type": "MESH",
+   "verts": 12,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "Cloth-Warp",
+   "type": "EMPTY",
+   "parent": "Midna.rig"
+  },
+  {
+   "name": "Crown-Warp",
+   "type": "EMPTY",
+   "parent": "Midna.rig"
+  },
+  {
+   "name": "CS-Anus",
+   "type": "MESH",
+   "verts": 12,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-Belly",
+   "type": "MESH",
+   "verts": 12,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-Blush",
+   "type": "MESH",
+   "verts": 12,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-Breast.L",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-Breast.R",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-Butt.L",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-Butt.R",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-Cone",
+   "type": "MESH",
+   "verts": 7,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-Crown",
+   "type": "MESH",
+   "verts": 714,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-Crown.001",
+   "type": "MESH",
+   "verts": 23,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "MIRROR"
+   ]
+  },
+  {
+   "name": "CS-FootSphere",
+   "type": "MESH",
+   "verts": 30,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-HairCRTL",
+   "type": "MESH",
+   "verts": 37,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-HairHand",
+   "type": "MESH",
+   "verts": 12,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-HairPins",
+   "type": "MESH",
+   "verts": 24,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-Heel.L",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-Heel.R",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-Shirt",
+   "type": "MESH",
+   "verts": 12,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-Sphere",
+   "type": "MESH",
+   "verts": 18,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-Toes",
+   "type": "MESH",
+   "verts": 12,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-Vag1",
+   "type": "MESH",
+   "verts": 12,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-Vag2",
+   "type": "MESH",
+   "verts": 12,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-VagHole",
+   "type": "MESH",
+   "verts": 12,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-Vaghole",
+   "type": "MESH",
+   "verts": 24,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-VagMaster",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS-Warp",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS1",
+   "type": "MESH",
+   "verts": 12,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS2",
+   "type": "MESH",
+   "verts": 12,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS_Handles",
+   "type": "MESH",
+   "verts": 18,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "CS_Handles.001",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "Dolly_Camera",
+   "type": "CAMERA",
+   "parent": "Dolly_Rig"
+  },
+  {
+   "name": "Dolly_Rig",
+   "type": "ARMATURE"
+  },
+  {
+   "name": "Eevee Shadow Catcher",
+   "type": "EMPTY"
+  },
+  {
+   "name": "EmptyBlush",
+   "type": "EMPTY",
+   "parent": "Midna.rig"
+  },
+  {
+   "name": "Ground",
+   "type": "MESH",
+   "verts": 4,
+   "polys": 1,
+   "materials": [
+    "Ground"
+   ],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "COLLISION",
+    "PARTICLE_SYSTEM"
+   ]
+  },
+  {
+   "name": "Midna-body",
+   "type": "MESH",
+   "verts": 16560,
+   "polys": 16557,
+   "materials": [
+    "Midna-Body"
+   ],
+   "shape_keys": [
+    "Basis",
+    "GenitalsAdjust",
+    "ButtRound",
+    "No nipple shape",
+    "ToeNails",
+    "Long Nails",
+    "Elbow.L",
+    "Elbow.R",
+    "Knee.L",
+    "Knee.R",
+    "VagOpeness",
+    "Big Belly"
+   ],
+   "vertex_groups_count": 246,
+   "parent": "Midna.rig",
+   "modifiers": [
+    "ARMATURE",
+    "SURFACE_DEFORM",
+    "SURFACE_DEFORM",
+    "CORRECTIVE_SMOOTH",
+    "COLLISION",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Midna-body_COL",
+   "type": "MESH",
+   "verts": 10214,
+   "polys": 10129,
+   "materials": [
+    "Midna-Body"
+   ],
+   "shape_keys": [
+    "Basis",
+    "GenitalsAdjust",
+    "ButtRound",
+    "ToeNails",
+    "Long Nails",
+    "Elbow.L",
+    "Elbow.R",
+    "Knee.L",
+    "Knee.R"
+   ],
+   "vertex_groups_count": 243,
+   "parent": "Midna.rig",
+   "modifiers": [
+    "ARMATURE",
+    "CORRECTIVE_SMOOTH",
+    "COLLISION"
+   ]
+  },
+  {
+   "name": "Midna-Crown",
+   "type": "MESH",
+   "verts": 9055,
+   "polys": 7266,
+   "materials": [
+    "Midna-Crown"
+   ],
+   "vertex_groups_count": 1,
+   "parent": "Midna.rig",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "Midna-Eyebrows",
+   "type": "MESH",
+   "verts": 66,
+   "polys": 40,
+   "materials": [
+    "Midna-Body"
+   ],
+   "shape_keys": [
+    "Basis",
+    "knee fat L",
+    "knee fat R",
+    "elbow L",
+    "elbow R",
+    "big nails",
+    "No nipple shape",
+    "BreastPress",
+    "ButtRound"
+   ],
+   "vertex_groups_count": 8,
+   "parent": "Midna.rig",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF",
+    "SOLIDIFY"
+   ]
+  },
+  {
+   "name": "Midna-hair-bangs-low",
+   "type": "MESH",
+   "verts": 1195,
+   "polys": 1141,
+   "materials": [
+    "Midna-Hair"
+   ],
+   "vertex_groups_count": 31,
+   "parent": "Midna.rig",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Midna-hair-bangs-Up",
+   "type": "MESH",
+   "verts": 728,
+   "polys": 688,
+   "materials": [
+    "Midna-Hair"
+   ],
+   "vertex_groups_count": 24,
+   "parent": "Midna.rig",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Midna-hair_hand-long",
+   "type": "MESH",
+   "verts": 2082,
+   "polys": 2016,
+   "materials": [
+    "Midna-Hair"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Pointy",
+    "RealHand"
+   ],
+   "vertex_groups_count": 47,
+   "parent": "Midna.rig",
+   "modifiers": [
+    "ARMATURE",
+    "CORRECTIVE_SMOOTH",
+    "CORRECTIVE_SMOOTH",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Midna-hair_hand-short",
+   "type": "MESH",
+   "verts": 916,
+   "polys": 850,
+   "materials": [
+    "Midna-Hair"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Ponity",
+    "RealHand"
+   ],
+   "vertex_groups_count": 24,
+   "parent": "Midna.rig",
+   "modifiers": [
+    "ARMATURE",
+    "CORRECTIVE_SMOOTH",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Midna-hair_pin-long",
+   "type": "MESH",
+   "verts": 74,
+   "polys": 72,
+   "materials": [
+    "Midna-Crown"
+   ],
+   "vertex_groups_count": 1,
+   "parent": "Midna.rig",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Midna-hair_pin-low",
+   "type": "MESH",
+   "verts": 74,
+   "polys": 72,
+   "materials": [
+    "Midna-Crown"
+   ],
+   "vertex_groups_count": 1,
+   "parent": "Midna.rig",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Midna-Mouth",
+   "type": "MESH",
+   "verts": 714,
+   "polys": 644,
+   "materials": [
+    "Midna-Mouth"
+   ],
+   "vertex_groups_count": 9,
+   "parent": "Midna.rig",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Midna-Panties",
+   "type": "MESH",
+   "verts": 1279,
+   "polys": 1166,
+   "materials": [
+    "Midna-Underwear"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Big Belly"
+   ],
+   "vertex_groups_count": 331,
+   "parent": "Midna.rig",
+   "modifiers": [
+    "ARMATURE",
+    "SURFACE_DEFORM",
+    "CORRECTIVE_SMOOTH",
+    "SOLIDIFY",
+    "SUBSURF",
+    "COLLISION"
+   ]
+  },
+  {
+   "name": "Midna-Shirt",
+   "type": "MESH",
+   "verts": 4306,
+   "polys": 4206,
+   "materials": [
+    "Midna-Shirt"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Big Belly"
+   ],
+   "vertex_groups_count": 351,
+   "parent": "Midna.rig",
+   "modifiers": [
+    "ARMATURE",
+    "CLOTH",
+    "CORRECTIVE_SMOOTH",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Midna-TinyEye.L",
+   "type": "MESH",
+   "verts": 387,
+   "polys": 376,
+   "materials": [
+    "Tiny Iris 1.3 (Style Red).001",
+    "Tiny Sclera 1.3 (Style Red).001"
+   ],
+   "shape_keys": [
+    "Basis (do not delete)",
+    "Basis Old (do not delete)",
+    "Cornea Bulge",
+    "Iris \u00b7 Grow",
+    "Iris \u00b7 Shrink",
+    "Iris \u00b7 Oval",
+    "Iris \u00b7 Square",
+    "Pupil \u00b7 Size",
+    "Pupil \u00b7 Cat",
+    "Pupil \u00b7 Goat",
+    "Pupil \u00b7 Heart",
+    "Pupil \u00b7 Oval",
+    "Pupil \u00b7 Reptile",
+    "Pupil \u00b7 Square"
+   ],
+   "vertex_groups_count": 3,
+   "parent": "Midna.rig",
+   "modifiers": [
+    "SUBSURF",
+    "MASK"
+   ]
+  },
+  {
+   "name": "Midna-TinyEye.R",
+   "type": "MESH",
+   "verts": 387,
+   "polys": 376,
+   "materials": [
+    "Tiny Iris 1.3 (Style Red).001",
+    "Tiny Sclera 1.3 (Style Red).001"
+   ],
+   "shape_keys": [
+    "Basis (do not delete)",
+    "Basis Old (do not delete)",
+    "Cornea Bulge",
+    "Iris \u00b7 Grow",
+    "Iris \u00b7 Shrink",
+    "Iris \u00b7 Oval",
+    "Iris \u00b7 Square",
+    "Pupil \u00b7 Size",
+    "Pupil \u00b7 Cat",
+    "Pupil \u00b7 Goat",
+    "Pupil \u00b7 Heart",
+    "Pupil \u00b7 Oval",
+    "Pupil \u00b7 Reptile",
+    "Pupil \u00b7 Square"
+   ],
+   "vertex_groups_count": 3,
+   "parent": "Midna.rig",
+   "modifiers": [
+    "SUBSURF",
+    "MASK"
+   ]
+  },
+  {
+   "name": "Midna-TubeTop",
+   "type": "MESH",
+   "verts": 1800,
+   "polys": 1728,
+   "materials": [
+    "Midna-Underwear"
+   ],
+   "shape_keys": [
+    "Basis",
+    "ErectNipples",
+    "Big Belly"
+   ],
+   "vertex_groups_count": 358,
+   "parent": "Midna.rig",
+   "modifiers": [
+    "ARMATURE",
+    "CORRECTIVE_SMOOTH",
+    "SOLIDIFY",
+    "COLLISION",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Midna.rig",
+   "type": "ARMATURE"
+  },
+  {
+   "name": "MouthMask",
+   "type": "EMPTY",
+   "parent": "Midna.rig"
+  },
+  {
+   "name": "Plane",
+   "type": "MESH",
+   "verts": 4,
+   "polys": 1,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "Point",
+   "type": "LIGHT"
+  },
+  {
+   "name": "Point.001",
+   "type": "LIGHT"
+  },
+  {
+   "name": "Point.002",
+   "type": "LIGHT"
+  },
+  {
+   "name": "rig",
+   "type": "ARMATURE"
+  },
+  {
+   "name": "Spot 1",
+   "type": "LIGHT",
+   "parent": "3 Point Color"
+  },
+  {
+   "name": "Spot 1_Mesh",
+   "type": "MESH",
+   "verts": 550,
+   "polys": 514,
+   "materials": [
+    "Studio_Light_03"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Sphere",
+    "Disk",
+    "Plane",
+    "Sun"
+   ],
+   "vertex_groups_count": 0,
+   "parent": "Spot 1"
+  },
+  {
+   "name": "Spot 1_Target",
+   "type": "EMPTY",
+   "parent": "3 Point Color"
+  },
+  {
+   "name": "TwilightSpark",
+   "type": "MESH",
+   "verts": 4,
+   "polys": 1,
+   "materials": [
+    "Material"
+   ],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "Underwear-Warp",
+   "type": "EMPTY",
+   "parent": "Midna.rig"
+  },
+  {
+   "name": "WGT-Aim",
+   "type": "MESH",
+   "verts": 64,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-Camera",
+   "type": "MESH",
+   "verts": 44,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-Camera_Offset",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-Camera_Root",
+   "type": "MESH",
+   "verts": 44,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_index.01.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_index.01.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_index.01.L.002",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_index.01.L.003",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_index.01_master.L",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_index.01_master.L.001",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_index.02.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_index.02.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_index.03.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_index.03.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_middle.01.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_middle.01.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_middle.01.L.002",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_middle.01.L.003",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_middle.01_master.L",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_middle.01_master.L.001",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_middle.02.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_middle.02.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_middle.03.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_middle.03.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_pinky.01.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_pinky.01.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_pinky.01.L.002",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_pinky.01.L.003",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_pinky.01_master.L",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_pinky.01_master.L.001",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_pinky.02.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_pinky.02.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_pinky.03.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_pinky.03.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_ring.01.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_ring.01.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_ring.01.L.002",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_ring.01.L.003",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_ring.01_master.L",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_ring.01_master.L.001",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_ring.02.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_ring.02.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_ring.03.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_ring.03.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_thumb.01.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_thumb.01.L.002",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_thumb.01.L.003",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_thumb.01.L.004",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_thumb.01_master.L.001",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_thumb.01_master.L.002",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_thumb.02.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_f_thumb.02.L.002",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Arm.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Arm.002",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Arm.003",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Arm.004",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Arm.005",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Arm.006",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Arm.007",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Hand-f_pinky.01.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Hand-f_pinky.01.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Hand-f_pinky.01.L.002",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Hand-f_pinky.01.L.003",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Hand-f_pinky.01.L.004",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Hand-f_pinky.01.L.005",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Hand-f_pinky.01.L.006",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Hand-f_pinky.01.L.007",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Hand-f_pinky.01_master.L",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Hand-f_pinky.01_master.L.001",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Hand-f_pinky.01_master.L.002",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Hand-f_pinky.01_master.L.003",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Hand-f_pinky.02.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Hand-f_pinky.02.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Hand-f_pinky.02.L.002",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Hand-f_pinky.02.L.003",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Hand-f_pinky.03.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Hand-f_pinky.03.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Hand-f_pinky.03.L.002",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_Hair_Hand-palm",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "WGT-RIG-Armature_palm",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "WGT-RIG-Armature_palm.001",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "WGT-RIG-Armature_root",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_tweak_Hair_Arm.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_tweak_Hair_Arm.002",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_tweak_Hair_Arm.003",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_tweak_Hair_Arm.004",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_tweak_Hair_Arm.005",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_tweak_Hair_Arm.006",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_tweak_Hair_Arm.007",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-RIG-Armature_tweak_Hair_Arm.008",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_breast.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_Breast.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_Breast.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_Breast.L.002",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_Breast.L.003",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_breast.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_Breast.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_Breast.R.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_Breast.R.002",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_Breast.R.003",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_brow.B.L",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_brow.B.L.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_brow.B.L.002",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_brow.B.L.003",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_brow.B.L.004",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_brow.B.R",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_brow.B.R.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_brow.B.R.002",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_brow.B.R.003",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_brow.B.R.004",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_brow.T.L",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_brow.T.L.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_brow.T.L.002",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_brow.T.L.003",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_brow.T.R",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_brow.T.R.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_brow.T.R.002",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_brow.T.R.003",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_Butt.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_Butt.L.002",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_Butt.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_Butt.R.002",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_cheek.B.L.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_cheek.B.R.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_cheek.T.L.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_cheek.T.R.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_chest",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_chin",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_chin.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_chin.002",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_chin.L",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_chin.R",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_ear.L",
+   "type": "MESH",
+   "verts": 24,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_Ear.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_Ear.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_ear.L.002",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_Ear.L.002",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_ear.L.003",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_ear.L.004",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_ear.R",
+   "type": "MESH",
+   "verts": 24,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_Ear.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_Ear.R.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_ear.R.002",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_Ear.R.002",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_ear.R.003",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_ear.R.004",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_eye.L",
+   "type": "MESH",
+   "verts": 24,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_eye.R",
+   "type": "MESH",
+   "verts": 24,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_eyes",
+   "type": "MESH",
+   "verts": 76,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_index.01.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_index.01.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_index.01.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_index.01.R.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_index.01_master.L",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_index.01_master.R",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_index.02.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_index.02.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_index.03.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_index.03.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_middle.01.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_middle.01.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_middle.01.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_middle.01.R.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_middle.01_master.L",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_middle.01_master.R",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_middle.02.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_middle.02.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_middle.03.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_middle.03.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_pinky.01.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_pinky.01.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_pinky.01.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_pinky.01.R.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_pinky.01_master.L",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_pinky.01_master.R",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_pinky.02.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_pinky.02.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_pinky.03.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_pinky.03.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_ring.01.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_ring.01.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_ring.01.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_ring.01.R.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_ring.01_master.L",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_ring.01_master.R",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_ring.02.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_ring.02.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_ring.03.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_f_ring.03.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_foot_fk.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_foot_fk.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_foot_heel_ik.L",
+   "type": "MESH",
+   "verts": 52,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_foot_heel_ik.R",
+   "type": "MESH",
+   "verts": 52,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_foot_ik.L",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "WGT-rig.001_foot_ik.R",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "WGT-rig.001_foot_spin_ik.L",
+   "type": "MESH",
+   "verts": 52,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_foot_spin_ik.R",
+   "type": "MESH",
+   "verts": 52,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_foot_tweak.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_foot_tweak.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_forearm_fk.L",
+   "type": "MESH",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_forearm_fk.R",
+   "type": "MESH",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_forearm_tweak.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_forearm_tweak.L.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_forearm_tweak.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_forearm_tweak.R.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_hand_fk.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_hand_fk.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_hand_ik.L",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "WGT-rig.001_hand_ik.R",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "WGT-rig.001_hand_tweak.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_hand_tweak.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_head",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_hips",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_jaw",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_jaw.L",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_jaw.L.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_jaw.R",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_jaw.R.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_jaw_master",
+   "type": "MESH",
+   "verts": 20,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lid.B.L",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lid.B.L.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lid.B.L.002",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lid.B.L.003",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lid.B.R",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lid.B.R.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lid.B.R.002",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lid.B.R.003",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lid.T.L",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lid.T.L.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lid.T.L.002",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lid.T.L.003",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lid.T.R",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lid.T.R.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lid.T.R.002",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lid.T.R.003",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lip.B",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lip.B.L.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lip.B.R.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lip.T",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lip.T.L.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lip.T.R.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lips.L",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_lips.R",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_master_eye.L",
+   "type": "MESH",
+   "verts": 4,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_master_eye.R",
+   "type": "MESH",
+   "verts": 4,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_neck",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_nose",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_nose.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_nose.002",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_nose.003",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_nose.004",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_nose.005",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_nose.L",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_nose.L.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_nose.R",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_nose.R.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_nose_master",
+   "type": "MESH",
+   "verts": 4,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_palm.L",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "WGT-rig.001_palm.R",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "WGT-rig.001_root",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_shin_fk.L",
+   "type": "MESH",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_shin_fk.R",
+   "type": "MESH",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_shin_tweak.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_shin_tweak.L.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_shin_tweak.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_shin_tweak.R.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_shoulder.L",
+   "type": "MESH",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_shoulder.R",
+   "type": "MESH",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_spine_fk",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_spine_fk.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_spine_fk.002",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_spine_fk.003",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_teeth.B",
+   "type": "MESH",
+   "verts": 26,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_teeth.T",
+   "type": "MESH",
+   "verts": 26,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_thigh_fk.L",
+   "type": "MESH",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_thigh_fk.R",
+   "type": "MESH",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_thigh_ik.L",
+   "type": "MESH",
+   "verts": 14,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_thigh_ik.R",
+   "type": "MESH",
+   "verts": 14,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_thigh_ik_target.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_thigh_ik_target.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_thigh_parent.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_thigh_parent.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_thigh_tweak.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_thigh_tweak.L.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_thigh_tweak.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_thigh_tweak.R.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_thumb.01.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_thumb.01.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_thumb.01.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_thumb.01.R.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_thumb.01_master.L",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_thumb.01_master.R",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_thumb.02.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_thumb.02.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_thumb.03.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_thumb.03.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_toe_fk.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_toe_fk.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_toe_ik.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_toe_ik.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tongue",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tongue.001",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tongue.002",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tongue.003",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tongue_master",
+   "type": "MESH",
+   "verts": 20,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_torso",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Breast.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Breast.L.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Breast.L.002",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Breast.L.003",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Breast.L.004",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Breast.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Breast.R.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Breast.R.002",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Breast.R.003",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Breast.R.004",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Butt.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Butt.L.002",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Butt.L.003",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Butt.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Butt.R.002",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Butt.R.003",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Ear.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Ear.L.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Ear.L.002",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Ear.L.003",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Ear.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Ear.R.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Ear.R.002",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_Ear.R.003",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_spine",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_spine.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_spine.002",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_spine.003",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_spine.004",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_tweak_spine.005",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_upper_arm_fk.L",
+   "type": "MESH",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_upper_arm_fk.R",
+   "type": "MESH",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_upper_arm_ik.L",
+   "type": "MESH",
+   "verts": 14,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_upper_arm_ik.R",
+   "type": "MESH",
+   "verts": 14,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_upper_arm_ik_target.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_upper_arm_ik_target.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_upper_arm_parent.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_upper_arm_parent.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_upper_arm_tweak.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_upper_arm_tweak.L.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_upper_arm_tweak.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_upper_arm_tweak.R.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_VIS_thigh_ik_pole.L",
+   "type": "MESH",
+   "verts": 2,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_VIS_thigh_ik_pole.R",
+   "type": "MESH",
+   "verts": 2,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_VIS_upper_arm_ik_pole.L",
+   "type": "MESH",
+   "verts": 2,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig.001_VIS_upper_arm_ik_pole.R",
+   "type": "MESH",
+   "verts": 2,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_chest",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_index.01.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_index.01.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_index.01.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_index.01.R.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_index.01_master.L",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_index.01_master.R",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_index.02.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_index.02.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_index.03.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_index.03.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_middle.01.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_middle.01.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_middle.01.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_middle.01.R.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_middle.01_master.L",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_middle.01_master.R",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_middle.02.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_middle.02.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_middle.03.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_middle.03.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_pinky.01.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_pinky.01.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_pinky.01.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_pinky.01.R.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_pinky.01_master.L",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_pinky.01_master.R",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_pinky.02.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_pinky.02.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_pinky.03.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_pinky.03.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_ring.01.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_ring.01.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_ring.01.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_ring.01.R.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_ring.01_master.L",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_ring.01_master.R",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_ring.02.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_ring.02.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_ring.03.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_f_ring.03.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_foot_fk.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_foot_fk.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_foot_heel_ik.L",
+   "type": "MESH",
+   "verts": 52,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_foot_heel_ik.R",
+   "type": "MESH",
+   "verts": 52,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_foot_ik.L",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "WGT-rig_foot_ik.R",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "WGT-rig_foot_spin_ik.L",
+   "type": "MESH",
+   "verts": 52,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_foot_spin_ik.R",
+   "type": "MESH",
+   "verts": 52,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_foot_tweak.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_foot_tweak.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_forearm_fk.L",
+   "type": "MESH",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_forearm_fk.R",
+   "type": "MESH",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_forearm_tweak.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_forearm_tweak.L.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_forearm_tweak.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_forearm_tweak.R.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_hand_fk.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_hand_fk.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_hand_ik.L",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "WGT-rig_hand_ik.R",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "WGT-rig_hand_tweak.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_hand_tweak.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_head",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_hips",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_neck",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_palm.L",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "WGT-rig_palm.R",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "WGT-rig_root",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_shin_fk.L",
+   "type": "MESH",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_shin_fk.R",
+   "type": "MESH",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_shin_tweak.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_shin_tweak.L.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_shin_tweak.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_shin_tweak.R.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_shoulder.L",
+   "type": "MESH",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_shoulder.R",
+   "type": "MESH",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_spine_fk",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_spine_fk.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_spine_fk.002",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_spine_fk.003",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thigh_fk.L",
+   "type": "MESH",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thigh_fk.R",
+   "type": "MESH",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thigh_ik.L",
+   "type": "MESH",
+   "verts": 14,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thigh_ik.R",
+   "type": "MESH",
+   "verts": 14,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thigh_ik_target.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thigh_ik_target.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thigh_parent.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thigh_parent.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thigh_tweak.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thigh_tweak.L.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thigh_tweak.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thigh_tweak.R.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thumb.01.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thumb.01.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thumb.01.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thumb.01.R.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thumb.01_master.L",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thumb.01_master.R",
+   "type": "MESH",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thumb.02.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thumb.02.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thumb.03.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thumb.03.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_toe_fk.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_toe_fk.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_toe_ik.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_toe_ik.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_torso",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_tweak_spine",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_tweak_spine.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_tweak_spine.002",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_tweak_spine.003",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_tweak_spine.004",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_tweak_spine.005",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_upper_arm_fk.L",
+   "type": "MESH",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_upper_arm_fk.R",
+   "type": "MESH",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_upper_arm_ik.L",
+   "type": "MESH",
+   "verts": 14,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_upper_arm_ik.R",
+   "type": "MESH",
+   "verts": 14,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_upper_arm_ik_target.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_upper_arm_ik_target.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_upper_arm_parent.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_upper_arm_parent.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_upper_arm_tweak.L",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_upper_arm_tweak.L.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_upper_arm_tweak.R",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_upper_arm_tweak.R.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_VIS_thigh_ik_pole.L",
+   "type": "MESH",
+   "verts": 2,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_VIS_thigh_ik_pole.R",
+   "type": "MESH",
+   "verts": 2,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_VIS_upper_arm_ik_pole.L",
+   "type": "MESH",
+   "verts": 2,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_VIS_upper_arm_ik_pole.R",
+   "type": "MESH",
+   "verts": 2,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT_ShirtSlider",
+   "type": "MESH",
+   "verts": 28,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  }
+ ],
+ "armatures": [
+  {
+   "name": "Dolly_Rig",
+   "bone_count": 5,
+   "bones_sample": [
+    "Root",
+    "Aim",
+    "MCH-Aim_shape_rotation",
+    "Camera",
+    "Camera_Offset"
+   ],
+   "has_root": true
+  },
+  {
+   "name": "Midna.rig",
+   "bone_count": 1208,
+   "bones_sample": [
+    "MCH-torso.parent",
+    "torso",
+    "hips",
+    "chest",
+    "Underwear-Warp",
+    "Cloth-Warp",
+    "MCH-spine.001",
+    "spine_fk.001",
+    "MCH-spine",
+    "spine_fk",
+    "tweak_spine",
+    "ORG-spine",
+    "ORG-pelvis.L",
+    "DEF-pelvis.L",
+    "DEF-pelvis.L.001",
+    "Chub.L.009",
+    "Belly.L.011",
+    "ORG-pelvis.R",
+    "DEF-pelvis.R",
+    "DEF-pelvis.R.001",
+    "Chub.R.009",
+    "Belly.R.011",
+    "ORG-thigh.L",
+    "ORG-shin.L",
+    "ORG-foot.L",
+    "ORG-toe.L",
+    "ORG-heel.02.L",
+    "ORG-heel.02.L.001",
+    "MCH-foot_tweak.L",
+    "foot_tweak.L",
+    "MCH-shin_tweak.L",
+    "shin_tweak.L",
+    "MCH-shin_tweak.L.001",
+    "shin_tweak.L.001",
+    "MCH-thigh_parent_widget.L",
+    "MCH-thigh_tweak.L.001",
+    "thigh_tweak.L.001",
+    "ORG-thigh.R",
+    "ORG-shin.R",
+    "ORG-foot.R"
+   ],
+   "has_root": true
+  },
+  {
+   "name": "rig",
+   "bone_count": 532,
+   "bones_sample": [
+    "root",
+    "DEF-spine",
+    "DEF-spine.001",
+    "DEF-spine.002",
+    "DEF-spine.003",
+    "DEF-spine.004",
+    "DEF-spine.005",
+    "breast 1.L",
+    "breast 2.L",
+    "breast 1.R",
+    "breast 2.R",
+    "butt.L",
+    "butt.R",
+    "vag.L",
+    "vag.R",
+    "vag front",
+    "vag back",
+    "anus.L",
+    "anus.R",
+    "anus front",
+    "anus back",
+    "VIS_upper_arm_ik_pole.L",
+    "VIS_upper_arm_ik_pole.R",
+    "VIS_thigh_ik_pole.L",
+    "VIS_thigh_ik_pole.R",
+    "ShirtTextureSlider",
+    "MCH-torso.parent",
+    "torso",
+    "hips",
+    "chest",
+    "MCH-spine.001",
+    "spine_fk.001",
+    "MCH-spine",
+    "spine_fk",
+    "tweak_spine",
+    "ORG-spine",
+    "ORG-pelvis.L",
+    "DEF-pelvis.L",
+    "ORG-pelvis.R",
+    "DEF-pelvis.R"
+   ],
+   "has_root": true
+  }
+ ],
+ "collections": [
+  "#Midna",
+  "Body",
+  "BodyPhysics",
+  "Clothing",
+  "ClothPhysics",
+  "CS",
+  "CS-HairHand",
+  "Empties",
+  "Hair",
+  "Physics/Utility",
+  "Scene",
+  "WGTS_Armature",
+  "WGTS_rig",
+  "Widgets"
+ ],
+ "actions": [
+  "Midna-Alt",
+  "Midna-Keying",
+  "Midna_Float-Idle",
+  "Midna_Float-Idle-Relaxed"
+ ],
+ "images_count": 29
+}

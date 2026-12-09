@@ -1,0 +1,2167 @@
+{
+ "file": "/home/hatch/workspace/xxxsl-acquisition/master-raven/Tekken 7 Master Raven Model/T7 Master Raven ARP rig.blend",
+ "objects": [
+  {
+   "name": "Area.006",
+   "type": "LIGHT"
+  },
+  {
+   "name": "Area.007",
+   "type": "LIGHT"
+  },
+  {
+   "name": "Area.008",
+   "type": "LIGHT"
+  },
+  {
+   "name": "Area.009",
+   "type": "LIGHT"
+  },
+  {
+   "name": "Area.010",
+   "type": "LIGHT"
+  },
+  {
+   "name": "Area.011",
+   "type": "LIGHT"
+  },
+  {
+   "name": "Aviator Glasses",
+   "type": "MESH",
+   "verts": 594,
+   "polys": 764,
+   "materials": [
+    "MI_cmn_gla_teardrop_base",
+    "MI_cmn_gla_teardrop_trans"
+   ],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "Camera",
+   "type": "CAMERA"
+  },
+  {
+   "name": "Camera.001",
+   "type": "CAMERA"
+  },
+  {
+   "name": "Camera.002",
+   "type": "CAMERA"
+  },
+  {
+   "name": "Celeb Glasses",
+   "type": "MESH",
+   "verts": 442,
+   "polys": 792,
+   "materials": [
+    "MI_cmn_gla_celeb_frame",
+    "MI_cmn_gla_celeb_lens"
+   ],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "char_grp",
+   "type": "EMPTY"
+  },
+  {
+   "name": "cs_arrow",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_arrow_02",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_arrow_03",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_arrow_cross",
+   "type": "MESH",
+   "verts": 44,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_arrow_cross_solid",
+   "type": "MESH",
+   "verts": 98,
+   "polys": 88,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_arrow_twist",
+   "type": "MESH",
+   "verts": 24,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_base_finger",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_base_finger_end",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_box",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_box_head",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_c_eye",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_c_eye_offset",
+   "type": "MESH",
+   "verts": 40,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_c_eyelid_micro",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_cheek_inflate",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_circle_01",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_circle_02",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_circle_head",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_circle_ik",
+   "type": "MESH",
+   "verts": 47,
+   "polys": 11,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_circle_squashed",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_ctrl_ik_solid_blue",
+   "type": "MESH",
+   "verts": 28,
+   "polys": 24,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_ctrl_ik_solid_red",
+   "type": "MESH",
+   "verts": 28,
+   "polys": 24,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_cube",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_cube_02",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_cube_03",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_curve",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_eye_aim",
+   "type": "MESH",
+   "verts": 36,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_eye_aim_global",
+   "type": "MESH",
+   "verts": 44,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_eyelid",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_eyelid2",
+   "type": "MESH",
+   "verts": 20,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_fist",
+   "type": "MESH",
+   "verts": 96,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_fk",
+   "type": "MESH",
+   "verts": 25,
+   "polys": 17,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_foot.l",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_foot.r",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_foot_fk",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_foot_roll",
+   "type": "MESH",
+   "verts": 56,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_grp",
+   "type": "EMPTY"
+  },
+  {
+   "name": "cs_half_circle",
+   "type": "MESH",
+   "verts": 17,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_hand",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_jaw",
+   "type": "MESH",
+   "verts": 30,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_jaw_square",
+   "type": "MESH",
+   "verts": 24,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_plane_1",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_plane_2",
+   "type": "MESH",
+   "verts": 4,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_plane_3",
+   "type": "MESH",
+   "verts": 4,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_plane_4",
+   "type": "MESH",
+   "verts": 4,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_plane_4_fill",
+   "type": "MESH",
+   "verts": 4,
+   "polys": 1,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_plane_5",
+   "type": "MESH",
+   "verts": 4,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_pos",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_pos_solid",
+   "type": "MESH",
+   "verts": 128,
+   "polys": 64,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_pos_solid_eye_offset_blue",
+   "type": "MESH",
+   "verts": 128,
+   "polys": 64,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_pos_solid_eye_offset_red",
+   "type": "MESH",
+   "verts": 128,
+   "polys": 64,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_semi_sphere",
+   "type": "MESH",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_semi_sphere_inv",
+   "type": "MESH",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_shoulder.l",
+   "type": "MESH",
+   "verts": 4,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_shoulder.r",
+   "type": "MESH",
+   "verts": 4,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_arrow_twist_blue",
+   "type": "MESH",
+   "verts": 24,
+   "polys": 22,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_arrow_twist_red",
+   "type": "MESH",
+   "verts": 24,
+   "polys": 22,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_bar_01",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 2,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_bar_blue",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 2,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_bar_red",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 2,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_circle_01",
+   "type": "MESH",
+   "verts": 33,
+   "polys": 32,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_circle_02",
+   "type": "MESH",
+   "verts": 33,
+   "polys": 32,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_circle_02_blue",
+   "type": "MESH",
+   "verts": 66,
+   "polys": 64,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_circle_02_green",
+   "type": "MESH",
+   "verts": 66,
+   "polys": 64,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_circle_02_red",
+   "type": "MESH",
+   "verts": 66,
+   "polys": 64,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_circle_ik_blue",
+   "type": "MESH",
+   "verts": 127,
+   "polys": 58,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_circle_ik_red",
+   "type": "MESH",
+   "verts": 127,
+   "polys": 58,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_circle_squashed_blue",
+   "type": "MESH",
+   "verts": 64,
+   "polys": 60,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_circle_squashed_green",
+   "type": "MESH",
+   "verts": 64,
+   "polys": 60,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_circle_squashed_red",
+   "type": "MESH",
+   "verts": 64,
+   "polys": 60,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_eye_aim_blue",
+   "type": "MESH",
+   "verts": 144,
+   "polys": 68,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_eye_aim_global",
+   "type": "MESH",
+   "verts": 128,
+   "polys": 64,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_eye_aim_red",
+   "type": "MESH",
+   "verts": 144,
+   "polys": 68,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_eye_blue",
+   "type": "MESH",
+   "verts": 128,
+   "polys": 64,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_eye_red",
+   "type": "MESH",
+   "verts": 128,
+   "polys": 64,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_eyebrow_blue",
+   "type": "MESH",
+   "verts": 18,
+   "polys": 16,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_eyebrow_red",
+   "type": "MESH",
+   "verts": 18,
+   "polys": 16,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_fk_blue",
+   "type": "MESH",
+   "verts": 54,
+   "polys": 45,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_fk_red",
+   "type": "MESH",
+   "verts": 54,
+   "polys": 45,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_plane_2",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 2,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_plane_2_blue",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 2,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_plane_2_red",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 2,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_plane_3",
+   "type": "MESH",
+   "verts": 4,
+   "polys": 1,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_plane_3_blue",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 2,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_plane_3_red",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 2,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_plane_5_blue",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 2,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_plane_5_red",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 2,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_pupil_blue",
+   "type": "MESH",
+   "verts": 66,
+   "polys": 64,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_pupil_red",
+   "type": "MESH",
+   "verts": 66,
+   "polys": 64,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_torus_04_blue",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 46,
+   "materials": [
+    null
+   ],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_torus_04_red",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 46,
+   "materials": [
+    null
+   ],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_torus_blue",
+   "type": "MESH",
+   "verts": 98,
+   "polys": 96,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_torus_green",
+   "type": "MESH",
+   "verts": 98,
+   "polys": 96,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_torus_red",
+   "type": "MESH",
+   "verts": 98,
+   "polys": 96,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_solid_triangle",
+   "type": "MESH",
+   "verts": 3,
+   "polys": 1,
+   "materials": [
+    null
+   ],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_sphere",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_sphere_dir1",
+   "type": "MESH",
+   "verts": 96,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_sphere_dir2",
+   "type": "MESH",
+   "verts": 96,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_spine",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_square",
+   "type": "MESH",
+   "verts": 4,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_torus_01",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_torus_02",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_torus_03",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_torus_04",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_torus_04_rot",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_torus_04_rot2",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_torus_05",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_triangle",
+   "type": "MESH",
+   "verts": 3,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_triangle_02",
+   "type": "MESH",
+   "verts": 3,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_user_c_arm_fk.l",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_user_c_arm_fk.r",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_user_c_arm_ik.r",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_user_c_leg_fk.l",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_user_c_leg_fk.r",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_user_c_shoulder.l",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 1,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_user_c_shoulder.r",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 1,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_user_c_skull_01.x",
+   "type": "MESH",
+   "verts": 17,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_user_c_skull_02.x",
+   "type": "MESH",
+   "verts": 17,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_user_c_skull_03.x",
+   "type": "MESH",
+   "verts": 17,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_user_c_thigh_fk.l",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_user_c_thigh_fk.r",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_wire_eyebrow",
+   "type": "MESH",
+   "verts": 18,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "cs_yeux",
+   "type": "MESH",
+   "verts": 44,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "parent": "cs_grp"
+  },
+  {
+   "name": "Head.001",
+   "type": "MESH",
+   "verts": 1399,
+   "polys": 2758,
+   "materials": [
+    "MI_CH_frv_skin_face",
+    "MI_CH_ask_bdu_hoodie_jacket",
+    "MI_CH_ask_skin_body",
+    "MI_CH_ask_bdl_hoodie_pants",
+    "MI_CH_ask_skin_leg",
+    "MI_CH_ask_skin_neck",
+    "MI_CH_ask_skin_hand",
+    "MI_CH_asa_skin_leg",
+    "MI_CH_asa_skin_foot",
+    "MI_CH_asa_skin_body"
+   ],
+   "shape_keys": [
+    "Basis",
+    "chest key shorts",
+    "chest key",
+    "long pants key"
+   ],
+   "vertex_groups_count": 261,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "Oval Glasses",
+   "type": "MESH",
+   "verts": 286,
+   "polys": 448,
+   "materials": [
+    "MI_cmn_gla_metal_oval",
+    "MI_cmn_gla_metal_oval_lens"
+   ],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "Point.002",
+   "type": "LIGHT"
+  },
+  {
+   "name": "Point.003",
+   "type": "LIGHT"
+  },
+  {
+   "name": "Rimless Glasses",
+   "type": "MESH",
+   "verts": 239,
+   "polys": 442,
+   "materials": [
+    "MI_cmn_gla_rimless",
+    "MI_cmn_gla_rimless_lens"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Key 1"
+   ],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "Round Glasses",
+   "type": "MESH",
+   "verts": 328,
+   "polys": 524,
+   "materials": [
+    "MI_cmn_gla_round_frame.001",
+    "MI_cmn_gla_round_lens.001"
+   ],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "SK_CH_frv_bdu_1p.mo.001",
+   "type": "MESH",
+   "verts": 36,
+   "polys": 32,
+   "materials": [
+    "MI_CH_ltn_lip"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "SK_CH_frv_bdu_1p.mo.012",
+   "type": "MESH",
+   "verts": 268,
+   "polys": 528,
+   "materials": [
+    "MI_CH_ltn_tear"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "SK_CH_frv_bdu_1p.mo.019",
+   "type": "MESH",
+   "verts": 6538,
+   "polys": 11912,
+   "materials": [
+    "MI_CH_frv_har_1p4"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "SK_CH_frv_bdu_1p.mo.022",
+   "type": "MESH",
+   "verts": 215,
+   "polys": 326,
+   "materials": [
+    "MI_CH_frv_har_1p2_sori2"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "SK_CH_frv_bdu_1p.mo.024",
+   "type": "MESH",
+   "verts": 485,
+   "polys": 870,
+   "materials": [
+    "MI_CH_frv_har_1p8"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Armature",
+   "type": "ARMATURE"
+  },
+  {
+   "name": "T7 Master Raven ARP rig",
+   "type": "ARMATURE",
+   "parent": "char_grp"
+  },
+  {
+   "name": "T7 Master Raven Bikini Outfit - Bra",
+   "type": "MESH",
+   "verts": 1055,
+   "polys": 1850,
+   "materials": [
+    "MI_CH_cmn_bdf_bikini"
+   ],
+   "vertex_groups_count": 200,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Bikini Outfit - Bracelet",
+   "type": "MESH",
+   "verts": 640,
+   "polys": 1280,
+   "materials": [
+    "MI_CH_cmn_bdf_bikini"
+   ],
+   "vertex_groups_count": 200,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Bikini Outfit - Lower",
+   "type": "MESH",
+   "verts": 1791,
+   "polys": 3524,
+   "materials": [
+    "MI_CH_frv_skin_leg",
+    "MI_CH_frv_skin_foot",
+    "MI_CH_cmn_bdf_bikini"
+   ],
+   "vertex_groups_count": 200,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Bikini Outfit - Necklaces",
+   "type": "MESH",
+   "verts": 1480,
+   "polys": 2134,
+   "materials": [
+    "MI_CH_cmn_bdf_bikini"
+   ],
+   "vertex_groups_count": 200,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Bikini Outfit - Sandals",
+   "type": "MESH",
+   "verts": 610,
+   "polys": 1180,
+   "materials": [
+    "MI_CH_cmn_bdf_sandal"
+   ],
+   "vertex_groups_count": 200,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Bikini Outfit - Upper",
+   "type": "MESH",
+   "verts": 2168,
+   "polys": 4286,
+   "materials": [
+    "MI_CH_frv_skin_arm",
+    "MI_CH_frv_skin_hand",
+    "MI_CH_frv_skin_body",
+    "MI_CH_frv_skin_neck"
+   ],
+   "vertex_groups_count": 200,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Body - Eyebrows",
+   "type": "MESH",
+   "verts": 56,
+   "polys": 74,
+   "materials": [
+    "MI_CH_xia_blow2"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Body - Eyelashes",
+   "type": "MESH",
+   "verts": 164,
+   "polys": 192,
+   "materials": [
+    "MI_CH_ltn_matuge"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Body - Eyes",
+   "type": "MESH",
+   "verts": 268,
+   "polys": 528,
+   "materials": [
+    "MI_CH_ltn_Eyes"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Body - Eyeshadow",
+   "type": "MESH",
+   "verts": 76,
+   "polys": 112,
+   "materials": [
+    "MI_CH_frv_blow"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Body - Head",
+   "type": "MESH",
+   "verts": 1399,
+   "polys": 2758,
+   "materials": [
+    "MI_CH_frv_skin_face"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Body - Inner Mouth",
+   "type": "MESH",
+   "verts": 133,
+   "polys": 230,
+   "materials": [
+    "MI_CH_ltn_mouth"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Body - Lip",
+   "type": "MESH",
+   "verts": 121,
+   "polys": 178,
+   "materials": [
+    "MI_CH_ltn_lip"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Body - Teeth",
+   "type": "MESH",
+   "verts": 221,
+   "polys": 380,
+   "materials": [
+    "MI_CH_ltn_teeth"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Collision Mesh - Body",
+   "type": "MESH",
+   "verts": 3959,
+   "polys": 7810,
+   "materials": [
+    "MI_CH_frv_skin_leg",
+    "MI_CH_frv_skin_foot",
+    "MI_CH_cmn_bdf_bikini",
+    "MI_CH_frv_skin_arm",
+    "MI_CH_frv_skin_hand",
+    "MI_CH_frv_skin_body",
+    "MI_CH_frv_skin_neck"
+   ],
+   "vertex_groups_count": 200,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE",
+    "COLLISION",
+    "DECIMATE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Futuristic Outfit - Lower",
+   "type": "MESH",
+   "verts": 1972,
+   "polys": 3899,
+   "materials": [
+    "MI_CH_frv_bdl_special_forces"
+   ],
+   "vertex_groups_count": 200,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Futuristic Outfit - Upper",
+   "type": "MESH",
+   "verts": 2754,
+   "polys": 5443,
+   "materials": [
+    "MI_CH_frv_skin_neck",
+    "MI_CH_frv_bdu_special_forces"
+   ],
+   "vertex_groups_count": 200,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Hair -  Bobbed Hair",
+   "type": "MESH",
+   "verts": 4756,
+   "polys": 11502,
+   "materials": [
+    "MI_CH_ask_har_bobbed_hair01_1",
+    "MI_CH_ask_har_bobbed_hair01_2",
+    "MI_CH_ask_har_bobbed_hair02_1"
+   ],
+   "vertex_groups_count": 12,
+   "parent": "T7 Master Raven Hair - Bobbed Hair Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Hair - Bobbed Hair Armature",
+   "type": "ARMATURE"
+  },
+  {
+   "name": "T7 Master Raven Hair - Emo Bobbed Hair",
+   "type": "MESH",
+   "verts": 5391,
+   "polys": 7097,
+   "materials": [
+    "MI_CH_cmn_har_emo_bob_hair_2",
+    "MI_CH_cmn_har_emo_bob_hair_2",
+    "MI_CH_cmn_har_emo_bob_base_1",
+    "MI_CH_cmn_har_emo_bob_base_2"
+   ],
+   "vertex_groups_count": 13,
+   "parent": "T7 Master Raven Hair - Emo Bobbed Hair Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Hair - Emo Bobbed Hair Armature",
+   "type": "ARMATURE"
+  },
+  {
+   "name": "T7 Master Raven Hair - Main Hair - Blonde Cornrows",
+   "type": "MESH",
+   "verts": 485,
+   "polys": 870,
+   "materials": [
+    "MI_CH_frv_har_1p6"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Hair - Main Hair - Blonde Dreads",
+   "type": "MESH",
+   "verts": 1615,
+   "polys": 2964,
+   "materials": [
+    "MI_CH_frv_har_1p7"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Hair - Main Hair - Brown Cornrows",
+   "type": "MESH",
+   "verts": 1416,
+   "polys": 5078,
+   "materials": [
+    "MI_CH_frv_har_1p"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Hair - Main Hair - Brown Dreads",
+   "type": "MESH",
+   "verts": 4923,
+   "polys": 8948,
+   "materials": [
+    "MI_CH_frv_har_1p5"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Hair - Main Hair - Shaved Hair",
+   "type": "MESH",
+   "verts": 215,
+   "polys": 326,
+   "materials": [
+    "MI_CH_frv_har_1p_dored"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Hair - Wavy Ponytail",
+   "type": "MESH",
+   "verts": 8011,
+   "polys": 9296,
+   "materials": [
+    "MI_CH_cmn_har_wavy_pony_2",
+    "MI_CH_cmn_har_wavy_pony_1"
+   ],
+   "vertex_groups_count": 6,
+   "parent": "T7 Master Raven Hair - Wavy Ponytail Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Hair - Wavy Ponytail Armature",
+   "type": "ARMATURE"
+  },
+  {
+   "name": "T7 Master Raven Main Outfit - Arms",
+   "type": "MESH",
+   "verts": 2445,
+   "polys": 4746,
+   "materials": [
+    "MI_CH_frv_bdu_1p_e",
+    "MI_CH_frv_skin_arm"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Main Outfit - Arms Bare",
+   "type": "MESH",
+   "verts": 1676,
+   "polys": 3250,
+   "materials": [
+    "MI_CH_frv_skin_arm",
+    "MI_CH_frv_skin_hand"
+   ],
+   "vertex_groups_count": 200,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Main Outfit - Body",
+   "type": "MESH",
+   "verts": 6374,
+   "polys": 12550,
+   "materials": [
+    "MI_CH_frv_bdl_1p_a",
+    "MI_CH_frv_bdu_1p_a",
+    "MI_CH_frv_skin_body",
+    "MI_CH_frv_skin_leg",
+    "MI_CH_frv_skin_neck"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Main Outfit - Cape",
+   "type": "MESH",
+   "verts": 442,
+   "polys": 966,
+   "materials": [
+    "MI_CH_frv_bdu_1p_d"
+   ],
+   "vertex_groups_count": 193,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE",
+    "CLOTH"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Main Outfit - Headpiece",
+   "type": "MESH",
+   "verts": 1189,
+   "polys": 2188,
+   "materials": [
+    "MI_T_CH_frv_hed_1p"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Main Outfit - Left Collarbone",
+   "type": "MESH",
+   "verts": 63,
+   "polys": 122,
+   "materials": [
+    "MI_CH_frv_bdu_1p_a"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Main Outfit - Left Shoulder Guard",
+   "type": "MESH",
+   "verts": 239,
+   "polys": 474,
+   "materials": [
+    "MI_CH_frv_bdu_1p_a"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Main Outfit - Right Collarbone",
+   "type": "MESH",
+   "verts": 63,
+   "polys": 122,
+   "materials": [
+    "MI_CH_frv_bdu_1p_a"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Main Outfit - Right Shoulder Guard",
+   "type": "MESH",
+   "verts": 241,
+   "polys": 478,
+   "materials": [
+    "MI_CH_frv_bdu_1p_a"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Suit Outfit - Lower",
+   "type": "MESH",
+   "verts": 3485,
+   "polys": 6736,
+   "materials": [
+    "MI_CH_frv_bdl_pantsuit_c",
+    "MI_CH_frv_bdl_pantsuit_b"
+   ],
+   "vertex_groups_count": 197,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Suit Outfit - Tie",
+   "type": "MESH",
+   "verts": 267,
+   "polys": 523,
+   "materials": [
+    "MI_CH_frv_bdu_pantsuit_tie"
+   ],
+   "vertex_groups_count": 197,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Suit Outfit - Upper",
+   "type": "MESH",
+   "verts": 4188,
+   "polys": 8224,
+   "materials": [
+    "MI_CH_frv_skin_hand",
+    "MI_CH_frv_bdu_pantsuit_a",
+    "MI_CH_frv_skin_neck",
+    "MI_CH_frv_skin_body"
+   ],
+   "vertex_groups_count": 197,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Weapon - Back Sheath",
+   "type": "MESH",
+   "verts": 1089,
+   "polys": 528,
+   "materials": [
+    "MI_CH_frv_exp_1p"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Weapon - Back Sword",
+   "type": "MESH",
+   "verts": 1137,
+   "polys": 2075,
+   "materials": [
+    "MI_CH_frv_exp_1p"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Weapon - Sheath",
+   "type": "MESH",
+   "verts": 1094,
+   "polys": 528,
+   "materials": [
+    "MI_CH_frv_exp_1p"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "T7 Master Raven Weapon - Sword",
+   "type": "MESH",
+   "verts": 1137,
+   "polys": 2075,
+   "materials": [
+    "MI_CH_frv_exp_1p"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "upper.001",
+   "type": "MESH",
+   "verts": 3,
+   "polys": 1,
+   "materials": [
+    "MI_CH_frv_bdu_1p_a"
+   ],
+   "vertex_groups_count": 197,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "upper.002",
+   "type": "MESH",
+   "verts": 3,
+   "polys": 1,
+   "materials": [
+    "MI_CH_frv_bdu_1p_a"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "upper.003",
+   "type": "MESH",
+   "verts": 3,
+   "polys": 1,
+   "materials": [
+    "MI_CH_frv_bdu_1p_a"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "upper.006",
+   "type": "MESH",
+   "verts": 41,
+   "polys": 47,
+   "materials": [
+    "MI_CH_frv_bdu_1p_a"
+   ],
+   "vertex_groups_count": 192,
+   "parent": "T7 Master Raven Armature",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  }
+ ],
+ "armatures": [
+  {
+   "name": "T7 Master Raven Armature",
+   "bone_count": 260,
+   "bones_sample": [
+    "MODEL_00",
+    "BASE",
+    "Spine1",
+    "Spine2",
+    "Neck",
+    "Head",
+    "Head__offset",
+    "Head__offsetRigidBody1",
+    "transform8",
+    "ATH_Head_Top",
+    "L_Mayu2_Joint",
+    "L_Mayu3_Joint",
+    "L_Mayu1_Joint",
+    "R_Mayu3_Joint",
+    "R_Mayu2_Joint",
+    "R_Mayu1_Joint",
+    "R_Eyecorner",
+    "R_UwaMabuta_Joint",
+    "R_UpEyelid1",
+    "R_UpEyelid2",
+    "L_UwaMabuta_Joint",
+    "L_UpEyelid2",
+    "L_UpEyelid1",
+    "L_Eyecorner",
+    "L_Eye_Joint",
+    "R_Eye_Joint",
+    "R_SitaMabuta_Joint",
+    "R_LowEyelid1",
+    "R_LowEyelid2",
+    "L_SitaMabuta_Joint",
+    "L_LowEyelid2",
+    "L_LowEyelid1",
+    "L_Hoho_Joint",
+    "L_Hana_Joint",
+    "R_Hana_Joint",
+    "R_Hoho_Joint",
+    "L_Kobana_Joint",
+    "R_Kobana_Joint",
+    "L_Chobo_Joint",
+    "R_Chobo_Joint"
+   ],
+   "has_root": true
+  },
+  {
+   "name": "T7 Master Raven ARP rig",
+   "bone_count": 595,
+   "bones_sample": [
+    "c_pos",
+    "c_traj",
+    "c_root_master.x",
+    "c_root.x",
+    "c_p_root.x",
+    "c_root_bend.x",
+    "root.x",
+    "HLP_L_Butt__offset",
+    "HLP_R_Butt__offset",
+    "HLP_L_Inguinal__offset",
+    "HLP_R_Inguinal__offset",
+    "R_Inguinal__null",
+    "Hip__offset",
+    "Hip_front__offset",
+    "Hip_offset_L_OPT001",
+    "Hip_offset_R_OPT001",
+    "Hip_qr_offset",
+    "c_thigh_b.l",
+    "thigh_ik.l",
+    "leg_ik.l",
+    "c_thigh_fk.l",
+    "thigh_fk.l",
+    "c_leg_fk.l",
+    "leg_fk.l",
+    "foot.l",
+    "toes_01.l",
+    "L_Toe__offset",
+    "L_Toe_qr_offset",
+    "foot_pole.l",
+    "L_Foot__offset",
+    "L_Ankle__offset",
+    "L_Foot_qr_offset",
+    "c_foot_fk_scale_fix.l",
+    "c_foot_fk.l",
+    "foot_fk.l",
+    "c_toes_fk.l",
+    "c_p_foot_fk.l",
+    "leg_fk_pre_pole.l",
+    "leg_fk_pole.l",
+    "thigh.l"
+   ],
+   "has_root": true
+  },
+  {
+   "name": "T7 Master Raven Hair - Bobbed Hair Armature",
+   "bone_count": 11,
+   "bones_sample": [
+    "Head",
+    "Hair_bobed_front_OPT001",
+    "Hair_bobed_front_OPT002",
+    "Hair_bobed_sideL_OPT001",
+    "Hair_bobed_sideL_OPT002",
+    "Hair_bobed_sideR_OPT001",
+    "Hair_bobed_sideR_OPT002",
+    "Hair_bobed_sidelongL_OPT001",
+    "Hair_bobed_sidelongL_OPT002",
+    "Hair_bobed_sidelongR_OPT001",
+    "Hair_bobed_sidelongR_OPT002"
+   ],
+   "has_root": false
+  },
+  {
+   "name": "T7 Master Raven Hair - Emo Bobbed Hair Armature",
+   "bone_count": 8,
+   "bones_sample": [
+    "Head",
+    "Head_emo_bob_OPT001",
+    "Head_emo_bob_OPT006",
+    "Head_emo_bob_OPT007",
+    "Head_emo_bob_OPT003",
+    "Head_emo_bob_OPT004",
+    "Head_emo_bob_OPT009",
+    "Head_emo_bob_OPT010"
+   ],
+   "has_root": false
+  },
+  {
+   "name": "T7 Master Raven Hair - Wavy Ponytail Armature",
+   "bone_count": 6,
+   "bones_sample": [
+    "Head",
+    "Head_wavy_pony_OPT002",
+    "Head_wavy_pony_OPT003",
+    "Head_wavy_pony_OPT004",
+    "Head_wavy_pony_OPT005",
+    "Head_wavy_pony_OPT001"
+   ],
+   "has_root": false
+  }
+ ],
+ "collections": [
+  "_append this",
+  "Aviator Glasses",
+  "Camera",
+  "Celeb Glasses",
+  "character1_cs",
+  "Lighting",
+  "Oval Glasses",
+  "Rimless Glasses",
+  "Round Glasses",
+  "Scene",
+  "T7 Master Raven",
+  "T7 Master Raven Bikini Outfit",
+  "T7 Master Raven Body",
+  "T7 Master Raven Collision Mesh",
+  "T7 Master Raven Collisions",
+  "T7 Master Raven Futuristic Outfit",
+  "T7 Master Raven Glasses",
+  "T7 Master Raven Hair",
+  "T7 Master Raven Hair -  Bobbed Hair",
+  "T7 Master Raven Hair - Emo Bobbed Hair",
+  "T7 Master Raven Hair - Main Hair",
+  "T7 Master Raven Hair - Wavy Ponytail",
+  "T7 Master Raven Main Outfit",
+  "T7 Master Raven Rig",
+  "T7 Master Raven Suit Outfit",
+  "T7 Master Raven Weapon"
+ ],
+ "actions": [],
+ "images_count": 163
+}

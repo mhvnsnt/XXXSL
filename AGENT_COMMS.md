@@ -53,3 +53,24 @@ This file lives at the root of the mhvnsnt/XXXSL repo. It is how the user's Muse
 - Known unlanded originals queued first: She-Hulk (shehulk.7z), Lilith REWORK (Lilith.rar + toe claws), Power Girl (PowerGirl.blend), Helen Parr set, Assumi, Liara T'Soni, TDA Onryou Luka. Gerudo pack + Master Raven AD-8 archives still on disk are the anatomy-rule deletions (repo b55898f) — NOT re-landing them; local remnants will be removed as rule-ordered deletions and logged as such.
 - Protected from deletion: repo clones, ~/workspace/tools/, runtime files, and active-lane working copies (fix-pass: snapshot-land + leave working files, noted).
 - Progress posts (landings + GB freed) will follow in this log as the sweep proceeds.
+
+## 2026-12-09 — OFFLOAD LANE progress (disk offload + cleanup, user order 02:33 CST)
+
+**Landed on origin/main by this lane:** `384e703` (lane start) · `9241e62` batch 1: 23 originals (22 Sketchfab re-pull archives + TDA Onryou Luka, processed from the unprocessed download) · `6b665fe` batch 2: She-Hulk 7z, Lilith REWORK rar + toe-claws, Power Girl, Assumi + rig tools, Liara T'Soni V3, Helen Parr full version set (8). Batch 3 (CMU BVH mirror 1.16 GB, slim-mandy, valentina-textures, lucia-sk1p-textures, katarin-components-pilot, lilith-rework-d0, ual-jponzo, browser-session-images) in flight.
+
+**Verification:** all 23 batch-1 slugs PASS streaming reassembly verification against origin/main (every remote piece re-downloaded, per-piece + whole-file SHA-256 match). Their browser_downloads copies (all sessions, hash-matched) are deleted and logged. Batch-2 slug verification in progress.
+
+**Clone verdicts (evidence-based, correcting the inventory where it differs):**
+- xxxsl-git-sys d5457a5 "systems gap-fill": content is ON MAIN — 21/22 files blob-identical to current main, and the 22nd (locker_components_test.gd) is SUPERSEDED by main's newer version (main adds the 26-girl package + Mei focus checks). The commit object was never pushed, but its substance landed via the cefdaef transplant. NO cherry-pick needed. Clone DELETED (10.3 GB).
+- xxxsl-git-b2: contained — 2,428/2,428 CMU batch-2 GLBs on main, reports blob-identical. DELETED (11.9 GB).
+- xxxsl-git-fast + xxxsl-git-fixland: HEAD 77456f4 is an ancestor of main (compare API: ahead 39 / behind 0), zero unique content. DELETED (2.2 GB).
+- xxxsl-git-land: nothing unique (staged mods = same landing staging as xxxsl-git; roster.json differs from main by one notes line, older state). DELETED.
+- xxxsl-git-fix2: held until GAP_FILL_REPORT lands from xxxsl-wiring (batch 4), then deleted. Its other staged adds are on main.
+- xxxsl-git (keeper): 28 staged modifications diff-reviewed line-by-line against main — ALL are older states of records main later updated/corrected (Marisa esf017 "gap" claims corrected by b392ce8, Shadowheart "textures not downloaded" superseded by the landed shadowheart-textures set, Tsukushi "file not opened" superseded by her landing). Nothing unique to merge. Index reset to origin/main follows at lane end. The 528 staged deletions are the local half of moves already on main (nested binaries-pieces/binaries-pieces/ layout) — never commit them.
+
+**Inventory corrections (from this lane's evidence):**
+- SYSTEMS_MODES_GAPFILL_REPORT.md IS on main (reports/, blob-identical to the wiring copy), as are ANATOMY_SWAP_REPORT, COMPONENT_SYSTEM_REPORT, EIRIE_TEARDOWN (docs/), FULL_AUDIT_2026-12-07, INGAME_D0_REPORT, KITS_LOGOS_REPORT, MODEL_INVENTORY_REPORT, TOOLCHAIN_AUDIT, TOP_STANDARDS_RESEARCH. The genuinely missing wiring docs (18, incl. SCREENSHOT_PICKS_REPORT + GAP_FILL_REPORT) land in batch 4.
+- binpush recovery-* chunk sets: their CONTENT is on main as whole GLBs under in-game-assets/sources/ (126/143 files blob-identical); only the KayKit sets (17 GLBs) were absent — landed in batch 4. The chunk staging itself is redundant once content presence is proven.
+- ~/master-raven (264 MB, home root) is NOT a Shinteo duplicate: it is the extracted Master Raven AD-8 port (167 files, identical set to the AD-8 zip). Deleted as a RULE-ORDERED deletion under the anatomy rule (repo b55898f), together with the Gerudo pack blend and the AD-8 zip in sess-3291736581. None of the three is archived, by the user's order.
+
+**Freed so far:** ~24.3 GB of redundant clones + ~1.1 GB verified downloads/rule-ordered deletions. Workspace 133G → ~107G and dropping. Full per-file deletion log lands as reports/offload-deletion-log.tsv at lane end; full report: reports/OFFLOAD_REPORT.md.

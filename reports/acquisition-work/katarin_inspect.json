@@ -1,0 +1,864 @@
+{
+ "file": "/home/hatch/workspace/xxxsl-acquisition/katarin/Katarin-Full/Katarin.blend",
+ "objects": [
+  {
+   "name": "boots_fluff_left",
+   "type": "MESH",
+   "verts": 93,
+   "polys": 146,
+   "materials": [
+    "boots_fluff_white_Material"
+   ],
+   "vertex_groups_count": 72,
+   "parent": "Katarin-Arm",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "boots_fluff_Right",
+   "type": "MESH",
+   "verts": 93,
+   "polys": 146,
+   "materials": [
+    "boots_fluff_white_Material.001"
+   ],
+   "vertex_groups_count": 72,
+   "parent": "Katarin-Arm",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "Camera",
+   "type": "CAMERA"
+  },
+  {
+   "name": "Circle.005",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "Circle.006",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "Circle.007",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "Collar",
+   "type": "MESH",
+   "verts": 2868,
+   "polys": 1138,
+   "materials": [
+    "ksl_katarin_body_only_01_Material.002"
+   ],
+   "vertex_groups_count": 72,
+   "parent": "Katarin-Arm",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "Crown",
+   "type": "MESH",
+   "verts": 4173,
+   "polys": 3968,
+   "materials": [
+    "ksl_katarin_head_01_Material.001",
+    "ksl_katarin_head_01_Material"
+   ],
+   "vertex_groups_count": 72,
+   "parent": "Katarin-Arm",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "Disc",
+   "type": "MESH",
+   "verts": 965,
+   "polys": 1182,
+   "materials": [
+    "dae_shrinemaster_slaanesh_acces_Material"
+   ],
+   "vertex_groups_count": 98,
+   "parent": "Katarin-Arm",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "Dress",
+   "type": "MESH",
+   "verts": 6266,
+   "polys": 5463,
+   "materials": [
+    "ksl_katarin_body_only_01_Material.001",
+    "ksl_katarin_body_only_01_Material"
+   ],
+   "vertex_groups_count": 72,
+   "parent": "Katarin-Arm",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "Empty.000",
+   "type": "EMPTY"
+  },
+  {
+   "name": "EmptyFix",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "GoldHeadpiece",
+   "type": "MESH",
+   "verts": 392,
+   "polys": 486,
+   "materials": [
+    "dae_cultist_of_slaanesh_head_03_Material.001"
+   ],
+   "vertex_groups_count": 72,
+   "parent": "Katarin-Arm",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "Hair",
+   "type": "MESH",
+   "verts": 2514,
+   "polys": 2499,
+   "materials": [
+    "hair_sky116_mat_lod1_Material"
+   ],
+   "vertex_groups_count": 72,
+   "parent": "Katarin-Arm",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "High Crown",
+   "type": "MESH",
+   "verts": 702,
+   "polys": 1211,
+   "materials": [
+    "ice_crown_filled_lod1_Material"
+   ],
+   "vertex_groups_count": 72,
+   "parent": "Katarin-Arm",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "Ice_Armor",
+   "type": "MESH",
+   "verts": 2750,
+   "polys": 1716,
+   "materials": [
+    "armor_ice_fourth_lod1_submesh_3__Material.001",
+    "armor_ice_fourth_lod1_submesh_4_Material",
+    "armor_ice_fourth_lod1_submesh_5_Material",
+    "armor_ice_fourth_lod1_submesh_3 _Material",
+    "armor_ice_fourth_lod1_submesh_3 _Material.001",
+    "armor_ice_fourth_lod1_submesh_3 _Material.002",
+    "armor_ice_fourth_lod1_submesh_3 _Material.003",
+    "armor_ice_fourth_lod1_submesh_3__Material",
+    "armor_fourth_side_jewelry_lod1_s_Material"
+   ],
+   "vertex_groups_count": 72,
+   "parent": "Katarin-Arm",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "Katarin-Arm",
+   "type": "ARMATURE"
+  },
+  {
+   "name": "Left Arm",
+   "type": "MESH",
+   "verts": 681,
+   "polys": 655,
+   "materials": [
+    "Morrigan_Leather",
+    "Morrigan_Metal",
+    "Morrigan_Cloth"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Shoulder Fix",
+    "Gen8F_UpperBodyShape_1",
+    "Gen8F_UpperBodyShape_2",
+    "CurvyBody",
+    "CurvyBody2",
+    "Arm Fix",
+    "Collar Up",
+    "Arm Up",
+    "Arm Down",
+    "Arm Forward",
+    "Arm Back"
+   ],
+   "vertex_groups_count": 164,
+   "parent": "Katarin-Arm",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Morrigan",
+   "type": "MESH",
+   "verts": 19573,
+   "polys": 19713,
+   "materials": [
+    "Torso",
+    "Legs",
+    "Arms",
+    "Arms.001",
+    "Legs",
+    "Torso",
+    "Arms",
+    "new_gens_V8_1840_Genitalia.001",
+    "new_gens_V8_1840_Genitalia",
+    "24_mtcbtmorr_1_0_0.001",
+    "24_mtcbtmorr.part.001_1_0_0.001",
+    "armor_fourth_side_jewelry_lod1_s_Material",
+    "7_mtcbtmorr(2)_1_0_0.001"
+   ],
+   "shape_keys": [
+    "Basis",
+    "pJCMNeckBack_27",
+    "pJCMThighFwd_115_L",
+    "pJCMShinBend_90_R",
+    "pJCMShinBend_155_L",
+    "pJCMThighFwd_115_R",
+    "pJCMShldrUp_90_L",
+    "pJCMAbdomen2Fwd_40",
+    "pJCMAbdomen2Side_24_L",
+    "pJCMThighFwd_57_L",
+    "pJCMForeArmFwd_75_R",
+    "pJCMAbdomenFwd_35",
+    "pJCMForeArmFwd_135_L",
+    "pJCMCollarUp_55_R",
+    "pJCMAbdomen2Side_24_R",
+    "pJCMForeArmFwd_135_R",
+    "pJCMPelvisFwd_25",
+    "pJCMThighSide_85_L",
+    "pJCMChestSide_20_R",
+    "pJCMHeadFwd_25",
+    "pJCMShinBend_90_L",
+    "pJCMThighFwd_57_R",
+    "pJCMNeckLowerSide_40_R",
+    "pJCMShinBend_155_R",
+    "pJCMNeckLowerSide_40_L",
+    "pJCMNeckTwist_22_R",
+    "pJCMForeArmFwd_75_L",
+    "pJCMThighSide_85_R",
+    "pJCMChestSide_20_L",
+    "pJCMNeckFwd_35",
+    "pJCMCollarUp_55_L",
+    "pJCMShldrUp_90_R",
+    "pJCMHeadBack_27",
+    "pJCMNeckTwist_22_L",
+    "pJCMChestFwd_35",
+    "pJCMShldrDown_40_L",
+    "pJCMShldrFwd_110_L",
+    "pJCMShldrFwd_110_R",
+    "pJCMShldrDown_40_R",
+    "PBMLabiaMinoraSize",
+    "Vag Gape Height",
+    "Vag Gape Width",
+    "Hip Adjuster R",
+    "Hip Adjuster L",
+    "pJCMThighBack_35_R",
+    "pJCMThighBack_35_L",
+    "pJCMCollarTwist_p30_R",
+    "pJCMCollarTwist_p30_L",
+    "pJCMCollarTwist_n30_R",
+    "pJCMCollarTwist_n30_L",
+    "Gen8F_BreastShape_1",
+    "Gen8F_BreastShape_2",
+    "Gen8F_BreastShape_3",
+    "Gen8F_ButtShape_1",
+    "Gen8F_ButtShape_2",
+    "Gen8F_ButtShape_3",
+    "Gen8F_UpperBodyShape_1",
+    "Gen8F_UpperBodyShape_2",
+    "CurvyBody",
+    "!Rear Depth Adjust RThigh",
+    "!Rear Depth Adjust LThigh",
+    "ZExpansion Width Gape Extra",
+    "ZExpansion Vag Gape",
+    "Anus Gape Width",
+    "Anus Gape Height",
+    "CurvyBody2",
+    "NewanusMorph",
+    "NewVagMorph",
+    "CTRLLabiaMinoraOffset02",
+    "CTRLInitialGensShape01",
+    "CTRLGlansClitorisUpDown",
+    "CTRLGlansClitorisLeftRight",
+    "pJCMFootUp_40_R",
+    "pJCMFootUp_40_L",
+    "pJCMFootDwn_75_R",
+    "pJCMFootDwn_75_L",
+    "ButtJiggle_1",
+    "ButtJiggle_2",
+    "ButtJiggle_3",
+    "ButtJiggle_4",
+    "ButtJiggle_5",
+    "ButtJiggle_6",
+    "ButtJiggle_7",
+    "ButtJiggle_8",
+    "PBMGensSize03",
+    "PBMGensSize02",
+    "PBMGensSize01",
+    "PBMGensPullOut",
+    "PBMGensPosition",
+    "PBMGensClose03",
+    "PBMGensClose02",
+    "PBMGensClose01",
+    "PBMClitoralHoodStyle01",
+    "PBMClitoralHoodSize",
+    "PBMClitoralHoodRiseDown",
+    "PBMClitoralHoodLength",
+    "PBMClitoralHoodLeftRight",
+    "PBMClitoralHoodDepth",
+    "PBMAnusStyle03",
+    "PBMAnusStyle02",
+    "PBMAnusStyle01",
+    "SFD_G8F_BC_NipDia",
+    "BL_NippleShape12",
+    "BL_NippleShape06",
+    "BL_NippleShape01",
+    "BL_BaseShape2",
+    "xPBMRectusAbdominusHeightR",
+    "xPBMRectusAbdominusHeightL",
+    "xPBMRectusAbdominusAlt",
+    "xPBMRectusAbdominus",
+    "xPBMVastusMedialisR",
+    "xPBMVastusMedialisL",
+    "xPBMHamstringsR",
+    "xPBMHamstringsL",
+    "xPBMGluteusMaximusR",
+    "xPBMGluteusMaximusL",
+    "xPBMTrapeziusInferiorAlt",
+    "xPBMTrapeziusInferior",
+    "xPBMTeresMinorR",
+    "xPBMTeresMinorL",
+    "xPBMTricepsLateralHeadAltR",
+    "xPBMTricepsLateralHeadAltL",
+    "xPBMBicepsShortHeadAltR",
+    "xPBMBicepsShortHeadAltL",
+    "PBMNippleDiameter",
+    "BL_BaseShape",
+    "PBMLabiaMinoraPosition",
+    "Vag Height Adjust",
+    "Perineum Height Adjust",
+    "Clitoris Hang Height",
+    "Clitoris Bigger",
+    "Anus Rim Detail",
+    "PBMAnusEversion",
+    "Anus Center Height Top",
+    "Anus Center Height Bottom",
+    "Face:EyesSideSideR",
+    "Face:EyesSideSideL",
+    "pJCMToesUp_60_R",
+    "pJCMToesUp_60_L",
+    "pJCMHandUp_80_R",
+    "pJCMHandUp_80_L",
+    "pJCMHandDwn_70_R",
+    "pJCMHandDwn_70_L",
+    "FNM Jane",
+    "Eyebrows Up",
+    "Eyebrows Up Right",
+    "Eyebrows Up Left",
+    "Eyebrows Down",
+    "Eyebrows Down Right",
+    "Eyebrows Down Left",
+    "Eyebrows Inner Up",
+    "Eyebrows Inner Up Right",
+    "Eyebrows Inner Up Left",
+    "Eyebrows Inner Down",
+    "Eyebrows Inner Down Right",
+    "Eyebrows Inner Down Left",
+    "Eyebrows Outer Up",
+    "Eyebrows Outer Up Right",
+    "Eyebrows Outer Up Left",
+    "Eyebrows Outer Down",
+    "Eyebrows Outer Down Right",
+    "Eyebrows Outer Down Left",
+    "Eyelids Upper Up",
+    "Eyelids Upper Up Right",
+    "Eyelids Upper Up Left",
+    "Eyelids Upper Down",
+    "Eyelids Upper Down Right",
+    "Eyelids Upper Down Left",
+    "Eyelids Lower Up",
+    "Eyelids Lower Up Right",
+    "Eyelids Lower Up Left",
+    "Eyelids Lower Down",
+    "Eyelids Lower Down Right",
+    "Eyelids Lower Down Left",
+    "Blink",
+    "Blink Right",
+    "Blink Left",
+    "Cheeks Up",
+    "Cheeks Up Right",
+    "Cheeks Up Left",
+    "Cheeks Down",
+    "Cheeks Down Right",
+    "Cheeks Down Left",
+    "Cheeks In",
+    "Cheeks In Right",
+    "Cheeks In Left",
+    "Cheeks Out",
+    "Cheeks Out Right",
+    "Cheeks Out Left",
+    "Lips Upper Up",
+    "Lips Upper Up Right",
+    "Lips Upper Up Left",
+    "Lips Upper Down",
+    "Lips Upper Down Right",
+    "Lips Upper Down Left",
+    "Lips Lower Up",
+    "Lips Lower Up Right",
+    "Lips Lower Up Left",
+    "Lips Lower Down",
+    "Lips Lower Down Right",
+    "Lips Lower Down Left",
+    "Lips Corner Up",
+    "Lips Corner Up Right",
+    "Lips Corner Up Left",
+    "Lips Corner Down",
+    "Lips Corner Down Right",
+    "Lips Corner Down Left",
+    "Lips Upper Forward",
+    "Lips Upper Forward Right",
+    "Lips Upper Forward Left",
+    "Lips Upper Back",
+    "Lips Upper Back Right",
+    "Lips Upper Back Left",
+    "Lips Lower Forward",
+    "Lips Lower Forward Right",
+    "Lips Lower Forward Left",
+    "Lips Lower Back",
+    "Lips Lower Back Right",
+    "Lips Lower Back Left",
+    "Lips Corner Forward",
+    "Lips Corner Forward Right",
+    "Lips Corner Forward Left",
+    "Lips Corner Back",
+    "Lips Corner Back Right",
+    "Lips Corner Back Left",
+    "Smile",
+    "Smile Right",
+    "Smile Left",
+    "Frown",
+    "Frown Right",
+    "Frown Left",
+    "Narrow",
+    "Narrow Right",
+    "Narrow Left",
+    "Wide",
+    "Wide Right",
+    "Wide Left",
+    "Pucker",
+    "Pucker Right",
+    "Pucker Left",
+    "Lips Upper Curl Out",
+    "Lips Upper Curl Out Right",
+    "Lips Upper Curl Out Left",
+    "Lips Lower Curl Out",
+    "Lips Lower Curl Out Right",
+    "Lips Lower Curl Out Left",
+    "Lips Upper Curl In",
+    "Lips Upper Curl In Right",
+    "Lips Upper Curl In Left",
+    "Lips Lower Curl In",
+    "Lips Lower Curl In Right",
+    "Lips Lower Curl In Left",
+    "Jaw Open",
+    "Ay",
+    "Ah",
+    "Aw, Uh",
+    "Ih",
+    "Ee",
+    "Oh",
+    "Oo, W",
+    "F, V",
+    "S, N, K, T, Z, D",
+    "L",
+    "M, B, P",
+    "R",
+    "J, Zh",
+    "Sh, Ch",
+    "Th",
+    "Nose Wrinkle",
+    "Nostrils Out",
+    "Nostrils In"
+   ],
+   "vertex_groups_count": 176,
+   "parent": "Katarin-Arm",
+   "modifiers": [
+    "ARMATURE",
+    "MASK",
+    "MASK",
+    "MASK",
+    "SMOOTH",
+    "SUBSURF",
+    "COLLISION"
+   ]
+  },
+  {
+   "name": "Necklace",
+   "type": "MESH",
+   "verts": 2170,
+   "polys": 2172,
+   "materials": [
+    "Morrigan_Metal",
+    "Necklace String",
+    "Necklace Gold Ring"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Necklace Fix",
+    "Gen8F_BreastShape_1",
+    "Gen8F_BreastShape_2",
+    "Gen8F_BreastShape_3",
+    "Gen8F_UpperBodyShape_1",
+    "Gen8F_UpperBodyShape_2",
+    "CurvyBody",
+    "CurvyBody2",
+    "Neck Forward",
+    "Necklace Forward 35",
+    "Neck Twist Left 22",
+    "Neck Twist Right 22",
+    "Collar Up Right Rot",
+    "Collar up Right Loc",
+    "Collar Up Left Rot",
+    "Collar Up Left Loc",
+    "Collar Right Twist Forward",
+    "Collar Right Twist Back",
+    "Collar Left Twist Forward",
+    "Collar Left Twist Back"
+   ],
+   "vertex_groups_count": 164,
+   "parent": "Katarin-Arm",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF",
+    "SOLIDIFY"
+   ]
+  },
+  {
+   "name": "Pants",
+   "type": "MESH",
+   "verts": 773,
+   "polys": 781,
+   "materials": [
+    "Morrigan_Leather"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Gen8F_ButtShape_1",
+    "Gen8F_ButtShape_2",
+    "Gen8F_ButtShape_3",
+    "Gen8F_UpperBodyShape_1",
+    "Gen8F_UpperBodyShape_2",
+    "CurvyBody",
+    "CurvyBody2",
+    "CurvyBody3",
+    "Legs Fix"
+   ],
+   "vertex_groups_count": 164,
+   "parent": "Katarin-Arm",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF",
+    "COLLISION"
+   ]
+  },
+  {
+   "name": "Point",
+   "type": "LIGHT"
+  },
+  {
+   "name": "Right Arm",
+   "type": "MESH",
+   "verts": 484,
+   "polys": 519,
+   "materials": [
+    "Morrigan_Leather"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Gen8F_UpperBodyShape_1",
+    "Gen8F_UpperBodyShape_2",
+    "CurvyBody",
+    "CurvyBody2",
+    "Fix"
+   ],
+   "vertex_groups_count": 164,
+   "parent": "Katarin-Arm",
+   "modifiers": [
+    "ARMATURE",
+    "SOLIDIFY",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Top",
+   "type": "MESH",
+   "verts": 715,
+   "polys": 751,
+   "materials": [
+    "Morrigan_Cloth"
+   ],
+   "shape_keys": [
+    "Basis",
+    "Gen8F_BreastShape_1",
+    "Gen8F_BreastShape_2",
+    "Gen8F_BreastShape_3",
+    "Gen8F_UpperBodyShape_1",
+    "Gen8F_UpperBodyShape_2",
+    "CurvyBody",
+    "CurvyBody2",
+    "Shoulder Fix Left",
+    "Shoulder Fix Right",
+    "Abdomen Upper Forward",
+    "Chest Lower Forward"
+   ],
+   "vertex_groups_count": 164,
+   "parent": "Katarin-Arm",
+   "modifiers": [
+    "ARMATURE",
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "Top_Dress",
+   "type": "MESH",
+   "verts": 2319,
+   "polys": 1996,
+   "materials": [
+    "mar_elspeth_head_01_Material",
+    "mar_elspeth_head_01_Material.001"
+   ],
+   "vertex_groups_count": 71,
+   "parent": "Katarin-Arm",
+   "modifiers": [
+    "ARMATURE"
+   ]
+  },
+  {
+   "name": "WGT-rig_eye.L.001",
+   "type": "MESH",
+   "verts": 24,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_eye.R.001",
+   "type": "MESH",
+   "verts": 24,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_eyes.001",
+   "type": "MESH",
+   "verts": 76,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_foot_ik.L",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_foot_ik.R",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_hand_fk.L",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_hand_fk.R",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_hand_ik.L",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "WGT-rig_hand_ik.R",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "WGT-rig_palm.L.001",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "WGT-rig_palm.R.001",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0,
+   "modifiers": [
+    "SUBSURF"
+   ]
+  },
+  {
+   "name": "WGT-rig_root",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_thigh_ik_target.L.001",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  },
+  {
+   "name": "WGT-rig_toe.L.001",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vertex_groups_count": 0
+  }
+ ],
+ "armatures": [
+  {
+   "name": "Katarin-Arm",
+   "bone_count": 308,
+   "bones_sample": [
+    "Root",
+    "hip",
+    "pelvis",
+    "leftThighTwist",
+    "lThighBend",
+    "leftShin",
+    "lFoot",
+    "lMetatarsals",
+    "lToe",
+    "lSmallToe4",
+    "lSmallToe4_2",
+    "lSmallToe3",
+    "lSmallToe3_2",
+    "lSmallToe2",
+    "lSmallToe2_2",
+    "lSmallToe1",
+    "lSmallToe1_2",
+    "lBigToe",
+    "lBigToe_2",
+    "lToeControl",
+    "rightThighTwist",
+    "rightShin",
+    "rFoot",
+    "rMetatarsals",
+    "rToe",
+    "rSmallToe4",
+    "rSmallToe4_2",
+    "rSmallToe3",
+    "rSmallToe3_2",
+    "rSmallToe2",
+    "rSmallToe2_2",
+    "rSmallToe1",
+    "rSmallToe1_2",
+    "rBigToe",
+    "rBigToe_2",
+    "rToeControl",
+    "rThighBend",
+    "Genitals",
+    "Anus",
+    "lGlute"
+   ],
+   "has_root": true
+  }
+ ],
+ "collections": [
+  "Chaos",
+  "Collection 2",
+  "Ice Outfit",
+  "Katarin-Body",
+  "Katarin-Main",
+  "Sexy Outfit"
+ ],
+ "actions": [
+  "CircleAction",
+  "Empty.002Action",
+  "FemaleAction.001",
+  "FemaleArmatureAction"
+ ],
+ "images_count": 121
+}

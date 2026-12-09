@@ -1,0 +1,637 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Error opening file 'res://modules/fighter3d/assets/ui/splash.png'.
+   at: load_image (core/io/image_loader.cpp:91)
+ERROR: Non-existing or invalid boot splash at 'res://modules/fighter3d/assets/ui/splash.png'.  Loading default splash.
+   at: setup_boot_logo (main/main.cpp:3958)
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Started Project initialization (5 steps)[39m[0m
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Scanning file structure...[39m[0m
+WARNING: Detected another project.godot at res://modules/fighter3d/standalone. The folder will be ignored.
+     at: _should_skip_directory (editor/file_system/editor_file_system.cpp:3497)
+[  16% ] [90m[1mfirst_scan_filesystem[22m | Loading global class names...[39m[0m
+[  33% ] [90m[1mfirst_scan_filesystem[22m | Verifying GDExtensions...[39m[0m
+[  50% ] [90m[1mfirst_scan_filesystem[22m | Creating autoload scripts...[39m[0m
+ERROR: Failed loading resource: res://modules/fighter3d/assets/animations/UAL2_Standard.glb. The file doesn't seem to exist.
+   at: _load_resource_on_startup (editor/file_system/editor_file_system.cpp:3472)
+ERROR: Failed loading resource: res://modules/fighter3d/assets/animations/UAL2_Standard.glb.
+   at: _load (core/io/resource_loader.cpp:317)
+SCRIPT ERROR: Parse Error: Preload file "res://modules/fighter3d/assets/animations/fight_anims.res" does not exist.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:9)
+SCRIPT ERROR: Parse Error: Could not preload resource file "res://modules/fighter3d/assets/animations/UAL2_Standard.glb".
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:15)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "SOURCE_RIG" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:15)
+SCRIPT ERROR: Parse Error: Preload file "res://modules/fighter3d/scripts/fighter/hit_flash.gdshader" does not exist.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:115)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "FLASH_SHADER" constant because the value doesn't have a set type.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_model.gd:115)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/fighter/fighter_controller.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/ai/ai_controller.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/arcade/arcade_run.gd:0)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+          at: GDScript::reload (res://modules/fighter3d/scripts/autoload/game_state.gd:0)
+ERROR: Failed to load script "res://modules/fighter3d/scripts/autoload/game_state.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+[  66% ] [90m[1mfirst_scan_filesystem[22m | Initializing plugins...[39m[0m
+[  83% ] [90m[1mfirst_scan_filesystem[22m | Starting file scan...[39m[0m
+[92m[ DONE ][39m [1mfirst_scan_filesystem[22m
+[0m
+[   0% ] [90m[1m_update_scan_actions[22m | Started Scanning actions... (6 steps)[39m[0m
+[   0% ] [90m[1m_update_scan_actions[22m | lucia_hobossy.glb[39m[0m
+[  14% ] [90m[1m_update_scan_actions[22m | lucia_sk1p.glb[39m[0m
+[  28% ] [90m[1m_update_scan_actions[22m | mandy.glb[39m[0m
+[  42% ] [90m[1m_update_scan_actions[22m | valentina.glb[39m[0m
+[  57% ] [90m[1m_update_scan_actions[22m | vicki.glb[39m[0m
+[  71% ] [90m[1m_update_scan_actions[22m | gsp_SoT.csv[39m[0m
+[92m[ DONE ][39m [1m_update_scan_actions[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importing Assets (174 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   0% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   1% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   1% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   2% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   2% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   3% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   4% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   4% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   5% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   5% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   6% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   6% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   7% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   8% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   8% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   9% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   9% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  10% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  10% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  11% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  12% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  12% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  13% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  13% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  14% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  14% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  15% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  16% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  16% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  17% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  17% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  18% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  18% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  19% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  20% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  20% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  21% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  21% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  22% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  22% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  23% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  24% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  24% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  25% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  25% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  26% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  26% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  27% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  28% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  28% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  29% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  29% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  30% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  30% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  31% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  32% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  32% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  33% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  33% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  34% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  34% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  35% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  36% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  36% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  37% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  37% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  38% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  38% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  39% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  40% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  40% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  41% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  41% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  42% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  42% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  43% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  44% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  44% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  45% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  45% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  46% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  46% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  47% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  48% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  48% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  49% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  49% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  50% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  50% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  51% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  52% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  52% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  53% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  53% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  54% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  54% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  55% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  56% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  56% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  57% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  57% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  58% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  58% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  59% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  60% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  60% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  61% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  61% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  62% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  62% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  63% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  64% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  64% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  65% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  65% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  66% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  66% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  67% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  68% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  68% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  69% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  69% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  70% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  70% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  71% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  72% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  72% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  73% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  73% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  74% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  74% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  75% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  76% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  76% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  77% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  77% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  78% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  78% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  79% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  80% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  80% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  81% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  81% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  82% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  82% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  83% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  84% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  84% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  85% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  85% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  86% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  86% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  87% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  88% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  88% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  89% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  89% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  90% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  90% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  91% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  92% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  92% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  93% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  93% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  94% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  94% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  95% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  96% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  96% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  97% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  97% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  98% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[  98% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   0% ] [90m[1mreimport[22m | Executing pre-reimport operations...[39m[0m
+[   0% ] [90m[1mpreload_reimporting_scene[22m | Started Preparing scenes for reload (1 steps)[39m[0m
+[   0% ] [90m[1mpreload_reimporting_scene[22m | Analyzing scene [empty][39m[0m
+[  50% ] [90m[1mpreload_reimporting_scene[22m | Preparation done.[39m[0m
+[92m[ DONE ][39m [1mpreload_reimporting_scene[22m
+[0m
+[   0% ] [90m[1mreimport[22m | mandy_fabric_02a236eb_e5804602.png[39m[0m
+[   0% ] [90m[1mreimport[22m | mandy_fabric_02a236eb_e5804602_mr.png[39m[0m
+[   1% ] [90m[1mreimport[22m | mandy_de45cc5bb80641be.png[39m[0m
+[   1% ] [90m[1mreimport[22m | mandy_de45cc5bb80641be.png[39m[0m
+[   1% ] [90m[1mreimport[22m | mandy_de45cc5bb80641be.png[39m[0m
+[   1% ] [90m[1mreimport[22m | mandy_fabric_f6c03b1b_c40b03e5.png[39m[0m
+[   2% ] [90m[1mreimport[22m | mandy_fabric_f6c03b1b_c40b03e5_mr.png[39m[0m
+[   2% ] [90m[1mreimport[22m | mandy_fabric_f6c03b1b_c40b03e5_mr.png[39m[0m
+[   2% ] [90m[1mreimport[22m | mandy_c8a8d66b2be3095a.png[39m[0m
+[   3% ] [90m[1mreimport[22m | mandy_fabric_3b2607c2_5642e0a6.png[39m[0m
+[   4% ] [90m[1mreimport[22m | mandy_9a7d402654e8ab4f.png[39m[0m
+[   4% ] [90m[1mreimport[22m | mandy_c8856e312762ea7c.png[39m[0m
+[   5% ] [90m[1mreimport[22m | mandy_f45a1f937fd31383.png[39m[0m
+[   5% ] [90m[1mreimport[22m | mandy_dd22d536fb38b8a8_deco61b087ca39aab42a.png[39m[0m
+[   6% ] [90m[1mreimport[22m | mandy_1e15a50629e7a7fe.png[39m[0m
+[   6% ] [90m[1mreimport[22m | valentina_Image.png[39m[0m
+[   7% ] [90m[1mreimport[22m | vicki_head 2.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_droplets01_norm.png[39m[0m
+[   8% ] [90m[1mreimport[22m | vicki_torso 3.png[39m[0m
+[   9% ] [90m[1mreimport[22m | vicki_legs.png[39m[0m
+[   9% ] [90m[1mreimport[22m | vicki_Mouth_D.png[39m[0m
+[   9% ] [90m[1mreimport[22m | vicki_Mouth_D.png[39m[0m
+[   9% ] [90m[1mreimport[22m | vicki_Mouth_D.png[39m[0m
+[   9% ] [90m[1mreimport[22m | vicki_Mouth_D.png[39m[0m
+[  10% ] [90m[1mreimport[22m | vicki_Mouth_D_6.png[39m[0m
+[  10% ] [90m[1mreimport[22m | vicki_Mouth_D_6.png[39m[0m
+[  10% ] [90m[1mreimport[22m | vicki_Ashley_Williams_N.png[39m[0m
+[  11% ] [90m[1mreimport[22m | vicki_arms.png[39m[0m
+[  12% ] [90m[1mreimport[22m | mandy_fabric_230f0639_a5e5f7a9.png[39m[0m
+[  12% ] [90m[1mreimport[22m | mandy_fabric_230f0639_a5e5f7a9.png[39m[0m
+[  12% ] [90m[1mreimport[22m | mandy_fabric_230f0639_a5e5f7a9.png[39m[0m
+[  12% ] [90m[1mreimport[22m | mandy_e8db07534a8cc183.png[39m[0m
+[  12% ] [90m[1mreimport[22m | mandy_e8db07534a8cc183.png[39m[0m
+[  12% ] [90m[1mreimport[22m | mandy_e8db07534a8cc183.png[39m[0m
+[  12% ] [90m[1mreimport[22m | mandy_e8db07534a8cc183.png[39m[0m
+[  13% ] [90m[1mreimport[22m | mandy_fabric_79b91fb3_b768acb4.png[39m[0m
+[  13% ] [90m[1mreimport[22m | mandy_fabric_79b91fb3_b768acb4_mr.png[39m[0m
+[  14% ] [90m[1mreimport[22m | mandy_07ac05c343992eff.png[39m[0m
+[  14% ] [90m[1mreimport[22m | mandy_07ac05c343992eff.png[39m[0m
+[  14% ] [90m[1mreimport[22m | mandy_fabric_79b91fb3_a50cae75.png[39m[0m
+[  14% ] [90m[1mreimport[22m | mandy_fabric_79b91fb3_a50cae75.png[39m[0m
+[  15% ] [90m[1mreimport[22m | mandy_fabric_79b91fb3_a50cae75_mr.png[39m[0m
+[  15% ] [90m[1mreimport[22m | mandy_fabric_79b91fb3_a50cae75_mr.png[39m[0m
+[  15% ] [90m[1mreimport[22m | mandy_fabric_79b91fb3_a50cae75_mr.png[39m[0m
+[  16% ] [90m[1mreimport[22m | mandy_head_c_t10_gbr_pl_ratcliff_bodyguard_Shades_RMA.png[39m[0m
+[  16% ] [90m[1mreimport[22m | mandy_head_c_t10_gbr_pl_ratcliff_bodyguard_Shades_RMA.png[39m[0m
+[  16% ] [90m[1mreimport[22m | mandy_head_c_t10_gbr_pl_ratcliff_bodyguard_Shades_RMA_27.png[39m[0m
+[  17% ] [90m[1mreimport[22m | mandy_head_c_t10_gbr_pl_ratcliff_bodyguard_ShadesGlass_RMA.png[39m[0m
+[  17% ] [90m[1mreimport[22m | mandy_head_c_t10_gbr_pl_ratcliff_bodyguard_ShadesGlass_RMA_30.png[39m[0m
+[  17% ] [90m[1mreimport[22m | mandy_head_c_t10_gbr_pl_ratcliff_bodyguard_ShadesGlass_RMA_30.png[39m[0m
+[  18% ] [90m[1mreimport[22m | mandy_head_c_t10_gbr_pl_ratcliff_bodyguard_ShadesGlass_NORM.png[39m[0m
+[  18% ] [90m[1mreimport[22m | mandy_head_c_t10_gbr_pl_ratcliff_bodyguard_ShadesGlass_NORM.png[39m[0m
+[  18% ] [90m[1mreimport[22m | mandy_head_c_t10_gbr_pl_ratcliff_bodyguard_ShadesGlass_NORM.png[39m[0m
+[  18% ] [90m[1mreimport[22m | mandy_fabric_08209d96_f2271ac4.png[39m[0m
+[  19% ] [90m[1mreimport[22m | mandy_fabric_08209d96_f2271ac4_mr.png[39m[0m
+[  19% ] [90m[1mreimport[22m | mandy_fabric_08209d96_f2271ac4_mr.png[39m[0m
+[  19% ] [90m[1mreimport[22m | mandy_fabric_08209d96_f2271ac4_mr.png[39m[0m
+[  20% ] [90m[1mreimport[22m | mandy_984614f3ca6c6fd5.png[39m[0m
+[  20% ] [90m[1mreimport[22m | mandy_984614f3ca6c6fd5.png[39m[0m
+[  20% ] [90m[1mreimport[22m | mandy_fabric_08209d96_d4558637.png[39m[0m
+[  20% ] [90m[1mreimport[22m | mandy_fabric_08209d96_d4558637.png[39m[0m
+[  21% ] [90m[1mreimport[22m | mandy_fabric_08209d96_d4558637_mr.png[39m[0m
+[  21% ] [90m[1mreimport[22m | mandy_fabric_2ad3efe4_cc1a5537.png[39m[0m
+[  22% ] [90m[1mreimport[22m | mandy_04d31f3cd094d7b7.png[39m[0m
+[  22% ] [90m[1mreimport[22m | mandy_04d31f3cd094d7b7.png[39m[0m
+[  22% ] [90m[1mreimport[22m | mandy_04d31f3cd094d7b7.png[39m[0m
+[  22% ] [90m[1mreimport[22m | mandy_04d31f3cd094d7b7.png[39m[0m
+[  22% ] [90m[1mreimport[22m | mandy_fabric_1ea2856f_469a6163.png[39m[0m
+[  23% ] [90m[1mreimport[22m | mandy_fabric_1ea2856f_469a6163_mr.png[39m[0m
+[  24% ] [90m[1mreimport[22m | mandy_dde546a007cf0528.png[39m[0m
+[  24% ] [90m[1mreimport[22m | vicki_fabric_e6315551_e78bc63c.png[39m[0m
+[  25% ] [90m[1mreimport[22m | vicki_fabric_e6315551_e78bc63c_mr.png[39m[0m
+[  25% ] [90m[1mreimport[22m | vicki_aa3cde65fe5dc8bd.png[39m[0m
+[  26% ] [90m[1mreimport[22m | vicki_fabric_fbdcfb09_f1de05b5.png[39m[0m
+[  26% ] [90m[1mreimport[22m | vicki_da7f21e945e21a6b.png[39m[0m
+[  27% ] [90m[1mreimport[22m | vicki_ab770a5cbbe36b2d.png[39m[0m
+[  28% ] [90m[1mreimport[22m | vicki_fe8838d8cab12f71.png[39m[0m
+[  28% ] [90m[1mreimport[22m | vicki_dd2d6fd2f29535bb_g_tint_05317603_5c.png[39m[0m
+[  29% ] [90m[1mreimport[22m | vicki_984614f3ca6c6fd5.png[39m[0m
+[  29% ] [90m[1mreimport[22m | vicki_5165db39d3b2a2e6_g_tint_2071bb12_16.png[39m[0m
+[  30% ] [90m[1mreimport[22m | vicki_3bff6aaff206057c.png[39m[0m
+[  30% ] [90m[1mreimport[22m | vicki_96e543df4513c6f1_g_flat_843f5a.png[39m[0m
+[  31% ] [90m[1mreimport[22m | vicki_9ffa85db51e6295f.png[39m[0m
+[  32% ] [90m[1mreimport[22m | vicki_fabric_5075d936_0c10020a.png[39m[0m
+[  32% ] [90m[1mreimport[22m | vicki_fabric_5075d936_0c10020a.png[39m[0m
+[  32% ] [90m[1mreimport[22m | vicki_c8a8d66b2be3095a.png[39m[0m
+[  33% ] [90m[1mreimport[22m | vicki_e492269a9eaf77a6_decoe8f77ca462d82049_hairunder_ac201c50.png[39m[0m
+[  33% ] [90m[1mreimport[22m | vicki_9f9bc17e41f082b2_decoe8f77ca462d82049.png[39m[0m
+[  34% ] [90m[1mreimport[22m | vicki_59a5b5c1de3af095.png[39m[0m
+[  34% ] [90m[1mreimport[22m | vicki_fabric_589c1512_1a2f743b.png[39m[0m
+[  35% ] [90m[1mreimport[22m | vicki_07ac05c343992eff.png[39m[0m
+[  36% ] [90m[1mreimport[22m | vicki_fabric_589c1512_bde0cd9e.png[39m[0m
+[  36% ] [90m[1mreimport[22m | vicki_fabric_589c1512_bde0cd9e.png[39m[0m
+[  36% ] [90m[1mreimport[22m | vicki_fabric_589c1512_bde0cd9e.png[39m[0m
+[  36% ] [90m[1mreimport[22m | vicki_fabric_589c1512_bde0cd9e.png[39m[0m
+[  36% ] [90m[1mreimport[22m | vicki_fabric_589c1512_bde0cd9e.png[39m[0m
+[  36% ] [90m[1mreimport[22m | vicki_Ashley_Williams_D.png[39m[0m
+[  36% ] [90m[1mreimport[22m | vicki_Ashley_Williams_D.png[39m[0m
+[  37% ] [90m[1mreimport[22m | vicki_Ashley_Williams_D_9.png[39m[0m
+[  37% ] [90m[1mreimport[22m | vicki_Gens_D.png[39m[0m
+[  37% ] [90m[1mreimport[22m | vicki_Gens_D.png[39m[0m
+[  37% ] [90m[1mreimport[22m | vicki_Gens_D.png[39m[0m
+[  37% ] [90m[1mreimport[22m | vicki_Gens_D.png[39m[0m
+[  38% ] [90m[1mreimport[22m | vicki_Microdetail_n01.png[39m[0m
+[  38% ] [90m[1mreimport[22m | vicki_Microdetail_n01.png[39m[0m
+[  38% ] [90m[1mreimport[22m | vicki_Microdetail_n01.png[39m[0m
+[  38% ] [90m[1mreimport[22m | vicki_Eyes_D.png[39m[0m
+[  38% ] [90m[1mreimport[22m | vicki_Eyes_D.png[39m[0m
+[  38% ] [90m[1mreimport[22m | vicki_Eyes_D.png[39m[0m
+[  38% ] [90m[1mreimport[22m | vicki_Eyes_D.png[39m[0m
+[  38% ] [90m[1mreimport[22m | vicki_Eyes_D.png[39m[0m
+[  38% ] [90m[1mreimport[22m | vicki_Eyes_D.png[39m[0m
+[  38% ] [90m[1mreimport[22m | vicki_Eyes_D.png[39m[0m
+[  39% ] [90m[1mreimport[22m | vicki_Eyes_N.png[39m[0m
+[  40% ] [90m[1mreimport[22m | vicki_HMF_ARM_CTHb_Nav_Diff_Baked.png[39m[0m
+[  40% ] [90m[1mreimport[22m | vicki_HMF_ARM_CTHb_Nav_Diff_Baked.png[39m[0m
+[  40% ] [90m[1mreimport[22m | vicki_HMF_ARM_CTHb_Nav_Diff_Baked.png[39m[0m
+[  40% ] [90m[1mreimport[22m | vicki_HMF_ARM_CTHb_Nav_Diff_Baked.png[39m[0m
+[  40% ] [90m[1mreimport[22m | vicki_HMF_ARM_CTHb_Nav_Diff_Baked.png[39m[0m
+[  40% ] [90m[1mreimport[22m | vicki_HMF_ARM_CTHb_Nav_Diff_Baked.png[39m[0m
+[  40% ] [90m[1mreimport[22m | vicki_HMF_ARM_CTHb_Nav_Diff_Baked.png[39m[0m
+[  40% ] [90m[1mreimport[22m | vicki_HMF_ARM_CTHb_Nav_SPwr_Stack_16.png[39m[0m
+[  41% ] [90m[1mreimport[22m | vicki_HMF_ARM_CTHb_Nav_SPwr_Stack.png[39m[0m
+[  41% ] [90m[1mreimport[22m | vicki_fabric_4d8ad392_0dd8e1a0.png[39m[0m
+[  42% ] [90m[1mreimport[22m | vicki_fabric_4d8ad392_0dd8e1a0_mr.png[39m[0m
+[  42% ] [90m[1mreimport[22m | vicki_7d8bc00fa2943035.png[39m[0m
+[  43% ] [90m[1mreimport[22m | vicki_ba7f74180615c818.png[39m[0m
+[  44% ] [90m[1mreimport[22m | vicki_be2f02ae93879aca.png[39m[0m
+[  44% ] [90m[1mreimport[22m | vicki_cd8f47faa7a5d905.png[39m[0m
+[  45% ] [90m[1mreimport[22m | vicki_Eyelashes_24.png[39m[0m
+[  45% ] [90m[1mreimport[22m | vicki_Eyelashes_24.png[39m[0m
+[  45% ] [90m[1mreimport[22m | vicki_Eyelashes_24.png[39m[0m
+[  45% ] [90m[1mreimport[22m | vicki_Eyelashes.png[39m[0m
+[  45% ] [90m[1mreimport[22m | vicki_Eyelashes.png[39m[0m
+[  46% ] [90m[1mreimport[22m | vicki_head_c_t10_gbr_pl_ratcliff_bodyguard_Shades_RMA.png[39m[0m
+[  46% ] [90m[1mreimport[22m | vicki_head_c_t10_gbr_pl_ratcliff_bodyguard_Shades_RMA.png[39m[0m
+[  46% ] [90m[1mreimport[22m | vicki_head_c_t10_gbr_pl_ratcliff_bodyguard_Shades_RMA_26.png[39m[0m
+[  47% ] [90m[1mreimport[22m | vicki_head_c_t10_gbr_pl_ratcliff_bodyguard_ShadesGlass_RMA.png[39m[0m
+[  48% ] [90m[1mreimport[22m | vicki_head_c_t10_gbr_pl_ratcliff_bodyguard_ShadesGlass_RMA_29.png[39m[0m
+[  48% ] [90m[1mreimport[22m | vicki_head_c_t10_gbr_pl_ratcliff_bodyguard_ShadesGlass_NORM.png[39m[0m
+[  49% ] [90m[1mreimport[22m | lucia_hobossy_T_PCF_Costume_Hair_0002_Poor_M.png[39m[0m
+[  49% ] [90m[1mreimport[22m | lucia_hobossy_head2.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_droplets01_norm.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_droplets01_norm.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_droplets01_norm.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_droplets01_norm.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_droplets01_norm.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_droplets01_norm.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_droplets01_norm.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_droplets01_norm.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_droplets01_norm.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_droplets01_norm.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_droplets01_norm.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_droplets01_norm.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_droplets01_norm.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_droplets01_norm.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_droplets01_norm.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_droplets01_norm.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_droplets01_norm.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_droplets01_norm.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_torso.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_torso.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_torso.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_torso.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_torso.png[39m[0m
+[  50% ] [90m[1mreimport[22m | lucia_hobossy_torso.png[39m[0m
+[  51% ] [90m[1mreimport[22m | lucia_hobossy_legs.png[39m[0m
+[  52% ] [90m[1mreimport[22m | lucia_hobossy_Mouth_D.png[39m[0m
+[  52% ] [90m[1mreimport[22m | lucia_hobossy_Mouth_D_30.png[39m[0m
+[  52% ] [90m[1mreimport[22m | lucia_hobossy_Mouth_D_30.png[39m[0m
+[  52% ] [90m[1mreimport[22m | lucia_hobossy_Mouth_D_30.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_Ashley_Williams_N.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_Ashley_Williams_N.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_Ashley_Williams_N.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_arms.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_arms.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_arms.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_arms.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_arms.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_arms.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_arms.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_arms.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_arms.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_arms.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_arms.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_arms.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_arms.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_arms.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_arms.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_arms.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_arms.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_arms.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_arms.png[39m[0m
+[  53% ] [90m[1mreimport[22m | lucia_hobossy_arms.png[39m[0m
+[  54% ] [90m[1mreimport[22m | lucia_hobossy_Ashley_Williams_D.png[39m[0m
+[  54% ] [90m[1mreimport[22m | lucia_hobossy_Ashley_Williams_D.png[39m[0m
+[  54% ] [90m[1mreimport[22m | lucia_hobossy_Ashley_Williams_D_33.png[39m[0m
+[  55% ] [90m[1mreimport[22m | lucia_hobossy_Gens_D.png[39m[0m
+[  55% ] [90m[1mreimport[22m | lucia_hobossy_Gens_D.png[39m[0m
+[  55% ] [90m[1mreimport[22m | lucia_hobossy_Gens_D.png[39m[0m
+[  55% ] [90m[1mreimport[22m | lucia_hobossy_Gens_D.png[39m[0m
+[  56% ] [90m[1mreimport[22m | lucia_hobossy_Microdetail_n01.png[39m[0m
+[  56% ] [90m[1mreimport[22m | lucia_hobossy_Eyes_D.png[39m[0m
+[  57% ] [90m[1mreimport[22m | lucia_hobossy_Eyes_N.png[39m[0m
+[  57% ] [90m[1mreimport[22m | lucia_hobossy_Eyes_N.png[39m[0m
+[  57% ] [90m[1mreimport[22m | lucia_hobossy_Eyes_N.png[39m[0m
+[  57% ] [90m[1mreimport[22m | lucia_hobossy_Eyelashes_39.png[39m[0m
+[  58% ] [90m[1mreimport[22m | lucia_hobossy_Eyelashes.png[39m[0m
+[  58% ] [90m[1mreimport[22m | lucia_hobossy_HMF_ARM_CTHb_Nav_Diff_Baked.png[39m[0m
+[  58% ] [90m[1mreimport[22m | lucia_hobossy_HMF_ARM_CTHb_Nav_Diff_Baked.png[39m[0m
+[  58% ] [90m[1mreimport[22m | lucia_hobossy_HMF_ARM_CTHb_Nav_Diff_Baked.png[39m[0m
+[  58% ] [90m[1mreimport[22m | lucia_hobossy_HMF_ARM_CTHb_Nav_Diff_Baked.png[39m[0m
+[  59% ] [90m[1mreimport[22m | lucia_hobossy_HMF_ARM_CTHb_Nav_SPwr_Stack_42.png[39m[0m
+[  59% ] [90m[1mreimport[22m | lucia_hobossy_HMF_ARM_CTHb_Nav_SPwr_Stack_42.png[39m[0m
+[  60% ] [90m[1mreimport[22m | lucia_hobossy_HMF_ARM_CTHb_Nav_SPwr_Stack.png[39m[0m
+[  60% ] [90m[1mreimport[22m | lucia_hobossy_HMF_ARM_CTHb_Nav_SPwr_Stack.png[39m[0m
+[  60% ] [90m[1mreimport[22m | lucia_hobossy_HMF_ARM_CTHb_Nav_SPwr_Stack.png[39m[0m
+[  60% ] [90m[1mreimport[22m | lucia_hobossy_HMF_ARM_CTHb_Nav_SPwr_Stack.png[39m[0m
+[  60% ] [90m[1mreimport[22m | lucia_hobossy_fabric_e403aab1_08fee13b.png[39m[0m
+[  60% ] [90m[1mreimport[22m | lucia_hobossy_fabric_e403aab1_08fee13b.png[39m[0m
+[  61% ] [90m[1mreimport[22m | lucia_hobossy_Diffuse Texture.png[39m[0m
+[  61% ] [90m[1mreimport[22m | lucia_hobossy_Normal Texture_2.png[39m[0m
+[  62% ] [90m[1mreimport[22m | lucia_hobossy_Normal Texture.png[39m[0m
+[  62% ] [90m[1mreimport[22m | lucia_hobossy_Normal Texture.png[39m[0m
+[  62% ] [90m[1mreimport[22m | lucia_hobossy_Normal Texture.png[39m[0m
+[  62% ] [90m[1mreimport[22m | lucia_hobossy_Normal Texture.png[39m[0m
+[  62% ] [90m[1mreimport[22m | lucia_hobossy_T_Fe_Haircards_Hero_004_VRDO_M.png[39m[0m
+[  62% ] [90m[1mreimport[22m | lucia_hobossy_T_Fe_Haircards_Hero_004_VRDO_M.png[39m[0m
+[  62% ] [90m[1mreimport[22m | lucia_hobossy_T_Fe_Haircards_Hero_004_VRDO_M.png[39m[0m
+[  62% ] [90m[1mreimport[22m | lucia_hobossy_T_Fe_Haircards_Hero_004_VRDO_M.png[39m[0m
+[  62% ] [90m[1mreimport[22m | lucia_hobossy_T_Fe_Haircards_Hero_004_VRDO_M.png[39m[0m
+[  63% ] [90m[1mreimport[22m | lucia_hobossy_T_Fe_Haircards_Hero_004_VRDO_M_4.png[39m[0m
+[  64% ] [90m[1mreimport[22m | lucia_hobossy_PC_016_A_CMN_002_Hair_P.png[39m[0m
+[  64% ] [90m[1mreimport[22m | lucia_hobossy_PC_016_A_CMN_002_Hair_P.png[39m[0m
+[  64% ] [90m[1mreimport[22m | lucia_hobossy_PC_016_A_CMN_002_Hair_P.png[39m[0m
+[  64% ] [90m[1mreimport[22m | lucia_hobossy_PC_016_A_CMN_002_Hair_P_6.png[39m[0m
+[  65% ] [90m[1mreimport[22m | lucia_hobossy_NPC_060_A0101_Hair_P_8.png[39m[0m
+[  65% ] [90m[1mreimport[22m | lucia_hobossy_NPC_060_A0101_Hair_P_9.png[39m[0m
+[  65% ] [90m[1mreimport[22m | lucia_hobossy_NPC_060_A0101_Hair_P_9.png[39m[0m
+[  66% ] [90m[1mreimport[22m | lucia_hobossy_PC_007_A_F_001_Hair_P.png[39m[0m
+[  66% ] [90m[1mreimport[22m | lucia_hobossy_PC_007_A_F_001_Hair_P_11.png[39m[0m
+[  67% ] [90m[1mreimport[22m | lucia_hobossy_cotton_twill_clean_01_30_n.png[39m[0m
+[  67% ] [90m[1mreimport[22m | lucia_hobossy_cotton_twill_clean_01_30_n.png[39m[0m
+[  67% ] [90m[1mreimport[22m | lucia_hobossy_cotton_twill_clean_01_30_n.png[39m[0m
+[  67% ] [90m[1mreimport[22m | lucia_hobossy_cotton_twill_clean_01_30_n.png[39m[0m
+[  67% ] [90m[1mreimport[22m | lucia_hobossy_cotton_twill_clean_01_30_n.png[39m[0m
+[  68% ] [90m[1mreimport[22m | lucia_hobossy_T_Weronika_Hair_Flow.png[39m[0m
+[  68% ] [90m[1mreimport[22m | lucia_hobossy_T_Weronika_Hair_Flow_15.png[39m[0m
+[  69% ] [90m[1mreimport[22m | lucia_hobossy_T_Weronika_Hair_TM.png[39m[0m
+[  69% ] [90m[1mreimport[22m | lucia_hobossy_T_Hair_Lune_2_Color.png[39m[0m
+[  70% ] [90m[1mreimport[22m | lucia_hobossy_T_Hair_Lune_2_Depth_18.png[39m[0m
+[  70% ] [90m[1mreimport[22m | lucia_hobossy_T_Hair_Lune_2_Depth.png[39m[0m
+[  71% ] [90m[1mreimport[22m | lucia_hobossy_T_Hair_Sciel_Var_OldConcept_Color.png[39m[0m
+[  72% ] [90m[1mreimport[22m | lucia_hobossy_T_Hair_Sciel_Var_OldConcept_Depth_21.png[39m[0m
+[  72% ] [90m[1mreimport[22m | lucia_hobossy_T_Hair_Sciel_Var_OldConcept_Depth.png[39m[0m
+[  73% ] [90m[1mreimport[22m | lucia_hobossy_T_PCF_Costume_Hair_0002_Poor_B.png[39m[0m
+[  73% ] [90m[1mreimport[22m | lucia_hobossy_fabric_3bebfc8c_d36a4f61_mr.png[39m[0m
+[  73% ] [90m[1mreimport[22m | lucia_hobossy_fabric_3bebfc8c_d36a4f61_mr.png[39m[0m
+[  73% ] [90m[1mreimport[22m | lucia_hobossy_fabric_3bebfc8c_d36a4f61_mr.png[39m[0m
+[  74% ] [90m[1mreimport[22m | lucia_hobossy_984614f3ca6c6fd5.png[39m[0m
+[  74% ] [90m[1mreimport[22m | lucia_hobossy_984614f3ca6c6fd5.png[39m[0m
+[  74% ] [90m[1mreimport[22m | mandy_face.jpg[39m[0m
+[  74% ] [90m[1mreimport[22m | mandy_face.jpg[39m[0m
+[  74% ] [90m[1mreimport[22m | mandy_face.jpg[39m[0m
+[  74% ] [90m[1mreimport[22m | mandy_face.jpg[39m[0m
+[  74% ] [90m[1mreimport[22m | mandy_face.jpg[39m[0m
+[  74% ] [90m[1mreimport[22m | mandy_face.jpg[39m[0m
+[  75% ] [90m[1mreimport[22m | mandy_droplets01_norm.png[39m[0m
+[  75% ] [90m[1mreimport[22m | mandy_droplets01_norm.png[39m[0m
+[  75% ] [90m[1mreimport[22m | mandy_droplets01_norm.png[39m[0m
+[  75% ] [90m[1mreimport[22m | mandy_droplets01_norm.png[39m[0m
+[  75% ] [90m[1mreimport[22m | mandy_droplets01_norm.png[39m[0m
+[  75% ] [90m[1mreimport[22m | mandy_droplets01_norm.png[39m[0m
+[  75% ] [90m[1mreimport[22m | mandy_droplets01_norm.png[39m[0m
+[  75% ] [90m[1mreimport[22m | mandy_droplets01_norm.png[39m[0m
+[  75% ] [90m[1mreimport[22m | mandy_droplets01_norm.png[39m[0m
+[  75% ] [90m[1mreimport[22m | mandy_droplets01_norm.png[39m[0m
+[  75% ] [90m[1mreimport[22m | mandy_droplets01_norm.png[39m[0m
+[  75% ] [90m[1mreimport[22m | mandy_droplets01_norm.png[39m[0m
+[  75% ] [90m[1mreimport[22m | mandy_droplets01_norm.png[39m[0m
+[  75% ] [90m[1mreimport[22m | mandy_droplets01_norm.png[39m[0m
+[  76% ] [90m[1mreimport[22m | mandy_torso.jpg[39m[0m
+[  76% ] [90m[1mreimport[22m | mandy_torso.jpg[39m[0m
+[  76% ] [90m[1mreimport[22m | mandy_legs.jpg[39m[0m
+[  76% ] [90m[1mreimport[22m | mandy_legs.jpg[39m[0m
+[  76% ] [90m[1mreimport[22m | mandy_legs.jpg[39m[0m
+[  76% ] [90m[1mreimport[22m | mandy_legs.jpg[39m[0m
+[  76% ] [90m[1mreimport[22m | mandy_legs.jpg[39m[0m
+[  76% ] [90m[1mreimport[22m | mandy_legs.jpg[39m[0m
+[  77% ] [90m[1mreimport[22m | mandy_Mouth_D.png[39m[0m
+[  77% ] [90m[1mreimport[22m | mandy_Mouth_D_6.png[39m[0m
+[  77% ] [90m[1mreimport[22m | mandy_Mouth_D_6.png[39m[0m
+[  78% ] [90m[1mreimport[22m | mandy_Ashley_Williams_N.png[39m[0m
+[  78% ] [90m[1mreimport[22m | mandy_Ashley_Williams_N.png[39m[0m
+[  78% ] [90m[1mreimport[22m | mandy_Ashley_Williams_N.png[39m[0m
+[  78% ] [90m[1mreimport[22m | mandy_Ashley_Williams_N.png[39m[0m
+[  78% ] [90m[1mreimport[22m | mandy_arms tattooed.jpg[39m[0m
+[  78% ] [90m[1mreimport[22m | mandy_arms tattooed.jpg[39m[0m
+[  78% ] [90m[1mreimport[22m | mandy_arms tattooed.jpg[39m[0m
+[  78% ] [90m[1mreimport[22m | mandy_arms tattooed.jpg[39m[0m
+[  78% ] [90m[1mreimport[22m | mandy_arms tattooed.jpg[39m[0m
+[  78% ] [90m[1mreimport[22m | mandy_arms tattooed.jpg[39m[0m
+[  78% ] [90m[1mreimport[22m | mandy_arms tattooed.jpg[39m[0m
+[  78% ] [90m[1mreimport[22m | mandy_arms tattooed.jpg[39m[0m
+[  78% ] [90m[1mreimport[22m | mandy_arms tattooed.jpg[39m[0m
+[  78% ] [90m[1mreimport[22m | mandy_arms tattooed.jpg[39m[0m
+[  78% ] [90m[1mreimport[22m | mandy_arms tattooed.jpg[39m[0m
+[  78% ] [90m[1mreimport[22m | mandy_arms tattooed.jpg[39m[0m
+[  78% ] [90m[1mreimport[22m | mandy_arms tattooed.jpg[39m[0m
+[  78% ] [90m[1mreimport[22m | mandy_arms tattooed.jpg[39m[0m
+[  78% ] [90m[1mreimport[22m | mandy_arms tattooed.jpg[39m[0m
+[  78% ] [90m[1mreimport[22m | mandy_arms tattooed.jpg[39m[0m
+[  79% ] [90m[1mreimport[22m | mandy_Ashley_Williams_D.png[39m[0m
+[  79% ] [90m[1mreimport[22m | mandy_Ashley_Williams_D.png[39m[0m
+[  80% ] [90m[1mreimport[22m | mandy_Ashley_Williams_D_9.png[39m[0m
+[  80% ] [90m[1mreimport[22m | mandy_Gens_D.png[39m[0m
+[  80% ] [90m[1mreimport[22m | mandy_Gens_D.png[39m[0m
+[  80% ] [90m[1mreimport[22m | mandy_Gens_D.png[39m[0m
+[  80% ] [90m[1mreimport[22m | mandy_Gens_D.png[39m[0m
+[  81% ] [90m[1mreimport[22m | mandy_Microdetail_n01.png[39m[0m
+[  81% ] [90m[1mreimport[22m | mandy_Microdetail_n01.png[39m[0m
+[  81% ] [90m[1mreimport[22m | mandy_Microdetail_n01.png[39m[0m
+[  81% ] [90m[1mreimport[22m | mandy_Eyes_D.png[39m[0m
+[  82% ] [90m[1mreimport[22m | mandy_Eyes_N.png[39m[0m
+[  82% ] [90m[1mreimport[22m | mandy_Eyelashes_15.png[39m[0m
+[  82% ] [90m[1mreimport[22m | mandy_Eyelashes_15.png[39m[0m
+[  82% ] [90m[1mreimport[22m | mandy_Eyelashes_15.png[39m[0m
+[  83% ] [90m[1mreimport[22m | mandy_Eyelashes.png[39m[0m
+[  84% ] [90m[1mreimport[22m | mandy_HMF_ARM_CTHb_Nav_Diff_Baked.png[39m[0m
+[  84% ] [90m[1mreimport[22m | mandy_HMF_ARM_CTHb_Nav_Diff_Baked.png[39m[0m
+[  84% ] [90m[1mreimport[22m | mandy_HMF_ARM_CTHb_Nav_Diff_Baked.png[39m[0m
+[  84% ] [90m[1mreimport[22m | mandy_HMF_ARM_CTHb_Nav_Diff_Baked.png[39m[0m
+[  84% ] [90m[1mreimport[22m | mandy_HMF_ARM_CTHb_Nav_SPwr_Stack_18.png[39m[0m
+[  85% ] [90m[1mreimport[22m | mandy_HMF_ARM_CTHb_Nav_SPwr_Stack.png[39m[0m
+[  85% ] [90m[1mreimport[22m | lucia_hobossy_fabric_e403aab1_08fee13b_mr.png[39m[0m
+[  85% ] [90m[1mreimport[22m | lucia_hobossy_fabric_e403aab1_08fee13b_mr.png[39m[0m
+[  85% ] [90m[1mreimport[22m | lucia_hobossy_fabric_e403aab1_08fee13b_mr.png[39m[0m
+[  86% ] [90m[1mreimport[22m | lucia_hobossy_07ac05c343992eff.png[39m[0m
+[  86% ] [90m[1mreimport[22m | lucia_hobossy_fabric_e403aab1_175eb853.png[39m[0m
+[  86% ] [90m[1mreimport[22m | lucia_hobossy_fabric_e403aab1_175eb853.png[39m[0m
+[  86% ] [90m[1mreimport[22m | lucia_hobossy_fabric_e403aab1_175eb853.png[39m[0m
+[  87% ] [90m[1mreimport[22m | lucia_hobossy_fabric_e403aab1_175eb853_mr.png[39m[0m
+[  88% ] [90m[1mreimport[22m | lucia_hobossy_head_c_t10_gbr_pl_ratcliff_bodyguard_Shades_RMA.png[39m[0m
+[  88% ] [90m[1mreimport[22m | lucia_hobossy_head_c_t10_gbr_pl_ratcliff_bodyguard_Shades_RMA.png[39m[0m
+[  88% ] [90m[1mreimport[22m | lucia_hobossy_head_c_t10_gbr_pl_ratcliff_bodyguard_Shades_RMA_49.png[39m[0m
+[  89% ] [90m[1mreimport[22m | lucia_hobossy_head_c_t10_gbr_pl_ratcliff_bodyguard_ShadesGlass_RMA.png[39m[0m
+[  89% ] [90m[1mreimport[22m | lucia_hobossy_head_c_t10_gbr_pl_ratcliff_bodyguard_ShadesGlass_RMA_52.png[39m[0m
+[  89% ] [90m[1mreimport[22m | lucia_hobossy_head_c_t10_gbr_pl_ratcliff_bodyguard_ShadesGlass_RMA_52.png[39m[0m
+[  90% ] [90m[1mreimport[22m | lucia_hobossy_head_c_t10_gbr_pl_ratcliff_bodyguard_ShadesGlass_NORM.png[39m[0m
+[  90% ] [90m[1mreimport[22m | lucia_hobossy_fabric_6af21411_a7fcd5e9.png[39m[0m
+[  91% ] [90m[1mreimport[22m | lucia_hobossy_fabric_6af21411_a7fcd5e9_mr.png[39m[0m
+[  91% ] [90m[1mreimport[22m | lucia_hobossy_fabric_6af21411_a7fcd5e9_mr.png[39m[0m
+[  91% ] [90m[1mreimport[22m | lucia_hobossy_fabric_6af21411_a7fcd5e9_mr.png[39m[0m
+[  92% ] [90m[1mreimport[22m | lucia_hobossy_7909c2ad461f16d3.png[39m[0m
+[  92% ] [90m[1mreimport[22m | lucia_hobossy_fabric_36895342_b25aea8d.png[39m[0m
+[  93% ] [90m[1mreimport[22m | lucia_hobossy_fabric_36895342_b25aea8d_mr.png[39m[0m
+[  93% ] [90m[1mreimport[22m | lucia_hobossy_fabric_36895342_b25aea8d_mr.png[39m[0m
+[  93% ] [90m[1mreimport[22m | lucia_hobossy_33888a6703deff40.png[39m[0m
+[  93% ] [90m[1mreimport[22m | lucia_hobossy_33888a6703deff40.png[39m[0m
+[  94% ] [90m[1mreimport[22m | lucia_hobossy_fabric_9a7bde34_a33d29f5.png[39m[0m
+[  94% ] [90m[1mreimport[22m | lucia_hobossy_fabric_9a7bde34_a33d29f5_mr.png[39m[0m
+[  95% ] [90m[1mreimport[22m | lucia_hobossy_ec0949b8d952431a.png[39m[0m
+[  96% ] [90m[1mreimport[22m | lucia_hobossy_fabric_3bebfc8c_d36a4f61.png[39m[0m
+[  96% ] [90m[1mreimport[22m | lucia_hobossy_fabric_3bebfc8c_d36a4f61.png[39m[0m
+[  96% ] [90m[1mreimport[22m | lucia_hobossy_fabric_3bebfc8c_d36a4f61.png[39m[0m
+[  96% ] [90m[1mreimport[22m | valentina.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  97% ] [90m[1mreimport[22m | vicki.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m
+[   1% ] [90m[1mimport[22m | Running Custom Script...[39m[0m
+[  99% ] [90m[1mimport[22m | Saving...[39m[0m
+[92m[ DONE ][39m [1mimport[22m
+[0m
+[  97% ] [90m[1mreimport[22m | mandy.glb[39m[0m
+[   0% ] [90m[1mimport[22m | Started Import Scene (104 steps)[39m[0m
+[   0% ] [90m[1mimport[22m | Importing Scene...[39m[0m

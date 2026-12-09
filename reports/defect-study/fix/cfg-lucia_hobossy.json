@@ -1,0 +1,32 @@
+{
+ "girl": "lucia_hobossy",
+ "keep_meshes": [
+  "Base female",
+  "Base_Cornea",
+  "Base_Eyes",
+  "Base_Teeth",
+  "head",
+  "eyebrow.s"
+ ],
+ "keep_armatures": [
+  "Female Rig"
+ ],
+ "sanitize": true,
+ "hair_particle_jobs": [
+  {
+   "emitter": "head",
+   "width": 0.014,
+   "weight_source": "Base female"
+  },
+  {
+   "emitter": "eyebrow.s",
+   "width": 0.0025
+  }
+ ],
+ "out_glb": "/home/hatch/workspace/xxxsl-game/defect-study/fix/out/lucia_hobossy.glb",
+ "expect_path": "/home/hatch/workspace/xxxsl-game/defect-study/fix/out/lucia_hobossy.expect.json",
+ "cap_face_fix": {
+  "object": "head",
+  "body": "Base female"
+ }
+}

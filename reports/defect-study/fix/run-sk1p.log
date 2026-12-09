@@ -1,0 +1,36 @@
+Blender 4.2.9 LTS (hash a10f621e649a built 2025-04-15 01:46:41)
+Read blend: "/home/hatch/workspace/xxxsl-recovery/intake-2026-12-06/lucia-sk1p.blend"
+Error: Shapekey KECP_Lousia Mesh:KEYS.001 has an invalid 'from' pointer ((nil)), it will be deleted
+FIX: deleted 39 objects; kept: [' Eyelashes', ' Hair Mesh', ' Mesh', 'Genesis 8 Female Eyelashes', 'Hair_Rig', 'Lucia']
+FIX: expected: {'meshes': {'geometry-2': 119, 'CP_Lousia Eyelashes-2': 0, 'Lashes': 0, 'CP_Lousia Hair': 0}, 'skins': {'Lucia': 329, 'Hair_Rig': 8}, 'girl': 'lucia_sk1p'}
+INFO Draco mesh compression is available, use library at /home/hatch/workspace/tools/blender-4.2.9/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+22:38:09 | INFO: Starting glTF 2.0 export
+22:38:09 | INFO: Extracting primitive: CP_Lousia Eyelashes-2
+22:38:10 | WARNING: Image '<bpy_struct, Image("G8_1FEyelashesOAO") at 0x7d4264068e20>' has no size and cannot be exported.
+22:38:10 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+22:38:10 | INFO: Primitives created: 1
+22:38:10 | INFO: Extracting primitive: geometry-2
+22:38:13 | WARNING: Image '<bpy_struct, Image("G8FBaseTorsoMapS_1002") at 0x7d426406d420>' has no size and cannot be exported.
+22:38:13 | WARNING: Image '<bpy_struct, Image("Face-G") at 0x7d4264068020>' has no size and cannot be exported.
+22:38:13 | WARNING: Image '<bpy_struct, Image("Face-G") at 0x7d4264068020>' has no size and cannot be exported.
+22:38:13 | WARNING: Image '<bpy_struct, Image("G8FBaseLegsMapS_1003") at 0x7d426406b820>' has no size and cannot be exported.
+22:38:13 | WARNING: Image '<bpy_struct, Image("G8FBaseArmsMapS_1004") at 0x7d4264069c20>' has no size and cannot be exported.
+22:38:13 | WARNING: Image '<bpy_struct, Image("G8FBaseArmsMapS_1004.001") at 0x7d426406a320>' has no size and cannot be exported.
+22:38:13 | WARNING: Image '<bpy_struct, Image("G8FBaseLegsMapS_1003") at 0x7d426406b820>' has no size and cannot be exported.
+22:38:13 | WARNING: Image '<bpy_struct, Image("G8FBaseTorsoMapS_1002") at 0x7d426406d420>' has no size and cannot be exported.
+22:38:13 | WARNING: Image '<bpy_struct, Image("G8FBaseTorsoMapS_1002") at 0x7d426406d420>' has no size and cannot be exported.
+22:38:14 | INFO: Primitives created: 15
+22:38:14 | WARNING: There are more than 4 joint vertex influences.The 4 with highest weight will be used (and normalized).
+22:38:15 | INFO: Extracting primitive: Lashes
+22:38:15 | INFO: Primitives created: 2
+22:38:15 | INFO: Extracting primitive: CP_Lousia Hair
+22:38:15 | WARNING: Image '<bpy_struct, Image("C_BG_DEF_Default_Hair_01_Clip_CAO") at 0x7d4264009d20>' has no size and cannot be exported.
+22:38:15 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+22:38:15 | WARNING: Image '<bpy_struct, Image("SW_Toulouse_06BAO") at 0x7d4264088320>' has no size and cannot be exported.
+22:38:15 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+22:38:15 | INFO: Primitives created: 2
+22:38:16 | INFO: Finished glTF 2.0 export in 6.599504470825195 s
+
+FIX: EXPORTED /home/hatch/workspace/xxxsl-game/defect-study/fix/out/lucia_sk1p.glb 13579716
+
+Blender quit

@@ -1,0 +1,61 @@
+00:00.389  blend            | Read blend: "/home/hatch/workspace/xxxsl-recovery/intake-2026-12-06/valentina-unpacked.blend"
+00:01.140  reports          | WARNING File written by newer Blender binary (502.44), expect loss of data!
+Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:30:59)
+FIX:   curves hair_107679010_V31: 1499 cards from 19479 strands (stride 13), 16662 verts, groups=12
+FIX:   curves hair_1076a8010_V31: 1039 cards from 2077 strands (stride 2), 19588 verts, groups=1
+FIX:   curves hair_1076b7010_V31: 1038 cards from 2075 strands (stride 2), 14142 verts, groups=22
+FIX:   curves hair_1076cc010_V31: 695 cards from 1390 strands (stride 2), 4432 verts, groups=14
+FIX:   curves hair_1076dd010_V31: 46 cards from 46 strands (stride 1), 388 verts, groups=4
+FIX: deleted 117 objects; kept: ['G9 Eyebrows Fiber Style 02 Mesh', 'Genesis 9 Eyelashes Mesh', 'Genesis 9 Eyes Mesh', 'Genesis 9 Mesh', 'Genesis 9 Mouth Mesh', 'Genesis 9 Tear Mesh', 'Valentina', 'hair_107679010_V31.001', 'hair_1076a8010_V31.001', 'hair_1076b7010_V31.001', 'hair_1076cc010_V31.001', 'hair_1076dd010_V31.001']
+FIX: expected: {'meshes': {'Genesis9': 634, 'Genesis9Eyes': 1, 'Genesis9Eyelashes': 56, 'Genesis9Mouth': 8, 'Genesis9Tear': 56, 'G9EyebrowFibers': 53, 'hair_107679010_V31': 0, 'hair_1076a8010_V31': 0, 'hair_1076b7010_V31': 0, 'hair_1076cc010_V31': 0, 'hair_1076dd010_V31': 0}, 'skins': {'Valentina': 579}, 'girl': 'valentina'}
+INFO Draco mesh compression is available, use library at /home/hatch/workspace/tools/blender-5.0.1-linux-x64/5.0/scripts/addons_core/io_scene_gltf2/libextern_draco.so
+22:38:39 | INFO: Starting glTF 2.0 export
+22:38:39 | INFO: Extracting primitive: G9EyebrowFibers
+22:38:45 | INFO: Primitives created: 2
+22:38:46 | INFO: Extracting primitive: Genesis9Eyelashes
+22:38:46 | WARNING: Image '<bpy_struct, Image("Eyelashes_Alpha") at 0x7f0fa5b71320>' has no size and cannot be exported.
+22:38:46 | INFO: Primitives created: 1
+22:38:46 | INFO: Extracting primitive: Genesis9Eyes
+22:38:46 | INFO: Primitives created: 2
+22:38:46 | INFO: Extracting primitive: Genesis9
+22:39:18 | WARNING: The active Vertex Color will not be exported, as it is not used in the node tree of the material
+22:39:18 | WARNING: Image '<bpy_struct, Image("Wet Skin") at 0x7f0fa5bad620>' has no size and cannot be exported.
+22:39:18 | WARNING: Image '<bpy_struct, Image("Wet Skin") at 0x7f0fa5bad620>' has no size and cannot be exported.
+22:39:18 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+22:39:18 | WARNING: Image '<bpy_struct, Image("Wet Skin") at 0x7f0fa5bad620>' has no size and cannot be exported.
+22:39:18 | WARNING: Image '<bpy_struct, Image("Wet Skin") at 0x7f0fa5bad620>' has no size and cannot be exported.
+22:39:18 | WARNING: Image '<bpy_struct, Image("Wet Skin") at 0x7f0fa5bad620>' has no size and cannot be exported.
+22:39:18 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+22:39:18 | WARNING: Image '<bpy_struct, Image("Wet Skin") at 0x7f0fa5bad620>' has no size and cannot be exported.
+22:39:18 | WARNING: Image '<bpy_struct, Image("Wet Skin") at 0x7f0fa5bad620>' has no size and cannot be exported.
+22:39:18 | WARNING: Image '<bpy_struct, Image("Wet Skin") at 0x7f0fa5bad620>' has no size and cannot be exported.
+22:39:18 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+22:39:18 | WARNING: Image '<bpy_struct, Image("Wet Skin") at 0x7f0fa5bad620>' has no size and cannot be exported.
+22:39:18 | WARNING: Image '<bpy_struct, Image("Wet Skin") at 0x7f0fa5bad620>' has no size and cannot be exported.
+22:39:18 | WARNING: Image '<bpy_struct, Image("Wet Skin") at 0x7f0fa5bad620>' has no size and cannot be exported.
+22:39:18 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+22:39:19 | WARNING: Image '<bpy_struct, Image("Wet Skin") at 0x7f0fa5bad620>' has no size and cannot be exported.
+22:39:41 | INFO: Primitives created: 5
+22:39:41 | WARNING: There are more than 4 joint vertex influences.The 4 with highest weight will be used (and normalized).
+22:39:44 | INFO: Extracting primitive: Genesis9Mouth
+22:39:45 | WARNING: Image '<bpy_struct, Image("Base_Roughness_02") at 0x7f0fb9316b20>' has no size and cannot be exported.
+22:39:45 | WARNING: Image '<bpy_struct, Image("Base_Roughness_02") at 0x7f0fb9316b20>' has no size and cannot be exported.
+22:39:45 | INFO: Primitives created: 2
+22:39:45 | INFO: Extracting primitive: Genesis9Tear
+22:39:45 | INFO: Primitives created: 1
+22:39:45 | INFO: Extracting primitive: hair_107679010_V31
+22:39:45 | INFO: Primitives created: 1
+22:39:45 | INFO: Extracting primitive: hair_1076a8010_V31
+22:39:45 | INFO: Primitives created: 1
+22:39:45 | INFO: Extracting primitive: hair_1076b7010_V31
+22:39:45 | INFO: Primitives created: 1
+22:39:45 | INFO: Extracting primitive: hair_1076cc010_V31
+22:39:45 | INFO: Primitives created: 1
+22:39:45 | INFO: Extracting primitive: hair_1076dd010_V31
+22:39:45 | INFO: Primitives created: 1
+22:39:49 | INFO: Finished glTF 2.0 export in 69.93197202682495 s
+
+FIX: EXPORTED /home/hatch/workspace/xxxsl-game/defect-study/fix/out/valentina.glb 180973388
+
+Blender quit
+Error: Not freed memory blocks: 84, total unfreed memory 1.773335 MB

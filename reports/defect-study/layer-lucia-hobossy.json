@@ -1,0 +1,132 @@
+{
+ "scene_objects": [
+  "Area.001",
+  "Area.002",
+  "Area.003",
+  "Ashley_Hair_01",
+  "Ashley_Hair_02",
+  "Ashley_Hair_03",
+  "Ashley_Hair_04",
+  "Ashley_Hair_05",
+  "Ashley_Hair_06",
+  "Ashley_Hair_06_Thicker_Test",
+  "Ashley_Hair_07",
+  "Base female",
+  "Base_Cornea",
+  "Base_Eyes",
+  "Base_Teeth",
+  "BoneShape_01",
+  "BoneShape_02",
+  "BoneShape_03",
+  "BoneShape_04",
+  "BoneShape_05",
+  "BoneShape_06",
+  "BoneShape_07",
+  "BoneShape_08",
+  "BoneShape_09",
+  "BoneShape_10",
+  "BoneShape_11",
+  "Camera",
+  "Female Rig",
+  "Plane",
+  "Point",
+  "Shoe.L",
+  "Shoe.R",
+  "braceletchain_",
+  "eyebrow.s",
+  "head",
+  "piercingshoop_",
+  "ris_tanktopcropped",
+  "shortsjeans_"
+ ],
+ "layer_tree": {
+  "name": "Scene Collection",
+  "exclude": false,
+  "hide_viewport": false,
+  "children": [
+   {
+    "name": "Lights",
+    "exclude": false,
+    "hide_viewport": false,
+    "children": []
+   },
+   {
+    "name": "Lucia",
+    "exclude": false,
+    "hide_viewport": false,
+    "children": [
+     {
+      "name": "Bone_Shapes",
+      "exclude": true,
+      "hide_viewport": false,
+      "children": []
+     },
+     {
+      "name": "Hair_Models",
+      "exclude": true,
+      "hide_viewport": false,
+      "children": []
+     },
+     {
+      "name": "particle hair",
+      "exclude": false,
+      "hide_viewport": false,
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "Outfit 1",
+    "exclude": false,
+    "hide_viewport": false,
+    "children": []
+   }
+  ]
+ },
+ "parents": {
+  "Area.001": null,
+  "Area.002": null,
+  "Area.003": null,
+  "Ashley_Hair_01": "Female Rig",
+  "Ashley_Hair_02": "Female Rig",
+  "Ashley_Hair_03": "Female Rig",
+  "Ashley_Hair_04": "Female Rig",
+  "Ashley_Hair_05": "Female Rig",
+  "Ashley_Hair_06": "Female Rig",
+  "Ashley_Hair_06_Thicker_Test": "Female Rig",
+  "Ashley_Hair_07": "Female Rig",
+  "Base female": "Female Rig",
+  "Base_Cornea": "Female Rig",
+  "Base_Eyes": "Female Rig",
+  "Base_Teeth": "Female Rig",
+  "Body_Military_Fatigues": "Female Rig",
+  "BoneShape_01": null,
+  "BoneShape_02": null,
+  "BoneShape_03": null,
+  "BoneShape_04": null,
+  "BoneShape_05": null,
+  "BoneShape_06": null,
+  "BoneShape_07": null,
+  "BoneShape_08": null,
+  "BoneShape_09": null,
+  "BoneShape_10": null,
+  "BoneShape_11": null,
+  "braceletchain_": "Female Rig",
+  "Camera": null,
+  "eyebrow.s": "Female Rig",
+  "Female Rig": null,
+  "Glasses_01": "Female Rig",
+  "head": null,
+  "PC_020_A_AGT_HEAD_003": null,
+  "PC_020_A_AGT_HEAD_003.001": "PC_020_A_AGT_HEAD_003",
+  "piercingshoop_": null,
+  "Plane": null,
+  "Point": null,
+  "ris_tanktopcropped": "Female Rig",
+  "Shoe.L": "Female Rig",
+  "Shoe.R": "Female Rig",
+  "shortsjeans_": "Female Rig",
+  "submesh_00_LOD_1_doubledd": null
+ },
+ "data_objects_count": 43
+}

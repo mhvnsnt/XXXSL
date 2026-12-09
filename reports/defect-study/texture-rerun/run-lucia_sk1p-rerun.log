@@ -1,0 +1,24 @@
+Blender 4.2.9 LTS (hash a10f621e649a built 2025-04-15 01:46:41)
+Read blend: "/home/hatch/workspace/xxxsl-game/defect-study/texture-rerun/work/lucia-sk1p/lucia-sk1p.blend"
+Error: Shapekey KECP_Lousia Mesh:KEYS.001 has an invalid 'from' pointer ((nil)), it will be deleted
+FIX: deleted 39 objects; kept: [' Eyelashes', ' Hair Mesh', ' Mesh', 'Genesis 8 Female Eyelashes', 'Hair_Rig', 'Lucia']
+FIX: expected: {'meshes': {'geometry-2': 119, 'CP_Lousia Eyelashes-2': 0, 'Lashes': 0, 'CP_Lousia Hair': 0}, 'skins': {'Lucia': 329, 'Hair_Rig': 8}, 'girl': 'lucia_sk1p'}
+INFO Draco mesh compression is available, use library at /home/hatch/workspace/tools/blender-4.2.9/4.2/python/lib/python3.11/site-packages/libextern_draco.so
+23:51:26 | INFO: Starting glTF 2.0 export
+23:51:26 | INFO: Extracting primitive: CP_Lousia Eyelashes-2
+23:51:26 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+23:51:26 | INFO: Primitives created: 1
+23:51:26 | INFO: Extracting primitive: geometry-2
+23:51:34 | INFO: Primitives created: 15
+23:51:34 | WARNING: There are more than 4 joint vertex influences.The 4 with highest weight will be used (and normalized).
+23:51:34 | INFO: Extracting primitive: Lashes
+23:51:34 | INFO: Primitives created: 2
+23:51:34 | INFO: Extracting primitive: CP_Lousia Hair
+23:51:35 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+23:51:35 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+23:51:35 | INFO: Primitives created: 2
+23:51:37 | INFO: Finished glTF 2.0 export in 10.740410327911377 s
+
+FIX: EXPORTED /home/hatch/workspace/xxxsl-game/defect-study/texture-rerun/out/lucia_sk1p.glb 58978384
+
+Blender quit

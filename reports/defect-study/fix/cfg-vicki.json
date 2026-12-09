@@ -1,0 +1,28 @@
+{
+ "girl": "vicki",
+ "keep_meshes": [
+  "Base female",
+  "Base_Eyes",
+  "Base_Teeth",
+  "eyelashes",
+  "scalp",
+  "brows"
+ ],
+ "keep_armatures": [
+  "Female Rig"
+ ],
+ "sanitize": true,
+ "hair_particle_jobs": [
+  {
+   "emitter": "scalp",
+   "width": 0.014,
+   "weight_source": "Base female"
+  },
+  {
+   "emitter": "brows",
+   "width": 0.0025
+  }
+ ],
+ "out_glb": "/home/hatch/workspace/xxxsl-game/defect-study/fix/out/vicki.glb",
+ "expect_path": "/home/hatch/workspace/xxxsl-game/defect-study/fix/out/vicki.expect.json"
+}

@@ -1,0 +1,132 @@
+{
+ "scene_objects": [
+  "Area.001",
+  "Area.002",
+  "Base female",
+  "Base_Eyes",
+  "Base_Teeth",
+  "BoneShape_01",
+  "BoneShape_02",
+  "BoneShape_03",
+  "BoneShape_04",
+  "BoneShape_05",
+  "BoneShape_06",
+  "BoneShape_07",
+  "BoneShape_08",
+  "BoneShape_09",
+  "BoneShape_10",
+  "BoneShape_11",
+  "Camera",
+  "Female Rig",
+  "Plane",
+  "Point",
+  "Point.003",
+  "Shoe.L",
+  "Shoe.R",
+  "Shortsjeans",
+  "brabikini",
+  "bracelet",
+  "braceletchain",
+  "brows",
+  "eyelashes",
+  "gstringbikini",
+  "necklace",
+  "necklacependant",
+  "necklacependant.001",
+  "piercing",
+  "piercingsmulti",
+  "scalp",
+  "spects",
+  "tanktop"
+ ],
+ "layer_tree": {
+  "name": "Scene Collection",
+  "exclude": false,
+  "hide_viewport": false,
+  "children": [
+   {
+    "name": "Lights",
+    "exclude": false,
+    "hide_viewport": false,
+    "children": []
+   },
+   {
+    "name": "Vicki",
+    "exclude": false,
+    "hide_viewport": false,
+    "children": [
+     {
+      "name": "Bone_Shapes",
+      "exclude": true,
+      "hide_viewport": false,
+      "children": []
+     },
+     {
+      "name": "hair particle",
+      "exclude": false,
+      "hide_viewport": false,
+      "children": []
+     }
+    ]
+   },
+   {
+    "name": "Outfit 1",
+    "exclude": true,
+    "hide_viewport": false,
+    "children": []
+   },
+   {
+    "name": "outfit 2",
+    "exclude": false,
+    "hide_viewport": false,
+    "children": []
+   }
+  ]
+ },
+ "parents": {
+  "Area.001": null,
+  "Area.002": null,
+  "Base female": "Female Rig",
+  "Base_Eyes": "Female Rig",
+  "Base_Teeth": "Female Rig",
+  "Body_Military_Fatigues": "Female Rig",
+  "BoneShape_01": null,
+  "BoneShape_02": null,
+  "BoneShape_03": null,
+  "BoneShape_04": null,
+  "BoneShape_05": null,
+  "BoneShape_06": null,
+  "BoneShape_07": null,
+  "BoneShape_08": null,
+  "BoneShape_09": null,
+  "BoneShape_10": null,
+  "BoneShape_11": null,
+  "brabikini": "Female Rig",
+  "bracelet": "Female Rig",
+  "braceletchain": "Female Rig",
+  "brows": "Female Rig",
+  "Camera": null,
+  "eyelashes": "Female Rig",
+  "Female Rig": null,
+  "Glasses_01": "Female Rig",
+  "gstringbikini": "Female Rig",
+  "necklace": "Female Rig",
+  "necklacependant": "Female Rig",
+  "necklacependant.001": "Female Rig",
+  "PC_020_A_AGT_HEAD_003": null,
+  "PC_020_A_AGT_HEAD_003.001": "PC_020_A_AGT_HEAD_003",
+  "piercing": "Female Rig",
+  "piercingsmulti": null,
+  "Plane": null,
+  "Point": null,
+  "Point.003": null,
+  "scalp": null,
+  "Shoe.L": "Female Rig",
+  "Shoe.R": "Female Rig",
+  "Shortsjeans": "Female Rig",
+  "spects": null,
+  "submesh_00_LOD_1_doubledd": null,
+  "tanktop": "Female Rig"
+ },
+ "data_objects_count": 43
+}

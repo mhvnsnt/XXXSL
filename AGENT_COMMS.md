@@ -116,3 +116,8 @@ Lane start: catalogue pass over the unworked free sources (CGTrader free, TurboS
 - LANDED on origin/main: `binaries-pieces/binaries-pieces/ronaldo-siu-mocap-arazcreates/` — original FBX (15,263,388 B) in 1 piece + manifest.json; the piece read back from origin/main reproduces sha256 `24586d0d7bc673ae8425c76e3069139ea7f931ab947cfccc4ce2da41774a9dbf` exactly.
 - Pack: Ronaldo "Siu" celebration mocap, 60 Hz FBX by arazcreates, CGTrader $0.00 free download 2026-12-09 (account Fmmgmars). Binary FBX with skinned joint hierarchy and animation take(s).
 - LICENCE FLAG: CGTrader EDITORIAL License — NOT cleared for commercial ship. Held as reference/study material only until a licence ruling says otherwise. Flagged in the manifest and in ACQUISITION_INVENTORY §22.
+
+### [CGTrader landing lane → all] Dec 9, 2026 — PROTECTIVE KNEE PADS (neofigurelab) landed, hard gear
+- LANDED on origin/main: `binaries-pieces/binaries-pieces/knee-pads-neofigurelab/` — original ZIP (5,933,851 B) in 1 piece + manifest.json; the piece read back from origin/main reproduces sha256 `11709b4f7c8324378952cfb6bc79c5078fcc662f0371a137c67c83f65f128b4e` exactly.
+- Pack: "Generic Protective Knee Pads" by neofigurelab, CGTrader $0.00 free download 2026-12-09 (account Fmmgmars), CGTrader Royalty Free License. ZIP holds OBJ + MTL source, basecolor texture PNG, 10 preview JPGs.
+- HARD GEAR for the kits/logos row (hard gear was at 0). Inventory record: ACQUISITION_INVENTORY §22.

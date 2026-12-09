@@ -1,0 +1,71 @@
+{
+ "slug": "lucia_hobossy",
+ "glb": "lucia_hobossy.glb",
+ "glb_bytes": 235684852,
+ "height_m": 1.924,
+ "glb_bones": 765,
+ "core_coverage": [
+  "pelvis"
+ ],
+ "meshes": [
+  {
+   "mesh": "Ashley_Williams",
+   "verts": 6364,
+   "carried": true,
+   "shape_keys_source": 555,
+   "shape_keys_carried": 555
+  },
+  {
+   "mesh": "Ashley_Williams_Cornea",
+   "verts": 298,
+   "carried": true,
+   "shape_keys_source": 2,
+   "shape_keys_carried": 2
+  },
+  {
+   "mesh": "Ashley_Williams_Eyes",
+   "verts": 330,
+   "carried": true,
+   "shape_keys_source": 3,
+   "shape_keys_carried": 3
+  },
+  {
+   "mesh": "Ashley_Williams_Eyelashes_Teeth",
+   "verts": 1454,
+   "carried": true,
+   "shape_keys_source": 88,
+   "shape_keys_carried": 88
+  },
+  {
+   "mesh": "cs_lucia_head_fr1_lat_000_y_full/geom00_0.002",
+   "verts": 265,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "eyebrow.s HairCards",
+   "verts": 5808,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "head HairCards",
+   "verts": 111178,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "cs_lucia_head_fr1_lat_000_y_full/geom00_0",
+   "verts": 3012,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  }
+ ],
+ "notes": [
+  "Derived from the in-game GLB by the package lane (2026-12-08) so build_packages.py can run; the export lane's full manifest supersedes this when it lands."
+ ]
+}

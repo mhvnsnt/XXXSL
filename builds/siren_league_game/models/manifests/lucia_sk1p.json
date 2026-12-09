@@ -1,0 +1,43 @@
+{
+ "slug": "lucia_sk1p",
+ "glb": "lucia_sk1p.glb",
+ "glb_bytes": 62338604,
+ "height_m": 1.801,
+ "glb_bones": 338,
+ "core_coverage": [
+  "pelvis"
+ ],
+ "meshes": [
+  {
+   "mesh": "CP_Lousia Eyelashes-2",
+   "verts": 1128,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "CP_Lousia Hair",
+   "verts": 19014,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "geometry-2",
+   "verts": 4332,
+   "carried": true,
+   "shape_keys_source": 119,
+   "shape_keys_carried": 119
+  },
+  {
+   "mesh": "Lashes",
+   "verts": 360,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  }
+ ],
+ "notes": [
+  "Derived from the in-game GLB by the package lane (2026-12-08) so build_packages.py can run; the export lane's full manifest supersedes this when it lands."
+ ]
+}

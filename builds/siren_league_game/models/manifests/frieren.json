@@ -1,0 +1,63 @@
+{
+ "slug": "frieren",
+ "glb": "frieren.glb",
+ "glb_bytes": 15821284,
+ "height_m": 12.358,
+ "glb_bones": 712,
+ "core_coverage": [],
+ "meshes": [
+  {
+   "mesh": "Frieren 240116 0.005",
+   "verts": 13535,
+   "carried": true,
+   "shape_keys_source": 34,
+   "shape_keys_carried": 34
+  },
+  {
+   "mesh": "Frieren 240116 0.012",
+   "verts": 1028,
+   "carried": true,
+   "shape_keys_source": 4,
+   "shape_keys_carried": 4
+  },
+  {
+   "mesh": "Frieren 240116 0.008",
+   "verts": 6029,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Frieren 240116 0.013",
+   "verts": 4226,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Frieren 240116 0.009",
+   "verts": 8013,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Frieren 240116 0.007",
+   "verts": 7845,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Enokorogusa v2.055",
+   "verts": 4159,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  }
+ ],
+ "notes": [
+  "Derived from the in-game GLB by the package lane (2026-12-08) so build_packages.py can run; the export lane's full manifest supersedes this when it lands.",
+  "World-space height measures 12.358 units in the GLB as landed (Rigify export without unit scaling); in-game scenes normalize her scale. Flagged for the export/fix lane, not adjusted here."
+ ]
+}

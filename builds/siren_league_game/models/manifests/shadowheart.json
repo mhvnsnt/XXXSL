@@ -1,0 +1,64 @@
+{
+ "slug": "shadowheart",
+ "glb": "shadowheart.glb",
+ "glb_bytes": 214150157,
+ "height_m": 1.824,
+ "glb_bones": 516,
+ "core_coverage": [
+  "pelvis"
+ ],
+ "meshes": [
+  {
+   "mesh": "Genesis9.001",
+   "verts": 11310,
+   "carried": true,
+   "shape_keys_source": 746,
+   "shape_keys_carried": 746
+  },
+  {
+   "mesh": "G9EyebrowCards.001",
+   "verts": 4720,
+   "carried": true,
+   "shape_keys_source": 52,
+   "shape_keys_carried": 52
+  },
+  {
+   "mesh": "DWShadowheart_head_bs_HeadEyelashes_780.001",
+   "verts": 780,
+   "carried": true,
+   "shape_keys_source": 76,
+   "shape_keys_carried": 76
+  },
+  {
+   "mesh": "Genesis9Eyes.001",
+   "verts": 1252,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "Hair.001",
+   "verts": 33513,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Genesis9Mouth.001",
+   "verts": 3336,
+   "carried": true,
+   "shape_keys_source": 6,
+   "shape_keys_carried": 6
+  },
+  {
+   "mesh": "Genesis9Tear.001",
+   "verts": 280,
+   "carried": true,
+   "shape_keys_source": 52,
+   "shape_keys_carried": 52
+  }
+ ],
+ "notes": [
+  "Derived from the in-game GLB by the package lane (2026-12-08) so build_packages.py can run; the export lane's full manifest supersedes this when it lands."
+ ]
+}

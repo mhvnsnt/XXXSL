@@ -1,0 +1,29 @@
+{
+ "slug": "katarin",
+ "glb": "katarin.glb",
+ "glb_bytes": 252814668,
+ "height_m": 1.958,
+ "glb_bones": 308,
+ "core_coverage": [
+  "pelvis"
+ ],
+ "meshes": [
+  {
+   "mesh": "Genesis8Female.011",
+   "verts": 4646,
+   "carried": true,
+   "shape_keys_source": 270,
+   "shape_keys_carried": 270
+  },
+  {
+   "mesh": "hair_sky116_mat_lod1",
+   "verts": 2671,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  }
+ ],
+ "notes": [
+  "Derived from the in-game GLB by the package lane (2026-12-08) so build_packages.py can run; the export lane's full manifest supersedes this when it lands."
+ ]
+}

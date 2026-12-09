@@ -1,0 +1,69 @@
+{
+ "slug": "mei",
+ "glb": "mei.glb",
+ "glb_bytes": 57649804,
+ "height_m": 1.636,
+ "glb_bones": 901,
+ "core_coverage": [],
+ "meshes": [
+  {
+   "mesh": "Genesis8Female",
+   "verts": 5054,
+   "carried": true,
+   "shape_keys_source": 7,
+   "shape_keys_carried": 7
+  },
+  {
+   "mesh": "Genesis8Female.002",
+   "verts": 114,
+   "carried": true,
+   "shape_keys_source": 6,
+   "shape_keys_carried": 6
+  },
+  {
+   "mesh": "Genesis8Female.003",
+   "verts": 114,
+   "carried": true,
+   "shape_keys_source": 6,
+   "shape_keys_carried": 6
+  },
+  {
+   "mesh": "27_eyes_0.2_0_0.001",
+   "verts": 97,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "27_eyes_0.2_0_0",
+   "verts": 97,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "27_hair_0.2_0_0.001",
+   "verts": 1072,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Pubic05_7872",
+   "verts": 13231,
+   "carried": true,
+   "shape_keys_source": 5,
+   "shape_keys_carried": 5
+  },
+  {
+   "mesh": "Genesis8Female.004",
+   "verts": 89,
+   "carried": true,
+   "shape_keys_source": 6,
+   "shape_keys_carried": 6
+  }
+ ],
+ "notes": [
+  "Derived from the in-game GLB by the package lane (2026-12-08) so build_packages.py can run; the export lane's full manifest supersedes this when it lands."
+ ]
+}

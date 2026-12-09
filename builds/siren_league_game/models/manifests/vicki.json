@@ -1,0 +1,71 @@
+{
+ "slug": "vicki",
+ "glb": "vicki.glb",
+ "glb_bytes": 273325144,
+ "height_m": 1.925,
+ "glb_bones": 387,
+ "core_coverage": [
+  "pelvis"
+ ],
+ "meshes": [
+  {
+   "mesh": "Ashley_Williams",
+   "verts": 6364,
+   "carried": true,
+   "shape_keys_source": 556,
+   "shape_keys_carried": 556
+  },
+  {
+   "mesh": "Ashley_Williams_Eyes",
+   "verts": 348,
+   "carried": true,
+   "shape_keys_source": 4,
+   "shape_keys_carried": 4
+  },
+  {
+   "mesh": "Ashley_Williams_Eyelashes_Teeth",
+   "verts": 1454,
+   "carried": true,
+   "shape_keys_source": 87,
+   "shape_keys_carried": 87
+  },
+  {
+   "mesh": "cs_vicki_head_fr1_cau_000_m_full/geom00_0.001",
+   "verts": 225,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "brows HairCards",
+   "verts": 3060,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Ashley_Williams_Eyelashes_Teeth.001",
+   "verts": 1128,
+   "carried": true,
+   "shape_keys_source": 87,
+   "shape_keys_carried": 87
+  },
+  {
+   "mesh": "scalp HairCards",
+   "verts": 47474,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "cs_vicki_head_fr1_cau_000_m_full/geom00_0",
+   "verts": 7509,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  }
+ ],
+ "notes": [
+  "Derived from the in-game GLB by the package lane (2026-12-08) so build_packages.py can run; the export lane's full manifest supersedes this when it lands."
+ ]
+}

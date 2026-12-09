@@ -1,0 +1,62 @@
+{
+ "slug": "midna",
+ "glb": "midna.glb",
+ "glb_bytes": 43704004,
+ "height_m": 0.995,
+ "glb_bones": 1745,
+ "core_coverage": [],
+ "meshes": [
+  {
+   "mesh": "Midna-body",
+   "verts": 19004,
+   "carried": true,
+   "shape_keys_source": 11,
+   "shape_keys_carried": 11
+  },
+  {
+   "mesh": "Midna-TinyEye.L",
+   "verts": 385,
+   "carried": true,
+   "shape_keys_source": 12,
+   "shape_keys_carried": 12
+  },
+  {
+   "mesh": "Midna-TinyEye.L.001",
+   "verts": 385,
+   "carried": true,
+   "shape_keys_source": 12,
+   "shape_keys_carried": 12
+  },
+  {
+   "mesh": "Midna-Eyebrows",
+   "verts": 66,
+   "carried": true,
+   "shape_keys_source": 8,
+   "shape_keys_carried": 8
+  },
+  {
+   "mesh": "Midna-hair-bangs-low",
+   "verts": 1523,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Midna-hair_pin-low",
+   "verts": 225,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "Midna-Mouth",
+   "verts": 826,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  }
+ ],
+ "notes": [
+  "Derived from the in-game GLB by the package lane (2026-12-08) so build_packages.py can run; the export lane's full manifest supersedes this when it lands."
+ ]
+}

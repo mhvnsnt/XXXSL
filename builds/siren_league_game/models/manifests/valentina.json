@@ -1,0 +1,92 @@
+{
+ "slug": "valentina",
+ "glb": "valentina.glb",
+ "glb_bytes": 300838384,
+ "height_m": 1.711,
+ "glb_bones": 579,
+ "core_coverage": [
+  "pelvis"
+ ],
+ "meshes": [
+  {
+   "mesh": "G9EyebrowFibers",
+   "verts": 60421,
+   "carried": true,
+   "shape_keys_source": 53,
+   "shape_keys_carried": 53
+  },
+  {
+   "mesh": "Genesis9Eyelashes",
+   "verts": 2028,
+   "carried": true,
+   "shape_keys_source": 56,
+   "shape_keys_carried": 56
+  },
+  {
+   "mesh": "Genesis9Eyes",
+   "verts": 1252,
+   "carried": true,
+   "shape_keys_source": 1,
+   "shape_keys_carried": 1
+  },
+  {
+   "mesh": "Genesis9",
+   "verts": 13377,
+   "carried": true,
+   "shape_keys_source": 634,
+   "shape_keys_carried": 634
+  },
+  {
+   "mesh": "Genesis9Mouth",
+   "verts": 3336,
+   "carried": true,
+   "shape_keys_source": 8,
+   "shape_keys_carried": 8
+  },
+  {
+   "mesh": "Genesis9Tear",
+   "verts": 280,
+   "carried": true,
+   "shape_keys_source": 56,
+   "shape_keys_carried": 56
+  },
+  {
+   "mesh": "hair_107679010_V31",
+   "verts": 27328,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "hair_1076a8010_V31",
+   "verts": 35020,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "hair_1076b7010_V31",
+   "verts": 24132,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "hair_1076cc010_V31",
+   "verts": 6084,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "hair_1076dd010_V31",
+   "verts": 592,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  }
+ ],
+ "notes": [
+  "Derived from the in-game GLB by the package lane (2026-12-08) so build_packages.py can run; the export lane's full manifest supersedes this when it lands."
+ ]
+}

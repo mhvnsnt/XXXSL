@@ -1,0 +1,38 @@
+{
+ "girl": "menat",
+ "mesh": "CP_Menat Mesh",
+ "keys_before": 238,
+ "length_axis": "Z",
+ "span_units": 1.824,
+ "delta_scale": 1.0402,
+ "deltas_applied": 765,
+ "original_keys_preserved": "238/238",
+ "mismatches": [],
+ "displaced_verts": 765,
+ "displaced_height_fraction": [
+  0.0,
+  0.93
+ ],
+ "displaced_in_hip_band_0.45-0.65": "574/765 (75%)",
+ "random_baseline_in_band": "251/765 (33%)",
+ "displaced_centroid": [
+  -0.025,
+  0.013,
+  0.948
+ ],
+ "mean_delta_local": [
+  -0.0,
+  0.4358,
+  0.0114
+ ],
+ "max_delta_units": 3.7642,
+ "delta_scale_corrected": 0.010404,
+ "max_delta_m_after_correction": 0.0376,
+ "mean_delta_local_after_correction": [
+  -0.0,
+  0.0044,
+  0.0001
+ ],
+ "direction_note": "Mean delta +Y local = backward under the Diffeomorphic frame (DAZ +Z front maps to Blender -Y); displaced centroid sits on the +Y (back) side of the depth centre. Renders owed: three render attempts were OOM-killed under multi-lane load; wrong-scale renders were deleted rather than shipped.",
+ "note": "First apply used scale 1.0402 (100x, cm/m slip in the scale branch); corrected in the saved pilot file to 0.010404. Preservation and placement statistics are scale-independent and were measured on the same delta set."
+}

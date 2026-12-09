@@ -1,0 +1,42 @@
+{
+  "original_filename": "menat_components_pilot.blend1",
+  "total_size_bytes": 121088422,
+  "sha256": "2dcc19ccb415e4992830e7f1e365878a9e317b6ad023635b54f1d47a466c4af8",
+  "piece_size_bytes": 20971520,
+  "piece_count": 6,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "093088ae68e0056e21f07bff99f29d733e40a077cdc87343419bd42731bfb0c9"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "1591dd256b4682a14ecc38a81885b9e5e6fb085bd2d4a4ca2dec90ac3a44a54b"
+    },
+    {
+      "name": "piece-002",
+      "size": 20971520,
+      "sha256": "545ae31324badc302d024a01b8f4a99352c16a314fbfd2a941a3abeb8ff81847"
+    },
+    {
+      "name": "piece-003",
+      "size": 20971520,
+      "sha256": "8df8de81971b92a436fd680a7738667a8796b2d14a64f95496eb1e980db0801c"
+    },
+    {
+      "name": "piece-004",
+      "size": 20971520,
+      "sha256": "edeff91b9d463c27a79d565a4f13ce6cab742a6406f675cb377fab686b1502bf"
+    },
+    {
+      "name": "piece-005",
+      "size": 16230822,
+      "sha256": "4d893e152b95f63f68dbfd07c95c306038809c28008febd0a82566c3bdbf381e"
+    }
+  ],
+  "reassemble": "cat piece-* > menat_components_pilot.blend1",
+  "landed": "2026-12-09",
+  "what": "Menat component-system pilot .blend backup generation (.blend1), Dec 8, 2026. Landed by the Dec 9 offload lane."
+}

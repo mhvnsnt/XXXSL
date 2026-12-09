@@ -1,0 +1,2263 @@
+{
+ "blender_version": "5.3.1",
+ "file_version": [
+  3,
+  4,
+  6
+ ],
+ "filepath": "/home/hatch/workspace/xxxsl-acquisition/lilith/Lilith_V2.0.blend",
+ "objects": [
+  {
+   "name": "Area",
+   "type": "LIGHT",
+   "collections": [
+    "Scene"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": true
+  },
+  {
+   "name": "Area.001",
+   "type": "LIGHT",
+   "collections": [
+    "Scene"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": true
+  },
+  {
+   "name": "Area.002",
+   "type": "LIGHT",
+   "collections": [
+    "Scene"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": true
+  },
+  {
+   "name": "Area.003",
+   "type": "LIGHT",
+   "collections": [
+    "Scene"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": true
+  },
+  {
+   "name": "Area.004",
+   "type": "LIGHT",
+   "collections": [
+    "Scene"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": true
+  },
+  {
+   "name": "body_Original",
+   "type": "MESH",
+   "collections": [
+    "Main Body"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 13150,
+   "polys": 13699,
+   "materials": [
+    "orig_Body"
+   ],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": [
+    [
+     "MIRROR",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Camera",
+   "type": "CAMERA",
+   "collections": [
+    "Scene"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": true
+  },
+  {
+   "name": "Camera.001",
+   "type": "CAMERA",
+   "collections": [
+    "Scene"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": true
+  },
+  {
+   "name": "GZM_Ball",
+   "type": "EMPTY",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false
+  },
+  {
+   "name": "GZM_Ball010End",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 26,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_Ball025",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 26,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_Ball025End",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 26,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_Circle",
+   "type": "EMPTY",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false
+  },
+  {
+   "name": "GZM_Circle025",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 38,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_CircleChest",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 68,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_CircleHips",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 68,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_CircleSpine",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 68,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_Cone",
+   "type": "EMPTY",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false
+  },
+  {
+   "name": "GZM_CrownHips",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 64,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_Cube",
+   "type": "EMPTY",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false
+  },
+  {
+   "name": "GZM_Cube025",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_Ellipse",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_FaceHead",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_FaceJaw",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_Foot",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_FootIK",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_FootRev",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 4,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_Gaze",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_Hand",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_HandIK",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_Head",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_Jaw",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_Knuckle",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 18,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_LoLid",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 12,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_Master",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 43,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_Neck",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_Pectoral",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_Root",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_Shoulder",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_Toe",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_ToeRev",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 4,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_Tongue",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "GZM_UpLid",
+   "type": "MESH",
+   "collections": [
+    "WGT"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 12,
+   "polys": 0,
+   "materials": [],
+   "shape_keys": [],
+   "vertex_groups": [],
+   "modifiers": []
+  },
+  {
+   "name": "Lilith_Body_Fem",
+   "type": "MESH",
+   "collections": [
+    "Main Body"
+   ],
+   "hide_render": true,
+   "hide_viewport": true,
+   "visible": false,
+   "verts": 24339,
+   "polys": 25724,
+   "materials": [
+    "Head",
+    "Torso",
+    "Legs",
+    "Arms",
+    "Nails",
+    "Tearduckts"
+   ],
+   "shape_keys": [
+    "Basic",
+    "DAZ",
+    "Thin_Shape",
+    "Top_Squish_THICC",
+    "PHMBrowCompression_HD_div2",
+    "ePHMCheekCreaseL",
+    "ePHMCheekCreaseR",
+    "PHMCheeksDimpleCreaseL_HD_div2",
+    "PHMCheeksDimpleCreaseR_HD_div2",
+    "PHMNoseCompression_HD_div2",
+    "eJCMAfraid_HD_div2",
+    "eJCMAngry_HD_div2",
+    "eJCMFlirting_HD_div2",
+    "eJCMFrown_HD_div2",
+    "eJCMShock_HD_div2",
+    "eJCMSmileFullFace_HD_div2",
+    "eJCMSmileOpenFullFace_HD_div2",
+    "eJCMSurprise_HD_div2",
+    "pPBMlBreastsFlatten",
+    "pPBMlBreastsHangForward",
+    "pPBMrBreastsFlatten",
+    "pPBMrBreastsHangForward"
+   ],
+   "vertex_groups": [
+    "f_index.03.L",
+    "f_middle.03.L",
+    "f_ring.03.L",
+    "f_pinky.03.L",
+    "f_index.03.R",
+    "f_middle.03.R",
+    "f_ring.03.R",
+    "f_pinky.03.R",
+    "thumb.03.L",
+    "f_index.02.L",
+    "f_middle.02.L",
+    "f_ring.02.L",
+    "f_pinky.02.L",
+    "thumb.03.R",
+    "f_index.02.R",
+    "f_middle.02.R",
+    "f_ring.02.R",
+    "f_pinky.02.R",
+    "tongue04",
+    "thumb.02.L",
+    "f_index.01.L",
+    "f_middle.01.L",
+    "f_ring.01.L",
+    "f_pinky.01.L",
+    "thumb.02.R",
+    "f_index.01.R",
+    "f_middle.01.R",
+    "f_ring.01.R",
+    "f_pinky.01.R",
+    "tongue03",
+    "thumb.01.L",
+    "palm_index.L",
+    "palm_middle.L",
+    "palm_ring.L",
+    "palm_pinky.L",
+    "thumb.01.R",
+    "palm_index.R",
+    "palm_middle.R",
+    "palm_ring.R",
+    "palm_pinky.R",
+    "tongue02",
+    "hand.twk.L",
+    "hand.twk.R",
+    "tongue01",
+    "nasolabialLower.L",
+    "nasolabialLower.R",
+    "nasolabialMouthCorner.L",
+    "nasolabialMouthCorner.R",
+    "lipCorner.L",
+    "lipLowerOuter.L",
+    "lipLowerInner.L",
+    "lipLowerMiddle",
+    "lipLowerInner.R",
+    "lipLowerOuter.R",
+    "lipCorner.R",
+    "lipBelow",
+    "chin",
+    "cheekLower.L",
+    "cheekLower.R",
+    "belowJaw",
+    "jawClench.L",
+    "jawClench.R",
+    "small_toe_4.02.L",
+    "small_toe_3.02.L",
+    "small_toe_2.02.L",
+    "small_toe_1.02.L",
+    "big_toe.02.L",
+    "small_toe_4.02.R",
+    "small_toe_3.02.R",
+    "small_toe_2.02.R",
+    "small_toe_1.02.R",
+    "big_toe.02.R",
+    "lowerTeeth",
+    "browInner.R",
+    "browMid.R",
+    "browOuter.R",
+    "browInner.L",
+    "browMid.L",
+    "browOuter.L",
+    "centerBrow",
+    "midNoseBridge",
+    "eyelidInner.L",
+    "eyelidUpperInner.L",
+    "eyelidUpper.L",
+    "eyelidUpperOuter.L",
+    "eyelidOuter.L",
+    "eyelidLowerOuter.L",
+    "eyelidLower.L",
+    "eyelidLowerInner.L",
+    "eyelidInner.R",
+    "eyelidUpperInner.R",
+    "eyelidUpper.R",
+    "eyelidUpperOuter.R",
+    "eyelidOuter.R",
+    "eyelidLowerOuter.R",
+    "eyelidLower.R",
+    "eyelidLowerInner.R",
+    "squintInner.L",
+    "squintOuter.L",
+    "squintInner.R",
+    "squintOuter.R",
+    "cheekUpper.L",
+    "cheekUpper.R",
+    "nose",
+    "nostril.L",
+    "nostril.R",
+    "lipBelowNose.L",
+    "lipBelowNose.R",
+    "lipNasolabialCrease.L",
+    "lipNasolabialCrease.R",
+    "nasolabialUpper.L",
+    "nasolabialUpper.R",
+    "nasolabialMiddle.L",
+    "nasolabialMiddle.R",
+    "lipUpperMiddle",
+    "lipUpperOuter.L",
+    "lipUpperInner.L",
+    "lipUpperInner.R",
+    "lipUpperOuter.R",
+    "small_toe_4.01.L",
+    "small_toe_3.01.L",
+    "small_toe_2.01.L",
+    "small_toe_1.01.L",
+    "big_toe.01.L",
+    "small_toe_4.01.R",
+    "small_toe_3.01.R",
+    "small_toe_2.01.R",
+    "small_toe_1.01.R",
+    "big_toe.01.R",
+    "upperTeeth",
+    "lowerJaw",
+    "eye.L",
+    "eye.R",
+    "ear.L",
+    "ear.R",
+    "toe.L",
+    "toe.R",
+    "head",
+    "tarsal.L",
+    "tarsal.R",
+    "neck-1.twk",
+    "foot.twk.L",
+    "foot.twk.R",
+    "clavicle.L",
+    "clavicle.R",
+    "neck.twk",
+    "chest-1.twk",
+    "pectoral.L",
+    "pectoral.R",
+    "chest.twk",
+    "spine-1.twk",
+    "pelvis.twk",
+    "spine.twk",
+    "Rigidity",
+    "lNipple",
+    "rNipple",
+    "lAreola",
+    "rAreola",
+    "lBreast",
+    "rBreast",
+    "Colon",
+    "lLabiumMajora1",
+    "lLabiumMajora2",
+    "rLabiumMajora1",
+    "rLabiumMajora2",
+    "Clitoris",
+    "Right Small Labia1",
+    "Right Small Labia 2",
+    "Right Small Labia 3",
+    "Right Small Labia 4",
+    "Left Small Labia 1",
+    "Left Small Labia 2",
+    "Left Small Labia 3",
+    "Left Small Labia 4",
+    "Vagina",
+    "Rectum",
+    "hip",
+    "Graft",
+    "shin.bend.twk.L",
+    "shin.twist.twk.L",
+    "thigh.bend.twk.L",
+    "thigh.twist.twk.L",
+    "forearm.bend.twk.L",
+    "forearm.twist.twk.L",
+    "upper_arm.bend.twk.L",
+    "upper_arm.twist.twk.L",
+    "shin.bend.twk.R",
+    "shin.twist.twk.R",
+    "thigh.bend.twk.R",
+    "thigh.twist.twk.R",
+    "forearm.bend.twk.R",
+    "forearm.twist.twk.R",
+    "upper_arm.bend.twk.R",
+    "upper_arm.twist.twk.R"
+   ],
+   "modifiers": [
+    [
+     "ARMATURE",
+     "Lilith_RIG"
+    ],
+    [
+     "SUBSURF",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Lilith_Body_Futa",
+   "type": "MESH",
+   "collections": [
+    "Main Body"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": true,
+   "verts": 24401,
+   "polys": 25792,
+   "materials": [
+    "Head",
+    "Torso",
+    "Dick",
+    "Legs",
+    "Arms",
+    "Nails",
+    "Tearduckts"
+   ],
+   "shape_keys": [
+    "Basic",
+    "DONOTDELETE",
+    "Thin_Shape",
+    "Top_Squish_THICC",
+    "PHMBrowCompression_HD_div2",
+    "ePHMCheekCreaseL",
+    "ePHMCheekCreaseR",
+    "PHMCheeksDimpleCreaseL_HD_div2",
+    "PHMCheeksDimpleCreaseR_HD_div2",
+    "PHMNoseCompression_HD_div2",
+    "eJCMAfraid_HD_div2",
+    "eJCMAngry_HD_div2",
+    "eJCMFlirting_HD_div2",
+    "eJCMFrown_HD_div2",
+    "eJCMShock_HD_div2",
+    "eJCMSmileFullFace_HD_div2",
+    "eJCMSmileOpenFullFace_HD_div2",
+    "eJCMSurprise_HD_div2",
+    "pPBMlBreastsFlatten",
+    "pPBMlBreastsHangForward",
+    "pPBMrBreastsFlatten",
+    "pPBMrBreastsHangForward"
+   ],
+   "vertex_groups": [
+    "f_index.03.L",
+    "f_middle.03.L",
+    "f_ring.03.L",
+    "f_pinky.03.L",
+    "f_index.03.R",
+    "f_middle.03.R",
+    "f_ring.03.R",
+    "f_pinky.03.R",
+    "thumb.03.L",
+    "f_index.02.L",
+    "f_middle.02.L",
+    "f_ring.02.L",
+    "f_pinky.02.L",
+    "thumb.03.R",
+    "f_index.02.R",
+    "f_middle.02.R",
+    "f_ring.02.R",
+    "f_pinky.02.R",
+    "tongue04",
+    "thumb.02.L",
+    "f_index.01.L",
+    "f_middle.01.L",
+    "f_ring.01.L",
+    "f_pinky.01.L",
+    "thumb.02.R",
+    "f_index.01.R",
+    "f_middle.01.R",
+    "f_ring.01.R",
+    "f_pinky.01.R",
+    "tongue03",
+    "thumb.01.L",
+    "palm_index.L",
+    "palm_middle.L",
+    "palm_ring.L",
+    "palm_pinky.L",
+    "thumb.01.R",
+    "palm_index.R",
+    "palm_middle.R",
+    "palm_ring.R",
+    "palm_pinky.R",
+    "tongue02",
+    "hand.twk.L",
+    "hand.twk.R",
+    "tongue01",
+    "nasolabialLower.L",
+    "nasolabialLower.R",
+    "nasolabialMouthCorner.L",
+    "nasolabialMouthCorner.R",
+    "lipCorner.L",
+    "lipLowerOuter.L",
+    "lipLowerInner.L",
+    "lipLowerMiddle",
+    "lipLowerInner.R",
+    "lipLowerOuter.R",
+    "lipCorner.R",
+    "lipBelow",
+    "chin",
+    "cheekLower.L",
+    "cheekLower.R",
+    "belowJaw",
+    "jawClench.L",
+    "jawClench.R",
+    "small_toe_4.02.L",
+    "small_toe_3.02.L",
+    "small_toe_2.02.L",
+    "small_toe_1.02.L",
+    "big_toe.02.L",
+    "small_toe_4.02.R",
+    "small_toe_3.02.R",
+    "small_toe_2.02.R",
+    "small_toe_1.02.R",
+    "big_toe.02.R",
+    "lowerTeeth",
+    "browInner.R",
+    "browMid.R",
+    "browOuter.R",
+    "browInner.L",
+    "browMid.L",
+    "browOuter.L",
+    "centerBrow",
+    "midNoseBridge",
+    "eyelidInner.L",
+    "eyelidUpperInner.L",
+    "eyelidUpper.L",
+    "eyelidUpperOuter.L",
+    "eyelidOuter.L",
+    "eyelidLowerOuter.L",
+    "eyelidLower.L",
+    "eyelidLowerInner.L",
+    "eyelidInner.R",
+    "eyelidUpperInner.R",
+    "eyelidUpper.R",
+    "eyelidUpperOuter.R",
+    "eyelidOuter.R",
+    "eyelidLowerOuter.R",
+    "eyelidLower.R",
+    "eyelidLowerInner.R",
+    "squintInner.L",
+    "squintOuter.L",
+    "squintInner.R",
+    "squintOuter.R",
+    "cheekUpper.L",
+    "cheekUpper.R",
+    "nose",
+    "nostril.L",
+    "nostril.R",
+    "lipBelowNose.L",
+    "lipBelowNose.R",
+    "lipNasolabialCrease.L",
+    "lipNasolabialCrease.R",
+    "nasolabialUpper.L",
+    "nasolabialUpper.R",
+    "nasolabialMiddle.L",
+    "nasolabialMiddle.R",
+    "lipUpperMiddle",
+    "lipUpperOuter.L",
+    "lipUpperInner.L",
+    "lipUpperInner.R",
+    "lipUpperOuter.R",
+    "small_toe_4.01.L",
+    "small_toe_3.01.L",
+    "small_toe_2.01.L",
+    "small_toe_1.01.L",
+    "big_toe.01.L",
+    "small_toe_4.01.R",
+    "small_toe_3.01.R",
+    "small_toe_2.01.R",
+    "small_toe_1.01.R",
+    "big_toe.01.R",
+    "upperTeeth",
+    "lowerJaw",
+    "eye.L",
+    "eye.R",
+    "ear.L",
+    "ear.R",
+    "toe.L",
+    "toe.R",
+    "head",
+    "tarsal.L",
+    "tarsal.R",
+    "neck-1.twk",
+    "foot.twk.L",
+    "foot.twk.R",
+    "clavicle.L",
+    "clavicle.R",
+    "neck.twk",
+    "chest-1.twk",
+    "pectoral.L",
+    "pectoral.R",
+    "chest.twk",
+    "spine-1.twk",
+    "pelvis.twk",
+    "spine.twk",
+    "Rigidity",
+    "lNipple",
+    "rNipple",
+    "lAreola",
+    "rAreola",
+    "lBreast",
+    "rBreast",
+    "Colon",
+    "lLabiumMajora1",
+    "lLabiumMajora2",
+    "rLabiumMajora1",
+    "rLabiumMajora2",
+    "Clitoris",
+    "Right Small Labia1",
+    "Right Small Labia 2",
+    "Right Small Labia 3",
+    "Right Small Labia 4",
+    "Left Small Labia 1",
+    "Left Small Labia 2",
+    "Left Small Labia 3",
+    "Left Small Labia 4",
+    "Vagina",
+    "Rectum",
+    "hip",
+    "Graft",
+    "shin.bend.twk.L",
+    "shin.twist.twk.L",
+    "thigh.bend.twk.L",
+    "thigh.twist.twk.L",
+    "forearm.bend.twk.L",
+    "forearm.twist.twk.L",
+    "upper_arm.bend.twk.L",
+    "upper_arm.twist.twk.L",
+    "shin.bend.twk.R",
+    "shin.twist.twk.R",
+    "thigh.bend.twk.R",
+    "thigh.twist.twk.R",
+    "forearm.bend.twk.R",
+    "forearm.twist.twk.R",
+    "upper_arm.bend.twk.R",
+    "upper_arm.twist.twk.R",
+    "shaft7",
+    "shaft6",
+    "shaft5",
+    "shaft4",
+    "shaft3",
+    "shaft2",
+    "lTesticle",
+    "rTesticle",
+    "colon",
+    "shaft1",
+    "scrotum",
+    "rectum2",
+    "shaftRoot",
+    "rectum1",
+    "legsCrease"
+   ],
+   "modifiers": [
+    [
+     "ARMATURE",
+     "Lilith_RIG"
+    ]
+   ]
+  },
+  {
+   "name": "Lilith_Corset",
+   "type": "MESH",
+   "collections": [
+    "Clothes"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": true,
+   "verts": 10543,
+   "polys": 11322,
+   "materials": [
+    "Metal"
+   ],
+   "shape_keys": [
+    "Basis",
+    "SurfaceDeform"
+   ],
+   "vertex_groups": [
+    "chest.twk",
+    "pelvis.twk",
+    "spine.twk",
+    "spine-1.twk",
+    "R_Flap",
+    "L_Flap",
+    "R_Flap.001",
+    "L_Flap.001",
+    "R_Flap.002",
+    "L_Flap.002",
+    "R_Flap.003",
+    "L_Flap.003",
+    "R_Flap.004",
+    "L_Flap.004"
+   ],
+   "modifiers": [
+    [
+     "ARMATURE",
+     "Lilith_RIG"
+    ],
+    [
+     "SUBSURF",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Lilith_Eyelashes",
+   "type": "MESH",
+   "collections": [
+    "Main Body"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": true,
+   "verts": 284,
+   "polys": 198,
+   "materials": [
+    "mat_28"
+   ],
+   "shape_keys": [],
+   "vertex_groups": [
+    "f_index.03.L",
+    "f_middle.03.L",
+    "f_ring.03.L",
+    "f_pinky.03.L",
+    "f_index.03.R",
+    "f_middle.03.R",
+    "f_ring.03.R",
+    "f_pinky.03.R",
+    "thumb.03.L",
+    "f_index.02.L",
+    "f_middle.02.L",
+    "f_ring.02.L",
+    "f_pinky.02.L",
+    "thumb.03.R",
+    "f_index.02.R",
+    "f_middle.02.R",
+    "f_ring.02.R",
+    "f_pinky.02.R",
+    "tongue04",
+    "thumb.02.L",
+    "f_index.01.L",
+    "f_middle.01.L",
+    "f_ring.01.L",
+    "f_pinky.01.L",
+    "thumb.02.R",
+    "f_index.01.R",
+    "f_middle.01.R",
+    "f_ring.01.R",
+    "f_pinky.01.R",
+    "tongue03",
+    "thumb.01.L",
+    "palm_index.L",
+    "palm_middle.L",
+    "palm_ring.L",
+    "palm_pinky.L",
+    "thumb.01.R",
+    "palm_index.R",
+    "palm_middle.R",
+    "palm_ring.R",
+    "palm_pinky.R",
+    "tongue02",
+    "hand.twk.L",
+    "hand.twk.R",
+    "tongue01",
+    "nasolabialLower.L",
+    "nasolabialLower.R",
+    "nasolabialMouthCorner.L",
+    "nasolabialMouthCorner.R",
+    "lipCorner.L",
+    "lipLowerOuter.L",
+    "lipLowerInner.L",
+    "lipLowerMiddle",
+    "lipLowerInner.R",
+    "lipLowerOuter.R",
+    "lipCorner.R",
+    "lipBelow",
+    "chin",
+    "cheekLower.L",
+    "cheekLower.R",
+    "belowJaw",
+    "jawClench.L",
+    "jawClench.R",
+    "small_toe_4.02.L",
+    "small_toe_3.02.L",
+    "small_toe_2.02.L",
+    "small_toe_1.02.L",
+    "big_toe.02.L",
+    "small_toe_4.02.R",
+    "small_toe_3.02.R",
+    "small_toe_2.02.R",
+    "small_toe_1.02.R",
+    "big_toe.02.R",
+    "lowerTeeth",
+    "browInner.R",
+    "browMid.R",
+    "browOuter.R",
+    "browInner.L",
+    "browMid.L",
+    "browOuter.L",
+    "centerBrow",
+    "midNoseBridge",
+    "eyelidInner.L",
+    "eyelidUpperInner.L",
+    "eyelidUpper.L",
+    "eyelidUpperOuter.L",
+    "eyelidOuter.L",
+    "eyelidLowerOuter.L",
+    "eyelidLower.L",
+    "eyelidLowerInner.L",
+    "eyelidInner.R",
+    "eyelidUpperInner.R",
+    "eyelidUpper.R",
+    "eyelidUpperOuter.R",
+    "eyelidOuter.R",
+    "eyelidLowerOuter.R",
+    "eyelidLower.R",
+    "eyelidLowerInner.R",
+    "squintInner.L",
+    "squintOuter.L",
+    "squintInner.R",
+    "squintOuter.R",
+    "cheekUpper.L",
+    "cheekUpper.R",
+    "nose",
+    "nostril.L",
+    "nostril.R",
+    "lipBelowNose.L",
+    "lipBelowNose.R",
+    "lipNasolabialCrease.L",
+    "lipNasolabialCrease.R",
+    "nasolabialUpper.L",
+    "nasolabialUpper.R",
+    "nasolabialMiddle.L",
+    "nasolabialMiddle.R",
+    "lipUpperMiddle",
+    "lipUpperOuter.L",
+    "lipUpperInner.L",
+    "lipUpperInner.R",
+    "lipUpperOuter.R",
+    "small_toe_4.01.L",
+    "small_toe_3.01.L",
+    "small_toe_2.01.L",
+    "small_toe_1.01.L",
+    "big_toe.01.L",
+    "small_toe_4.01.R",
+    "small_toe_3.01.R",
+    "small_toe_2.01.R",
+    "small_toe_1.01.R",
+    "big_toe.01.R",
+    "upperTeeth",
+    "lowerJaw",
+    "eye.L",
+    "eye.R",
+    "ear.L",
+    "ear.R",
+    "toe.L",
+    "toe.R",
+    "head",
+    "tarsal.L",
+    "tarsal.R",
+    "neck-1.twk",
+    "foot.twk.L",
+    "foot.twk.R",
+    "clavicle.L",
+    "clavicle.R",
+    "neck.twk",
+    "chest-1.twk",
+    "pectoral.L",
+    "pectoral.R",
+    "chest.twk",
+    "spine-1.twk",
+    "pelvis.twk",
+    "spine.twk",
+    "Rigidity",
+    "lNipple",
+    "rNipple",
+    "lAreola",
+    "rAreola",
+    "lBreast",
+    "rBreast",
+    "Colon",
+    "lLabiumMajora1",
+    "lLabiumMajora2",
+    "rLabiumMajora1",
+    "rLabiumMajora2",
+    "Clitoris",
+    "Right Small Labia1",
+    "Right Small Labia 2",
+    "Right Small Labia 3",
+    "Right Small Labia 4",
+    "Left Small Labia 1",
+    "Left Small Labia 2",
+    "Left Small Labia 3",
+    "Left Small Labia 4",
+    "Vagina",
+    "Rectum",
+    "hip",
+    "Graft",
+    "shin.bend.twk.L",
+    "shin.twist.twk.L",
+    "thigh.bend.twk.L",
+    "thigh.twist.twk.L",
+    "forearm.bend.twk.L",
+    "forearm.twist.twk.L",
+    "upper_arm.bend.twk.L",
+    "upper_arm.twist.twk.L",
+    "shin.bend.twk.R",
+    "shin.twist.twk.R",
+    "thigh.bend.twk.R",
+    "thigh.twist.twk.R",
+    "forearm.bend.twk.R",
+    "forearm.twist.twk.R",
+    "upper_arm.bend.twk.R",
+    "upper_arm.twist.twk.R"
+   ],
+   "modifiers": [
+    [
+     "ARMATURE",
+     "Lilith_RIG"
+    ],
+    [
+     "SUBSURF",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Lilith_Eyes",
+   "type": "MESH",
+   "collections": [
+    "Main Body"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": true,
+   "verts": 2056,
+   "polys": 2176,
+   "materials": [
+    "Eyes.001",
+    "Eyeglass"
+   ],
+   "shape_keys": [],
+   "vertex_groups": [
+    "eye.R",
+    "eye.L"
+   ],
+   "modifiers": [
+    [
+     "ARMATURE",
+     "Lilith_RIG"
+    ],
+    [
+     "SUBSURF",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Lilith_Gown",
+   "type": "MESH",
+   "collections": [
+    "Clothes"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": false,
+   "verts": 1862,
+   "polys": 1738,
+   "materials": [
+    "Gown"
+   ],
+   "shape_keys": [
+    "Basis",
+    "SurfaceDeform"
+   ],
+   "vertex_groups": [
+    "hip",
+    "spine.twk",
+    "pelvis.twk",
+    "thigh.twist.twk.L",
+    "thigh.bend.twk.L",
+    "foot.twk.L",
+    "tarsal.L",
+    "shin.twist.twk.L",
+    "shin.bend.twk.L",
+    "thigh.twist.twk.R",
+    "thigh.bend.twk.R",
+    "foot.twk.R",
+    "tarsal.R",
+    "shin.twist.twk.R",
+    "shin.bend.twk.R"
+   ],
+   "modifiers": [
+    [
+     "ARMATURE",
+     "Lilith_RIG"
+    ],
+    [
+     "SUBSURF",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Lilith_Loincloth",
+   "type": "MESH",
+   "collections": [
+    "Clothes"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": false,
+   "verts": 1691,
+   "polys": 1888,
+   "materials": [
+    "Cloth"
+   ],
+   "shape_keys": [
+    "Basis",
+    "SurfaceDeform"
+   ],
+   "vertex_groups": [
+    "Loincloth",
+    "Loincloth.001",
+    "Loincloth.002",
+    "Loincloth.003",
+    "Loincloth.004",
+    "Loincloth.005",
+    "Loincloth.006",
+    "spine.twk"
+   ],
+   "modifiers": [
+    [
+     "ARMATURE",
+     "Lilith_RIG"
+    ],
+    [
+     "SUBSURF",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Lilith_Mouth",
+   "type": "MESH",
+   "collections": [
+    "Main Body"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": true,
+   "verts": 973,
+   "polys": 1201,
+   "materials": [
+    "Mouth"
+   ],
+   "shape_keys": [],
+   "vertex_groups": [
+    "upperTeeth",
+    "lowerTeeth",
+    "tongue01",
+    "tongue02",
+    "tongue03",
+    "tongue04"
+   ],
+   "modifiers": [
+    [
+     "ARMATURE",
+     "Lilith_RIG"
+    ],
+    [
+     "SUBSURF",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Lilith_RIG",
+   "type": "ARMATURE",
+   "collections": [
+    "Lilith_v1.0"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": true,
+   "bones": 697
+  },
+  {
+   "name": "Lilith_Shoulderpads",
+   "type": "MESH",
+   "collections": [
+    "Clothes"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": true,
+   "verts": 3208,
+   "polys": 3236,
+   "materials": [
+    "Metal",
+    "Cloth"
+   ],
+   "shape_keys": [
+    "Basis",
+    "SurfaceDeform"
+   ],
+   "vertex_groups": [
+    "clavicle.R",
+    "clavicle.L",
+    "pectoral.R",
+    "pectoral.L"
+   ],
+   "modifiers": [
+    [
+     "ARMATURE",
+     "Lilith_RIG"
+    ],
+    [
+     "SUBSURF",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Lilith_Sleeves",
+   "type": "MESH",
+   "collections": [
+    "Clothes"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": true,
+   "verts": 2072,
+   "polys": 2274,
+   "materials": [
+    "Cloth",
+    "Metal"
+   ],
+   "shape_keys": [
+    "Basis",
+    "SurfaceDeform"
+   ],
+   "vertex_groups": [
+    "forearm.twist.twk.L",
+    "forearm.bend.twk.L",
+    "upper_arm.twist.twk.L",
+    "hand.twk.R",
+    "forearm.twist.twk.R",
+    "forearm.bend.twk.R",
+    "upper_arm.twist.twk.R"
+   ],
+   "modifiers": [
+    [
+     "ARMATURE",
+     "Lilith_RIG"
+    ],
+    [
+     "SUBSURF",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Lilith_Spine",
+   "type": "MESH",
+   "collections": [
+    "Main Body"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": true,
+   "verts": 4155,
+   "polys": 3988,
+   "materials": [
+    "orig_Body"
+   ],
+   "shape_keys": [
+    "Basis",
+    "SurfaceDeform"
+   ],
+   "vertex_groups": [
+    "f_index.03.L",
+    "f_middle.03.L",
+    "f_ring.03.L",
+    "f_pinky.03.L",
+    "f_index.03.R",
+    "f_middle.03.R",
+    "f_ring.03.R",
+    "f_pinky.03.R",
+    "thumb.03.L",
+    "f_index.02.L",
+    "f_middle.02.L",
+    "f_ring.02.L",
+    "f_pinky.02.L",
+    "thumb.03.R",
+    "f_index.02.R",
+    "f_middle.02.R",
+    "f_ring.02.R",
+    "f_pinky.02.R",
+    "tongue04",
+    "thumb.02.L",
+    "f_index.01.L",
+    "f_middle.01.L",
+    "f_ring.01.L",
+    "f_pinky.01.L",
+    "thumb.02.R",
+    "f_index.01.R",
+    "f_middle.01.R",
+    "f_ring.01.R",
+    "f_pinky.01.R",
+    "tongue03",
+    "thumb.01.L",
+    "palm_index.L",
+    "palm_middle.L",
+    "palm_ring.L",
+    "palm_pinky.L",
+    "thumb.01.R",
+    "palm_index.R",
+    "palm_middle.R",
+    "palm_ring.R",
+    "palm_pinky.R",
+    "tongue02",
+    "hand.twk.L",
+    "hand.twk.R",
+    "tongue01",
+    "nasolabialLower.L",
+    "nasolabialLower.R",
+    "nasolabialMouthCorner.L",
+    "nasolabialMouthCorner.R",
+    "lipCorner.L",
+    "lipLowerOuter.L",
+    "lipLowerInner.L",
+    "lipLowerMiddle",
+    "lipLowerInner.R",
+    "lipLowerOuter.R",
+    "lipCorner.R",
+    "lipBelow",
+    "chin",
+    "cheekLower.L",
+    "cheekLower.R",
+    "belowJaw",
+    "jawClench.L",
+    "jawClench.R",
+    "small_toe_4.02.L",
+    "small_toe_3.02.L",
+    "small_toe_2.02.L",
+    "small_toe_1.02.L",
+    "big_toe.02.L",
+    "small_toe_4.02.R",
+    "small_toe_3.02.R",
+    "small_toe_2.02.R",
+    "small_toe_1.02.R",
+    "big_toe.02.R",
+    "lowerTeeth",
+    "browInner.R",
+    "browMid.R",
+    "browOuter.R",
+    "browInner.L",
+    "browMid.L",
+    "browOuter.L",
+    "centerBrow",
+    "midNoseBridge",
+    "eyelidInner.L",
+    "eyelidUpperInner.L",
+    "eyelidUpper.L",
+    "eyelidUpperOuter.L",
+    "eyelidOuter.L",
+    "eyelidLowerOuter.L",
+    "eyelidLower.L",
+    "eyelidLowerInner.L",
+    "eyelidInner.R",
+    "eyelidUpperInner.R",
+    "eyelidUpper.R",
+    "eyelidUpperOuter.R",
+    "eyelidOuter.R",
+    "eyelidLowerOuter.R",
+    "eyelidLower.R",
+    "eyelidLowerInner.R",
+    "squintInner.L",
+    "squintOuter.L",
+    "squintInner.R",
+    "squintOuter.R",
+    "cheekUpper.L",
+    "cheekUpper.R",
+    "nose",
+    "nostril.L",
+    "nostril.R",
+    "lipBelowNose.L",
+    "lipBelowNose.R",
+    "lipNasolabialCrease.L",
+    "lipNasolabialCrease.R",
+    "nasolabialUpper.L",
+    "nasolabialUpper.R",
+    "nasolabialMiddle.L",
+    "nasolabialMiddle.R",
+    "lipUpperMiddle",
+    "lipUpperOuter.L",
+    "lipUpperInner.L",
+    "lipUpperInner.R",
+    "lipUpperOuter.R",
+    "small_toe_4.01.L",
+    "small_toe_3.01.L",
+    "small_toe_2.01.L",
+    "small_toe_1.01.L",
+    "big_toe.01.L",
+    "small_toe_4.01.R",
+    "small_toe_3.01.R",
+    "small_toe_2.01.R",
+    "small_toe_1.01.R",
+    "big_toe.01.R",
+    "upperTeeth",
+    "lowerJaw",
+    "eye.L",
+    "eye.R",
+    "ear.L",
+    "ear.R",
+    "toe.L",
+    "toe.R",
+    "head",
+    "tarsal.L",
+    "tarsal.R",
+    "neck-1.twk",
+    "foot.twk.L",
+    "foot.twk.R",
+    "clavicle.L",
+    "clavicle.R",
+    "neck.twk",
+    "chest-1.twk",
+    "pectoral.L",
+    "pectoral.R",
+    "chest.twk",
+    "spine-1.twk",
+    "pelvis.twk",
+    "spine.twk",
+    "Rigidity",
+    "lNipple",
+    "rNipple",
+    "lAreola",
+    "rAreola",
+    "lBreast",
+    "rBreast",
+    "Colon",
+    "lLabiumMajora1",
+    "lLabiumMajora2",
+    "rLabiumMajora1",
+    "rLabiumMajora2",
+    "Clitoris",
+    "Right Small Labia1",
+    "Right Small Labia 2",
+    "Right Small Labia 3",
+    "Right Small Labia 4",
+    "Left Small Labia 1",
+    "Left Small Labia 2",
+    "Left Small Labia 3",
+    "Left Small Labia 4",
+    "Vagina",
+    "Rectum",
+    "hip",
+    "Graft",
+    "shin.bend.twk.L",
+    "shin.twist.twk.L",
+    "thigh.bend.twk.L",
+    "thigh.twist.twk.L",
+    "forearm.bend.twk.L",
+    "forearm.twist.twk.L",
+    "upper_arm.bend.twk.L",
+    "upper_arm.twist.twk.L",
+    "shin.bend.twk.R",
+    "shin.twist.twk.R",
+    "thigh.bend.twk.R",
+    "thigh.twist.twk.R",
+    "forearm.bend.twk.R",
+    "forearm.twist.twk.R",
+    "upper_arm.bend.twk.R",
+    "upper_arm.twist.twk.R"
+   ],
+   "modifiers": [
+    [
+     "ARMATURE",
+     "Lilith_RIG"
+    ],
+    [
+     "SUBSURF",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Lilith_Tail",
+   "type": "MESH",
+   "collections": [
+    "Main Body"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": true,
+   "verts": 7812,
+   "polys": 8973,
+   "materials": [
+    "orig_Body"
+   ],
+   "shape_keys": [
+    "Basis",
+    "SurfaceDeform"
+   ],
+   "vertex_groups": [
+    "spine.twk",
+    "Bone",
+    "Bone.001",
+    "Bone.002",
+    "Bone.003",
+    "Bone.004",
+    "Bone.005",
+    "Bone.006",
+    "Bone.007",
+    "Bone.008",
+    "Bone.009",
+    "Bone.010",
+    "Bone.011",
+    "Bone.012",
+    "Bone.013",
+    "spine-1.twk"
+   ],
+   "modifiers": [
+    [
+     "ARMATURE",
+     "Lilith_RIG"
+    ],
+    [
+     "SUBSURF",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Lilith_Top",
+   "type": "MESH",
+   "collections": [
+    "Clothes"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": true,
+   "verts": 2457,
+   "polys": 2324,
+   "materials": [
+    "Top"
+   ],
+   "shape_keys": [
+    "Basis",
+    "SurfaceDeform"
+   ],
+   "vertex_groups": [
+    "chest.twk",
+    "pectoral.L",
+    "lBreast",
+    "pectoral.R",
+    "rBreast",
+    "chest-1.twk",
+    "clavicle.L",
+    "clavicle.R",
+    "neck.twk",
+    "neck-1.twk",
+    "head",
+    "upper_arm.twist.twk.L",
+    "upper_arm.bend.twk.L",
+    "upper_arm.bend.twk.R",
+    "upper_arm.twist.twk.R"
+   ],
+   "modifiers": [
+    [
+     "ARMATURE",
+     "Lilith_RIG"
+    ],
+    [
+     "SUBSURF",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Lilith_Veil_Head",
+   "type": "MESH",
+   "collections": [
+    "Clothes"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": true,
+   "verts": 1034,
+   "polys": 882,
+   "materials": [
+    "Cloth"
+   ],
+   "shape_keys": [],
+   "vertex_groups": [
+    "chest.twk",
+    "chest-1.twk",
+    "neck.twk",
+    "neck-1.twk",
+    "head"
+   ],
+   "modifiers": [
+    [
+     "ARMATURE",
+     "Lilith_RIG"
+    ],
+    [
+     "SUBSURF",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Lilith_Veil_Shoulders",
+   "type": "MESH",
+   "collections": [
+    "Clothes"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": true,
+   "verts": 693,
+   "polys": 638,
+   "materials": [
+    "Cloth"
+   ],
+   "shape_keys": [
+    "Basis",
+    "SurfaceDeform"
+   ],
+   "vertex_groups": [
+    "upper_arm.bend.twk.L",
+    "L_Veil",
+    "L_Veil.001",
+    "L_Veil.002",
+    "L_Veil.003",
+    "L_Veil.004",
+    "upper_arm.bend.twk.R",
+    "R_Veil",
+    "R_Veil.001",
+    "R_Veil.002",
+    "R_Veil.003",
+    "R_Veil.004"
+   ],
+   "modifiers": [
+    [
+     "ARMATURE",
+     "Lilith_RIG"
+    ],
+    [
+     "SUBSURF",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Lilith_Wings",
+   "type": "MESH",
+   "collections": [
+    "Main Body"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": true,
+   "verts": 22388,
+   "polys": 28073,
+   "materials": [
+    "Wings"
+   ],
+   "shape_keys": [
+    "Basis",
+    "SurfaceDeform"
+   ],
+   "vertex_groups": [
+    "chest-1.twk",
+    "clavicle.L",
+    "clavicle.R",
+    "R_Wings",
+    "R_Wings.001",
+    "R_Wings.002",
+    "R_Wings.003",
+    "R_Wings.004",
+    "R_Wings.005",
+    "R_Wings.017",
+    "R_Wings.018",
+    "R_Wings.019",
+    "R_Wings.006",
+    "R_Wings.014",
+    "R_Wings.015",
+    "R_Wings.016",
+    "R_Wings.007",
+    "R_Wings.010",
+    "R_Wings.011",
+    "R_Wings.012",
+    "R_Wings.008",
+    "R_Wings.009",
+    "R_Wings.013",
+    "L_Wings",
+    "L_Wings.001",
+    "L_Wings.002",
+    "L_Wings.003",
+    "L_Wings.004",
+    "L_Wings.005",
+    "L_Wings.017",
+    "L_Wings.018",
+    "L_Wings.019",
+    "L_Wings.006",
+    "L_Wings.014",
+    "L_Wings.015",
+    "L_Wings.016",
+    "L_Wings.007",
+    "L_Wings.010",
+    "L_Wings.011",
+    "L_Wings.012",
+    "L_Wings.008",
+    "L_Wings.009",
+    "L_Wings.013",
+    "Group",
+    "Group.001"
+   ],
+   "modifiers": [
+    [
+     "ARMATURE",
+     "Lilith_RIG"
+    ],
+    [
+     "SUBSURF",
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Sun",
+   "type": "LIGHT",
+   "collections": [
+    "Scene"
+   ],
+   "hide_render": false,
+   "hide_viewport": false,
+   "visible": true
+  }
+ ],
+ "collections": [
+  {
+   "name": "Clothes",
+   "objects": [
+    "Lilith_Corset",
+    "Lilith_Gown",
+    "Lilith_Shoulderpads",
+    "Lilith_Top",
+    "Lilith_Sleeves",
+    "Lilith_Loincloth",
+    "Lilith_Veil_Head",
+    "Lilith_Veil_Shoulders"
+   ],
+   "children": [],
+   "hide_render": false
+  },
+  {
+   "name": "Lilith_v1.0",
+   "objects": [
+    "Lilith_RIG"
+   ],
+   "children": [
+    "WGT",
+    "Main Body",
+    "Clothes"
+   ],
+   "hide_render": false
+  },
+  {
+   "name": "Main Body",
+   "objects": [
+    "Lilith_Eyelashes",
+    "Lilith_Mouth",
+    "body_Original",
+    "Lilith_Eyes",
+    "Lilith_Body_Fem",
+    "Lilith_Spine",
+    "Lilith_Tail",
+    "Lilith_Wings",
+    "Lilith_Body_Futa"
+   ],
+   "children": [],
+   "hide_render": false
+  },
+  {
+   "name": "Scene",
+   "objects": [
+    "Area",
+    "Area.001",
+    "Area.002",
+    "Area.003",
+    "Sun",
+    "Camera",
+    "Camera.001",
+    "Area.004"
+   ],
+   "children": [],
+   "hide_render": false
+  },
+  {
+   "name": "WGT",
+   "objects": [
+    "GZM_Circle",
+    "GZM_Ball",
+    "GZM_Cube",
+    "GZM_Cone",
+    "GZM_Ball025",
+    "GZM_Ball010End",
+    "GZM_Ball025End",
+    "GZM_CircleChest",
+    "GZM_CircleHips",
+    "GZM_CircleSpine",
+    "GZM_CrownHips",
+    "GZM_Cube025",
+    "GZM_Ellipse",
+    "GZM_FaceHead",
+    "GZM_FaceJaw",
+    "GZM_Foot",
+    "GZM_FootRev",
+    "GZM_FootIK",
+    "GZM_Gaze",
+    "GZM_Hand",
+    "GZM_HandIK",
+    "GZM_Head",
+    "GZM_Knuckle",
+    "GZM_Master",
+    "GZM_Neck",
+    "GZM_Root",
+    "GZM_Shoulder",
+    "GZM_Toe",
+    "GZM_ToeRev",
+    "GZM_Circle025",
+    "GZM_Pectoral",
+    "GZM_Jaw",
+    "GZM_LoLid",
+    "GZM_Tongue",
+    "GZM_UpLid"
+   ],
+   "children": [],
+   "hide_render": true
+  }
+ ],
+ "materials_all": [
+  "Arms",
+  "Cloth",
+  "Dick",
+  "Dots Stroke",
+  "Eyeglass",
+  "Eyes.001",
+  "Gown",
+  "Head",
+  "Legs",
+  "Metal",
+  "Mouth",
+  "Nails",
+  "Tearduckts",
+  "Top",
+  "Torso",
+  "Wings",
+  "mat_28",
+  "orig_Body"
+ ],
+ "armatures": [
+  {
+   "name": "Lilith_RIG",
+   "bones": 697
+  }
+ ]
+}

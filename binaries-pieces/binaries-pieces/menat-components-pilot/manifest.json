@@ -1,0 +1,42 @@
+{
+  "original_filename": "menat_components_pilot.blend",
+  "total_size_bytes": 121088422,
+  "sha256": "5252079c308e549be306642eb31c3245dbbff0047c73dfa68c857d9d38b8c51d",
+  "piece_size_bytes": 20971520,
+  "piece_count": 6,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "f2e0cf3909a680e63a5113492006f570dc88791a91cb2275d24c1db9aa75644c"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "4ed4daa2f7c58eccb44bcad95e59856a6fdb71a5f661b9a7e4ecc7b4a13ee5d5"
+    },
+    {
+      "name": "piece-002",
+      "size": 20971520,
+      "sha256": "f005eca59c02e15cd3866be8e2edb626750c0f0aa3b5fcebed9706f3fdea01ac"
+    },
+    {
+      "name": "piece-003",
+      "size": 20971520,
+      "sha256": "da79e99e999e4ca17efd4afe09c322b15648338481da8f60fe4809648f052c83"
+    },
+    {
+      "name": "piece-004",
+      "size": 20971520,
+      "sha256": "40742560779b0c998071a97d093498e4bdbf5bb285ad578725b6011ebb55b911"
+    },
+    {
+      "name": "piece-005",
+      "size": 16230822,
+      "sha256": "281cab3d01d47ba068e242949c528268ece4d9337b24f7a896887f285cd00873"
+    }
+  ],
+  "reassemble": "cat piece-* > menat_components_pilot.blend",
+  "landed": "2026-12-09",
+  "what": "Menat component-system pilot .blend (additive component dials pilot), Dec 8, 2026. Companion to katarin-components-pilot. Landed by the Dec 9 offload lane."
+}

@@ -1,0 +1,29 @@
+{
+ "clip": "127_06",
+ "category": "run",
+ "bvh": "bvh/127_06.bvh",
+ "out": "cmu_127_06_run.glb",
+ "status": "exported",
+ "base_bone_count": 65,
+ "src_frames": [
+  1,
+  174
+ ],
+ "src_frame_count": 174,
+ "calibration_frame_dropped": 1,
+ "mapped_pairs": 26,
+ "translation_scale_leg_ratio": 0.05731,
+ "src_fps": 120.0,
+ "stride": 4,
+ "trimmed_head_samples": 0,
+ "trimmed_tail_samples": 0,
+ "out_keys": 44,
+ "hips_z_ref_src_units": 17.019,
+ "sanity": {
+  "max_joint_radius_from_pelvis_m": 0.926,
+  "min_pelvis_z_m": 0.83,
+  "max_pelvis_z_m": 0.969,
+  "pelvis_rest_z_m": 0.932
+ },
+ "out_size": 1206612
+}

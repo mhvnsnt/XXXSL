@@ -1,0 +1,29 @@
+{
+ "clip": "141_29",
+ "category": "walk",
+ "bvh": "bvh/141_29.bvh",
+ "out": "cmu_141_29_walk.glb",
+ "status": "exported",
+ "base_bone_count": 65,
+ "src_frames": [
+  1,
+  1167
+ ],
+ "src_frame_count": 1167,
+ "calibration_frame_dropped": 1,
+ "mapped_pairs": 26,
+ "translation_scale_leg_ratio": 0.06617,
+ "src_fps": 120.0,
+ "stride": 4,
+ "trimmed_head_samples": 0,
+ "trimmed_tail_samples": 0,
+ "out_keys": 293,
+ "hips_z_ref_src_units": 16.116,
+ "sanity": {
+  "max_joint_radius_from_pelvis_m": 0.9,
+  "min_pelvis_z_m": 0.885,
+  "max_pelvis_z_m": 0.962,
+  "pelvis_rest_z_m": 0.932
+ },
+ "out_size": 1855400
+}

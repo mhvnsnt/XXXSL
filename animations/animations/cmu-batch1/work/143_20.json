@@ -1,0 +1,29 @@
+{
+ "clip": "143_20",
+ "category": "throw",
+ "bvh": "bvh/143_20.bvh",
+ "out": "cmu_143_20_throw.glb",
+ "status": "exported",
+ "base_bone_count": 65,
+ "src_frames": [
+  1,
+  652
+ ],
+ "src_frame_count": 652,
+ "calibration_frame_dropped": 1,
+ "mapped_pairs": 26,
+ "translation_scale_leg_ratio": 0.06686,
+ "src_fps": 120.0,
+ "stride": 4,
+ "trimmed_head_samples": 0,
+ "trimmed_tail_samples": 0,
+ "out_keys": 164,
+ "hips_z_ref_src_units": 15.446,
+ "sanity": {
+  "max_joint_radius_from_pelvis_m": 0.86,
+  "min_pelvis_z_m": 0.92,
+  "max_pelvis_z_m": 0.93,
+  "pelvis_rest_z_m": 0.932
+ },
+ "out_size": 1519484
+}

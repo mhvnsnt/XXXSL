@@ -1,0 +1,29 @@
+{
+ "clip": "111_05",
+ "category": "dance",
+ "bvh": "bvh/111_05.bvh",
+ "out": "cmu_111_05_dance.glb",
+ "status": "exported",
+ "base_bone_count": 65,
+ "src_frames": [
+  1,
+  927
+ ],
+ "src_frame_count": 927,
+ "calibration_frame_dropped": 1,
+ "mapped_pairs": 26,
+ "translation_scale_leg_ratio": 0.06607,
+ "src_fps": 120.0,
+ "stride": 4,
+ "trimmed_head_samples": 0,
+ "trimmed_tail_samples": 0,
+ "out_keys": 233,
+ "hips_z_ref_src_units": 15.512,
+ "sanity": {
+  "max_joint_radius_from_pelvis_m": 0.886,
+  "min_pelvis_z_m": 0.899,
+  "max_pelvis_z_m": 0.925,
+  "pelvis_rest_z_m": 0.932
+ },
+ "out_size": 1699160
+}

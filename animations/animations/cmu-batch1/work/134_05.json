@@ -1,0 +1,29 @@
+{
+ "clip": "134_05",
+ "category": "jump",
+ "bvh": "bvh/134_05.bvh",
+ "out": "cmu_134_05_jump.glb",
+ "status": "exported",
+ "base_bone_count": 65,
+ "src_frames": [
+  1,
+  325
+ ],
+ "src_frame_count": 325,
+ "calibration_frame_dropped": 1,
+ "mapped_pairs": 26,
+ "translation_scale_leg_ratio": 0.05655,
+ "src_fps": 120.0,
+ "stride": 4,
+ "trimmed_head_samples": 0,
+ "trimmed_tail_samples": 0,
+ "out_keys": 82,
+ "hips_z_ref_src_units": 19.815,
+ "sanity": {
+  "max_joint_radius_from_pelvis_m": 0.876,
+  "min_pelvis_z_m": 0.684,
+  "max_pelvis_z_m": 0.935,
+  "pelvis_rest_z_m": 0.932
+ },
+ "out_size": 1305616
+}

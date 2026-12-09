@@ -1,0 +1,29 @@
+{
+ "clip": "10_05",
+ "category": "kick",
+ "bvh": "bvh/10_05.bvh",
+ "out": "cmu_10_05_kick.glb",
+ "status": "exported",
+ "base_bone_count": 65,
+ "src_frames": [
+  1,
+  437
+ ],
+ "src_frame_count": 437,
+ "calibration_frame_dropped": 1,
+ "mapped_pairs": 26,
+ "translation_scale_leg_ratio": 0.05731,
+ "src_fps": 120.0,
+ "stride": 4,
+ "trimmed_head_samples": 0,
+ "trimmed_tail_samples": 0,
+ "out_keys": 110,
+ "hips_z_ref_src_units": 17.771,
+ "sanity": {
+  "max_joint_radius_from_pelvis_m": 0.821,
+  "min_pelvis_z_m": 0.81,
+  "max_pelvis_z_m": 0.935,
+  "pelvis_rest_z_m": 0.932
+ },
+ "out_size": 1378868
+}

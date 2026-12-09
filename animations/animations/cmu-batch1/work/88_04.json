@@ -1,0 +1,29 @@
+{
+ "clip": "88_04",
+ "category": "fall",
+ "bvh": "bvh/88_04.bvh",
+ "out": "cmu_88_04_fall.glb",
+ "status": "exported",
+ "base_bone_count": 65,
+ "src_frames": [
+  1,
+  1241
+ ],
+ "src_frame_count": 1241,
+ "calibration_frame_dropped": 1,
+ "mapped_pairs": 26,
+ "translation_scale_leg_ratio": 0.06556,
+ "src_fps": 120.0,
+ "stride": 4,
+ "trimmed_head_samples": 0,
+ "trimmed_tail_samples": 0,
+ "out_keys": 311,
+ "hips_z_ref_src_units": 15.619,
+ "sanity": {
+  "max_joint_radius_from_pelvis_m": 0.885,
+  "min_pelvis_z_m": 0.779,
+  "max_pelvis_z_m": 0.934,
+  "pelvis_rest_z_m": 0.932
+ },
+ "out_size": 1902272
+}

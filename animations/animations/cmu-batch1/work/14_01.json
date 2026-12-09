@@ -1,0 +1,29 @@
+{
+ "clip": "14_01",
+ "category": "contact",
+ "bvh": "bvh/14_01.bvh",
+ "out": "cmu_14_01_contact.glb",
+ "status": "exported",
+ "base_bone_count": 65,
+ "src_frames": [
+  1,
+  5595
+ ],
+ "src_frame_count": 5595,
+ "calibration_frame_dropped": 1,
+ "mapped_pairs": 26,
+ "translation_scale_leg_ratio": 0.05884,
+ "src_fps": 120.0,
+ "stride": 12,
+ "trimmed_head_samples": 0,
+ "trimmed_tail_samples": 0,
+ "out_keys": 468,
+ "hips_z_ref_src_units": 17.285,
+ "sanity": {
+  "max_joint_radius_from_pelvis_m": 0.898,
+  "min_pelvis_z_m": 0.786,
+  "max_pelvis_z_m": 0.936,
+  "pelvis_rest_z_m": 0.932
+ },
+ "out_size": 2311100
+}

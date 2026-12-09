@@ -1,0 +1,29 @@
+{
+  "original_filename": "eirie_kimotahla_for_genesis_8_female.zip",
+  "total_size_bytes": 51443640,
+  "sha256": "c1252a250be3a5fc39f7de108f7e050ef04480a15cb9738e1ecf65a863ea007c",
+  "piece_size_bytes": 20971520,
+  "piece_count": 3,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "f3aa5481058fd3b43b7ea7a6a972877f63e8c566b77d9adeb9bf101214ad4cc4"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "717f00965035bf1a958d78a78675635eeae12976d44ffb797cb6a0fb5fa035b6"
+    },
+    {
+      "name": "piece-002",
+      "size": 9500600,
+      "sha256": "8570b71cea3e53cad3088ef7d5b3a3b9671b3602734858a040fd1b1b63af9ad8"
+    }
+  ],
+  "girl": "Eirie Kimotahla",
+  "what": "Original RenderHub product archive for Eirie Kimotahla for Genesis 8 Female by GrimmSpring (Order 430601, $6.00, purchased 2026-12-08). Complete DAZ character pack: 2 custom morph .dsf (head/body), character + skin + 3 pose .duf, 4x 4096^2 skin maps + eye/mouth maps. Requires Genesis 8 Female Starter Essentials (base figure + base bump/specular maps NOT in this archive). Teardown: docs/EIRIE_TEARDOWN.md.",
+  "source": "RenderHub, Order 430601, purchased 2026-12-08 via Shop Pay (account Fmmgmars / fmmg.mars@gmail.com). Download verified on landing: unzip -t clean, sha256 matches.",
+  "report": "docs/EIRIE_TEARDOWN.md",
+  "reassembly": "cat piece-* > eirie_kimotahla_for_genesis_8_female.zip  # then verify: sha256sum eirie_kimotahla_for_genesis_8_female.zip == c1252a250be3a5fc39f7de108f7e050ef04480a15cb9738e1ecf65a863ea007c"
+}

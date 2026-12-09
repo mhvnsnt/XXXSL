@@ -193,6 +193,7 @@ in the note) · DENIED = struck, never fetch.
 | Donna Ricci | RenderHub · Flaunts3D | Free Character Morph Donna G9 | BOSS_DISK_ONLY | DAZ licence flag: Genesis game use needs the $50 Interactive Licence per product — do not ship DAZ mesh until bought (boss's call, not bought) |
 | Emmy Kessler | RenderHub · Flaunts3D | Emmy Character Morph G9 | BOSS_DISK_ONLY | DAZ licence flag: Genesis game use needs the $50 Interactive Licence per product — do not ship DAZ mesh until bought (boss's call, not bought) |
 | Laura Venn | RenderHub · Flaunts3D | Laura Character Morph G9 | BOSS_DISK_ONLY | DAZ licence flag: Genesis game use needs the $50 Interactive Licence per product — do not ship DAZ mesh until bought (boss's call, not bought) |
+| Eirie Kimotahla | RenderHub · GrimmSpring | Eirie Kimotahla for Genesis 8 Female | IN_REPO | RenderHub Order 430601, $6.00, purchased 2026-12-08 via Shop Pay (sole paid purchase sanctioned). Archive sha256 c1252a250be3a5fc39f7de108f7e050ef04480a15cb9738e1ecf65a863ea007c, 51,443,640 B. Landed as binaries-pieces/binaries-pieces/eirie/ (3 pieces + manifest; reassembly reproduces sha256). File-verified teardown docs/EIRIE_TEARDOWN.md: own Head+Body morphs @1.0, 4x4096^2 skin, cellulite diffuse-painted, no gens in package, no hair/clothing. D0 BLOCKED on Genesis 8 Starter Essentials (base figure not on machine). DAZ licence flag: Genesis game use needs the $50 Interactive Licence per product — do not ship DAZ mesh until bought (boss's call, not bought) |
 
 ### §5 Atlanta Alphas — stock GTA girls (OWNED)
 

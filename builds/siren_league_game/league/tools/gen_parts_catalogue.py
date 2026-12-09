@@ -28,6 +28,24 @@ fitted_state. LeagueData loads the feed at boot (parts_catalogue /
 parts_by_slot) for the customization / parts-selection menus, alongside
 components.json and the attire files.
 
+Sport layer (user order Dec 9, 2026 — per-sport gear organization the
+way commercial sports games do it): every part also carries `sports`
+(the sport families the piece belongs to, plus the meta tags
+`all_sport` / `casual`) and `sport_default_for` (the sports whose
+correct BASE gear this piece is). The user's rule: each sport has its
+own correct base gear — a cycling helmet is cycling gear, NOT a
+football helmet or a football default; cross-sport swaps are player
+choice, never the base. Defaults are therefore rare and strict: a part
+is a per-sport default only when it IS that sport's base gear.
+Sports on record for the game (GAME_STATUS_AND_PHASES.md sports-modes
+row + the per-sport derived stat lines): football (league primary),
+basketball, soccer, swimming, golf, fighting; plus cycling, the event
+sport the user named when ruling the helmet's home. Attire pieces also
+carry `team_kit_variant`: true when the piece holds a `__reskin_team`
+colourway — the league's football kit is worn as team reskins of her
+pieces over the kit_ref textures in her attire file's `uniform` block,
+not as separate kit meshes.
+
 Also writes the human-readable catalogue doc (counts per slot + the
 empty slots named as gaps) to ~/workspace/xxxsl-wiring/PARTS_CATALOGUE.md
 (landed in the repo at docs/PARTS_CATALOGUE.md).
@@ -167,6 +185,83 @@ CGT_ENTRIES = [
          fitted_state='template_only_never_fitted'),
 ]
 
+# Sport vocabulary: the sports on record for the game (see docstring).
+SPORTS = ['football', 'basketball', 'soccer', 'swimming', 'golf',
+          'fighting', 'cycling']
+# Meta tags, used ONLY when genuinely true: all_sport = the piece is
+# sport-neutral gear/wear that serves every sport (body-layer component
+# packs, training/gym wear); casual = non-sport wardrobe (her own
+# street/fantasy wear — not sport gear at all).
+SPORT_META = ['all_sport', 'casual']
+
+# Full-catalogue-id -> (sports, sport_default_for) for the parts whose
+# sport cannot be told from the generic rules below. Defaults are
+# strict: only the cycling helmet is a per-sport base-gear default
+# today (the user's own example). The soccer kit is a TEMPLATE (never
+# fitted), so it is soccer family but nobody's wearable default; the
+# generic knee pads are protective wear across the league's field and
+# court sports but are not a team's issued base piece; the shin guard
+# is soccer protective gear held inside one girl's own library.
+SPORT_OVERRIDES = {
+    'cgt-sport-cycling-helmet': (['cycling'], ['cycling']),
+    'cgt-knee-pads': (['football', 'basketball'], []),
+    'cgt-soccer-kit-template': (['soccer'], []),
+    'attire:yennefer:yennefer_destiny_shin_guard': (['soccer'], []),
+}
+
+# Per-sport base-kit notes for the feed's sport_layer block: where each
+# sport's correct base gear actually lives today, stated honestly.
+SPORT_BASE_NOTES = {
+    'football': 'Base kit = her team kit: kit_ref textures (uniform '
+                'block in her attire file) worn as __reskin_team '
+                'colourway variants of her own pieces — no separate '
+                'kit meshes exist. Football helmets and visors: GAP '
+                '(claim targets in reports/FREE_CLAIM_SWEEP_LIST.md).',
+    'basketball': 'No basketball-specific gear held yet. Base = team '
+                  'kit colourway; the generic knee pads are tagged '
+                  'basketball protective but are not an issued default.',
+    'soccer': 'Base pattern = cgt-soccer-kit-template (TEMPLATE ONLY, '
+              'never fitted to a roster girl). One shin guard held '
+              'inside a girl\u2019s own library; not league-issued.',
+    'swimming': 'No swim gear held. Water physics is vendored and '
+                'races are planned; bikinis are the league alternate '
+                'layer / casual wear, NOT tagged swimming.',
+    'golf': 'No golf gear held; golf is a physics stub in-project.',
+    'fighting': 'Base = D0 plus her own gear pieces. The BJJ gi is the '
+                'fighting uniform (BJJ_GI_SYSTEM.md) but no gi mesh is '
+                'held yet, so no fighting default part exists today.',
+    'cycling': 'Base head gear = cgt-sport-cycling-helmet — the only '
+               'per-sport default part in the catalogue today. It is '
+               'cycling gear only: never a football helmet, never a '
+               'football default (user rule, Dec 9, 2026).',
+}
+
+def sport_for(p):
+    """(sports, sport_default_for) for one built part dict."""
+    pid = p['id']
+    if pid in SPORT_OVERRIDES:
+        s, d = SPORT_OVERRIDES[pid]
+        return list(s), list(d)
+    if p['kind'] == 'component':
+        # Body-layer packs (morphs, skins, grafts, physics, hair):
+        # worn under every sport's kit — sport-neutral by construction.
+        return ['all_sport'], []
+    if p['slot'] in ('weapons', 'unclassified'):
+        # Not wearable sport gear (weapons; material-named fragments).
+        return [], []
+    # Attire pieces (her own wardrobe) and any remaining kinds.
+    hay = (pid + ' ' + p.get('name', '')).lower()
+    if p.get('attire_kind') == 'bikini':
+        return ['casual'], []
+    if 'gym_' in pid or 'gym ' in hay:
+        # Training wear (Mei's gym set): serves every sport's training.
+        return ['all_sport'], []
+    if 'swimsuit' in hay or 'swim' in hay:
+        return ['swimming'], []
+    if 'boxing' in hay:
+        return ['fighting'], []
+    return ['casual'], []
+
 # Fitted records proven in-engine (parts-proof capture). Filled by the
 # fitting proof run; a part listed here is claimed fitted ONLY because
 # the capture exists (signings2/parts-proof-lucia.png).
@@ -204,7 +299,7 @@ def main():
         for piece in d.get('piece_library', []):
             objs = piece.get('objects', [])
             name = objs[0] if objs else piece.get('piece_id', '')
-            parts.append({
+            p = {
                 'id': 'attire:%s:%s' % (slug, piece.get('piece_id', '')),
                 'name': name,
                 'slot': slot_for(slug, piece),
@@ -219,9 +314,14 @@ def main():
                 'licence': licence,
                 'objects': objs,
                 'reskin_variants': len(piece.get('reskins', [])),
+                'team_kit_variant': any(
+                    str(r.get('id', '')).endswith('__reskin_team')
+                    for r in piece.get('reskins', [])),
                 'fitted_bodies': [slug],
                 'fitted_state': 'fitted_original',
-            })
+            }
+            p['sports'], p['sport_default_for'] = sport_for(p)
+            parts.append(p)
 
     # 2. Component library (repo manifests are the source of truth).
     comp_dir = os.path.join(REPO, 'components')
@@ -236,7 +336,7 @@ def main():
     for path in sorted(glob.glob(os.path.join(comp_dir, '*.json'))):
         with open(path) as f:
             man = json.load(f)
-        parts.append({
+        p = {
             'id': 'component:%s' % man['id'],
             'name': man.get('name', man['id']),
             'slot': component_slot(man),
@@ -251,7 +351,9 @@ def main():
             'fitted_bodies': applications.get(man['id'], []),
             'fitted_state': ('applied_recorded' if man['id'] in applications
                              else 'in_library'),
-        })
+        }
+        p['sports'], p['sport_default_for'] = sport_for(p)
+        parts.append(p)
 
     # 3. Standalone masters.
     for e in CGT_ENTRIES:
@@ -263,19 +365,40 @@ def main():
         else:
             p.setdefault('fitted_bodies', [])
             p.setdefault('fitted_state', 'unfitted_master')
+        p['sports'], p['sport_default_for'] = sport_for(p)
         parts.append(p)
 
     by_slot = {}
     for p in parts:
         by_slot.setdefault(p['slot'], []).append(p['id'])
+    by_sport = {}
+    for p in parts:
+        for s in p['sports']:
+            by_sport.setdefault(s, []).append(p['id'])
     counts = {
         'total': len(parts),
         'by_slot': {s: len(by_slot.get(s, []))
                     for s in TAXONOMY_SLOTS + EXTRA_SLOTS},
         'by_kind': {},
+        'by_sport': {s: len(by_sport.get(s, []))
+                     for s in SPORTS + SPORT_META},
+        'sport_defaults': {s: sum(1 for p in parts
+                                  if s in p['sport_default_for'])
+                           for s in SPORTS},
+        'team_kit_variant_pieces': sum(
+            1 for p in parts if p.get('team_kit_variant')),
     }
     for p in parts:
         counts['by_kind'][p['kind']] = counts['by_kind'].get(p['kind'], 0) + 1
+
+    sport_layer = {}
+    for s in SPORTS:
+        sport_layer[s] = {
+            'base_note': SPORT_BASE_NOTES[s],
+            'default_parts': [p['id'] for p in parts
+                              if s in p['sport_default_for']],
+            'tagged_parts': len(by_sport.get(s, [])),
+        }
 
     feed = {
         '_about': ('XXXSL parts catalogue: every wearable/customization part '
@@ -287,13 +410,23 @@ def main():
                    'where wearable-adjacent, else under the component slot '
                    'groups. Loaded by LeagueData (parts_catalogue / '
                    'parts_by_slot) for the customization and parts-selection '
-                   'menus. Generated by league/tools/gen_parts_catalogue.py.'),
-        'version': 1,
+                   'menus. Generated by league/tools/gen_parts_catalogue.py. '
+                   'Sport layer (v2): every part carries `sports` + '
+                   '`sport_default_for` (per-sport base-gear defaults, '
+                   'strict — see docs/CUSTOMIZATION_MENUS.md); LeagueData '
+                   'exposes parts_by_sport / parts_in_sport / '
+                   'parts_default_for_sport for the uniform-selection '
+                   'menus.'),
+        'version': 2,
         'taxonomy_slots': TAXONOMY_SLOTS,
         'extra_slots': EXTRA_SLOTS,
+        'sports': SPORTS,
+        'sport_meta': SPORT_META,
+        'sport_layer': sport_layer,
         'counts': counts,
         'parts': parts,
         'by_slot': by_slot,
+        'by_sport': by_sport,
     }
     out = os.path.join(PROJECT, 'league', 'data', 'parts_catalogue.json')
     with open(out, 'w') as f:
@@ -330,6 +463,44 @@ def main():
     lines.append('|---|---:|')
     for s in EXTRA_SLOTS:
         lines.append('| %s | %d |' % (s, counts['by_slot'][s]))
+    lines.append('')
+    lines.append('## Sport layer — parts per sport tag')
+    lines.append('')
+    lines.append('Every part carries `sports` (its sport families, plus '
+                 'the meta tags `all_sport` / `casual`) and '
+                 '`sport_default_for` (the sports whose correct BASE '
+                 'gear it is). Per the user\u2019s rule (Dec 9, 2026) '
+                 'each sport has its own correct base gear; cross-sport '
+                 'swaps are player choice, never the base, so defaults '
+                 'are rare and strict. Menu organization: '
+                 '`docs/CUSTOMIZATION_MENUS.md`.')
+    lines.append('')
+    lines.append('| Sport tag | Parts | Base-gear defaults |')
+    lines.append('|---|---:|---:|')
+    for s in SPORTS:
+        lines.append('| %s | %d | %d |'
+                     % (s, counts['by_sport'][s],
+                        counts['sport_defaults'][s]))
+    for s in SPORT_META:
+        lines.append('| %s (meta) | %d | — |' % (s, counts['by_sport'][s]))
+    lines.append('')
+    lines.append('Per-sport base-gear defaults held today:')
+    lines.append('')
+    any_default = False
+    for s in SPORTS:
+        ids = sport_layer[s]['default_parts']
+        if ids:
+            any_default = True
+            lines.append('- **%s**: %s' % (s, ', '.join(ids)))
+    if not any_default:
+        lines.append('- None.')
+    lines.append('')
+    lines.append('Pieces carrying a team-kit colourway variant '
+                 '(`__reskin_team` — the football kit worn over her own '
+                 'pieces): **%d**.' % counts['team_kit_variant_pieces'])
+    lines.append('')
+    for s in SPORTS:
+        lines.append('- *%s base:* %s' % (s, SPORT_BASE_NOTES[s]))
     lines.append('')
     lines.append('## Gaps — taxonomy slots with zero parts')
     lines.append('')

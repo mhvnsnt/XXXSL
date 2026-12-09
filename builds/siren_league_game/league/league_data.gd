@@ -28,6 +28,7 @@ var components: Array = [] # swappable component packs (league/data/components.j
 var component_applications: Array = [] # recorded per-girl component dial settings (physique lock)
 var parts_catalogue: Array = [] # every labeled part (league/data/parts_catalogue.json): attire pieces + components + hard gear, filed by taxonomy slot
 var parts_by_slot: Dictionary = {} # taxonomy slot -> Array of part ids (parts_catalogue.json by_slot)
+var parts_by_sport: Dictionary = {} # sport tag -> Array of part ids (parts_catalogue.json by_sport): football/basketball/soccer/swimming/golf/fighting/cycling + all_sport/casual meta tags
 var custom_variants: Array = []
 var custom_teams: Dictionary = {} # team name -> Array of girl names
 var roster_overrides: Dictionary = {} # girl name -> team name
@@ -87,6 +88,7 @@ func _ready() -> void:
 	if pc is Dictionary:
 		parts_catalogue = pc.get("parts", [])
 		parts_by_slot = pc.get("by_slot", {})
+		parts_by_sport = pc.get("by_sport", {})
 	custom_variants = _load_json_array_quiet(CUSTOM_VARIANTS_PATH)
 	var ct: Variant = _load_json_quiet(CUSTOM_TEAMS_PATH)
 	if ct is Dictionary:
@@ -467,6 +469,29 @@ func parts_in_slot(slot: String) -> Array:
 	var out: Array = []
 	for p_v in parts_catalogue:
 		if String((p_v as Dictionary).get("slot", "")) == slot:
+			out.append(p_v)
+	return out
+
+## All catalogue parts carrying one sport tag (parts_catalogue.json
+## sport layer: the SPORTS families plus the all_sport / casual meta
+## tags). This is the filter the uniform-selection and customization
+## menus use per sport (docs/CUSTOMIZATION_MENUS.md).
+func parts_in_sport(sport: String) -> Array:
+	var out: Array = []
+	for p_v in parts_catalogue:
+		if ((p_v as Dictionary).get("sports", []) as Array).has(sport):
+			out.append(p_v)
+	return out
+
+## The parts that are one sport's correct BASE gear
+## (sport_default_for contains the sport). Strict by the user's rule:
+## each sport has its own base gear and a cross-sport piece is never
+## the base — e.g. the cycling helmet defaults cycling only, never
+## football. Uniform selection applies these first, then the team kit.
+func parts_default_for_sport(sport: String) -> Array:
+	var out: Array = []
+	for p_v in parts_catalogue:
+		if ((p_v as Dictionary).get("sport_default_for", []) as Array).has(sport):
 			out.append(p_v)
 	return out
 

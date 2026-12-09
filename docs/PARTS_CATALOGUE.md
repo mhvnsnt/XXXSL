@@ -47,6 +47,36 @@ Total parts: **338** (attire_piece 309, component 26, hard_gear 2, template 1).
 | weapons | 4 |
 | unclassified | 2 |
 
+## Sport layer — parts per sport tag
+
+Every part carries `sports` (its sport families, plus the meta tags `all_sport` / `casual`) and `sport_default_for` (the sports whose correct BASE gear it is). Per the user’s rule (Dec 9, 2026) each sport has its own correct base gear; cross-sport swaps are player choice, never the base, so defaults are rare and strict. Menu organization: `docs/CUSTOMIZATION_MENUS.md`.
+
+| Sport tag | Parts | Base-gear defaults |
+|---|---:|---:|
+| football | 1 | 0 |
+| basketball | 1 | 0 |
+| soccer | 2 | 0 |
+| swimming | 0 | 0 |
+| golf | 0 | 0 |
+| fighting | 0 | 0 |
+| cycling | 1 | 1 |
+| all_sport (meta) | 30 | — |
+| casual (meta) | 298 | — |
+
+Per-sport base-gear defaults held today:
+
+- **cycling**: cgt-sport-cycling-helmet
+
+Pieces carrying a team-kit colourway variant (`__reskin_team` — the football kit worn over her own pieces): **203**.
+
+- *football base:* Base kit = her team kit: kit_ref textures (uniform block in her attire file) worn as __reskin_team colourway variants of her own pieces — no separate kit meshes exist. Football helmets and visors: GAP (claim targets in reports/FREE_CLAIM_SWEEP_LIST.md).
+- *basketball base:* No basketball-specific gear held yet. Base = team kit colourway; the generic knee pads are tagged basketball protective but are not an issued default.
+- *soccer base:* Base pattern = cgt-soccer-kit-template (TEMPLATE ONLY, never fitted to a roster girl). One shin guard held inside a girl’s own library; not league-issued.
+- *swimming base:* No swim gear held. Water physics is vendored and races are planned; bikinis are the league alternate layer / casual wear, NOT tagged swimming.
+- *golf base:* No golf gear held; golf is a physics stub in-project.
+- *fighting base:* Base = D0 plus her own gear pieces. The BJJ gi is the fighting uniform (BJJ_GI_SYSTEM.md) but no gi mesh is held yet, so no fighting default part exists today.
+- *cycling base:* Base head gear = cgt-sport-cycling-helmet — the only per-sport default part in the catalogue today. It is cycling gear only: never a football helmet, never a football default (user rule, Dec 9, 2026).
+
 ## Gaps — taxonomy slots with zero parts
 
 - **face_paint** — nothing held; fetch target for the claim lanes.

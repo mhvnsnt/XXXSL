@@ -17,7 +17,43 @@ follows that order.
 
 ---
 
-## THE BOARD — percentages toward 100% WORKING
+---
+
+## CANONICAL BOARD — reconciled 2026-12-08 (the only numbers to report)
+
+Reconciled in the alignment pass against origin/main itself. Two scoring
+bases are used, and every row says which: FEATURE rows score a system
+against its own test suites / feature list; CONTENT rows score coverage
+against the full target count, printed in the row. Where the two earlier
+boards disagreed, the last column says what each was counting. The
+2026-12-04 audit board further down is SUPERSEDED — do not quote it.
+
+| System | % | Denominator + evidence | Reconciliation |
+|---|---|---|---|
+| Overall | ~45% | Judgment roll-up of the rows below (their straight mean is 49%; content rows are the long pole) | Other board's 39% is the mean of its own lower rows; both are roll-ups, the rows below are the auditable part |
+| Rosters / teams (content) | 45% | 234 slots (13 teams × 18): 105 named = 45% filled; 218 of 234 rows defined (93%); 113 GAP rows; character packages built for 26 girls (commit 28f51a7) | Parent board's 85% counted the data layer (rows + team structures). Other board's 44% counted named slots — canonical adopts that basis, audited to 105/234 |
+| Godot Route Battle (feature) | 90% | menu_flow_test 14/0 and a player-driven match proven (systems commit cefdaef); remaining: polish/balance | Other board's 43% matches no count reproducible from main; the Dec-4 audit scored this mode 70% before the menu proof landed |
+| Stats (feature) | 85% | stats_build_test 276/0 after the drift fix (cefdaef); growth/XP/drills + Locker live | Other board's 65% is the Dec-4 audit figure, from before growth/Locker shipped and the drift fix landed |
+| FiveM match code (feature) | 60% | Headless-proven Lua; zero .lua in this repo (full audit 2026-12-07) — code lives only on the game disk, recovery preservation-critical | Both boards agree: 60% |
+| Downloads / accounts (content) | 63% | 289 tracked models: ~37 girls' file sets in repo (53 entries under binaries-pieces/, the rest components/texture packs), 134 sheets under model-inventory/; Eirie owned (Order 430601) but her download link was still in purchase review at last check | Both boards agree (~63–64%) |
+| Combat (feature) | 35% | load_test 21/13 — all 13 failures trace to the missing fighter3d binary/scene layer (cefdaef); moveset logic passes 120 checks against data shapes | Other board's 45% is the Dec-4 figure (standing fighting on camera + grapple data). Canonical counts playable, suite-proven combat today |
+| Mascot fight (feature) | 85% | mascot_fight_test 20/0, scene restored (cefdaef); remaining: real mascot models (placeholders still fight) | Other board's 40% is the Dec-4 state: loop coded, no proof, scene later found missing and restored |
+| FiveM live server (feature) | 35% | Boot-tested to the licence-key wall; key still a placeholder (boss-only) | Both boards agree: 35% |
+| Models in game (content) | 3% | 234 slots: clean in-engine 6 = 3%. Ladder, not blended: 289 tracked → ~37 with file sets in repo → 13 load-verified in the Godot project → 6 clean in-engine (Frieren, Lucia Sk1p, Katarin b34481a; Midna, Marisa, Laura, fix-pass session 3) → 1 battle-proven (Lucia Sk1p) | Parent board's 60% counted the working set only (13 load-verified of ~21 in hand). Other board's 27% matches the inventory's count of 27 full entries — a count, not coverage of any denominator |
+| Model pipeline (feature) | 45% | Standard route (Principled rewire → Blender 5.3.1 Khronos → Godot) proven end-to-end on 6 girls; Shadowheart export OOM-blocked on the 6 GB cell; heavy GLBs still owe optimization | — |
+| Kits / logos (content) | 40% | Full programme denominator: primary sets 13 of 13 teams (manifest 5800302); colourway sets 13 of 52 (alt/throwback/colour-rush owed); hard gear 0; 7 of 13 logos are placeholders | Parent's 55% weighted primary-set completion; other board's 23% counted all colourways equally (13/52 ≈ 25%). Canonical prints both sub-counts and blends nothing silently |
+| Physics (feature) | 70% | Jolt proven live 5/5 (cefdaef); active_ragdoll pilot 27/0, preservation clean, on 3 of 13 load-verified girls (28f51a7); remaining: wiring the other girls; only Roku ships a soft-body solver | Other board's 35% is the Dec-4 state (Jolt + demo puppets, no league girl wired) |
+| Presentation (feature) | 30% | Hub/menus/HUD pieces exist; crowd, full menu flow, save/career owed | Matches the other board and Dec-4; parent board's 35% was the softer read |
+| Animations (feature) | 55% | Library: CMU batch-2 verified in repo 1,584 of 2,548 (62%; manifest at animations/cmu-batch2/manifest.json, all PASS). Playback proven on real bodies 12/12 (cefdaef) but on 1 of 13 load-verified girls; % holds until playback proof at scale | Other board's 10% is the file count at Dec-4 state (257/2,548). Canonical scores the proven-playback feature, with the library count printed, per the standing rule that % does not move on file counts alone |
+| Sports modes (feature) | 50% | Proven formats: Route Battle, duel 1v1, pairs 2v2, trios 3v3, Practice, persistent Ladder (formats+ladder 21/0, cefdaef). Owed: full-team format, street specials, the other sports (swim/basketball/soccer/golf) as league modes | Parent's 60% counted the small-sided programme; other board's 30% counted all sports. Canonical counts the whole planned mode list, sub-counts printed |
+| CI live | ~0% | CircleCI OAuth not done (boss-only) | — |
+
+Board disputes: post them in `AGENT_COMMS.md` at repo root, with
+evidence. No lane reports a percentage to the user that is not on this
+board; a disagreement is settled in AGENT_COMMS.md and this board is
+updated, in that order.
+
+## THE BOARD — percentages toward 100% WORKING (2026-12-04 audit — SUPERSEDED by the canonical board above)
 
 | # | System | % working | One-line truth |
 |---|---|---|---|

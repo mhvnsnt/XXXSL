@@ -1,0 +1,46 @@
+# HANDOFF INDEX — XXXSL shared lane index
+
+Created: 2026-12-08 ~20:50 CST (repo-sync sweep). Repo home: `HANDOFF_INDEX.md` at repo root, mhvnsnt/XXXSL main.
+Status: LANDED on origin/main 2026-12-08 (alignment pass, user-approved git operations) and verified by reading back from origin/main. This wiring copy is the working source; the repo copy is canonical.
+Canonical progress board: `GAME_STATUS_AND_PHASES.md` at repo root (reconciled 2026-12-08). All lanes report those numbers only.
+Inter-agent coordination log: `AGENT_COMMS.md` at repo root — read it before reporting XXXSL state or percentages; post landings, corrections and lane starts/finishes there; board disputes get posted there with evidence, never reported to the user as a rival number.
+
+Rule for every lane: nothing finished lives only in /tmp or only on this machine. Land it in the repo the moment it is done, one by one, with manifests/hashes where it is a binary, and update this index.
+
+## Progress board (canonical, reconciled 2026-12-08 — full board + evidence in repo GAME_STATUS_AND_PHASES.md)
+Overall ~45% | Rosters/teams 45% (105/234 slots) | Godot Route Battle 90% | Stats 85% | FiveM match code 60% | Downloads/accounts 63% | Combat 35% | Mascot fight 85% | FiveM live server 35% | Models in game 3% (6 clean/234 slots; ladder in canonical board) / pipeline 45% | Kits/logos 40% | Physics 70% | Presentation 30% | Animations 55% | Sports modes 50% | CI live ~0%
+Clean in-engine count: 6 (Frieren, Lucia Sk1p, Katarin, Midna, Marisa, Laura). Battle-proven: 1 (Lucia Sk1p). CMU batch-2 verified in repo: 1,584 of 2,548.
+
+## Active lanes
+
+| Lane | Report (local) | Repo home | Status | Owes next |
+|---|---|---|---|---|
+| In-engine fix queue (reordered) | ~/workspace/xxxsl-wiring/INGAME_FIX_PASS_REPORT.md | Repo root INGAME_FIX_PASS_REPORT.md (session-3 update landed in alignment pass) | RUNNING. Katarin fixed + landed (b34481a/c6aecea). Session 3: Midna + Marisa + Laura fixed GLBs landed (binaries-pieces/{midna,marisa,laura}-std-glb) — clean count now 6; Midna carries a minor eye defect noted in the report; Laura UDIM face-drop mechanism isolated + repaired. Mandy body PASS, brow-colour re-export queued (her GLB lands only after it). Shadowheart export OOM-blocked on 6 GB cell. | Mandy brow re-export + GLB landing; Lucia-hobossy → Vicki rewire/export/capture/land each; clean probe scripts in Godot project root (catalogued in sweep audit, not deleted — this lane owns them) |
+| Gap-fill mega-lane (fighter3d / CMU bake / physics) | ~/workspace/xxxsl-wiring/SYSTEMS_MODES_GAPFILL_REPORT.md (predecessor pass) | Systems commit cefdaef + CMU commits a718b02 (672) and alignment-pass transplant (1,584) verified on origin/main | RUNNING (spawned 20:14 CST, amended 20:15: fetch missing files from standard sources first, boss-disk only as last resort). Packages 16→26 + Laura retarget profile + active_ragdoll pilot landed at 28f51a7. CMU driver still running in xxxsl-git-b2 (d6b0cdc worktree state transplanted to main at 1,584/2,548; later groups land as the driver finishes them) | fighter3d layer recovery/fetch; CMU batch-2 finish (2,548 total); per-girl clip bakes with playback proof; per-model Jolt physics wiring beyond the 3-girl pilot; report to ~/workspace/xxxsl-wiring/GAP_FILL_REPORT.md |
+| DAZ Genesis 8 Starter Essentials download | (browser lane, no local report yet) | n/a until file lands | RUNNING (browser task bca63bd0, started ~20:49 CST) | Free G8 base (Genesis8Female.dsf). Unblocks Arzu/Nanami/Meena D0 renders, Gymbo dial pairs, Arzu fitting pilot, Shinteo G8F ports |
+| Eirie download watch | ~/workspace/xxxsl-wiring/EIRIE_TEARDOWN.md (prep; repo docs/EIRIE_TEARDOWN.md deliberately not written until her files land) | binaries-pieces/eirie/ + docs/EIRIE_TEARDOWN.md (pending) | ARMED. Bought 2026-12-08, RenderHub Order 430601, $6.00 via Shop Pay Visa ending 7297. Checks at 20:08 and 20:20 CST: download link still "pending purchase review". Cron eirie-download-watch every 30 min, next ~20:50 CST | On link clearing: download, land in repo with hashes + local copy, run teardown (toolkit ~/workspace/xxxsl-wiring/eirie_teardown_tools.py, validated on Shinteo Urbosa), D0 render |
+| Sketchfab re-pull resume | ~/workspace/xxxsl-wiring/fetch-queues/SKETCHFAB.md | fetch-queues/ in repo | SCHEDULED runonce 2026-12-09, runtime next run 10:48:34 CST (cron sketchfab-repull-resume) | Re-check 8 unconfirmed downloads; continue queue from Vampire Remade + goblin girl + Elf Woman; verify each file on disk; skip Mora/Anna Blue |
+
+## Completed passes (report → repo state)
+
+| Pass | Local report | Repo state at sweep | Key result |
+|---|---|---|---|
+| Systems/modes gap-fill | SYSTEMS_MODES_GAPFILL_REPORT.md | Landed: systems cefdaef, CMU a718b02 (672) + alignment-pass transplant to 1,584; report copy in repo reports/ (alignment pass) | Stats drift fixed 276/0; mascot scene restored 20/0; Jolt proven 5/5; Locker consumes components+attires feeds 13/0; Practice+Ladder built; duel/pairs/trios formats 21/0; anim playback 12/12. Open: fighter3d binary layer missing (all load/moveset/sim failures trace to it); medic legs-32% call is the user's |
+| Free gets landing (Arzu/Nanami/Meena/Gymbo×2) | FREE_GETS_LANDING_REPORT.md | All five zips in repo, verified: arzu 4348c27, nanami cb966dd, meena e491f36, gymbo-fantasy-fbb 19bde08, gymbo-female-bodybuilder 0a0b4b1; records + docs/FITTING_SYSTEM.md in fcf9795 | Bare PASS by construction (G8F delta packs, no clothing/hair in packs); renders + fitting pilot owed on G8 base file (see DAZ lane above) |
+| Toolchain audit | TOOLCHAIN_AUDIT.md | Records corrected in repo, commit 0c4578e | Downloader cleared (hashes match); Master Raven AD-8 + Gerudo defects are in source files; Lilith Vana3D anatomy verdict overturned (vertex-group geometry present); Blender 5.3.1 LTS adopted; spec fix named: 16 GB min / 32 GB rec RAM, 4+ cores |
+| Anatomy swap | ANATOMY_SWAP_REPORT.md | Deletions commit b55898f | Master Raven AD-8 + Gerudo pack deleted (Gerudo slot = GAP); Lilith Vana3D kept; Lilith REWORK in hand (ND, swap call is user's) |
+| Attire system build | ATTIRE_BUILD_REPORT.md | Data b848b56, sheets b92acc3, report cf4c4fc | 23 girls, 304 original pieces, 406 reskin variants, 40 reskin attires; Roku named sets are pending entries, not meshes in hand |
+| Component system | COMPONENT_SYSTEM_REPORT.md | Library/feed 8d9c039; SY200 G8 cfdc5d2 | 25 components registered; Menat pilot additive proof PASS; Katarin dial transfer fails vertex-order gate |
+| Signing/wiring pass | SIGNING_WIRING_REPORT.md | 17/17 signed on main at pass completion | 12/17 fully wired at pass time; remainder had named gaps, several since closed (Shadowheart textures b737c35, Tsukushi a77f795/77456f4) |
+| Model inventory | MODEL_INVENTORY_REPORT.md + repo model-inventory/ | 133 sheets verified on main at b5a3a66, later updates followed | Biggest gaps: physics solvers, makeup/tattoos pass owed, ND ship-blocked models |
+| Spectrum filing | SPECTRUM_FILING.md | Landed c31a951 | 308 filed, 208 VISUAL UNVERIFIED, 24 corrections |
+| Top standards research | TOP_STANDARDS_RESEARCH.md | docs/TOP_STANDARDS.md 8810884; Elastigirl update 69f872e; Marisa correction b392ce8 | MEI class (gorodork Definitive grade) and EIRIE class (GrimmSpring authored BBW) defined; 0 free EIRIE-class models |
+| Kits/logos | KITS_LOGOS_REPORT.md | Manifest 5800302 | 13/13 teams primary sets complete; alt colourways + hard gear owed; 7 logos are monogram-shield placeholders |
+| In-game D0 capture pass | INGAME_D0_REPORT.md | Contact sheet local: ~/workspace/xxxsl-review/signings2/ingame-d0-contact-sheet.png | Superseded in part by fix pass; defects named per girl |
+| Full audit 2026-12-07 | FULL_AUDIT_2026-12-07.md | In repo audit records | Zero FiveM Lua in repo — FiveM code exists only on game disk, preservation-critical |
+
+## Standing queues and ledgers (local wiring folder, 54 .md files)
+ACQUISITION_INVENTORY.md, BINARY_PUSH_LEDGER.md, RECOVERY_LEDGER.md, HANDOFF_WIRING.md, PROGRESS_TO_100.md, fetch-queues/{SKETCHFAB,RENDERHUB,DEVIANTART,SMUTBASE_BATCH_D}.md, plus all hunt reports (DIVERSITY_HUNT, HEAVY_HUNT, SPECTRUM_HUNT, VISUAL_SWEEP, VISUAL_TRAWL). Parity update (alignment pass, 2026-12-08): the finished-report set (systems, toolchain, anatomy swap, attire, components, signing/wiring, model inventory, spectrum, top standards research, kits/logos, in-game D0, full audit, Eirie teardown prep) is landed under repo reports/ and verified from origin/main; several root-level ledgers (ACQUISITION_INVENTORY, BINARY_PUSH_LEDGER, ATTIRE_BUILD_REPORT, SIGNING_WIRING_REPORT, SPECTRUM_FILING, INGAME_FIX_PASS_REPORT) are on main at root. Remaining local-only wiring files are working papers/queues, not finished reports.
+
+## Decisions owed by the user (blocking items only)
+Medic legs-32% (OUT vs shipped LIMITED, floor 25%); Lilith Vana3D vs REWORK swap; team assignments for Frieren/Laura/Marisa/Menat/Caldreth; DAZ Interactive Licence; any paid item beyond Eirie (explicit money words required per item).

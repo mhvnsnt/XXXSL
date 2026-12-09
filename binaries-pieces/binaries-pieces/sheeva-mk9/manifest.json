@@ -1,0 +1,23 @@
+{
+  "original_filename": "revised-sheeva-mk9.zip",
+  "total_size_bytes": 37209969,
+  "sha256": "df4324f27986b8d50084a9ee5513c72031f57d5047f1487de57b9b055d9fdec4",
+  "piece_size_bytes": 20971520,
+  "piece_count": 2,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "17d417a6ce364e3c2c239e92a426f264281537399420a9147c264d3fa099f13e"
+    },
+    {
+      "name": "piece-001",
+      "size": 16238449,
+      "sha256": "28efb4f7e8ba51426e584eaab0aa29e03d2a4e4c75d18039f16116f7899b6213"
+    }
+  ],
+  "reassemble": "cat piece-* > revised-sheeva-mk9.zip",
+  "landed": "2026-12-09",
+  "what": "Original Sketchfab download (free), pulled in the Dec 8, 2026 Sketchfab re-pull; landed by the Dec 9 offload lane. (Sheeva MK9 Revised)",
+  "downloaded_as": "browser-download-20261208T160307.733849741Z-3-revised-sheeva-mk9.zip"
+}

@@ -1,0 +1,23 @@
+{
+  "original_filename": "scarlet-witch-seaside-sorceress.zip",
+  "total_size_bytes": 40203416,
+  "sha256": "5a61c08cdf10d7c7f5ca26a6d77808fe41957400cb681ef941af89ee1ec4979e",
+  "piece_size_bytes": 20971520,
+  "piece_count": 2,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "52b3ee5cc017ae321ef0ae2b75590ff4d42aef057827955b1f7cb4524d50c302"
+    },
+    {
+      "name": "piece-001",
+      "size": 19231896,
+      "sha256": "c4f058470881ddaee257a00ab3378b28a96f71b46e06ee298fd7d40b35823684"
+    }
+  ],
+  "reassemble": "cat piece-* > scarlet-witch-seaside-sorceress.zip",
+  "landed": "2026-12-09",
+  "what": "Original Sketchfab download (free), pulled in the Dec 8, 2026 Sketchfab re-pull; landed by the Dec 9 offload lane.",
+  "downloaded_as": "browser-download-20261208T164708.023921369Z-27-scarlet-witch-seaside-sorceress.zip"
+}

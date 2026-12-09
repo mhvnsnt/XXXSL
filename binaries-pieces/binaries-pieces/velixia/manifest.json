@@ -1,0 +1,23 @@
+{
+  "original_filename": "velixia-the-pink-skull-siren.zip",
+  "total_size_bytes": 31288497,
+  "sha256": "632f9180755cd49bab5a4ddcb18930f89f3ad8b1832ad990d17f61d76f69fc80",
+  "piece_size_bytes": 20971520,
+  "piece_count": 2,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "e83fa016fafd0a8ee69f91e379b741f79a9db875bbfddd92d2dde6be5d63c41f"
+    },
+    {
+      "name": "piece-001",
+      "size": 10316977,
+      "sha256": "0f0289db1498c5a5c914a4a23942a6884a57d2915b2cb1270a258da49c22c4a9"
+    }
+  ],
+  "reassemble": "cat piece-* > velixia-the-pink-skull-siren.zip",
+  "landed": "2026-12-09",
+  "what": "Original Sketchfab download (free), pulled in the Dec 8, 2026 Sketchfab re-pull; landed by the Dec 9 offload lane.",
+  "downloaded_as": "browser-download-20261208T163032.332876646Z-13-velixia-the-pink-skull-siren.zip"
+}

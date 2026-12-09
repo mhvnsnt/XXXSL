@@ -1,0 +1,28 @@
+{
+  "original_filename": "noctheria-the-faceless-sovereign.zip",
+  "total_size_bytes": 50114157,
+  "sha256": "5729c3697667bda67400ba92cc5ae56e7665ea46f8d7700d3309f168981d72dc",
+  "piece_size_bytes": 20971520,
+  "piece_count": 3,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "99e3536189c310b876ec4bcaa072f728a217fde831271ab0e9b36fd5f8f7a889"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "e1d83e837858c0b1f2221a7934950828bab9931daf7172c5c93aa09830a7e1ae"
+    },
+    {
+      "name": "piece-002",
+      "size": 8171117,
+      "sha256": "5f3d0b11eaf0182d42313699948141f8543f7a83b3701f33fe662be9b0286e59"
+    }
+  ],
+  "reassemble": "cat piece-* > noctheria-the-faceless-sovereign.zip",
+  "landed": "2026-12-09",
+  "what": "Original Sketchfab download (free), pulled in the Dec 8, 2026 Sketchfab re-pull; landed by the Dec 9 offload lane.",
+  "downloaded_as": "browser-download-20261208T161841.418404908Z-5-noctheria-the-faceless-sovereign.zip"
+}

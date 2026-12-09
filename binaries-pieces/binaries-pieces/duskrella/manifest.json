@@ -1,0 +1,23 @@
+{
+  "original_filename": "duskrella-the-ashen-whisper.zip",
+  "total_size_bytes": 22013952,
+  "sha256": "4ccf4bc897e504b220e016890d16da4a338fa88aa3075b01d799974d79f5cba8",
+  "piece_size_bytes": 20971520,
+  "piece_count": 2,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "2f5f5abb20b30845ebcae139096b0fe6497efa82f49eb5b0317f743dd586d75e"
+    },
+    {
+      "name": "piece-001",
+      "size": 1042432,
+      "sha256": "0f21b07c904137ad5e135bf6bfab8dff39546fcfa4583301912da95afafb60c6"
+    }
+  ],
+  "reassemble": "cat piece-* > duskrella-the-ashen-whisper.zip",
+  "landed": "2026-12-09",
+  "what": "Original Sketchfab download (free), pulled in the Dec 8, 2026 Sketchfab re-pull; landed by the Dec 9 offload lane.",
+  "downloaded_as": "browser-download-20261208T164421.035435892Z-24-duskrella-the-ashen-whisper.zip"
+}

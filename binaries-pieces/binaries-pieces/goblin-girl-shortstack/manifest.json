@@ -1,0 +1,23 @@
+{
+  "original_filename": "shortstack-goblin-girl.zip",
+  "total_size_bytes": 24631555,
+  "sha256": "304c9027ca82aeb14e7c5b863a076f80ba52af33b9b249c5c602595f5fe556fc",
+  "piece_size_bytes": 20971520,
+  "piece_count": 2,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "a26a4349a988680b37ef3d3c8c75b2f22d24fd429c8a788406a38943ab29cace"
+    },
+    {
+      "name": "piece-001",
+      "size": 3660035,
+      "sha256": "51bb76a8a5f154a9cc3736b0667ec814a77eb58a0dbb0618c85a70d6e16c8b95"
+    }
+  ],
+  "reassemble": "cat piece-* > shortstack-goblin-girl.zip",
+  "landed": "2026-12-09",
+  "what": "Original Sketchfab download (free), pulled in the Dec 8, 2026 Sketchfab re-pull; landed by the Dec 9 offload lane.",
+  "downloaded_as": "browser-download-20261208T163731.684783826Z-20-shortstack-goblin-girl.zip"
+}

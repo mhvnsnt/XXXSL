@@ -1,0 +1,23 @@
+{
+  "original_filename": "morwenna-the-pale-widow.zip",
+  "total_size_bytes": 26358648,
+  "sha256": "4e1dd6ed699d9000fc4bfe01417f2be67b599e9c32796821a14b8d37816a9ac9",
+  "piece_size_bytes": 20971520,
+  "piece_count": 2,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "7ab3434b02b65a66e880bc06abb2fb2bdf9e2472fe9738438b48df1149df138b"
+    },
+    {
+      "name": "piece-001",
+      "size": 5387128,
+      "sha256": "56fc79c030b4b612bbc172713037016b2991992b5df61e177dea234b886787a8"
+    }
+  ],
+  "reassemble": "cat piece-* > morwenna-the-pale-widow.zip",
+  "landed": "2026-12-09",
+  "what": "Original Sketchfab download (free), pulled in the Dec 8, 2026 Sketchfab re-pull; landed by the Dec 9 offload lane.",
+  "downloaded_as": "browser-download-20261208T162141.733929336Z-7-morwenna-the-pale-widow.zip"
+}

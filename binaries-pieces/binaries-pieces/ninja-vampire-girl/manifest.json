@@ -1,0 +1,23 @@
+{
+  "original_filename": "ninja-vampire-girl.zip",
+  "total_size_bytes": 23584667,
+  "sha256": "83274ffd58e194c906341737c443fc790ec2d4465d1b5c485a50f89739d8393f",
+  "piece_size_bytes": 20971520,
+  "piece_count": 2,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "59a4b34d433d004b3f1e2987710561b5132ff33c8c52081fb8cae1609f9f6c6a"
+    },
+    {
+      "name": "piece-001",
+      "size": 2613147,
+      "sha256": "9de6bcbecb154e96bbdd9bd8d35150a4389573ccfb25cae06779cf97351aab85"
+    }
+  ],
+  "reassemble": "cat piece-* > ninja-vampire-girl.zip",
+  "landed": "2026-12-09",
+  "what": "Original Sketchfab download (free), pulled in the Dec 8, 2026 Sketchfab re-pull; landed by the Dec 9 offload lane.",
+  "downloaded_as": "browser-download-20261208T162829.419405509Z-12-ninja-vampire-girl.zip"
+}

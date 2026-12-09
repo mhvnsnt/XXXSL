@@ -1,0 +1,28 @@
+{
+  "original_filename": "jeanette-voerman.zip",
+  "total_size_bytes": 42091342,
+  "sha256": "ef394f45640a4f47a38ff3137156b4b5703cd68f0f5e3ba7935f768e37f45cbb",
+  "piece_size_bytes": 20971520,
+  "piece_count": 3,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "8fc39e259bbc17e778fabeb28f2f0aebd085cc64ac5775ee78bcd9e63a5195da"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "cb9f91c35e2236bac18aafca646b6cfdc8964a995870bf16abed5c50e6eec80c"
+    },
+    {
+      "name": "piece-002",
+      "size": 148302,
+      "sha256": "68e8cad5c45823706b9654e66446141a7ec3bdf3906d438c58db04b23250abcb"
+    }
+  ],
+  "reassemble": "cat piece-* > jeanette-voerman.zip",
+  "landed": "2026-12-09",
+  "what": "Original Sketchfab download (free), pulled in the Dec 8, 2026 Sketchfab re-pull; landed by the Dec 9 offload lane.",
+  "downloaded_as": "browser-download-20261208T162507.718319908Z-9-jeanette-voerman.zip"
+}

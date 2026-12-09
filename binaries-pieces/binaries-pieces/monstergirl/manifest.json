@@ -1,0 +1,18 @@
+{
+  "original_filename": "monstergirl.zip",
+  "total_size_bytes": 12078321,
+  "sha256": "0f7b93c47aa2fe0c2ad63a36467be4409e497eb81eee74a8d27b975e2ff40562",
+  "piece_size_bytes": 20971520,
+  "piece_count": 1,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 12078321,
+      "sha256": "0f7b93c47aa2fe0c2ad63a36467be4409e497eb81eee74a8d27b975e2ff40562"
+    }
+  ],
+  "reassemble": "cat piece-* > monstergirl.zip",
+  "landed": "2026-12-09",
+  "what": "Original Sketchfab download (free), pulled in the Dec 8, 2026 Sketchfab re-pull; landed by the Dec 9 offload lane.",
+  "downloaded_as": "browser-download-20261208T155925.666652458Z-0-monstergirl.zip"
+}

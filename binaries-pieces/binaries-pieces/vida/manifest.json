@@ -1,0 +1,18 @@
+{
+  "original_filename": "vida.zip",
+  "total_size_bytes": 7544908,
+  "sha256": "466703fe5dad5fa6e13761f84c844fb1294181d363f03720ddc8223644ad5282",
+  "piece_size_bytes": 20971520,
+  "piece_count": 1,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 7544908,
+      "sha256": "466703fe5dad5fa6e13761f84c844fb1294181d363f03720ddc8223644ad5282"
+    }
+  ],
+  "reassemble": "cat piece-* > vida.zip",
+  "landed": "2026-12-09",
+  "what": "Original Sketchfab download (free), pulled in the Dec 8, 2026 Sketchfab re-pull; landed by the Dec 9 offload lane.",
+  "downloaded_as": "browser-download-20261208T154951.002102023Z-6-vida.zip"
+}

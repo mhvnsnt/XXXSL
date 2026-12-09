@@ -1,0 +1,43 @@
+{
+ "image_format": "AUTO",
+ "materials": {
+  "Body": {
+   "diffuse": "Body.<UDIM>.png",
+   "roughness": 0.55,
+   "uv": "UVMap"
+  },
+  "Hair": {
+   "diffuse": "CT_LAR_02_COLOH2.jpeg",
+   "normal": "CT_LAR_02_NORMAH.jpeg",
+   "roughness": 0.6
+  },
+  "Head": {
+   "diffuse": "CT_LAR_02_COLOR2.jpeg",
+   "normal": "CT_LAR_02_NORMAL.jpeg",
+   "roughness": 0.55
+  },
+  "Procedural Eye": {
+   "base_color": [
+    0.16,
+    0.08,
+    0.04,
+    1.0
+   ],
+   "roughness": 0.25
+  },
+  "ProceduralCornea": {
+   "alpha": 0.12,
+   "base_color": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "blend": true,
+   "roughness": 0.05,
+   "shadow_none": true
+  }
+ },
+ "out": "/home/hatch/workspace/xxxsl-wiring/fix-pass/work/laura_std.glb",
+ "save_copy": "/home/hatch/workspace/xxxsl-wiring/fix-pass/work/work_laura.blend"
+}

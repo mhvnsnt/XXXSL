@@ -1,0 +1,84 @@
+{
+ "keep": [
+  "Shadowheart Body",
+  "Shadowheart Eyes",
+  "Shadowheart Mouth",
+  "Shadowheart Eyebrows",
+  "Shadowheart Eyelashes",
+  "Shadowheart Tear",
+  "Shadowheart Hair - Default"
+ ],
+ "materials": {
+  "Eye Left*": {
+   "diffuse": "EyesD.001",
+   "roughness": 0.25
+  },
+  "EyeMoisture*": {
+   "alpha": 0.1,
+   "blend": true,
+   "roughness": 0.1
+  },
+  "Scalp*": {
+   "alpha": 0.05,
+   "base_color": [
+    0.05,
+    0.04,
+    0.04,
+    1
+   ],
+   "blend": true,
+   "roughness": 0.6
+  },
+  "Shadowheart Arms": {
+   "diffuse": "ArmsD*",
+   "normal": "ArmsN*",
+   "roughness": 0.55
+  },
+  "Shadowheart Body": {
+   "diffuse": "BodyD*",
+   "normal": "BodyN*",
+   "roughness": 0.55
+  },
+  "Shadowheart Fingernails": {
+   "diffuse": "*nails_d*",
+   "roughness": 0.4
+  },
+  "Shadowheart Genitals": {
+   "diffuse": "GenitalsColor*",
+   "normal": "G9GP_NormalMap*",
+   "roughness": 0.5,
+   "uv": "Golden Palace"
+  },
+  "Shadowheart Head": {
+   "diffuse": "HeadD*",
+   "normal": "HeadN*",
+   "roughness": 0.55
+  },
+  "Shadowheart Legs": {
+   "diffuse": "LegsD*",
+   "normal": "LegsN*",
+   "roughness": 0.55
+  },
+  "Shadowheart Mouth Cavity": {
+   "diffuse": "HeadD*",
+   "normal": "HeadN*",
+   "roughness": 0.6
+  },
+  "Tear*": {
+   "alpha": 0.1,
+   "blend": true,
+   "roughness": 0.1
+  },
+  "Teeth-1": {
+   "base_color": [
+    0.92,
+    0.9,
+    0.86,
+    1
+   ],
+   "roughness": 0.35
+  }
+ },
+ "out": "/home/hatch/workspace/xxxsl-wiring/fix-pass/work/shadowheart_std.glb",
+ "image_format": "AUTO"
+}

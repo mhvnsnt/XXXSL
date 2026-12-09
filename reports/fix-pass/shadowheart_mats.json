@@ -1,0 +1,1695 @@
+00:02.999  blend            | Read blend: "/home/hatch/workspace/xxxsl-wiring/signing-staging/shadowheart/export_copy.blend"
+===MATINSPECT===
+{
+ "objects": {
+  "Shadowheart Body": {
+   "uv_layers": [
+    "Base Multi UDIM",
+    "Base Single UDIM",
+    "Default UVs:BreastacularG9 Mesh.001",
+    "Golden Palace",
+    "Golden Palace 2"
+   ],
+   "active_uv": "Base Multi UDIM",
+   "materials": [
+    {
+     "name": "Shadowheart Fingernails",
+     "blend": "DITHERED",
+     "nodes": [
+      [
+       "BSDF_PRINCIPLED",
+       "Principled BSDF"
+      ],
+      [
+       "TEX_IMAGE",
+       "Toenails_sss"
+      ],
+      [
+       "TEX_IMAGE",
+       "Toenails_r"
+      ],
+      [
+       "OUTPUT_MATERIAL",
+       "Material Output"
+      ],
+      [
+       "VALUE",
+       "Value"
+      ],
+      [
+       "MIX",
+       "Mix"
+      ],
+      [
+       "RGB",
+       "Color"
+      ],
+      [
+       "MIX",
+       "Mix.001"
+      ],
+      [
+       "MIX",
+       "Mix.002"
+      ],
+      [
+       "NORMAL_MAP",
+       "Normal Map"
+      ],
+      [
+       "TEX_IMAGE",
+       "Toenails_n.001"
+      ],
+      [
+       "BSDF_PRINCIPLED",
+       "Principled BSDF.001"
+      ],
+      [
+       "OUTPUT_MATERIAL",
+       "Material Output.001"
+      ],
+      [
+       "MIX",
+       "Mix.003"
+      ],
+      [
+       "MIX",
+       "Mix.004"
+      ],
+      [
+       "MIX",
+       "Mix.005"
+      ],
+      [
+       "NORMAL_MAP",
+       "Normal Map.001"
+      ],
+      [
+       "CURVE_RGB",
+       "RGB Curves"
+      ],
+      [
+       "CURVE_RGB",
+       "RGB Curves.001"
+      ]
+     ],
+     "principled": {
+      "BaseColor": {
+       "node": "MIX",
+       "name": "Mix.004",
+       "from_socket": "Result",
+       "A": {
+        "node": "CURVE_RGB",
+        "name": "RGB Curves.001",
+        "from_socket": "Color"
+       },
+       "B": {
+        "node": "RGB",
+        "name": "Color",
+        "from_socket": "Color"
+       }
+      },
+      "Roughness": {
+       "node": "MIX",
+       "name": "Mix.005",
+       "from_socket": "Result",
+       "A": {
+        "const": [
+         0.5,
+         0.5,
+         0.5,
+         1.0
+        ]
+       },
+       "B": {
+        "const": [
+         0.5,
+         0.5,
+         0.5,
+         1.0
+        ]
+       }
+      },
+      "Alpha": {
+       "const": 1.0
+      },
+      "Normal": {
+       "node": "NORMAL_MAP",
+       "name": "Normal Map.001",
+       "from_socket": "Normal"
+      },
+      "Emission": {
+       "const": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      }
+     },
+     "surface": {
+      "node": "BSDF_PRINCIPLED",
+      "name": "Principled BSDF.001",
+      "from_socket": "BSDF"
+     }
+    },
+    {
+     "name": "Shadowheart Fingernails",
+     "blend": "DITHERED",
+     "nodes": [
+      [
+       "BSDF_PRINCIPLED",
+       "Principled BSDF"
+      ],
+      [
+       "TEX_IMAGE",
+       "Toenails_sss"
+      ],
+      [
+       "TEX_IMAGE",
+       "Toenails_r"
+      ],
+      [
+       "OUTPUT_MATERIAL",
+       "Material Output"
+      ],
+      [
+       "VALUE",
+       "Value"
+      ],
+      [
+       "MIX",
+       "Mix"
+      ],
+      [
+       "RGB",
+       "Color"
+      ],
+      [
+       "MIX",
+       "Mix.001"
+      ],
+      [
+       "MIX",
+       "Mix.002"
+      ],
+      [
+       "NORMAL_MAP",
+       "Normal Map"
+      ],
+      [
+       "TEX_IMAGE",
+       "Toenails_n.001"
+      ],
+      [
+       "BSDF_PRINCIPLED",
+       "Principled BSDF.001"
+      ],
+      [
+       "OUTPUT_MATERIAL",
+       "Material Output.001"
+      ],
+      [
+       "MIX",
+       "Mix.003"
+      ],
+      [
+       "MIX",
+       "Mix.004"
+      ],
+      [
+       "MIX",
+       "Mix.005"
+      ],
+      [
+       "NORMAL_MAP",
+       "Normal Map.001"
+      ],
+      [
+       "CURVE_RGB",
+       "RGB Curves"
+      ],
+      [
+       "CURVE_RGB",
+       "RGB Curves.001"
+      ]
+     ],
+     "principled": {
+      "BaseColor": {
+       "node": "MIX",
+       "name": "Mix.004",
+       "from_socket": "Result",
+       "A": {
+        "node": "CURVE_RGB",
+        "name": "RGB Curves.001",
+        "from_socket": "Color"
+       },
+       "B": {
+        "node": "RGB",
+        "name": "Color",
+        "from_socket": "Color"
+       }
+      },
+      "Roughness": {
+       "node": "MIX",
+       "name": "Mix.005",
+       "from_socket": "Result",
+       "A": {
+        "const": [
+         0.5,
+         0.5,
+         0.5,
+         1.0
+        ]
+       },
+       "B": {
+        "const": [
+         0.5,
+         0.5,
+         0.5,
+         1.0
+        ]
+       }
+      },
+      "Alpha": {
+       "const": 1.0
+      },
+      "Normal": {
+       "node": "NORMAL_MAP",
+       "name": "Normal Map.001",
+       "from_socket": "Normal"
+      },
+      "Emission": {
+       "const": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      }
+     },
+     "surface": {
+      "node": "BSDF_PRINCIPLED",
+      "name": "Principled BSDF.001",
+      "from_socket": "BSDF"
+     }
+    },
+    {
+     "name": "Shadowheart Legs",
+     "blend": "DITHERED",
+     "nodes": [
+      [
+       "UVMAP",
+       "UV Map.001"
+      ],
+      [
+       "GROUP",
+       "Group"
+      ],
+      [
+       "TEX_IMAGE",
+       "Ru_Torso.002"
+      ],
+      [
+       "OUTPUT_MATERIAL",
+       "Material Output.001"
+      ],
+      [
+       "OUTPUT_MATERIAL",
+       "Material Output.002"
+      ],
+      [
+       "GROUP",
+       "Group.004"
+      ],
+      [
+       "TEX_IMAGE",
+       "LegsN.001"
+      ],
+      [
+       "TEX_IMAGE",
+       "LegsD"
+      ],
+      [
+       "TEX_IMAGE",
+       "LegsR.001"
+      ]
+     ],
+     "surface": {
+      "node": "GROUP",
+      "name": "Group",
+      "from_socket": "Cycles",
+      "group": "Skin"
+     }
+    },
+    {
+     "name": "Shadowheart Mouth Cavity",
+     "blend": "DITHERED",
+     "nodes": [
+      [
+       "BSDF_PRINCIPLED",
+       "Principled BSDF"
+      ],
+      [
+       "OUTPUT_MATERIAL",
+       "Material Output"
+      ],
+      [
+       "AMBIENT_OCCLUSION",
+       "Ambient Occlusion"
+      ],
+      [
+       "NORMAL_MAP",
+       "Normal Map"
+      ],
+      [
+       "TEX_IMAGE",
+       "HeadN"
+      ],
+      [
+       "TEX_IMAGE",
+       "HeadD"
+      ],
+      [
+       "BSDF_PRINCIPLED",
+       "Principled BSDF.001"
+      ],
+      [
+       "OUTPUT_MATERIAL",
+       "Material Output.001"
+      ],
+      [
+       "AMBIENT_OCCLUSION",
+       "Ambient Occlusion.001"
+      ],
+      [
+       "HUE_SAT",
+       "Hue/Saturation/Value"
+      ],
+      [
+       "BSDF_PRINCIPLED",
+       "Principled BSDF.002"
+      ]
+     ],
+     "principled": {
+      "BaseColor": {
+       "const": [
+        0.8,
+        0.8,
+        0.8,
+        1.0
+       ]
+      },
+      "Roughness": {
+       "const": 0.0
+      },
+      "Alpha": {
+       "const": 1.0
+      },
+      "Normal": {
+       "const": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "Emission": {
+       "const": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      }
+     },
+     "surface": {
+      "node": "BSDF_PRINCIPLED",
+      "name": "Principled BSDF.001",
+      "from_socket": "BSDF"
+     }
+    },
+    {
+     "name": "Shadowheart Arms",
+     "blend": "DITHERED",
+     "nodes": [
+      [
+       "UVMAP",
+       "UV Map.001"
+      ],
+      [
+       "GROUP",
+       "Group"
+      ],
+      [
+       "TEX_IMAGE",
+       "Ru_Torso.002"
+      ],
+      [
+       "OUTPUT_MATERIAL",
+       "Material Output.001"
+      ],
+      [
+       "OUTPUT_MATERIAL",
+       "Material Output.002"
+      ],
+      [
+       "TEX_IMAGE",
+       "ArmsN.001"
+      ],
+      [
+       "TEX_IMAGE",
+       "ArmsD"
+      ],
+      [
+       "TEX_IMAGE",
+       "ArmsR.001"
+      ]
+     ],
+     "surface": {
+      "node": "GROUP",
+      "name": "Group",
+      "from_socket": "Cycles",
+      "group": "Skin"
+     }
+    },
+    {
+     "name": "Shadowheart Head",
+     "blend": "DITHERED",
+     "nodes": [
+      [
+       "UVMAP",
+       "UV Map.001"
+      ],
+      [
+       "OUTPUT_MATERIAL",
+       "Material Output"
+      ],
+      [
+       "MIX",
+       "Mix.001"
+      ],
+      [
+       "GROUP",
+       "Group"
+      ],
+      [
+       "MATH",
+       "Math"
+      ],
+      [
+       "MIX",
+       "Mix"
+      ],
+      [
+       "MIX",
+       "Mix.004"
+      ],
+      [
+       "MATH",
+       "Math.001"
+      ],
+      [
+       "TEX_IMAGE",
+       "Ru_Torso.002"
+      ],
+      [
+       "MIX",
+       "Mix.005"
+      ],
+      [
+       "OUTPUT_MATERIAL",
+       "Material Output.001"
+      ],
+      [
+       "MIX",
+       "Mix.007"
+      ],
+      [
+       "VALTORGB",
+       "Color Ramp"
+      ],
+      [
+       "MATH",
+       "Math.004"
+      ],
+      [
+       "VALUE",
+       "Value"
+      ],
+      [
+       "TEX_IMAGE",
+       "Image Texture"
+      ],
+      [
+       "VALTORGB",
+       "Color Ramp.001"
+      ],
+      [
+       "MATH",
+       "Math.005"
+      ],
+      [
+       "VALUE",
+       "Value.001"
+      ],
+      [
+       "TEX_IMAGE",
+       "Image Texture.003"
+      ],
+      [
+       "TEX_IMAGE",
+       "Image Texture.001"
+      ],
+      [
+       "SEPARATE_COLOR",
+       "Separate Color.001"
+      ],
+      [
+       "MATH",
+       "Math.006"
+      ],
+      [
+       "MATH",
+       "Math.007"
+      ],
+      [
+       "TEX_IMAGE",
+       "HeadN"
+      ],
+      [
+       "TEX_IMAGE",
+       "HeadD"
+      ],
+      [
+       "TEX_IMAGE",
+       "Mask"
+      ],
+      [
+       "TEX_IMAGE",
+       "HeadR"
+      ]
+     ],
+     "surface": {
+      "node": "GROUP",
+      "name": "Group",
+      "from_socket": "Cycles",
+      "group": "Skin"
+     }
+    },
+    {
+     "name": "Shadowheart Body",
+     "blend": "DITHERED",
+     "nodes": [
+      [
+       "OUTPUT_MATERIAL",
+       "Material Output"
+      ],
+      [
+       "GROUP",
+       "Group"
+      ],
+      [
+       "UVMAP",
+       "UV Map"
+      ],
+      [
+       "TEX_IMAGE",
+       "Ru_Torso.002"
+      ],
+      [
+       "GROUP",
+       "BreastacularG9_Shell_Body-10"
+      ],
+      [
+       "UVMAP",
+       "UV Map.001"
+      ],
+      [
+       "OUTPUT_MATERIAL",
+       "Material Output.002"
+      ],
+      [
+       "GROUP",
+       "BreastacularG9_Shell_Body-10.001"
+      ],
+      [
+       "TEX_IMAGE",
+       "Image Texture.001"
+      ],
+      [
+       "MIX",
+       "Mix.001"
+      ],
+      [
+       "RGB",
+       "Color"
+      ],
+      [
+       "VALUE",
+       "Value"
+      ],
+      [
+       "TEX_IMAGE",
+       "BodyN.001"
+      ],
+      [
+       "TEX_IMAGE",
+       "BodyD"
+      ],
+      [
+       "TEX_IMAGE",
+       "BodyR.001"
+      ]
+     ],
+     "surface": {
+      "node": "GROUP",
+      "name": "BreastacularG9_Shell_Body-10.001",
+      "from_socket": "BSDF",
+      "group": "BreastacularG9_Shell_Body-10"
+     }
+    },
+    {
+     "name": "Shadowheart Genitals",
+     "blend": "DITHERED",
+     "nodes": [
+      [
+       "GROUP",
+       "GoldenPalaceG9_Shell_Majora_GP_Torso"
+      ],
+      [
+       "UVMAP",
+       "UV Map.001"
+      ],
+      [
+       "GROUP",
+       "GoldenPalaceG9_Shell_Minora_GP_Torso"
+      ],
+      [
+       "UVMAP",
+       "UV Map.003"
+      ],
+      [
+       "VALUE",
+       "Value"
+      ],
+      [
+       "GROUP",
+       "Group.001"
+      ],
+      [
+       "UVMAP",
+       "UV Map.002"
+      ],
+      [
+       "OUTPUT_MATERIAL",
+       "Material Output.001"
+      ],
+      [
+       "OUTPUT_MATERIAL",
+       "Material Output.002"
+      ],
+      [
+       "GROUP",
+       "GoldenPalaceG9_Shell_Majora_GP_Torso.001"
+      ],
+      [
+       "GROUP",
+       "GoldenPalaceG9_Shell_Minora_GP_Torso.001"
+      ],
+      [
+       "UVMAP",
+       "UV Map"
+      ],
+      [
+       "VERTEX_COLOR",
+       "Color Attribute"
+      ],
+      [
+       "MIX",
+       "Mix.001"
+      ],
+      [
+       "TEX_IMAGE",
+       "Image Texture.001"
+      ],
+      [
+       "MIX",
+       "Mix.002"
+      ],
+      [
+       "RGB",
+       "Color"
+      ],
+      [
+       "TEX_IMAGE",
+       "Ru_Torso.002"
+      ],
+      [
+       "TEX_IMAGE",
+       "BodyN.001"
+      ],
+      [
+       "TEX_IMAGE",
+       "BodyD"
+      ],
+      [
+       "TEX_IMAGE",
+       "BodyR.001"
+      ]
+     ],
+     "surface": {
+      "node": "GROUP",
+      "name": "GoldenPalaceG9_Shell_Minora_GP_Torso.001",
+      "from_socket": "BSDF",
+      "group": "GoldenPalaceG9_Shell_Minora_GP_Torso.001"
+     }
+    }
+   ]
+  },
+  "Shadowheart Eyes": {
+   "uv_layers": [
+    "Default UVs"
+   ],
+   "active_uv": "Default UVs",
+   "materials": [
+    {
+     "name": "EyeMoisture Left-1.001",
+     "blend": "DITHERED",
+     "nodes": [
+      [
+       "TEX_IMAGE",
+       "Eyes_N.001"
+      ],
+      [
+       "BSDF_PRINCIPLED",
+       "Principled BSDF"
+      ],
+      [
+       "GROUP",
+       "DAZ Ray Clip"
+      ],
+      [
+       "OUTPUT_MATERIAL",
+       "Material Output"
+      ],
+      [
+       "VALUE",
+       "Value"
+      ],
+      [
+       "OUTPUT_MATERIAL",
+       "Material Output.001"
+      ],
+      [
+       "BSDF_GLASS",
+       "Glass BSDF"
+      ],
+      [
+       "BSDF_GLOSSY",
+       "Glossy BSDF"
+      ],
+      [
+       "MIX_SHADER",
+       "Mix Shader"
+      ],
+      [
+       "MIX_SHADER",
+       "Mix Shader.001"
+      ],
+      [
+       "BSDF_TRANSPARENT",
+       "Transparent BSDF"
+      ],
+      [
+       "NORMAL_MAP",
+       "Normal Map"
+      ]
+     ],
+     "principled": {
+      "BaseColor": {
+       "const": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      "Roughness": {
+       "const": 0.0
+      },
+      "Alpha": {
+       "const": 0.3308081030845642
+      },
+      "Normal": {
+       "node": "NORMAL_MAP",
+       "name": "Normal Map",
+       "from_socket": "Normal"
+      },
+      "Emission": {
+       "const": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      }
+     },
+     "surface": {
+      "node": "MIX_SHADER",
+      "name": "Mix Shader.001",
+      "from_socket": "Shader"
+     }
+    },
+    {
+     "name": "Eye Left-1.003",
+     "blend": "DITHERED",
+     "nodes": [
+      [
+       "TEX_IMAGE",
+       "EyesN.001"
+      ],
+      [
+       "NORMAL_MAP",
+       "Normal Map"
+      ],
+      [
+       "BSDF_PRINCIPLED",
+       "Principled BSDF"
+      ],
+      [
+       "TEX_IMAGE",
+       "EyesD.001"
+      ],
+      [
+       "GROUP",
+       "DAZ Translucent"
+      ],
+      [
+       "GROUP",
+       "DAZ Invert NMap"
+      ],
+      [
+       "NORMAL_MAP",
+       "Normal Map.001"
+      ],
+      [
+       "GROUP",
+       "DAZ Dual Lobe"
+      ],
+      [
+       "TEX_IMAGE",
+       "G9_Eyes_SLW.001"
+      ],
+      [
+       "OUTPUT_MATERIAL",
+       "Material Output"
+      ]
+     ],
+     "principled": {
+      "BaseColor": {
+       "node": "TEX_IMAGE",
+       "name": "EyesD.001",
+       "from_socket": "Color",
+       "image": "EyesD.001",
+       "colorspace": "sRGB"
+      },
+      "Roughness": {
+       "const": 0.0
+      },
+      "Alpha": {
+       "const": 1.0
+      },
+      "Normal": {
+       "node": "NORMAL_MAP",
+       "name": "Normal Map",
+       "from_socket": "Normal"
+      },
+      "Emission": {
+       "const": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      }
+     },
+     "surface": {
+      "node": "GROUP",
+      "name": "DAZ Dual Lobe",
+      "from_socket": "BSDF",
+      "group": "DAZ Dual Lobe"
+     }
+    }
+   ]
+  },
+  "Shadowheart Hair - Default": {
+   "uv_layers": [
+    "Default UVs"
+   ],
+   "active_uv": "Default UVs",
+   "materials": [
+    {
+     "name": "Accessories-1.001",
+     "blend": "DITHERED",
+     "nodes": [
+      [
+       "TEX_IMAGE",
+       "AcesssoriesN.001"
+      ],
+      [
+       "NORMAL_MAP",
+       "Normal Map"
+      ],
+      [
+       "BSDF_PRINCIPLED",
+       "Principled BSDF"
+      ],
+      [
+       "TEX_IMAGE",
+       "AccessoriesD.001"
+      ],
+      [
+       "TEX_IMAGE",
+       "AccessoriesA.001"
+      ],
+      [
+       "OUTPUT_MATERIAL",
+       "Material Output"
+      ]
+     ],
+     "principled": {
+      "BaseColor": {
+       "node": "TEX_IMAGE",
+       "name": "AccessoriesD.001",
+       "from_socket": "Color",
+       "image": "AccessoriesD.001",
+       "colorspace": "sRGB"
+      },
+      "Roughness": {
+       "const": 0.3499999940395355
+      },
+      "Alpha": {
+       "node": "TEX_IMAGE",
+       "name": "AccessoriesA.001",
+       "from_socket": "Color",
+       "image": "AccessoriesA.001",
+       "colorspace": "Non-Color"
+      },
+      "Normal": {
+       "node": "NORMAL_MAP",
+       "name": "Normal Map",
+       "from_socket": "Normal"
+      },
+      "Emission": {
+       "const": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      }
+     },
+     "surface": {
+      "node": "BSDF_PRINCIPLED",
+      "name": "Principled BSDF",
+      "from_socket": "BSDF"
+     }
+    },
+    {
+     "name": "Hair-2.002",
+     "blend": "DITHERED",
+     "nodes": [
+      [
+       "TEX_IMAGE",
+       "HairD.001"
+      ],
+      [
+       "TEX_IMAGE",
+       "HairA.001"
+      ],
+      [
+       "OUTPUT_MATERIAL",
+       "Material Output"
+      ],
+      [
+       "BSDF_PRINCIPLED",
+       "Principled BSDF"
+      ],
+      [
+       "TANGENT",
+       "Tangent"
+      ]
+     ],
+     "surface": {
+      "node": "BSDF_PRINCIPLED",
+      "name": "Principled BSDF",
+      "from_socket": "BSDF"
+     },
+     "principled": {
+      "BaseColor": {
+       "node": "TEX_IMAGE",
+       "name": "HairD.001",
+       "from_socket": "Color",
+       "image": "HairD.001",
+       "colorspace": "sRGB"
+      },
+      "Roughness": {
+       "const": 0.5
+      },
+      "Alpha": {
+       "node": "TEX_IMAGE",
+       "name": "HairA.001",
+       "from_socket": "Color",
+       "image": "HairA.001",
+       "colorspace": "Non-Color"
+      },
+      "Normal": {
+       "const": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "Emission": {
+       "const": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "name": "Scalp-1.001",
+     "blend": "DITHERED",
+     "nodes": [
+      [
+       "TEX_IMAGE",
+       "ScalpD.001"
+      ],
+      [
+       "GROUP",
+       "DAZ Translucent"
+      ],
+      [
+       "GROUP",
+       "DAZ Top Coat"
+      ],
+      [
+       "TEX_IMAGE",
+       "ScalpA.001"
+      ],
+      [
+       "GROUP",
+       "DAZ Transparent"
+      ],
+      [
+       "OUTPUT_MATERIAL",
+       "Material Output"
+      ]
+     ],
+     "surface": {
+      "node": "GROUP",
+      "name": "DAZ Transparent",
+      "from_socket": "BSDF",
+      "group": "DAZ Transparent"
+     }
+    }
+   ]
+  }
+ },
+ "images": {
+  "AccessoriesA.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/AccessoriesA.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": false
+  },
+  "AccessoriesD.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/AccessoriesD.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": false
+  },
+  "AcesssoriesN.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/AcesssoriesN.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": false
+  },
+  "AlbedoVariation01_Light_Thin.002": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/AlbedoVariation01_Light_Thin.jpg",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false
+  },
+  "AlbedoVariation02_Medium_Thin.002": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/AlbedoVariation02_Medium_Thin.jpg",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false
+  },
+  "ArmsD": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/ArmsD.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "ArmsN": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/ArmsN.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "ArmsR": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/ArmsR.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "BL9_Set01_Base_color.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/BL9_Set01_Base_color.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "BL9_Set01_Translucency.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/BL9_Set01_Translucency.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "BL9_Set01A_Normal_OpenGL.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/BL9_Set01A_Normal_OpenGL.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "BL9_Set01A_Roughness.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/BL9_Set01A_Roughness.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "BL9_Transparency1.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/BL9_Transparency1.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "BodyD": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/BodyD.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "BodyN": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/BodyN.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "BodyR": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/BodyR.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "EyelashesA.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/EyelashesA.jpg",
+   "size": [
+    1024,
+    512
+   ],
+   "packed": false
+  },
+  "EyelashesD.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/EyelashesD.jpg",
+   "size": [
+    1024,
+    512
+   ],
+   "packed": false
+  },
+  "Eyes_N.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/Eyes_N.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "EyesD.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/EyesD.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "EyesN.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/EyesN.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "G9_Eyes_SLW.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/G9_Eyes_SLW.jpg",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false
+  },
+  "G9GP_Displacement.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/G9GP_Displacement.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "G9GP_LMin_CM1-3.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/G9GP_LMin_CM1-3.jpg",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false
+  },
+  "G9GP_LMin_TM2.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/G9GP_LMin_TM2.jpg",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false
+  },
+  "G9GP_LMin_TrM1-3.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/G9GP_LMin_TrM1-3.jpg",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false
+  },
+  "G9GP_NormalMap.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/G9GP_NormalMap.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "G9GP_Roughness.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/G9GP_Roughness.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "G9GP_Specularity.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/G9GP_Specularity.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "G9GP_Specularity2.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/G9GP_Specularity2.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "G9GP_Translucency.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/G9GP_Translucency.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "G9GP_TranslucencyCol.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/G9GP_TranslucencyCol.jpg",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false
+  },
+  "G9GP_TW_Maj06_TM.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/G9GP_TW_Maj06_TM.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": false
+  },
+  "G9GP_TW_Wrinkles_02_BM.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/G9GP_TW_Wrinkles_02_BM.jpg",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false
+  },
+  "G9GP_TW_Wrinkles_02_CM_B3.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/G9GP_TW_Wrinkles_02_CM_B3.jpg",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false
+  },
+  "G9GP_TW_Wrinkles_02_CM_B6.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/G9GP_TW_Wrinkles_02_CM_B6.jpg",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false
+  },
+  "G9GP_TW_Wrinkles_02_NM.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/G9GP_TW_Wrinkles_02_NM.jpg",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false
+  },
+  "G9GP_TW_Wrinkles_02_SM.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/G9GP_TW_Wrinkles_02_SM.jpg",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false
+  },
+  "G9TearNormal.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/G9TearNormal.tif",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": false
+  },
+  "G9TearOpacity.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/G9TearOpacity.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": false
+  },
+  "GEN9F_Dynamic_Wrinkles.png": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/GEN9F_Dynamic_Wrinkles.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "GEN9F_Soft_Wrinkles.png": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/GEN9F_Soft_Wrinkles.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "Genesis9_Mouth_D2_<UDIM>.jpg": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/Genesis9_Mouth_D2_<UDIM>.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "Genesis9_Mouth_NM_<UDIM>.jpg": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/Genesis9_Mouth_NM_<UDIM>.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "Genesis9_Mouth_R_1001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/Genesis9_Mouth_R_1001.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "GenitalsColor": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/GenitalsColor.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false
+  },
+  "HairA.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/HairA.jpg",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false
+  },
+  "HairD.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/HairD.jpg",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false
+  },
+  "HeadD": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/HeadD.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "HeadLinerShadowsBlush.png": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/HeadLinerShadowsBlush.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "HeadN": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/HeadN.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "HeadR": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/HeadR.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "LegsD": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/LegsD.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "LegsN": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/LegsN.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "LegsR": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/LegsR.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "Lips.png": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/Lips.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false
+  },
+  "LipsRoughnessMakeup": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/LipsRoughnessMakeup.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "Mask": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/Mask.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "nails_d.jpg": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/nails_d.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "NormalMap01_Thin.002": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/NormalMap01_Thin.jpg",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false
+  },
+  "OpacityCutout01_Thin.002": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/OpacityCutout01_Thin.jpg",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false
+  },
+  "Render Result": {
+   "path": "",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false
+  },
+  "ScalpA.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/ScalpA.jpg",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false
+  },
+  "ScalpD.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/ScalpD.jpg",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": false
+  },
+  "TL02_body.jpg": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/TL02_body.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  },
+  "Toenails_n": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/Toenails_n.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": false
+  },
+  "Toenails_r": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/Toenails_r.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": false
+  },
+  "Viewer Node": {
+   "path": "",
+   "size": [
+    256,
+    256
+   ],
+   "packed": false
+  },
+  "Wet_Skin_G9_BaseColor.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/Wet Skin G9_BaseColor.jpg",
+   "size": [
+    8192,
+    8192
+   ],
+   "packed": false
+  },
+  "Wet_Skin_G9_Height.001": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/Wet Skin G9_Height.jpg",
+   "size": [
+    8192,
+    8192
+   ],
+   "packed": false
+  },
+  "Xi Yue_Rh_<UDIM>.jpg": {
+   "path": "//../../../xxxsl-acquisition/shadowheart/textures/Xi Yue_Rh_<UDIM>.jpg",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": false
+  }
+ }
+}
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit

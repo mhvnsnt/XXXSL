@@ -1,0 +1,27 @@
+{
+  "original_filename": "Templates_42071_Genesis8Male.zip",
+  "total_size_bytes": 53374270,
+  "sha256": "6c3c3402478b9de26ae2df5468fd1d825c0694f081304a6c5a170afb4d478690",
+  "piece_size_bytes": 20971520,
+  "piece_count": 3,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "337836ec20c8ea3a4125c23a34604e66f356a0ef266bb5113a2f606340defd84"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "fc381ce07b2604f146834667c7b97be9227f2527807771b6721bac7acc95eabb"
+    },
+    {
+      "name": "piece-002",
+      "size": 11431230,
+      "sha256": "c86c6e1a00ee8f6a86c4160bb052f2c967b71d5e384d0519d12403af53af2a62"
+    }
+  ],
+  "reassemble": "cat piece-* > Templates_42071_Genesis8Male.zip",
+  "landed": "2026-12-09",
+  "what": "DAZ IM00042071 Genesis 8 Male templates package, downloaded Dec 9 2026; snapshot landing, local copy left for the active DAZ lane"
+}

@@ -1,0 +1,25 @@
+{
+  "original_filename": "Cammy_model.blend",
+  "total_size_bytes": 47238239,
+  "sha256": "f9686d519d12ea94bdb2ed8915aa22f981a5d95b53ec8033446f5f8d5229d9ea",
+  "piece_size_bytes": 20971520,
+  "piece_count": 3,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "c2a763bc37bb1bc2d1fc56bd98956e3bd5339bf65c497ba3010e75b647a6b409"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "c42af09461cba12b96071311e5f668caf3c16548d099cb94553d82f36608f6b3"
+    },
+    {
+      "name": "piece-002",
+      "size": 5295199,
+      "sha256": "8cd95645129406627d94b9dd0265006890999b5160c020f514745d5b409f605d"
+    }
+  ],
+  "reassembly": "Concatenate the pieces in numeric order into the original file (e.g. cat piece-* > Cammy_model.blend), then verify sha256 matches this manifest."
+}

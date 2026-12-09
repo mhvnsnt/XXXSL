@@ -1,0 +1,20 @@
+{
+  "original_filename": "PM04_Hsien-Ko.7z",
+  "total_size_bytes": 40216218,
+  "sha256": "0f85968e2614ae66772d2fd165075dadb8367cbf4f5a1fce703803281edc38bd",
+  "piece_size_bytes": 20971520,
+  "piece_count": 2,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "b43e90dc4d9c243be5d49b602d937f6b694a71477c8ae6fa1d18b961b8acad7e"
+    },
+    {
+      "name": "piece-001",
+      "size": 19244698,
+      "sha256": "9c32417c82529c0bb43a00f4ca0260abcc31bb48a7f05bae1242b3e4c42284f0"
+    }
+  ],
+  "reassembly": "Concatenate the pieces in numeric order into the original file (e.g. cat piece-* > PM04_Hsien-Ko.7z), then verify sha256 matches this manifest."
+}

@@ -1,5 +1,7 @@
 # GAP-FILL SIGNING PROPOSALS — XXXSL rosters
 
+> ⛔ **DENIED NAMES (2026-12-09):** the canonical struck list is `docs/REJECTED_CANDIDATES.md`. Any name on that list appearing below as a candidate, bench option, boss pick, or queue entry is **REJECTED — do not present, fetch, or propose her again.** This file is a dated planning snapshot; the canonical list governs.
+
 Date: 2026-12-06. Built from the repo at main (HEAD 161924a era).
 Sources: TEAMS_FULL_ROSTERS.md, TEAM_GROUPINGS.md, MASTER_REGISTRY.md,
 TEAMS.md, VISUAL_HUNT_MYTHICAL.md, VISUAL_HUNT_DEMONS.md,

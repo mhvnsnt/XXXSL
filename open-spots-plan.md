@@ -1,5 +1,7 @@
 # XXXSL — Open Spots Plan (read-only audit)
 
+> ⛔ **DENIED NAMES (2026-12-09):** the canonical struck list is `docs/REJECTED_CANDIDATES.md`. Any name on that list appearing below as a candidate, bench option, boss pick, or queue entry is **REJECTED — do not present, fetch, or propose her again.** This file is a dated planning snapshot; the canonical list governs.
+
 **Sources verified live against mhvnsnt/XXXSL, main commit 3425570c (Dec 5, 2026):**
 `TEAMS_FULL_ROSTERS.md` (Dec 3, 2026), `roster.csv` (146 rows — the roster doc and
 roster.csv agree), `TEAMS.md`, `TEAM_GROUPINGS.md` (Dec 4, 2026),

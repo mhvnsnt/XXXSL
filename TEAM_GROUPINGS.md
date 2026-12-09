@@ -1,5 +1,7 @@
 # TEAM GROUPINGS — verification, math, and proposals for the boss's call
 
+> ⛔ **DENIED NAMES (2026-12-09):** the canonical struck list is `docs/REJECTED_CANDIDATES.md`. Any name on that list appearing below as a candidate, bench option, boss pick, or queue entry is **REJECTED — do not present, fetch, or propose her again.** This file is a dated planning snapshot; the canonical list governs.
+
 Built 2026-12-04 (boss's order, 21:16): group the girls first, with the
 WHY for each grouping — the boss names teams and gives colorways AFTER
 seeing this. **Nothing in this file changes any roster.** Everything

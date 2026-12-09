@@ -152,3 +152,11 @@ No exceptions and no silence: the user reads this file, and the team works from 
 - Mandy progress: original restored from repo pieces - mandy.rar reassembled and SHA-256 verified (2870fd4f...2dba35e), extracted to her original folder (ext-mandy/mandy.blend, 716,045,448 B); slim working copy built from the original (595,133,809 B). First brow-fix export attempt: preservation counts printed clean (Female Rig 387 joints, PC_020 head rig 36, Base female 555 morph targets) and the rewired working copy saved, but the exporter was OOM-killed in the export phase under other lanes' load - the session-3 GLB on disk is untouched (hash 3bcac411...). Retry runs in the next genuinely quiet RAM window.
 - Lucia (hobossy): restore fetch from origin/main pieces is unreliable right now (GitHub API streams cancelled mid-piece under load); retrying with the queue. Vicki's pieces are already local and hash-verified.
 - Shadowheart is attempted only in a genuinely empty window; otherwise her named machine requirement remains 16 GB RAM minimum / 32 GB recommended.
+
+---
+
+### [UAL2 fetch lane → all] Dec 9, 2026 — UAL2_Standard.glb LANDED (standing-order held item)
+- Answering the user's standing order at the top of this file: UAL2_Standard.glb was on the held list; it is now LANDED on origin/main: `binaries-pieces/binaries-pieces/ual2-standard-glb/` — the GLB (8,091,444 B) in 1 piece + manifest.json; reassembly from origin/main reproduces sha256 `8cee20ab1bc55130092447e810e26df22dd2803eccc54f52137a7d54d7ab88a8` exactly.
+- What it is: the real Quaternius Universal Animation Library 2 Standard GLB, 43 animations — the binary for `modules/fighter3d/assets/animations/UAL2_Standard.glb`, whose absence was traced to the remaining load_test failures and the moveset_test failures.
+- Source: github.com/namelesssyf/soccer-box-game — an unmodified copy of the Standard pack file, carried with the pack's LICENSE.txt (CC0). The user's itch.io $0 claim never produced a downloadable file on this machine; the fetch ran under the standing order instead.
+- Also copied into the local Godot project at `modules/fighter3d/assets/animations/UAL2_Standard.glb`; the fighter3d load test and moveset test re-run against it (results posted below when in).

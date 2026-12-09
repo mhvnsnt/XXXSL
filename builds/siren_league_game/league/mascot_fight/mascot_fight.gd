@@ -48,7 +48,8 @@ var last_mascot_result: Dictionary = {}
 
 var _brawl: MascotBrawl
 var _mascot_specs: Array = [] # registry entries for [team slot 0, team slot 1]
-var _mascots: Array = [] # built bodies: [{root, swing, label, vel, flash}]
+var _mascots: Array = [] # built bodies: [{root, swing, pieces}]
+var _dropped_pieces: Array = [] # costume nodes knocked OFF, lying on the field
 var _mascot_t := 0.0
 var _trigger_team := -1
 var _winner_team := -1
@@ -111,6 +112,7 @@ func trigger_mascot_fight(team_idx: int) -> bool:
 	_winner_team = -1
 	_fight_banner_done = false
 	_brawl = MascotBrawl.new(_mascot_specs, _seed + 777 + mascot_fights_played * 131)
+	_reset_mascot_bodies()
 	_ensure_mascot_bodies()
 	# Mascots start on their own sidelines, at the frozen action's z.
 	var mid_z := 0.0
@@ -249,8 +251,13 @@ func _finish_fight() -> void:
 	_banner("%s WINS THE MASCOT FIGHT!" % String(
 		_mascot_specs[_winner_team].get("display_name", "?")).to_upper())
 	if _fight_hud != null:
-		_fight_hud.call("announce",
-			"K.O.!" if String(res["win_by"]) == "ko" else "DECISION",
+		var headline := "DECISION"
+		match String(res["win_by"]):
+			"ko":
+				headline = "K.O.!"
+			"reveal":
+				headline = "REVEAL FINISH!"
+		_fight_hud.call("announce", headline,
 			"%s takes it" % String(
 				_mascot_specs[_winner_team].get("display_name", "?")), true)
 	# The loser goes flat; the winner's celebration phase starts.
@@ -264,6 +271,8 @@ func _finish_fight() -> void:
 func _end_mascot_fight() -> void:
 	for m in _mascots:
 		(m["root"] as Node3D).visible = false
+	for n in _dropped_pieces:
+		(n as Node3D).visible = false
 	_set_bars_visible(false)
 	_banner("")
 	mascot_phase = ""
@@ -283,8 +292,65 @@ func _play_fight_event(ev: Dictionary) -> void:
 			dir.y = 0
 			_knockback[t] = dir.normalized() * 3.4 if dir.length() > 0.05 else Vector3.ZERO
 			(_mascots[t]["root"] as Node3D).position.y = 0.12
-		"ko", "decision":
+		"piece_loose":
+			# Knocked loose: the piece wobbles on its mount.
+			for n in _piece_nodes(ev):
+				(n as Node3D).rotation.z += 0.18
+			_costume_line(ev, "is knocked loose!")
+		"piece_hanging":
+			# Hanging by a thread: the piece droops on what's left of it.
+			for n in _piece_nodes(ev):
+				(n as Node3D).rotation.x += 0.55
+				(n as Node3D).position.y -= 0.08
+			_costume_line(ev, "hangs by a thread!")
+		"piece_off":
+			# OFF: the piece leaves the costume and drops on the field.
+			for n in _piece_nodes(ev):
+				_drop_piece(n as Node3D)
+			_costume_line(ev, "comes OFF!")
+		"revealed":
+			# Head + body are off: the performer stands revealed. Her
+			# model is the registry's performer slot (boss's pick);
+			# until it lands, the stripped costume frame carries the
+			# moment and the banner calls it.
+			_banner("THE COSTUME IS STRIPPED — THE PERFORMER IS REVEALED!")
+			print("[MascotFight] performer revealed on ",
+				String(_mascot_specs[int(ev.get("target", 0))].get("display_name", "?")))
+		"ko", "decision", "reveal_finish":
 			pass # _finish_fight narrates it
+
+## The built nodes for one costume event's piece (registry piece id on
+## the event's target mascot). [] when the body carries no such piece.
+func _piece_nodes(ev: Dictionary) -> Array:
+	var t := int(ev.get("target", -1))
+	if t < 0 or t >= _mascots.size():
+		return []
+	var pieces: Dictionary = _mascots[t].get("pieces", {})
+	return pieces.get(String(ev.get("piece", "")), [])
+
+func _costume_line(ev: Dictionary, tail: String) -> void:
+	var t := int(ev.get("target", 0))
+	var line := "%s's %s %s" % [
+		String(_mascot_specs[t].get("display_name", "The mascot")),
+		String(ev.get("name", "costume piece")), tail]
+	print("[MascotFight] ", line)
+	if tm != null:
+		tm.log_lines.append("Mascot fight: " + line)
+
+## A knocked-off piece leaves the costume and lands on the field,
+## where it stays until the fight ends (cleanup in _end_mascot_fight;
+## bodies are rebuilt fresh for the next fight).
+func _drop_piece(n: Node3D) -> void:
+	if n == null or n.get_parent() == null:
+		return
+	var gt := n.global_transform
+	n.get_parent().remove_child(n)
+	add_child(n)
+	n.global_transform = gt
+	n.position.y = 0.12
+	n.rotation = Vector3(randf_range(-0.6, 0.6), randf_range(0.0, PI),
+		randf_range(-0.6, 0.6))
+	_dropped_pieces.append(n)
 
 # ---------------------------------------------------------------- momentum
 
@@ -313,6 +379,20 @@ func _ensure_mascot_bodies() -> void:
 	for m in _mascots:
 		add_child(m["root"])
 		(m["root"] as Node3D).visible = false
+
+## Every fight starts in whole costumes: last fight's drooped/dropped
+## pieces and flattened loser are discarded and the primitive bodies
+## are rebuilt fresh (they are cheap; the official models, when they
+## land, reset through their own rest pose the same way).
+func _reset_mascot_bodies() -> void:
+	for m in _mascots:
+		var r := m.get("root", null) as Node3D
+		if r != null:
+			r.queue_free()
+	_mascots = []
+	for n in _dropped_pieces:
+		(n as Node3D).queue_free()
+	_dropped_pieces = []
 
 func _mat(color: Color, emission := 0.0) -> StandardMaterial3D:
 	var m := StandardMaterial3D.new()
@@ -357,12 +437,12 @@ func _build_pumpkin_head() -> Dictionary:
 	var cloth := _mat(Color(0.13, 0.10, 0.16))
 	var torso := BoxMesh.new()
 	torso.size = Vector3(0.62, 0.95, 0.36)
-	_part(root, torso, coat, Vector3(0, 1.08, 0))
+	var torso_n := _part(root, torso, coat, Vector3(0, 1.08, 0))
 	var skirt := CylinderMesh.new()
 	skirt.top_radius = 0.30
 	skirt.bottom_radius = 0.48
 	skirt.height = 0.55
-	_part(root, skirt, coat, Vector3(0, 0.48, 0))
+	var skirt_n := _part(root, skirt, coat, Vector3(0, 0.48, 0))
 	for side in [-1.0, 1.0]:
 		var leg := CylinderMesh.new()
 		leg.top_radius = 0.09
@@ -388,7 +468,7 @@ func _build_pumpkin_head() -> Dictionary:
 	arm_l.top_radius = 0.07
 	arm_l.bottom_radius = 0.06
 	arm_l.height = 0.72
-	_part(root, arm_l, coat, Vector3(-0.42, 1.12, 0), Vector3(0, 0, 0.25))
+	var arm_l_n := _part(root, arm_l, coat, Vector3(-0.42, 1.12, 0), Vector3(0, 0, 0.25))
 	var swing := Node3D.new()
 	swing.position = Vector3(0.38, 1.48, 0)
 	root.add_child(swing)
@@ -396,7 +476,7 @@ func _build_pumpkin_head() -> Dictionary:
 	arm_r.top_radius = 0.07
 	arm_r.bottom_radius = 0.06
 	arm_r.height = 0.62
-	_part(swing, arm_r, coat, Vector3(0.10, -0.26, 0), Vector3(0, 0, -0.35))
+	var arm_r_n := _part(swing, arm_r, coat, Vector3(0.10, -0.26, 0), Vector3(0, 0, -0.35))
 	var pumpkin := SphereMesh.new()
 	pumpkin.radius = 0.36
 	pumpkin.height = 0.62
@@ -417,7 +497,11 @@ func _build_pumpkin_head() -> Dictionary:
 	stem.height = 0.16
 	_part(pk, stem, _mat(Color(0.16, 0.25, 0.08)), Vector3(0, 0.36, 0), Vector3(0.3, 0, 0.2))
 	_mascot_label(root, "PUMPKIN HEAD", 2.15)
-	return {"root": root, "swing": swing}
+	# Costume piece map (registry ids in mascot_roster.json): the scene
+	# plays MascotCostumeDamage's staged events back on these nodes.
+	return {"root": root, "swing": swing, "pieces": {
+		"pumpkin": [pk], "coat": [torso_n, skirt_n],
+		"gloves": [arm_l_n, arm_r_n]}}
 
 ## The HellHounds' mascot: Bones, the skeleton dog off the main logo —
 ## horned skull, ribcage, bone legs and tail, hellfire eyes. The head
@@ -429,13 +513,14 @@ func _build_bones() -> Dictionary:
 	var spine := CapsuleMesh.new()
 	spine.radius = 0.16
 	spine.height = 1.05
-	_part(root, spine, bone, Vector3(0, 0.80, -0.05), Vector3(PI * 0.5, 0, 0))
+	var spine_n := _part(root, spine, bone, Vector3(0, 0.80, -0.05), Vector3(PI * 0.5, 0, 0))
 	# Ribcage: three hoops around the spine.
+	var ribs: Array = []
 	for k in 3:
 		var rib := TorusMesh.new()
 		rib.inner_radius = 0.20
 		rib.outer_radius = 0.27
-		_part(root, rib, bone, Vector3(0, 0.80, 0.18 - 0.2 * float(k)))
+		ribs.append(_part(root, rib, bone, Vector3(0, 0.80, 0.18 - 0.2 * float(k))))
 	# Legs + paws.
 	for sx in [-1.0, 1.0]:
 		for sz in [-1.0, 1.0]:
@@ -448,14 +533,15 @@ func _build_bones() -> Dictionary:
 			paw.size = Vector3(0.13, 0.07, 0.2)
 			_part(root, paw, bone, Vector3(0.20 * sx, 0.035, 0.28 * sz + 0.03))
 	# Tail: three bone segments curling up at the back.
+	var tail_segs: Array = []
 	var tail_base := Vector3(0, 0.88, -0.55)
 	for k in 3:
 		var seg := CylinderMesh.new()
 		seg.top_radius = 0.04
 		seg.bottom_radius = 0.045
 		seg.height = 0.22
-		_part(root, seg, bone, tail_base + Vector3(0, 0.09 * float(k), -0.1 * float(k)),
-			Vector3(-0.7 - 0.25 * float(k), 0, 0))
+		tail_segs.append(_part(root, seg, bone, tail_base + Vector3(0, 0.09 * float(k), -0.1 * float(k)),
+			Vector3(-0.7 - 0.25 * float(k), 0, 0)))
 	# Head group (the swing): neck, skull, snout, horns, fire eyes.
 	var head := Node3D.new()
 	head.position = Vector3(0, 0.92, 0.52)
@@ -491,7 +577,9 @@ func _build_bones() -> Dictionary:
 		fire.height = 0.056
 		_part(head, fire, _mat(Color(1.0, 0.35, 0.05), 2.2), Vector3(0.10 * side, 0.18, 0.40))
 	_mascot_label(root, "BONES", 1.65)
-	return {"root": root, "swing": head}
+	# Costume piece map (registry ids in mascot_roster.json).
+	return {"root": root, "swing": head, "pieces": {
+		"skull": [head], "ribcage": [spine_n] + ribs, "tail": tail_segs}}
 
 func _run_mascot_toward(i: int, target: Vector3, delta: float, speed: float,
 		ignore_y := false) -> bool:

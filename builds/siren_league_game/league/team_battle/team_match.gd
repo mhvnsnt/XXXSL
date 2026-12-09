@@ -76,6 +76,27 @@ var _atk_ptr: Array = [0, 0] # per-team rotation pointer for attacking reps
 var _def_ptr: Array = [0, 0] # per-team rotation pointer for defending reps
 var _pairing: Dictionary = {} # the rep in play (set by start_rep)
 
+## Per-girl performance ledger (name -> {reps, scores, breaks, stops,
+## catches, crowd}). This is the feed LeagueGrowth prices match XP from
+## (LeagueData.record_match_growth): scores/breaks are the attacker's
+## plays, stops the defender's, catches her jump-ball wins, crowd the
+## pop her own plays drew. Team scores/crowd above stay the match's
+## bookkeeping; this ledger is per girl and add-only.
+var perf: Dictionary = {}
+
+func _perf_for(girl_name: String) -> Dictionary:
+	var p: Dictionary = perf.get(girl_name, {})
+	if p.is_empty():
+		p = {"reps": 0, "scores": 0, "breaks": 0, "stops": 0,
+			"catches": 0, "crowd": 0}
+		perf[girl_name] = p
+	return p
+
+## The ledger for one girl ({} when she never took a rep).
+func performance_of(girl_name: String) -> Dictionary:
+	var p: Dictionary = perf.get(girl_name, {})
+	return p.duplicate() if not p.is_empty() else {}
+
 func _init(lineups: Dictionary, stats: Dictionary, rng_seed: int = 0, fmt: String = "route") -> void:
 	format_id = fmt if FORMATS.has(fmt) else "route"
 	var spec: Dictionary = FORMATS[format_id]
@@ -131,6 +152,12 @@ func start_rep() -> Dictionary:
 		attacking_team = ((rep - 1) / swap_every) % 2
 	var atk := _next_girl(attacking_team, "attack")
 	var def := _next_girl(1 - attacking_team, "defense")
+	if not overtime:
+		# A regulation rep on the field counts for both girls in it.
+		var pa := _perf_for(String(atk.get("name", "?")))
+		pa["reps"] = int(pa["reps"]) + 1
+		var pd := _perf_for(String(def.get("name", "?")))
+		pd["reps"] = int(pd["reps"]) + 1
 	_pairing = {
 		"overtime": overtime,
 		"rep": rep,
@@ -161,11 +188,15 @@ func report_contact(outcome: String, detail: Dictionary = {}) -> void:
 	var def_name := String(_pairing["defender"].get("name", "?"))
 	var scorer := -1
 	var line := ""
+	var pa := _perf_for(atk_name)
+	var pd := _perf_for(def_name)
 	match outcome:
 		"slam", "dragdown":
 			scorer = def_team
 			scores[def_team] += 1
 			crowd[def_team] += int(detail.get("crowd_value", 1))
+			pd["stops"] = int(pd["stops"]) + 1
+			pd["crowd"] = int(pd["crowd"]) + int(detail.get("crowd_value", 1))
 			line = "Rep %d: %s stops %s — %s (hit force %d)" % [
 				rep, def_name, atk_name, outcome.to_upper(),
 				int(detail.get("hit_force", 0))]
@@ -173,12 +204,17 @@ func report_contact(outcome: String, detail: Dictionary = {}) -> void:
 			scorer = atk_team
 			scores[atk_team] += 1
 			crowd[atk_team] += int(detail.get("crowd_value", 2))
+			pa["breaks"] = int(pa["breaks"]) + 1
+			pa["scores"] = int(pa["scores"]) + 1
+			pa["crowd"] = int(pa["crowd"]) + int(detail.get("crowd_value", 2))
 			line = "Rep %d: %s breaks %s's tackle and scores (break force %d)" % [
 				rep, atk_name, def_name, int(detail.get("hit_force", 0))]
 		"score":
 			scorer = atk_team
 			scores[atk_team] += 1
 			crowd[atk_team] += 2
+			pa["scores"] = int(pa["scores"]) + 1
+			pa["crowd"] = int(pa["crowd"]) + 2
 			line = "Rep %d: %s beats %s clean and scores" % [rep, atk_name, def_name]
 		_:
 			return
@@ -233,10 +269,14 @@ func report_jump_ball(result: String) -> void:
 	var def_name := String(_pairing["defender"].get("name", "?"))
 	match result:
 		"catch":
+			var pc := _perf_for(atk_name)
+			pc["catches"] = int(pc["catches"]) + 1
 			log_lines.append("Jump ball %d: %s comes down with it — match" % [
 				ot_rep + 1, atk_name])
 			_finish(atk_team, "Overtime — jump ball")
 		"stop":
+			var ps := _perf_for(def_name)
+			ps["stops"] = int(ps["stops"]) + 1
 			log_lines.append("Jump ball %d: %s wins it for the defense — match" % [
 				ot_rep + 1, def_name])
 			_finish(def_team, "Overtime — jump ball")
@@ -278,4 +318,5 @@ func result() -> Dictionary:
 		"overtime": overtime,
 		"ot_reps": ot_rep,
 		"log": log_lines.duplicate(),
+		"perf": perf.duplicate(true),
 	}

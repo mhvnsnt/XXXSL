@@ -42,10 +42,16 @@ func _ready() -> void:
 			and int(specs[1].get("max_health", 0)) == 1000)
 	var brawl := MascotBrawl.new(specs, 1234)
 	var guard := 0
+	var saw_costume_event := false
 	while not brawl.over and guard < 60 * 60:
 		guard += 1
-		brawl.tick(1.0 / 60.0, 1.0) # planted in range: pure exchange
+		for ev in brawl.tick(1.0 / 60.0, 1.0): # planted in range: pure exchange
+			if String((ev as Dictionary).get("type", "")).begins_with("piece_"):
+				saw_costume_event = true
+	check("brawl emits costume-damage events", saw_costume_event)
 	var br := brawl.result()
+	check("brawl result carries both costume states",
+		(br.get("costumes", []) as Array).size() == 2)
 	check("seeded brawl ends", brawl.over, "by=" + String(br["win_by"]))
 	check("brawl has a winner", int(br["winner"]) >= 0, String(br["winner_id"]))
 	check("winner decided inside the cap", float(br["elapsed"]) <= MascotBrawl.TIME_CAP + 0.1,
@@ -103,6 +109,23 @@ func _process(_delta: float) -> void:
 		check("fight had a winner", int(res.get("winner", -1)) >= 0,
 			String(res.get("win_by", "")))
 		check("a mascot fight was played", _scene.mascot_fights_played == 1)
+		# Scene playback of costume events: the brawl's staged costume
+		# events must move the actual costume pieces on the field.
+		var pieces0: Dictionary = _scene._mascots[0].get("pieces", {})
+		check("pumpkin body carries its costume piece map",
+			pieces0.has("pumpkin") and pieces0.has("coat") and pieces0.has("gloves"),
+			str(pieces0.keys()))
+		if pieces0.has("pumpkin") and pieces0.has("coat"):
+			var pk = pieces0["pumpkin"][0]
+			_scene._play_fight_event({"type": "piece_off", "target": 0,
+				"piece": "pumpkin", "name": "the pumpkin head"})
+			check("piece_off drops the piece on the field",
+				pk.get_parent() == _scene and _scene._dropped_pieces.has(pk))
+			var coat = pieces0["coat"][0]
+			var rot_before: float = coat.rotation.x
+			_scene._play_fight_event({"type": "piece_hanging", "target": 0,
+				"piece": "coat", "name": "the horseman coat"})
+			check("piece_hanging droops the piece", coat.rotation.x > rot_before)
 		var crowd_after: int = int(_scene.tm.crowd[0]) + int(_scene.tm.crowd[1])
 		check("winner earned crowd pop (+3 total)",
 			crowd_after - _crowd_before >= 3,

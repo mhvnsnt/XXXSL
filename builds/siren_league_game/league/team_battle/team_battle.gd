@@ -113,6 +113,11 @@ var ladder_active := false
 var ladder_rung := 1
 var ladder_record := {"rung": 1, "wins": 0, "losses": 0, "best_rung": 1}
 var _ladder_counted := false
+var _growth_counted := false
+## The last match's growth settlement, for the final panel + tests:
+## [{girl, grew: {stat: points}, cap_break}] — filled once per match
+## by _settle_growth() (never for practice: no record kept, by design).
+var last_growth_report: Array = []
 
 func _ladder_load() -> void:
 	if FileAccess.file_exists(LADDER_PATH):
@@ -281,6 +286,8 @@ func _start_match() -> void:
 	tm = TeamMatch.new(_load_lineups(), stats, _seed, format_id)
 	_series_counted = false
 	_ladder_counted = false
+	_growth_counted = false
+	last_growth_report = []
 	_hud["menu"].visible = false
 	_hud["final"].visible = false
 	# _show_final hid the in-play HUD lines; a rematch/next match
@@ -1082,6 +1089,40 @@ func _show_jump_verdict() -> void:
 		"dead":
 			_banner("Nobody secures it — dead ball.")
 
+## Settle this match's growth: every girl in TeamMatch's per-girl
+## performance ledger is reported to LeagueData, which banks her XP,
+## grows her ratings toward her Potential ceilings, settles her
+## cap-breaker check, and saves custom_growth.json. Returns a one-line
+## summary for the final panel ("" only when there is nothing to
+## settle). The grown values are live immediately: the next match is
+## judged off effective lines (see _start_match), and team ratings
+## are computed from those same effective lines.
+func _settle_growth() -> String:
+	last_growth_report = []
+	var ld = get_node_or_null("/root/LeagueData")
+	if ld == null or tm == null:
+		return ""
+	var grew_lines: Array = []
+	for girl_name in tm.perf.keys():
+		var perf: Dictionary = tm.perf[girl_name]
+		if int(perf.get("reps", 0)) <= 0 and int(perf.get("catches", 0)) <= 0:
+			continue
+		var res: Dictionary = ld.record_match_growth(girl_name, perf)
+		last_growth_report.append({"girl": girl_name,
+			"grew": res.get("grew", {}),
+			"cap_break": String(res.get("cap_break", ""))})
+		var grew: Dictionary = res.get("grew", {})
+		for stat in grew.keys():
+			grew_lines.append("%s %s +%d" % [girl_name, stat, int(grew[stat])])
+		if String(res.get("cap_break", "")) != "":
+			grew_lines.append("%s CAP BREAK: %s ceiling +3" % [
+				girl_name, String(res["cap_break"])])
+	print("[TeamBattle] growth settled for ", last_growth_report.size(),
+		" girls; grew: ", grew_lines)
+	if grew_lines.is_empty():
+		return "Growth: XP banked (no rating points yet)"
+	return "Growth: " + ", ".join(PackedStringArray(grew_lines))
+
 func _show_final() -> void:
 	rep_phase = "finished"
 	var r := tm.result()
@@ -1133,9 +1174,20 @@ func _show_final() -> void:
 		_ladder_save()
 		if _hud.has("ladder_note"):
 			(_hud["ladder_note"] as Label).text = _ladder_text()
+	# Growth settlement (STATS decisions 4 + 6): the match's per-girl
+	# performance ledger becomes XP and bounded growth through
+	# LeagueData, persisted to custom_growth.json. Once per match;
+	# practice keeps no record, so it settles nothing.
+	var growth_line := ""
+	if not practice_mode and not _growth_counted:
+		_growth_counted = true
+		growth_line = _settle_growth()
 	if practice_mode:
 		ladder_line = "Practice duel — no record kept"
-	(_hud["final_series"] as Label).text = series_line if series_line != "" else ladder_line
+	var final_line := series_line if series_line != "" else ladder_line
+	if growth_line != "":
+		final_line = (final_line + "\n" + growth_line) if final_line != "" else growth_line
+	(_hud["final_series"] as Label).text = final_line
 	var nb := _hud["next_btn"] as Button
 	if ladder_active:
 		nb.text = "NEXT RUNG %d" % ladder_rung

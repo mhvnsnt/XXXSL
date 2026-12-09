@@ -1,0 +1,32 @@
+{
+  "original_filename": "lilith-rework-records.tar",
+  "total_size_bytes": 82780160,
+  "sha256": "829571d7f27e07073c6dcfce72746c44738e2e60eb59e2e4d4122b775d55c1be",
+  "piece_size_bytes": 20971520,
+  "piece_count": 4,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "c64f6f26af68e031a5e103870bb01c6da3b3826f365f1c269d4f9d2ba8a449e4"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "3e220b4d8eef46bff281940e7d8c0065597c4708aa219d790264fb7820bc53e3"
+    },
+    {
+      "name": "piece-002",
+      "size": 20971520,
+      "sha256": "7743f23acf5e613ca283d212ac093895acb810ef7343e880fdb819f5e020e850"
+    },
+    {
+      "name": "piece-003",
+      "size": 19865600,
+      "sha256": "da757bf46c5720437ad12d02720208eea58a089ee9a4747f6e00a1977ac4b527"
+    }
+  ],
+  "reassemble": "cat piece-* > lilith-rework-records.tar",
+  "landed": "2026-12-09",
+  "what": "Tar of the lilith-rework acquisition folder residue: inspect scripts/logs, tex-small downscaled texture set, and lilith_rework_d0.blend1 backup (the .blend itself landed as lilith-rework-d0-blend slug)"
+}

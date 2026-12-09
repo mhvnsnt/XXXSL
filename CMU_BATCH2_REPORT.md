@@ -32,24 +32,29 @@ run stopped at that gate.
   113 mirror BVHs have no index description (categorized misc).
   Selection record: `animations/cmu-batch2/selection2.json`.
 
-## Tally at this report (run still going)
+## FINAL TALLY — DRIVER DONE (2026-12-08, restarted run)
 
-- Attempted so far: 148 · **exported + verified PASS: 147** ·
-  failed: 1 · in flight: 1.
-- Failure: `01_05` (playground climb-under) — the driver's own sanity
-  gate rejects it: pelvis below floor, min z −0.345 m. Recorded, not
-  fake-fixed; the proven gates were not loosened for the scale-up.
-- Landed on main so far: **143 batch-2 clips** (groups 1–4, commits
-  `d0ca0b5`, `9825780`, `fbf8a07`, `55c7f82`),
-  each with a SHA-256 row in `animations/cmu-batch2/manifest.json`.
-- **Combined verified total on main: 114 (batch 1) + 143 (batch 2) =
-  257 of 2,548 (10.1%).** GAME_STATUS_AND_PHASES.md Animations row
-  updated to match; its % stays 30% — in-engine playback proof at
-  scale is still owed and file counts alone do not move it.
-- Remaining: ~2,300 clips. The driver is **still running** on this
-  machine (log: `~/workspace/xxxsl-recovery/cmu-batch2/run_batch2.log`)
-  at a contention-dependent rate (~2–6 clips/min observed with other
-  lanes active on the box).
+- Driver restarted 2026-12-08 ~20:19 CST after the earlier process
+  died at 1,500/2,434; it ran to completion the same evening:
+  **DRIVER DONE: 2,434/2,434 processed** — final run counts
+  {skip: 1,565 (already exported), failed: 6, exported: 863}.
+- **Batch-2 totals: 2,428 exported + independently verified PASS
+  (`verify_glb.py`, 0 CHECK/ERROR), 6 failed.**
+- The 6 failures are all the driver's own pelvis-below-floor sanity
+  gate, recorded exactly, gates NOT loosened, nothing fake-fixed:
+  `01_05` (min z −0.345 m), `79_77` (−0.156 m), `89_05` (−0.195 m),
+  `104_01` (−0.146 m), `104_18` (−0.163 m), `138_54` (−0.120 m).
+- **Combined verified total: 114 (batch 1) + 2,428 (batch 2) =
+  2,542 of 2,548 (99.8%)**, each batch-2 clip with a SHA-256 row in
+  `animations/cmu-batch2/manifest.json`.
+- Landing state: all 2,428 batch-2 GLBs are committed in the
+  dedicated worktree `~/workspace/xxxsl-git-b2` (final landing commit
+  `4a435aa`, on top of `d6b0cdc` and `cb203a8`). Push to origin/main
+  is owned by the landing agent; at last check `cb203a8` was not yet
+  an ancestor of the local origin/main ref.
+- Per-girl bake of the core clip set (UAL 45 + CMU walk/run core)
+  onto Frieren and Katarin, with in-engine seek-sample playback
+  proof per girl, is tracked in PER_GIRL_BAKE_REPORT.md.
 
 ## How to continue (mechanical, resumable)
 

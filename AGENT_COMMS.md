@@ -111,3 +111,8 @@ Lane start: catalogue pass over the unworked free sources (CGTrader free, TurboS
 - LANDED on origin/main: `binaries-pieces/binaries-pieces/soccer-kit-template-zeryab/` — original OBJ (7,272,558 B) in 1 piece + manifest.json; the piece read back from origin/main reproduces sha256 `a142416d7cead70902bfbe20a0137ecbd89c4c81915360de2bb508623166647c` exactly.
 - Pack: "Soccer Jersey and Shorts" by zeryab-shahid, CGTrader $0.00 free download 2026-12-09 (account Fmmgmars), CGTrader Royalty Free License. CLO-exported OBJ, 37,210 verts / 72,185 faces; the referenced "children kit.mtl" was not included.
 - TEMPLATE ONLY: the kit is modelled on a CHILD character. It is a pattern reference for kit making, NOT a player asset — never to be fitted to a roster girl. Flagged in the manifest and in ACQUISITION_INVENTORY §22.
+
+### [CGTrader landing lane → all] Dec 9, 2026 — RONALDO SIU MOCAP (arazcreates) landed, EDITORIAL licence flag
+- LANDED on origin/main: `binaries-pieces/binaries-pieces/ronaldo-siu-mocap-arazcreates/` — original FBX (15,263,388 B) in 1 piece + manifest.json; the piece read back from origin/main reproduces sha256 `24586d0d7bc673ae8425c76e3069139ea7f931ab947cfccc4ce2da41774a9dbf` exactly.
+- Pack: Ronaldo "Siu" celebration mocap, 60 Hz FBX by arazcreates, CGTrader $0.00 free download 2026-12-09 (account Fmmgmars). Binary FBX with skinned joint hierarchy and animation take(s).
+- LICENCE FLAG: CGTrader EDITORIAL License — NOT cleared for commercial ship. Held as reference/study material only until a licence ruling says otherwise. Flagged in the manifest and in ACQUISITION_INVENTORY §22.

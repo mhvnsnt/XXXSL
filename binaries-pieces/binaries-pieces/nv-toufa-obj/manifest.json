@@ -1,0 +1,42 @@
+{
+  "original_filename": "nv_toufa.obj",
+  "total_size_bytes": 122710903,
+  "sha256": "1d6c71dd76c84d4df5685c8053aa995b26f13737440dbd3f22cb30a2e5348e84",
+  "piece_size_bytes": 20971520,
+  "piece_count": 6,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "cabd2d5c95513214664dff0363fa670d1ce12a4e799be8269f5ed1b6159e5106"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "b3c14a8371c88241e9adf81eebd5325b038682c57ce13f562a40de4047f694fe"
+    },
+    {
+      "name": "piece-002",
+      "size": 20971520,
+      "sha256": "4f375766f751bfc20dd8e531c8f174f07f22da545e8d98fa46fb475ca2cdc766"
+    },
+    {
+      "name": "piece-003",
+      "size": 20971520,
+      "sha256": "ce1e9db0c8df9c9bf2c29c4efaedd19b6a3dc4960662af1431bb00d1d57fe272"
+    },
+    {
+      "name": "piece-004",
+      "size": 20971520,
+      "sha256": "ec03db0d026839b72b0e22c37ea108e104759b6dfc87465ed7b82032e7a85e0c"
+    },
+    {
+      "name": "piece-005",
+      "size": 17853303,
+      "sha256": "b2c7f5f1b0ed60d4c1769c011a74930f700db0039cc5e9bda27321de3a3ca6f7"
+    }
+  ],
+  "reassemble": "cat piece-* > nv_toufa.obj",
+  "landed": "2026-12-09",
+  "what": "nv_toufa.obj (122 MB OBJ, downloaded Dec 9 2026); snapshot landing, local copy left for the acquiring lane"
+}

@@ -1,0 +1,27 @@
+{
+  "original_filename": "Blend.rar",
+  "total_size_bytes": 62292547,
+  "sha256": "6cf9f264578130f48612c730d04c5e5878128d6cc182f5d304272e8b932e78ab",
+  "piece_size_bytes": 20971520,
+  "piece_count": 3,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "9d929296e6b09b7a76be350784d4c54e4ec8ee1f9a1a820d4b8aeca5c93c45dc"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "52d299f4890ec290e37c48cb42e33da21bc1de8379d8ccc76ef02615f4a92b75"
+    },
+    {
+      "name": "piece-002",
+      "size": 20349507,
+      "sha256": "9d5046c2ffc44124eea96cb1a446a9d9ffb68a155e7972b8de5046c302ed3419"
+    }
+  ],
+  "reassemble": "cat piece-* > Blend.rar",
+  "landed": "2026-12-09",
+  "what": "Blend.rar, downloaded Dec 9 2026 (sess-593410722); contents not yet identified by the acquiring lane. Snapshot landing, local copy left in place"
+}

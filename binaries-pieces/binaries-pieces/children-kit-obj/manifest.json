@@ -1,0 +1,17 @@
+{
+  "original_filename": "children_kit.obj",
+  "total_size_bytes": 7272558,
+  "sha256": "a142416d7cead70902bfbe20a0137ecbd89c4c81915360de2bb508623166647c",
+  "piece_size_bytes": 20971520,
+  "piece_count": 1,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 7272558,
+      "sha256": "a142416d7cead70902bfbe20a0137ecbd89c4c81915360de2bb508623166647c"
+    }
+  ],
+  "reassemble": "cat piece-* > children_kit.obj",
+  "landed": "2026-12-09",
+  "what": "children_kit.obj (downloaded Dec 9 2026); snapshot landing, local copy left for the acquiring lane"
+}

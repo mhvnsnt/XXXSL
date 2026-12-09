@@ -1,0 +1,1463 @@
+{
+ "bones": [
+  {
+   "name": "master",
+   "parent": null
+  },
+  {
+   "name": "hip",
+   "parent": "master"
+  },
+  {
+   "name": "pelvis",
+   "parent": "hip"
+  },
+  {
+   "name": "Genitals",
+   "parent": "pelvis"
+  },
+  {
+   "name": "Anus",
+   "parent": "pelvis"
+  },
+  {
+   "name": "legSocket.L",
+   "parent": "pelvis"
+  },
+  {
+   "name": "kneePoleA.L",
+   "parent": "legSocket.L"
+  },
+  {
+   "name": "legSocket.R",
+   "parent": "pelvis"
+  },
+  {
+   "name": "kneePoleA.R",
+   "parent": "legSocket.R"
+  },
+  {
+   "name": "Anus_open",
+   "parent": "pelvis"
+  },
+  {
+   "name": "Vagina_open",
+   "parent": "pelvis"
+  },
+  {
+   "name": "DEF-spine",
+   "parent": "hip"
+  },
+  {
+   "name": "DEF-spine-1",
+   "parent": "DEF-spine"
+  },
+  {
+   "name": "DEF-chest",
+   "parent": "DEF-spine-1"
+  },
+  {
+   "name": "DEF-chest-1",
+   "parent": "DEF-chest"
+  },
+  {
+   "name": "clavicle.L",
+   "parent": "DEF-chest-1"
+  },
+  {
+   "name": "armSocket.L",
+   "parent": "clavicle.L"
+  },
+  {
+   "name": "elbowPoleA.L",
+   "parent": "armSocket.L"
+  },
+  {
+   "name": "clavicle.R",
+   "parent": "DEF-chest-1"
+  },
+  {
+   "name": "armSocket.R",
+   "parent": "clavicle.R"
+  },
+  {
+   "name": "elbowPoleA.R",
+   "parent": "armSocket.R"
+  },
+  {
+   "name": "neck",
+   "parent": "DEF-chest-1"
+  },
+  {
+   "name": "neck-1",
+   "parent": "neck"
+  },
+  {
+   "name": "head",
+   "parent": "neck-1"
+  },
+  {
+   "name": "upperTeeth",
+   "parent": "head"
+  },
+  {
+   "name": "lowerJaw",
+   "parent": "head"
+  },
+  {
+   "name": "lowerTeeth",
+   "parent": "lowerJaw"
+  },
+  {
+   "name": "tongue01",
+   "parent": "lowerTeeth"
+  },
+  {
+   "name": "tongue02",
+   "parent": "tongue01"
+  },
+  {
+   "name": "tongue03",
+   "parent": "tongue02"
+  },
+  {
+   "name": "tongue04",
+   "parent": "tongue03"
+  },
+  {
+   "name": "ik_tongue01",
+   "parent": "lowerTeeth"
+  },
+  {
+   "name": "ik_tongue02",
+   "parent": "lowerTeeth"
+  },
+  {
+   "name": "ik_tongue03",
+   "parent": "lowerTeeth"
+  },
+  {
+   "name": "ik_tongue04",
+   "parent": "lowerTeeth"
+  },
+  {
+   "name": "tongue",
+   "parent": "lowerTeeth"
+  },
+  {
+   "name": "lowerFaceRig",
+   "parent": "lowerJaw"
+  },
+  {
+   "name": "nasolabialLower.L",
+   "parent": "lowerFaceRig"
+  },
+  {
+   "name": "nasolabialLower.R",
+   "parent": "lowerFaceRig"
+  },
+  {
+   "name": "nasolabialMouthCorner.L",
+   "parent": "lowerFaceRig"
+  },
+  {
+   "name": "nasolabialMouthCorner.R",
+   "parent": "lowerFaceRig"
+  },
+  {
+   "name": "lipCorner.L",
+   "parent": "lowerFaceRig"
+  },
+  {
+   "name": "lipLowerOuter.L",
+   "parent": "lowerFaceRig"
+  },
+  {
+   "name": "lipLowerInner.L",
+   "parent": "lowerFaceRig"
+  },
+  {
+   "name": "lipLowerMiddle",
+   "parent": "lowerFaceRig"
+  },
+  {
+   "name": "lipLowerInner.R",
+   "parent": "lowerFaceRig"
+  },
+  {
+   "name": "lipLowerOuter.R",
+   "parent": "lowerFaceRig"
+  },
+  {
+   "name": "lipCorner.R",
+   "parent": "lowerFaceRig"
+  },
+  {
+   "name": "lipBelow",
+   "parent": "lowerFaceRig"
+  },
+  {
+   "name": "chin",
+   "parent": "lowerFaceRig"
+  },
+  {
+   "name": "cheekLower.L",
+   "parent": "lowerFaceRig"
+  },
+  {
+   "name": "cheekLower.R",
+   "parent": "lowerFaceRig"
+  },
+  {
+   "name": "belowJaw",
+   "parent": "lowerFaceRig"
+  },
+  {
+   "name": "jawClench.L",
+   "parent": "lowerFaceRig"
+  },
+  {
+   "name": "jawClench.R",
+   "parent": "lowerFaceRig"
+  },
+  {
+   "name": "upperFaceRig",
+   "parent": "head"
+  },
+  {
+   "name": "browInner.R",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "browMid.R",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "browOuter.R",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "browInner.L",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "browMid.L",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "browOuter.L",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "centerBrow",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "midNoseBridge",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "lEyelidInner(drv)",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "lEyelidUpperInner(drv)",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "lEyelidUpper(drv)",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "lEyelidUpperOuter(drv)",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "lEyelidOuter(drv)",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "lEyelidLowerOuter(drv)",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "lEyelidLower(drv)",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "lEyelidLowerInner(drv)",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "rEyelidInner(drv)",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "rEyelidUpperInner(drv)",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "rEyelidUpper(drv)",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "rEyelidUpperOuter(drv)",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "rEyelidOuter(drv)",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "rEyelidLowerOuter(drv)",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "rEyelidLower(drv)",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "rEyelidLowerInner(drv)",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "squintInner.L",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "squintOuter.L",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "squintInner.R",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "squintOuter.R",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "cheekUpper.L",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "cheekUpper.R",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "nose",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "nostril.L",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "nostril.R",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "lipBelowNose.L",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "lipBelowNose.R",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "lipNasolabialCrease.L",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "lipNasolabialCrease.R",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "nasolabialUpper.L",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "nasolabialUpper.R",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "nasolabialMiddle.L",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "nasolabialMiddle.R",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "lipUpperMiddle",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "lipUpperOuter.L",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "lipUpperInner.L",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "lipUpperInner.R",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "lipUpperOuter.R",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "eyelidInner.L",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "eyelidUpperInner.L",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "eyelidUpper.L",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "eyelidUpperOuter.L",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "eyelidOuter.L",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "eyelidLowerOuter.L",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "eyelidLower.L",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "eyelidLowerInner.L",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "eyelidInner.R",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "eyelidUpperInner.R",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "eyelidUpper.R",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "eyelidUpperOuter.R",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "eyelidOuter.R",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "eyelidLowerOuter.R",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "eyelidLower.R",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "eyelidLowerInner.R",
+   "parent": "upperFaceRig"
+  },
+  {
+   "name": "eye.L",
+   "parent": "head"
+  },
+  {
+   "name": "eye.R",
+   "parent": "head"
+  },
+  {
+   "name": "ear.L",
+   "parent": "head"
+  },
+  {
+   "name": "ear.R",
+   "parent": "head"
+  },
+  {
+   "name": "eye.L(drv)",
+   "parent": "head"
+  },
+  {
+   "name": "eye.R(drv)",
+   "parent": "head"
+  },
+  {
+   "name": "gaze0",
+   "parent": "head"
+  },
+  {
+   "name": "neckhead",
+   "parent": "DEF-chest-1"
+  },
+  {
+   "name": "lPectoral(drv)",
+   "parent": "DEF-chest"
+  },
+  {
+   "name": "rPectoral(drv)",
+   "parent": "DEF-chest"
+  },
+  {
+   "name": "pectoral.L",
+   "parent": "DEF-chest"
+  },
+  {
+   "name": "pectoral.R",
+   "parent": "DEF-chest"
+  },
+  {
+   "name": "MCH-back",
+   "parent": "hip"
+  },
+  {
+   "name": "back",
+   "parent": "hip"
+  },
+  {
+   "name": "REV-back",
+   "parent": "back"
+  },
+  {
+   "name": "MCH-spine",
+   "parent": "hip"
+  },
+  {
+   "name": "spine",
+   "parent": "MCH-spine"
+  },
+  {
+   "name": "MCH-spine-1",
+   "parent": "spine"
+  },
+  {
+   "name": "spine-1",
+   "parent": "MCH-spine-1"
+  },
+  {
+   "name": "MCH-chest",
+   "parent": "spine-1"
+  },
+  {
+   "name": "chest",
+   "parent": "MCH-chest"
+  },
+  {
+   "name": "MCH-chest-1",
+   "parent": "chest"
+  },
+  {
+   "name": "chest-1",
+   "parent": "MCH-chest-1"
+  },
+  {
+   "name": "arm_parent.L",
+   "parent": "hip"
+  },
+  {
+   "name": "upper_arm.L",
+   "parent": "arm_parent.L"
+  },
+  {
+   "name": "forearm.L",
+   "parent": "upper_arm.L"
+  },
+  {
+   "name": "hand.L",
+   "parent": "forearm.L"
+  },
+  {
+   "name": "hand0.L",
+   "parent": "hand.L"
+  },
+  {
+   "name": "thumb.01.L",
+   "parent": "hand0.L"
+  },
+  {
+   "name": "thumb.02.L",
+   "parent": "thumb.01.L"
+  },
+  {
+   "name": "thumb.03.L",
+   "parent": "thumb.02.L"
+  },
+  {
+   "name": "palm_index.L",
+   "parent": "hand0.L"
+  },
+  {
+   "name": "f_index.01.L",
+   "parent": "palm_index.L"
+  },
+  {
+   "name": "f_index.02.L",
+   "parent": "f_index.01.L"
+  },
+  {
+   "name": "f_index.03.L",
+   "parent": "f_index.02.L"
+  },
+  {
+   "name": "index.L",
+   "parent": "palm_index.L"
+  },
+  {
+   "name": "palm_middle.L",
+   "parent": "hand0.L"
+  },
+  {
+   "name": "f_middle.01.L",
+   "parent": "palm_middle.L"
+  },
+  {
+   "name": "f_middle.02.L",
+   "parent": "f_middle.01.L"
+  },
+  {
+   "name": "f_middle.03.L",
+   "parent": "f_middle.02.L"
+  },
+  {
+   "name": "middle.L",
+   "parent": "palm_middle.L"
+  },
+  {
+   "name": "palm_ring.L",
+   "parent": "hand0.L"
+  },
+  {
+   "name": "f_ring.01.L",
+   "parent": "palm_ring.L"
+  },
+  {
+   "name": "f_ring.02.L",
+   "parent": "f_ring.01.L"
+  },
+  {
+   "name": "f_ring.03.L",
+   "parent": "f_ring.02.L"
+  },
+  {
+   "name": "ring.L",
+   "parent": "palm_ring.L"
+  },
+  {
+   "name": "palm_pinky.L",
+   "parent": "hand0.L"
+  },
+  {
+   "name": "f_pinky.01.L",
+   "parent": "palm_pinky.L"
+  },
+  {
+   "name": "f_pinky.02.L",
+   "parent": "f_pinky.01.L"
+  },
+  {
+   "name": "f_pinky.03.L",
+   "parent": "f_pinky.02.L"
+  },
+  {
+   "name": "pinky.L",
+   "parent": "palm_pinky.L"
+  },
+  {
+   "name": "fingers.L",
+   "parent": "hand0.L"
+  },
+  {
+   "name": "thumb.ik.L",
+   "parent": "fingers.L"
+  },
+  {
+   "name": "index.ik.L",
+   "parent": "fingers.L"
+  },
+  {
+   "name": "middle.ik.L",
+   "parent": "fingers.L"
+  },
+  {
+   "name": "ring.ik.L",
+   "parent": "fingers.L"
+  },
+  {
+   "name": "pinky.ik.L",
+   "parent": "fingers.L"
+  },
+  {
+   "name": "thumb.L",
+   "parent": "hand0.L"
+  },
+  {
+   "name": "forearm.bend.L",
+   "parent": "upper_arm.L"
+  },
+  {
+   "name": "forearm.twist.L",
+   "parent": "forearm.bend.L"
+  },
+  {
+   "name": "upper_arm.bend.L",
+   "parent": "arm_parent.L"
+  },
+  {
+   "name": "upper_arm.twist.L",
+   "parent": "upper_arm.bend.L"
+  },
+  {
+   "name": "upper_arm.fk.L",
+   "parent": "arm_parent.L"
+  },
+  {
+   "name": "forearm.fk.L",
+   "parent": "upper_arm.fk.L"
+  },
+  {
+   "name": "hand.fk.L",
+   "parent": "forearm.fk.L"
+  },
+  {
+   "name": "upper_arm.ik.L",
+   "parent": "arm_parent.L"
+  },
+  {
+   "name": "forearm.ik.L",
+   "parent": "upper_arm.ik.L"
+  },
+  {
+   "name": "forearm.ik.twist.L",
+   "parent": "forearm.ik.L"
+  },
+  {
+   "name": "hand0.ik.L",
+   "parent": "forearm.ik.twist.L"
+  },
+  {
+   "name": "upper_arm.ik.twist.L",
+   "parent": "upper_arm.ik.L"
+  },
+  {
+   "name": "elbow.link.L",
+   "parent": "upper_arm.ik.L"
+  },
+  {
+   "name": "elbowPoleP.L",
+   "parent": "arm_parent.L"
+  },
+  {
+   "name": "elbow.pt.ik.L",
+   "parent": "elbowPoleP.L"
+  },
+  {
+   "name": "leg_parent.L",
+   "parent": "hip"
+  },
+  {
+   "name": "thigh.L",
+   "parent": "leg_parent.L"
+  },
+  {
+   "name": "shin.L",
+   "parent": "thigh.L"
+  },
+  {
+   "name": "foot.L",
+   "parent": "shin.L"
+  },
+  {
+   "name": "tarsal.L",
+   "parent": "foot.L"
+  },
+  {
+   "name": "toe.L",
+   "parent": "tarsal.L"
+  },
+  {
+   "name": "small_toe_4.01.L",
+   "parent": "toe.L"
+  },
+  {
+   "name": "small_toe_4.02.L",
+   "parent": "small_toe_4.01.L"
+  },
+  {
+   "name": "small_toe_3.01.L",
+   "parent": "toe.L"
+  },
+  {
+   "name": "small_toe_3.02.L",
+   "parent": "small_toe_3.01.L"
+  },
+  {
+   "name": "small_toe_2.01.L",
+   "parent": "toe.L"
+  },
+  {
+   "name": "small_toe_2.02.L",
+   "parent": "small_toe_2.01.L"
+  },
+  {
+   "name": "small_toe_1.01.L",
+   "parent": "toe.L"
+  },
+  {
+   "name": "small_toe_1.02.L",
+   "parent": "small_toe_1.01.L"
+  },
+  {
+   "name": "big_toe.01.L",
+   "parent": "toe.L"
+  },
+  {
+   "name": "big_toe.02.L",
+   "parent": "big_toe.01.L"
+  },
+  {
+   "name": "toe.marker.L",
+   "parent": "toe.L"
+  },
+  {
+   "name": "ball.marker.L",
+   "parent": "foot.L"
+  },
+  {
+   "name": "heel.marker.L",
+   "parent": "foot.L"
+  },
+  {
+   "name": "thigh.bend.L",
+   "parent": "leg_parent.L"
+  },
+  {
+   "name": "thigh.twist.L",
+   "parent": "thigh.bend.L"
+  },
+  {
+   "name": "thigh.fk.L",
+   "parent": "leg_parent.L"
+  },
+  {
+   "name": "shin.fk.L",
+   "parent": "thigh.fk.L"
+  },
+  {
+   "name": "foot.fk.L",
+   "parent": "shin.fk.L"
+  },
+  {
+   "name": "toe.fk.L",
+   "parent": "foot.fk.L"
+  },
+  {
+   "name": "toe.inv.fk.L",
+   "parent": "toe.fk.L"
+  },
+  {
+   "name": "foot.inv.fk.L",
+   "parent": "foot.fk.L"
+  },
+  {
+   "name": "thigh.ik.L",
+   "parent": "leg_parent.L"
+  },
+  {
+   "name": "shin.ik.L",
+   "parent": "thigh.ik.L"
+  },
+  {
+   "name": "shin.ik.twist.L",
+   "parent": "shin.ik.L"
+  },
+  {
+   "name": "thigh.ik.twist.L",
+   "parent": "thigh.ik.L"
+  },
+  {
+   "name": "knee.link.L",
+   "parent": "thigh.ik.L"
+  },
+  {
+   "name": "kneePoleP.L",
+   "parent": "hip"
+  },
+  {
+   "name": "knee.pt.ik.L",
+   "parent": "kneePoleP.L"
+  },
+  {
+   "name": "arm_parent.R",
+   "parent": "hip"
+  },
+  {
+   "name": "upper_arm.R",
+   "parent": "arm_parent.R"
+  },
+  {
+   "name": "forearm.R",
+   "parent": "upper_arm.R"
+  },
+  {
+   "name": "hand.R",
+   "parent": "forearm.R"
+  },
+  {
+   "name": "hand0.R",
+   "parent": "hand.R"
+  },
+  {
+   "name": "thumb.01.R",
+   "parent": "hand0.R"
+  },
+  {
+   "name": "thumb.02.R",
+   "parent": "thumb.01.R"
+  },
+  {
+   "name": "thumb.03.R",
+   "parent": "thumb.02.R"
+  },
+  {
+   "name": "palm_index.R",
+   "parent": "hand0.R"
+  },
+  {
+   "name": "f_index.01.R",
+   "parent": "palm_index.R"
+  },
+  {
+   "name": "f_index.02.R",
+   "parent": "f_index.01.R"
+  },
+  {
+   "name": "f_index.03.R",
+   "parent": "f_index.02.R"
+  },
+  {
+   "name": "index.R",
+   "parent": "palm_index.R"
+  },
+  {
+   "name": "palm_middle.R",
+   "parent": "hand0.R"
+  },
+  {
+   "name": "f_middle.01.R",
+   "parent": "palm_middle.R"
+  },
+  {
+   "name": "f_middle.02.R",
+   "parent": "f_middle.01.R"
+  },
+  {
+   "name": "f_middle.03.R",
+   "parent": "f_middle.02.R"
+  },
+  {
+   "name": "middle.R",
+   "parent": "palm_middle.R"
+  },
+  {
+   "name": "palm_ring.R",
+   "parent": "hand0.R"
+  },
+  {
+   "name": "f_ring.01.R",
+   "parent": "palm_ring.R"
+  },
+  {
+   "name": "f_ring.02.R",
+   "parent": "f_ring.01.R"
+  },
+  {
+   "name": "f_ring.03.R",
+   "parent": "f_ring.02.R"
+  },
+  {
+   "name": "ring.R",
+   "parent": "palm_ring.R"
+  },
+  {
+   "name": "palm_pinky.R",
+   "parent": "hand0.R"
+  },
+  {
+   "name": "f_pinky.01.R",
+   "parent": "palm_pinky.R"
+  },
+  {
+   "name": "f_pinky.02.R",
+   "parent": "f_pinky.01.R"
+  },
+  {
+   "name": "f_pinky.03.R",
+   "parent": "f_pinky.02.R"
+  },
+  {
+   "name": "pinky.R",
+   "parent": "palm_pinky.R"
+  },
+  {
+   "name": "fingers.R",
+   "parent": "hand0.R"
+  },
+  {
+   "name": "thumb.ik.R",
+   "parent": "fingers.R"
+  },
+  {
+   "name": "index.ik.R",
+   "parent": "fingers.R"
+  },
+  {
+   "name": "middle.ik.R",
+   "parent": "fingers.R"
+  },
+  {
+   "name": "ring.ik.R",
+   "parent": "fingers.R"
+  },
+  {
+   "name": "pinky.ik.R",
+   "parent": "fingers.R"
+  },
+  {
+   "name": "thumb.R",
+   "parent": "hand0.R"
+  },
+  {
+   "name": "forearm.bend.R",
+   "parent": "upper_arm.R"
+  },
+  {
+   "name": "forearm.twist.R",
+   "parent": "forearm.bend.R"
+  },
+  {
+   "name": "upper_arm.bend.R",
+   "parent": "arm_parent.R"
+  },
+  {
+   "name": "upper_arm.twist.R",
+   "parent": "upper_arm.bend.R"
+  },
+  {
+   "name": "upper_arm.fk.R",
+   "parent": "arm_parent.R"
+  },
+  {
+   "name": "forearm.fk.R",
+   "parent": "upper_arm.fk.R"
+  },
+  {
+   "name": "hand.fk.R",
+   "parent": "forearm.fk.R"
+  },
+  {
+   "name": "upper_arm.ik.R",
+   "parent": "arm_parent.R"
+  },
+  {
+   "name": "forearm.ik.R",
+   "parent": "upper_arm.ik.R"
+  },
+  {
+   "name": "forearm.ik.twist.R",
+   "parent": "forearm.ik.R"
+  },
+  {
+   "name": "hand0.ik.R",
+   "parent": "forearm.ik.twist.R"
+  },
+  {
+   "name": "upper_arm.ik.twist.R",
+   "parent": "upper_arm.ik.R"
+  },
+  {
+   "name": "elbow.link.R",
+   "parent": "upper_arm.ik.R"
+  },
+  {
+   "name": "elbowPoleP.R",
+   "parent": "arm_parent.R"
+  },
+  {
+   "name": "elbow.pt.ik.R",
+   "parent": "elbowPoleP.R"
+  },
+  {
+   "name": "leg_parent.R",
+   "parent": "hip"
+  },
+  {
+   "name": "thigh.R",
+   "parent": "leg_parent.R"
+  },
+  {
+   "name": "shin.R",
+   "parent": "thigh.R"
+  },
+  {
+   "name": "foot.R",
+   "parent": "shin.R"
+  },
+  {
+   "name": "tarsal.R",
+   "parent": "foot.R"
+  },
+  {
+   "name": "toe.R",
+   "parent": "tarsal.R"
+  },
+  {
+   "name": "small_toe_4.01.R",
+   "parent": "toe.R"
+  },
+  {
+   "name": "small_toe_4.02.R",
+   "parent": "small_toe_4.01.R"
+  },
+  {
+   "name": "small_toe_3.01.R",
+   "parent": "toe.R"
+  },
+  {
+   "name": "small_toe_3.02.R",
+   "parent": "small_toe_3.01.R"
+  },
+  {
+   "name": "small_toe_2.01.R",
+   "parent": "toe.R"
+  },
+  {
+   "name": "small_toe_2.02.R",
+   "parent": "small_toe_2.01.R"
+  },
+  {
+   "name": "small_toe_1.01.R",
+   "parent": "toe.R"
+  },
+  {
+   "name": "small_toe_1.02.R",
+   "parent": "small_toe_1.01.R"
+  },
+  {
+   "name": "big_toe.01.R",
+   "parent": "toe.R"
+  },
+  {
+   "name": "big_toe.02.R",
+   "parent": "big_toe.01.R"
+  },
+  {
+   "name": "toe.marker.R",
+   "parent": "toe.R"
+  },
+  {
+   "name": "ball.marker.R",
+   "parent": "foot.R"
+  },
+  {
+   "name": "heel.marker.R",
+   "parent": "foot.R"
+  },
+  {
+   "name": "thigh.bend.R",
+   "parent": "leg_parent.R"
+  },
+  {
+   "name": "thigh.twist.R",
+   "parent": "thigh.bend.R"
+  },
+  {
+   "name": "thigh.fk.R",
+   "parent": "leg_parent.R"
+  },
+  {
+   "name": "shin.fk.R",
+   "parent": "thigh.fk.R"
+  },
+  {
+   "name": "foot.fk.R",
+   "parent": "shin.fk.R"
+  },
+  {
+   "name": "toe.fk.R",
+   "parent": "foot.fk.R"
+  },
+  {
+   "name": "toe.inv.fk.R",
+   "parent": "toe.fk.R"
+  },
+  {
+   "name": "foot.inv.fk.R",
+   "parent": "foot.fk.R"
+  },
+  {
+   "name": "thigh.ik.R",
+   "parent": "leg_parent.R"
+  },
+  {
+   "name": "shin.ik.R",
+   "parent": "thigh.ik.R"
+  },
+  {
+   "name": "shin.ik.twist.R",
+   "parent": "shin.ik.R"
+  },
+  {
+   "name": "thigh.ik.twist.R",
+   "parent": "thigh.ik.R"
+  },
+  {
+   "name": "knee.link.R",
+   "parent": "thigh.ik.R"
+  },
+  {
+   "name": "kneePoleP.R",
+   "parent": "hip"
+  },
+  {
+   "name": "knee.pt.ik.R",
+   "parent": "kneePoleP.R"
+  },
+  {
+   "name": "ik_back",
+   "parent": "master"
+  },
+  {
+   "name": "REV-ik_back",
+   "parent": "ik_back"
+  },
+  {
+   "name": "hand.ik.L",
+   "parent": "master"
+  },
+  {
+   "name": "foot.ik.L",
+   "parent": "master"
+  },
+  {
+   "name": "toe.rev.L",
+   "parent": "foot.ik.L"
+  },
+  {
+   "name": "foot.rev.L",
+   "parent": "toe.rev.L"
+  },
+  {
+   "name": "ankle.ik.L",
+   "parent": "foot.rev.L"
+  },
+  {
+   "name": "foot.inv.ik.L",
+   "parent": "foot.rev.L"
+  },
+  {
+   "name": "toe.inv.ik.L",
+   "parent": "toe.rev.L"
+  },
+  {
+   "name": "hand.ik.R",
+   "parent": "master"
+  },
+  {
+   "name": "foot.ik.R",
+   "parent": "master"
+  },
+  {
+   "name": "toe.rev.R",
+   "parent": "foot.ik.R"
+  },
+  {
+   "name": "foot.rev.R",
+   "parent": "toe.rev.R"
+  },
+  {
+   "name": "ankle.ik.R",
+   "parent": "foot.rev.R"
+  },
+  {
+   "name": "foot.inv.ik.R",
+   "parent": "foot.rev.R"
+  },
+  {
+   "name": "toe.inv.ik.R",
+   "parent": "toe.rev.R"
+  },
+  {
+   "name": "gaze1",
+   "parent": null
+  },
+  {
+   "name": "gaze",
+   "parent": "gaze1"
+  },
+  {
+   "name": "gaze.L",
+   "parent": "gaze"
+  },
+  {
+   "name": "gaze.R",
+   "parent": "gaze"
+  }
+ ],
+ "meshes": [
+  {
+   "name": " Mesh",
+   "verts": 18291,
+   "shape_keys": [
+    "Basic",
+    "FBMBodySize",
+    "FBMBodyTone",
+    "FBMBodybuilderDetails",
+    "FBMBodybuilderSize",
+    "FBMFitnessDetails",
+    "FBMFitnessSize",
+    "CTRLBreastsImplants",
+    "CTRLBreastsNatural",
+    "PBMBreastsCleavage",
+    "PBMBreastsDiameter",
+    "PBMBreastsDownwardSlope",
+    "PBMBreastsGone",
+    "PBMBreastsHeavy",
+    "PBMBreastsImplantsL",
+    "PBMBreastsImplantsR",
+    "PBMBreastsNaturalL",
+    "PBMBreastsNaturalR",
+    "PBMBreastsPerkSide",
+    "PBMBreastsShape01",
+    "PBMBreastsShape02",
+    "PBMBreastsShape03",
+    "PBMBreastsShape04",
+    "PBMBreastsShape05",
+    "PBMBreastsShape06",
+    "PBMBreastsShape07",
+    "PBMBreastsShape08",
+    "PBMBreastsSize",
+    "PBMBreastsSmall",
+    "PBMBreastsUnderCurve",
+    "PBMBreastsUpwardSlope",
+    "PBMGluteCreaseL",
+    "PBMGluteCreaseR",
+    "PBMGlutesLowerDepth",
+    "PBMGlutesSize",
+    "PBMGlutesUpperDepth",
+    "PBMGlutesWidth",
+    "PBMAnusEversion",
+    "PBMAnusOpen",
+    "PBMAnusOpen01",
+    "PBMAnusPosition",
+    "PBMAnusPullOut",
+    "PBMAnusStyle01",
+    "PBMAnusStyle02",
+    "PBMAnusStyle03",
+    "PBMAroundUrethra",
+    "PBMAroundUrethra01",
+    "PBMClitoralHoodDepth",
+    "PBMClitoralHoodLeftRight",
+    "PBMClitoralHoodLength",
+    "PBMClitoralHoodRiseDown",
+    "PBMClitoralHoodSize",
+    "PBMClitoralHoodStyle01",
+    "PBMEndOfLabiaMinora",
+    "PBMG3FGensCorrectiveLTB",
+    "PBMG3FGensCorrectiveLTBS",
+    "PBMG3FGensCorrectiveLTS",
+    "PBMG3FGensCorrectiveRTB",
+    "PBMG3FGensCorrectiveRTBS",
+    "PBMG3FGensCorrectiveRTS",
+    "PBMG8FGensCorrectiveLTB",
+    "PBMG8FGensCorrectiveLTBS",
+    "PBMG8FGensCorrectiveLTS",
+    "PBMG8FGensCorrectiveRTB",
+    "PBMG8FGensCorrectiveRTBS",
+    "PBMG8FGensCorrectiveRTS",
+    "PBMGensClose01",
+    "PBMGensClose02",
+    "PBMGensClose03",
+    "PBMGensOpen01",
+    "PBMGensOpen02",
+    "PBMGensOpen03",
+    "PBMGensPosition",
+    "PBMGensPullOut",
+    "PBMGensPullOutE",
+    "PBMGensSize01",
+    "PBMGensSize02",
+    "PBMGensSize03",
+    "PBMGlansClitorisDown",
+    "PBMGlansClitorisExpose",
+    "PBMGlansClitorisLeft",
+    "PBMGlansClitorisRight",
+    "PBMGlansClitorisSize",
+    "PBMGlansClitorisSizeE",
+    "PBMGlansClitorisUp",
+    "PBMLabiaMajoraOpenL",
+    "PBMLabiaMajoraOpenR",
+    "PBMLabiaMajoraStyle01",
+    "PBMLabiaMajoraStyle02",
+    "PBMLabiaMinoraEversion",
+    "PBMLabiaMinoraOffset01",
+    "PBMLabiaMinoraOffset02",
+    "PBMLabiaMinoraOffset03",
+    "PBMLabiaMinoraOpenL",
+    "PBMLabiaMinoraOpenR",
+    "PBMLabiaMinoraPosition",
+    "PBMLabiaMinoraSize",
+    "PBMLabiaMinoraStyle01",
+    "PBMLabiaMinoraStyle02",
+    "PBMLabiaMinoraStyle02Eversion",
+    "PBMLabiaMinoraStyle03",
+    "PBMLabiaMinoraStyle03Eversion",
+    "PBMLabiaMinoraStyle04",
+    "PBMLabiaMinoraThickness",
+    "PBMPullLabiaMajoraLowerLeft",
+    "PBMPullLabiaMajoraLowerRight",
+    "PBMPullLabiaMajoraMiddelLeft",
+    "PBMPullLabiaMajoraMiddelRight",
+    "PBMPullLabiaMajoraUpperLeft",
+    "PBMPullLabiaMajoraUpperRight",
+    "PBMPullLabiaMinoraMiddelLeft",
+    "PBMPullLabiaMinoraMiddelRight",
+    "PBMPullLabiaMinoraUpperLeft",
+    "PBMPullLabiaMinoraUpperRight",
+    "PBMUrethraDepth",
+    "PBMUrethraOpen",
+    "PBMVaginaStyle01",
+    "PBMVaginalOrificeStyle01",
+    "PBMVaginalOrificeStyle02",
+    "PBMVaginalOrificeStyle03"
+   ]
+  },
+  {
+   "name": " Eyelashes",
+   "verts": 618,
+   "shape_keys": []
+  },
+  {
+   "name": "Genesis 8 Female Eyelashes",
+   "verts": 464,
+   "shape_keys": []
+  },
+  {
+   "name": " Hair Mesh",
+   "verts": 20285,
+   "shape_keys": []
+  }
+ ]
+}

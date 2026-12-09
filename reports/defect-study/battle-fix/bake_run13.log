@@ -1,0 +1,14 @@
+00:00.407  blend            | Read blend: "/home/hatch/workspace/xxxsl-game/defect-study/texture-rerun/work/lucia-sk1p/lucia-sk1p.blend"
+00:00.632  reports          | ERROR ShapeKey KECP_Lousia Mesh:KEYS.001 has an invalid 'from' pointer ((nil)), it will be deleted
+Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:30:59)
+BAKE: baseline: 329 bones, 119 shape keys (excl basis)
+BAKE: deleted 39 non-keep objects
+BAKE: removed 416 constraints + 0 constraint drivers (driven mute switches made mute-based disabling unreliable)
+01:52:49 | INFO: Data are loaded, start creating Blender stuff
+01:52:49 | INFO: Blender create Mesh node Mannequin
+01:52:51 | INFO: glTF import finished in 1.62s
+BAKE: UAL rig: Rig 53 bones; actions: ['A_TPose', 'Crouch_Fwd_Loop', 'Crouch_Idle_Loop', 'Dance_Loop', 'Death01', 'Driving_Loop', 'Fixing_Kneeling', 'Hit_Chest', 'Hit_Head', 'Idle_Loop', 'Idle_Talking_Loop', 'Idle_Torch_Loop', 'Interact', 'Jog_Fwd_Loop', 'Jump_Land', 'Jump_Loop', 'Jump_Start', 'PickUp_Table', 'Pistol_Aim_Down', 'Pistol_Aim_Neutral', 'Pistol_Aim_Up', 'Pistol_Idle_Loop', 'Pistol_Reload', 'Pistol_Shoot', 'Punch_Cross', 'Punch_Enter', 'Punch_Jab', 'Push_Loop', 'Roll', 'Roll_RM', 'Sitting_Enter', 'Sitting_Exit', 'Sitting_Idle_Loop', 'Sitting_Talking_Loop', 'Spell_Simple_Enter', 'Spell_Simple_Exit', 'Spell_Simple_Idle_Loop', 'Spell_Simple_Shoot', 'Sprint_Loop', 'Swim_Fwd_Loop', 'Swim_Idle_Loop', 'Sword_Attack', 'Sword_Attack_RM', 'Sword_Idle', 'Walk_Formal_Loop', 'Walk_Loop']
+BAKE: leg ratio src 0.830 tgt 0.885 scale 1.066
+BAKE: Idle: src hip drift x[-0.002,0.005] y[0.086,0.088] z[0.869,0.877] (horizontal zeroed, z kept)
+BAKE: Idle: evaluated-pose verification max error 3.44e-01 worst bones: [('toe.R', 0.3445), ('toe.L', 0.1604), ('f_index.02.R', 0.0654), ('f_index.01.R', 0.0654), ('f_index.03.R', 0.0654), ('forearm.R', 0.0654)]
+EVALUATED POSE MISMATCH in Idle: 0.344494104385376

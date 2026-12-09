@@ -1,0 +1,507 @@
+00:01.589  blend            | Read blend: "/home/hatch/workspace/xxxsl-game/defect-study/texture-rerun/work/lucia-sk1p/lucia-sk1p.blend"
+00:02.711  reports          | ERROR ShapeKey KECP_Lousia Mesh:KEYS.001 has an invalid 'from' pointer ((nil)), it will be deleted
+Blender 5.0.1 (hash a3db93c5b259 built 2025-12-16 01:30:59)
+CONSTRAINTS: {
+ "pelvis": [
+  [
+   "LIMIT_ROTATION",
+   ""
+  ]
+ ],
+ "kneePoleA.L": [
+  [
+   "DAMPED_TRACK",
+   "ankle.ik.L"
+  ],
+  [
+   "COPY_LOCATION",
+   "ankle.ik.L"
+  ]
+ ],
+ "kneePoleA.R": [
+  [
+   "DAMPED_TRACK",
+   "ankle.ik.R"
+  ],
+  [
+   "COPY_LOCATION",
+   "ankle.ik.R"
+  ]
+ ],
+ "Anus_open": [
+  [
+   "LIMIT_SCALE",
+   ""
+  ],
+  [
+   "LIMIT_LOCATION",
+   ""
+  ]
+ ],
+ "Vagina_open": [
+  [
+   "LIMIT_SCALE",
+   ""
+  ],
+  [
+   "LIMIT_LOCATION",
+   ""
+  ]
+ ],
+ "DEF-spine": [
+  [
+   "COPY_TRANSFORMS",
+   "spine"
+  ],
+  [
+   "STRETCH_TO",
+   "spine-1"
+  ]
+ ],
+ "DEF-spine-1": [
+  [
+   "COPY_TRANSFORMS",
+   "spine-1"
+  ],
+  [
+   "STRETCH_TO",
+   "chest"
+  ]
+ ],
+ "DEF-chest": [
+  [
+   "COPY_TRANSFORMS",
+   "chest"
+  ],
+  [
+   "STRETCH_TO",
+   "chest-1"
+  ]
+ ],
+ "DEF-chest-1": [
+  [
+   "COPY_TRANSFORMS",
+   "chest-1"
+  ],
+  [
+   "STRETCH_TO",
+   "chest-1"
+  ]
+ ],
+ "clavicle.L": [
+  [
+   "LIMIT_ROTATION",
+   ""
+  ]
+ ],
+ "elbowPoleA.L": [
+  [
+   "DAMPED_TRACK",
+   "hand.ik.L"
+  ],
+  [
+   "COPY_LOCATION",
+   "hand.ik.L"
+  ]
+ ],
+ "clavicle.R": [
+  [
+   "LIMIT_ROTATION",
+   ""
+  ]
+ ],
+ "elbowPoleA.R": [
+  [
+   "DAMPED_TRACK",
+   "hand.ik.R"
+  ],
+  [
+   "COPY_LOCATION",
+   "hand.ik.R"
+  ]
+ ],
+ "neck": [
+  [
+   "COPY_ROTATION",
+   "neckhead"
+  ]
+ ],
+ "neck-1": [
+  [
+   "COPY_ROTATION",
+   "neckhead"
+  ]
+ ],
+ "head": [
+  [
+   "COPY_ROTATION",
+   "neckhead"
+  ]
+ ],
+ "upperTeeth": [
+  [
+   "LIMIT_LOCATION",
+   ""
+  ]
+ ],
+ "lowerJaw": [
+  [
+   "LIMIT_ROTATION",
+   ""
+  ],
+  [
+   "LIMIT_LOCATION",
+   ""
+  ]
+ ],
+ "lowerTeeth": [
+  [
+   "LIMIT_LOCATION",
+   ""
+  ]
+ ],
+ "tongue01": [
+  [
+   "COPY_ROTATION",
+   "tongue"
+  ],
+  [
+   "COPY_SCALE",
+   "tongue"
+  ],
+  [
+   "STRETCH_TO",
+   "ik_tongue01"
+  ]
+ ],
+ "tongue02": [
+  [
+   "COPY_ROTATION",
+   "tongue"
+  ],
+  [
+   "COPY_SCALE",
+   "tongue"
+  ],
+  [
+   "COPY_LOCATION",
+   "tongue"
+  ],
+  [
+   "STRETCH_TO",
+   "ik_tongue02"
+  ]
+ ],
+ "tongue03": [
+  [
+   "COPY_ROTATION",
+   "tongue"
+  ],
+  [
+   "COPY_SCALE",
+   "tongue"
+  ],
+  [
+   "COPY_LOCATION",
+   "tongue"
+  ],
+  [
+   "STRETCH_TO",
+   "ik_tongue03"
+  ]
+ ],
+ "tongue04": [
+  [
+   "COPY_ROTATION",
+   "tongue"
+  ],
+  [
+   "COPY_SCALE",
+   "tongue"
+  ],
+  [
+   "COPY_LOCATION",
+   "tongue"
+  ],
+  [
+   "STRETCH_TO",
+   "ik_tongue04"
+  ]
+ ],
+ "nasolabialLower.L": [
+  [
+   "LIMIT_ROTATION",
+   ""
+  ],
+  [
+   "LIMIT_LOCATION",
+   ""
+  ]
+ ],
+ "nasolabialLower.R": [
+  [
+   "LIMIT_ROTATION",
+   ""
+  ],
+  [
+   "LIMIT_LOCATION",
+   ""
+  ]
+ ],
+ "nasolabialMouthCorner.L": [
+  [
+   "LIMIT_ROTATION",
+   ""
+  ],
+  [
+   "LIMIT_LOCATION",
+   ""
+  ]
+ ],
+ "nasolabialMouthCorner.R": [
+  [
+   "LIMIT_ROTATION",
+   ""
+  ],
+  [
+   "LIMIT_LOCATION",
+   ""
+  ]
+ ],
+ "lipCorner.L": [
+  [
+   "LIMIT_ROTATION",
+   ""
+  ],
+  [
+   "LIMIT_LOCATION",
+   ""
+  ]
+ ],
+ "lipLowerOuter.L": [
+  [
+   "LIMIT_ROTATION",
+   ""
+  ],
+  [
+   "LIMIT_LOCATION",
+   ""
+  ]
+ ],
+ "lipLowerInner.L": [
+  [
+   "LIMIT_ROTATION",
+   ""
+  ],
+  [
+   "LIMIT_LOCATION",
+   ""
+  ]
+ ],
+ "lipLowerMiddle": [
+  [
+   "LIMIT_ROTATION",
+   ""
+  ],
+  
+DRIVERS on armature: 214
+DRIVERS on arm data: 167
+BODY VERTEX GROUPS (171):
+[
+"f_index.03.L",
+"f_middle.03.L",
+"f_ring.03.L",
+"f_pinky.03.L",
+"f_index.03.R",
+"f_middle.03.R",
+"f_ring.03.R",
+"f_pinky.03.R",
+"thumb.03.L",
+"f_index.02.L",
+"f_middle.02.L",
+"f_ring.02.L",
+"f_pinky.02.L",
+"thumb.03.R",
+"f_index.02.R",
+"f_middle.02.R",
+"f_ring.02.R",
+"f_pinky.02.R",
+"tongue04",
+"thumb.02.L",
+"f_index.01.L",
+"f_middle.01.L",
+"f_ring.01.L",
+"f_pinky.01.L",
+"thumb.02.R",
+"f_index.01.R",
+"f_middle.01.R",
+"f_ring.01.R",
+"f_pinky.01.R",
+"tongue03",
+"thumb.01.L",
+"palm_index.L",
+"palm_middle.L",
+"palm_ring.L",
+"palm_pinky.L",
+"thumb.01.R",
+"palm_index.R",
+"palm_middle.R",
+"palm_ring.R",
+"palm_pinky.R",
+"tongue02",
+"hand0.L",
+"hand0.R",
+"tongue01",
+"nasolabialLower.L",
+"nasolabialLower.R",
+"nasolabialMouthCorner.L",
+"nasolabialMouthCorner.R",
+"lipCorner.L",
+"lipLowerOuter.L",
+"lipLowerInner.L",
+"lipLowerMiddle",
+"lipLowerInner.R",
+"lipLowerOuter.R",
+"lipCorner.R",
+"lipBelow",
+"chin",
+"cheekLower.L",
+"cheekLower.R",
+"belowJaw",
+"jawClench.L",
+"jawClench.R",
+"small_toe_4.02.L",
+"small_toe_3.02.L",
+"small_toe_2.02.L",
+"small_toe_1.02.L",
+"big_toe.02.L",
+"small_toe_4.02.R",
+"small_toe_3.02.R",
+"small_toe_2.02.R",
+"small_toe_1.02.R",
+"big_toe.02.R",
+"forearm.twist.L",
+"forearm.twist.R",
+"lowerTeeth",
+"browInner.R",
+"browMid.R",
+"browOuter.R",
+"browInner.L",
+"browMid.L",
+"browOuter.L",
+"centerBrow",
+"midNoseBridge",
+"eyelidInner.L",
+"eyelidUpperInner.L",
+"eyelidUpper.L",
+"eyelidUpperOuter.L",
+"eyelidOuter.L",
+"eyelidLowerOuter.L",
+"eyelidLower.L",
+"eyelidLowerInner.L",
+"eyelidInner.R",
+"eyelidUpperInner.R",
+"eyelidUpper.R",
+"eyelidUpperOuter.R",
+"eyelidOuter.R",
+"eyelidLowerOuter.R",
+"eyelidLower.R",
+"eyelidLowerInner.R",
+"squintInner.L",
+"squintOuter.L",
+"squintInner.R",
+"squintOuter.R",
+"cheekUpper.L",
+"cheekUpper.R",
+"nose",
+"nostril.L",
+"nostril.R",
+"lipBelowNose.L",
+"lipBelowNose.R",
+"lipNasolabialCrease.L",
+"lipNasolabialCrease.R",
+"nasolabialUpper.L",
+"nasolabialUpper.R",
+"nasolabialMiddle.L",
+"nasolabialMiddle.R",
+"lipUpperMiddle",
+"lipUpperOuter.L",
+"lipUpperInner.L",
+"lipUpperInner.R",
+"lipUpperOuter.R",
+"small_toe_4.01.L",
+"small_toe_3.01.L",
+"small_toe_2.01.L",
+"small_toe_1.01.L",
+"big_toe.01.L",
+"small_toe_4.01.R",
+"small_toe_3.01.R",
+"small_toe_2.01.R",
+"small_toe_1.01.R",
+"big_toe.01.R",
+"forearm.bend.L",
+"forearm.bend.R",
+"upperTeeth",
+"lowerJaw",
+"eye.L",
+"eye.R",
+"ear.L",
+"ear.R",
+"toe.L",
+"toe.R",
+"upper_arm.twist.L",
+"upper_arm.twist.R",
+"head",
+"tarsal.L",
+"tarsal.R",
+"upper_arm.bend.L",
+"upper_arm.bend.R",
+"neck-1",
+"foot.L",
+"foot.R",
+"clavicle.L",
+"clavicle.R",
+"neck",
+"shin.L",
+"shin.R",
+"DEF-chest-1",
+"pectoral.L",
+"pectoral.R",
+"thigh.twist.L",
+"thigh.twist.R",
+"DEF-chest",
+"thigh.bend.L",
+"thigh.bend.R",
+"DEF-spine-1",
+"pelvis",
+"DEF-spine",
+"Rigidity",
+"Genitals",
+"Anus",
+"Graft"
+]
+HAIR VERTEX GROUPS: ["hair ponytail 08", "hair ponytail 07", "hair ponytail 06", "unused head neck upper attached_gotham knights - barbara g.003", "hair ponytail 05", "unused head neck upper attached_gotham knights - barbara g.002", "hair ponytail 04", "unused spine shoulders item_Gotham Knights - Barbara Gordon (Ca", "hair ponytail 03", "hair ponytail 02", "hair ponytail 01", "head neck upper", "hair root"]
+FINGER-ISH BONES: ["thumb.01.L", "thumb.02.L", "thumb.03.L", "palm_index.L", "f_index.01.L", "f_index.02.L", "f_index.03.L", "index.L", "palm_middle.L", "f_middle.01.L", "f_middle.02.L", "f_middle.03.L", "middle.L", "palm_ring.L", "f_ring.01.L", "f_ring.02.L", "f_ring.03.L", "ring.L", "palm_pinky.L", "f_pinky.01.L", "f_pinky.02.L", "f_pinky.03.L", "pinky.L", "thumb.ik.L", "index.ik.L", "middle.ik.L", "ring.ik.L", "pinky.ik.L", "thumb.L", "thumb.01.R", "thumb.02.R", "thumb.03.R", "palm_index.R", "f_index.01.R", "f_index.02.R", "f_index.03.R", "index.R", "palm_middle.R", "f_middle.01.R", "f_middle.02.R", "f_middle.03.R", "middle.R", "palm_ring.R", "f_ring.01.R", "f_ring.02.R", "f_ring.03.R", "ring.R", "palm_pinky.R", "f_pinky.01.R", "f_pinky.02.R", "f_pinky.03.R", "pinky.R", "thumb.ik.R", "index.ik.R", "middle.ik.R", "ring.ik.R", "pinky.ik.R", "thumb.R"]
+FACE BONES: ["upperTeeth", "lowerJaw", "lowerTeeth", "tongue01", "tongue02", "tongue03", "tongue04", "ik_tongue01", "ik_tongue02", "ik_tongue03", "ik_tongue04", "tongue", "lipCorner.L", "lipLowerOuter.L", "lipLowerInner.L", "lipLowerMiddle", "lipLowerInner.R", "lipLowerOuter.R", "lipCorner.R", "lipBelow", "belowJaw", "jawClench.L", "jawClench.R", "browInner.R", "browMid.R", "browOuter.R", "browInner.L", "browMid.L", "browOuter.L", "centerBrow", "lEyelidInner(drv)", "lEyelidUpperInner(drv)", "lEyelidUpper(drv)", "lEyelidUpperOuter(drv)", "lEyelidOuter(drv)", "lEyelidLowerOuter(drv)", "lEyelidLower(drv)", "lEyelidLowerInner(drv)", "rEyelidInner(drv)", "rEyelidUpperInner(drv)", "rEyelidUpper(drv)", "rEyelidUpperOuter(drv)", "rEyelidOuter(drv)", "rEyelidLowerOuter(drv)", "rEyelidLower(drv)", "rEyelidLowerInner(drv)", "lipBelowNose.L", "lipBelowNose.R", "lipNasolabialCrease.L", "lipNasolabialCrease.R", "lipUpperMiddle", "lipUpperOuter.L", "lipUpperInner.L", "lipUpperInner.R", "lipUpperOuter.R", "eyelidInner.L", "eyelidUpperInner.L", "eyelidUpper.L", "eyelidUpperOuter.L", "eyelidOuter.L", "eyelidLowerOuter.L", "eyelidLower.L", "eyelidLowerInner.L", "eyelidInner.R", "eyelidUpperInner.R", "eyelidUpper.R", "eyelidUpperOuter.R", "eyelidOuter.R", "eyelidLowerOuter.R", "eyelidLower.R", "eyelidLowerInner.R", "eye.L", "eye.R", "eye.L(drv)", "eye.R(drv)"]/home/hatch/workspace/xxxsl-game/defect-study/battle-fix/inspect2.py:30: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if m.use_nodes:
+
+slot 0 Torso-3 images: ['G8FBaseTorsoMapB_1002', 'Torso-C', 'G8FBaseTorsoMapS_1002']
+slot 1 Face-3 images: ['Face-B', 'Face-C', 'Face-G']
+slot 2 Lips-3 images: ['Face-B', 'Face-C', 'Face-G']
+slot 3 Teeth-3 images: ['G8FBaseMouthMapB_1005', 'G8FBaseMouthMapD_1005']
+slot 4 Legs-3 images: ['G8FBaseLegsMapB_1003', 'Legs-C', 'G8FBaseLegsMapS_1003']
+slot 5 Arms-3 images: ['G8FBaseArmsMapB_1004', 'Arms-C', 'G8FBaseArmsMapS_1004']
+slot 6 Pupils-3 images: ['G8FBaseEyesB_1007', 'Eye-1']
+slot 7 EyeMoisture-4 images: []
+slot 8 Fingernails-3 images: ['G8FBaseArmsMapB_1004', 'Arms-C', 'G8FBaseArmsMapS_1004.001']
+slot 9 Cornea-3 images: ['G8FBaseEyesB_1007']
+slot 10 Irises-3 images: ['G8FBaseEyesB_1007', 'Eye-1']
+slot 11 Sclera-3 images: ['G8FBaseEyesB_1007', 'Eye-1']
+slot 12 Toenails-3 images: ['G8FBaseLegsMapB_1003', 'Legs-C', 'G8FBaseLegsMapS_1003']
+slot 13 Genitalia-1 images: ['G8FBaseTorsoMapB_1002', 'Torso-C', 'G8FBaseTorsoMapS_1002']
+slot 14 Anus-2 images: ['G8FBaseTorsoMapB_1002', 'Torso-C', 'G8FBaseTorsoMapS_1002']
+ Eyelashes materials: ['7_Eyelashes_1_0_0.001-1']
+Genesis 8 Female Eyelashes materials: ['EyeMoisture-5', 'Eyelashes-1']
+ Hair Mesh materials: ['27_Hair02_0.1_1_0.001-1', '7_HairBase_1_0_0.001-1']
+
+Blender quit

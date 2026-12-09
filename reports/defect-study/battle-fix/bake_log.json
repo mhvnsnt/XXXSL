@@ -1,0 +1,64 @@
+{
+ "log": [
+  "baseline: 329 bones, 119 shape keys (excl basis)",
+  "deleted 39 non-keep objects",
+  "removed 416 constraints + 0 constraint drivers (driven mute switches made mute-based disabling unreliable)",
+  "disconnected 22 connected bones",
+  "UAL rig: Rig 53 bones; actions: ['A_TPose', 'Crouch_Fwd_Loop', 'Crouch_Idle_Loop', 'Dance_Loop', 'Death01', 'Driving_Loop', 'Fixing_Kneeling', 'Hit_Chest', 'Hit_Head', 'Idle_Loop', 'Idle_Talking_Loop', 'Idle_Torch_Loop', 'Interact', 'Jog_Fwd_Loop', 'Jump_Land', 'Jump_Loop', 'Jump_Start', 'PickUp_Table', 'Pistol_Aim_Down', 'Pistol_Aim_Neutral', 'Pistol_Aim_Up', 'Pistol_Idle_Loop', 'Pistol_Reload', 'Pistol_Shoot', 'Punch_Cross', 'Punch_Enter', 'Punch_Jab', 'Push_Loop', 'Roll', 'Roll_RM', 'Sitting_Enter', 'Sitting_Exit', 'Sitting_Idle_Loop', 'Sitting_Talking_Loop', 'Spell_Simple_Enter', 'Spell_Simple_Exit', 'Spell_Simple_Idle_Loop', 'Spell_Simple_Shoot', 'Sprint_Loop', 'Swim_Fwd_Loop', 'Swim_Idle_Loop', 'Sword_Attack', 'Sword_Attack_RM', 'Sword_Idle', 'Walk_Formal_Loop', 'Walk_Loop']",
+  "leg ratio src 0.830 tgt 0.885 scale 1.066",
+  "Idle: src hip drift x[-0.002,0.005] y[0.086,0.088] z[0.869,0.877] (horizontal zeroed, z kept)",
+  "Idle: evaluated-pose verification max error 2.50e-06 worst bones: [('shin.R', 0.0), ('thigh.R', 0.0), ('tarsal.R', 0.0), ('toe.R', 0.0), ('foot.R', 0.0), ('thigh.L', 0.0)]",
+  "baked Idle from Idle_Loop: frames 0-60, 56 bones keyed",
+  "Walk: src hip drift x[-0.031,0.039] y[0.050,0.050] z[0.866,0.917] (horizontal zeroed, z kept)",
+  "Walk: evaluated-pose verification max error 3.35e-06 worst bones: [('thigh.R', 0.0), ('shin.R', 0.0), ('toe.R', 0.0), ('tarsal.R', 0.0), ('foot.R', 0.0), ('thigh.L', 0.0)]",
+  "baked Walk from Walk_Loop: frames 0-32, 56 bones keyed",
+  "Jog_Fwd: src hip drift x[-0.017,0.019] y[0.057,0.057] z[0.712,0.943] (horizontal zeroed, z kept)",
+  "Jog_Fwd: evaluated-pose verification max error 3.94e-06 worst bones: [('thigh.R', 0.0), ('shin.R', 0.0), ('tarsal.R', 0.0), ('toe.R', 0.0), ('foot.R', 0.0), ('thigh.L', 0.0)]",
+  "baked Jog_Fwd from Jog_Fwd_Loop: frames 0-22, 56 bones keyed",
+  "Hit_Chest: src hip drift x[0.005,0.005] y[0.059,0.087] z[0.856,0.877] (horizontal zeroed, z kept)",
+  "Hit_Chest: evaluated-pose verification max error 2.74e-06 worst bones: [('shin.R', 0.0), ('thigh.R', 0.0), ('tarsal.R', 0.0), ('toe.R', 0.0), ('foot.R', 0.0), ('forearm.R', 0.0)]",
+  "baked Hit_Chest from Hit_Chest: frames 0-8, 56 bones keyed",
+  "Run: src hip drift x[-0.017,0.019] y[0.074,0.075] z[0.800,0.933] (horizontal zeroed, z kept)",
+  "Run: evaluated-pose verification max error 4.38e-06 worst bones: [('thigh.R', 0.0), ('toe.R', 0.0), ('shin.R', 0.0), ('tarsal.R', 0.0), ('foot.R', 0.0), ('thigh.L', 0.0)]",
+  "baked Run from Sprint_Loop: frames 0-16, 56 bones keyed",
+  "Fall: src hip drift x[0.003,0.053] y[0.086,0.564] z[0.054,0.877] (horizontal zeroed, z kept)",
+  "Fall: evaluated-pose verification max error 4.20e-06 worst bones: [('thigh.R', 0.0), ('shin.R', 0.0), ('toe.R', 0.0), ('foot.R', 0.0), ('tarsal.R', 0.0), ('thigh.L', 0.0)]",
+  "baked Fall from Death01: frames 0-57, 56 bones keyed",
+  "actions shipping: ['Fall', 'Hit_Chest', 'Idle', 'Jog_Fwd', 'Run', 'Walk']",
+  "verify Idle: max bone swing 0.106 rad over frames 0-60",
+  "verify Walk: max bone swing 1.919 rad over frames 0-32",
+  "verify Jog_Fwd: max bone swing 2.332 rad over frames 0-22",
+  "verify Hit_Chest: max bone swing 1.290 rad over frames 0-8",
+  "verify Run: max bone swing 2.344 rad over frames 0-16",
+  "verify Fall: max bone swing 3.141 rad over frames 0-57",
+  "inherit_scale set to FULL on all bones of both armatures",
+  "EXPORTED /home/hatch/workspace/xxxsl-game/defect-study/battle-fix/out/lucia_sk1p_raw.glb 62954532",
+  "GLB animations: ['Idle', 'Walk', 'Jog_Fwd', 'Hit_Chest', 'Run', 'Fall']"
+ ],
+ "baked": {
+  "Idle": [
+   0,
+   60
+  ],
+  "Walk": [
+   0,
+   32
+  ],
+  "Jog_Fwd": [
+   0,
+   22
+  ],
+  "Hit_Chest": [
+   0,
+   8
+  ],
+  "Run": [
+   0,
+   16
+  ],
+  "Fall": [
+   0,
+   57
+  ]
+ }
+}

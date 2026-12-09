@@ -1,0 +1,134 @@
+{
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team.",
+ "girl": "Marisa",
+ "slug": "marisa",
+ "team": "Florida Fighters",
+ "team_status": "assigned",
+ "maker": "Vana3d",
+ "licence": "(SmutBase listing; see manifest)",
+ "source_file": "~/workspace/xxxsl-acquisition/marisa/SF6_Marisa_v1.0.blend",
+ "measurements": {
+  "height_m": 2.0719,
+  "measurement_basis": "blend units treated as metres (DAZ-standard export)",
+  "chest_circ_m": null,
+  "waist_circ_m": 1.0866,
+  "hip_circ_m": 1.2509
+ },
+ "fit_method": "Per-model: tape values are section hulls of her own body mesh (inspect_girl.py); the uniform kit is lofted from her own mesh cross-sections at build time \u2014 no uniform scaling is used anywhere.",
+ "default_attire": {
+  "id": "d0",
+  "label": "D0 \u2014 Default (bare body + hair)",
+  "rule": "League default: bare body (layer 0) + hair + tattoos where the source has them; every other layer OFF.",
+  "body_objects": [
+   "0.Body.Female",
+   "0.Head",
+   "0.Eyes",
+   "0.EyeLash",
+   "0.Eyebrows",
+   "0.EyeShadow",
+   "0.EyeTear",
+   "0.Mouth"
+  ],
+  "hair": {
+   "style": "costume_1",
+   "objects": [
+    "1.Hair"
+   ]
+  },
+  "tattoos": "none present as a separate layer in her file"
+ },
+ "hair_variants": [
+  {
+   "style": "costume_1",
+   "objects": [
+    "1.Hair"
+   ]
+  },
+  {
+   "style": "costume_2",
+   "objects": [
+    "2.Hair"
+   ]
+  }
+ ],
+ "attires": [
+  {
+   "id": "ring_costume",
+   "label": "Ring Costume (Costume 1)",
+   "kind": "source",
+   "layers_on": [
+    "1.Top",
+    "1.Skirt",
+    "1.Pants",
+    "1.Gloves",
+    "1.Footwear"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "suit",
+   "label": "Suit (Costume 2)",
+   "kind": "source",
+   "layers_on": [
+    "2.Jacket",
+    "2.Shirt",
+    "2.Trousers",
+    "2.Scarf",
+    "2.Belt",
+    "2.Glasses",
+    "2.Jewels",
+    "2.Mocassini"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  }
+ ],
+ "flags": [
+  "texture_gap: ~30 esf017_*.tga maps referenced by the blend are missing from the downloaded texture pack (see D0_CHECKS.md)"
+ ],
+ "data_only": false,
+ "bikini": {
+  "status": "missing_from_source",
+  "note": "No bikini layer in her file \u2014 flagged for the kit build."
+ },
+ "excluded_from_build": "0.Body.Futa is an alternate body in the package \u2014 not the league build, excluded from attires and exports.",
+ "measurement_notes": [
+  "one or more section-tape values failed plausibility checks and were nulled; the kit fit itself is a scale-free loft from her own mesh sections, so fitting does not depend on the nulled numbers"
+ ],
+ "uniform": {
+  "team": "Florida Fighters",
+  "kit_ref": {
+   "kit_dir": "builds/kits/fighting_home",
+   "primary": "#D92323",
+   "numbers": "#FFFFFF",
+   "trim": "#F2B705",
+   "alt": "#2456C8"
+  },
+  "kit_source": "Team kit textures/pattern live in the repo kit folder (FiveM stream set + design spec UNIFORM_WARDROBE.md); the Godot-side kit is lofted per girl from her own sections (see fit_method).",
+  "variation": {
+   "top_style": "short sleeve",
+   "bottom_style": "shorts",
+   "pads": "shoulder pads only",
+   "arm_sleeve": "none",
+   "gloves": "gloves",
+   "wrist_tape": true,
+   "elbow_pads": true,
+   "helmet": "lineman-style",
+   "visor": "tinted",
+   "mouthpiece": "standard",
+   "accessories": [],
+   "face_paint": false,
+   "_seed_round": 0
+  },
+  "variation_rule": "Per PER_PLAYER_IDENTITY.md: same team colours and jersey family for everyone; the variation profile is hers alone (deterministic, sha256-seeded by slug, unique within the team)."
+ },
+ "export": {
+  "status": "verified",
+  "glb": "models/attires/marisa_attires.glb",
+  "glb_bytes": 23143500,
+  "sha256_16": "3c022b31793ab521",
+  "mesh_nodes": 24,
+  "layers_present": 23,
+  "layers_wanted": 23,
+  "missing": []
+ }
+}

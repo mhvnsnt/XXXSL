@@ -1,0 +1,15 @@
+# Mei — Lane A signing-wiring proof (2026-12-08)
+- SOURCE: ~/workspace/xxxsl-acquisition/mei/Mei_definitive.blend (443,563,044 B per D0_CHECKS); opened in Blender 4.2.9 headless.
+- D0 STATE: keep-list = attires/mei.json default_attire (Body, Eye.L, Eye.R, Teeth_Lower, Teeth_Upper, Tongue, Pubic_Hair + Hair); all outfit objects excluded from export (selection export, source file untouched).
+- EXPORT: models/mei.glb written, 57,649,804 B, EXPORT_RESULT FINISHED.
+- PRESERVATION bones: source armatures Mei_Rig 710 + metarig 159 + Pajamei_Hair_Rig 29 + Sexy_Handbag_Rig 3 = 901; GLB skins=4, total joints=901 — MATCH.
+- PRESERVATION morphs: source kept meshes excl. Basis: Body 7, Teeth_Lower 6, Teeth_Upper 6, Tongue 6, Pubic_Hair 5, eyes/hair 0 = 30; GLB morph targets total 30 (7/6/6/6/5/0/0) — MATCH.
+- PRESERVATION images: source blend holds 44 images (43 packed, incl. outfit-only textures); GLB embeds 27 images serving the kept body/hair materials — delta is outfit-only textures excluded with the outfits (explained).
+- PHYSIQUE LOCK: no mesh/morph/bone edited; export_apply=False.
+- GODOT CHECK: PARTIAL — full-project `godot --headless --import` was OOM-killed twice on this shared VM (other lanes' Blender/Godot jobs held memory at ~1-3 GB free of 8 GB); a minimal single-file check project was built (staging/_work/godotcheck/mei) and its import was also OOM-killed, so the load-check script (staging/mei/load_check.gd) could not complete. NOT a GLB defect: the GLB parses cleanly (python glTF parse above) and katarin/midna GLBs from this same pipeline did receive .import files from project import passes. Next action: parent re-runs `godot --headless --path ~/workspace/xxxsl-game/siren_league_game --import` plus staging/mei/load_check.gd in a quiet memory window.
+- ATTIRE: staging/mei/mei.json = verbatim copy of project attires/mei.json; verdict in staging/mei/attire_verdict.txt (OK: D0 + 5 source sets).
+- ROSTER FRAGMENT: staging/mei/roster_row.json — Cairo Sphinxes, SIGNED, PG/QB starter (slot-1 pattern), notes cite D0 PASS (D0_CHECKS.md, Mei, 2026-12-08).
+- STAT FRAGMENT: staging/mei/stat_line.json — Laura Matsuda structure, overall BB 68 / FB 63.
+- REPO BINARIES: binaries-pieces/mei PRESENT (manifest.json + piece-000..003, 75 MB).
+- COMMIT-READY FILES: models/mei.glb (in project models/), staging/mei/{roster_row.json, stat_line.json, mei.json, proof.md, load_check.gd, keep_list.json, inspect.json}.
+- VERDICT: WIRED (model + fragments complete; Godot load-check owed, reason + next action above).

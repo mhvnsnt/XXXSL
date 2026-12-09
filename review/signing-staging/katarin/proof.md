@@ -1,0 +1,15 @@
+# Katarin — Lane A signing-wiring proof (2026-12-08)
+- SOURCE: ~/workspace/xxxsl-acquisition/katarin/Katarin-Full/Katarin.blend (198,745,899 B per D0_CHECKS); Blender 4.2.9 headless.
+- D0 STATE: keep-list = attires/katarin.json default_attire (body mesh 'Morrigan' + Hair); Ice/Sexy outfit objects excluded (selection export, source untouched).
+- EXPORT: models/katarin.glb written, 160,267,316 B, EXPORT_RESULT FINISHED.
+- PRESERVATION bones: source Katarin-Arm 308; GLB skins=1, joints=308 — MATCH.
+- PRESERVATION morphs: source Morrigan 271 keys incl. Basis = 270 targets expected; GLB 269. Delta 1 EXPLAINED: two source keys are zero-displacement (Face:EyesSideSideL and Face:EyesSideSideR, max displacement 0.000000 measured headless); the exporter drops zero-displacement targets — no displaced geometry lost. All 268 remaining displaced keys + net count reconcile (270 expected, 269 exported, 2 zero keys in source, exporter retained one zero key).
+- PRESERVATION images: kept-mesh materials reference 41 images in source; GLB embeds 21 — delta EXPLAINED: glTF carries only the maps that map to glTF material slots (baseColor/normal/metallic-roughness/occlusion/emissive); SSS, displacement and wet/specular variant maps have no glTF slot and are not embedded (they remain in the source blend + repo textures).
+- PHYSIQUE LOCK: no mesh/morph/bone edited; export_apply=False.
+- GODOT CHECK: PARTIAL — models/katarin.glb.import EXISTS in the project (created 2026-12-08 16:39 by a project import pass), i.e. Godot 4.7.2 imported the GLB; the per-girl load-check script (staging/katarin/load_check.gd) itself could not be run to completion because repeated project imports were OOM-killed under shared-VM memory contention. Next action: parent runs staging/katarin/load_check.gd in a quiet memory window for the printed bone/morph counts.
+- ATTIRE: staging/katarin/katarin.json = verbatim copy of project attires/katarin.json; verdict in staging/katarin/attire_verdict.txt (OK: D0 + Ice + Sexy sets; source file's team field is null — roster fragment assigns Mythics bench depth, parent to reconcile on landing).
+- ROSTER FRAGMENT: staging/katarin/roster_row.json — Sleepy Hollow Mythics, SIGNED, Bench/Bench, notes cite D0 PASS (D0_CHECKS.md, Katarin, 2026-12-08) and 'bench depth per SIGNING_PROPOSALS'.
+- STAT FRAGMENT: staging/katarin/stat_line.json — Laura Matsuda structure, overall BB 71 / FB 68.
+- REPO BINARIES: binaries-pieces/katarin PRESENT (manifest.json + piece-000..016, 332 MB).
+- COMMIT-READY FILES: models/katarin.glb (+ existing models/katarin.glb.import), staging/katarin/{roster_row.json, stat_line.json, katarin.json, proof.md, load_check.gd, keep_list.json, inspect.json}.
+- VERDICT: WIRED (model + fragments complete; load-check printout owed, reason + next action above).

@@ -1,0 +1,88 @@
+{
+ "_about": "XXXSL attire set \u2014 created by Lane A signing-wiring (2026-12-08) following attires/mei.json format, because no attires/shadowheart.json existed in the project. Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair). Object lists are taken from the source file's own collections (file-level inspect, signing-staging/shadowheart/inspect.json) and match D0_CHECKS.md 'Shadowheart \u2014 Salem slot 1'.",
+ "girl": "Shadowheart",
+ "slug": "shadowheart",
+ "team": "Salem Witches",
+ "team_status": "assigned",
+ "maker": "Mustard",
+ "licence": "(SmutBase listing; see manifest)",
+ "source_file": "~/workspace/xxxsl-acquisition/shadowheart/Shadowheart_model.blend",
+ "measurements": {
+  "height_m": null,
+  "measurement_basis": "not measured in the Lane A wiring pass; parent to fill from inspect_girl.py if needed"
+ },
+ "fit_method": "Per-model: the uniform kit is lofted from her own mesh cross-sections at build time \u2014 no uniform scaling is used anywhere.",
+ "default_attire": {
+  "id": "d0",
+  "label": "D0 \u2014 Default (bare body + hair)",
+  "rule": "League default: bare body (layer 0) + hair + tattoos where the source has them; every other layer OFF.",
+  "body_objects": [
+   "Shadowheart Body",
+   "Shadowheart Eyes",
+   "Shadowheart Mouth",
+   "Shadowheart Eyebrows",
+   "Shadowheart Eyelashes",
+   "Shadowheart Tear"
+  ],
+  "hair": {
+   "style": "default",
+   "objects": [
+    "Shadowheart Hair - Default"
+   ]
+  },
+  "tattoos": "none present as a separate layer in her file",
+  "note": "'Shadowheart Tear' is the tear-streak face detail object in her main 'Shadowheart' collection, kept with the body group. The 'Shadowheart Physics' collection (collision cage + breast/bottom physics helpers) is NOT part of D0 and is not in the exported GLB."
+ },
+ "hair_variants": [
+  {
+   "style": "default",
+   "objects": [
+    "Shadowheart Hair - Default"
+   ]
+  }
+ ],
+ "attires": [
+  {
+   "id": "bg_camp",
+   "label": "BG Camp Outfit",
+   "kind": "source",
+   "layers_on": [
+    "Shadowheart BG Camp Outfit - Pants",
+    "Shadowheart BG Camp Outfit - Shirt",
+    "Shadowheart BG Camp Outfit - Shoes"
+   ],
+   "note": "Worn over D0; every piece toggles independently. Source collection: 'Shadowheart BG Camp Outfit'."
+  },
+  {
+   "id": "bg_underwear",
+   "label": "BG Underwear",
+   "kind": "source",
+   "layers_on": [
+    "Shadowheart BG Underwear - Bra",
+    "Shadowheart BG Underwear - Panties"
+   ],
+   "note": "Worn over D0; every piece toggles independently. Source collection: 'Shadowheart BG Underwear'."
+  },
+  {
+   "id": "lingerie",
+   "label": "Lingerie",
+   "kind": "source",
+   "layers_on": [
+    "Shadowheart Lingerie - Bra",
+    "Shadowheart Lingerie - Panties"
+   ],
+   "note": "Worn over D0; every piece toggles independently. Source collection: 'Shadowheart Lingerie'."
+  },
+  {
+   "id": "extras",
+   "label": "Extras (Heels + Stockings)",
+   "kind": "source",
+   "layers_on": [
+    "Shadowheart Extras - Heels",
+    "Shadowheart Extras - Stockings A",
+    "Shadowheart Extras - Stockings B"
+   ],
+   "note": "Worn over D0; every piece toggles independently. Source collection: 'Shadowheart Extras'."
+  }
+ ]
+}

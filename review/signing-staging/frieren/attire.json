@@ -1,0 +1,122 @@
+{
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team.",
+ "girl": "Frieren",
+ "slug": "frieren",
+ "team": "Sleepy Hollow Mythics",
+ "team_status": "assigned",
+ "maker": "CatDreamer",
+ "licence": "(SmutBase listing; see manifest)",
+ "source_file": "~/workspace/xxxsl-acquisition/frieren/Frieren rig.blend",
+ "measurements": {
+  "height_m": 1.65,
+  "measurement_basis": "source file in arbitrary units; normalized to a 1.65 m reference height",
+  "chest_circ_m": 0.9062,
+  "waist_circ_m": 0.5433,
+  "hip_circ_m": 0.8365
+ },
+ "fit_method": "Per-model: tape values are section hulls of her own body mesh (inspect_girl.py); the uniform kit is lofted from her own mesh cross-sections at build time \u2014 no uniform scaling is used anywhere.",
+ "default_attire": {
+  "id": "d0",
+  "label": "D0 \u2014 Default (bare body + hair)",
+  "rule": "League default: bare body (layer 0) + hair + tattoos where the source has them; every other layer OFF.",
+  "body_objects": [
+   "Frieren body",
+   "eyes"
+  ],
+  "hair": {
+   "style": "default (twin-tails set)",
+   "objects": [
+    "Hair",
+    "hair back",
+    "Hair Locks front",
+    "Locks back",
+    "long hair"
+   ]
+  },
+  "tattoos": "none present as a separate layer in her file"
+ },
+ "hair_variants": [
+  {
+   "style": "default (twin-tails set)",
+   "objects": [
+    "Hair",
+    "hair back",
+    "Hair Locks front",
+    "Locks back",
+    "long hair"
+   ]
+  }
+ ],
+ "attires": [
+  {
+   "id": "mage_dress",
+   "label": "Mage Dress",
+   "kind": "source",
+   "layers_on": [
+    "Dress",
+    "Shirt",
+    "Top shirt",
+    "Pants",
+    "boots"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "earrings",
+   "label": "Earrings (accessory set)",
+   "kind": "accessory-set",
+   "layers_on": [
+    "earrings L",
+    "earrings R"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  }
+ ],
+ "flags": [],
+ "data_only": false,
+ "bikini": {
+  "status": "missing_from_source",
+  "note": "No bikini layer in her file \u2014 flagged for the kit build."
+ },
+ "excluded_from_build": "Wand and Suit case are held/carried props, not worn layers \u2014 excluded from attires. Plane.018 is an author prop \u2014 excluded.",
+ "uniform": {
+  "team": "Sleepy Hollow Mythics",
+  "kit_ref": {
+   "kit_dir": "builds/kits/mythics_home",
+   "primary": "#1E3A2A",
+   "numbers": "#F2E8CF",
+   "trim": "#E8762C"
+  },
+  "kit_source": "Team kit textures/pattern live in the repo kit folder (FiveM stream set + design spec UNIFORM_WARDROBE.md); the Godot-side kit is lofted per girl from her own sections (see fit_method).",
+  "variation": {
+   "top_style": "pads only (no jersey)",
+   "bottom_style": "short tights",
+   "pads": "no pads",
+   "arm_sleeve": "left",
+   "gloves": "no gloves",
+   "wrist_tape": false,
+   "elbow_pads": true,
+   "helmet": "standard",
+   "visor": "clear",
+   "mouthpiece": "coloured",
+   "accessories": [
+    "bracelet",
+    "earrings",
+    "eye-black"
+   ],
+   "face_paint": false,
+   "_seed_round": 0
+  },
+  "variation_rule": "Per PER_PLAYER_IDENTITY.md: same team colours and jersey family for everyone; the variation profile is hers alone (deterministic, sha256-seeded by slug, unique within the team)."
+ },
+ "export": {
+  "status": "verified",
+  "glb": "models/attires/frieren_attires.glb",
+  "glb_bytes": 16056928,
+  "sha256_16": "1f31af9b4e1949d1",
+  "mesh_nodes": 17,
+  "layers_present": 14,
+  "layers_wanted": 14,
+  "missing": []
+ }
+}

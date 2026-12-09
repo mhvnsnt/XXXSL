@@ -1,0 +1,93 @@
+{
+ "_about": "XXXSL attire set \u2014 built by the attire-system build (see ATTIRE_BUILD_REPORT.md). Layer sets name objects in her own source file; the game toggles those nodes. D0 is the league default (bare body + hair + tattoos where present); Carolina Clothed's are the only team whose default is clothed \u2014 no girl in this pass is on that team.",
+ "girl": "Katarin",
+ "slug": "katarin",
+ "team": null,
+ "team_status": "unassigned",
+ "maker": "Eteeming (registry: Keoming)",
+ "licence": "(SmutBase listing; see manifest)",
+ "source_file": "~/workspace/xxxsl-acquisition/katarin/Katarin-Full/Katarin.blend",
+ "measurements": {
+  "height_m": 1.867,
+  "measurement_basis": "blend units treated as metres (DAZ-standard export)",
+  "chest_circ_m": 0.9697,
+  "waist_circ_m": 0.6641,
+  "hip_circ_m": 0.9367
+ },
+ "fit_method": "Per-model: tape values are section hulls of her own body mesh (inspect_girl.py); the uniform kit is lofted from her own mesh cross-sections at build time \u2014 no uniform scaling is used anywhere.",
+ "default_attire": {
+  "id": "d0",
+  "label": "D0 \u2014 Default (bare body + hair)",
+  "rule": "League default: bare body (layer 0) + hair + tattoos where the source has them; every other layer OFF.",
+  "body_objects": [
+   "Morrigan"
+  ],
+  "hair": {
+   "style": "default",
+   "objects": [
+    "Hair"
+   ]
+  },
+  "tattoos": "none present as a separate layer in her file"
+ },
+ "hair_variants": [
+  {
+   "style": "default",
+   "objects": [
+    "Hair"
+   ]
+  }
+ ],
+ "attires": [
+  {
+   "id": "ice_outfit",
+   "label": "Ice Outfit",
+   "kind": "source",
+   "layers_on": [
+    "Ice_Armor",
+    "Dress",
+    "Collar",
+    "Crown",
+    "High Crown",
+    "boots_fluff_left",
+    "boots_fluff_Right",
+    "Left Arm",
+    "Right Arm"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  },
+  {
+   "id": "sexy_outfit",
+   "label": "Sexy Outfit",
+   "kind": "source",
+   "layers_on": [
+    "Top",
+    "Pants",
+    "Necklace",
+    "GoldHeadpiece",
+    "Disc",
+    "Top_Dress"
+   ],
+   "note": "Worn over D0; every piece toggles independently (ATTIRE_SYSTEM.md)."
+  }
+ ],
+ "flags": [],
+ "data_only": false,
+ "bikini": {
+  "status": "missing_from_source",
+  "note": "No bikini layer in her file \u2014 flagged for the kit build."
+ },
+ "excluded_from_build": "Circle.005/.006/.007 and EmptyFix are rig widget shapes \u2014 excluded. In-file body mesh is named Morrigan (maker shared G8F base). Team unassigned (bench depth) \u2014 uniform when assigned.",
+ "uniform": null,
+ "uniform_note": "Team unassigned \u2014 D0 + source attires + bikini built now; uniform attire is built when she is assigned.",
+ "export": {
+  "status": "verified",
+  "glb": "models/attires/katarin_attires.glb",
+  "glb_bytes": 3506544,
+  "sha256_16": "c81921858f3ade94",
+  "mesh_nodes": 18,
+  "layers_present": 17,
+  "layers_wanted": 17,
+  "missing": []
+ }
+}

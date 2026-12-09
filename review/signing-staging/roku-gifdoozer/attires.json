@@ -1,0 +1,71 @@
+{
+ "_about": "XXXSL attire set \u2014 staging copy built by signing-wiring Lane C 2026-12-08, following the format of league/data/attires/valentina.json. Parent lands it into league/data/attires/ at merge. D0 is the league default (bare body + hair).",
+ "girl": "Roku (gifdoozer)",
+ "slug": "roku_gifdoozer",
+ "team": null,
+ "team_status": "unassigned \u2014 OPEN free agent (boss pick)",
+ "maker": "gifdoozer",
+ "licence": "CC BY-NC-ND \u2014 SHIP-BLOCKED: maker permission owed before any shipped build",
+ "source_file": "~/workspace/xxxsl-recovery/intake-2026-12-06/roku-gifdoozer-unpacked.blend",
+ "measurements": {},
+ "fit_method": "Per-model at kit build time from her own mesh cross-sections \u2014 no uniform scaling.",
+ "default_attire": {
+  "id": "d0",
+  "label": "D0 \u2014 Default (bare body + hair)",
+  "rule": "League default: bare body (layer 0) + hair; every other layer OFF.",
+  "body_objects": [
+   "Roku Mesh.002",
+   "Roku_Eye.L",
+   "Roku_Eye.R",
+   "Roku_Eyes.001",
+   "Roku Eyelashes",
+   "Roku_Mouth.T",
+   "Tongue",
+   "Roku 9 Tear line"
+  ],
+  "hair": {
+   "style": "default (braids set)",
+   "objects": [
+    "Back hair",
+    "Front hair",
+    "Braid.L",
+    "Braid.R",
+    "Scalp"
+   ]
+  },
+  "tattoos": "none present as a separate layer in her file"
+ },
+ "hair_variants": [
+  {
+   "style": "default (braids set)",
+   "objects": [
+    "Back hair",
+    "Front hair",
+    "Braid.L",
+    "Braid.R",
+    "Scalp"
+   ]
+  }
+ ],
+ "attires": [
+  {
+   "id": "roku_accessories",
+   "label": "Accessory set (choker, earrings, heels, piercings, thigh & wrist pieces)",
+   "kind": "accessory-set",
+   "layers_on": [
+    "Roku Acc Choker",
+    "Roku Acc Earring.L",
+    "Roku Acc Earring.R",
+    "Roku Acc Heels",
+    "Roku Acc Piercings",
+    "Roku Acc Thighs",
+    "Roku Acc Wrists"
+   ],
+   "note": "Worn over D0; pieces ride SURFACE_DEFORM so they track body dials (intake \u00a76). Outfit-collection contents are in the source 'Roku Outfit' collection; object-level outfit split to be confirmed when the file is next fully loaded (export pass)."
+  }
+ ],
+ "flags": [
+  "SHIP-BLOCKED: CC BY-NC-ND \u2014 maker permission owed",
+  "PHYSICS: BoneDynamics on hair/braid chains + 2 cloth meshes ship in source; GLB carries rig+morphs only"
+ ]
+}

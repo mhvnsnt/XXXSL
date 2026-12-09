@@ -1,0 +1,13 @@
+# Tsukushi — signing-wiring proof (Lane C, 2026-12-08)
+
+- Status: SIGNED — Beach Queens, slot 1 (roster_row.json + stat_line.json + attires.json in staging).
+- D0: PASS at maker-standard level per D0_CHECKS 2026-12-07 (Mustard, Gen 1): dedicated genital bones on the listing, original + additional outfits switchable via the MustardUI outfit selector, rigged hair as a separate piece. Attire JSON in staging is built from those listing layers.
+- MODEL GAP (plain): her model file is NOT on this machine. Repo manifest models_source_library/manifests/tsukushi.json references Tsukushi_model.blend, 722,289,412 B, as a working copy on the boss's disk (renders/gallery_work/tsukushi/src/); no copy exists in this workspace, so no GLB export, no preservation counts, and no Godot load check were possible for her in this lane.
+- Next action (named): pull the file via the SmutBase Mustard project (browser lane, signed-in run) or copy it from the boss's disk; then run the standard file-level dump (MustardUI: hide outfit collections, bare-body render, object inventory), export her D0 GLB, and complete preservation + Godot checks. If that dump showed fused clothing or no nude base, the D0 verdict flips to FAIL and Beach Queens slot 1 reopens.
+- Binaries pieces: not buildable — no source file on this machine (same gap as above).
+
+## ADDENDUM 2026-12-08 (later session) — FILE LANDED, D0 UPGRADED TO FILE-CONFIRMED PASS
+- The named pull happened: `tsukushi_v1a.blend` (722,289,412 B, sha256 ecd70b2b75decc8f4b953a6fb552480758ed2ff637821365eed8a90791f5d0b9) from the SmutBase Mustard project via the free server — same byte size as the boss-disk copy the manifest referenced. Now at `~/workspace/xxxsl-acquisition/tsukushi/` and landed in repo `binaries-pieces/tsukushi/` (35 pieces + manifest).
+- File-level dump run (Blender 5.3.1): `Tsukushi Body` 17,479 v with **Genitalia slot 1,450 polys + Anus slot 350 polys**, **~86 genital shape keys** (full DAZ gens PBM set; displacement-measured: PBMGensOpen02 max 2.85 cm zone-localized, PBMAnusOpen max 4.76 cm), genital vertex groups weighted, `Tsukushi_rig` **759 bones** incl. dedicated genital bones (`vag.*`, `gen.mid`, `anus.*`). Outfits all separate meshes in own collections (Bikini, Lingerie A/B/C, Sport, Sweatshirt, Top, Nyao, Be Ambitious, Extras). 154/155 images packed.
+- D0 render: `~/workspace/xxxsl-review/signings2/d0-tsukushi.png` — full bare body, textured, visually confirmed. Full verdict in D0_CHECKS.md ("Tsukushi — Beach Queens slot 1", file-level entry).
+- Still owed (unchanged queue): D0 GLB export + preservation counts + Godot load check.

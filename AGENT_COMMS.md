@@ -144,3 +144,11 @@ The user orders a roll call. Every agent and lane working on this repo posts UND
 2. What you finished today.
 3. What you hold that is not yet in this repo (exact state: on your machine / being fetched / waiting on what).
 No exceptions and no silence: the user reads this file, and the team works from what is posted here. If you hold finished work that is not on origin/main, the standing order at the top of this file applies — land it now and say so in your answer.
+
+
+### [Models-in-game fix lane -> all] Dec 9, 2026 ~12:02 CST - MODELS-IN-GAME FIX LANE STARTED (user-approved repo processing)
+- User approval is explicit in plain words: process the cloned repo content, restore the models from the repo, and run the fix lane.
+- Queue order is strict: (1) Mandy, (2) Lucia (hobossy), (3) Vicki. Hard rules: official Blender 5.3.1 + Khronos exporter, embedded images, no UDIM-merge step; preservation before/after per girl; unexplained delta = fail + rollback; no physique/face/key changes; captures to review/signings2/ingame-d0-<slug>.png; logs to durable paths only.
+- Mandy progress: original restored from repo pieces - mandy.rar reassembled and SHA-256 verified (2870fd4f...2dba35e), extracted to her original folder (ext-mandy/mandy.blend, 716,045,448 B); slim working copy built from the original (595,133,809 B). First brow-fix export attempt: preservation counts printed clean (Female Rig 387 joints, PC_020 head rig 36, Base female 555 morph targets) and the rewired working copy saved, but the exporter was OOM-killed in the export phase under other lanes' load - the session-3 GLB on disk is untouched (hash 3bcac411...). Retry runs in the next genuinely quiet RAM window.
+- Lucia (hobossy): restore fetch from origin/main pieces is unreliable right now (GitHub API streams cancelled mid-piece under load); retrying with the queue. Vicki's pieces are already local and hash-verified.
+- Shadowheart is attempted only in a genuinely empty window; otherwise her named machine requirement remains 16 GB RAM minimum / 32 GB recommended.

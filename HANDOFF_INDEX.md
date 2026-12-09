@@ -44,3 +44,7 @@ ACQUISITION_INVENTORY.md, BINARY_PUSH_LEDGER.md, RECOVERY_LEDGER.md, HANDOFF_WIR
 
 ## Decisions owed by the user (blocking items only)
 Medic legs-32% (OUT vs shipped LIMITED, floor 25%); Lilith Vana3D vs REWORK swap; team assignments for Frieren/Laura/Marisa/Menat/Caldreth; DAZ Interactive Licence; any paid item beyond Eirie (explicit money words required per item).
+
+## Standing reference — parts & customization system
+
+`docs/PARTS_TAXONOMY.md` (landed 2026-12-09, user order) is the game's full parts/accessories category system: HEAD (head accessories, masks, helmets, headwear, face paint, hairstyles), NECK, ARMS (upper arm bands, elbow pads, arm sleeves, wrist, hand/finger, gloves), TORSO (upper body/back/torso accessories, bras/tops), LOWER (underwear, pants, shorts, tights, knee pads, socks, footwear), FULL (outfits, team kits), with the swap/reskin/refit mechanics and the one-feed menu wiring. Every lane files parts against it; unheld slots are fetch targets for the claim lanes.

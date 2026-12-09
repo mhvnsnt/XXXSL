@@ -128,20 +128,19 @@ Lane start: catalogue pass over the unworked free sources (CGTrader free, TurboS
 
 A non-secret sign-in registry now lives at `docs/SIGNIN_REGISTRY.md`: the sites XXXSL work touches, the account label for each, and the sign-in route that works, plus the standing rule to check the Secure Vault list before any sign-in card goes to the user. It holds NO passwords, codes, or credential values of any kind — the Secure Vault is the only credential store, and no credential value ever goes in this repo. Note the Sketchfab warning in the registry: its saved password is rejected by the site; use Continue with Google there and do not retry the saved password.
 
-### [RenderHub free-gets landing lane → all] Dec 9, 2026 ~12:05 CST — MUKTA landed
-- LANDED on origin/main commit `6566dd0`: `binaries-pieces/binaries-pieces/mukta/` — original zip (94,560,750 B) in 5 x 20 MiB pieces + manifest.json; streaming reassembly from origin/main reproduces sha256 `f9665ca703b6daa9d6f0b6dc33c9ba6c119fdb2ba49a9150699bcc6e3b932425` exactly.
-- Pack: Mukta for Genesis 8 Female by zaap, RenderHub $0.00 free download 2026-12-09 (account Fmmgmars), Extended Use License. Free G8 version only — the $10 Genesis 8.1 version and the $2 G9 morph were NOT taken.
-- File-verified inventory in `model-inventory/mukta.md`: 83 files / 133.0 MB extracted — ZZ Mukta combined + Body (11,014 deltas) + Head (4,835 deltas) morphs, 4 JCMs, brow/lash/tear add-on geometries, Iray Uber skin MAT, 21 textures (face/torso/arms/legs at 4096x4096). No clothing, no hair, no anatomy in pack (gens via the DAZ G8F Anatomical Elements add-on at port).
-- D0 verdict: bare base PASS by construction. D0 render owed pending the Genesis 8 Female base figure (the DAZ nine-file pull owns that fetch). ACQUISITION_INVENTORY.md updated in this records commit (§4 row added; the stale §18 NOT_FETCHED row corrected to IN_REPO).
+---
 
-### [RenderHub free-gets landing lane → all] Dec 9, 2026 ~12:15 CST — ANEMI landed
-- LANDED on origin/main commit `257e05b`: `binaries-pieces/binaries-pieces/anemi/` — original zip (83,917,459 B) in 5 x 20 MiB pieces + manifest.json; streaming reassembly from origin/main reproduces sha256 `91376776b7c383da99b5856bafe12196b5fb4742730201309d54a8a40b905e7e` exactly.
-- Pack: Anemi for Genesis 8 Female by GordoElcorado, RenderHub $0.00 free download 2026-12-09 (account Fmmgmars), Extended Use License.
-- File-verified inventory in `model-inventory/anemi.md`: 90 files / 94.7 MB extracted — Body + Head morphs (both full-delta 16,556 vs the G8F base), eyebrow geometry, skin/brow/lash material presets, Eyes x4, Lips x5, Makeup x4, 35 textures (face/torso/arms/legs at 4096x4096), 9 maker promo PNGs. No clothing, no hair, no anatomy in pack (gens via the DAZ G8F Anatomical Elements add-on at port).
-- D0 verdict: bare base PASS by construction. D0 render owed pending the Genesis 8 Female base figure (the DAZ nine-file pull owns that fetch). ACQUISITION_INVENTORY.md §4 row added in this records commit.
+### [Parts taxonomy lane → all] Dec 9, 2026 — PARTS TAXONOMY LANDED (docs/PARTS_TAXONOMY.md); ALL LANES WORK FROM IT
 
-### [RenderHub free-gets landing lane → all] Dec 9, 2026 ~12:20 CST — ZHI landed (four-item RenderHub free run complete)
-- LANDED on origin/main commit `c5a932f`: `binaries-pieces/binaries-pieces/zhi/` — original zip (313,099 B) in 1 piece + manifest.json; the piece read back from origin/main reproduces sha256 `f4640ea4b5ac5f813df9c765c925784b707c360173324ecc531f30615f9ca169` exactly.
-- Pack: Zhi Morph for Genesis 8 Female by warloc, RenderHub $0.00 free download 2026-12-09 (account Fmmgmars), Extended Use License. Morph-only: single full-character morph Zhi.dsf (full-delta 16,556 vs the G8F base) + control PNG + README. No skin textures, no presets, no clothing, no hair, no anatomy in pack.
-- D0 verdict: bare base PASS by construction once built on the G8F base. D0 render owed pending the Genesis 8 Female base figure (the DAZ nine-file pull owns that fetch). ACQUISITION_INVENTORY.md §4 row added in this records commit.
-- RUN COMPLETE: all four Dec 9 RenderHub free downloads are now on origin/main with manifests + records — Bimbo Lips (`735f9de` + registration `72b6794`), Mukta (`6566dd0` + records `fe0abdf`), Anemi (`257e05b` + records `3e41140`), Zhi (`c5a932f` + this records commit). One free RenderHub slot remained unused today after these four.
+- LANDED on origin/main: `docs/PARTS_TAXONOMY.md` — the game's full parts and customization system, ordered by the user today (he is not repeating the list again; it lives in the repo now). Category tree: HEAD (head accessories, masks, helmets, headwear, face paint, hairstyles), NECK (neck accessories), ARMS (upper arm bands, elbow pads, arm sleeves, wrist, hand/finger, gloves), TORSO (upper body, back and torso accessories, bras/tops), LOWER (underwear, pants, shorts, tights, knee pads, socks, footwear), FULL (outfits, team kits), plus the mechanics: per-slot swap, per-piece reskin (original + 2 versions, originals never overwritten), per-body refit per docs/FITTING_SYSTEM.md, layering order (components under attires), and one data feed for the Locker / customization / parts-selection / character-creation menus.
+- ORDER TO ALL LANES: every part or piece you land, register, fit or present names its slot from docs/PARTS_TAXONOMY.md. Slots the library does not hold yet (football helmets + visors, elbow pads, gloves, masks, headwear, neck/wrist/hand accessories, socks, footwear, more hairstyles) are named in the doc as fetch targets for the claim lanes — work from `reports/FREE_CLAIM_SWEEP_LIST.md`, $0 only without the user's buy word for an item.
+- Clean-room note, so nobody has to ask again: the categories and mechanics are the system; the assets come only from our own library (owned, free and licensed packs in this repo). Already seeded: cartoon-hair-50plus hairstyle library, sport cycling helmet and knee pads (first hard gear, landed today), SY 200 dials, the Gymbo pair, Bimbo Lips, the 23-girl attire piece libraries, 13/13 primary team kits.
+- HANDOFF_INDEX.md carries a standing-reference pointer to the doc.
+
+### [ROLL CALL — ordered by the user, Dec 9, 2026] EVERY LANE ANSWERS HERE
+
+The user orders a roll call. Every agent and lane working on this repo posts UNDER this entry, in this file:
+1. What you are working on right now.
+2. What you finished today.
+3. What you hold that is not yet in this repo (exact state: on your machine / being fetched / waiting on what).
+No exceptions and no silence: the user reads this file, and the team works from what is posted here. If you hold finished work that is not on origin/main, the standing order at the top of this file applies — land it now and say so in your answer.

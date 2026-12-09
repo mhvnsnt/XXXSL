@@ -1,0 +1,67 @@
+{
+  "original_filename": "mandy.glb",
+  "total_size_bytes": 221887316,
+  "sha256": "c03aaf1e81af1639735505cc3aed3b2a6473bf83d873a54665abd5d70aa075cf",
+  "piece_size_bytes": 20971520,
+  "piece_count": 11,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "26696acbf9031a9e9b1f21ddf1365d1e15c0000a31c754b698f4812732a8eb21"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "96e0eaf0a127f0df4a4a8f1d8a51d9d37e3149bcb5ff27d891c4e44cdc19ef24"
+    },
+    {
+      "name": "piece-002",
+      "size": 20971520,
+      "sha256": "bb6d5905d4a17128437e16789b92e13832d7d274470ca6e78b4141838aa79c74"
+    },
+    {
+      "name": "piece-003",
+      "size": 20971520,
+      "sha256": "0a79d618ea04d8236a1f0a5220e8365420a90cb0ffe552240f7224b0a7c640eb"
+    },
+    {
+      "name": "piece-004",
+      "size": 20971520,
+      "sha256": "2068e3fbc34a372e2fbf781ef0e6ba10bfc8eddd8e2bed0254f1eaf8c7a3bf0f"
+    },
+    {
+      "name": "piece-005",
+      "size": 20971520,
+      "sha256": "ca81e8d86217d0a19cddcc244917e93b2ac376ba1587b7841a68828f0cdfaa89"
+    },
+    {
+      "name": "piece-006",
+      "size": 20971520,
+      "sha256": "c37dfc762b30eb2d97654ed5e89bcdd43e7b507e8fd7dc983fd60838b4b7e8ea"
+    },
+    {
+      "name": "piece-007",
+      "size": 20971520,
+      "sha256": "4f1b821f8bfaef8891dcc8c9a9e3b986e6a577b3fefbf8b48760413df4d98c39"
+    },
+    {
+      "name": "piece-008",
+      "size": 20971520,
+      "sha256": "d4ce9535c64d82bc9d41df5ece303856e24453fbf1843450368ae390d487cdbf"
+    },
+    {
+      "name": "piece-009",
+      "size": 20971520,
+      "sha256": "3512fabd0ad9dd4947b384e0dd8935fcb037d2f79fb7a0f73602703315f52a08"
+    },
+    {
+      "name": "piece-010",
+      "size": 12172116,
+      "sha256": "521331527c99912276cf0431c9a31ec349c30ad9a713bb7dda98e8512089ae3d"
+    }
+  ],
+  "reassemble": "cat piece-* > mandy.glb",
+  "landed": "2026-12-09",
+  "what": "Defect-study broken-generation Mandy GLB (pre-fix export, also in defect-study/fix/out and pre-fix-backup). Evidence snapshot landed by the Dec 9 offload lane; the fixed generation is project-mandy-glb / fix-pass output."
+}

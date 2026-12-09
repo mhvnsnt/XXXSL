@@ -26,6 +26,8 @@ var morph_roles: Dictionary = {} # canonical role -> {group, label, about}
 var morph_packs: Array = [] # shared preset packs (role -> value sets)
 var components: Array = [] # swappable component packs (league/data/components.json)
 var component_applications: Array = [] # recorded per-girl component dial settings (physique lock)
+var parts_catalogue: Array = [] # every labeled part (league/data/parts_catalogue.json): attire pieces + components + hard gear, filed by taxonomy slot
+var parts_by_slot: Dictionary = {} # taxonomy slot -> Array of part ids (parts_catalogue.json by_slot)
 var custom_variants: Array = []
 var custom_teams: Dictionary = {} # team name -> Array of girl names
 var roster_overrides: Dictionary = {} # girl name -> team name
@@ -81,6 +83,10 @@ func _ready() -> void:
 	if comp is Dictionary:
 		components = comp.get("components", [])
 		component_applications = comp.get("applications", [])
+	var pc: Variant = _load_json_quiet("res://league/data/parts_catalogue.json")
+	if pc is Dictionary:
+		parts_catalogue = pc.get("parts", [])
+		parts_by_slot = pc.get("by_slot", {})
 	custom_variants = _load_json_array_quiet(CUSTOM_VARIANTS_PATH)
 	var ct: Variant = _load_json_quiet(CUSTOM_TEAMS_PATH)
 	if ct is Dictionary:
@@ -111,7 +117,7 @@ func _ready() -> void:
 		locker_profiles = lk.get("girls", {})
 		series_lock = bool(lk.get("series_lock", false))
 	_rebuild_teams()
-	print("LeagueData: roster=%d teams=%d stat_lines=%d contact_lines=%d packages=%d variants=%d custom_teams=%d attire_girls=%d locker_profiles=%d growth_profiles=%d morph_profiles=%d morph_packs=%d components=%d attire_files=%d" % [roster.size(), teams.size(), stat_lines.size(), stats.size(), packages.size(), custom_variants.size(), custom_teams.size(), attire_map.size(), locker_profiles.size(), growth_profiles.size(), morph_profiles.size(), morph_packs.size(), components.size(), attire_files.size()])
+	print("LeagueData: roster=%d teams=%d stat_lines=%d contact_lines=%d packages=%d variants=%d custom_teams=%d attire_girls=%d locker_profiles=%d growth_profiles=%d morph_profiles=%d morph_packs=%d components=%d attire_files=%d parts=%d" % [roster.size(), teams.size(), stat_lines.size(), stats.size(), packages.size(), custom_variants.size(), custom_teams.size(), attire_map.size(), locker_profiles.size(), growth_profiles.size(), morph_profiles.size(), morph_packs.size(), components.size(), attire_files.size(), parts_catalogue.size()])
 
 func _rebuild_teams() -> void:
 	teams.clear()
@@ -446,6 +452,32 @@ func component_by_id(component_id: String) -> Dictionary:
 		if String((c_v as Dictionary).get("id", "")) == component_id:
 			return c_v
 	return {}
+
+## One catalogue part by id ("attire:<slug>:<piece_id>",
+## "component:<id>", "cgt-..."), or {}.
+func part_by_id(part_id: String) -> Dictionary:
+	for p_v in parts_catalogue:
+		if String((p_v as Dictionary).get("id", "")) == part_id:
+			return p_v
+	return {}
+
+## All catalogue parts filed under one taxonomy slot
+## (docs/PARTS_TAXONOMY.md slot keys, e.g. "helmets", "knee_pads").
+func parts_in_slot(slot: String) -> Array:
+	var out: Array = []
+	for p_v in parts_catalogue:
+		if String((p_v as Dictionary).get("slot", "")) == slot:
+			out.append(p_v)
+	return out
+
+## All catalogue parts fitted to one girl: her own attire pieces plus
+## any recorded cross-girl fits (e.g. proof-fitted hard gear).
+func parts_for_girl(slug: String) -> Array:
+	var out: Array = []
+	for p_v in parts_catalogue:
+		if ((p_v as Dictionary).get("fitted_bodies", []) as Array).has(slug):
+			out.append(p_v)
+	return out
 
 func locker_profile(slug: String) -> Dictionary:
 	var p: Dictionary = locker_profiles.get(slug, {})

@@ -1,0 +1,62 @@
+{
+  "original_filename": "export_copy.blend",
+  "total_size_bytes": 206482454,
+  "sha256": "88b703c67adc11596f836808baa0b00a17f3f5f5bf36a52b58123885b0fcc0a1",
+  "piece_size_bytes": 20971520,
+  "piece_count": 10,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "d3e23339316c0973187b4a8acc993b15f84acc521b332a0344f92a3720d496a3"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "0ea59114c21f3d74e5beb177caa4e16e2aaf57448ebe84caa4dde85897e02cb8"
+    },
+    {
+      "name": "piece-002",
+      "size": 20971520,
+      "sha256": "fdbf534c7d936d4615b6aa3e0462a41b0a0b6685ff3a6706927cda254a4a3d13"
+    },
+    {
+      "name": "piece-003",
+      "size": 20971520,
+      "sha256": "b0c13d1562eaf1f4c647276fb47cd720c47b79b4ec7c9a333b4b26e31a779143"
+    },
+    {
+      "name": "piece-004",
+      "size": 20971520,
+      "sha256": "e5bd50163d51f51606cedaf12f45a7f093dcd9dc62a32eac724514c675cde0b5"
+    },
+    {
+      "name": "piece-005",
+      "size": 20971520,
+      "sha256": "ed733c9a2aaad0b18d0fe0acf891deb31e6551ed73ec810ca37fb1db58d36528"
+    },
+    {
+      "name": "piece-006",
+      "size": 20971520,
+      "sha256": "73e9f69e320d671c64c2d2333b46f8e48651694bcfc3d6565d5a06732e229d3e"
+    },
+    {
+      "name": "piece-007",
+      "size": 20971520,
+      "sha256": "e68ee6ee6c8bf014bca07f3555629575bffc836b536ef1bfc45351658b743efc"
+    },
+    {
+      "name": "piece-008",
+      "size": 20971520,
+      "sha256": "3a171ae8e6d3ce91c944095f4abbbe878ab0a0a607296cd2bc395d84b997e37d"
+    },
+    {
+      "name": "piece-009",
+      "size": 17738774,
+      "sha256": "ecf4f0724f964db4894f37a226e33aa5ec03941e945fccdfb03ba4398f1475bf"
+    }
+  ],
+  "reassemble": "cat piece-* > export_copy.blend",
+  "landed": "2026-12-09",
+  "what": "Laura signing-lane working .blend (export copy) from signing-staging, Dec 8, 2026. Working intermediate; her original is landed as laura, her fixed GLB as laura-std-glb. Preserved by the Dec 9 offload lane."
+}

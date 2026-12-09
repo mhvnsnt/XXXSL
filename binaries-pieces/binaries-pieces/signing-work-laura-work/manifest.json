@@ -1,0 +1,62 @@
+{
+  "original_filename": "work_laura.blend",
+  "total_size_bytes": 193855032,
+  "sha256": "53ccccaf881453655be7b6c7ce767aa3b83fc070174b823a4f6c126b7ec74244",
+  "piece_size_bytes": 20971520,
+  "piece_count": 10,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "e650c849f815b66a1038896aad425c6d3ac483bb167ab1d396d512a60746988e"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "dbcbb6281ee08672a40defb814484f885157ae63464f790bb16ef7b99c7ea390"
+    },
+    {
+      "name": "piece-002",
+      "size": 20971520,
+      "sha256": "ccbda0337eae16a135b391a2172433b204c928bbd5d598eff60a3d5fdd4f9599"
+    },
+    {
+      "name": "piece-003",
+      "size": 20971520,
+      "sha256": "c022e87966387a543f39ecfc76d975d8d5c5785a96fcde50ccd715f4a6f13662"
+    },
+    {
+      "name": "piece-004",
+      "size": 20971520,
+      "sha256": "db43a17988b5ac9f6cfc492f8d032e2f7277fbc2545c4c300eaf1e45324a2194"
+    },
+    {
+      "name": "piece-005",
+      "size": 20971520,
+      "sha256": "3796d0fa0848215ea5d8bc99a871ef4760c84bb76d197cb3cdd353510d5e8394"
+    },
+    {
+      "name": "piece-006",
+      "size": 20971520,
+      "sha256": "adaf1d5aa836c3627faa9ae712d8f77d3f6a5c6bfa27d2a51996e9cc3b031cbe"
+    },
+    {
+      "name": "piece-007",
+      "size": 20971520,
+      "sha256": "5587b55b679e8a8eec0ba3c39125150bd1d50afe9ee510c68a57c8fdae2e6d28"
+    },
+    {
+      "name": "piece-008",
+      "size": 20971520,
+      "sha256": "0d1c8f57fcb2e4abd2eb843d13ad09d485cb3bf87ca8e3cc5c23e4e3d713496e"
+    },
+    {
+      "name": "piece-009",
+      "size": 5111352,
+      "sha256": "92837d55463f0345fe35c78443942d32858b176e2f32b7f712df81059a5cbf51"
+    }
+  ],
+  "reassemble": "cat piece-* > work_laura.blend",
+  "landed": "2026-12-09",
+  "what": "Laura signing-lane working .blend from signing-staging, Dec 8, 2026. Preserved by the Dec 9 offload lane."
+}

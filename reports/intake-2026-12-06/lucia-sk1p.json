@@ -1,0 +1,2271 @@
+{
+ "blender_version_file": [
+  3,
+  6,
+  13
+ ],
+ "objects_total": 45,
+ "objects": [
+  {
+   "name": " Bandana",
+   "type": "MESH",
+   "verts": 442,
+   "polys": 377,
+   "materials": [
+    "22_+Bandana.Bandana_0.2_10_0.001-1"
+   ],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 30,
+    "names": [
+     "Basic",
+     "FBMBodySize",
+     "FBMBodyTone",
+     "FBMBodybuilderDetails",
+     "FBMBodybuilderSize",
+     "FBMFitnessDetails",
+     "FBMFitnessSize",
+     "CTRLBreastsImplants",
+     "CTRLBreastsNatural",
+     "PBMBreastsCleavage",
+     "PBMBreastsDiameter",
+     "PBMBreastsDownwardSlope",
+     "PBMBreastsGone",
+     "PBMBreastsHeavy",
+     "PBMBreastsImplantsL",
+     "PBMBreastsImplantsR",
+     "PBMBreastsNaturalL",
+     "PBMBreastsNaturalR",
+     "PBMBreastsPerkSide",
+     "PBMBreastsShape01",
+     "PBMBreastsShape02",
+     "PBMBreastsShape03",
+     "PBMBreastsShape04",
+     "PBMBreastsShape05",
+     "PBMBreastsShape06",
+     "PBMBreastsShape07",
+     "PBMBreastsShape08",
+     "PBMBreastsSize",
+     "PBMBreastsSmall",
+     "PBMBreastsUpwardSlope"
+    ]
+   },
+   "vgroups": 0,
+   "parent_armature": "Lucia"
+  },
+  {
+   "name": " Earrings",
+   "type": "MESH",
+   "verts": 922,
+   "polys": 960,
+   "materials": [
+    "24_+Earrings.01_0.1_16_16.001-1"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature CP_Lousia",
+     "type": "ARMATURE"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 7,
+    "names": [
+     "Basic",
+     "FBMBodySize",
+     "FBMBodyTone",
+     "FBMBodybuilderDetails",
+     "FBMBodybuilderSize",
+     "FBMFitnessDetails",
+     "FBMFitnessSize"
+    ]
+   },
+   "vgroups": 14,
+   "armature_mod": "Lucia",
+   "parent_armature": "Lucia"
+  },
+  {
+   "name": " Eyelashes",
+   "type": "MESH",
+   "verts": 618,
+   "polys": 438,
+   "materials": [
+    "7_Eyelashes_1_0_0.001-1"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature CP_Lousia",
+     "type": "ARMATURE"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 16,
+   "armature_mod": "Lucia",
+   "parent_armature": "Lucia"
+  },
+  {
+   "name": " Hair Mesh",
+   "type": "MESH",
+   "verts": 20285,
+   "polys": 20480,
+   "materials": [
+    "27_Hair02_0.1_1_0.001-1",
+    "7_HairBase_1_0_0.001-1"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature SkinBinding",
+     "type": "ARMATURE"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 13,
+   "armature_mod": "Hair_Rig",
+   "parent_armature": "Hair_Rig"
+  },
+  {
+   "name": " Mesh",
+   "type": "MESH",
+   "verts": 18291,
+   "polys": 18082,
+   "materials": [
+    "Torso-3",
+    "Face-3",
+    "Lips-3",
+    "Teeth-3",
+    "Legs-3",
+    "Arms-3",
+    "Pupils-3",
+    "EyeMoisture-4",
+    "Fingernails-3",
+    "Cornea-3",
+    "Irises-3",
+    "Sclera-3",
+    "Toenails-3",
+    "Genitalia-1",
+    "Anus-2"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature SkinBinding",
+     "type": "ARMATURE"
+    },
+    {
+     "name": "Subsurf",
+     "type": "SUBSURF"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 120,
+    "names": [
+     "Basic",
+     "FBMBodySize",
+     "FBMBodyTone",
+     "FBMBodybuilderDetails",
+     "FBMBodybuilderSize",
+     "FBMFitnessDetails",
+     "FBMFitnessSize",
+     "CTRLBreastsImplants",
+     "CTRLBreastsNatural",
+     "PBMBreastsCleavage",
+     "PBMBreastsDiameter",
+     "PBMBreastsDownwardSlope",
+     "PBMBreastsGone",
+     "PBMBreastsHeavy",
+     "PBMBreastsImplantsL",
+     "PBMBreastsImplantsR",
+     "PBMBreastsNaturalL",
+     "PBMBreastsNaturalR",
+     "PBMBreastsPerkSide",
+     "PBMBreastsShape01",
+     "PBMBreastsShape02",
+     "PBMBreastsShape03",
+     "PBMBreastsShape04",
+     "PBMBreastsShape05",
+     "PBMBreastsShape06",
+     "PBMBreastsShape07",
+     "PBMBreastsShape08",
+     "PBMBreastsSize",
+     "PBMBreastsSmall",
+     "PBMBreastsUnderCurve",
+     "PBMBreastsUpwardSlope",
+     "PBMGluteCreaseL",
+     "PBMGluteCreaseR",
+     "PBMGlutesLowerDepth",
+     "PBMGlutesSize",
+     "PBMGlutesUpperDepth",
+     "PBMGlutesWidth",
+     "PBMAnusEversion",
+     "PBMAnusOpen",
+     "PBMAnusOpen01",
+     "PBMAnusPosition",
+     "PBMAnusPullOut",
+     "PBMAnusStyle01",
+     "PBMAnusStyle02",
+     "PBMAnusStyle03",
+     "PBMAroundUrethra",
+     "PBMAroundUrethra01",
+     "PBMClitoralHoodDepth",
+     "PBMClitoralHoodLeftRight",
+     "PBMClitoralHoodLength",
+     "PBMClitoralHoodRiseDown",
+     "PBMClitoralHoodSize",
+     "PBMClitoralHoodStyle01",
+     "PBMEndOfLabiaMinora",
+     "PBMG3FGensCorrectiveLTB",
+     "PBMG3FGensCorrectiveLTBS",
+     "PBMG3FGensCorrectiveLTS",
+     "PBMG3FGensCorrectiveRTB",
+     "PBMG3FGensCorrectiveRTBS",
+     "PBMG3FGensCorrectiveRTS",
+     "PBMG8FGensCorrectiveLTB",
+     "PBMG8FGensCorrectiveLTBS",
+     "PBMG8FGensCorrectiveLTS",
+     "PBMG8FGensCorrectiveRTB",
+     "PBMG8FGensCorrectiveRTBS",
+     "PBMG8FGensCorrectiveRTS",
+     "PBMGensClose01",
+     "PBMGensClose02",
+     "PBMGensClose03",
+     "PBMGensOpen01",
+     "PBMGensOpen02",
+     "PBMGensOpen03",
+     "PBMGensPosition",
+     "PBMGensPullOut",
+     "PBMGensPullOutE",
+     "PBMGensSize01",
+     "PBMGensSize02",
+     "PBMGensSize03",
+     "PBMGlansClitorisDown",
+     "PBMGlansClitorisExpose",
+     "PBMGlansClitorisLeft",
+     "PBMGlansClitorisRight",
+     "PBMGlansClitorisSize",
+     "PBMGlansClitorisSizeE",
+     "PBMGlansClitorisUp",
+     "PBMLabiaMajoraOpenL",
+     "PBMLabiaMajoraOpenR",
+     "PBMLabiaMajoraStyle01",
+     "PBMLabiaMajoraStyle02",
+     "PBMLabiaMinoraEversion",
+     "PBMLabiaMinoraOffset01",
+     "PBMLabiaMinoraOffset02",
+     "PBMLabiaMinoraOffset03",
+     "PBMLabiaMinoraOpenL",
+     "PBMLabiaMinoraOpenR",
+     "PBMLabiaMinoraPosition",
+     "PBMLabiaMinoraSize",
+     "PBMLabiaMinoraStyle01",
+     "PBMLabiaMinoraStyle02",
+     "PBMLabiaMinoraStyle02Eversion",
+     "PBMLabiaMinoraStyle03",
+     "PBMLabiaMinoraStyle03Eversion",
+     "PBMLabiaMinoraStyle04",
+     "PBMLabiaMinoraThickness",
+     "PBMPullLabiaMajoraLowerLeft",
+     "PBMPullLabiaMajoraLowerRight",
+     "PBMPullLabiaMajoraMiddelLeft",
+     "PBMPullLabiaMajoraMiddelRight",
+     "PBMPullLabiaMajoraUpperLeft",
+     "PBMPullLabiaMajoraUpperRight",
+     "PBMPullLabiaMinoraMiddelLeft",
+     "PBMPullLabiaMinoraMiddelRight",
+     "PBMPullLabiaMinoraUpperLeft",
+     "PBMPullLabiaMinoraUpperRight",
+     "PBMUrethraDepth",
+     "PBMUrethraOpen",
+     "PBMVaginaStyle01",
+     "PBMVaginalOrificeStyle01",
+     "PBMVaginalOrificeStyle02",
+     "PBMVaginalOrificeStyle03"
+    ]
+   },
+   "vgroups": 171,
+   "armature_mod": "Lucia",
+   "parent_armature": "Lucia"
+  },
+  {
+   "name": " Shoes",
+   "type": "MESH",
+   "verts": 14246,
+   "polys": 14138,
+   "materials": [
+    "22_+ShoeLeft.ShoeLeft_0.2_30_10.001-1"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature CP_Lousia",
+     "type": "ARMATURE"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 6,
+    "names": [
+     "Basic",
+     "FBMBodySize",
+     "FBMBodyTone",
+     "FBMBodybuilderDetails",
+     "FBMBodybuilderSize",
+     "FBMFitnessSize"
+    ]
+   },
+   "vgroups": 28,
+   "armature_mod": "Lucia",
+   "parent_armature": "Lucia"
+  },
+  {
+   "name": "BezierCircle",
+   "type": "CURVE"
+  },
+  {
+   "name": "Bra",
+   "type": "MESH",
+   "verts": 13064,
+   "polys": 12592,
+   "materials": [
+    "25_+Bra.02_0.2_0_0.001-1",
+    "25_+Bra.01_0.2_0_0.001-1"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature CP_Lousia",
+     "type": "ARMATURE"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 31,
+    "names": [
+     "Basic",
+     "FBMBodySize",
+     "FBMBodyTone",
+     "FBMBodybuilderDetails",
+     "FBMBodybuilderSize",
+     "FBMFitnessDetails",
+     "FBMFitnessSize",
+     "CTRLBreastsImplants",
+     "CTRLBreastsNatural",
+     "PBMBreastsCleavage",
+     "PBMBreastsDiameter",
+     "PBMBreastsDownwardSlope",
+     "PBMBreastsGone",
+     "PBMBreastsHeavy",
+     "PBMBreastsImplantsL",
+     "PBMBreastsImplantsR",
+     "PBMBreastsNaturalL",
+     "PBMBreastsNaturalR",
+     "PBMBreastsPerkSide",
+     "PBMBreastsShape01",
+     "PBMBreastsShape02",
+     "PBMBreastsShape03",
+     "PBMBreastsShape04",
+     "PBMBreastsShape05",
+     "PBMBreastsShape06",
+     "PBMBreastsShape07",
+     "PBMBreastsShape08",
+     "PBMBreastsSize",
+     "PBMBreastsSmall",
+     "PBMBreastsUnderCurve",
+     "PBMBreastsUpwardSlope"
+    ]
+   },
+   "vgroups": 10,
+   "armature_mod": "Lucia",
+   "parent_armature": "Lucia"
+  },
+  {
+   "name": "Genesis 8 Female Eyelashes",
+   "type": "MESH",
+   "verts": 464,
+   "polys": 352,
+   "materials": [
+    "EyeMoisture-5",
+    "Eyelashes-1"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature CP_Lousia",
+     "type": "ARMATURE"
+    },
+    {
+     "name": "Subsurf",
+     "type": "SUBSURF"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 16,
+   "armature_mod": "Lucia",
+   "parent_armature": "Lucia"
+  },
+  {
+   "name": "GZM_Arrows",
+   "type": "MESH",
+   "verts": 14,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_Ball",
+   "type": "EMPTY"
+  },
+  {
+   "name": "GZM_Circle",
+   "type": "EMPTY"
+  },
+  {
+   "name": "GZM_CircleChest",
+   "type": "MESH",
+   "verts": 68,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_CircleHips",
+   "type": "MESH",
+   "verts": 68,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_CircleSpine",
+   "type": "MESH",
+   "verts": 68,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_Cone",
+   "type": "EMPTY"
+  },
+  {
+   "name": "GZM_CrownHips",
+   "type": "MESH",
+   "verts": 64,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_Cube",
+   "type": "EMPTY"
+  },
+  {
+   "name": "GZM_FaceHead",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_FaceJaw",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_Foot",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_FootIK",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_FootRev",
+   "type": "MESH",
+   "verts": 4,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_Gaze",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_Hand",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_HandIK",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_Knuckle",
+   "type": "MESH",
+   "verts": 18,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_Line",
+   "type": "MESH",
+   "verts": 2,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_LoLid",
+   "type": "MESH",
+   "verts": 12,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_Master",
+   "type": "MESH",
+   "verts": 43,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_MHead",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_MJaw",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_MNeck",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_MTongue",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_Pectoral",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_Root",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_Shoulder",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_Toe",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_ToeRev",
+   "type": "MESH",
+   "verts": 4,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "GZM_UpLid",
+   "type": "MESH",
+   "verts": 12,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "Hair_Rig",
+   "type": "ARMATURE",
+   "bone_count": 8,
+   "bone_names": [
+    "hair ponytail 01",
+    "hair ponytail 02",
+    "hair ponytail 03",
+    "hair ponytail 04",
+    "hair ponytail 05",
+    "hair ponytail 06",
+    "hair ponytail 07",
+    "hair ponytail 08"
+   ],
+   "pose_bone_count": 8
+  },
+  {
+   "name": "Lucia",
+   "type": "ARMATURE",
+   "bone_count": 329,
+   "bone_names": [
+    "master",
+    "hip",
+    "pelvis",
+    "Genitals",
+    "Anus",
+    "legSocket.L",
+    "kneePoleA.L",
+    "legSocket.R",
+    "kneePoleA.R",
+    "Anus_open",
+    "Vagina_open",
+    "DEF-spine",
+    "DEF-spine-1",
+    "DEF-chest",
+    "DEF-chest-1",
+    "clavicle.L",
+    "armSocket.L",
+    "elbowPoleA.L",
+    "clavicle.R",
+    "armSocket.R",
+    "elbowPoleA.R",
+    "neck",
+    "neck-1",
+    "head",
+    "upperTeeth",
+    "lowerJaw",
+    "lowerTeeth",
+    "tongue01",
+    "tongue02",
+    "tongue03",
+    "tongue04",
+    "ik_tongue01",
+    "ik_tongue02",
+    "ik_tongue03",
+    "ik_tongue04",
+    "tongue",
+    "lowerFaceRig",
+    "nasolabialLower.L",
+    "nasolabialLower.R",
+    "nasolabialMouthCorner.L",
+    "nasolabialMouthCorner.R",
+    "lipCorner.L",
+    "lipLowerOuter.L",
+    "lipLowerInner.L",
+    "lipLowerMiddle",
+    "lipLowerInner.R",
+    "lipLowerOuter.R",
+    "lipCorner.R",
+    "lipBelow",
+    "chin",
+    "cheekLower.L",
+    "cheekLower.R",
+    "belowJaw",
+    "jawClench.L",
+    "jawClench.R",
+    "upperFaceRig",
+    "browInner.R",
+    "browMid.R",
+    "browOuter.R",
+    "browInner.L",
+    "browMid.L",
+    "browOuter.L",
+    "centerBrow",
+    "midNoseBridge",
+    "lEyelidInner(drv)",
+    "lEyelidUpperInner(drv)",
+    "lEyelidUpper(drv)",
+    "lEyelidUpperOuter(drv)",
+    "lEyelidOuter(drv)",
+    "lEyelidLowerOuter(drv)",
+    "lEyelidLower(drv)",
+    "lEyelidLowerInner(drv)",
+    "rEyelidInner(drv)",
+    "rEyelidUpperInner(drv)",
+    "rEyelidUpper(drv)",
+    "rEyelidUpperOuter(drv)",
+    "rEyelidOuter(drv)",
+    "rEyelidLowerOuter(drv)",
+    "rEyelidLower(drv)",
+    "rEyelidLowerInner(drv)",
+    "squintInner.L",
+    "squintOuter.L",
+    "squintInner.R",
+    "squintOuter.R",
+    "cheekUpper.L",
+    "cheekUpper.R",
+    "nose",
+    "nostril.L",
+    "nostril.R",
+    "lipBelowNose.L",
+    "lipBelowNose.R",
+    "lipNasolabialCrease.L",
+    "lipNasolabialCrease.R",
+    "nasolabialUpper.L",
+    "nasolabialUpper.R",
+    "nasolabialMiddle.L",
+    "nasolabialMiddle.R",
+    "lipUpperMiddle",
+    "lipUpperOuter.L",
+    "lipUpperInner.L",
+    "lipUpperInner.R",
+    "lipUpperOuter.R",
+    "eyelidInner.L",
+    "eyelidUpperInner.L",
+    "eyelidUpper.L",
+    "eyelidUpperOuter.L",
+    "eyelidOuter.L",
+    "eyelidLowerOuter.L",
+    "eyelidLower.L",
+    "eyelidLowerInner.L",
+    "eyelidInner.R",
+    "eyelidUpperInner.R",
+    "eyelidUpper.R",
+    "eyelidUpperOuter.R",
+    "eyelidOuter.R",
+    "eyelidLowerOuter.R",
+    "eyelidLower.R",
+    "eyelidLowerInner.R",
+    "eye.L",
+    "eye.R",
+    "ear.L",
+    "ear.R",
+    "eye.L(drv)",
+    "eye.R(drv)",
+    "gaze0",
+    "neckhead",
+    "lPectoral(drv)",
+    "rPectoral(drv)",
+    "pectoral.L",
+    "pectoral.R",
+    "MCH-back",
+    "back",
+    "REV-back",
+    "MCH-spine",
+    "spine",
+    "MCH-spine-1",
+    "spine-1",
+    "MCH-chest",
+    "chest",
+    "MCH-chest-1",
+    "chest-1",
+    "arm_parent.L",
+    "upper_arm.L",
+    "forearm.L",
+    "hand.L",
+    "hand0.L",
+    "thumb.01.L",
+    "thumb.02.L",
+    "thumb.03.L",
+    "palm_index.L",
+    "f_index.01.L",
+    "f_index.02.L",
+    "f_index.03.L",
+    "index.L",
+    "palm_middle.L",
+    "f_middle.01.L",
+    "f_middle.02.L",
+    "f_middle.03.L",
+    "middle.L",
+    "palm_ring.L",
+    "f_ring.01.L",
+    "f_ring.02.L",
+    "f_ring.03.L",
+    "ring.L",
+    "palm_pinky.L",
+    "f_pinky.01.L",
+    "f_pinky.02.L",
+    "f_pinky.03.L",
+    "pinky.L",
+    "fingers.L",
+    "thumb.ik.L",
+    "index.ik.L",
+    "middle.ik.L",
+    "ring.ik.L",
+    "pinky.ik.L",
+    "thumb.L",
+    "forearm.bend.L",
+    "forearm.twist.L",
+    "upper_arm.bend.L",
+    "upper_arm.twist.L",
+    "upper_arm.fk.L",
+    "forearm.fk.L",
+    "hand.fk.L",
+    "upper_arm.ik.L",
+    "forearm.ik.L",
+    "forearm.ik.twist.L",
+    "hand0.ik.L",
+    "upper_arm.ik.twist.L",
+    "elbow.link.L",
+    "elbowPoleP.L",
+    "elbow.pt.ik.L",
+    "leg_parent.L",
+    "thigh.L",
+    "shin.L",
+    "foot.L",
+    "tarsal.L",
+    "toe.L",
+    "small_toe_4.01.L",
+    "small_toe_4.02.L",
+    "small_toe_3.01.L",
+    "small_toe_3.02.L",
+    "small_toe_2.01.L",
+    "small_toe_2.02.L",
+    "small_toe_1.01.L",
+    "small_toe_1.02.L",
+    "big_toe.01.L",
+    "big_toe.02.L",
+    "toe.marker.L",
+    "ball.marker.L",
+    "heel.marker.L",
+    "thigh.bend.L",
+    "thigh.twist.L",
+    "thigh.fk.L",
+    "shin.fk.L",
+    "foot.fk.L",
+    "toe.fk.L",
+    "toe.inv.fk.L",
+    "foot.inv.fk.L",
+    "thigh.ik.L",
+    "shin.ik.L",
+    "shin.ik.twist.L",
+    "thigh.ik.twist.L",
+    "knee.link.L",
+    "kneePoleP.L",
+    "knee.pt.ik.L",
+    "arm_parent.R",
+    "upper_arm.R",
+    "forearm.R",
+    "hand.R",
+    "hand0.R",
+    "thumb.01.R",
+    "thumb.02.R",
+    "thumb.03.R",
+    "palm_index.R",
+    "f_index.01.R",
+    "f_index.02.R",
+    "f_index.03.R",
+    "index.R",
+    "palm_middle.R",
+    "f_middle.01.R",
+    "f_middle.02.R",
+    "f_middle.03.R",
+    "middle.R",
+    "palm_ring.R",
+    "f_ring.01.R",
+    "f_ring.02.R",
+    "f_ring.03.R",
+    "ring.R",
+    "palm_pinky.R",
+    "f_pinky.01.R",
+    "f_pinky.02.R",
+    "f_pinky.03.R",
+    "pinky.R",
+    "fingers.R",
+    "thumb.ik.R",
+    "index.ik.R",
+    "middle.ik.R",
+    "ring.ik.R",
+    "pinky.ik.R",
+    "thumb.R",
+    "forearm.bend.R",
+    "forearm.twist.R",
+    "upper_arm.bend.R",
+    "upper_arm.twist.R",
+    "upper_arm.fk.R",
+    "forearm.fk.R",
+    "hand.fk.R",
+    "upper_arm.ik.R",
+    "forearm.ik.R",
+    "forearm.ik.twist.R",
+    "hand0.ik.R",
+    "upper_arm.ik.twist.R",
+    "elbow.link.R",
+    "elbowPoleP.R",
+    "elbow.pt.ik.R",
+    "leg_parent.R",
+    "thigh.R",
+    "shin.R",
+    "foot.R",
+    "tarsal.R",
+    "toe.R",
+    "small_toe_4.01.R",
+    "small_toe_4.02.R",
+    "small_toe_3.01.R",
+    "small_toe_3.02.R",
+    "small_toe_2.01.R",
+    "small_toe_2.02.R",
+    "small_toe_1.01.R",
+    "small_toe_1.02.R",
+    "big_toe.01.R",
+    "big_toe.02.R",
+    "toe.marker.R",
+    "ball.marker.R",
+    "heel.marker.R",
+    "thigh.bend.R",
+    "thigh.twist.R",
+    "thigh.fk.R",
+    "shin.fk.R",
+    "foot.fk.R",
+    "toe.fk.R",
+    "toe.inv.fk.R",
+    "foot.inv.fk.R",
+    "thigh.ik.R",
+    "shin.ik.R",
+    "shin.ik.twist.R",
+    "thigh.ik.twist.R",
+    "knee.link.R",
+    "kneePoleP.R",
+    "knee.pt.ik.R",
+    "ik_back",
+    "REV-ik_back",
+    "hand.ik.L",
+    "foot.ik.L",
+    "toe.rev.L",
+    "foot.rev.L",
+    "ankle.ik.L",
+    "foot.inv.ik.L",
+    "toe.inv.ik.L",
+    "hand.ik.R",
+    "foot.ik.R",
+    "toe.rev.R",
+    "foot.rev.R",
+    "ankle.ik.R",
+    "foot.inv.ik.R",
+    "toe.inv.ik.R",
+    "gaze1",
+    "gaze",
+    "gaze.L",
+    "gaze.R"
+   ],
+   "pose_bone_count": 329
+  },
+  {
+   "name": "Panties",
+   "type": "MESH",
+   "verts": 4518,
+   "polys": 4344,
+   "materials": [
+    "25_-Panties.02_0.2_0_0.001-1"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature CP_Lousia",
+     "type": "ARMATURE"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 84,
+    "names": [
+     "Basic",
+     "FBMBodySize",
+     "FBMBodyTone",
+     "FBMBodybuilderDetails",
+     "FBMBodybuilderSize",
+     "FBMFitnessDetails",
+     "FBMFitnessSize",
+     "PBMGlutesLowerDepth",
+     "PBMGlutesSize",
+     "PBMGlutesUpperDepth",
+     "PBMGlutesWidth",
+     "PBMAnusEversion",
+     "PBMAnusOpen",
+     "PBMAnusOpen01",
+     "PBMAnusPosition",
+     "PBMAnusPullOut",
+     "PBMAnusStyle01",
+     "PBMAnusStyle02",
+     "PBMAnusStyle03",
+     "PBMClitoralHoodDepth",
+     "PBMClitoralHoodLeftRight",
+     "PBMClitoralHoodLength",
+     "PBMClitoralHoodRiseDown",
+     "PBMClitoralHoodSize",
+     "PBMClitoralHoodStyle01",
+     "PBMG3FGensCorrectiveLTB",
+     "PBMG3FGensCorrectiveLTBS",
+     "PBMG3FGensCorrectiveLTS",
+     "PBMG3FGensCorrectiveRTB",
+     "PBMG3FGensCorrectiveRTBS",
+     "PBMG3FGensCorrectiveRTS",
+     "PBMG8FGensCorrectiveLTB",
+     "PBMG8FGensCorrectiveLTBS",
+     "PBMG8FGensCorrectiveLTS",
+     "PBMG8FGensCorrectiveRTB",
+     "PBMG8FGensCorrectiveRTBS",
+     "PBMG8FGensCorrectiveRTS",
+     "PBMGensClose01",
+     "PBMGensClose02",
+     "PBMGensClose03",
+     "PBMGensOpen01",
+     "PBMGensOpen02",
+     "PBMGensOpen03",
+     "PBMGensPosition",
+     "PBMGensPullOut",
+     "PBMGensPullOutE",
+     "PBMGensSize01",
+     "PBMGensSize02",
+     "PBMGensSize03",
+     "PBMGlansClitorisDown",
+     "PBMGlansClitorisExpose",
+     "PBMGlansClitorisLeft",
+     "PBMGlansClitorisRight",
+     "PBMGlansClitorisSize",
+     "PBMGlansClitorisUp",
+     "PBMLabiaMajoraOpenL",
+     "PBMLabiaMajoraOpenR",
+     "PBMLabiaMajoraStyle01",
+     "PBMLabiaMajoraStyle02",
+     "PBMLabiaMinoraEversion",
+     "PBMLabiaMinoraOffset01",
+     "PBMLabiaMinoraOffset02",
+     "PBMLabiaMinoraOffset03",
+     "PBMLabiaMinoraOpenL",
+     "PBMLabiaMinoraOpenR",
+     "PBMLabiaMinoraPosition",
+     "PBMLabiaMinoraSize",
+     "PBMLabiaMinoraStyle01",
+     "PBMLabiaMinoraStyle02",
+     "PBMLabiaMinoraStyle02Eversion",
+     "PBMLabiaMinoraStyle03",
+     "PBMLabiaMinoraStyle03Eversion",
+     "PBMLabiaMinoraStyle04",
+     "PBMLabiaMinoraThickness",
+     "PBMPullLabiaMajoraLowerLeft",
+     "PBMPullLabiaMajoraLowerRight",
+     "PBMPullLabiaMajoraMiddelLeft",
+     "PBMPullLabiaMajoraMiddelRight",
+     "PBMPullLabiaMajoraUpperLeft",
+     "PBMPullLabiaMajoraUpperRight",
+     "PBMPullLabiaMinoraMiddelLeft",
+     "PBMPullLabiaMinoraMiddelRight",
+     "PBMPullLabiaMinoraUpperLeft",
+     "PBMPullLabiaMinoraUpperRight"
+    ]
+   },
+   "vgroups": 6,
+   "armature_mod": "Lucia",
+   "parent_armature": "Lucia"
+  },
+  {
+   "name": "Shorts",
+   "type": "MESH",
+   "verts": 11129,
+   "polys": 11052,
+   "materials": [
+    "22_+Shorts.02_0.2_20_0.001-1",
+    "26_+Shorts.05_0.4_0_0.001-1"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature CP_Lousia",
+     "type": "ARMATURE"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 88,
+    "names": [
+     "Basic",
+     "FBMBodySize",
+     "FBMBodyTone",
+     "FBMBodybuilderDetails",
+     "FBMBodybuilderSize",
+     "FBMFitnessDetails",
+     "FBMFitnessSize",
+     "PBMGluteCreaseL",
+     "PBMGluteCreaseR",
+     "PBMGlutesLowerDepth",
+     "PBMGlutesSize",
+     "PBMGlutesUpperDepth",
+     "PBMGlutesWidth",
+     "PBMAnusEversion",
+     "PBMAnusOpen",
+     "PBMAnusOpen01",
+     "PBMAnusPosition",
+     "PBMAnusPullOut",
+     "PBMAnusStyle01",
+     "PBMAnusStyle02",
+     "PBMAnusStyle03",
+     "PBMClitoralHoodDepth",
+     "PBMClitoralHoodLeftRight",
+     "PBMClitoralHoodLength",
+     "PBMClitoralHoodRiseDown",
+     "PBMClitoralHoodSize",
+     "PBMClitoralHoodStyle01",
+     "PBMEndOfLabiaMinora",
+     "PBMG3FGensCorrectiveLTB",
+     "PBMG3FGensCorrectiveLTBS",
+     "PBMG3FGensCorrectiveLTS",
+     "PBMG3FGensCorrectiveRTB",
+     "PBMG3FGensCorrectiveRTBS",
+     "PBMG3FGensCorrectiveRTS",
+     "PBMG8FGensCorrectiveLTB",
+     "PBMG8FGensCorrectiveLTBS",
+     "PBMG8FGensCorrectiveLTS",
+     "PBMG8FGensCorrectiveRTB",
+     "PBMG8FGensCorrectiveRTBS",
+     "PBMG8FGensCorrectiveRTS",
+     "PBMGensClose01",
+     "PBMGensClose02",
+     "PBMGensClose03",
+     "PBMGensOpen01",
+     "PBMGensOpen02",
+     "PBMGensOpen03",
+     "PBMGensPosition",
+     "PBMGensPullOut",
+     "PBMGensPullOutE",
+     "PBMGensSize01",
+     "PBMGensSize02",
+     "PBMGensSize03",
+     "PBMGlansClitorisDown",
+     "PBMGlansClitorisExpose",
+     "PBMGlansClitorisLeft",
+     "PBMGlansClitorisRight",
+     "PBMGlansClitorisSize",
+     "PBMGlansClitorisSizeE",
+     "PBMGlansClitorisUp",
+     "PBMLabiaMajoraOpenL",
+     "PBMLabiaMajoraOpenR",
+     "PBMLabiaMajoraStyle01",
+     "PBMLabiaMajoraStyle02",
+     "PBMLabiaMinoraEversion",
+     "PBMLabiaMinoraOffset01",
+     "PBMLabiaMinoraOffset02",
+     "PBMLabiaMinoraOffset03",
+     "PBMLabiaMinoraOpenL",
+     "PBMLabiaMinoraOpenR",
+     "PBMLabiaMinoraPosition",
+     "PBMLabiaMinoraSize",
+     "PBMLabiaMinoraStyle01",
+     "PBMLabiaMinoraStyle02",
+     "PBMLabiaMinoraStyle02Eversion",
+     "PBMLabiaMinoraStyle03",
+     "PBMLabiaMinoraStyle03Eversion",
+     "PBMLabiaMinoraStyle04",
+     "PBMLabiaMinoraThickness",
+     "PBMPullLabiaMajoraLowerLeft",
+     "PBMPullLabiaMajoraLowerRight",
+     "PBMPullLabiaMajoraMiddelLeft",
+     "PBMPullLabiaMajoraMiddelRight",
+     "PBMPullLabiaMajoraUpperLeft",
+     "PBMPullLabiaMajoraUpperRight",
+     "PBMPullLabiaMinoraMiddelLeft",
+     "PBMPullLabiaMinoraMiddelRight",
+     "PBMPullLabiaMinoraUpperLeft",
+     "PBMPullLabiaMinoraUpperRight"
+    ]
+   },
+   "vgroups": 6,
+   "armature_mod": "Lucia",
+   "parent_armature": "Lucia"
+  },
+  {
+   "name": "Top",
+   "type": "MESH",
+   "verts": 4606,
+   "polys": 4429,
+   "materials": [
+    "22_+Tanktop.01_0.2_10_0.001-1"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature CP_Lousia",
+     "type": "ARMATURE"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 31,
+    "names": [
+     "Basic",
+     "FBMBodySize",
+     "FBMBodyTone",
+     "FBMBodybuilderDetails",
+     "FBMBodybuilderSize",
+     "FBMFitnessDetails",
+     "FBMFitnessSize",
+     "CTRLBreastsImplants",
+     "CTRLBreastsNatural",
+     "PBMBreastsCleavage",
+     "PBMBreastsDiameter",
+     "PBMBreastsDownwardSlope",
+     "PBMBreastsGone",
+     "PBMBreastsHeavy",
+     "PBMBreastsImplantsL",
+     "PBMBreastsImplantsR",
+     "PBMBreastsNaturalL",
+     "PBMBreastsNaturalR",
+     "PBMBreastsPerkSide",
+     "PBMBreastsShape01",
+     "PBMBreastsShape02",
+     "PBMBreastsShape03",
+     "PBMBreastsShape04",
+     "PBMBreastsShape05",
+     "PBMBreastsShape06",
+     "PBMBreastsShape07",
+     "PBMBreastsShape08",
+     "PBMBreastsSize",
+     "PBMBreastsSmall",
+     "PBMBreastsUnderCurve",
+     "PBMBreastsUpwardSlope"
+    ]
+   },
+   "vgroups": 13,
+   "armature_mod": "Lucia",
+   "parent_armature": "Lucia"
+  }
+ ],
+ "images": [
+  {
+   "name": "Arms-C",
+   "packed": false,
+   "filepath": "//textures/Arms-C.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "bel_n",
+   "packed": false,
+   "filepath": "//textures/bel_n.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "bel_texture",
+   "packed": false,
+   "filepath": "//textures/bel_texture.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "C_BG_CAS_Suit02_ACC_01_Base_C",
+   "packed": false,
+   "filepath": "//textures/C_BG_CAS_Suit02_ACC_01_Base_C.png",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "C_BG_CAS_Suit02_ACC_01_Base_N",
+   "packed": false,
+   "filepath": "//textures/C_BG_CAS_Suit02_ACC_01_Base_N.png",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "C_BG_DEF_Default_Hair_01_Clip_C",
+   "packed": false,
+   "filepath": "//textures/C_BG_DEF_Default_Hair_01_Clip_C.png",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "C_BG_DEF_Default_Hair_01_Clip_CAO",
+   "packed": false,
+   "filepath": "//textures/C_BG_DEF_Default_Hair_01_Clip_CAO.png",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "C_BG_DEF_Default_Hair_01_Clip_N",
+   "packed": false,
+   "filepath": "//textures/C_BG_DEF_Default_Hair_01_Clip_N.png",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Eye-1",
+   "packed": false,
+   "filepath": "//textures/Eye-1.png",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Face-B",
+   "packed": false,
+   "filepath": "//textures/Face-B.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Face-C",
+   "packed": false,
+   "filepath": "//textures/Face-C.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Face-G",
+   "packed": false,
+   "filepath": "//textures/Face-G.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "G8_1FEyelashesO",
+   "packed": false,
+   "filepath": "//textures/G8_1FEyelashesO.png",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "G8_1FEyelashesOAO",
+   "packed": false,
+   "filepath": "//textures/G8_1FEyelashesOAO.png",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "G8FBaseArmsMapB_1004",
+   "packed": false,
+   "filepath": "//textures/G8FBaseArmsMapB_1004.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "G8FBaseArmsMapS_1004",
+   "packed": false,
+   "filepath": "//textures/G8FBaseArmsMapS_1004.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "G8FBaseArmsMapS_1004.001",
+   "packed": false,
+   "filepath": "//textures/G8FBaseArmsMapS_1004.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "G8FBaseEyesB_1007",
+   "packed": false,
+   "filepath": "//textures/G8FBaseEyesB_1007.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "G8FBaseLegsMapB_1003",
+   "packed": false,
+   "filepath": "//textures/G8FBaseLegsMapB_1003.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "G8FBaseLegsMapS_1003",
+   "packed": false,
+   "filepath": "//textures/G8FBaseLegsMapS_1003.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "G8FBaseMouthMapB_1005",
+   "packed": false,
+   "filepath": "//textures/G8FBaseMouthMapB_1005.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "G8FBaseMouthMapD_1005",
+   "packed": false,
+   "filepath": "//textures/G8FBaseMouthMapD_1005.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "G8FBaseTorsoMapB_1002",
+   "packed": false,
+   "filepath": "//textures/G8FBaseTorsoMapB_1002.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "G8FBaseTorsoMapS_1002",
+   "packed": false,
+   "filepath": "//textures/G8FBaseTorsoMapS_1002.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "G8MW_Camisole_Normals3",
+   "packed": false,
+   "filepath": "//textures/G8MW_Camisole_Normals3.png",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "GensMapB_Default_1009",
+   "packed": false,
+   "filepath": "//textures/GensMapB_Default_1009.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "GensMapD_Default_P_1009",
+   "packed": false,
+   "filepath": "//textures/GensMapD_Default_P_1009.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "GensMapDisp_Default_1009",
+   "packed": false,
+   "filepath": "//textures/GensMapDisp_Default_1009.tif",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "GensMapNM_Default_1009",
+   "packed": false,
+   "filepath": "//textures/GensMapNM_Default_1009.png",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "GensMapS_Default_Dry_1009",
+   "packed": false,
+   "filepath": "//textures/GensMapS_Default_Dry_1009.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "GensMapSSS_Default_P_1009",
+   "packed": false,
+   "filepath": "//textures/GensMapSSS_Default_P_1009.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "GensMapT_Default_1009",
+   "packed": false,
+   "filepath": "//textures/GensMapT_Default_1009.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "HighTopsBlack_defaultMat_BaseColor",
+   "packed": false,
+   "filepath": "//textures/HighTopsBlack_defaultMat_BaseColor.png",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "HighTopsRed_defaultMat_N",
+   "packed": false,
+   "filepath": "//textures/HighTopsRed_defaultMat_N.png",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Legs-C",
+   "packed": false,
+   "filepath": "//textures/Legs-C.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "OOTCloth_02",
+   "packed": false,
+   "filepath": "//textures/OOTCloth_02.png",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "p3dPBNGUnderWBraTX5",
+   "packed": false,
+   "filepath": "//textures/p3dPBNGUnderWBraTX5.png",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "p3dPBNGUnderWBraTX5AO",
+   "packed": false,
+   "filepath": "//textures/p3dPBNGUnderWBraTX5AO.png",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "p3dPBNGUnderWBraTX_n",
+   "packed": false,
+   "filepath": "//textures/p3dPBNGUnderWBraTX_n.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "p3dPBNGUnderWPantyTX5",
+   "packed": false,
+   "filepath": "//textures/p3dPBNGUnderWPantyTX5.png",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "p3dPBNGUnderWPantyTX5AO",
+   "packed": false,
+   "filepath": "//textures/p3dPBNGUnderWPantyTX5AO.png",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "p3dPBNGUnderWPantyTX_n",
+   "packed": false,
+   "filepath": "//textures/p3dPBNGUnderWPantyTX_n.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Render Result",
+   "packed": false,
+   "filepath": "",
+   "size": [
+    0,
+    0
+   ],
+   "source": "VIEWER"
+  },
+  {
+   "name": "SG_HD_bandana_df1",
+   "packed": false,
+   "filepath": "//textures/SG_HD_bandana_df1.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "SG_HD_bandana_n",
+   "packed": false,
+   "filepath": "//textures/SG_HD_bandana_n.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "SU_Jeans_Base_Color_07",
+   "packed": false,
+   "filepath": "//textures/SU Jeans Base Color 07.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "SU_Jeans_Normal",
+   "packed": false,
+   "filepath": "//textures/SU Jeans Normal.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "SW_Toulouse_06B",
+   "packed": false,
+   "filepath": "//textures/SW_Toulouse_06B.png",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "SW_Toulouse_06BAO",
+   "packed": false,
+   "filepath": "//textures/SW_Toulouse_06BAO.png",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Torso-C",
+   "packed": false,
+   "filepath": "//textures/Torso-C.jpg",
+   "size": [
+    0,
+    0
+   ],
+   "source": "FILE"
+  }
+ ],
+ "materials_total": 30,
+ "textures_nodes": 0,
+ "actions": [],
+ "rigidbody_world": false,
+ "cameras": [],
+ "lights": [],
+ "collections": [
+  "Hidden",
+  "Lucia [Append]",
+  "Lucia Meshes",
+  "Outfit"
+ ],
+ "world": "World",
+ "object_custom_props": {
+  " Bandana": {
+   "DazRotMode": "XYZ",
+   "DazMorphPrefixes": 0,
+   "DazId": "/d%3a/scenes/lousia_gta6.duf#CP_Lousia%20Bandana-3",
+   "DazUrl": "#CP_Lousia Bandana-1",
+   "DazScene": "D:\\Scenes\\Lousia_Gta6.duf",
+   "DazScale": 0.009999999776482582,
+   "DazCollision": 1
+  },
+  " Earrings": {
+   "DazRotMode": "XYZ",
+   "DazMorphPrefixes": 0,
+   "DazId": "/d%3a/scenes/lousia_gta6.duf#CP_Lousia%20Earrings-2",
+   "DazUrl": "#CP_Lousia Earrings-1",
+   "DazScene": "D:\\Scenes\\Lousia_Gta6.duf",
+   "DazScale": 0.009999999776482582
+  },
+  " Eyelashes": {
+   "DazRotMode": "XYZ",
+   "DazMorphPrefixes": 0,
+   "DazId": "/d%3a/scenes/lousia_gta6.duf#CP_Lousia%20Eyelashes-2",
+   "DazUrl": "#CP_Lousia Eyelashes-1",
+   "DazScene": "D:\\Scenes\\Lousia_Gta6.duf",
+   "DazScale": 0.009999999776482582
+  },
+  " Hair Mesh": {
+   "DazRotMode": "XYZ",
+   "DazMorphPrefixes": 0,
+   "DazId": "/d%3a/scenes/lousia_gta6.duf#CP_Lousia%20Hair",
+   "DazUrl": "/data/CP-DAZ/Garden Total Annihilation/Lousia/Hair/CP_Lousia Hair_20285.dsf#CP_Lousia Hair",
+   "DazScene": "D:\\Scenes\\Lousia_Gta6.duf",
+   "DazScale": 0.009999999776482582
+  },
+  " Mesh": {
+   "DazRotMode": "XYZ",
+   "DazMorphPrefixes": 0,
+   "DazId": "/d%3a/scenes/lousia_gta6.duf#geometry-2",
+   "DazUrl": "/data/Daz 3D/Genesis 8/Female/Genesis8Female.dsf#geometry",
+   "DazScene": "D:\\Scenes\\Lousia_Gta6.duf",
+   "DazScale": 0.009999999776482582,
+   "DazMesh": "Genesis8-female"
+  },
+  " Shoes": {
+   "DazRotMode": "XYZ",
+   "DazMorphPrefixes": 0,
+   "DazId": "/d%3a/scenes/lousia_gta6.duf#CP_Lousia%20Shoes",
+   "DazUrl": "/data/CP-DAZ/Garden Total Annihilation/Lousia/Shoes/CP_Lousia Shoes_14246.dsf#CP_Lousia Shoes",
+   "DazScene": "D:\\Scenes\\Lousia_Gta6.duf",
+   "DazScale": 0.009999999776482582
+  },
+  "Bra": {
+   "DazRotMode": "XYZ",
+   "DazMorphPrefixes": 0,
+   "DazId": "/d%3a/scenes/lousia_gta6.duf#CP_Lousia%20Bar",
+   "DazUrl": "/data/CP-DAZ/Garden Total Annihilation/Lousia/Bar/CP_Lousia Bar_13064.dsf#CP_Lousia Bar",
+   "DazScene": "D:\\Scenes\\Lousia_Gta6.duf",
+   "DazScale": 0.009999999776482582
+  },
+  "Genesis 8 Female Eyelashes": {
+   "DazRotMode": "XYZ",
+   "DazMorphPrefixes": 0,
+   "DazId": "/d%3a/scenes/lousia_gta6.duf#Lashes",
+   "DazUrl": "/data/Daz 3D/Genesis 8/Female Eyelashes/Genesis8FemaleEyelashes.dsf#Lashes",
+   "DazScene": "D:\\Scenes\\Lousia_Gta6.duf",
+   "DazScale": 0.009999999776482582,
+   "DazMesh": "Lashes8-female"
+  },
+  "Hair_Rig": {
+   "DazRotMode": "XYZ",
+   "DazMorphPrefixes": 0,
+   "DazId": "/data/cp-daz/garden%20total%20annihilation/lousia/hair/cp_lousia%20hair_20285.dsf#CP_Lousia%20Hair_20285",
+   "DazUrl": "/data/CP-DAZ/Garden Total Annihilation/Lousia/Hair/CP_Lousia Hair_20285.dsf#CP_Lousia Hair_20285",
+   "DazScene": "D:\\Scenes\\Lousia_Gta6.duf",
+   "DazScale": 0.009999999776482582,
+   "DazInheritScale": 0,
+   "DazRig": "",
+   "DazRotLocks": 1,
+   "DazHasRotLocks": 1,
+   "DazLocLocks": 1,
+   "DazHasLocLocks": 1,
+   "DazRotLimits": 1.0,
+   "DazHasRotLimits": 1,
+   "DazLocLimits": 1.0,
+   "DazHasLocLimits": 1,
+   "DazCollision": 1,
+   "wiggle_enable": 0
+  },
+  "Lucia": {
+   "DazRotMode": "YXZ",
+   "DazMorphPrefixes": 0,
+   "DazId": "/data/daz%203d/genesis%208/female/genesis8female.dsf#Genesis8Female",
+   "DazUrl": "/data/Daz 3D/Genesis 8/Female/Genesis8Female.dsf#Genesis8Female",
+   "DazScene": "D:\\Scenes\\Lousia_Gta6.duf",
+   "DazScale": 0.009999999776482582,
+   "DazInheritScale": 0,
+   "DazRig": "mhx",
+   "DazRotLocks": 1,
+   "DazHasRotLocks": 1,
+   "DazLocLocks": 1,
+   "DazHasLocLocks": 1,
+   "DazRotLimits": 1.0,
+   "DazHasRotLimits": 1,
+   "DazLocLimits": 1.0,
+   "DazHasLocLimits": 1,
+   "PHMEyelashesLengthUpper": 1.0,
+   "PHMEyelashesLengthLower": 1.0,
+   "PHMEyelashesCurl": 1.0,
+   "DazMesh": "Genesis8-female",
+   "CTRLGlansClitorisLeftRight": 0.0,
+   "CTRLGlansClitorisUpDown": 0.0,
+   "CTRLInitialGensShape01": 0.0,
+   "CTRLLabiaMinoraOffset02": 0.0,
+   "PBMAnusEversion": 0.0,
+   "PBMAnusPosition": 0.0,
+   "PBMAnusPullOut": 0.0,
+   "PBMAnusStyle01": 0.0,
+   "PBMAnusStyle02": 0.0,
+   "PBMAnusStyle03": 0.0,
+   "PBMAroundUrethra": 0.0,
+   "PBMAroundUrethra01": 0.0,
+   "PBMClitoralHoodDepth": 0.0,
+   "PBMClitoralHoodLeftRight": 0.0,
+   "PBMClitoralHoodLength": 0.0,
+   "PBMClitoralHoodRiseDown": 0.0,
+   "PBMClitoralHoodSize": 0.0,
+   "PBMClitoralHoodStyle01": 0.0,
+   "PBMEndOfLabiaMinora": 0.0,
+   "PBMGensClose01": 0.0,
+   "PBMGensClose02": 0.0,
+   "PBMGensClose03": 0.0,
+   "PBMGensOpen01": 0.0,
+   "PBMGensOpen02": 0.0,
+   "PBMGensOpen03": 0.0,
+   "PBMGensPosition": 0.0,
+   "PBMGensPullOut": 0.0,
+   "PBMGensSize01": 0.0,
+   "PBMGensSize02": 0.0,
+   "PBMGensSize03": 0.0,
+   "PBMGlansClitorisExpose": 0.0,
+   "PBMGlansClitorisSize": 0.0,
+   "PBMLabiaMajoraOpenL": 0.0,
+   "PBMLabiaMajoraOpenR": 0.0,
+   "PBMLabiaMajoraStyle01": 0.0,
+   "PBMLabiaMajoraStyle02": 0.0,
+   "PBMLabiaMinoraEversion": 0.0,
+   "PBMLabiaMinoraOffset01": 0.0,
+   "PBMLabiaMinoraOpenL": 0.0,
+   "PBMLabiaMinoraOpenR": 0.0,
+   "PBMLabiaMinoraPosition": 0.0,
+   "PBMLabiaMinoraSize": 0.0,
+   "PBMLabiaMinoraStyle01": 0.0,
+   "PBMLabiaMinoraStyle02": 0.0,
+   "PBMLabiaMinoraStyle03": 0.0,
+   "PBMLabiaMinoraStyle04": 0.0,
+   "PBMLabiaMinoraThickness": 0.0,
+   "PBMPullLabiaMajoraLowerLeft": 0.0,
+   "PBMPullLabiaMajoraLowerRight": 0.0,
+   "PBMPullLabiaMajoraMiddelLeft": 0.0,
+   "PBMPullLabiaMajoraMiddelRight": 0.0,
+   "PBMPullLabiaMajoraUpperLeft": 0.0,
+   "PBMPullLabiaMajoraUpperRight": 0.0,
+   "PBMPullLabiaMinoraMiddelLeft": 0.0,
+   "PBMPullLabiaMinoraMiddelRight": 0.0,
+   "PBMPullLabiaMinoraUpperLeft": 0.0,
+   "PBMPullLabiaMinoraUpperRight": 0.0,
+   "PBMUrethraDepth": 0.0,
+   "PBMUrethraOpen": 0.0,
+   "PBMVaginaStyle01": 0.0,
+   "PBMVaginalOrificeStyle01": 0.0,
+   "PBMVaginalOrificeStyle02": 0.0,
+   "PBMVaginalOrificeStyle03": 0.0,
+   "0104 - AnusOpen": 0.0,
+   "PBMAnusOpen": 0.0,
+   "PBMG8FAnusOpen": 0.0,
+   "PBMAnusOpen01": 0.0,
+   "PBMG3FAnusOpen": 0.0,
+   "PBMG3FGensCorrectiveLTB": 0.0,
+   "JCMG3FCorrectiveLTB": 0.0,
+   "PBMG3FGensCorrectiveLTBS": 0.0,
+   "JCMG3FCorrectiveLTBS": 0.0,
+   "PBMG3FGensCorrectiveLTS": 0.0,
+   "JCMG3FCorrectiveLTS": 0.0,
+   "PBMG3FGensCorrectiveRTB": 0.0,
+   "JCMG3FCorrectiveRTB": 0.0,
+   "PBMG3FGensCorrectiveRTBS": 0.0,
+   "JCMG3FCorrectiveRTBS": 0.0,
+   "PBMG3FGensCorrectiveRTS": 0.0,
+   "JCMG3FCorrectiveRTS": 0.0,
+   "PBMG8FGensCorrectiveLTB": 0.0,
+   "JCMG8FCorrectiveLTB": 0.0,
+   "PBMG8FGensCorrectiveLTBS": 0.0,
+   "JCMG8FCorrectiveLTBS": 0.0,
+   "PBMG8FGensCorrectiveLTS": 0.0,
+   "JCMG8FCorrectiveLTS": 0.0,
+   "PBMG8FGensCorrectiveRTB": 0.0,
+   "JCMG8FCorrectiveRTB": 0.0,
+   "PBMG8FGensCorrectiveRTBS": 0.0,
+   "JCMG8FCorrectiveRTBS": 0.0,
+   "PBMG8FGensCorrectiveRTS": 0.0,
+   "JCMG8FCorrectiveRTS": 0.0,
+   "PBMG8FGensOpen01": 0.0,
+   "PBMG8FGensOpen02": 0.0,
+   "PBMGensPullOutE": 0.0,
+   "PBMGlansClitorisDown": 0.0,
+   "PBMGlansClitorisLeft": 0.0,
+   "PBMGlansClitorisRight": 0.0,
+   "PBMGlansClitorisSizeE": 0.0,
+   "PBMGlansClitorisUp": 0.0,
+   "PBMLabiaMinoraOffset02": 0.0,
+   "PBMLabiaMinoraOffset03": 0.0,
+   "PBMLabiaMinoraStyle02Eversion": 0.0,
+   "PBMLabiaMinoraStyle03Eversion": 0.0,
+   "PBMG8FPullLabiaLL": 0.0,
+   "PBMG8FPullLabiaLR": 0.0,
+   "DazCustomMorphs": 1,
+   "CTRLBodybuilder": 0.0,
+   "CTRLFitness": 0.0,
+   "FBMBodySize": 0.0,
+   "FBMBodyTone": 0.0,
+   "FBMBodybuilderDetails": 0.0,
+   "FBMBodybuilderSize": 0.0,
+   "FBMFitnessDetails": 0.0,
+   "FBMFitnessSize": 0.0,
+   "CTRLBreastsImplants": 0.0,
+   "CTRLBreastsNatural": 0.0,
+   "CTRLGluteCrease": 0.0,
+   "PBMBreastsCleavage": 0.0,
+   "PBMBreastsDiameter": 0.0,
+   "PBMBreastsDownwardSlope": 0.0,
+   "PBMBreastsGone": 0.0,
+   "PBMBreastsHeavy": 0.0,
+   "PBMBreastsImplantsL": 0.0,
+   "PBMBreastsImplantsR": 0.0,
+   "PBMBreastsNaturalL": 0.0,
+   "PBMBreastsNaturalR": 0.0,
+   "PBMBreastsPerkSide": 0.0,
+   "PBMBreastsShape01": 0.0,
+   "PBMBreastsShape02": 0.0,
+   "PBMBreastsShape03": 0.0,
+   "PBMBreastsShape04": 0.0,
+   "PBMBreastsShape05": 0.0,
+   "PBMBreastsShape06": 0.0,
+   "PBMBreastsShape07": 0.0,
+   "PBMBreastsShape08": 0.0,
+   "PBMBreastsSize": 0.0,
+   "PBMBreastsSmall": 0.0,
+   "PBMBreastsUnderCurve": 0.0,
+   "PBMBreastsUpwardSlope": 0.0,
+   "PBMGluteCreaseL": 0.0,
+   "PBMGluteCreaseR": 0.0,
+   "PBMGlutesLowerDepth": 0.0,
+   "PBMGlutesSize": 0.0,
+   "PBMGlutesUpperDepth": 0.0,
+   "PBMGlutesWidth": 0.0,
+   "DazMhxLegacy": 0,
+   "MhaSpineControl": true,
+   "MhaSpineIk": 0.0,
+   "MhaNeckControl": true,
+   "MhaArmHinge_L": 0.0,
+   "MhaArmIk_L": 1.0,
+   "MhaElbowParent_L": "HAND",
+   "MhaForearmFollow_L": true,
+   "MhaLegHinge_L": 0.0,
+   "MhaLegIk_L": 1.0,
+   "MhaKneeParent_L": "FOOT",
+   "MhaGaze_L": 1.0,
+   "MhaToeTarsal_L": false,
+   "MhaArmHinge_R": 0.0,
+   "MhaArmIk_R": 1.0,
+   "MhaElbowParent_R": "HAND",
+   "MhaForearmFollow_R": true,
+   "MhaLegHinge_R": 0.0,
+   "MhaLegIk_R": 1.0,
+   "MhaKneeParent_R": "FOOT",
+   "MhaGaze_R": 1.0,
+   "MhaToeTarsal_R": false,
+   "MhaGazeFollowsHead": 1.0,
+   "MhaLimitsOn": true,
+   "MhaFingerControl_L": true,
+   "MhaFingerIk_L": 0.0,
+   "MhaFingerControl_R": true,
+   "MhaFingerIk_R": 0.0,
+   "MhaTongueControl": true,
+   "MhaTongueIk": 0.0,
+   "MhaArmStretch_L": 0.0,
+   "MhaLegStretch_L": 0.0,
+   "MhaArmStretch_R": 0.0,
+   "MhaLegStretch_R": 0.0,
+   "MhxRig": 1,
+   "wiggle_enable": 0
+  },
+  "Panties": {
+   "DazRotMode": "XYZ",
+   "DazMorphPrefixes": 0,
+   "DazId": "/d%3a/scenes/lousia_gta6.duf#CP_Lousia%20Underpants",
+   "DazUrl": "/data/CP-DAZ/Garden Total Annihilation/Lousia/Underpants/CP_Lousia Underpants_4518.dsf#CP_Lousia Underpants",
+   "DazScene": "D:\\Scenes\\Lousia_Gta6.duf",
+   "DazScale": 0.009999999776482582
+  },
+  "Shorts": {
+   "DazRotMode": "XYZ",
+   "DazMorphPrefixes": 0,
+   "DazId": "/d%3a/scenes/lousia_gta6.duf#CP_Lousia%20Cloth%2001",
+   "DazUrl": "/data/CP-DAZ/Garden Total Annihilation/Lousia/Cloth 01/CP_Lousia Cloth 01_11129.dsf#CP_Lousia Cloth 01",
+   "DazScene": "D:\\Scenes\\Lousia_Gta6.duf",
+   "DazScale": 0.009999999776482582
+  },
+  "Top": {
+   "DazRotMode": "XYZ",
+   "DazMorphPrefixes": 0,
+   "DazId": "/d%3a/scenes/lousia_gta6.duf#CP_Lousia%20Cloth%2002",
+   "DazUrl": "/data/CP-DAZ/Garden Total Annihilation/Lousia/Cloth 02/CP_Lousia Cloth 02_4606.dsf#CP_Lousia Cloth 02",
+   "DazScene": "D:\\Scenes\\Lousia_Gta6.duf",
+   "DazScale": 0.009999999776482582
+  }
+ }
+}

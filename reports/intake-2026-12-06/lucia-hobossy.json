@@ -1,0 +1,3791 @@
+{
+ "blender_version_file": [
+  5,
+  2,
+  45
+ ],
+ "objects_total": 43,
+ "objects": [
+  {
+   "name": "Area.001",
+   "type": "LIGHT"
+  },
+  {
+   "name": "Area.002",
+   "type": "LIGHT"
+  },
+  {
+   "name": "Area.003",
+   "type": "LIGHT"
+  },
+  {
+   "name": "Ashley_Hair_01",
+   "type": "MESH",
+   "verts": 73434,
+   "polys": 48609,
+   "materials": [
+    "Ashley_Hair"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature",
+     "type": "ARMATURE"
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 2,
+    "names": [
+     "Basis",
+     "Edit"
+    ]
+   },
+   "vgroups": 41,
+   "armature_mod": "Female Rig",
+   "parent_armature": "Female Rig"
+  },
+  {
+   "name": "Ashley_Hair_02",
+   "type": "MESH",
+   "verts": 61241,
+   "polys": 40013,
+   "materials": [
+    "Ashley_Hair_02"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature",
+     "type": "ARMATURE"
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 3,
+    "names": [
+     "Basis",
+     "Key 5",
+     "Key 2"
+    ]
+   },
+   "vgroups": 48,
+   "armature_mod": "Female Rig",
+   "parent_armature": "Female Rig"
+  },
+  {
+   "name": "Ashley_Hair_03",
+   "type": "MESH",
+   "verts": 26980,
+   "polys": 18554,
+   "materials": [
+    "Ashley_Hair_03_01",
+    "Ashley_Hair_03_02"
+   ],
+   "modifiers": [
+    {
+     "name": "PC_016_A_CMN_HEAD_002",
+     "type": "ARMATURE"
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 33,
+   "armature_mod": "Female Rig",
+   "parent_armature": "Female Rig"
+  },
+  {
+   "name": "Ashley_Hair_04",
+   "type": "MESH",
+   "verts": 41762,
+   "polys": 28823,
+   "materials": [
+    "Ashley_Hair_04"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature",
+     "type": "ARMATURE"
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 2,
+    "names": [
+     "Basis",
+     "Key 1"
+    ]
+   },
+   "vgroups": 95,
+   "armature_mod": "Female Rig",
+   "parent_armature": "Female Rig"
+  },
+  {
+   "name": "Ashley_Hair_05",
+   "type": "MESH",
+   "verts": 29018,
+   "polys": 15242,
+   "materials": [
+    "Ashley_Hair_Tie",
+    "Ashley_Hair_05"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature",
+     "type": "ARMATURE"
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 4,
+    "names": [
+     "Basis",
+     "Key 1",
+     "Key 2",
+     "Length"
+    ]
+   },
+   "vgroups": 12,
+   "armature_mod": "Female Rig",
+   "parent_armature": "Female Rig"
+  },
+  {
+   "name": "Ashley_Hair_06",
+   "type": "MESH",
+   "verts": 62943,
+   "polys": 38199,
+   "materials": [
+    "Ashley_Hair_06_01_Fixed",
+    "Ashley_Hair_06_02_Fixed"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature",
+     "type": "ARMATURE"
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 3,
+    "names": [
+     "Basis",
+     "Key 1",
+     "Key 2"
+    ]
+   },
+   "vgroups": 71,
+   "armature_mod": "Female Rig",
+   "parent_armature": "Female Rig"
+  },
+  {
+   "name": "Ashley_Hair_06_Thicker_Test",
+   "type": "MESH",
+   "verts": 125886,
+   "polys": 76398,
+   "materials": [
+    "Ashley_Hair_06_01_Fixed",
+    "Ashley_Hair_06_02_Fixed"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature",
+     "type": "ARMATURE"
+    },
+    {
+     "name": "CorrectiveSmooth",
+     "type": "CORRECTIVE_SMOOTH"
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 2,
+    "names": [
+     "Basis",
+     "Thicken"
+    ]
+   },
+   "vgroups": 72,
+   "armature_mod": "Female Rig",
+   "parent_armature": "Female Rig"
+  },
+  {
+   "name": "Ashley_Hair_07",
+   "type": "MESH",
+   "verts": 68248,
+   "polys": 32907,
+   "materials": [
+    "Ashley_Hair_07"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature",
+     "type": "ARMATURE"
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 5,
+    "names": [
+     "Basis",
+     "NM_pJCMHeadBack_27",
+     "NM_pJCMNeckBack_27",
+     "NM_pJCMHeadFwd_25",
+     "NM_pJCMNeckFwd_35"
+    ]
+   },
+   "vgroups": 24,
+   "armature_mod": "Female Rig",
+   "parent_armature": "Female Rig"
+  },
+  {
+   "name": "Base female",
+   "type": "MESH",
+   "verts": 17801,
+   "polys": 17778,
+   "materials": [
+    "Base_Face",
+    "Base_Face",
+    "Base_Torso",
+    "Base_Face",
+    "Base_Legs",
+    "Base_Face",
+    "Base_Mouth",
+    "Base_Arms",
+    "Base_Fingernails",
+    "Base_Toenails",
+    "Base_Torso",
+    "Base_Gens",
+    "Base_Anus",
+    "Base_Eye"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature",
+     "type": "ARMATURE"
+    },
+    {
+     "name": "CorrectiveSmooth",
+     "type": "CORRECTIVE_SMOOTH"
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    },
+    {
+     "name": "Body_Dis",
+     "type": "DISPLACE"
+    },
+    {
+     "name": "Forehead_Mid_Dis",
+     "type": "DISPLACE"
+    },
+    {
+     "name": "Forehead_L_Dis",
+     "type": "DISPLACE"
+    },
+    {
+     "name": "Forehead_R_Dis",
+     "type": "DISPLACE"
+    },
+    {
+     "name": "Eye_R_Dis",
+     "type": "DISPLACE"
+    },
+    {
+     "name": "Eye_L_Dis",
+     "type": "DISPLACE"
+    },
+    {
+     "name": "Brow_Dis",
+     "type": "DISPLACE"
+    },
+    {
+     "name": "Brow_Furrow_Dis",
+     "type": "DISPLACE"
+    },
+    {
+     "name": "Chin_Dis",
+     "type": "DISPLACE"
+    },
+    {
+     "name": "Cheek_L_Dis",
+     "type": "DISPLACE"
+    },
+    {
+     "name": "Cheek_R_Dis",
+     "type": "DISPLACE"
+    },
+    {
+     "name": "Mouth_L_Dis_Smile",
+     "type": "DISPLACE"
+    },
+    {
+     "name": "Mouth_R_Dis_Smile",
+     "type": "DISPLACE"
+    },
+    {
+     "name": "Lip_Stretch_Dis",
+     "type": "DISPLACE"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 556,
+    "names": [
+     "Basis",
+     "pJCMThumb3Bend_90_R",
+     "pJCMThumb3Bend_90_L",
+     "pJCMThumb2Bend_65_R",
+     "pJCMThumb2Bend_65_L",
+     "pJCMThumb1Up_20_R",
+     "pJCMThumb1Up_20_L",
+     "pJCMThumb1Bend_50_R",
+     "pJCMThumb1Bend_50_L",
+     "pJCMRing3Dwn_90_R",
+     "pJCMRing3Dwn_90_L",
+     "pJCMRing2Dwn_105_R",
+     "pJCMRing2Dwn_105_L",
+     "pJCMRing1Dwn_95_R",
+     "pJCMRing1Dwn_95_L",
+     "pJCMPinky3Dwn_90_R",
+     "pJCMPinky3Dwn_90_L",
+     "pJCMPinky2Dwn_105_R",
+     "pJCMPinky2Dwn_105_L",
+     "pJCMPinky1Dwn_95_R",
+     "pJCMPinky1Dwn_95_L",
+     "pJCMMid3Dwn_90_R",
+     "pJCMMid3Dwn_90_L",
+     "pJCMMid2Dwn_105_R",
+     "pJCMMid2Dwn_105_L",
+     "pJCMMid1Dwn_95_R",
+     "pJCMMid1Dwn_95_L",
+     "pJCMIndex3Dwn_90_R",
+     "pJCMIndex3Dwn_90_L",
+     "pJCMIndex2Dwn_105_R",
+     "pJCMIndex2Dwn_105_L",
+     "pJCMIndex1Dwn_90_R",
+     "pJCMIndex1Dwn_90_L",
+     "ButtJiggle_1",
+     "ButtJiggle_2",
+     "ButtJiggle_3",
+     "ButtJiggle_4",
+     "ButtJiggle_5",
+     "ButtJiggle_6",
+     "ButtJiggle_7",
+     "ButtJiggle_8",
+     "NM_pJCMAbdomen2Fwd_40",
+     "NM_pJCMAbdomen2Side_24_L",
+     "NM_pJCMAbdomen2Side_24_R",
+     "NM_pJCMAbdomenBack_35",
+     "NM_pJCMAbdomenFwd_35",
+     "NM_pJCMChestFwd_35",
+     "NM_pJCMChestSide_20_L",
+     "NM_pJCMChestSide_20_R",
+     "NM_pJCMCollarTwist_n30_L",
+     "NM_pJCMCollarTwist_n30_R",
+     "NM_pJCMCollarTwist_p30_L",
+     "NM_pJCMCollarTwist_p30_R",
+     "NM_pJCMCollarUp_55_L",
+     "NM_pJCMCollarUp_55_R",
+     "NM_pJCMFootDwn_75_L",
+     "NM_pJCMFootDwn_75_R",
+     "NM_pJCMFootUp_40_L",
+     "NM_pJCMFootUp_40_R",
+     "NM_pJCMForeArmFwd_75_L",
+     "NM_pJCMForeArmFwd_75_R",
+     "NM_pJCMForeArmFwd_135_L",
+     "NM_pJCMForeArmFwd_135_R",
+     "NM_pJCMHandDwn_70_L",
+     "NM_pJCMHandDwn_70_R",
+     "NM_pJCMHandUp_80_L",
+     "NM_pJCMHandUp_80_R",
+     "NM_pJCMHeadBack_27",
+     "NM_pJCMHeadFwd_25",
+     "NM_pJCMNeckBack_27",
+     "NM_pJCMNeckFwd_35",
+     "NM_pJCMNeckLowerSide_40_L",
+     "NM_pJCMNeckLowerSide_40_R",
+     "NM_pJCMNeckTwist_22_L",
+     "NM_pJCMNeckTwist_22_R",
+     "NM_pJCMShinBend_90_L",
+     "NM_pJCMShinBend_90_R",
+     "NM_pJCMShinBend_155_L",
+     "NM_pJCMShinBend_155_R",
+     "NM_pJCMShldrDown_40_L",
+     "NM_pJCMShldrDown_40_R",
+     "NM_pJCMShldrFwd_110_L",
+     "NM_pJCMShldrFwd_110_R",
+     "NM_pJCMShldrUp_90_L",
+     "NM_pJCMShldrUp_90_R",
+     "NM_pJCMCollarBack_17_L",
+     "NM_pJCMCollarBack_17_R",
+     "NM_pJCMCollarFoward_26_L",
+     "NM_pJCMCollarFoward_26_R",
+     "NM_pJCMAbdomen2Back_30",
+     "Mouth Open Wide",
+     "Mouth Open Width",
+     "Mouth Open Height",
+     "facs_bs_MouthFunnel_div2",
+     "facs_bs_EyeLookOutRight_div2",
+     "facs_bs_EyeLookOutLeft_div2",
+     "facs_bs_EyeLookInRight_div2",
+     "facs_bs_EyeLookInLeft_div2",
+     "facs_ctrl_EyeBlink",
+     "facs_jnt_JawOpen",
+     "facs_jnt_EyeLookUpRight",
+     "facs_jnt_EyeLookUpLeft",
+     "facs_jnt_EyeLookDownRight",
+     "facs_jnt_EyeLookDownLeft",
+     "facs_ctrl_vW",
+     "facs_ctrl_vUW",
+     "facs_ctrl_vTH",
+     "facs_ctrl_vT",
+     "facs_ctrl_vSH",
+     "facs_ctrl_vS",
+     "facs_ctrl_vOW",
+     "facs_ctrl_vM",
+     "facs_ctrl_vL",
+     "facs_ctrl_vK",
+     "facs_ctrl_vIY",
+     "facs_ctrl_vIH",
+     "facs_ctrl_vF",
+     "facs_ctrl_vER",
+     "facs_ctrl_vEH",
+     "facs_ctrl_vEE",
+     "facs_ctrl_vAA",
+     "PBMGensSize03",
+     "PBMGensSize02",
+     "PBMGensSize01",
+     "PBMGensPullOut",
+     "PBMGensClose03",
+     "PBMGensClose02",
+     "PBMGensClose01",
+     "PBMLabiaMajoraStyle01",
+     "PBMLabiaMajoraStyle02",
+     "PBMLabiaMinoraStyle1",
+     "pJCMToesUp_60_L",
+     "pJCMToesUp_60_R",
+     "PBMGensOpen02",
+     "PBMGensOpen01",
+     "PBMGens_Anus_Open",
+     "PBMAnusOpen01",
+     "PBMGensShape_01",
+     "PBMGensOpen03",
+     "NM_pJCMPelvisFwd_25",
+     "NM_pJCMPelvisBack_25",
+     "NM_pJCMChestBack35",
+     "Base_Body_Shape",
+     "Nipples Shape 01",
+     "Nipples Shape 02",
+     "Nipples Shape 03",
+     "Nipples Shape 04",
+     "pJCMThighFwd_115_L",
+     "pJCMThighFwd_115_R",
+     "pJCMThighFwd_57_L",
+     "pJCMThighFwd_57_R",
+     "pJCMThighBack_35_R",
+     "pJCMThighBack_35_L",
+     "pJCMThighSide_85_L",
+     "pJCMThighSide_85_R",
+     "BodyShape_1",
+     "BodyShape_2",
+     "BodyShape_3",
+     "BodyShape_4",
+     "BodyShape_5",
+     "BodyShape_6",
+     "rThigh_Corrective_Bone",
+     "lThigh_Corrective_Bone",
+     "PBMGensPullRight",
+     "PBMGensPullLeft",
+     "PBMGensPullRightUp",
+     "PBMGensPullLeftUp",
+     "Face_Preset: Pleasure_04",
+     "Face_Preset: Pleasure_05",
+     "Face_Preset: Pleasure_06",
+     "Face_Preset: Pleasure_07",
+     "Nipple_Areola_Size",
+     "Nipple_Extrude",
+     "Mouth_Corner_Fix",
+     "Bodyshape_Edit",
+     "Face_Preset: Flirt_01",
+     "Face_Preset: Flirt_02",
+     "Face_Preset: Tired",
+     "Face_Preset: Silly_01",
+     "Face_Preset: Hurt",
+     "Face_Preset: Flirt_03",
+     "Face_Preset: Flirt_04",
+     "Face_Preset: Fear_01",
+     "Face_Preset: Fear_02",
+     "Face_Preset: Fear_03",
+     "Face_Preset: Empathy_01",
+     "Face_Preset: Empathy_02",
+     "Face_Preset: Empathy_03",
+     "Face_Preset: Angry_01",
+     "Face_Preset: Angry_02",
+     "Face_Preset: Cute_01",
+     "Face_Preset: Cute_02",
+     "Face_Preset: Sad_01",
+     "Face_Preset: Sad_02",
+     "Face_Preset: Sad_03",
+     "Face_Preset: Angry_03",
+     "Face_Preset: Angry_04",
+     "Face_Preset: Snooty",
+     "Face_Preset: Angry_05",
+     "Face_Preset: Angry_06",
+     "Face_Preset: Angry_07",
+     "Face_Preset: Angry_08",
+     "Face_Preset: Happy_01",
+     "Face_Preset: Happy_02",
+     "Face_Preset: Happy_03",
+     "Face_Preset: Silly_02",
+     "Face_Preset: Surprised_01",
+     "Face_Preset: Happy_04",
+     "Face_Preset: Surprised_02",
+     "Face_Preset: Happy_05",
+     "Face_Preset: Happy_06",
+     "Face_Preset: Surprised_03",
+     "Face_Preset: Flirt_05",
+     "Face_Preset: Pleasure_01",
+     "Face_Preset: Pleasure_02",
+     "Face_Preset: Pleasure_03",
+     "Face_Preset: Silly_03",
+     "Face_Preset: Silly_04",
+     "Face_Preset: Silly_05",
+     "Face_Preset: Angry_09",
+     "Face_Preset: Flirt_06",
+     "Face_Preset: Happy_07",
+     "Face_Preset: Flirt_07",
+     "Face_Preset: Happy_08",
+     "Face_Preset: Surprised_04",
+     "pPBMlBreastsFlatten",
+     "pPBMlBreastsHangForward",
+     "pPBMrBreastsFlatten",
+     "pPBMrBreastsHangForward",
+     "HD LusciousLips 01",
+     "HD LusciousLips 02",
+     "HD LusciousLips 03",
+     "HD LusciousLips 04",
+     "HD LusciousLips 05",
+     "HD LusciousLips 06",
+     "HD LusciousLips 07",
+     "HD LusciousLips 08",
+     "HD LusciousLips 09",
+     "HD LusciousLips 10",
+     "HD LusciousLips 11",
+     "HD LusciousLips 12",
+     "HD LusciousLips 13",
+     "HD LusciousLips 14",
+     "HD LusciousLips 15",
+     "HD LusciousLips 16",
+     "HD LusciousLips 17",
+     "HD LusciousLips 18",
+     "HD LusciousLips 19",
+     "HD LusciousLips 20",
+     "HD LusciousLips 21",
+     "HD LusciousLips 22",
+     "HD LusciousLips 23",
+     "HD LusciousLips 24",
+     "HD LusciousLips 25",
+     "HD LusciousLips 26",
+     "HD LusciousLips 27",
+     "HD LusciousLips 28",
+     "HD LusciousLips 29",
+     "HD LusciousLips 30",
+     "HD LusciousLips Detail 01",
+     "HD LusciousLips Detail 02",
+     "HD LusciousLips Detail 03",
+     "Areola Diameter L",
+     "Areola Diameter R",
+     "Areola Eliptical L",
+     "Areola Eliptical R",
+     "PBMG8FAnusOpen",
+     "PBMG8FGensOpen02E",
+     "PBMG8FPullLabiaLL",
+     "PBMG8FPullLabiaLR",
+     "BL_Collision Push In Left",
+     "BL_Collision Push In Right",
+     "BL_Collision Push In_Flatten",
+     "BL_Collision Push In_More1_Left",
+     "BL_Collision Push In_More1_Right",
+     "BL_Collision Push In_More2_Left",
+     "BL_Collision Push In_More2_Right",
+     "BL_Collision Push Mix Fix Left",
+     "BL_Collision Push Mix Fix Right",
+     "BL_Collision Push Up_More1_Left",
+     "BL_Collision Push Up_More1_Right",
+     "BL_Collision Push Up_More2_Left",
+     "BL_Collision Push Up_More2_Right",
+     "Collision Scale Breast Left",
+     "Collision Scale Breast Right",
+     "BL_Collision Squeeze 1 Left",
+     "BL_Collision Squeeze 1 Right",
+     "BL_Collision Squeeze 2 Left",
+     "BL_Collision Squeeze 2 Right",
+     "BL_Collision Squeeze 3 Left",
+     "BL_Collision Squeeze 3 Right",
+     "Collision Squeeze 4 Left",
+     "Collision Squeeze 4 Right",
+     "Breasts - Natural Areolae Diameter",
+     "Breasts - Natural Huge 01",
+     "Breasts - Natural Huge 02",
+     "Breasts - Natural Huge 03",
+     "Breasts - Natural Huge 04",
+     "Breasts - Natural Huge 04 - Areolae Corrector",
+     "Breasts - Natural Huge 05",
+     "Areola Conical",
+     "Areola Forward 3",
+     "Areola Forward 5",
+     "Areola Tip Out 1",
+     "Base Folds Narrow 1",
+     "Base Folds Narrow 2",
+     "BaseShape",
+     "Nipple Base Folds 1",
+     "Nipple Base Folds 2",
+     "Nipple Base Folds 3",
+     "Nipple Base Folds 4",
+     "Nipple Base Inflate",
+     "Nipple Contour 1",
+     "Nipple Contour 6",
+     "Nipple Contour 8",
+     "Nipple Flatten 1",
+     "Nipple Flatten 2",
+     "Nipple Flatten 3",
+     "Nipple Flatten 4",
+     "Nipple Forward",
+     "Nipple Inflate",
+     "Nipple Ring Inflate 1",
+     "Nipple Ring Inflate 2",
+     "Nipple Ring Inflate 3",
+     "Nipple Ring Inflate 4",
+     "Nipple Ring Inflate 5",
+     "Nipple Scale All",
+     "Nipple Scale All More",
+     "Nipple Spiky",
+     "Nipple Tip Forward 1",
+     "Nipple Tip Forward 2",
+     "Nipple Tip Forward 3",
+     "Nipple Tip Forward 4",
+     "Nipple Tip Forward 5",
+     "Nipple Tip Forward 6",
+     "Nipple Tip Forward 7",
+     "Nipple Tip In 01",
+     "Nipple Tip In 03",
+     "Nipple Tip In 05",
+     "Nipple Tip In 07",
+     "Nipple Tip In 08",
+     "Nipple Tip In 09",
+     "Nipple Tip In 10",
+     "Nipple Tip In 11",
+     "Nipple Tip In 12",
+     "Nipple Tip In 13",
+     "Nipple Tip In 14",
+     "Nipple Tip In 15",
+     "Nipple Tip In 16",
+     "Nipples Inflate 01",
+     "Nipples Scall All 2",
+     "PBMNipples",
+     "Anus Center Height Top",
+     "Anus Center Height Bottom",
+     "Anus Gape Height",
+     "Anus GapeWidth",
+     "Anus Internal Depth Adjust",
+     "Anus Internal Expand",
+     "Anus Internal Height Adjust",
+     "Anus Internal Hide",
+     "Anus Internal Prolapse",
+     "Anus Internal Ribbed Detail",
+     "Anus Depth",
+     "Anus Rim Detail",
+     "Anus Height Adjust",
+     "Anus Pull",
+     "Anus Rim Thickness",
+     "Clitoris Bigger",
+     "Clitoris Hang Height",
+     "MWO 03 Fix",
+     "MWO Fix 02",
+     "NGV8 Light Anal Dildo Fix",
+     "NGV8 Light Vibrator Fix",
+     "PBMAnusEversion",
+     "PBMAnusStyle01",
+     "PBMAnusStyle02",
+     "PBMAnusStyle03",
+     "PBMAroundUrethra",
+     "PBMAroundUrethra01",
+     "PBMClitoralHoodDepth",
+     "PBMClitoralHoodLeftRight",
+     "PBMClitoralHoodLength",
+     "PBMClitoralHoodRiseDown",
+     "PBMClitoralHoodSize",
+     "PBMClitoralHoodStyle01",
+     "PBMEndOfLabiaMinora",
+     "PBMGensPosition",
+     "PBMGensPullOutE",
+     "PBMGlansClitorisExpose",
+     "PBMGlansClitorisRight",
+     "PBMGlansClitorisSizeE",
+     "PBMGlansClitorisUp",
+     "PBMLabiaMajoraOpenL",
+     "PBMLabiaMajoraOpenR",
+     "PBMLabiaMinoraEversion",
+     "PBMLabiaMinoraOffset01",
+     "PBMLabiaMinoraOffset03",
+     "PBMLabiaMinoraOpenL",
+     "PBMLabiaMinoraOpenR",
+     "PBMLabiaMinoraPosition",
+     "PBMLabiaMinoraSize",
+     "PBMLabiaMinoraStyle01",
+     "PBMLabiaMinoraStyle02",
+     "PBMLabiaMinoraStyle03",
+     "PBMLabiaMinoraStyle03Eversion",
+     "PBMLabiaMinoraStyle04",
+     "PBMLabiaMinoraThickness",
+     "PBMLegsTogether",
+     "PBMPullLabiaMajoraLowerLeft",
+     "PBMPullLabiaMajoraLowerRight",
+     "PBMPullLabiaMajoraMiddelLeft",
+     "PBMPullLabiaMajoraMiddelRight",
+     "PBMPullLabiaMajoraUpperLeft",
+     "PBMPullLabiaMajoraUpperRight",
+     "PBMPullLabiaMinoraMiddelLeft",
+     "PBMPullLabiaMinoraMiddelRight",
+     "PBMPullLabiaMinoraUpperLeft",
+     "PBMPullLabiaMinoraUpperRight",
+     "PBMUrethraDepth",
+     "PBMUrethraOpen",
+     "PBMVaginaStyle01",
+     "PBMVaginalOrificeStyle01",
+     "PBMVaginalOrificeStyle02",
+     "PBMVaginalOrificeStyle03",
+     "Perineum Center Height",
+     "Perineum DIstance",
+     "Perineum Height Adjust",
+     "Pose 01 Anal Fix",
+     "Pose 03 Anal Fix",
+     "SHW MW0 01 Fix",
+     "SHW WMW 02 Fix",
+     "SHW WMW Fix 01",
+     "Vag Gape Height",
+     "Vag Gape Width",
+     "Vag Height Adjust",
+     "V Internal depth",
+     "Vag Internal Diameter",
+     "Vag Internal Height Adjust",
+     "Vag Internal Internal Ribbed Detail",
+     "Vag Prolapse",
+     "Vag Labia Inward",
+     "Vag Push & Pull",
+     "Default Correctives",
+     "Proportion - Bodybuilder Size",
+     "Proportion - Bodybuilder Details",
+     "Preset - Chameleon Rose Body",
+     "Preset - Haruka Body",
+     "Preset - Ciri Body",
+     "Preset - Young Body",
+     "Preset - Young Body Splat",
+     "Proportion - Bodybuilder Details (BAB)",
+     "Proportion - Bodybuilder Size (BAB)",
+     "Proportion - Body Size (BAB)",
+     "Proportion - Body Tone (BAB)",
+     "Proportion - Emaciated (BAB)",
+     "Proportion - Fitness Details (BAB)",
+     "Proportion - Fitness Size (BAB)",
+     "Proportion - Heavy (BAB)",
+     "Proportion - Height (BAB)",
+     "Proportion - Pear Figure (BAB)",
+     "Proportion - Thin (BAB)",
+     "Proportion - Voluptuous (BAB)",
+     "Torso - Chest | Areolae Depth (BAB)",
+     "Torso - Chest | Areolae Diameter (BAB)",
+     "Torso - Chest | Areolae Perk (BAB)",
+     "Torso - Chest | Breasts Cleavage (BAB)",
+     "Torso - Chest | Breasts Diameter (BAB)",
+     "Torso - Chest | Breasts Downward Slope (BAB)",
+     "Torso - Chest | Breasts Gone (BAB)",
+     "Torso - Chest | Breasts Heavy (BAB)",
+     "Torso - Chest | Breasts Implants.l (BAB)",
+     "Torso - Chest | Breasts Implants.r (BAB)",
+     "Torso - Chest | Breasts Natural.l (BAB)",
+     "Torso - Chest | Breasts Natural.r (BAB)",
+     "Torso - Chest | Breasts Perk Side (BAB)",
+     "Torso - Chest | Breasts Shape 01 (BAB)",
+     "Torso - Chest | Breasts Shape 02 (BAB)",
+     "Torso - Chest | Breasts Shape 03 (BAB)",
+     "Torso - Chest | Breasts Shape 04 (BAB)",
+     "Torso - Chest | Breasts Shape 05 (BAB)",
+     "Torso - Chest | Breasts Shape 06 (BAB)",
+     "Torso - Chest | Breasts Shape 07 (BAB)",
+     "Torso - Chest | Breasts Shape 08 (BAB)",
+     "Torso - Chest | Breasts Size (BAB)",
+     "Torso - Chest | Breasts Small (BAB)",
+     "Torso - Chest | Breasts Under Curve (BAB)",
+     "Torso - Chest | Breasts Upward Slope (BAB)",
+     "Leg - Calves Size (BAB)",
+     "Torso - Collarbone Detail (BAB)",
+     "Torso - Costal Angle Arched (BAB)",
+     "Torso - Costal Angle Pointed (BAB)",
+     "Leg - Glute Crease.l (BAB)",
+     "Leg - Glute Crease.r (BAB)",
+     "Leg - Glutes Lower Depth (BAB)",
+     "Leg - Glutes Size (BAB)",
+     "Leg - Glutes Upper Depth (BAB)",
+     "Leg - Glutes Width",
+     "Leg - Hip Bone Crest (BAB)",
+     "Leg - Hip Bone Size (BAB)",
+     "Torso - Navel Depth (BAB)",
+     "Torso - Navel Hollow (BAB)",
+     "Torso - Navel Horizontal (BAB)",
+     "Torso - Navel Out (BAB)",
+     "Torso - Navel Size (BAB)",
+     "Head - Neck Size (BAB)",
+     "Leg - Thighs Size (BAB)",
+     "Leg - Thighs Tone (BAB)",
+     "Torso - Traps Size (BAB)",
+     "Fix - Thigh correct manual",
+     "C_groin correct.l",
+     "C_groin correct.r",
+     "Heroine Project 01",
+     "Heroine Project 02",
+     "Heroine Project 03",
+     "Heroine Project 04",
+     "Heroine Project 05",
+     "Heroine Project 06",
+     "Heroine Project 07",
+     "Heroine Project 08",
+     "Heroine Project 09",
+     "Heroine Project 10",
+     "Heroine Project 11",
+     "Heroine Project 12",
+     "N&P4_G_Shape01",
+     "N&P4_G_Shape02",
+     "N&P4_G_Shape03",
+     "N&P4_G_Shape04",
+     "N&P4_G_Shape05",
+     "N&P4_G_Shape06",
+     "N&P4_G_Shape07",
+     "N&P4_G_Shape08",
+     "N&P4_G_Shape09",
+     "N&P4_G_Shape10",
+     "N&P4_G_Shape11",
+     "Graceful",
+     "Saggy",
+     "Thick",
+     "athletic",
+     "bubbly",
+     "busty",
+     "chesty",
+     "chubby",
+     "curvy",
+     "fit",
+     "hips",
+     "mature",
+     "muscular",
+     "perky",
+     "petite",
+     "plump",
+     "skinny",
+     "slender",
+     "toned",
+     "vanilla",
+     "default lucia",
+     "fat lucia"
+    ]
+   },
+   "vgroups": 297,
+   "armature_mod": "Female Rig",
+   "parent_armature": "Female Rig"
+  },
+  {
+   "name": "Base_Cornea",
+   "type": "MESH",
+   "verts": 284,
+   "polys": 280,
+   "materials": [
+    "EyeMoisture",
+    "EyeMoisture"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature",
+     "type": "ARMATURE"
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 3,
+    "names": [
+     "Basis",
+     "Base_Body_Shape",
+     "Genesis8_1Female.Shape.Transferred"
+    ]
+   },
+   "vgroups": 2,
+   "armature_mod": "Female Rig",
+   "parent_armature": "Female Rig"
+  },
+  {
+   "name": "Base_Eyes",
+   "type": "MESH",
+   "verts": 412,
+   "polys": 408,
+   "materials": [
+    "Pupils",
+    "Ashley_Williams_Irises",
+    "Ashley_Williams_Sclera"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature",
+     "type": "ARMATURE"
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 4,
+    "names": [
+     "Basis",
+     "Base_Body_Shape",
+     "Eye_Indent",
+     "Genesis8_1Female.Shape.Transferred"
+    ]
+   },
+   "vgroups": 2,
+   "armature_mod": "Female Rig",
+   "parent_armature": "Female Rig"
+  },
+  {
+   "name": "Base_Teeth",
+   "type": "MESH",
+   "verts": 2386,
+   "polys": 1518,
+   "materials": [
+    "Ashley_Williams_Eyelashes",
+    "Ashley_Williams_Teeth"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature",
+     "type": "ARMATURE"
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    },
+    {
+     "name": "Displace",
+     "type": "DISPLACE"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 89,
+    "names": [
+     "Basis",
+     "facs_jnt_JawOpen",
+     "facs_jnt_EyeLookUpRight",
+     "facs_jnt_EyeLookUpLeft",
+     "facs_jnt_EyeLookDownRight",
+     "facs_jnt_EyeLookDownLeft",
+     "facs_ctrl_vW",
+     "facs_ctrl_vUW",
+     "facs_ctrl_vTH",
+     "facs_ctrl_vT",
+     "facs_ctrl_vSH",
+     "facs_ctrl_vS",
+     "facs_ctrl_vOW",
+     "facs_ctrl_vM",
+     "facs_ctrl_vL",
+     "facs_ctrl_vK",
+     "facs_ctrl_vIY",
+     "facs_ctrl_vIH",
+     "facs_ctrl_vF",
+     "facs_ctrl_vER",
+     "facs_ctrl_vEH",
+     "facs_ctrl_vEE",
+     "facs_ctrl_vAA",
+     "facs_ctrl_EyeBlink",
+     "Mouth Open Wide",
+     "Mouth Open Height",
+     "facs_bs_EyeLookOutRight_div2",
+     "facs_bs_EyeLookOutLeft_div2",
+     "facs_bs_EyeLookInRight_div2",
+     "facs_bs_EyeLookInLeft_div2",
+     "Base_Body_Shape",
+     "Key 81",
+     "Ashley_Williams_Face_Morph",
+     "Face_Preset: Pleasure_04",
+     "Face_Preset: Pleasure_05",
+     "Face_Preset: Pleasure_06",
+     "Face_Preset: Pleasure_07",
+     "Face_Preset: Flirt_01",
+     "Face_Preset: Flirt_02",
+     "Face_Preset: Tired",
+     "Face_Preset: Silly_01",
+     "Face_Preset: Hurt",
+     "Face_Preset: Flirt_03",
+     "Face_Preset: Flirt_04",
+     "Face_Preset: Fear_01",
+     "Face_Preset: Fear_02",
+     "Face_Preset: Fear_03",
+     "Face_Preset: Empathy_01",
+     "Face_Preset: Empathy_02",
+     "Face_Preset: Empathy_03",
+     "Face_Preset: Angry_01",
+     "Face_Preset: Angry_02",
+     "Face_Preset: Cute_01",
+     "Face_Preset: Cute_02",
+     "Face_Preset: Sad_01",
+     "Face_Preset: Sad_02",
+     "Face_Preset: Sad_03",
+     "Face_Preset: Angry_03",
+     "Face_Preset: Angry_04",
+     "Face_Preset: Snooty",
+     "Face_Preset: Angry_05",
+     "Face_Preset: Angry_06",
+     "Face_Preset: Angry_07",
+     "Face_Preset: Angry_08",
+     "Face_Preset: Happy_01",
+     "Face_Preset: Happy_02",
+     "Face_Preset: Happy_03",
+     "Face_Preset: Silly_02",
+     "Face_Preset: Surprised_01",
+     "Face_Preset: Happy_04",
+     "Face_Preset: Surprised_02",
+     "Face_Preset: Happy_05",
+     "Face_Preset: Happy_06",
+     "Face_Preset: Surprised_03",
+     "Face_Preset: Flirt_05",
+     "Face_Preset: Pleasure_01",
+     "Face_Preset: Pleasure_02",
+     "Face_Preset: Pleasure_03",
+     "Face_Preset: Silly_03",
+     "Face_Preset: Silly_04",
+     "Face_Preset: Silly_05",
+     "Face_Preset: Angry_09",
+     "Face_Preset: Flirt_06",
+     "Face_Preset: Happy_07",
+     "Face_Preset: Flirt_07",
+     "Face_Preset: Happy_08",
+     "Face_Preset: Surprised_04",
+     "default lucia",
+     "FAT Lucia"
+    ]
+   },
+   "vgroups": 22,
+   "armature_mod": "Female Rig",
+   "parent_armature": "Female Rig"
+  },
+  {
+   "name": "Body_Military_Fatigues",
+   "type": "MESH",
+   "verts": 4465,
+   "polys": 4635,
+   "materials": [
+    "Body_Military_Fatigues"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature",
+     "type": "ARMATURE"
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 64,
+    "names": [
+     "Basis",
+     "BodyShape_1",
+     "BodyShape_2",
+     "BodyShape_3",
+     "BodyShape_4",
+     "BodyShape_5",
+     "BodyShape_6",
+     "NM_pJCMFootDwn_75_L",
+     "NM_pJCMFootDwn_75_R",
+     "NM_pJCMFootUp_40_L",
+     "NM_pJCMFootUp_40_R",
+     "NM_pJCMShinBend_155_L",
+     "NM_pJCMShinBend_155_R",
+     "NM_pJCMShinBend_90_L",
+     "NM_pJCMShinBend_90_R",
+     "pJCMThighBack_35_L",
+     "pJCMThighBack_35_R",
+     "pJCMThighFwd_115_L",
+     "pJCMThighFwd_115_R",
+     "pJCMThighFwd_57_L",
+     "pJCMThighFwd_57_R",
+     "pJCMThighSide_85_L",
+     "pJCMThighSide_85_R",
+     "NM_pJCMPelvisBack_25",
+     "NM_pJCMPelvisFwd_25",
+     "NM_pJCMAbdomen2Back_30",
+     "NM_pJCMAbdomen2Fwd_40",
+     "NM_pJCMAbdomen2Side_24_L",
+     "NM_pJCMAbdomen2Side_24_R",
+     "NM_pJCMAbdomenBack_35",
+     "NM_pJCMAbdomenFwd_35",
+     "NM_pJCMChestBack35",
+     "NM_pJCMChestFwd_35",
+     "NM_pJCMChestSide_20_L",
+     "NM_pJCMChestSide_20_R",
+     "NM_pJCMNeckBack_27",
+     "NM_pJCMNeckFwd_35",
+     "NM_pJCMNeckLowerSide_40_L",
+     "NM_pJCMNeckLowerSide_40_R",
+     "NM_pJCMNeckTwist_22_L",
+     "NM_pJCMNeckTwist_22_R",
+     "NM_pJCMHeadBack_27",
+     "NM_pJCMHeadFwd_25",
+     "NM_pJCMCollarBack_17_L",
+     "NM_pJCMCollarBack_17_R",
+     "NM_pJCMCollarFoward_26_L",
+     "NM_pJCMCollarFoward_26_R",
+     "NM_pJCMCollarTwist_n30_L",
+     "NM_pJCMCollarTwist_n30_R",
+     "NM_pJCMCollarTwist_p30_L",
+     "NM_pJCMCollarTwist_p30_R",
+     "NM_pJCMCollarUp_55_L",
+     "NM_pJCMCollarUp_55_R",
+     "NM_pJCMShldrDown_40_L",
+     "NM_pJCMShldrDown_40_R",
+     "NM_pJCMShldrFwd_110_L",
+     "NM_pJCMShldrFwd_110_R",
+     "NM_pJCMShldrUp_90_L",
+     "NM_pJCMShldrUp_90_R",
+     "NM_pJCMForeArmFwd_135_L",
+     "NM_pJCMForeArmFwd_135_R",
+     "NM_pJCMForeArmFwd_75_L",
+     "NM_pJCMForeArmFwd_75_R",
+     "Fix"
+    ]
+   },
+   "vgroups": 92,
+   "armature_mod": "Female Rig",
+   "parent_armature": "Female Rig"
+  },
+  {
+   "name": "BoneShape_01",
+   "type": "MESH",
+   "verts": 4,
+   "polys": 1,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "BoneShape_02",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "BoneShape_03",
+   "type": "MESH",
+   "verts": 76,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "BoneShape_04",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "BoneShape_05",
+   "type": "MESH",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "BoneShape_06",
+   "type": "MESH",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "BoneShape_07",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "BoneShape_08",
+   "type": "MESH",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "BoneShape_09",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "BoneShape_10",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "BoneShape_11",
+   "type": "MESH",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "braceletchain_",
+   "type": "MESH",
+   "verts": 2071,
+   "polys": 2973,
+   "materials": [
+    "braceletchain_fr1_004_small_ws00_full/shader00_c78a3e26",
+    "braceletchain_fr1_004_small_ws00_full/shader01_d5ed50f4"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature",
+     "type": "ARMATURE"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 35,
+    "names": [
+     "Basis",
+     "Proportion - Bodybuilder Details (BAB)",
+     "Proportion - Bodybuilder Size (BAB)",
+     "Proportion - Body Size (BAB)",
+     "Proportion - Body Tone (BAB)",
+     "Proportion - Emaciated (BAB)",
+     "Proportion - Fitness Details (BAB)",
+     "Proportion - Fitness Size (BAB)",
+     "Proportion - Heavy (BAB)",
+     "Proportion - Height (BAB)",
+     "Proportion - Pear Figure (BAB)",
+     "Proportion - Thin (BAB)",
+     "Proportion - Voluptuous (BAB)",
+     "Torso - Chest | Breasts Shape 01 (BAB)",
+     "Torso - Chest | Breasts Shape 02 (BAB)",
+     "Torso - Chest | Breasts Shape 03 (BAB)",
+     "Torso - Chest | Breasts Shape 04 (BAB)",
+     "Torso - Chest | Breasts Shape 05 (BAB)",
+     "Torso - Chest | Breasts Shape 06 (BAB)",
+     "Torso - Chest | Breasts Shape 07 (BAB)",
+     "Torso - Chest | Breasts Shape 08 (BAB)",
+     "Torso - Chest | Breasts Size (BAB)",
+     "Torso - Chest | Breasts Small (BAB)",
+     "Heroine Project 01",
+     "Heroine Project 02",
+     "Heroine Project 03",
+     "Heroine Project 04",
+     "Heroine Project 05",
+     "Heroine Project 06",
+     "Heroine Project 07",
+     "Heroine Project 08",
+     "Heroine Project 09",
+     "Heroine Project 10",
+     "Heroine Project 11",
+     "Heroine Project 12"
+    ]
+   },
+   "vgroups": 739,
+   "armature_mod": "Female Rig",
+   "parent_armature": "Female Rig"
+  },
+  {
+   "name": "Camera",
+   "type": "CAMERA"
+  },
+  {
+   "name": "eyebrow.s",
+   "type": "MESH",
+   "verts": 236,
+   "polys": 190,
+   "materials": [
+    "eyebrow"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature",
+     "type": "ARMATURE"
+    },
+    {
+     "name": "brows_1131fa010_guides",
+     "type": "PARTICLE_SYSTEM"
+    }
+   ],
+   "particles": 1,
+   "shape_keys": {
+    "count": 2,
+    "names": [
+     "Basis",
+     "fat lucia"
+    ]
+   },
+   "vgroups": 75,
+   "armature_mod": "Female Rig",
+   "parent_armature": "Female Rig"
+  },
+  {
+   "name": "Female Rig",
+   "type": "ARMATURE",
+   "bone_count": 765,
+   "bone_names": [
+    "Root",
+    "ShldrRootOrientation.l",
+    "ShldrRootOrientation.r",
+    "NeckRootOrientation",
+    "L_Arm_IK",
+    "L_Arm_Pull",
+    "R_Arm_IK",
+    "R_Arm_Pull",
+    "L_Leg_Pull",
+    "R_Leg_Pull",
+    "ViewTarget",
+    "ViewTarget.L",
+    "ViewTarget.R",
+    "FootCtrl.L",
+    "FootRollControl.L",
+    "L_Leg_IK",
+    "FootCtrl.R",
+    "FootRollControl.R",
+    "R_Leg_IK",
+    "hipOuter",
+    "hip",
+    "pelvis",
+    "ThighTwist.l",
+    "Shin.l",
+    "Foot.l",
+    "Metatarsals.l",
+    "Toe.l",
+    "SmallToe4.l",
+    "SmallToe4_2.l",
+    "SmallToe3.l",
+    "SmallToe3_2.l",
+    "SmallToe2.l",
+    "SmallToe2_2.l",
+    "SmallToe1.l",
+    "SmallToe1_2.l",
+    "BigToe.l",
+    "BigToe_2.l",
+    "ToeControl.l",
+    "ShinSquish.l",
+    "ThighTwistSquish.l",
+    "ThighBend.l",
+    "ThighJiggle_01.l",
+    "ThighJiggle_02.l",
+    "ThighJiggle_03.l",
+    "ThighTwist.r",
+    "Shin.r",
+    "Foot.r",
+    "Metatarsals.r",
+    "Toe.r",
+    "SmallToe4.r",
+    "SmallToe4_2.r",
+    "SmallToe3.r",
+    "SmallToe3_2.r",
+    "SmallToe2.r",
+    "SmallToe2_2.r",
+    "SmallToe1.r",
+    "SmallToe1_2.r",
+    "BigToe.r",
+    "BigToe_2.r",
+    "ToeControl.r",
+    "ShinSquish.r",
+    "ThighTwistSquish.r",
+    "ThighBend.r",
+    "ThighJiggle_01.r",
+    "ThighJiggle_02.r",
+    "ThighJiggle_03.r",
+    "Genitals",
+    "Clitoris",
+    "Labia_Minora_Right",
+    "Labia_Minora_Left",
+    "Labia_Majora_Right",
+    "Labia_Majora_Left",
+    "Anus",
+    "Anus_Top",
+    "Anus_Bottom",
+    "Anus_Right",
+    "Anus_Left",
+    "Anus_Outer_Right",
+    "Anus_Outer_Left",
+    "Glute.l",
+    "Glute.r",
+    "Glute_Top.l",
+    "Glute_Top.r",
+    "Glute_Side.l",
+    "Glute_Side.r",
+    "Genitalspull",
+    "Genitalspull_R",
+    "Genitalspull_L",
+    "AnusPull",
+    "Glute_Bottom.l",
+    "Glute_Bottom.r",
+    "Glute_Inner.l",
+    "Glute_Inner.r",
+    "pelvis_corrective.l",
+    "pelvis_corrective.r",
+    "pelvis_corrective_front.l",
+    "pelvis_corrective_front.r",
+    "SpineMaster",
+    "abdomenLower",
+    "abdomenUpper",
+    "chestLower",
+    "chestUpper",
+    "Collar.l",
+    "ShldrTwist.l",
+    "ForearmBend.l",
+    "ForearmTwist.l",
+    "lHandCor",
+    "Hand.l",
+    "Thumb1.l",
+    "Thumb2.l",
+    "Thumb3.l",
+    "Carpal1.l",
+    "Index1.l",
+    "Index2.l",
+    "Index3.l",
+    "Carpal2.l",
+    "Mid1.l",
+    "Mid2.l",
+    "Mid3.l",
+    "Carpal3.l",
+    "Ring1.l",
+    "Ring2.l",
+    "Ring3.l",
+    "Carpal4.l",
+    "Pinky1.l",
+    "Pinky2.l",
+    "Pinky3.l",
+    "LWristIK",
+    "ForearmBendSquish.l",
+    "ShldrTwistSquish.l",
+    "ShldrBend.l",
+    "ShldrBendSquish.l",
+    "ShldrRootOrientation2.l",
+    "dyng_necklace_adjust_L",
+    "Collar.r",
+    "ShldrTwist.r",
+    "ForearmBend.r",
+    "ForearmTwist.r",
+    "rHandCor",
+    "Hand.r",
+    "Thumb1.r",
+    "Thumb2.r",
+    "Thumb3.r",
+    "Carpal1.r",
+    "Index1.r",
+    "Index2.r",
+    "Index3.r",
+    "Carpal2.r",
+    "Mid1.r",
+    "Mid2.r",
+    "Mid3.r",
+    "Carpal3.r",
+    "Ring1.r",
+    "Ring2.r",
+    "Ring3.r",
+    "Carpal4.r",
+    "Pinky1.r",
+    "Pinky2.r",
+    "Pinky3.r",
+    "RWristIK",
+    "ForearmBendSquish.r",
+    "ShldrTwistSquish.r",
+    "ShldrBend.r",
+    "ShldrBendSquish.r",
+    "ShldrRootOrientation2.r",
+    "dyng_necklace_adjust_R",
+    "neckLower",
+    "neckUpper",
+    "head",
+    "upperTeeth",
+    "lowerJaw",
+    "lowerTeeth",
+    "tongue01",
+    "tongue02",
+    "tongue03",
+    "tongue04",
+    "lowerFaceRig",
+    "NasolabialLower.l",
+    "NasolabialLower.r",
+    "NasolabialMouthCorner.l",
+    "NasolabialMouthCorner.r",
+    "LipCorner.l",
+    "LipLowerOuter.l",
+    "LipLowerInner.l",
+    "LipLowerMiddle",
+    "LipLowerInner.r",
+    "LipLowerOuter.r",
+    "LipCorner.r",
+    "LipBelow",
+    "Chin",
+    "CheekLower.l",
+    "CheekLower.r",
+    "BelowJaw",
+    "JawClench.l",
+    "JawClench.r",
+    "LipCorner.L",
+    "LipLower",
+    "LipCorner.R",
+    "upperFaceRig",
+    "BrowInner.r",
+    "BrowMid.r",
+    "BrowOuter.r",
+    "BrowInner.l",
+    "BrowMid.l",
+    "BrowOuter.l",
+    "CenterBrow",
+    "MidNoseBridge",
+    "EyelidInner.l",
+    "EyelidUpperInner.l",
+    "EyelidUpper.l",
+    "EyelidUpperOuter.l",
+    "EyelidOuter.l",
+    "EyelidLowerOuter.l",
+    "EyelidLower.l",
+    "EyelidLowerInner.l",
+    "EyelidInner.r",
+    "EyelidUpperInner.r",
+    "EyelidUpper.r",
+    "EyelidUpperOuter.r",
+    "EyelidOuter.r",
+    "EyelidLowerOuter.r",
+    "EyelidLower.r",
+    "EyelidLowerInner.r",
+    "SquintInner.l",
+    "SquintOuter.l",
+    "SquintInner.r",
+    "SquintOuter.r",
+    "CheekUpper.l",
+    "CheekUpper.r",
+    "Nose",
+    "Nostril.l",
+    "Nostril.r",
+    "LipBelowNose.l",
+    "LipBelowNose.r",
+    "LipNasolabialCrease.l",
+    "LipNasolabialCrease.r",
+    "NasolabialUpper.l",
+    "NasolabialUpper.r",
+    "NasolabialMiddle.l",
+    "NasolabialMiddle.r",
+    "LipUpperOuter.l",
+    "LipUpperInner.l",
+    "LipUpperInner.r",
+    "LipUpperOuter.r",
+    "LipUpperMiddle",
+    "UpperCheek.r",
+    "UpperCheek.l",
+    "EyeBrowMid.r",
+    "EyeBrowOuter.r",
+    "EyeBrowMid.l",
+    "EyeBrowOuter.l",
+    "CenterEyeBrow",
+    "Eye_Flex.r",
+    "Eye_Flex.l",
+    "Nose.l",
+    "Nose.r",
+    "Lower_Eyelid.r",
+    "Lower_Eyelid.l",
+    "Upper_Eyelid.r",
+    "Upper_Eyelid.l",
+    "LipUpper",
+    "Eye.l",
+    "Eye.r",
+    "Ear.l",
+    "Ear.r",
+    "MouthOpen",
+    "Brow_Dis",
+    "Eye_L_Dis",
+    "Eye_R_Dis",
+    "Forehead_L_Dis",
+    "Forehead_R_Dis",
+    "Forehead_Mid_Dis",
+    "Chin_Dis",
+    "Brow_L_Dis_Bone",
+    "Brow_R_Dis_Bone",
+    "Cheek_L_Dis_Bone",
+    "Cheek_R_Dis_Bone",
+    "Mouth_L_Dis_Bone",
+    "Mouth_R_Dis_Bone",
+    "C_Hair_01_Phy",
+    "C_Hair_02_Phy",
+    "C_Hair_03_Phy",
+    "C_Hair_04_Phy",
+    "C_Hair_05_Phy",
+    "C_Hair_End_Phy",
+    "R_HairB_01_Phy",
+    "R_HairB_02_Phy",
+    "R_HairB_03_Phy",
+    "R_HairB_04_Phy",
+    "R_HairB_05_Phy",
+    "R_HairB_End_Phy",
+    "L_HairF_01_Phy",
+    "L_HairF_02_Phy",
+    "L_HairF_03_Phy",
+    "L_HairF_04_Phy",
+    "L_HairF_End_Phy",
+    "L_Hair_01_Phy",
+    "L_Hair_02_Phy",
+    "L_Hair_03_Phy",
+    "L_Hair_04_Phy",
+    "L_Hair_End_Phy",
+    "L_HairB_01_Phy",
+    "L_HairB_02_Phy",
+    "L_HairB_03_Phy",
+    "L_HairB_04_Phy",
+    "L_HairB_05_Phy",
+    "L_HairB_End_Phy",
+    "R_HairF_01_Phy",
+    "R_HairF_02_Phy",
+    "R_HairF_03_Phy",
+    "R_HairF_04_Phy",
+    "R_HairF_05_Phy",
+    "R_HairF_End_Phy",
+    "R_Hair_01_Phy",
+    "R_Hair_02_Phy",
+    "R_Hair_03_Phy",
+    "R_Hair_04_Phy",
+    "R_Hair_End_Phy",
+    "Bn_Hair12_Parent",
+    "Bn_Hair12_3",
+    "Bn_Hair12_31",
+    "Bn_Hair12_32",
+    "Bn_Hair12_33",
+    "Bn_Hair12_34",
+    "Bn_Hair12_35",
+    "Bn_Hair12_36",
+    "Bn_Hair12_37",
+    "Bn_Hair10_Parent",
+    "Bn_Hair10_3",
+    "Bn_Hair10_31",
+    "Bn_Hair10_32",
+    "Bn_Hair10_33",
+    "Bn_Hair10_34",
+    "Bn_Hair10_35",
+    "Bn_Hair10_36",
+    "Bn_Hair10_37",
+    "Bn_Hair08_Parent",
+    "Bn_Hair08_1",
+    "Bn_Hair08_11",
+    "Bn_Hair08_12",
+    "Bn_Hair08_13",
+    "Bn_Hair08_14",
+    "Bn_Hair08_15",
+    "Bn_Hair08_16",
+    "Bn_Hair08_17",
+    "Bn_Hair02_Parent",
+    "Bn_Hair02_1",
+    "Bn_Hair02_11",
+    "Bn_Hair02_12",
+    "Bn_Hair02_13",
+    "Bn_Hair02_14",
+    "Bn_Hair02_15",
+    "Bn_Hair02_16",
+    "Bn_Hair02_17",
+    "Bn_Hair05_Parent",
+    "Bn_Hair05_1",
+    "Bn_Hair05_11",
+    "Bn_Hair05_12",
+    "Bn_Hair05_13",
+    "Bn_Hair05_14",
+    "Bn_Hair05_15",
+    "Bn_Hair05_16",
+    "Bn_Hair05_17",
+    "Bn_Hair07_Parent",
+    "Bn_Hair07_1",
+    "Bn_Hair07_11",
+    "Bn_Hair07_12",
+    "Bn_Hair07_13",
+    "Bn_Hair07_14",
+    "Bn_Hair07_15",
+    "Bn_Hair07_16",
+    "Bn_Hair07_17",
+    "Bn_Hair13_Parent",
+    "Bn_Hair13_1",
+    "Bn_Hair13_11",
+    "Bn_Hair13_12",
+    "Bn_Hair13_13",
+    "Bn_Hair13_14",
+    "Bn_Hair09_Parent",
+    "Bn_Hair09_1",
+    "Bn_Hair09_11",
+    "Bn_Hair09_12",
+    "Bn_Hair09_13",
+    "Bn_Hair09_14",
+    "dyn_front_right_zero_01",
+    "dyn_front_right_zero_02",
+    "dyn_front_right_zero_03",
+    "dyn_front_right_zero_04",
+    "dyn_front_right_zero_05",
+    "dyn_front_right_zero_End",
+    "dyn_front_right_two_01",
+    "dyn_front_right_two_02",
+    "dyn_front_right_two_03",
+    "dyn_front_right_two_04",
+    "dyn_front_right_two_End",
+    "dyn_front_right_three_01",
+    "dyn_front_right_three_02",
+    "dyn_front_right_three_03",
+    "dyn_front_right_three_04",
+    "dyn_front_right_three_05",
+    "dyn_front_right_three_End",
+    "dyn_front_low_right_01",
+    "dyn_front_low_right_02",
+    "dyn_front_low_right_End",
+    "dyn_front_left_zero_01",
+    "dyn_front_left_zero_02",
+    "dyn_front_left_zero_03",
+    "dyn_front_left_zero_04",
+    "dyn_front_left_zero_End",
+    "dyn_front_left_one_01",
+    "dyn_front_left_one_02",
+    "dyn_front_left_one_03",
+    "dyn_front_left_one_04",
+    "dyn_front_left_one_05",
+    "dyn_front_left_one_End",
+    "dyn_front_left_two_01",
+    "dyn_front_left_two_02",
+    "dyn_front_left_two_03",
+    "dyn_front_left_two_04",
+    "dyn_front_left_two_05",
+    "dyn_front_left_two_End",
+    "dyn_front_low_left_zero_01",
+    "dyn_front_low_left_zero_02",
+    "dyn_front_low_left_zero_03",
+    "dyn_front_low_left_zero_End",
+    "dyn_front_low_left_one_01",
+    "dyn_front_low_left_one_02",
+    "dyn_front_low_left_one_End",
+    "dyn_bounce_front_right",
+    "dyn_bounce_front_left",
+    "dyn_bun_root",
+    "dyn_bun_back",
+    "dyn_bun_left",
+    "dyn_bun_right",
+    "dyn_bun_top",
+    "dyn_bun_bot",
+    "dyn_bounce_back_bot",
+    "dyn_bounce_back_left",
+    "dyn_bounce_back_right",
+    "dyn_back_Start",
+    "dyn_back_End_01",
+    "dyn_back_End_02",
+    "Bn_Socket_Hair",
+    "Bn_Hair33_Parent",
+    "Bn_Hair33_1",
+    "Bn_Hair33_11",
+    "Bn_Hair33_12",
+    "Bn_Hair33_13",
+    "Bn_Hair31_Parent",
+    "Bn_Hair31_1",
+    "Bn_Hair31_11",
+    "Bn_Hair31_12",
+    "Bn_Hair31_13",
+    "Bn_Hair30_Parent",
+    "Bn_Hair30_1",
+    "Bn_Hair30_11",
+    "Bn_Hair30_12",
+    "Bn_Hair30_13",
+    "Bn_Hair34_Parent",
+    "Bn_Hair34_1",
+    "Bn_Hair34_11",
+    "Bn_Hair34_12",
+    "Bn_Hair34_13",
+    "Bn_Hair32_Parent",
+    "Bn_Hair32_1",
+    "Bn_Hair32_11",
+    "Bn_Hair32_12",
+    "Bn_Hair32_13",
+    "Bn_Hair11_Parent",
+    "Bn_Hair11_1",
+    "Bn_Hair11_11",
+    "Bn_Hair11_12",
+    "Bn_Hair11_2",
+    "Bn_Hair11_21",
+    "Bn_Hair11_22",
+    "Bn_Hair11_3",
+    "Bn_Hair11_31",
+    "Bn_Hair11_32",
+    "Bn_Hair01_Parent",
+    "Bn_Hair01_1",
+    "Bn_Hair01_11",
+    "Bn_Hair01_12",
+    "Bn_Hair01_13",
+    "Bn_Hair01_14",
+    "Bn_Hair04_Parent",
+    "Bn_Hair04_1",
+    "Bn_Hair04_11",
+    "Bn_Hair04_12",
+    "Bn_Hair04_13",
+    "Bn_Hair04_14",
+    "Bn_Hair08l_Parent",
+    "Bn_Hair08l_1",
+    "Bn_Hair08l_11",
+    "Bn_Hair08l_12",
+    "Bn_Hair03_Parent",
+    "Bn_Hair03_1",
+    "Bn_Hair03_11",
+    "Bn_Hair03_12",
+    "Bn_Hair03_13",
+    "Bn_Hair03_14",
+    "Bn_Hair17_Parent",
+    "Bn_Hair17_1",
+    "Bn_Hair17_11",
+    "Bn_Hair17_12",
+    "Bn_Hair17_13",
+    "Bn_Hair17_14",
+    "Bn_Hair15_Parent",
+    "Bn_Hair15_1",
+    "Bn_Hair15_11",
+    "Bn_Hair15_12",
+    "Bn_Hair15_13",
+    "Bn_Hair15_14",
+    "Bn_Hair14_Parent",
+    "Bn_Hair14_1",
+    "Bn_Hair14_11",
+    "Bn_Hair14_12",
+    "Bn_Hair14_13",
+    "Bn_Hair14_14",
+    "Bn_Hair16_Parent",
+    "Bn_Hair16_1",
+    "Bn_Hair16_11",
+    "Bn_Hair16_12",
+    "Bn_Hair16_13",
+    "Bn_Hair16_14",
+    "Bn_Hair35_Parent",
+    "Bn_Hair35_1",
+    "Bn_Hair35_11",
+    "Bn_Hair35_12",
+    "Bn_Hair35_13",
+    "Bn_Hair29_Parent",
+    "Bn_Hair29_1",
+    "Bn_Hair29_11",
+    "Bn_Hair29_12",
+    "Bn_Hair29_13",
+    "Bn_Hair10_Parent.001",
+    "Bn_Hair10_4",
+    "Bn_Hair10_41",
+    "Bn_Hair10_42",
+    "Bn_Hair10_43",
+    "Bn_Hair10_44",
+    "Bn_Hair12_Parent.001",
+    "Bn_Hair12_4",
+    "Bn_Hair12_41",
+    "Bn_Hair12_42",
+    "Bn_Hair12_43",
+    "Bn_Hair12_44",
+    "Bn_Hair20_Parent",
+    "Bn_Hair20_1",
+    "Bn_Hair20_11",
+    "Bn_Hair20_12",
+    "Bn_Hair20_13",
+    "Bn_Hair18_Parent",
+    "Bn_Hair18_1",
+    "Bn_Hair18_11",
+    "Bn_Hair18_12",
+    "Bn_Hair18_13",
+    "Bn_Hair19_Parent",
+    "Bn_Hair19_1",
+    "Bn_Hair19_11",
+    "Bn_Hair19_12",
+    "Bn_Hair19_13",
+    "hair_ponytail_01",
+    "hair_ponytail_02",
+    "hair_ponytail_03",
+    "hair_ponytail_04",
+    "hair_l_01",
+    "hair_l_02",
+    "Julie_Strand_Hair_01_1",
+    "Julie_Strand_Hair_01_2",
+    "Julie_Strand_Hair_01_3",
+    "Julie_Strand_Hair_01_4",
+    "Julie_Strand_Hair_01_5",
+    "Julie_Strand_Hair_01_6",
+    "Julie_Strand_Hair_01_7",
+    "Julie_Strand_Hair_02_1",
+    "Julie_Strand_Hair_02_2",
+    "Julie_Strand_Hair_02_3",
+    "Julie_Strand_Hair_02_4",
+    "Julie_Strand_Hair_02_5",
+    "Julie_Strand_Hair_02_6",
+    "Julie_Strand_Hair_02_7",
+    "Julie_Strand_Hair_03_1",
+    "Julie_Strand_Hair_03_2",
+    "Julie_Strand_Hair_03_3",
+    "Julie_Strand_Hair_03_4",
+    "Julie_Strand_Hair_03_5",
+    "Julie_Strand_Hair_03_6",
+    "Julie_Strand_Hair_03_7",
+    "Julie_Strand_Hair_04_1",
+    "Julie_Strand_Hair_04_2",
+    "Julie_Strand_Hair_04_3",
+    "Julie_Strand_Hair_04_4",
+    "Julie_Strand_Hair_04_5",
+    "Julie_Strand_Hair_04_6",
+    "Julie_Strand_Hair_04_7",
+    "Julie_Strand_Hair_05_1",
+    "Julie_Strand_Hair_05_2",
+    "Julie_Strand_Hair_05_3",
+    "Julie_Strand_Hair_05_4",
+    "Julie_Strand_Hair_05_5",
+    "Julie_Strand_Hair_05_6",
+    "Julie_Strand_Hair_05_7",
+    "Julie_Strand_Hair_06_1",
+    "Julie_Strand_Hair_06_2",
+    "Julie_Strand_Hair_06_3",
+    "Julie_Strand_Hair_06_4",
+    "Julie_Strand_Hair_06_5",
+    "Julie_Strand_Hair_06_6",
+    "Julie_Strand_Hair_06_7",
+    "Julie_Strand_Hair_07_1",
+    "Julie_Strand_Hair_07_2",
+    "Julie_Strand_Hair_07_3",
+    "Julie_Strand_Hair_07_4",
+    "Julie_Strand_Hair_07_5",
+    "Julie_Strand_Hair_07_6",
+    "Julie_Strand_Hair_07_7",
+    "Julie_Strand_Hair_08_1",
+    "Julie_Strand_Hair_08_12",
+    "Julie_Strand_Hair_08_13",
+    "Julie_Strand_Hair_08_14",
+    "Julie_Strand_Hair_08_15",
+    "Julie_Strand_Hair_08_16",
+    "Julie_Strand_Hair_08_17",
+    "Julie_Strand_Hair_09_1",
+    "Julie_Strand_Hair_09_12",
+    "Julie_Strand_Hair_09_13",
+    "Julie_Strand_Hair_09_14",
+    "Julie_Strand_Hair_09_15",
+    "Julie_Strand_Hair_09_16",
+    "Julie_Strand_Hair_09_17",
+    "Julie_Strand_Hair_11_1",
+    "Julie_Strand_Hair_11_2",
+    "Julie_Strand_Hair_11_3",
+    "Julie_Strand_Hair_11_4",
+    "Julie_Strand_Hair_11_5",
+    "Julie_Strand_Hair_11_6",
+    "Julie_Strand_Hair_11_7",
+    "Earring_L",
+    "Earring_R",
+    "hair0002_bone_front_2_00",
+    "hair0002_bone_front_2_01",
+    "hair0002_bone_front_1_00",
+    "hair0002_bone_front_1_01",
+    "hair0002_bone_front_3_00",
+    "hair0002_bone_front_3_01",
+    "hair0002_bone_Left_1_00",
+    "hair0002_bone_Left_1_01",
+    "hair0002_bone_Left_1_02",
+    "hair0002_bone_Left_1_03",
+    "hair0002_bone_Left_2_00",
+    "hair0002_bone_Left_2_01",
+    "hair0002_bone_Left_2_02",
+    "hair0002_bone_Left_2_03",
+    "hair0002_bone_tail_1_00",
+    "hair0002_bone_tail_1_01",
+    "hair0002_bone_tail_1_02",
+    "hair0002_bone_tail_1_03",
+    "hair0002_bone_tail_1_04",
+    "hair0002_bone_tail_1_05",
+    "hair0002_bone_Right_2_00",
+    "hair0002_bone_Right_2_01",
+    "hair0002_bone_Right_2_02",
+    "hair0002_bone_Right_2_03",
+    "hair0002_bone_Right_1_00",
+    "hair0002_bone_Right_1_01",
+    "hair0002_bone_Right_1_02",
+    "hair0002_bone_Right_1_03",
+    "Bn_Sec_Necklace_L",
+    "Bn_Sec_Necklace_R",
+    "NeckMaster",
+    "NeckRootOrientation2",
+    "ShldrSquishDriver.l",
+    "ShldrSquishDriver.r",
+    "Hood",
+    "Bn_Sec_Necklace2",
+    "Bn_Sec_Necklace21",
+    "Bn_Sec_Necklace22",
+    "Dogtags_Ctrl",
+    "dyng_necklace_middle_01",
+    "dyng_necklace_middle_02",
+    "dyng_necklace_left_01",
+    "dyng_necklace_left_02",
+    "dyng_necklace_left_03",
+    "dyng_necklace_right_01",
+    "dyng_necklace_right_02",
+    "dyng_necklace_right_03",
+    "Pectoral.l",
+    "BreastUpper.l",
+    "BreastLower.l",
+    "BreastInner.l",
+    "BreastOuter.l",
+    "BreastNipple.l",
+    "Pectoral.r",
+    "BreastUpper.r",
+    "BreastLower.r",
+    "BreastInner.r",
+    "BreastOuter.r",
+    "BreastNipple.r",
+    "LF_jacket_01_cloth_01",
+    "LF_jacket_01_cloth_02",
+    "LF_jacket_01_cloth_03",
+    "LF_jacket_01_cloth_04",
+    "LF_jacket_02_cloth_01",
+    "LF_jacket_02_cloth_02",
+    "LF_jacket_02_cloth_03",
+    "LF_jacket_02_cloth_04",
+    "LF_jacket_03_cloth_01",
+    "LF_jacket_03_cloth_02",
+    "LF_jacket_03_cloth_03",
+    "LF_jacket_03_cloth_04",
+    "LF_jacket_04_cloth_01",
+    "LF_jacket_04_cloth_02",
+    "LF_jacket_04_cloth_03",
+    "LF_jacket_04_cloth_04",
+    "LF_jacket_05_cloth_01",
+    "LF_jacket_05_cloth_02",
+    "LF_jacket_05_cloth_03",
+    "LF_jacket_05_cloth_04",
+    "CTR_jacket_01_cloth_01",
+    "CTR_jacket_01_cloth_02",
+    "CTR_jacket_01_cloth_03",
+    "CTR_jacket_01_cloth_04",
+    "RT_jacket_05_cloth_01",
+    "RT_jacket_05_cloth_02",
+    "RT_jacket_05_cloth_03",
+    "RT_jacket_05_cloth_04",
+    "RT_jacket_04_cloth_01",
+    "RT_jacket_04_cloth_02",
+    "RT_jacket_04_cloth_03",
+    "RT_jacket_04_cloth_04",
+    "RT_jacket_03_cloth_01",
+    "RT_jacket_03_cloth_02",
+    "RT_jacket_03_cloth_03",
+    "RT_jacket_03_cloth_04",
+    "RT_jacket_02_cloth_01",
+    "RT_jacket_02_cloth_02",
+    "RT_jacket_02_cloth_03",
+    "RT_jacket_02_cloth_04",
+    "RT_jacket_01_cloth_01",
+    "RT_jacket_01_cloth_02",
+    "RT_jacket_01_cloth_03",
+    "RT_jacket_01_cloth_04",
+    "BellyJiggle",
+    "abdomenLower_Rig_Constraint",
+    "abdomenUpper_Rig_Constraint",
+    "abdomenUpper_Rig_Constraint_Stretch",
+    "chestLower_Rig_Constraint",
+    "chestLower_Rig_Constraint_Stretch",
+    "Spine_Lower_Swing_Ctrl",
+    "Spine_Lower_Ctrl",
+    "Spine_Lower_abdomenLower",
+    "Spine_Lower_abdomenLower_Constraint",
+    "Spine_Lower_abdomenUpper",
+    "Spine_Lower_abdomenUpper_Constraint",
+    "Spine_Lower_chestLower",
+    "Spine_Lower_chestLower_Constraint",
+    "Spine_Upper_Swing_Ctrl",
+    "Spine_Upper_Ctrl",
+    "Spine_Upper_abdomenLower",
+    "Spine_Upper_abdomenLower_Constraint",
+    "Spine_Upper_abdomenUpper",
+    "Spine_Upper_abdomenUpper_Constraint",
+    "Spine_Upper_chestLower",
+    "Spine_Upper_chestLower_Constraint",
+    "Spine_Upper_Ctrl_Stretch"
+   ],
+   "pose_bone_count": 765
+  },
+  {
+   "name": "Glasses_01",
+   "type": "MESH",
+   "verts": 571,
+   "polys": 566,
+   "materials": [
+    "Glasses_01_Frame",
+    "Glasses_01_Glass"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature",
+     "type": "ARMATURE"
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 3,
+    "names": [
+     "Basis",
+     "Head_Fit",
+     "Head_Fit2"
+    ]
+   },
+   "vgroups": 1,
+   "armature_mod": "Female Rig",
+   "parent_armature": "Female Rig"
+  },
+  {
+   "name": "head",
+   "type": "MESH",
+   "verts": 6686,
+   "polys": 6936,
+   "materials": [
+    "default",
+    "Material"
+   ],
+   "modifiers": [
+    {
+     "name": "hair_112f56010_guides",
+     "type": "PARTICLE_SYSTEM"
+    },
+    {
+     "name": "hair_112f66010_guides",
+     "type": "PARTICLE_SYSTEM"
+    },
+    {
+     "name": "hair_112f77010_guides",
+     "type": "PARTICLE_SYSTEM"
+    },
+    {
+     "name": "hair_112fa2010_guides",
+     "type": "PARTICLE_SYSTEM"
+    },
+    {
+     "name": "hair_112fae010_guides",
+     "type": "PARTICLE_SYSTEM"
+    },
+    {
+     "name": "hair_112ff8010_guides",
+     "type": "PARTICLE_SYSTEM"
+    }
+   ],
+   "particles": 6,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "PC_020_A_AGT_HEAD_003",
+   "type": "ARMATURE",
+   "bone_count": 36,
+   "bone_names": [
+    "Head_Root",
+    "Pt_Head",
+    "Bn_Socket_Hair",
+    "Bn_Hair11_Parent",
+    "Bn_Hair11_1",
+    "Bn_Hair11_11",
+    "Bn_Hair11_12",
+    "Bn_Hair11_13",
+    "Bn_Hair11_14",
+    "Bn_Hair11_15",
+    "Bn_Hair11_3",
+    "Bn_Hair11_31",
+    "Bn_Hair11_32",
+    "Bn_Hair11_33",
+    "Bn_Hair11_34",
+    "Bn_Hair11_35",
+    "Bn_Hair12_Parent",
+    "Bn_Hair12_3",
+    "Bn_Hair12_31",
+    "Bn_Hair12_32",
+    "Bn_Hair12_33",
+    "Bn_Hair12_34",
+    "Bn_Hair12_35",
+    "Bn_Hair12_36",
+    "Bn_Hair10_Parent",
+    "Bn_Hair10_3",
+    "Bn_Hair10_31",
+    "Bn_Hair10_32",
+    "Bn_Hair10_33",
+    "Bn_Hair10_34",
+    "Bn_Hair10_35",
+    "Bn_Hair10_36",
+    "Bn_Hair23_Parent",
+    "Bn_Hair23_1",
+    "Bn_Hair23_11",
+    "Bn_Hair23_12"
+   ],
+   "pose_bone_count": 36
+  },
+  {
+   "name": "PC_020_A_AGT_HEAD_003.001",
+   "type": "MESH",
+   "verts": 18007,
+   "polys": 11993,
+   "materials": [
+    "PC_003_AGT_F_003_Hair_PartA_MI",
+    "PC_003_AGT_F_003_Hair_PartB_MI",
+    "PC_003_AGT_F_003_Helmet_MI"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature",
+     "type": "ARMATURE"
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 14,
+   "armature_mod": "PC_020_A_AGT_HEAD_003",
+   "parent_armature": "PC_020_A_AGT_HEAD_003"
+  },
+  {
+   "name": "piercingshoop_",
+   "type": "MESH",
+   "verts": 528,
+   "polys": 832,
+   "materials": [
+    "piercingshoop_fr1_001_ear_c_ws00_full/shader00_d5ed50f4"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature",
+     "type": "ARMATURE"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "Plane",
+   "type": "MESH",
+   "verts": 4,
+   "polys": 1,
+   "materials": [],
+   "modifiers": [],
+   "particles": 0,
+   "shape_keys": {
+    "count": 0,
+    "names": []
+   },
+   "vgroups": 0
+  },
+  {
+   "name": "Point",
+   "type": "LIGHT"
+  },
+  {
+   "name": "ris_tanktopcropped",
+   "type": "MESH",
+   "verts": 2486,
+   "polys": 2737,
+   "materials": [
+    "cs_iris_tanktopcropped_fr1_000_slim_un_full/shader00_d5ed50f4"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature",
+     "type": "ARMATURE"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 35,
+    "names": [
+     "Basis",
+     "Proportion - Bodybuilder Details (BAB)",
+     "Proportion - Bodybuilder Size (BAB)",
+     "Proportion - Body Size (BAB)",
+     "Proportion - Body Tone (BAB)",
+     "Proportion - Emaciated (BAB)",
+     "Proportion - Fitness Details (BAB)",
+     "Proportion - Fitness Size (BAB)",
+     "Proportion - Heavy (BAB)",
+     "Proportion - Height (BAB)",
+     "Proportion - Pear Figure (BAB)",
+     "Proportion - Thin (BAB)",
+     "Proportion - Voluptuous (BAB)",
+     "Torso - Chest | Breasts Shape 01 (BAB)",
+     "Torso - Chest | Breasts Shape 02 (BAB)",
+     "Torso - Chest | Breasts Shape 03 (BAB)",
+     "Torso - Chest | Breasts Shape 04 (BAB)",
+     "Torso - Chest | Breasts Shape 05 (BAB)",
+     "Torso - Chest | Breasts Shape 06 (BAB)",
+     "Torso - Chest | Breasts Shape 07 (BAB)",
+     "Torso - Chest | Breasts Shape 08 (BAB)",
+     "Torso - Chest | Breasts Size (BAB)",
+     "Torso - Chest | Breasts Small (BAB)",
+     "Heroine Project 01",
+     "Heroine Project 02",
+     "Heroine Project 03",
+     "Heroine Project 04",
+     "Heroine Project 05",
+     "Heroine Project 06",
+     "Heroine Project 07",
+     "Heroine Project 08",
+     "Heroine Project 09",
+     "Heroine Project 10",
+     "Heroine Project 11",
+     "Heroine Project 12"
+    ]
+   },
+   "vgroups": 746,
+   "armature_mod": "Female Rig",
+   "parent_armature": "Female Rig"
+  },
+  {
+   "name": "Shoe.L",
+   "type": "MESH",
+   "verts": 3640,
+   "polys": 3708,
+   "materials": [
+    "shoessneakers_fr1_027_mid_fh_full/shader00_d5ed50f4"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature",
+     "type": "ARMATURE"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 35,
+    "names": [
+     "Basis",
+     "Proportion - Bodybuilder Details (BAB)",
+     "Proportion - Bodybuilder Size (BAB)",
+     "Proportion - Body Size (BAB)",
+     "Proportion - Body Tone (BAB)",
+     "Proportion - Emaciated (BAB)",
+     "Proportion - Fitness Details (BAB)",
+     "Proportion - Fitness Size (BAB)",
+     "Proportion - Heavy (BAB)",
+     "Proportion - Height (BAB)",
+     "Proportion - Pear Figure (BAB)",
+     "Proportion - Thin (BAB)",
+     "Proportion - Voluptuous (BAB)",
+     "Torso - Chest | Breasts Shape 01 (BAB)",
+     "Torso - Chest | Breasts Shape 02 (BAB)",
+     "Torso - Chest | Breasts Shape 03 (BAB)",
+     "Torso - Chest | Breasts Shape 04 (BAB)",
+     "Torso - Chest | Breasts Shape 05 (BAB)",
+     "Torso - Chest | Breasts Shape 06 (BAB)",
+     "Torso - Chest | Breasts Shape 07 (BAB)",
+     "Torso - Chest | Breasts Shape 08 (BAB)",
+     "Torso - Chest | Breasts Size (BAB)",
+     "Torso - Chest | Breasts Small (BAB)",
+     "Heroine Project 01",
+     "Heroine Project 02",
+     "Heroine Project 03",
+     "Heroine Project 04",
+     "Heroine Project 05",
+     "Heroine Project 06",
+     "Heroine Project 07",
+     "Heroine Project 08",
+     "Heroine Project 09",
+     "Heroine Project 10",
+     "Heroine Project 11",
+     "Heroine Project 12"
+    ]
+   },
+   "vgroups": 740,
+   "armature_mod": "Female Rig",
+   "parent_armature": "Female Rig"
+  },
+  {
+   "name": "Shoe.R",
+   "type": "MESH",
+   "verts": 3640,
+   "polys": 3708,
+   "materials": [
+    "shoessneakers_fr1_027_mid_fh_full/shader00_d5ed50f4"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature",
+     "type": "ARMATURE"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 35,
+    "names": [
+     "Basis",
+     "Proportion - Bodybuilder Details (BAB)",
+     "Proportion - Bodybuilder Size (BAB)",
+     "Proportion - Body Size (BAB)",
+     "Proportion - Body Tone (BAB)",
+     "Proportion - Emaciated (BAB)",
+     "Proportion - Fitness Details (BAB)",
+     "Proportion - Fitness Size (BAB)",
+     "Proportion - Heavy (BAB)",
+     "Proportion - Height (BAB)",
+     "Proportion - Pear Figure (BAB)",
+     "Proportion - Thin (BAB)",
+     "Proportion - Voluptuous (BAB)",
+     "Torso - Chest | Breasts Shape 01 (BAB)",
+     "Torso - Chest | Breasts Shape 02 (BAB)",
+     "Torso - Chest | Breasts Shape 03 (BAB)",
+     "Torso - Chest | Breasts Shape 04 (BAB)",
+     "Torso - Chest | Breasts Shape 05 (BAB)",
+     "Torso - Chest | Breasts Shape 06 (BAB)",
+     "Torso - Chest | Breasts Shape 07 (BAB)",
+     "Torso - Chest | Breasts Shape 08 (BAB)",
+     "Torso - Chest | Breasts Size (BAB)",
+     "Torso - Chest | Breasts Small (BAB)",
+     "Heroine Project 01",
+     "Heroine Project 02",
+     "Heroine Project 03",
+     "Heroine Project 04",
+     "Heroine Project 05",
+     "Heroine Project 06",
+     "Heroine Project 07",
+     "Heroine Project 08",
+     "Heroine Project 09",
+     "Heroine Project 10",
+     "Heroine Project 11",
+     "Heroine Project 12"
+    ]
+   },
+   "vgroups": 740,
+   "armature_mod": "Female Rig",
+   "parent_armature": "Female Rig"
+  },
+  {
+   "name": "shortsjeans_",
+   "type": "MESH",
+   "verts": 2732,
+   "polys": 3044,
+   "materials": [
+    "shortsjeans_fr1_001_regular_mw_high_full/shader00_d5ed50f4"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature",
+     "type": "ARMATURE"
+    },
+    {
+     "name": "SurfaceDeform",
+     "type": "SURFACE_DEFORM"
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 35,
+    "names": [
+     "Basis",
+     "Proportion - Bodybuilder Details (BAB)",
+     "Proportion - Bodybuilder Size (BAB)",
+     "Proportion - Body Size (BAB)",
+     "Proportion - Body Tone (BAB)",
+     "Proportion - Emaciated (BAB)",
+     "Proportion - Fitness Details (BAB)",
+     "Proportion - Fitness Size (BAB)",
+     "Proportion - Heavy (BAB)",
+     "Proportion - Height (BAB)",
+     "Proportion - Pear Figure (BAB)",
+     "Proportion - Thin (BAB)",
+     "Proportion - Voluptuous (BAB)",
+     "Torso - Chest | Breasts Shape 01 (BAB)",
+     "Torso - Chest | Breasts Shape 02 (BAB)",
+     "Torso - Chest | Breasts Shape 03 (BAB)",
+     "Torso - Chest | Breasts Shape 04 (BAB)",
+     "Torso - Chest | Breasts Shape 05 (BAB)",
+     "Torso - Chest | Breasts Shape 06 (BAB)",
+     "Torso - Chest | Breasts Shape 07 (BAB)",
+     "Torso - Chest | Breasts Shape 08 (BAB)",
+     "Torso - Chest | Breasts Size (BAB)",
+     "Torso - Chest | Breasts Small (BAB)",
+     "Heroine Project 01",
+     "Heroine Project 02",
+     "Heroine Project 03",
+     "Heroine Project 04",
+     "Heroine Project 05",
+     "Heroine Project 06",
+     "Heroine Project 07",
+     "Heroine Project 08",
+     "Heroine Project 09",
+     "Heroine Project 10",
+     "Heroine Project 11",
+     "Heroine Project 12"
+    ]
+   },
+   "vgroups": 744,
+   "armature_mod": "Female Rig",
+   "parent_armature": "Female Rig"
+  },
+  {
+   "name": "submesh_00_LOD_1_doubledd",
+   "type": "MESH",
+   "verts": 13362,
+   "polys": 6457,
+   "materials": [
+    "Default"
+   ],
+   "modifiers": [
+    {
+     "name": "Armature",
+     "type": "ARMATURE"
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    }
+   ],
+   "particles": 0,
+   "shape_keys": {
+    "count": 4,
+    "names": [
+     "Basis",
+     "Key 1",
+     "Key 2",
+     "Key 3"
+    ]
+   },
+   "vgroups": 0
+  }
+ ],
+ "images": [
+  {
+   "name": "07ac05c343992eff.png",
+   "packed": true,
+   "filepath": "C:/Users/Dexter/Downloads/SixNG-v0.25.0-windows-x64/lucia/textures/ttpf/07ac05c343992eff.png",
+   "size": [
+    4,
+    4
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "33888a6703deff40.png",
+   "packed": true,
+   "filepath": "C:/Users/Dexter/Downloads/SixNG-v0.25.0-windows-x64/lucia/textures/ttpf/33888a6703deff40.png",
+   "size": [
+    512,
+    512
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "7909c2ad461f16d3.png",
+   "packed": true,
+   "filepath": "C:/Users/Dexter/Downloads/SixNG-v0.25.0-windows-x64/lucia/textures/ttpf/7909c2ad461f16d3.png",
+   "size": [
+    512,
+    512
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "984614f3ca6c6fd5.png",
+   "packed": true,
+   "filepath": "C:/Users/Dexter/Downloads/SixNG-v0.25.0-windows-x64/lucia/textures/ttpf/984614f3ca6c6fd5.png",
+   "size": [
+    4,
+    4
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "arms.png",
+   "packed": true,
+   "filepath": "D:/Blender files/Gensis Base for wrap/Gta 6/Lucia/arms.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Ashley_Williams_D.1001.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Ashley_Williams_D.1001.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Ashley_Williams_D.1003.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Ashley_Williams_D.1003.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Ashley_Williams_D.1004.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Ashley_Williams_D.1004.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Ashley_Williams_Detail.1001.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Ashley_Williams_Detail.1001.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Ashley_Williams_Detail.1002.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Ashley_Williams_Detail.1002.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Ashley_Williams_Detail.1003.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Ashley_Williams_Detail.1003.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Ashley_Williams_Detail.1004.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Ashley_Williams_Detail.1004.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Ashley_Williams_N.1001.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Ashley_Williams_N.1001.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Ashley_Williams_N.1002.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Ashley_Williams_N.1002.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Ashley_Williams_N.1003.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Ashley_Williams_N.1003.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Ashley_Williams_N.1004.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Ashley_Williams_N.1004.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Ashley_Williams_N.1005.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Ashley_Williams_N.1005.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "cotton_twill_clean_01_30_n.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/cotton_twill_clean_01_30_n.png",
+   "size": [
+    256,
+    256
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "cp0_0_mold_fast_basemap_nrmr.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/cp0_0_mold_fast_basemap_nrmr.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Diffuse Texture.021",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/npc83_Hair_ALBMSC.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "dirt_stains.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/dirt_stains.png",
+   "size": [
+    512,
+    512
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "dirt_stains.png.004",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/dirt_stains.png",
+   "size": [
+    512,
+    512
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "dots_03.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/dots_03.png",
+   "size": [
+    512,
+    512
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "dots_03.png.001",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/dots_03.png",
+   "size": [
+    512,
+    512
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "dots_03.png.002",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/dots_03.png",
+   "size": [
+    512,
+    512
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "droplets01_norm.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/droplets01_norm.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "ec0949b8d952431a.png",
+   "packed": true,
+   "filepath": "C:/Users/Dexter/Downloads/SixNG-v0.25.0-windows-x64/lucia/textures/ttpf/ec0949b8d952431a.png",
+   "size": [
+    1024,
+    512
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Eyelashes.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Eyelashes.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Eyes_D.tif.001",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Eyes_D.tif",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Eyes_D.tif.002",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Eyes_D.tif",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Eyes_N.tif.001",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Eyes_N.tif",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Eyes_N.tif.002",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Eyes_N.tif",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "fabric_36895342_b25aea8d.png",
+   "packed": true,
+   "filepath": "C:/Users/Dexter/Downloads/SixNG-v0.25.0-windows-x64/lucia/textures/ttpf/fabric_36895342_b25aea8d.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "fabric_36895342_b25aea8d_mr.png",
+   "packed": true,
+   "filepath": "C:/Users/Dexter/Downloads/SixNG-v0.25.0-windows-x64/lucia/textures/ttpf/fabric_36895342_b25aea8d_mr.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "fabric_3bebfc8c_d36a4f61.png",
+   "packed": true,
+   "filepath": "C:/Users/Dexter/Downloads/SixNG-v0.25.0-windows-x64/lucia/textures/ttpf/fabric_3bebfc8c_d36a4f61.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "fabric_3bebfc8c_d36a4f61_mr.png",
+   "packed": true,
+   "filepath": "C:/Users/Dexter/Downloads/SixNG-v0.25.0-windows-x64/lucia/textures/ttpf/fabric_3bebfc8c_d36a4f61_mr.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "fabric_6af21411_a7fcd5e9.png",
+   "packed": true,
+   "filepath": "C:/Users/Dexter/Downloads/SixNG-v0.25.0-windows-x64/lucia/textures/ttpf/fabric_6af21411_a7fcd5e9.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "fabric_6af21411_a7fcd5e9_mr.png",
+   "packed": true,
+   "filepath": "C:/Users/Dexter/Downloads/SixNG-v0.25.0-windows-x64/lucia/textures/ttpf/fabric_6af21411_a7fcd5e9_mr.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "fabric_9a7bde34_a33d29f5.png",
+   "packed": true,
+   "filepath": "C:/Users/Dexter/Downloads/SixNG-v0.25.0-windows-x64/lucia/textures/ttpf/fabric_9a7bde34_a33d29f5.png",
+   "size": [
+    2048,
+    1024
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "fabric_9a7bde34_a33d29f5_mr.png",
+   "packed": true,
+   "filepath": "C:/Users/Dexter/Downloads/SixNG-v0.25.0-windows-x64/lucia/textures/ttpf/fabric_9a7bde34_a33d29f5_mr.png",
+   "size": [
+    2048,
+    1024
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "fabric_e403aab1_08fee13b.png",
+   "packed": true,
+   "filepath": "C:/Users/Dexter/Downloads/SixNG-v0.25.0-windows-x64/lucia/textures/ttpf/fabric_e403aab1_08fee13b.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "fabric_e403aab1_08fee13b_mr.png",
+   "packed": true,
+   "filepath": "C:/Users/Dexter/Downloads/SixNG-v0.25.0-windows-x64/lucia/textures/ttpf/fabric_e403aab1_08fee13b_mr.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "fabric_e403aab1_175eb853.png",
+   "packed": true,
+   "filepath": "C:/Users/Dexter/Downloads/SixNG-v0.25.0-windows-x64/lucia/textures/ttpf/fabric_e403aab1_175eb853.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "fabric_e403aab1_175eb853_mr.png",
+   "packed": true,
+   "filepath": "C:/Users/Dexter/Downloads/SixNG-v0.25.0-windows-x64/lucia/textures/ttpf/fabric_e403aab1_175eb853_mr.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Gens_D.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Gens_D.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Gens_N.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Gens_N.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Glasses_01_N.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Glasses_01_N.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "head makeup.png",
+   "packed": true,
+   "filepath": "D:/Blender files/Gensis Base for wrap/Gta 6/Lucia/head makeup.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "head normal.png",
+   "packed": true,
+   "filepath": "D:/Blender files/Gensis Base for wrap/Gta 6/Lucia/head normal.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "head2.png",
+   "packed": true,
+   "filepath": "D:/Blender files/Gensis Base for wrap/Gta 6/Lucia/head2.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "head_c_t10_gbr_pl_ratcliff_bodyguard_Shades_RMA.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/head_c_t10_gbr_pl_ratcliff_bodyguard_Shades_RMA.png",
+   "size": [
+    2048,
+    1024
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "head_c_t10_gbr_pl_ratcliff_bodyguard_ShadesGlass_NORM.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/head_c_t10_gbr_pl_ratcliff_bodyguard_ShadesGlass_NORM.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "head_c_t10_gbr_pl_ratcliff_bodyguard_ShadesGlass_RMA.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/head_c_t10_gbr_pl_ratcliff_bodyguard_ShadesGlass_RMA.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "hh_long01_alpha01_r.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/hh_long01_alpha01_r.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "hh_long01_id01_r.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/hh_long01_id01_r.png",
+   "size": [
+    512,
+    512
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "HMF_ARM_CTHb_Cer_Diff_Baked.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/HMF_ARM_CTHb_Cer_Diff_Baked.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "HMF_ARM_CTHb_Nav_Diff_Baked.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/HMF_ARM_CTHb_Nav_Diff_Baked.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "HMF_ARM_CTHb_Nav_Norm_Stack - Edit.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/HMF_ARM_CTHb_Nav_Norm_Stack - Edit.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "HMF_ARM_CTHb_Nav_SPwr_Stack.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/HMF_ARM_CTHb_Nav_SPwr_Stack.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Leather5_Array_MSK4.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Leather5_Array_MSK4.png",
+   "size": [
+    512,
+    512
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "legs.png",
+   "packed": true,
+   "filepath": "D:/Blender files/Gensis Base for wrap/Gta 6/Lucia/legs.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Lips_Mask.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Lips_Mask.png",
+   "size": [
+    256,
+    256
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Meredith_Stout_Hair_D.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Meredith_Stout_Hair_D.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Metal03_MSK4.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Metal03_MSK4.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Microdetail_n01.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Microdetail_n01.png",
+   "size": [
+    512,
+    512
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Microdetail_n01.png.001",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Microdetail_n01.png",
+   "size": [
+    512,
+    512
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Microdetail_n02.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Microdetail_n02.png",
+   "size": [
+    512,
+    512
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Miranda_N_<UDIM>.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Ashley_Williams_N.<UDIM>.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "source": "TILED"
+  },
+  {
+   "name": "Mouth_D.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Mouth_D.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Normal Texture.005",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/npc83_Hair_NRMR.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "npc83_Hair_ATOS.tga",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/npc83_Hair_ATOS.tga",
+   "size": [
+    4096,
+    4096
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "NPC_060_A0101_Hair_P.tga",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/NPC_060_A0101_Hair_P.tga",
+   "size": [
+    1024,
+    1024
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "PC_003_AGT_F_003_Helmet_C.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/PC_003_AGT_F_003_Helmet_C.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "PC_003_AGT_F_003_Helmet_N.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/PC_003_AGT_F_003_Helmet_N.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "PC_003_AGT_F_003_Helmet_P.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/PC_003_AGT_F_003_Helmet_P.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "PC_006_A_F_001_PartA_C.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/PC_006_A_F_001_PartA_C.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "PC_007_A_F_001_Hair_P.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/PC_007_A_F_001_Hair_P.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "PC_007_A_F_012A_Hair_P.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/PC_007_A_F_012A_Hair_P.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "PC_016_A_CMN_002_Hair_P.tga",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/PC_016_A_CMN_002_Hair_P.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "PC_018_A_VAR_Head_003A_Hair_P.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/PC_018_A_VAR_Head_003A_Hair_P.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Render Result",
+   "packed": false,
+   "filepath": "",
+   "size": [
+    0,
+    0
+   ],
+   "source": "VIEWER"
+  },
+  {
+   "name": "scratches_and_flakes_a.png.006",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/scratches_and_flakes_a.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "scratches_vertical_01.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/scratches_vertical_01.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "scratches_vertical_01.png.002",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/scratches_vertical_01.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "T_Cloth_Weave_Twill2x1_CNRS.png.002",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/T_Cloth_Weave_Twill2x1_CNRS.png",
+   "size": [
+    64,
+    64
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "T_Fe_Haircards_Hero_004_Flow_M.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/T_Fe_Haircards_Hero_004_Flow_M.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "T_Fe_Haircards_Hero_004_VRDO_M.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/T_Fe_Haircards_Hero_004_VRDO_M.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "T_Hair_Lune_2_Color.png.001",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/T_Hair_Lune_2_Color.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "T_Hair_Lune_2_Depth.png.001",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/T_Hair_Lune_2_Depth.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "T_Hair_Lune_2_Mask.png.001",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/T_Hair_Lune_2_Mask.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "T_Hair_Sciel_Var_OldConcept_Color.png.001",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/T_Hair_Sciel_Var_OldConcept_Color.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "T_Hair_Sciel_Var_OldConcept_Depth.png.001",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/T_Hair_Sciel_Var_OldConcept_Depth.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "T_Hair_Sciel_Var_OldConcept_Mask.png.001",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/T_Hair_Sciel_Var_OldConcept_Mask.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "T_PCF_Costume_Hair_0002_Poor_B.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/T_PCF_Costume_Hair_0002_Poor_B.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "T_PCF_Costume_Hair_0002_Poor_M.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/T_PCF_Costume_Hair_0002_Poor_M.png",
+   "size": [
+    512,
+    512
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "T_PCF_Costume_Hair_0002_Poor_N.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/T_PCF_Costume_Hair_0002_Poor_N.png",
+   "size": [
+    512,
+    512
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "T_RoughLeaks.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/T_RoughLeaks.png",
+   "size": [
+    512,
+    512
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "T_Weronika_Hair_Flow.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/T_Weronika_Hair_Flow.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "T_Weronika_Hair_TM.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/T_Weronika_Hair_TM.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "torso normal.png",
+   "packed": true,
+   "filepath": "D:/Blender files/Gensis Base for wrap/Gta 6/Lucia/torso normal.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "torso.png",
+   "packed": true,
+   "filepath": "D:/Blender files/Gensis Base for wrap/Gta 6/Lucia/torso.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Wrinkle_Map_01.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Wrinkle_Map_03.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Wrinkle_Map_01.png.001",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Wrinkle_Map_01.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Wrinkle_Map_02.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Wrinkle_Map_02.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  },
+  {
+   "name": "Wrinkle_Map_04.png",
+   "packed": true,
+   "filepath": "E:/Laptop data/downloads/Blender model/Rigid3D_Mass_Effect_Models/textures/Wrinkle_Map_04.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "source": "FILE"
+  }
+ ],
+ "materials_total": 44,
+ "textures_nodes": 5,
+ "actions": [],
+ "rigidbody_world": false,
+ "cameras": [
+  "Camera"
+ ],
+ "lights": [
+  "Area.001",
+  "Area.002",
+  "Area.003",
+  "Point"
+ ],
+ "collections": [
+  "Bone_Shapes",
+  "Hair_Models",
+  "Lights",
+  "Lucia",
+  "Outfit 1",
+  "particle hair"
+ ],
+ "world": "World.001",
+ "object_custom_props": {
+  "Base female": {
+   "BodyShape_1": 0.0,
+   "BodyShape_2": 0.0,
+   "BodyShape_3": 0.0,
+   "BodyShape_4": 0.0,
+   "BodyShape_5": 0.0,
+   "Thighs_Corrective_Smooth": 0.0,
+   "Shader: Wetness": 0.0,
+   "Shader: Wetness_Contrast": 0.0,
+   "Shader: Breasts_Wet_Mask": 0.0,
+   " Disable Lower Face Displacement": 1,
+   " Disable Upper Face Displacement": 1,
+   "Shader: Sweat_Specs": 0.0,
+   "Shader: Butt_Wet_Mask": 0.0,
+   "BodyShape_6": 0.0
+  },
+  "Body_Military_Fatigues": {
+   "expanded": 1,
+   "Alliance_Cerberus_Skin": 0.0
+  },
+  "PC_020_A_AGT_HEAD_003": {
+   "wiggle_enable": 0
+  }
+ }
+}

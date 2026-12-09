@@ -1,0 +1,20 @@
+{
+  "original_filename": "65-runtime_underworld.rar",
+  "total_size_bytes": 39022625,
+  "sha256": "4a8cc953859982f09aa75a10ee584060084683ecc6c3ab116e942b9f5f350052",
+  "piece_size_bytes": 20971520,
+  "piece_count": 2,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "d1cbc309075e491fb10792fc21d7d7f2f23a335c4c9f510d9a92282b17f5ece4"
+    },
+    {
+      "name": "piece-001",
+      "size": 18051105,
+      "sha256": "04089de0df2bbab1af1c7fd0f9e59a6284f3f359c8e2eba983a77460033ff97e"
+    }
+  ],
+  "reassembly": "Concatenate the pieces in numeric order into the original file (e.g. cat piece-* > 65-runtime_underworld.rar), then verify sha256 matches this manifest."
+}

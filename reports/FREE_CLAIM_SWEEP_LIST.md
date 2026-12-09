@@ -2,6 +2,15 @@
 
 Lane: free-claim sweep (user order, Dec 9 2026). Method: public listing pages read via search/fetch, Dec 9 2026. Prices are $0 as shown on the listing at read time. Nothing was downloaded by this lane and no accounts were created. Bare/anatomy status is UNKNOWN for every character unless the listing itself states it; per standing rule, no signing suggestion is made from this list — every character still needs the file-level D0 check after claiming.
 
+
+> **STYLE BAN — REJECTED BY USER (2026-12-09): KayKit is banned from XXXSL entirely.** The user
+> rejected KayKit and the whole blocky low-poly toy art style (Lego/Roblox-looking) in plain words:
+> not in the repo, nothing built with it, not part of the league. The KayKit packs claimed at $0 on
+> itch.io are **REJECTED — do not download, land, or use them**, and do not suggest them again. The
+> same ban covers any other entry anywhere in this list that is in the blocky low-poly toy style.
+> Quality floor for everything: Street League football level or better, high-quality
+> stylized-realistic. All KayKit files were removed from the repo on 2026-12-09 (see AGENT_COMMS.md).
+
 Account summary:
 - **itch.io** — $0 / name-your-price downloads need **no account**. This is the only source claimable immediately with no sign-in.
 - **CGTrader** — download requires an account, and one already exists: a saved cgtrader.com login is in the Secure Vault (verified Dec 9, 2026). No new account needed; a browser claim task can sign in with the saved login.
@@ -66,6 +75,8 @@ TurboSquid free downloads require a free account; licence is the TurboSquid Roya
 ---
 
 ## 4. itch.io — free packs beyond UAL 2 / KayKit (13 items)
+
+**KayKit itself: REJECTED BY USER (style ban, 2026-12-09) — see the ban notice at the top of this file. This section lists only the non-KayKit packs.**
 
 itch.io $0 downloads need **no account** — every item here is directly downloadable by a browser claim task next. Licences as stated on each page.
 

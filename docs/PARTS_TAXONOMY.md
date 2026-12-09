@@ -11,6 +11,19 @@ Every lane files parts and pieces against this taxonomy. A piece that does not n
 this tree is not registered. Gaps named here are fetch targets for the claim lanes ($0 only without
 the user's explicit buy word for an item).
 
+## Quality floor and style ban (standing rule, user 2026-12-09)
+
+Every part, piece, model, and asset in this system meets the user's quality floor: **Street League
+football level or better — high-quality stylized-realistic.** Nothing below that floor is registered,
+fitted, or presented, in any slot, for any purpose.
+
+**Banned outright: the blocky low-poly toy art style** (Lego / Roblox / Minecraft-looking models),
+including all KayKit packs. The user, 2026-12-09: "We don't want those in the repo. We don't want
+anything built with them. We don't want that style anywhere near the game at all." No agent suggests,
+claims, lands, registers, or builds with any asset in that style — not as parts, props, scenery,
+placeholders, or stand-ins. The only exception is the user himself explicitly asking for a game in
+that art style. All KayKit material was removed from this repo on 2026-12-09 (see AGENT_COMMS.md).
+
 ## How the parts system ties into what already exists
 
 - **Components (body dials)** — `components/` records + the single feed `league/data/components.json`.

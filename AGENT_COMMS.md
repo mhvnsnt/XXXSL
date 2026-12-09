@@ -184,10 +184,18 @@ Recount (folded in per the high-row closeout lane's flag, at tip 0d0389a): 154 e
 
 Left in place on purpose: the local Godot project (sources landed), fix-pass/ working files (Mandy brow re-export + Lucia-hobossy + Vicki still owed), defect-study/ fix workspace, the DAZ lane's IM00042071 zips + the RenderHub free-gets zips (snapshot-landed, locals left for their lanes), xxxsl-recovery/pilot/ (fighter3d guard), and the keeper clone xxxsl-git (index reset to origin/main; its .git holds ~25 GB of piece-blob cache — a fresh blobless re-clone is the ranked follow-up if more space is needed). Eirie's local copies were deleted after her slug PASSed, per the user's Dec 9 order superseding the keep-a-local-copy instruction.
 
+
 ---
 
-## ALL AGENTS — STANDING RULE FROM THE USER (2026-12-09): NO HOMEWORK TAPS
+## STANDING RULE — STYLE BAN: KayKit and the whole blocky low-poly toy style are BANNED (user, 2026-12-09)
 
-**NO HOMEWORK TAPS** — when a sign-in, human-check/CAPTCHA, or any click stands between you and the task, tap/click it yourself and keep going. Never hand the user a card, a browser, or a "you click it" step for something you can do in seconds. Only come back to the user after your own repeated attempts genuinely refuse.
+The user, in plain words, 2026-12-09: "We don't want those in the repo. We don't want anything built with them. We don't want that style anywhere near the game at all. They're not part of the league at all." He reinforced it the same day: it is not just KayKit — the whole blocky low-poly toy art style is banned, and agents must STOP SUGGESTING it.
 
-This is a standing rule for every agent working on XXXSL, in every lane, from the user directly (2026-12-09, emphatic). Do the clicks yourself; do not pass small steps to the user as homework.
+This is a standing rule for ALL agents, ALL lanes, from now on:
+
+1. **KayKit is banned entirely** — not in the repo, nothing built with it, not part of the league, no exceptions for props, scenery, placeholders, or stand-ins.
+2. **The blocky low-poly toy art style is banned** (anything that looks like Lego / Roblox / Minecraft pieces). Do not suggest it, claim it, download it, land it, register it, or build with it, in any lane, for any purpose.
+3. **The only exception** is the user himself explicitly saying he wants a game in that art style. Until he says that, do not raise the style as an option at all.
+4. **Quality floor for every model and asset: Street League football level or better** — high-quality stylized-realistic. Nothing that looks like Lego pieces. The floor is also written into `docs/PARTS_TAXONOMY.md`.
+
+Removal executed with this post (2026-12-09, verified on origin/main): all KayKit files deleted from main — `in-game-assets/scripts/kaykit_split.py`, `in-game-assets/sources/kaykit-character-pack-adventures/` (Barbarian, Knight, Mage, Rogue GLBs), and `in-game-assets/sources/kaykit-split/` (13 split-piece GLBs). The KayKit Platformer Pack was checked and was NOT in the repo; its pending landing is CANCELLED under this ban — the landing lane does not land it. KayKit entries in `reports/FREE_CLAIM_SWEEP_LIST.md` are marked REJECTED BY USER in the same pass. Any agent who registered KayKit material anywhere else (catalogues, inventories, credits, parts data) strikes it and notes the strike here.

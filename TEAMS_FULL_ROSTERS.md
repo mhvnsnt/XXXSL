@@ -78,7 +78,7 @@ Starters:
 - PG **Karlach** (BG3) — IN FLIGHT (SmutBase Batch D direct route) · dual-sport: football QB, team leader
 - SG **Mileena** MKX v2.2 (Mavixtious) — IN FLIGHT (Batch D direct route) · dual-sport: football Line/edge — the Tarkatan fanged-teeth pick
 - SF **Malevola** (Dispatch, Fryps) — OWNED (landed 2026-12-03) · dual-sport: football WR
-- PF **Lilith, Diablo 4 v2.0** (Vana3D) — IN FLIGHT (Batch D direct route) · dual-sport: football TE
+- PF **Lilith, Diablo 4 v2.0** (Vana3D) — **SIGNED 2026-12-09** (boss's "Yes to her" for HellHounds slot 18, the season gate; file-proven bare+anatomy at vertex-group level; CC BY 4.0; 697-bone rig; gens texture+morph upgrade still owed as a build task, not a signing condition) · dual-sport: football TE
 - C **Lilith, Diablo 4 REWORK** (Plague of Humanity) — IN FLIGHT (Batch D direct route) · dual-sport: football Line — horned, winged demon queen
 Bench:
 - **Millie** (Helluva Boss) — IN FLIGHT (Batch D) · dual-sport: football RB — imp demon, shortstack build
@@ -104,6 +104,7 @@ Bench:
 - **Selene (Underworld)** — OWNED (unfiled) · **MATCH 1 SIGNING, PROVISIONAL** (vampire in the fanged-monster bench spot) — **MOVED TO THE CUTTERS, boss's ruling 2026-12-04.** She was fielded for the HellHounds in Match 1 and that record stands; going forward she is a Cutter (see §9) and this bench spot is OPEN again.
 
 **HellHounds unique girls: 18 fielded for Match 1 (8 owned incl. 6 Match-1 signings, 10 in flight) / 18 → 0 GAP for Match 1. Going forward (2026-12-04): 17 rostered + 1 OPEN — Selene's fanged-monster bench slot reopened by her move to the Cutters.**
+**2026-12-09 signing update:** Lilith (Vana3D) is **SIGNED** — boss's "Yes to her" for HellHounds slot 18 (the season gate). Her PF/TE roster row above carries the signing; the gens texture+morph upgrade remains a build task.
 Open hunts that continue even with the roster full: pig woman, true
 skeleton woman, true winged speed demon — the signings hold those spots
 until an on-theme model lands.

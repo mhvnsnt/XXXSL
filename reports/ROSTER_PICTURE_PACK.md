@@ -7,8 +7,9 @@ pass can run batch by batch with pictures.
 **Rules applied (standing, from MEMORY.md + DECISIONS.md):** picture-first,
 name-then-image; nobody is presented as a signing unless she is bare-capable
 with her file checked for anatomy; plain generic NPC looks fail; body
-diversity wanted across the full spectrum. Nobody in this pack is marked
-signed. "UNPROVEN" means her model file has not yet had the bare/anatomy
+diversity wanted across the full spectrum. **Update (2026-12-09): Lilith
+(Vana3D) is now marked signed, and the four HellHounds bench entries are
+marked rejected per the boss's earlier verdict (see §1).** "UNPROVEN" means her model file has not yet had the bare/anatomy
 check — under the standing rule she can be *shown*, but a yes stays
 conditional until the file check lands.
 
@@ -25,15 +26,22 @@ presentation. Sources: `review/signings2/DECISIONS.md`,
 repo `model-inventory/` sheets, roster counts from
 `reports/ROSTER_DATA_REPORT.md` (2026-12-07: 218 rows, 105 named, 113 GAP).
 
+**UPDATE — 2026-12-09 user verdicts:** Lilith (Vana3D) is **SIGNED** for
+HellHounds slot 18 (the season gate). Zarytha, MonsterGirl, Succubus ÜNAL
+and Succubus Boss are **REJECTED** — the boss had already said no to all
+four in an earlier review; listing them as live bench candidates was a
+pack error. Do not present them again.
+
 ---
 
 ## 1. HELLHOUNDS — the open row (the season gate)
 
-HellHounds stand at 17 of 18 rows; the season gate opens when the 18th is
-signed. The open row is the fanged-monster slot. The pictured bench from
-the proposals (CANDIDATE_PICTURES §1):
+HellHounds slot 18 (the season gate) is now filled by Lilith (Vana3D),
+signed 2026-12-09. The four pictured bench entries below are retained
+only as rejected records; they are not live candidates.
 
-### Zarytha — bench
+### Zarytha — REJECTED (user verdict)
+- **Status: REJECTED — boss's verdict, already given in an earlier review. Do not present again.**
 - Picture: `review/signings2/zarytha.jpg` ✓ verified in repo tree
 - Look/lane: blue-gray demoness bust, large curled ram horns, glowing red
   crack markings, spiked red shoulder armor. Monster-girl (demoness);
@@ -47,7 +55,8 @@ the proposals (CANDIDATE_PICTURES §1):
 - File state: in the Sketchfab re-pull queue (download not verified on
   disk; the re-pull restarted 2026-12-09).
 
-### MonsterGirl — bench
+### MonsterGirl — REJECTED (user verdict)
+- **Status: REJECTED — boss's verdict, already given in an earlier review. Do not present again.**
 - Picture: `review/signings2/monstergirl.jpg` ✓
 - Look/lane: small stylized anime demon girl, big red-black bat wings,
   horns, tail. Monster-girl, slim petite proportions, short.
@@ -56,7 +65,8 @@ the proposals (CANDIDATE_PICTURES §1):
 - Note: the proposals file calls her the most game-ready of the bench
   finds. Her file check is the first one that matters on this bench.
 
-### Succubus (ÜNAL) — bench
+### Succubus (ÜNAL) — REJECTED (user verdict)
+- **Status: REJECTED — boss's verdict, already given in an earlier review. Do not present again.**
 - Picture: `review/signings2/succubus-unal.jpg` ✓
 - Look/lane: pale horned female sculpt with a thin tail, wearing only a
   pink skirt. Monster-girl, slim athletic, clay-sculpt finish.
@@ -64,7 +74,8 @@ the proposals (CANDIDATE_PICTURES §1):
   sculpt presentation gives no layer evidence either way.
 - Licence: UNKNOWN on her inventory sheet (Sketchfab, by Murat Can ÜNAL).
 
-### Succubus Boss — bench
+### Succubus Boss — REJECTED (user verdict)
+- **Status: REJECTED — boss's verdict, already given in an earlier review. Do not present again.**
 - Picture: `review/signings2/succubus-boss.jpg` ✓
 - Look/lane: blocky Blockbench/Minecraft-style red succubus with a black
   bat wing. Proportions not judgeable (voxel style).
@@ -77,17 +88,11 @@ the proposals (CANDIDATE_PICTURES §1):
   registry URL is wrong (it serves an unrelated model). She cannot be
   presented until a verified picture exists.
 
-### RECOMMENDATION — HellHounds slot 18
+### DECISION — HellHounds slot 18 (2026-12-09)
 
-**None of the four pictured bench girls can be recommended as a signing
-today.** All four are bare/anatomy UNPROVEN, and under the standing rule a
-signing yes is conditional on the file check; three of the four also carry
-sculpt/statue-class signals (Zarytha's maker pattern, ÜNAL's clay sculpt,
-Succubus Boss's voxel build).
+**Lilith (Vana3D) is SIGNED.** The boss said "Yes to her" for HellHounds
+slot 18, the season gate.
 
-**Recommended pick: Lilith (Vana3D)** — the alternative already on file in
-D0_CHECKS.md as the HellHounds pick-list entry, and the only
-HellHounds-fit girl who clears the bar at file level today:
 - Picture: `review/signings2/lilith-vana3d.png` ✓, plus her D0 render
   `review/signings2/d0-lilith.png` ✓
 - Bare/anatomy: **PASS at file level** — complete `Lilith_Body_Fem` body,
@@ -99,21 +104,16 @@ HellHounds-fit girl who clears the bar at file level today:
   geometry, not a graft.
 - Rig: fully rigged, 697 bones.
 - Licence: **CC BY 4.0** — shippable, no ND block.
-- Boss's standing ruling on her: she stays in the library regardless; the
-  only open call is whether she takes this slot. No team assignment for
-  her is recorded as decided.
+- Build task still owed: gens texture+morph upgrade on existing geometry.
+  This is a build task, not a signing condition.
 
-**Alternates behind the pick, in order:**
-1. **Lilith REWORK (Plague99)** — picture `review/signings2/d0-lilith-rework.png` ✓.
-   Stronger anatomy system than Vana3D (mesh-level gens: 1,450 genitalia
-   polys, 166 genital shape keys, dedicated GensMap set, 784 body keys,
-   4 outfit sets + Chains of Desire). **Licence CC BY-NC-ND — ship-blocked
-   pending permission.** The Vana3D-vs-REWORK swap is already an owed
-   boss decision on its own; she is an alternate here, not the pick,
-   because of the ND flag.
-2. **MonsterGirl** — first of the original bench to clear if her file
-   check (Sketchfab re-pull, running) proves a rigged, layered,
-   bare-capable build. Until then she is a picture, not a signing.
+**Rejected bench correction:** Zarytha, MonsterGirl, Succubus ÜNAL and
+Succubus Boss were already rejected by the boss in an earlier review.
+They are not alternates and must not be presented again.
+
+**Lilith REWORK note:** Lilith REWORK (Plague99) remains a separate
+ship-blocked comparison/swap record (CC BY-NC-ND), not an alternate for
+this now-filled slot.
 
 ---
 
@@ -337,7 +337,7 @@ awaits the boss's word · no slot claimed
 - **IN:** Katarin (boss's yes; file PASS; in-engine fixed), Yennefer
   (Salem 2, CC0, file PASS), Midna imp form (Mythics 5, file PASS),
   Mei (Cairo 1, file PASS), Tsukushi (Beach Queens 1, file PASS),
-  Shadowheart (Salem 1, bare+anatomy file-confirmed).
+  Shadowheart (Salem 1, bare+anatomy file-confirmed), Lilith (Vana3D) (HellHounds slot 18, boss's yes 2026-12-09; file PASS; CC BY 4.0; 697-bone rig; gens texture+morph upgrade owed as a build task).
 - **Conditional YES, decided, D0 still owed:** Fenwillow (Mythics).
 - **Gets ordered (acquisition queue, not yes/no candidates):** Arzu,
   Nanami, Meena, Anemi, Mukta, Yasmin, Zhi ("she can be in"), She-Hulk,
@@ -352,6 +352,9 @@ Per the standing rule and recorded verdicts; listed so nobody re-presents
 them by accident:
 - **Boss NO:** Zuri Bennett (Jersey 6 — plain/generic verdict), Petra
   Kovacs (looks, quality, cannot go bare).
+- **Boss NO (earlier review; corrected 2026-12-09):** Zarytha,
+  MonsterGirl, Succubus ÜNAL, Succubus Boss — rejected; the picture
+  pack's live-bench listing was wrong. Do not present again.
 - **Cannot go bare (file/listing/API-proven):** Hitomi, Ronin, Wren
   Halloway, Amira Haddad (fused single mesh, file-proven), Mai Shiranui,
   Kameo (retail rips / fixed outfits — background/FiveM value only).
@@ -402,14 +405,14 @@ them by accident:
 
 | Section | Pictured candidates in this pack |
 |---|---|
-| HellHounds bench | 4 (+ 2 alternates: Lilith Vana3D, Lilith REWORK) |
+| HellHounds | 0 live candidates (4 pictured rejected records retained; Lilith Vana3D signed for slot 18) |
 | Mythics | 2 (Elf Woman, Caldreth) |
 | Florida Fighters | 1 (Elena) |
 | The Cutters | 10 |
 | Salem Witches | 9 |
 | Portland Goths | 6 |
 | Unassigned hunt finds | 6 |
-| **Total pictured entries** | **40** |
+| **Total pictured entries** | **40 (36 live candidates + 4 rejected HellHounds records)** |
 
 Teams with **no** pictured undecided candidate in the records: Beach
 Queens (only decided/struck names remain), San Antonio Stars, Jersey

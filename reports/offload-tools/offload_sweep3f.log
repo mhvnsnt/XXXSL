@@ -1,0 +1,124 @@
+female-draenei -> FAIL piece-014: size 19083955 != 12255544
+valentina-unpacked -> PASS binaries-pieces/binaries-pieces/valentina-unpacked == /home/hatch/workspace/xxxsl-recovery/intake-2026-12-06/valentina-unpacked.blend (356217889 bytes, sha256 d765324377eeeeda…)
+roku-cabot-v2-unpacked -> FAIL piece-008: size 29703544 != 20971520
+roku-gifdoozer-unpacked -> PASS binaries-pieces/binaries-pieces/roku-gifdoozer-unpacked == /home/hatch/workspace/xxxsl-recovery/intake-2026-12-06/roku-gifdoozer-unpacked.blend (1238262865 bytes, sha256 774e17880e7c9d21…)
+signing-check-projects -> PASS binaries-pieces/binaries-pieces/signing-check-projects == /home/hatch/workspace/xxxsl-wiring/signing-check-projects.tar (1152102400 bytes, sha256 4e6e30f961249dd6…)
+lilith-rework-records -> PASS binaries-pieces/binaries-pieces/lilith-rework-records == /home/hatch/workspace/xxxsl-wiring/lilith-rework-records.tar (82780160 bytes, sha256 829571d7f27e0707…)
+daz-im42071-g8f -> FAIL piece-000: size 30524597 != 20971520
+daz-im42071-g8m -> PASS binaries-pieces/binaries-pieces/daz-im42071-g8m == /home/hatch/workspace/browser_downloads/node-session-109438d5-5013-4c91-a075-015d3ac78150/browser-download-20261209T091933.403494510Z-6-Templates_42071_Genesis8Male.zip (53374270 bytes, sha256 6c3c3402478b9de2…)
+daz-im42071-g8m-essentials -> PASS binaries-pieces/binaries-pieces/daz-im42071-g8m-essentials == /home/hatch/workspace/browser_downloads/node-session-109438d5-5013-4c91-a075-015d3ac78150/browser-download-20261209T091735.072055863Z-4-Templates_42071_Genesis8MaleStarterEssentials.zip (20463276 bytes, sha256 e686779518fe2ec1…)
+daz-im42071-g8f-essentials -> PASS binaries-pieces/binaries-pieces/daz-im42071-g8f-essentials == /home/hatch/workspace/browser_downloads/node-session-a21857be-5ae2-4177-9e63-978501b7a8a4/browser-download-20261209T090222.510565798Z-1-Templates_42071_Genesis8FemaleStarterEssentials.zip (14051538 bytes, sha256 8864501c889c2ac0…)
+daz-im42071-g8f-powerpose -> PASS binaries-pieces/binaries-pieces/daz-im42071-g8f-powerpose == /home/hatch/workspace/browser_downloads/node-session-a21857be-5ae2-4177-9e63-978501b7a8a4/browser-download-20261209T085919.510022013Z-0-IM00042071-04_Genesis8FemalePowerPoseTemplates.zip (2477880 bytes, sha256 e01ea00b1a5bb844…)
+daz-im42071-g8m-powerpose -> PASS binaries-pieces/binaries-pieces/daz-im42071-g8m-powerpose == /home/hatch/workspace/browser_downloads/node-session-a21857be-5ae2-4177-9e63-978501b7a8a4/browser-download-20261209T090248.912563303Z-2-IM00042071-05_Genesis8MalePowerPoseTemplates.zip (2422643 bytes, sha256 44e0066588a07791…)
+DONE
+CHAIN4_DONE
+PASS binaries-pieces/binaries-pieces/katarin-std-glb == /home/hatch/workspace/xxxsl-wiring/fix-pass/work/katarin_std.glb (252814668 bytes, sha256 9a0a3e67b2757bb1…)
+PASS binaries-pieces/laura-std-glb == /home/hatch/workspace/xxxsl-wiring/fix-pass/work/laura_std.glb (46429648 bytes, sha256 de077f98a4a2d7d6…)
+PASS binaries-pieces/marisa-std-glb == /home/hatch/workspace/xxxsl-wiring/fix-pass/work/marisa_std.glb (99397536 bytes, sha256 c9cc330f9a6cf9e0…)
+PASS binaries-pieces/midna-std-glb == /home/hatch/workspace/xxxsl-wiring/fix-pass/work/midna_std.glb (43704004 bytes, sha256 0055076d1db604ac…)
+CHAIN5_DONE
+fix-work-shadowheart -> PASS binaries-pieces/binaries-pieces/fix-work-shadowheart == /home/hatch/workspace/xxxsl-wiring/fix-pass/work/work_shadowheart.blend (535032278 bytes, sha256 0b6b6ffa1fe22d98…)
+DONE
+CHAIN6_DONE
+per-girl-bake-katarin-roundtrip-glb -> PASS binaries-pieces/binaries-pieces/per-girl-bake-katarin-roundtrip-glb == /home/hatch/workspace/xxxsl-wiring/katarin_roundtrip_reassembled.glb (233085724 bytes, sha256 3eee23c746ded4f5…)
+DONE
+CHAIN7_DONE
+Traceback (most recent call last):
+  File "/home/hatch/workspace/xxxsl-wiring/offload_verify_contents.py", line 49, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/hatch/workspace/xxxsl-wiring/offload_verify_contents.py", line 26, in main
+    data = gh_raw(f"{slug_path}/{p['name']}")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/xxxsl-wiring/offload_verify_contents.py", line 18, in gh_raw
+    raise RuntimeError(f"fetch failed {path}")
+RuntimeError: fetch failed binaries-pieces/binaries-pieces/female-draenei/piece-009
+roku-cabot-v2-unpacked PASS binaries-pieces/binaries-pieces/roku-cabot-v2-unpacked == /home/hatch/workspace/xxxsl-recovery/intake-2026-12-06/roku-cabot-v2-unpacked.blend (223669487 bytes, sha256 fdb1634c5d0c7dd64a322a5cadf2d972bb9b3f50be3c861dfbcb8a4cdfc82b7b...) [contents-API reassembly]
+daz-im42071-g8f PASS binaries-pieces/binaries-pieces/daz-im42071-g8f == /home/hatch/workspace/browser_downloads/node-session-109438d5-5013-4c91-a075-015d3ac78150/browser-download-20261209T091833.876506063Z-5-Templates_42071_Genesis8Female.zip (53663218 bytes, sha256 8f28956f0a822168f3337544628ab83df2a58b48924b63876df91aefa314812f...) [contents-API reassembly]
+CHAIN8_DONE
+Traceback (most recent call last):
+  File "/home/hatch/workspace/xxxsl-wiring/offload_verify_contents.py", line 49, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/hatch/workspace/xxxsl-wiring/offload_verify_contents.py", line 26, in main
+    data = gh_raw(f"{slug_path}/{p['name']}")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/xxxsl-wiring/offload_verify_contents.py", line 18, in gh_raw
+    raise RuntimeError(f"fetch failed {path}")
+RuntimeError: fetch failed binaries-pieces/binaries-pieces/female-draenei/piece-009
+CHAIN9_DONE
+Traceback (most recent call last):
+  File "/home/hatch/workspace/xxxsl-wiring/offload_verify_contents.py", line 50, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/hatch/workspace/xxxsl-wiring/offload_verify_contents.py", line 27, in main
+    data = gh_raw(f"{slug_path}/{p['name']}")
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/xxxsl-wiring/offload_verify_contents.py", line 19, in gh_raw
+    raise RuntimeError(f"fetch failed {path}")
+RuntimeError: fetch failed binaries-pieces/binaries-pieces/female-draenei/piece-003
+Traceback (most recent call last):
+  File "/home/hatch/workspace/xxxsl-wiring/offload_verify_rawurl.py", line 49, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/hatch/workspace/xxxsl-wiring/offload_verify_rawurl.py", line 25, in main
+    url = json.loads(gh("repos/" + REPO + "/contents/" + slug_path + "/" + p["name"],
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+Traceback (most recent call last):
+  File "/home/hatch/workspace/xxxsl-wiring/offload_verify_rawurl.py", line 54, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/hatch/workspace/xxxsl-wiring/offload_verify_rawurl.py", line 30, in main
+    url = json.loads(gh("repos/" + REPO + "/contents/" + slug_path + "/" + p["name"],
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+piece-000: size 20971520 sha b33d33cba7bc (want 20971520 b33d33cba7bc)
+piece-001: size 20971520 sha 110bb6e38714 (want 20971520 110bb6e38714)
+piece-002: size 20971520 sha 0d562cfe5825 (want 20971520 0d562cfe5825)
+piece-003: size 20971520 sha 31718125d8e8 (want 20971520 31718125d8e8)
+piece-004: size 20971520 sha 0484a5993085 (want 20971520 0484a5993085)
+piece-005: size 20971520 sha 21dcd20c935e (want 20971520 21dcd20c935e)
+piece-006: size 20971520 sha 0326953c425b (want 20971520 0326953c425b)
+piece-007: size 20971520 sha 3c6868608ebf (want 20971520 3c6868608ebf)
+piece-008: size 20971520 sha 31cf8ae48c13 (want 20971520 31cf8ae48c13)
+piece-009: size 20971520 sha c3d7dd7aedb2 (want 20971520 c3d7dd7aedb2)
+piece-010: size 20971520 sha a5cd938afaf4 (want 20971520 a5cd938afaf4)
+piece-011: size 20971520 sha be1c6c032d96 (want 20971520 be1c6c032d96)
+piece-012: size 20971520 sha 39516f405b61 (want 20971520 39516f405b61)
+piece-013: size 20971520 sha 8a45a99b000c (want 20971520 8a45a99b000c)
+piece-014: size 12255544 sha 85c1893f4faa (want 12255544 85c1893f4faa)
+female-draenei PASS binaries-pieces/binaries-pieces/female-draenei == /home/hatch/workspace/xxxsl-acquisition/female-draenei/female_draenei_v7.blend (305856824 bytes, sha256 122ef0f8c1538a5215c5cdc943ef7fecdf0791a3f3e83ecb005f27d66512cded...) [raw-url reassembly]
+piece-000: size 20971520 sha 9d929296e6b0 (want 20971520 9d929296e6b0)
+piece-001: size 20971520 sha 52d299f4890e (want 20971520 52d299f4890e)
+piece-002: size 20349507 sha 9d5046c2ffc4 (want 20349507 9d5046c2ffc4)
+blend-rar PASS binaries-pieces/binaries-pieces/blend-rar == /home/hatch/workspace/browser_downloads/sess-593410722/browser-download-20261209T170315.225774593Z-3-Blend.rar (62292547 bytes, sha256 6cf9f264578130f48612c730d04c5e5878128d6cc182f5d304272e8b932e78ab...) [raw-url reassembly]
+piece-000: size 20971520 sha cabd2d5c9551 (want 20971520 cabd2d5c9551)
+piece-001: size 20971520 sha b3c14a8371c8 (want 20971520 b3c14a8371c8)
+piece-002: size 20971520 sha 4f375766f751 (want 20971520 4f375766f751)
+piece-003: size 20971520 sha ce1e9db0c8df (want 20971520 ce1e9db0c8df)
+piece-004: size 20971520 sha ec03db0d0268 (want 20971520 ec03db0d0268)
+piece-005: size 17853303 sha b2c7f5f1b0ed (want 17853303 b2c7f5f1b0ed)
+nv-toufa-obj PASS binaries-pieces/binaries-pieces/nv-toufa-obj == /home/hatch/workspace/browser_downloads/sess-593410722/browser-download-20261209T170609.707837773Z-5-nv_toufa.obj (122710903 bytes, sha256 1d6c71dd76c84d4df5685c8053aa995b26f13737440dbd3f22cb30a2e5348e84...) [raw-url reassembly]
+piece-000: size 7272558 sha a142416d7cea (want 7272558 a142416d7cea)
+children-kit-obj PASS binaries-pieces/binaries-pieces/children-kit-obj == /home/hatch/workspace/browser_downloads/sess-593410722/browser-download-20261209T171923.460804009Z-8-children_kit.obj (7272558 bytes, sha256 a142416d7cead70902bfbe20a0137ecbd89c4c81915360de2bb508623166647c...) [raw-url reassembly]
+piece-000: size 20971520 sha dc832e5d4dae (want 20971520 dc832e5d4dae)
+piece-001: size 2818019 sha 17ec8ca73a15 (want 2818019 17ec8ca73a15)
+kaykit-platformer-pack PASS binaries-pieces/binaries-pieces/kaykit-platformer-pack == /home/hatch/workspace/browser_downloads/sess-2011428955/browser-download-20261209T170906.276569048Z-6-KayKit_Platformer_Pack_1.0_FREE.zip (23789539 bytes, sha256 7e140ee01abf99a5896cf93a02ff3dc6a23a7222109fd04854821f44a3a3adeb...) [raw-url reassembly]
+CHAIN10_DONE

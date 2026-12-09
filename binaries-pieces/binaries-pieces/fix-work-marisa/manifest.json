@@ -1,0 +1,32 @@
+{
+  "original_filename": "work_marisa.blend",
+  "total_size_bytes": 72184160,
+  "sha256": "524a2e9a22257d5664c856e1ad1b4d7d4a5819871b79e65f8fd5cf4da2f4108d",
+  "piece_size_bytes": 20971520,
+  "piece_count": 4,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "7a276d9660591ed07c492253b619a1569d1641cc22da854bcc3c20a8d0724652"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "29f4f1b51eacd443d383b71d5c03c053b1854defdfecac2dcca866a555ca95fd"
+    },
+    {
+      "name": "piece-002",
+      "size": 20971520,
+      "sha256": "4896c9aaf14f00399870a505a06ab0b71ba2c9d336559df9fa5c5d8ad7da6535"
+    },
+    {
+      "name": "piece-003",
+      "size": 9269600,
+      "sha256": "41adf386d7bc4a1f3684d8ec2cb8b6444fd72f5b28461bad6256d3a949a6ff57"
+    }
+  ],
+  "reassemble": "cat piece-* > work_marisa.blend",
+  "landed": "2026-12-09",
+  "what": "Fix-pass lane working .blend for Marisa, Dec 9, 2026. Her fixed GLB is landed (marisa-std-glb). Preserved by the Dec 9 offload lane."
+}

@@ -1,0 +1,22 @@
+{
+  "original_filename": "work_midna.blend",
+  "total_size_bytes": 22802562,
+  "sha256": "cdcdcb1beddc3cfe4150ea40419ad879417e1c66095c25d62730fa2c84c9d7e2",
+  "piece_size_bytes": 20971520,
+  "piece_count": 2,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "59d782a9f6bd7690a9bf9db3c036ecff6f0dde7a55f230ce8c5e0ac120d417e4"
+    },
+    {
+      "name": "piece-001",
+      "size": 1831042,
+      "sha256": "c48b8f6b22eb5f6b6b18c85ce380f3e2519cf9dd104422ad0c0150670c43ad11"
+    }
+  ],
+  "reassemble": "cat piece-* > work_midna.blend",
+  "landed": "2026-12-09",
+  "what": "Fix-pass lane working .blend for Midna, Dec 9, 2026. Her fixed GLB is landed (midna-std-glb). Preserved by the Dec 9 offload lane."
+}

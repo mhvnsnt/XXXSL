@@ -1,0 +1,37 @@
+{
+  "original_filename": "work_laura.blend",
+  "total_size_bytes": 91355455,
+  "sha256": "535e52325cd0018168a1db23d3df0c9c7ed902efa368857cdb5e97b306e7c797",
+  "piece_size_bytes": 20971520,
+  "piece_count": 5,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "b17b92c88436e5ee1b71c68808ff638cedd399dc6e452fcc4e798bb25625b5d6"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "0db1a4776aed12c3a02825fe5513881dd80a0c9eecd8e8af6f276b169838dbfd"
+    },
+    {
+      "name": "piece-002",
+      "size": 20971520,
+      "sha256": "7e4b81097513577584ba3b51e6af4fbe4c019e7457ed0b3e2622a04166d432a3"
+    },
+    {
+      "name": "piece-003",
+      "size": 20971520,
+      "sha256": "ae7297729aaf26185155b262e365e36d286f5c6911e23ff01b17b61d29f7b9fb"
+    },
+    {
+      "name": "piece-004",
+      "size": 7469375,
+      "sha256": "cd512794128968843e6dee9415d761638f5e92f066e4b008c426e5299a59cead"
+    }
+  ],
+  "reassemble": "cat piece-* > work_laura.blend",
+  "landed": "2026-12-09",
+  "what": "Fix-pass lane working .blend for Laura (pre-fix generation), Dec 8-9, 2026. Her fixed GLB is landed (laura-std-glb). Preserved by the Dec 9 offload lane."
+}

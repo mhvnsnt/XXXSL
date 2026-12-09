@@ -1,0 +1,37 @@
+{
+  "original_filename": "work_laura_fixed.blend",
+  "total_size_bytes": 101434659,
+  "sha256": "8466ae33523b56982262162d571d78b9c7d358eb714b05c0069d65feac5f3f7c",
+  "piece_size_bytes": 20971520,
+  "piece_count": 5,
+  "pieces": [
+    {
+      "name": "piece-000",
+      "size": 20971520,
+      "sha256": "00b64e60725257fef6353fa993323ba10de4b0fdbbaaeb814f637039915ccd56"
+    },
+    {
+      "name": "piece-001",
+      "size": 20971520,
+      "sha256": "3367505982c68ddd86cf942bccda3bc9b9371b80015663d5ff14cdb3a9e8e230"
+    },
+    {
+      "name": "piece-002",
+      "size": 20971520,
+      "sha256": "436b6156126dc8a6935db4e63f3b16e6b69f0079def1b071f6aec04edae7bd05"
+    },
+    {
+      "name": "piece-003",
+      "size": 20971520,
+      "sha256": "2c392ae9ab4f329dd552351f53fa567fe60dd0250a657096c4b43ed7995e11d9"
+    },
+    {
+      "name": "piece-004",
+      "size": 17548579,
+      "sha256": "989f913c5c93bcbdfd11a6fff3d8b94c35435f415402b0927ce3e5a8ce5830d9"
+    }
+  ],
+  "reassemble": "cat piece-* > work_laura_fixed.blend",
+  "landed": "2026-12-09",
+  "what": "Fix-pass lane Laura fixed-generation working .blend (companion to laura_fixed.blend), Dec 9, 2026. Preserved by the Dec 9 offload lane."
+}

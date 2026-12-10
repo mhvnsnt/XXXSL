@@ -1,0 +1,626 @@
+{
+ "_about": "XXXSL create-a-player pilot feed. Genesis 8 Female base with stored template morph recipes and additive SY200 feature/body dials. Template flavour stays underneath player slider offsets. Captivating Gaze, Art Theory, Alternative Genders, Adya and Gina are consumed from the parallel RenderHub lane once landed; they are not duplicated here.",
+ "version": 1,
+ "pilot": {
+  "id": "eirie",
+  "label": "Eirie (Genesis 8 pilot)",
+  "model": "res://models/creator_pilot_eirie.glb",
+  "base": "Genesis 8 Female",
+  "skin_note": "Pilot skin is Eirie skin; template presets change shape, while iris/hair/lash swaps are separate slots."
+ },
+ "template_bodies": [
+  {
+   "id": "eirie",
+   "label": "Eirie",
+   "key": "tpl_body_eirie"
+  },
+  {
+   "id": "arzu",
+   "label": "Arzu",
+   "key": "tpl_body_arzu"
+  },
+  {
+   "id": "nanami",
+   "label": "Nanami",
+   "key": "tpl_body_nanami"
+  },
+  {
+   "id": "anemi",
+   "label": "Anemi",
+   "key": "tpl_body_anemi"
+  },
+  {
+   "id": "meena",
+   "label": "Meena",
+   "key": "tpl_body_meena"
+  },
+  {
+   "id": "mukta",
+   "label": "Mukta",
+   "key": "tpl_body_mukta"
+  },
+  {
+   "id": "gymbo_fantasy",
+   "label": "Gymbo Fantasy FBB",
+   "key": "tpl_body_gymbo_fantasy"
+  },
+  {
+   "id": "gymbo_bodybuilder",
+   "label": "Gymbo Bodybuilder",
+   "key": "tpl_body_gymbo_bodybuilder"
+  }
+ ],
+ "template_faces": [
+  {
+   "id": "eirie",
+   "label": "Eirie",
+   "key": "tpl_face_eirie"
+  },
+  {
+   "id": "arzu",
+   "label": "Arzu",
+   "key": "tpl_face_arzu"
+  },
+  {
+   "id": "nanami",
+   "label": "Nanami",
+   "key": "tpl_face_nanami"
+  },
+  {
+   "id": "anemi",
+   "label": "Anemi",
+   "key": "tpl_face_anemi"
+  },
+  {
+   "id": "meena",
+   "label": "Meena",
+   "key": "tpl_face_meena"
+  },
+  {
+   "id": "mukta",
+   "label": "Mukta",
+   "key": "tpl_face_mukta"
+  }
+ ],
+ "face_sliders": [
+  {
+   "id": "eye_size",
+   "label": "Eye size",
+   "group": "Eyes",
+   "key": "face_eye_size",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "eye_length",
+   "label": "Eye length",
+   "group": "Eyes",
+   "key": "face_eye_length",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "eye_tilt",
+   "label": "Eye tilt",
+   "group": "Eyes",
+   "key": "face_eye_tilt",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "eye_depth",
+   "label": "Eye depth",
+   "group": "Eyes",
+   "key": "face_eye_depth",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "nose_width",
+   "label": "Nose width",
+   "group": "Nose",
+   "key": "face_nose_width",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "nose_length",
+   "label": "Nose length",
+   "group": "Nose",
+   "key": "face_nose_length",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "nose_tip",
+   "label": "Nose tip up",
+   "group": "Nose",
+   "key": "face_nose_tip",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "nose_bulbous",
+   "label": "Nose fullness",
+   "group": "Nose",
+   "key": "face_nose_bulbous",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "lip_upper",
+   "label": "Upper lip size",
+   "group": "Mouth & lips",
+   "key": "face_lip_upper",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "lip_lower",
+   "label": "Lower lip size",
+   "group": "Mouth & lips",
+   "key": "face_lip_lower",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "mouth_size",
+   "label": "Mouth size",
+   "group": "Mouth & lips",
+   "key": "face_mouth_size",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "jaw_width",
+   "label": "Jaw width",
+   "group": "Jaw & chin",
+   "key": "face_jaw_width",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "jaw_narrow",
+   "label": "Jaw narrow",
+   "group": "Jaw & chin",
+   "key": "face_jaw_narrow",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "chin_forward",
+   "label": "Chin forward",
+   "group": "Jaw & chin",
+   "key": "face_chin_forward",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "cheekbones",
+   "label": "Cheekbones",
+   "group": "Cheeks",
+   "key": "face_cheekbones",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "cheeks_round",
+   "label": "Cheek roundness",
+   "group": "Cheeks",
+   "key": "face_cheeks_round",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "cheeks_hollow",
+   "label": "Cheek hollow",
+   "group": "Cheeks",
+   "key": "face_cheeks_hollow",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "brow_heavy",
+   "label": "Brow heavy",
+   "group": "Brow & forehead",
+   "key": "face_brow_heavy",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "brow_lower",
+   "label": "Brow lower",
+   "group": "Brow & forehead",
+   "key": "face_brow_lower",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "forehead",
+   "label": "Forehead roundness",
+   "group": "Brow & forehead",
+   "key": "face_forehead",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "head_width",
+   "label": "Head width",
+   "group": "Head",
+   "key": "face_head_width",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "face_shape_1",
+   "label": "Face shape 1",
+   "group": "Face shape",
+   "key": "face_face_shape_1",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "face_shape_2",
+   "label": "Face shape 2",
+   "group": "Face shape",
+   "key": "face_face_shape_2",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "face_shape_3",
+   "label": "Face shape 3",
+   "group": "Face shape",
+   "key": "face_face_shape_3",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "face_shape_4",
+   "label": "Face shape 4",
+   "group": "Face shape",
+   "key": "face_face_shape_4",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "face_shape_5",
+   "label": "Face shape 5",
+   "group": "Face shape",
+   "key": "face_face_shape_5",
+   "min": -0.5,
+   "max": 1.0
+  }
+ ],
+ "body_sliders": [
+  {
+   "id": "body_thicker",
+   "label": "Body thickness",
+   "group": "Build",
+   "key": "body_body_thicker",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "breast_size",
+   "label": "Breast size",
+   "group": "Chest",
+   "key": "body_breast_size",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "breasts_huge",
+   "label": "Breast volume",
+   "group": "Chest",
+   "key": "body_breasts_huge",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "breasts_perk",
+   "label": "Breast perk",
+   "group": "Chest",
+   "key": "body_breasts_perk",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "glutes_size",
+   "label": "Glute size",
+   "group": "Hips & glutes",
+   "key": "body_glutes_size",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "glutes_fat",
+   "label": "Glute fullness",
+   "group": "Hips & glutes",
+   "key": "body_glutes_fat",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "hips_size",
+   "label": "Hip size",
+   "group": "Hips & glutes",
+   "key": "body_hips_size",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "waist_sides",
+   "label": "Waist width",
+   "group": "Waist & belly",
+   "key": "body_waist_sides",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "waist_depth",
+   "label": "Waist depth",
+   "group": "Waist & belly",
+   "key": "body_waist_depth",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "belly_curve",
+   "label": "Belly curve",
+   "group": "Waist & belly",
+   "key": "body_belly_curve",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "thigh_thickness",
+   "label": "Thigh thickness",
+   "group": "Legs",
+   "key": "body_thigh_thickness",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "thigh_muscle",
+   "label": "Thigh muscle",
+   "group": "Legs",
+   "key": "body_thigh_muscle",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "upper_arm_size",
+   "label": "Upper arm size",
+   "group": "Arms & shoulders",
+   "key": "body_upper_arm_size",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "biceps",
+   "label": "Biceps",
+   "group": "Arms & shoulders",
+   "key": "body_biceps",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "shoulder_width",
+   "label": "Shoulder width",
+   "group": "Arms & shoulders",
+   "key": "body_shoulder_width",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "chest_width",
+   "label": "Chest width",
+   "group": "Arms & shoulders",
+   "key": "body_chest_width",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "calf_muscle",
+   "label": "Calf muscle",
+   "group": "Legs",
+   "key": "body_calf_muscle",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "leg_length",
+   "label": "Leg length",
+   "group": "Proportions",
+   "key": "body_leg_length",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "torso_length",
+   "label": "Torso length",
+   "group": "Proportions",
+   "key": "body_torso_length",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "neck_width",
+   "label": "Neck width",
+   "group": "Proportions",
+   "key": "body_neck_width",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "abs",
+   "label": "Abdominal definition",
+   "group": "Build",
+   "key": "body_abs",
+   "min": -0.5,
+   "max": 1.0
+  },
+  {
+   "id": "love_handles",
+   "label": "Love handles",
+   "group": "Waist & belly",
+   "key": "body_love_handles",
+   "min": -0.5,
+   "max": 1.0
+  }
+ ],
+ "swaps": {
+  "iris": [
+   {
+    "id": "authored",
+    "label": "Authored iris",
+    "tint": [
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "amber",
+    "label": "Amber",
+    "tint": [
+     1.0,
+     0.62,
+     0.22
+    ]
+   },
+   {
+    "id": "blue",
+    "label": "Blue",
+    "tint": [
+     0.35,
+     0.62,
+     1.0
+    ]
+   },
+   {
+    "id": "green",
+    "label": "Green",
+    "tint": [
+     0.35,
+     0.95,
+     0.55
+    ]
+   },
+   {
+    "id": "violet",
+    "label": "Violet",
+    "tint": [
+     0.72,
+     0.42,
+     1.0
+    ]
+   },
+   {
+    "id": "grey",
+    "label": "Grey",
+    "tint": [
+     0.72,
+     0.76,
+     0.82
+    ]
+   }
+  ],
+  "lashes": [
+   {
+    "id": "natural",
+    "label": "Natural",
+    "morphs": {}
+   },
+   {
+    "id": "curled",
+    "label": "Curled",
+    "morphs": {
+     "PHMEyelashesCurl": 1.0
+    }
+   },
+   {
+    "id": "long",
+    "label": "Long",
+    "morphs": {
+     "PHMEyelashesLengthUpper": 1.0,
+     "PHMEyelashesLengthLower": 0.7
+    }
+   },
+   {
+    "id": "dramatic",
+    "label": "Dramatic",
+    "morphs": {
+     "PHMEyelashesCurl": 1.0,
+     "PHMEyelashesLengthUpper": 1.0,
+     "PHMEyelashesLengthLower": 0.7,
+     "PHMEyelashesTopPoint": 0.7
+    }
+   },
+   {
+    "id": "none",
+    "label": "None",
+    "hidden": true,
+    "morphs": {}
+   }
+  ],
+  "hair": [
+   {
+    "id": "toulouse_authored",
+    "label": "Toulouse \u2014 authored",
+    "tint": [
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "toulouse_brunette",
+    "label": "Toulouse \u2014 brunette",
+    "tint": [
+     0.42,
+     0.25,
+     0.16
+    ]
+   },
+   {
+    "id": "toulouse_black",
+    "label": "Toulouse \u2014 black",
+    "tint": [
+     0.12,
+     0.11,
+     0.13
+    ]
+   },
+   {
+    "id": "toulouse_red",
+    "label": "Toulouse \u2014 red",
+    "tint": [
+     0.95,
+     0.32,
+     0.16
+    ]
+   },
+   {
+    "id": "toulouse_platinum",
+    "label": "Toulouse \u2014 platinum",
+    "tint": [
+     1.25,
+     1.18,
+     0.95
+    ]
+   },
+   {
+    "id": "none",
+    "label": "None / bald",
+    "hidden": true,
+    "tint": [
+     1,
+     1,
+     1
+    ]
+   }
+  ]
+ }
+}

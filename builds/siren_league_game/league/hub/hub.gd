@@ -10,7 +10,7 @@ const MODULE_SCENES := {
 	"golf": "res://scenes/golf_stub.tscn",
 	"island": "res://league/island/island.tscn",
 	"locker": "res://league/locker/locker.tscn",
-	"creation": "res://league/creation/creation.tscn",
+	"creation": "res://league/creation/player_creator.tscn",
 }
 
 const MODELS := [

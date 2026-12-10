@@ -1,0 +1,23 @@
+{
+ "slug": "renderhub-alternative-genders-g9",
+ "title": "Alternative Genders for Genesis 9 (undeadcrabb)",
+ "queue_item": 19,
+ "file": "alternative_genders_for_genesis_9.zip",
+ "size": 1544816,
+ "sha256": "be9587f9e289d4537e6a482161990a0e764163d932eb5ce4e412b792407371cd",
+ "licence": "RenderHub Extended Use License (free claim, 2026-12-10 daily freebies run)",
+ "source_url": "https://www.renderhub.com/undeadcrabb/alternative-genders-for-genesis-9-1",
+ "encoding": "base64 text chunks; each chunk-NNN.b64 is the base64 encoding of one raw slice (<=9 MiB) of the zip, in order",
+ "chunk_count": 1,
+ "chunks": [
+  {
+   "name": "chunk-000.b64",
+   "raw_size": 1544816,
+   "raw_sha256": "be9587f9e289d4537e6a482161990a0e764163d932eb5ce4e412b792407371cd",
+   "b64_size": 2059757,
+   "b64_sha256": "1e0d2cb45541d980d4b0a708622f3d9c5da66dfebbea4af0a0cc2bd1073d62e0"
+  }
+ ],
+ "reassembly": "cat chunk-*.b64 | base64 -d > alternative_genders_for_genesis_9.zip  # then verify sha256 == be9587f9e289d4537e6a482161990a0e764163d932eb5ce4e412b792407371cd and size == 1544816",
+ "landed": "2026-12-10 RenderHub repo-landing lane, mhvnsnt/XXXSL main"
+}

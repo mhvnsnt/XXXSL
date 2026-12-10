@@ -1,0 +1,23 @@
+{
+ "slug": "renderhub-adya-morph-g9",
+ "title": "Adya Morph for Genesis 9 (warloc)",
+ "queue_item": 16,
+ "file": "adya_morph_for_genesis_9.zip",
+ "size": 1167468,
+ "sha256": "4cdf796d1992dd42d0471281ca17216744e80583d4da92dcbdd2d06c90d4b9cf",
+ "licence": "RenderHub Extended Use License (free claim, 2026-12-10 daily freebies run)",
+ "source_url": "https://www.renderhub.com/warloc/adya-for-genesis-9",
+ "encoding": "base64 text chunks; each chunk-NNN.b64 is the base64 encoding of one raw slice (<=9 MiB) of the zip, in order",
+ "chunk_count": 1,
+ "chunks": [
+  {
+   "name": "chunk-000.b64",
+   "raw_size": 1167468,
+   "raw_sha256": "4cdf796d1992dd42d0471281ca17216744e80583d4da92dcbdd2d06c90d4b9cf",
+   "b64_size": 1556625,
+   "b64_sha256": "649c481f6d522c57770fe2eb4b8314a92cb9fba8eca92d58237a885b86d6bf37"
+  }
+ ],
+ "reassembly": "cat chunk-*.b64 | base64 -d > adya_morph_for_genesis_9.zip  # then verify sha256 == 4cdf796d1992dd42d0471281ca17216744e80583d4da92dcbdd2d06c90d4b9cf and size == 1167468",
+ "landed": "2026-12-10 RenderHub repo-landing lane, mhvnsnt/XXXSL main"
+}

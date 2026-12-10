@@ -1,0 +1,23 @@
+{
+ "slug": "renderhub-hxd-gina-g9",
+ "title": "HXD Gina for Genesis 9 Female (Hyxod)",
+ "queue_item": 17,
+ "file": "hxd_gina_for_genesis_9_female.zip",
+ "size": 841560,
+ "sha256": "4f36f228ab36c3d90502dcf72a88398ad17b330fde38493ff29204a46e83b1cb",
+ "licence": "RenderHub Extended Use License (free claim, 2026-12-10 daily freebies run)",
+ "source_url": "https://www.renderhub.com/hyxod/hxd-gina-for-genesis-9-female",
+ "encoding": "base64 text chunks; each chunk-NNN.b64 is the base64 encoding of one raw slice (<=9 MiB) of the zip, in order",
+ "chunk_count": 1,
+ "chunks": [
+  {
+   "name": "chunk-000.b64",
+   "raw_size": 841560,
+   "raw_sha256": "4f36f228ab36c3d90502dcf72a88398ad17b330fde38493ff29204a46e83b1cb",
+   "b64_size": 1122081,
+   "b64_sha256": "e8840be048ccce750fa26ab791e7231c9b6e70707c4d4b73e45777f1198a390a"
+  }
+ ],
+ "reassembly": "cat chunk-*.b64 | base64 -d > hxd_gina_for_genesis_9_female.zip  # then verify sha256 == 4f36f228ab36c3d90502dcf72a88398ad17b330fde38493ff29204a46e83b1cb and size == 841560",
+ "landed": "2026-12-10 RenderHub repo-landing lane, mhvnsnt/XXXSL main"
+}

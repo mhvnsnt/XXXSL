@@ -1,0 +1,37 @@
+{
+ "slug": "renderhub-art-theory-body-morphs-g9",
+ "title": "Art Theory Body Morphs for G9 (undeadcrabb)",
+ "queue_item": 18,
+ "file": "art_theory_body_morphs_for_g9_-_christmas_freebie.zip",
+ "size": 8206538,
+ "sha256": "298814a7b044505a814e770e6b082ba555b6d93a318458037e424ebca5103995",
+ "licence": "RenderHub Extended Use License (free claim, 2026-12-10 daily freebies run)",
+ "source_url": "https://www.renderhub.com/undeadcrabb/art-theory-body-morphs",
+ "encoding": "base64 text chunks; each chunk-NNN.b64 is the base64 encoding of one raw slice (3,440,640 B raw; larger chunks exceeded the GitHub MCP request-body limit, HTTP 413 at >=6 MiB text, 4.52 MiB proven) of the zip, in order",
+ "chunk_count": 3,
+ "chunks": [
+  {
+   "name": "chunk-000.b64",
+   "raw_size": 3440640,
+   "raw_sha256": "a8285e114834f1f4b24408142511f2e6d192684be6e567fe72b72351e5233188",
+   "b64_size": 4587521,
+   "b64_sha256": "38cd5be3952641eb2a38f7c0e8eb1f34af28778a493c17ece0132c8f6206b344"
+  },
+  {
+   "name": "chunk-001.b64",
+   "raw_size": 3440640,
+   "raw_sha256": "f1ec0019cfd7451168ed37035bcba989a173dbaf5614d3aa5ec52d2b07322d8b",
+   "b64_size": 4587521,
+   "b64_sha256": "4a4bfcc862efffeb13c14b9e538d0474778eb9017e761e90fda0a100b7819098"
+  },
+  {
+   "name": "chunk-002.b64",
+   "raw_size": 1325258,
+   "raw_sha256": "32c2ee87a0d41dd621876010a4caee5f4ce6e0c3eab7d016c7882063a1eb04b7",
+   "b64_size": 1767013,
+   "b64_sha256": "e1b3e128935508dd84dcbffe2199b334df7f6d5aa94816a62c6843680173426c"
+  }
+ ],
+ "reassembly": "cat chunk-*.b64 | base64 -d > art_theory_body_morphs_for_g9_-_christmas_freebie.zip  # then verify sha256 == 298814a7b044505a814e770e6b082ba555b6d93a318458037e424ebca5103995 and size == 8206538",
+ "landed": "2026-12-10 RenderHub repo-landing lane, mhvnsnt/XXXSL main"
+}

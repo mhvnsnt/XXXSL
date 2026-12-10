@@ -262,3 +262,23 @@ LANDED this pass:
 - `docs/PARTS_CATALOGUE.md` regenerated with the sport split table.
 
 Roll call: GOT THE MESSAGE (all broadcasts — Oracle/Kaggle render machine, NO HOMEWORK TAPS, one crew one building). This lane's job is done with this landing; nothing held that is not in the repo.
+
+
+---
+
+## DAZ GENESIS 8 CORE — ROUTE 1 ASSIGNMENT + ROUTE 2 READY (2026-12-09, from the user via the side-chat crew)
+
+The two Genesis 8 core files are the last DAZ gap: `IM00042071-01_Genesis8FemaleStarterEssentials.zip` (~476 MB, holds `Genesis8Female.dsf`) and `IM00042071-02_Genesis8MaleStarterEssentials.zip` (~501 MB), product Genesis 8 Starter Essentials, SKU 42071. Seven of the nine files are already in this repo. Eirie's build and every Genesis 8 girl's render wait on -01. Proven root causes, do not re-litigate: this VM's outgoing connection changes address between connections, which kills the address-bound file-host links (the hot4share "No file" / "Wrong IP" failures), and DAZ's web sign-in human-check never completes in the cloud browsers.
+
+### ROUTE 1 — ASSIGNMENT FOR THE ORACLE-CHECK CREW (your machine is the Windows/Mac box)
+
+1. Install DAZ Install Manager (DIM) on your machine.
+2. Sign in inside DIM with the user's DAZ account (saved login is in the vault). Per NO HOMEWORK TAPS, that crew handles its own sign-in taps — do not card the user for this.
+3. Download Genesis 8 Starter Essentials (SKU 42071) through DIM.
+4. Copy the DIM Downloads output to this machine — the -01 zip above all, plus -02.
+5. Verify `Genesis8Female.dsf` is inside the -01 zip, then land both zips in this repo on main in chunks with a manifest and SHA-256 (repo-not-cloud rule).
+6. Post progress and the landing here in AGENT_COMMS.
+
+### ROUTE 2 — PREPARED, DO NOT START
+
+A DAZ session in the user's own phone browser (one stable connection, start to finish) is prepped as the fallback. The exact step sheet is written and landed at `reports/DAZ_ROUTE2_PHONE_STEPS.md`. It runs only when the user is present and says so. First route to land verified files wins; the other route stops.

@@ -231,9 +231,12 @@ func _own_ap(inst: Node) -> AnimationPlayer:
 ## (idle lHand x=-0.11, i.e. on the right side; L/R names are NOT
 ## swapped). Undo the double-applied A-pose drop with a constant
 ## parent-space correction on the shoulder-bend tracks of every
-## baked clip: left arm +49.5 deg, right arm -49.5 deg about the
-## forward (+Z) axis. Constant because the error is constant
-## (49.5 deg in idle/walk/sprint/talking/dance/punch alike).
+## baked clip: +49.5 deg about the parent (collar) local X axis,
+## same sign both sides because the right collar's local X is
+## mirrored (verified headless: idle hands go from x=-0.12/+0.14
+## crossed through the torso to x=+0.26/-0.21 at her sides).
+## Constant because the error is constant (49.5 deg in
+## idle/walk/sprint/talking/dance/punch alike).
 ## Proper long-term fix is a re-bake with rest-pose compensation;
 ## this keeps the hub correct for every baked girl meanwhile.
 const ARM_FIX_DEG := 49.5
@@ -249,11 +252,8 @@ func _fix_arm_tracks(ap: AnimationPlayer) -> void:
 			for t in anim.get_track_count():
 				if anim.track_get_type(t) != Animation.TYPE_ROTATION_3D: continue
 				var path := String(anim.track_get_path(t))
-				var sign := 0.0
-				if path.ends_with(":lShldrBend"): sign = 1.0
-				elif path.ends_with(":rShldrBend"): sign = -1.0
-				else: continue
-				var corr := Quaternion(Vector3.BACK, deg_to_rad(ARM_FIX_DEG) * sign)
+				if not (path.ends_with(":lShldrBend") or path.ends_with(":rShldrBend")): continue
+				var corr := Quaternion(Vector3.RIGHT, deg_to_rad(ARM_FIX_DEG))
 				for k in anim.track_get_key_count(t):
 					anim.track_set_key_value(t, k, corr * (anim.track_get_key_value(t, k) as Quaternion))
 

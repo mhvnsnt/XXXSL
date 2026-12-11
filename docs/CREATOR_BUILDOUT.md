@@ -109,3 +109,9 @@ slots is faked as held.
   `review/signings2/creator2-phase2-{attire,gear,accessories}.png`,
   inspected; cycling default helmet asserted, football does not claim
   it as a default.
+- Phase 2 landed commit 6add980, verified from origin/main.
+- Phase 3 (coverage audit in Finish, zero-slot cards with organisation
+  + fetch queues for face paint / elbow pads / swimming / golf /
+  fighting / football helmet-visor / brows): captures
+  `review/signings2/creator2-phase3-{face-paint-gap,sport-gaps,coverage,summary}.png`,
+  inspected.

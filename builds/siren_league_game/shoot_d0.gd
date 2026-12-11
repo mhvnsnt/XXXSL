@@ -1,4 +1,5 @@
 extends SceneTree
+const AuthoredMorphsLib := preload("res://league/authored_morphs.gd")
 ## In-game D0 capture runner (boss order 2026-12-08): every proven-bare girl's
 ## BODY GLB loaded as-is (body GLBs carry body+hair only; clothing lives in the
 ## separate attires GLBs, so as-loaded == D0 default attire state), framed by
@@ -19,7 +20,17 @@ var MODELS := [
 	{"slug": "lucia-hobossy", "path": "res://models/lucia_hobossy.glb"},
 	{"slug": "lucia-sk1p", "path": "res://models/lucia_sk1p.glb"},
 	{"slug": "vicki", "path": "res://models/vicki.glb"},
+	{"slug": "vicki-std", "path": "res://models/vicki_std.glb"},
 	{"slug": "shadowheart", "path": "res://models/shadowheart.glb"},
+	{"slug": "eirie", "path": "res://models/eirie.glb"},
+	{"slug": "arzu", "path": "res://models/arzu.glb"},
+	{"slug": "gymbo-bodybuilder", "path": "res://models/gymbo-bodybuilder.glb"},
+	{"slug": "gymbo-fantasy", "path": "res://models/gymbo-fantasy.glb"},
+	{"slug": "mukta", "path": "res://models/mukta.glb"},
+	{"slug": "meena", "path": "res://models/meena.glb"},
+	{"slug": "anemi", "path": "res://models/anemi.glb"},
+	{"slug": "nanami", "path": "res://models/nanami.glb"},
+	{"slug": "dani-vega", "path": "res://models/dani_vega.glb"},
 ]
 const OUT_DIR := "/home/hatch/workspace/xxxsl-review/signings2"
 
@@ -81,6 +92,8 @@ func _run() -> void:
 			continue
 		var inst: Node3D = ps.instantiate()
 		world.add_child(inst)
+		var morphs_set := AuthoredMorphsLib.apply(inst, slug)
+		print("D0 MORPHS ", slug, " authored values set=", morphs_set)
 		await process_frame
 		await process_frame
 		await process_frame

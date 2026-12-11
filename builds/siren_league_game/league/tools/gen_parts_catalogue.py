@@ -185,6 +185,63 @@ CGT_ENTRIES = [
          fitted_state='template_only_never_fitted'),
 ]
 
+# Genesis 9 outfit packs claimed FREE on RenderHub 2026-12-11. The Genesis 9
+# base is NOT yet fetched, so none of these is fitted and no mesh-on-pilot
+# proof exists: fitted_state says so honestly on every piece. Source zips in
+# ~/workspace/goals/xxxsl-women-s-sports-league-game/hidden_files/renderhub-2026-12-11/files/
+# (piece lists from unzip -l inspection 2026-12-11; big files not extracted
+# into the game). Kathy Tai Chi is an ADDON: materials + textures only, zero
+# geometry (.dsf) in the zip — the base outfit it recolours is NOT in hand.
+G9_LICENCE = 'RenderHub free download 2026-12-11 (licence record-only; licences do not decide inclusion)'
+G9_FIT = 'pending_genesis9_base_not_fitted'
+G9_NOTE = ('Genesis 9 outfit piece; Genesis 9 base not yet fetched, so not '
+           'fitted to any girl and no mesh-on-pilot proof exists. Fit job '
+           'starts when the G9 base lands.')
+G9_ENTRIES = [
+    dict(id='g9-sexy-pleated-swimsuit', name='Sexy Pleated Swimsuit (Genesis 9)',
+         maker='zer', slot='outfits', kind='g9_outfit', licence=G9_LICENCE,
+         source='sexy_pleated_swimsuit_outfit_for_genesis_9.zip sha256 02c2de359f7f2f5b79d29837e8e9514fb2b9821786484ea3f55cd7e05f983b29; wearable: zer Pleated swimsuit G9.duf + 25 material presets, 122 .dsf, 62 textures',
+         target_base='Genesis 9', fit_note=G9_NOTE),
+    dict(id='g9-trainee-shirt', name='Trainee Shirt (Genesis 9)',
+         maker='KuraiKya', slot='bras_tops', kind='g9_outfit', licence=G9_LICENCE,
+         source='trainee_outfit_for_genesis_9_freebie.zip sha256 b291525ebaf20337ee4310d802dccfa99ded3603138056d9edef09c8259c5724; wearable: Trainee Shirt.duf (set also has Load All preset)',
+         target_base='Genesis 9', fit_note=G9_NOTE),
+    dict(id='g9-trainee-jeans', name='Trainee Jeans (Genesis 9)',
+         maker='KuraiKya', slot='pants', kind='g9_outfit', licence=G9_LICENCE,
+         source='trainee_outfit_for_genesis_9_freebie.zip; wearable: Trainee Jeans.duf',
+         target_base='Genesis 9', fit_note=G9_NOTE),
+    dict(id='g9-trainee-sneakers', name='Trainee Sneakers (Genesis 9)',
+         maker='KuraiKya', slot='footwear', kind='g9_outfit', licence=G9_LICENCE,
+         source='trainee_outfit_for_genesis_9_freebie.zip; wearable: Trainee Sneakers.duf',
+         target_base='Genesis 9', fit_note=G9_NOTE),
+    dict(id='g9-trainee-suspenders', name='Trainee Suspenders (Genesis 9)',
+         maker='KuraiKya', slot='torso_accessories', kind='g9_outfit', licence=G9_LICENCE,
+         source='trainee_outfit_for_genesis_9_freebie.zip; wearable: Trainee Supenders.duf (maker spelling)',
+         target_base='Genesis 9', fit_note=G9_NOTE),
+    dict(id='g9-london-streetwear-tanktop', name='London Streetwear TankTop (Genesis 9)',
+         maker='KuraiKya', slot='bras_tops', kind='g9_outfit', licence=G9_LICENCE,
+         source='london_streetwear_outfit_for_genesis_9.zip sha256 491a6b9d0587b3a33e1395f6f31c1f5798745a27407c10956788f05635c0266e (nested My Library.zip); wearable: London Streetwear TankTop.duf (set also has Load All preset)',
+         target_base='Genesis 9', fit_note=G9_NOTE),
+    dict(id='g9-london-streetwear-pants', name='London Streetwear Pants (Genesis 9)',
+         maker='KuraiKya', slot='pants', kind='g9_outfit', licence=G9_LICENCE,
+         source='london_streetwear_outfit_for_genesis_9.zip; wearable: London Streetwear Pants.duf',
+         target_base='Genesis 9', fit_note=G9_NOTE),
+    dict(id='g9-london-streetwear-shoes', name='London Streetwear Shoes (Genesis 9)',
+         maker='KuraiKya', slot='footwear', kind='g9_outfit', licence=G9_LICENCE,
+         source='london_streetwear_outfit_for_genesis_9.zip; wearable: London Streetwear Shoes.duf',
+         target_base='Genesis 9', fit_note=G9_NOTE),
+    dict(id='g9-kathy-tai-chi-top-materials', name='Kathy Tai Chi Top materials x5 (Genesis 9 addon, no geometry)',
+         maker='KuraiKya', slot='bras_tops', kind='g9_outfit', licence=G9_LICENCE,
+         source='kathy_tai_chi_outfit_for_genesis_9_addon.zip sha256 388e70f4827335e5cba485acc833b8934a44638746c087998038c74dedd2ce0f; Material/Top Default Top 01 + Material 02-05 .duf + textures only, ZERO .dsf geometry in zip',
+         target_base='Genesis 9',
+         fit_note='ADDON materials only: the Kathy Tai Chi base outfit geometry is NOT in this zip (confirmed by listing, zero .dsf) and its presence elsewhere is unconfirmed. ' + G9_NOTE),
+    dict(id='g9-kathy-tai-chi-pants-materials', name='Kathy Tai Chi Pants materials x5 (Genesis 9 addon, no geometry)',
+         maker='KuraiKya', slot='pants', kind='g9_outfit', licence=G9_LICENCE,
+         source='kathy_tai_chi_outfit_for_genesis_9_addon.zip; Material/Pants Default Pants 01 + Material 02-05 .duf + textures only, ZERO .dsf geometry in zip',
+         target_base='Genesis 9',
+         fit_note='ADDON materials only: the Kathy Tai Chi base outfit geometry is NOT in this zip (confirmed by listing, zero .dsf) and its presence elsewhere is unconfirmed. ' + G9_NOTE),
+]
+
 # Sport vocabulary: the sports on record for the game (see docstring).
 SPORTS = ['football', 'basketball', 'soccer', 'swimming', 'golf',
           'fighting', 'cycling']
@@ -207,6 +264,11 @@ SPORT_OVERRIDES = {
     'cgt-knee-pads': (['football', 'basketball'], []),
     'cgt-soccer-kit-template': (['soccer'], []),
     'attire:yennefer:yennefer_destiny_shin_guard': (['soccer'], []),
+    'g9-sexy-pleated-swimsuit': (['swimming'], []),
+    'g9-trainee-shirt': (['all_sport'], []),
+    'g9-trainee-jeans': (['all_sport'], []),
+    'g9-trainee-sneakers': (['all_sport'], []),
+    'g9-trainee-suspenders': (['all_sport'], []),
 }
 
 # Per-sport base-kit notes for the feed's sport_layer block: where each
@@ -365,6 +427,14 @@ def main():
         else:
             p.setdefault('fitted_bodies', [])
             p.setdefault('fitted_state', 'unfitted_master')
+        p['sports'], p['sport_default_for'] = sport_for(p)
+        parts.append(p)
+
+    # 4. Genesis 9 outfit packs (pending G9 base — registered, not fitted).
+    for e in G9_ENTRIES:
+        p = dict(e)
+        p.setdefault('fitted_bodies', [])
+        p.setdefault('fitted_state', G9_FIT)
         p['sports'], p['sport_default_for'] = sport_for(p)
         parts.append(p)
 

@@ -1,0 +1,43 @@
+{
+ "slug": "dani_vega",
+ "glb": "dani_vega.glb",
+ "glb_bytes": 59687372,
+ "height_m": 1.777,
+ "glb_bones": 329,
+ "core_coverage": [
+  "pelvis"
+ ],
+ "meshes": [
+  {
+   "mesh": "dani_vega_body_mesh",
+   "verts": 18291,
+   "carried": true,
+   "shape_keys_source": 120,
+   "shape_keys_carried": 119
+  },
+  {
+   "mesh": "dani_vega_hair_mesh",
+   "verts": 20285,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "dani_vega_eyelashes_mesh",
+   "verts": 618,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  },
+  {
+   "mesh": "dani_vega_eyelashes_g8_mesh",
+   "verts": 464,
+   "carried": true,
+   "shape_keys_source": 0,
+   "shape_keys_carried": 0
+  }
+ ],
+ "notes": [
+  "Dani Vega build 2026-12-11: Principled material rebuild from maker's textures (Diffeomorphic Cycles-Only graphs replaced); gens diffuse+normal on second UV (TEXCOORD_1); authored morph weights all zero (basis is the authored look); hair skin 9 joints (8 ponytail bones + exporter neutral bone for 12,135 unweighted verts). See ~/workspace/xxxsl-dani-vega-build/DANI_VEGA_BUILD.md."
+ ]
+}

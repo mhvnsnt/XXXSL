@@ -1,0 +1,216 @@
+{
+ "_about": "XXXSL attire set \u2014 Dani Vega build 2026-12-11 (see ~/workspace/xxxsl-dani-vega-build/DANI_VEGA_BUILD.md). Layer sets name nodes in models/attires/dani_vega_attires.glb; the game toggles those nodes. D0 is the league default (bare body + hair); Carolina Clothed's are the only team whose default is clothed \u2014 she is unassigned. Her own wardrobe pieces are registered in piece_library as originals (source=original); team reskins generate on team assignment.",
+ "girl": "Dani Vega",
+ "slug": "dani_vega",
+ "team": null,
+ "team_status": "unassigned",
+ "maker": "Mr shub (fan-made character, RenderHub)",
+ "licence": "Extended Use (IP Restricted) \u2014 record only, licences do not decide inclusion (user ruling 2026-12-10)",
+ "source_file": "~/workspace/goals/xxxsl-women-s-sports-league-game/hidden_files/renderhub-2026-12-11/files/dani_vega_mr_shub.zip (claimed FREE on RenderHub 2026-12-11; renamed outputs dani_vega, never shipped under the source character name)",
+ "measurements": {
+  "height_m": 1.777,
+  "measurement_basis": "blend units treated as metres (DAZ-standard export); body bbox z extent"
+ },
+ "fit_method": "Her own pieces, authored on her G8F body \u2014 already fitted per-body; no uniform scaling used anywhere.",
+ "default_attire": {
+  "id": "d0",
+  "label": "D0 \u2014 Default (bare body + hair)",
+  "rule": "League default: bare body (layer 0) + hair; every other layer OFF.",
+  "body_objects": [
+   "dani_vega_body",
+   "dani_vega_eyelashes",
+   "dani_vega_eyelashes_g8"
+  ],
+  "hair": {
+   "style": "default",
+   "objects": [
+    "dani_vega_hair"
+   ]
+  },
+  "tattoos": "none present as a separate layer in her file"
+ },
+ "hair_variants": [
+  {
+   "style": "default",
+   "objects": [
+    "dani_vega_hair"
+   ]
+  }
+ ],
+ "attires": [
+  {
+   "id": "street_outfit",
+   "label": "Street Outfit (top, shorts, shoes, bandana, earrings)",
+   "kind": "source",
+   "layers_on": [
+    "dani_vega_top",
+    "dani_vega_shorts",
+    "dani_vega_shoes",
+    "dani_vega_bandana",
+    "dani_vega_earrings"
+   ],
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently. Her original, kept exactly as authored. Bandana is rigid (bone-parented to head, no skin weights in source)."
+  },
+  {
+   "id": "underwear_set",
+   "label": "Bra & Panties",
+   "kind": "source",
+   "layers_on": [
+    "dani_vega_bra",
+    "dani_vega_panties"
+   ],
+   "source": "original",
+   "note": "Worn over D0; every piece toggles independently. Her original, kept exactly as authored."
+  }
+ ],
+ "flags": [
+  "bandana_rigid_no_skin_weights",
+  "hair_unweighted_verts_neutral_bone_in_glb",
+  "g8_eyelashes_authored_alpha_0_invisible"
+ ],
+ "data_only": false,
+ "piece_library": [
+  {
+   "piece_id": "top",
+   "objects": [
+    "dani_vega_top"
+   ],
+   "from_attires": [
+    "street_outfit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "shorts",
+   "objects": [
+    "dani_vega_shorts"
+   ],
+   "from_attires": [
+    "street_outfit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "shoes",
+   "objects": [
+    "dani_vega_shoes"
+   ],
+   "from_attires": [
+    "street_outfit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "bandana",
+   "objects": [
+    "dani_vega_bandana"
+   ],
+   "from_attires": [
+    "street_outfit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "earrings",
+   "objects": [
+    "dani_vega_earrings"
+   ],
+   "from_attires": [
+    "street_outfit"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "bra",
+   "objects": [
+    "dani_vega_bra"
+   ],
+   "from_attires": [
+    "underwear_set"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  },
+  {
+   "piece_id": "panties",
+   "objects": [
+    "dani_vega_panties"
+   ],
+   "from_attires": [
+    "underwear_set"
+   ],
+   "kind": "source",
+   "original": {
+    "source": "original",
+    "selectable": true,
+    "note": "Her own piece \u2014 it already fits her; kept exactly as authored."
+   },
+   "reskin_eligible": true,
+   "reskins": []
+  }
+ ],
+ "piece_library_rule": "Boss rule (2026-12-08): a model's own wardrobe pieces are first-class bases \u2014 each piece already fits her, so it is registered in her personal piece library as the ORIGINAL (source=original, selectable as-is, never modified) plus RESKINNED variants in her team kit colours on assignment. All forms stay selectable.",
+ "reskin_status": "pending team assignment \u2014 her originals are selectable now; team reskins + reskin attires generate from this piece library the moment she is assigned",
+ "reskin_attires": [],
+ "selectable_summary": {
+  "original_attires": 2,
+  "original_pieces": 7,
+  "reskin_variants": 0,
+  "reskin_attires": 0,
+  "uniform": 0,
+  "pending_pieces": 0
+ },
+ "bikini": {
+  "status": "missing_from_source",
+  "note": "No bikini layer in her file (bra/panties underwear set is separate) \u2014 flagged for the kit build."
+ },
+ "uniform": null,
+ "uniform_note": "Team unassigned \u2014 D0 + source attires built now; uniform attire is built when she is assigned.",
+ "export": {
+  "status": "verified",
+  "glb": "models/attires/dani_vega_attires.glb",
+  "d0_glb": "models/dani_vega.glb"
+ }
+}

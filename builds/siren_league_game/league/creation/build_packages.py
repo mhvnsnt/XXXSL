@@ -121,6 +121,7 @@ SLUG_TO_STAT_NAME = {
     "midna": "Midna", "mandy": "Mandy", "vicki": "Vicki",
     "valentina": "Valentina", "shadowheart": "Shadowheart",
     "lucia_hobossy": "Lucia (hobossy)", "lucia_sk1p": "Lucia (Sk1p)",
+    "dani_vega": "Dani Vega",
 }
 
 def tres_info(slug):

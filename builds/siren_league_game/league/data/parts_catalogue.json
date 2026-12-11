@@ -70,7 +70,7 @@
   "swimming": {
    "base_note": "No swim gear held. Water physics is vendored and races are planned; bikinis are the league alternate layer / casual wear, NOT tagged swimming.",
    "default_parts": [],
-   "tagged_parts": 0
+   "tagged_parts": 1
   },
   "golf": {
    "base_note": "No golf gear held; golf is a physics stub in-project.",
@@ -91,12 +91,12 @@
   }
  },
  "counts": {
-  "total": 338,
+  "total": 355,
   "by_slot": {
-   "head_accessories": 35,
+   "head_accessories": 36,
    "masks": 7,
    "helmets": 1,
-   "headwear": 3,
+   "headwear": 4,
    "face_paint": 0,
    "hairstyles": 1,
    "neck_accessories": 27,
@@ -108,16 +108,16 @@
    "gloves": 9,
    "upper_body_accessories": 6,
    "back_accessories": 4,
-   "torso_accessories": 15,
-   "bras_tops": 47,
-   "underwear": 19,
-   "pants": 16,
-   "shorts": 9,
+   "torso_accessories": 16,
+   "bras_tops": 52,
+   "underwear": 20,
+   "pants": 19,
+   "shorts": 10,
    "tights": 11,
    "knee_pads": 2,
    "socks": 7,
-   "footwear": 31,
-   "outfits": 19,
+   "footwear": 34,
+   "outfits": 20,
    "team_kits": 1,
    "body_morphs": 13,
    "face_morphs": 5,
@@ -128,21 +128,22 @@
    "unclassified": 2
   },
   "by_kind": {
-   "attire_piece": 309,
+   "attire_piece": 316,
    "component": 26,
    "hard_gear": 2,
-   "template": 1
+   "template": 1,
+   "g9_outfit": 10
   },
   "by_sport": {
    "football": 1,
    "basketball": 1,
    "soccer": 2,
-   "swimming": 0,
+   "swimming": 1,
    "golf": 0,
    "fighting": 0,
    "cycling": 1,
-   "all_sport": 30,
-   "casual": 298
+   "all_sport": 34,
+   "casual": 310
   },
   "sport_defaults": {
    "football": 0,
@@ -274,6 +275,181 @@
    "team_kit_variant": true,
    "fitted_bodies": [
     "caldreth"
+   ],
+   "fitted_state": "fitted_original",
+   "sports": [
+    "casual"
+   ],
+   "sport_default_for": []
+  },
+  {
+   "id": "attire:dani_vega:top",
+   "name": "dani_vega_top",
+   "slot": "bras_tops",
+   "kind": "attire_piece",
+   "attire_kind": "source",
+   "girl": "dani_vega",
+   "girl_name": "Dani Vega",
+   "maker": "Mr shub (fan-made character, RenderHub)",
+   "source": "league/data/attires/dani_vega.json piece_library (her own library; source file: ~/workspace/goals/xxxsl-women-s-sports-league-game/hidden_files/renderhub-2026-12-11/files/dani_vega_mr_shub.zip (claimed FREE on RenderHub 2026-12-11; renamed outputs dani_vega, never shipped under the source character name))",
+   "licence": "Extended Use (IP Restricted) \u2014 record only, licences do not decide inclusion (user ruling 2026-12-10)",
+   "objects": [
+    "dani_vega_top"
+   ],
+   "reskin_variants": 0,
+   "team_kit_variant": false,
+   "fitted_bodies": [
+    "dani_vega"
+   ],
+   "fitted_state": "fitted_original",
+   "sports": [
+    "casual"
+   ],
+   "sport_default_for": []
+  },
+  {
+   "id": "attire:dani_vega:shorts",
+   "name": "dani_vega_shorts",
+   "slot": "shorts",
+   "kind": "attire_piece",
+   "attire_kind": "source",
+   "girl": "dani_vega",
+   "girl_name": "Dani Vega",
+   "maker": "Mr shub (fan-made character, RenderHub)",
+   "source": "league/data/attires/dani_vega.json piece_library (her own library; source file: ~/workspace/goals/xxxsl-women-s-sports-league-game/hidden_files/renderhub-2026-12-11/files/dani_vega_mr_shub.zip (claimed FREE on RenderHub 2026-12-11; renamed outputs dani_vega, never shipped under the source character name))",
+   "licence": "Extended Use (IP Restricted) \u2014 record only, licences do not decide inclusion (user ruling 2026-12-10)",
+   "objects": [
+    "dani_vega_shorts"
+   ],
+   "reskin_variants": 0,
+   "team_kit_variant": false,
+   "fitted_bodies": [
+    "dani_vega"
+   ],
+   "fitted_state": "fitted_original",
+   "sports": [
+    "casual"
+   ],
+   "sport_default_for": []
+  },
+  {
+   "id": "attire:dani_vega:shoes",
+   "name": "dani_vega_shoes",
+   "slot": "footwear",
+   "kind": "attire_piece",
+   "attire_kind": "source",
+   "girl": "dani_vega",
+   "girl_name": "Dani Vega",
+   "maker": "Mr shub (fan-made character, RenderHub)",
+   "source": "league/data/attires/dani_vega.json piece_library (her own library; source file: ~/workspace/goals/xxxsl-women-s-sports-league-game/hidden_files/renderhub-2026-12-11/files/dani_vega_mr_shub.zip (claimed FREE on RenderHub 2026-12-11; renamed outputs dani_vega, never shipped under the source character name))",
+   "licence": "Extended Use (IP Restricted) \u2014 record only, licences do not decide inclusion (user ruling 2026-12-10)",
+   "objects": [
+    "dani_vega_shoes"
+   ],
+   "reskin_variants": 0,
+   "team_kit_variant": false,
+   "fitted_bodies": [
+    "dani_vega"
+   ],
+   "fitted_state": "fitted_original",
+   "sports": [
+    "casual"
+   ],
+   "sport_default_for": []
+  },
+  {
+   "id": "attire:dani_vega:bandana",
+   "name": "dani_vega_bandana",
+   "slot": "headwear",
+   "kind": "attire_piece",
+   "attire_kind": "source",
+   "girl": "dani_vega",
+   "girl_name": "Dani Vega",
+   "maker": "Mr shub (fan-made character, RenderHub)",
+   "source": "league/data/attires/dani_vega.json piece_library (her own library; source file: ~/workspace/goals/xxxsl-women-s-sports-league-game/hidden_files/renderhub-2026-12-11/files/dani_vega_mr_shub.zip (claimed FREE on RenderHub 2026-12-11; renamed outputs dani_vega, never shipped under the source character name))",
+   "licence": "Extended Use (IP Restricted) \u2014 record only, licences do not decide inclusion (user ruling 2026-12-10)",
+   "objects": [
+    "dani_vega_bandana"
+   ],
+   "reskin_variants": 0,
+   "team_kit_variant": false,
+   "fitted_bodies": [
+    "dani_vega"
+   ],
+   "fitted_state": "fitted_original",
+   "sports": [
+    "casual"
+   ],
+   "sport_default_for": []
+  },
+  {
+   "id": "attire:dani_vega:earrings",
+   "name": "dani_vega_earrings",
+   "slot": "head_accessories",
+   "kind": "attire_piece",
+   "attire_kind": "source",
+   "girl": "dani_vega",
+   "girl_name": "Dani Vega",
+   "maker": "Mr shub (fan-made character, RenderHub)",
+   "source": "league/data/attires/dani_vega.json piece_library (her own library; source file: ~/workspace/goals/xxxsl-women-s-sports-league-game/hidden_files/renderhub-2026-12-11/files/dani_vega_mr_shub.zip (claimed FREE on RenderHub 2026-12-11; renamed outputs dani_vega, never shipped under the source character name))",
+   "licence": "Extended Use (IP Restricted) \u2014 record only, licences do not decide inclusion (user ruling 2026-12-10)",
+   "objects": [
+    "dani_vega_earrings"
+   ],
+   "reskin_variants": 0,
+   "team_kit_variant": false,
+   "fitted_bodies": [
+    "dani_vega"
+   ],
+   "fitted_state": "fitted_original",
+   "sports": [
+    "casual"
+   ],
+   "sport_default_for": []
+  },
+  {
+   "id": "attire:dani_vega:bra",
+   "name": "dani_vega_bra",
+   "slot": "bras_tops",
+   "kind": "attire_piece",
+   "attire_kind": "source",
+   "girl": "dani_vega",
+   "girl_name": "Dani Vega",
+   "maker": "Mr shub (fan-made character, RenderHub)",
+   "source": "league/data/attires/dani_vega.json piece_library (her own library; source file: ~/workspace/goals/xxxsl-women-s-sports-league-game/hidden_files/renderhub-2026-12-11/files/dani_vega_mr_shub.zip (claimed FREE on RenderHub 2026-12-11; renamed outputs dani_vega, never shipped under the source character name))",
+   "licence": "Extended Use (IP Restricted) \u2014 record only, licences do not decide inclusion (user ruling 2026-12-10)",
+   "objects": [
+    "dani_vega_bra"
+   ],
+   "reskin_variants": 0,
+   "team_kit_variant": false,
+   "fitted_bodies": [
+    "dani_vega"
+   ],
+   "fitted_state": "fitted_original",
+   "sports": [
+    "casual"
+   ],
+   "sport_default_for": []
+  },
+  {
+   "id": "attire:dani_vega:panties",
+   "name": "dani_vega_panties",
+   "slot": "underwear",
+   "kind": "attire_piece",
+   "attire_kind": "source",
+   "girl": "dani_vega",
+   "girl_name": "Dani Vega",
+   "maker": "Mr shub (fan-made character, RenderHub)",
+   "source": "league/data/attires/dani_vega.json piece_library (her own library; source file: ~/workspace/goals/xxxsl-women-s-sports-league-game/hidden_files/renderhub-2026-12-11/files/dani_vega_mr_shub.zip (claimed FREE on RenderHub 2026-12-11; renamed outputs dani_vega, never shipped under the source character name))",
+   "licence": "Extended Use (IP Restricted) \u2014 record only, licences do not decide inclusion (user ruling 2026-12-10)",
+   "objects": [
+    "dani_vega_panties"
+   ],
+   "reskin_variants": 0,
+   "team_kit_variant": false,
+   "fitted_bodies": [
+    "dani_vega"
    ],
    "fitted_state": "fitted_original",
    "sports": [
@@ -8558,11 +8734,183 @@
     "soccer"
    ],
    "sport_default_for": []
+  },
+  {
+   "id": "g9-sexy-pleated-swimsuit",
+   "name": "Sexy Pleated Swimsuit (Genesis 9)",
+   "maker": "zer",
+   "slot": "outfits",
+   "kind": "g9_outfit",
+   "licence": "RenderHub free download 2026-12-11 (licence record-only; licences do not decide inclusion)",
+   "source": "sexy_pleated_swimsuit_outfit_for_genesis_9.zip sha256 02c2de359f7f2f5b79d29837e8e9514fb2b9821786484ea3f55cd7e05f983b29; wearable: zer Pleated swimsuit G9.duf + 25 material presets, 122 .dsf, 62 textures",
+   "target_base": "Genesis 9",
+   "fit_note": "Genesis 9 outfit piece; Genesis 9 base not yet fetched, so not fitted to any girl and no mesh-on-pilot proof exists. Fit job starts when the G9 base lands.",
+   "fitted_bodies": [],
+   "fitted_state": "pending_genesis9_base_not_fitted",
+   "sports": [
+    "swimming"
+   ],
+   "sport_default_for": []
+  },
+  {
+   "id": "g9-trainee-shirt",
+   "name": "Trainee Shirt (Genesis 9)",
+   "maker": "KuraiKya",
+   "slot": "bras_tops",
+   "kind": "g9_outfit",
+   "licence": "RenderHub free download 2026-12-11 (licence record-only; licences do not decide inclusion)",
+   "source": "trainee_outfit_for_genesis_9_freebie.zip sha256 b291525ebaf20337ee4310d802dccfa99ded3603138056d9edef09c8259c5724; wearable: Trainee Shirt.duf (set also has Load All preset)",
+   "target_base": "Genesis 9",
+   "fit_note": "Genesis 9 outfit piece; Genesis 9 base not yet fetched, so not fitted to any girl and no mesh-on-pilot proof exists. Fit job starts when the G9 base lands.",
+   "fitted_bodies": [],
+   "fitted_state": "pending_genesis9_base_not_fitted",
+   "sports": [
+    "all_sport"
+   ],
+   "sport_default_for": []
+  },
+  {
+   "id": "g9-trainee-jeans",
+   "name": "Trainee Jeans (Genesis 9)",
+   "maker": "KuraiKya",
+   "slot": "pants",
+   "kind": "g9_outfit",
+   "licence": "RenderHub free download 2026-12-11 (licence record-only; licences do not decide inclusion)",
+   "source": "trainee_outfit_for_genesis_9_freebie.zip; wearable: Trainee Jeans.duf",
+   "target_base": "Genesis 9",
+   "fit_note": "Genesis 9 outfit piece; Genesis 9 base not yet fetched, so not fitted to any girl and no mesh-on-pilot proof exists. Fit job starts when the G9 base lands.",
+   "fitted_bodies": [],
+   "fitted_state": "pending_genesis9_base_not_fitted",
+   "sports": [
+    "all_sport"
+   ],
+   "sport_default_for": []
+  },
+  {
+   "id": "g9-trainee-sneakers",
+   "name": "Trainee Sneakers (Genesis 9)",
+   "maker": "KuraiKya",
+   "slot": "footwear",
+   "kind": "g9_outfit",
+   "licence": "RenderHub free download 2026-12-11 (licence record-only; licences do not decide inclusion)",
+   "source": "trainee_outfit_for_genesis_9_freebie.zip; wearable: Trainee Sneakers.duf",
+   "target_base": "Genesis 9",
+   "fit_note": "Genesis 9 outfit piece; Genesis 9 base not yet fetched, so not fitted to any girl and no mesh-on-pilot proof exists. Fit job starts when the G9 base lands.",
+   "fitted_bodies": [],
+   "fitted_state": "pending_genesis9_base_not_fitted",
+   "sports": [
+    "all_sport"
+   ],
+   "sport_default_for": []
+  },
+  {
+   "id": "g9-trainee-suspenders",
+   "name": "Trainee Suspenders (Genesis 9)",
+   "maker": "KuraiKya",
+   "slot": "torso_accessories",
+   "kind": "g9_outfit",
+   "licence": "RenderHub free download 2026-12-11 (licence record-only; licences do not decide inclusion)",
+   "source": "trainee_outfit_for_genesis_9_freebie.zip; wearable: Trainee Supenders.duf (maker spelling)",
+   "target_base": "Genesis 9",
+   "fit_note": "Genesis 9 outfit piece; Genesis 9 base not yet fetched, so not fitted to any girl and no mesh-on-pilot proof exists. Fit job starts when the G9 base lands.",
+   "fitted_bodies": [],
+   "fitted_state": "pending_genesis9_base_not_fitted",
+   "sports": [
+    "all_sport"
+   ],
+   "sport_default_for": []
+  },
+  {
+   "id": "g9-london-streetwear-tanktop",
+   "name": "London Streetwear TankTop (Genesis 9)",
+   "maker": "KuraiKya",
+   "slot": "bras_tops",
+   "kind": "g9_outfit",
+   "licence": "RenderHub free download 2026-12-11 (licence record-only; licences do not decide inclusion)",
+   "source": "london_streetwear_outfit_for_genesis_9.zip sha256 491a6b9d0587b3a33e1395f6f31c1f5798745a27407c10956788f05635c0266e (nested My Library.zip); wearable: London Streetwear TankTop.duf (set also has Load All preset)",
+   "target_base": "Genesis 9",
+   "fit_note": "Genesis 9 outfit piece; Genesis 9 base not yet fetched, so not fitted to any girl and no mesh-on-pilot proof exists. Fit job starts when the G9 base lands.",
+   "fitted_bodies": [],
+   "fitted_state": "pending_genesis9_base_not_fitted",
+   "sports": [
+    "casual"
+   ],
+   "sport_default_for": []
+  },
+  {
+   "id": "g9-london-streetwear-pants",
+   "name": "London Streetwear Pants (Genesis 9)",
+   "maker": "KuraiKya",
+   "slot": "pants",
+   "kind": "g9_outfit",
+   "licence": "RenderHub free download 2026-12-11 (licence record-only; licences do not decide inclusion)",
+   "source": "london_streetwear_outfit_for_genesis_9.zip; wearable: London Streetwear Pants.duf",
+   "target_base": "Genesis 9",
+   "fit_note": "Genesis 9 outfit piece; Genesis 9 base not yet fetched, so not fitted to any girl and no mesh-on-pilot proof exists. Fit job starts when the G9 base lands.",
+   "fitted_bodies": [],
+   "fitted_state": "pending_genesis9_base_not_fitted",
+   "sports": [
+    "casual"
+   ],
+   "sport_default_for": []
+  },
+  {
+   "id": "g9-london-streetwear-shoes",
+   "name": "London Streetwear Shoes (Genesis 9)",
+   "maker": "KuraiKya",
+   "slot": "footwear",
+   "kind": "g9_outfit",
+   "licence": "RenderHub free download 2026-12-11 (licence record-only; licences do not decide inclusion)",
+   "source": "london_streetwear_outfit_for_genesis_9.zip; wearable: London Streetwear Shoes.duf",
+   "target_base": "Genesis 9",
+   "fit_note": "Genesis 9 outfit piece; Genesis 9 base not yet fetched, so not fitted to any girl and no mesh-on-pilot proof exists. Fit job starts when the G9 base lands.",
+   "fitted_bodies": [],
+   "fitted_state": "pending_genesis9_base_not_fitted",
+   "sports": [
+    "casual"
+   ],
+   "sport_default_for": []
+  },
+  {
+   "id": "g9-kathy-tai-chi-top-materials",
+   "name": "Kathy Tai Chi Top materials x5 (Genesis 9 addon, no geometry)",
+   "maker": "KuraiKya",
+   "slot": "bras_tops",
+   "kind": "g9_outfit",
+   "licence": "RenderHub free download 2026-12-11 (licence record-only; licences do not decide inclusion)",
+   "source": "kathy_tai_chi_outfit_for_genesis_9_addon.zip sha256 388e70f4827335e5cba485acc833b8934a44638746c087998038c74dedd2ce0f; Material/Top Default Top 01 + Material 02-05 .duf + textures only, ZERO .dsf geometry in zip",
+   "target_base": "Genesis 9",
+   "fit_note": "ADDON materials only: the Kathy Tai Chi base outfit geometry is NOT in this zip (confirmed by listing, zero .dsf) and its presence elsewhere is unconfirmed. Genesis 9 outfit piece; Genesis 9 base not yet fetched, so not fitted to any girl and no mesh-on-pilot proof exists. Fit job starts when the G9 base lands.",
+   "fitted_bodies": [],
+   "fitted_state": "pending_genesis9_base_not_fitted",
+   "sports": [
+    "casual"
+   ],
+   "sport_default_for": []
+  },
+  {
+   "id": "g9-kathy-tai-chi-pants-materials",
+   "name": "Kathy Tai Chi Pants materials x5 (Genesis 9 addon, no geometry)",
+   "maker": "KuraiKya",
+   "slot": "pants",
+   "kind": "g9_outfit",
+   "licence": "RenderHub free download 2026-12-11 (licence record-only; licences do not decide inclusion)",
+   "source": "kathy_tai_chi_outfit_for_genesis_9_addon.zip; Material/Pants Default Pants 01 + Material 02-05 .duf + textures only, ZERO .dsf geometry in zip",
+   "target_base": "Genesis 9",
+   "fit_note": "ADDON materials only: the Kathy Tai Chi base outfit geometry is NOT in this zip (confirmed by listing, zero .dsf) and its presence elsewhere is unconfirmed. Genesis 9 outfit piece; Genesis 9 base not yet fetched, so not fitted to any girl and no mesh-on-pilot proof exists. Fit job starts when the G9 base lands.",
+   "fitted_bodies": [],
+   "fitted_state": "pending_genesis9_base_not_fitted",
+   "sports": [
+    "casual"
+   ],
+   "sport_default_for": []
   }
  ],
  "by_slot": {
   "bras_tops": [
    "attire:caldreth:outfit_top_material_set",
+   "attire:dani_vega:top",
+   "attire:dani_vega:bra",
    "attire:frieren:shirt",
    "attire:frieren:top_shirt",
    "attire:katarin:top",
@@ -8608,7 +8956,10 @@
    "attire:yennefer:yennefer_mystique_bra_bows",
    "attire:yennefer:yennefer_mystique_corset_choker",
    "attire:yennefer:yennefer_wild_bra",
-   "attire:yennefer:yennefer_wolfsbane_bra"
+   "attire:yennefer:yennefer_wolfsbane_bra",
+   "g9-trainee-shirt",
+   "g9-london-streetwear-tanktop",
+   "g9-kathy-tai-chi-top-materials"
   ],
   "outfits": [
    "attire:caldreth:outfit_skirt_material_set",
@@ -8629,10 +8980,12 @@
    "attire:valentina:valentina_outfit_dress",
    "attire:valentina:valentina_outfit_ring",
    "attire:yennefer:yennefer_dlc_skirt",
-   "attire:yennefer:yennefer_elementa_outfit"
+   "attire:yennefer:yennefer_elementa_outfit",
+   "g9-sexy-pleated-swimsuit"
   ],
   "underwear": [
    "attire:caldreth:outfit_panties_material_set",
+   "attire:dani_vega:panties",
    "attire:laura:la_panty",
    "attire:laura:lb_panty",
    "attire:lilith:lilith_loincloth",
@@ -8654,6 +9007,7 @@
   ],
   "footwear": [
    "attire:caldreth:outfit_boots_material_set",
+   "attire:dani_vega:shoes",
    "attire:frieren:boots",
    "attire:katarin:boots_fluff_left",
    "attire:katarin:boots_fluff_right",
@@ -8683,7 +9037,9 @@
    "attire:yennefer:yennefer_elementa_boots",
    "attire:yennefer:yennefer_fire_mage_boots",
    "attire:yennefer:yennefer_bondage_cuff_ll_mesh",
-   "attire:yennefer:yennefer_bondage_cuff_rl_mesh"
+   "attire:yennefer:yennefer_bondage_cuff_rl_mesh",
+   "g9-trainee-sneakers",
+   "g9-london-streetwear-shoes"
   ],
   "arm_sleeves": [
    "attire:caldreth:outfit_arms_material_set",
@@ -8699,25 +9055,26 @@
    "attire:mei:default_arms",
    "attire:menat:menat_arm_shaw"
   ],
-  "pants": [
-   "attire:frieren:pants",
-   "attire:gerudo_3:pants_bf_mt_cloth",
-   "attire:gerudo_4:pants_bf_mt_cloth_001",
-   "attire:gerudo_5:pants_bf_mt_cloth_002",
-   "attire:katarin:pants",
-   "attire:laura:l_pants",
-   "attire:marisa:1_pants",
-   "attire:marisa:2_trousers",
-   "attire:master_raven:t7_master_raven_suit_outfit_lower",
-   "attire:master_raven:t7_master_raven_futuristic_outfit_lower",
-   "attire:mei:default_pants",
-   "attire:menat:menat_suit_bottom1",
-   "attire:roku:pending_pants",
-   "attire:yennefer:yennefer_classic_pants",
-   "attire:yennefer:yennefer_destiny_pants",
-   "attire:yennefer:yennefer_extras_leather_pants"
+  "shorts": [
+   "attire:dani_vega:shorts",
+   "attire:laura:la_short",
+   "attire:lucia_hobossy:shortsjeans",
+   "attire:lucia_sk1p:shorts",
+   "attire:mandy:shortsjeans_fr1_004_regular_mw_high_full_geom00_0",
+   "attire:mei:gym_shorts",
+   "attire:mei:pajamas_shorts",
+   "attire:vicki:shortsjeans",
+   "attire:yennefer:yennefer_fire_mage_shorts",
+   "attire:yennefer:yennefer_extras_leather_shorts"
+  ],
+  "headwear": [
+   "attire:dani_vega:bandana",
+   "attire:lilith:lilith_veil_head",
+   "attire:lucia_sk1p:bandana",
+   "attire:yennefer:yennefer_extras_prisoner_hood"
   ],
   "head_accessories": [
+   "attire:dani_vega:earrings",
    "attire:frieren:earrings_l",
    "attire:frieren:earrings_r",
    "attire:gerudo_1:circlet_jewelry_2_mt_gem2",
@@ -8753,6 +9110,27 @@
    "attire:vicki:piercing",
    "attire:vicki:spects",
    "attire:vicki:piercingsmulti"
+  ],
+  "pants": [
+   "attire:frieren:pants",
+   "attire:gerudo_3:pants_bf_mt_cloth",
+   "attire:gerudo_4:pants_bf_mt_cloth_001",
+   "attire:gerudo_5:pants_bf_mt_cloth_002",
+   "attire:katarin:pants",
+   "attire:laura:l_pants",
+   "attire:marisa:1_pants",
+   "attire:marisa:2_trousers",
+   "attire:master_raven:t7_master_raven_suit_outfit_lower",
+   "attire:master_raven:t7_master_raven_futuristic_outfit_lower",
+   "attire:mei:default_pants",
+   "attire:menat:menat_suit_bottom1",
+   "attire:roku:pending_pants",
+   "attire:yennefer:yennefer_classic_pants",
+   "attire:yennefer:yennefer_destiny_pants",
+   "attire:yennefer:yennefer_extras_leather_pants",
+   "g9-trainee-jeans",
+   "g9-london-streetwear-pants",
+   "g9-kathy-tai-chi-pants-materials"
   ],
   "unclassified": [
    "attire:gerudo_1:acce_parts_mt_metal_alpha",
@@ -8792,7 +9170,8 @@
    "attire:roku:pending_shibari",
    "attire:yennefer:yennefer_dlc_belt",
    "attire:yennefer:yennefer_elementa_belt",
-   "attire:yennefer:yennefer_bondage_bodyharness"
+   "attire:yennefer:yennefer_bondage_bodyharness",
+   "g9-trainee-suspenders"
   ],
   "weapons": [
    "attire:gerudo_1:sword_l_mt_sword",
@@ -8854,17 +9233,6 @@
    "attire:yennefer:yennefer_bondage_cuff_la_mesh",
    "attire:yennefer:yennefer_bondage_cuff_ra_mesh"
   ],
-  "shorts": [
-   "attire:laura:la_short",
-   "attire:lucia_hobossy:shortsjeans",
-   "attire:lucia_sk1p:shorts",
-   "attire:mandy:shortsjeans_fr1_004_regular_mw_high_full_geom00_0",
-   "attire:mei:gym_shorts",
-   "attire:mei:pajamas_shorts",
-   "attire:vicki:shortsjeans",
-   "attire:yennefer:yennefer_fire_mage_shorts",
-   "attire:yennefer:yennefer_extras_leather_shorts"
-  ],
   "upper_body_accessories": [
    "attire:lilith:lilith_shoulderpads",
    "attire:lilith:lilith_veil_shoulders",
@@ -8872,11 +9240,6 @@
    "attire:master_raven:t7_master_raven_main_outfit_right_shoulder_guard",
    "attire:yennefer:yennefer_dlc_feathers",
    "attire:yennefer:yennefer_destiny_shoulder_guard"
-  ],
-  "headwear": [
-   "attire:lilith:lilith_veil_head",
-   "attire:lucia_sk1p:bandana",
-   "attire:yennefer:yennefer_extras_prisoner_hood"
   ],
   "gloves": [
    "attire:marisa:1_gloves",
@@ -8969,6 +9332,13 @@
    "attire:caldreth:outfit_panties_material_set",
    "attire:caldreth:outfit_boots_material_set",
    "attire:caldreth:outfit_arms_material_set",
+   "attire:dani_vega:top",
+   "attire:dani_vega:shorts",
+   "attire:dani_vega:shoes",
+   "attire:dani_vega:bandana",
+   "attire:dani_vega:earrings",
+   "attire:dani_vega:bra",
+   "attire:dani_vega:panties",
    "attire:frieren:dress",
    "attire:frieren:shirt",
    "attire:frieren:top_shirt",
@@ -9261,7 +9631,12 @@
    "attire:yennefer:yennefer_bondage_cuff_ll_mesh",
    "attire:yennefer:yennefer_bondage_cuff_rl_mesh",
    "attire:yennefer:yennefer_bondage_ball_gag",
-   "attire:yennefer:yennefer_bondage_blindfold"
+   "attire:yennefer:yennefer_bondage_blindfold",
+   "g9-london-streetwear-tanktop",
+   "g9-london-streetwear-pants",
+   "g9-london-streetwear-shoes",
+   "g9-kathy-tai-chi-top-materials",
+   "g9-kathy-tai-chi-pants-materials"
   ],
   "all_sport": [
    "attire:mei:gym_top",
@@ -9293,7 +9668,11 @@
    "component:sy-big-booty-g9",
    "component:sy200-g8",
    "component:sy200-g9",
-   "component:torso-uvs-ae"
+   "component:torso-uvs-ae",
+   "g9-trainee-shirt",
+   "g9-trainee-jeans",
+   "g9-trainee-sneakers",
+   "g9-trainee-suspenders"
   ],
   "soccer": [
    "attire:yennefer:yennefer_destiny_shin_guard",
@@ -9307,6 +9686,9 @@
   ],
   "basketball": [
    "cgt-knee-pads"
+  ],
+  "swimming": [
+   "g9-sexy-pleated-swimsuit"
   ]
  }
 }

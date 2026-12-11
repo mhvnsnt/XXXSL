@@ -4552,6 +4552,96 @@
      "meshes": 0
     }
    ]
+  },
+  {
+   "slug": "dani_vega",
+   "bjj": {
+    "belt": "White",
+    "stripes": 0,
+    "gi_wins": 0,
+    "gi_losses": 0,
+    "note": "Gi rank for gi play only (BJJ_GI_SYSTEM.md). Belts are fought for; every girl starts white belt."
+   },
+   "display_name": "Dani Vega",
+   "identity": {
+    "league_name": "Dani Vega",
+    "team": "OPEN \u2014 free agent (boss pick)",
+    "archetype": "",
+    "description": "",
+    "basketball_position": "Bench",
+    "football_position": "Bench (all-rounder)",
+    "notes": "SIGNED as free agent 2026-12-11 per boss order (claimed FREE on RenderHub, maker Mr shub; her name is Dani Vega); team assignment OPEN (boss pick). DEFAULT-CAPABLE file-proven: G8F body 18,291 v, 120 shape keys (119 morph targets in GLB), Genitalia+Anus material slots with gens textures on second UV, 329-bone rig; top/bra/shorts/panties/shoes/bandana/earrings separate removable pieces. GLB wired: models/dani_vega.glb (D0 bare body + hair) + models/attires/dani_vega_attires.glb. Licence Extended Use (IP Restricted), record only."
+   },
+   "display": {
+    "placeholder_color": [
+     0.3,
+     0.3,
+     0.35,
+     1.0
+    ],
+    "portrait": "res://models/dani_vega_portrait.png"
+   },
+   "model": {
+    "glb": "res://models/dani_vega.glb",
+    "portrait": "res://models/dani_vega_portrait.png",
+    "height_m": 1.777,
+    "bones": 329,
+    "manifest": "res://models/manifests/dani_vega.json"
+   },
+   "stats": {
+    "core": {},
+    "core_source": "none on file",
+    "derived": {},
+    "fight_layer": {}
+   },
+   "moveset": {
+    "format": "fighter3d CharacterData + league grapple_graph (situational slots per STATS_SYSTEM.md Part 5/6)",
+    "fighter3d_character": "dani_vega",
+    "character_file": "res://modules/fighter3d/data/characters/dani_vega.tres",
+    "moves": [],
+    "grapple_graph": "res://league/grapple_graph.json"
+   },
+   "morphs": {
+    "source": "own GLB shape keys (source-first, MORPH_STANDARD.md)",
+    "targets_in_glb": 119,
+    "user_dials": 119,
+    "pose_correctives_engine_driven": 0,
+    "shape_keys_in_source": 120,
+    "regions_with_dials": [
+     "anatomy",
+     "butt_glutes",
+     "chest_breasts",
+     "full_body",
+     "other"
+    ],
+    "map": "res://league/data/morph_map.json#dani_vega"
+   },
+   "outfits": [
+    {
+     "id": "default",
+     "label": "As-exported outfit",
+     "source": "glb",
+     "meshes": 4
+    },
+    {
+     "id": "sports_kit",
+     "label": "Team sports kit",
+     "source": "planned layer (UNIFORMS_FULL.md)",
+     "meshes": 0
+    },
+    {
+     "id": "bikini",
+     "label": "Bikini layer",
+     "source": "planned layer (BIKINI_NUDE_LAYERS.md)",
+     "meshes": 0
+    },
+    {
+     "id": "nude",
+     "label": "Nude layer",
+     "source": "planned layer (BIKINI_NUDE_LAYERS.md)",
+     "meshes": 0
+    }
+   ]
   }
  ]
 }

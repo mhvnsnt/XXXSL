@@ -6,7 +6,24 @@
   "label": "Eirie (Genesis 8 pilot)",
   "model": "res://models/creator_pilot_eirie.glb",
   "base": "Genesis 8 Female",
-  "skin_note": "Pilot skin is Eirie skin; template presets change shape, while iris/hair/lash swaps are separate slots."
+  "skin_note": "Pilot skin is Eirie skin; template presets change shape, while iris/hair/lash swaps are separate slots.",
+  "default_recipe": {
+   "_about": "Eirie's authored look, user order 2026-12-10: 'Keep this body' + 'Give Eirie this face and hair tho'. Body unchanged; Nanami face, red Toulouse hair, blue iris, dramatic lashes. Creator screen startup and game-spawn authored profile both use this.",
+   "recipe_version": 1,
+   "name": "Eirie",
+   "pilot": "eirie",
+   "template_body": "eirie",
+   "template_face": "nanami",
+   "template_body_strength": 1.0,
+   "template_face_strength": 1.0,
+   "face_sliders": {},
+   "body_sliders": {},
+   "swaps": {
+    "iris": "blue",
+    "lashes": "dramatic",
+    "hair": "toulouse_red"
+   }
+  }
  },
  "template_bodies": [
   {
@@ -52,9 +69,11 @@
  ],
  "template_faces": [
   {
-   "id": "eirie",
-   "label": "Eirie",
-   "key": "tpl_face_eirie"
+   "id": "eirie_original_face",
+   "label": "Eirie — original face",
+   "key": "tpl_face_eirie",
+   "piece_file": "league/data/template_pieces/eirie_original_face.json",
+   "note": "Eirie's original face, saved as a named selectable template piece (user rule 2026-12-10: swapped-out originals are never lost). Nanami face is her default; this stays selectable and usable on other models."
   },
   {
    "id": "arzu",
@@ -474,12 +493,13 @@
   "iris": [
    {
     "id": "authored",
-    "label": "Authored iris",
+    "label": "Eirie — original iris",
     "tint": [
      1,
      1,
      1
-    ]
+    ],
+    "piece_file": "league/data/template_pieces/eirie_original_iris.json"
    },
    {
     "id": "amber",
@@ -530,8 +550,9 @@
   "lashes": [
    {
     "id": "natural",
-    "label": "Natural",
-    "morphs": {}
+    "label": "Eirie — original lashes (natural)",
+    "morphs": {},
+    "piece_file": "league/data/template_pieces/eirie_original_lashes.json"
    },
    {
     "id": "curled",
@@ -568,16 +589,17 @@
   "hair": [
    {
     "id": "toulouse_authored",
-    "label": "Toulouse \u2014 authored",
+    "label": "Eirie — original hair (Toulouse authored)",
     "tint": [
      1,
      1,
      1
-    ]
+    ],
+    "piece_file": "league/data/template_pieces/eirie_original_hair.json"
    },
    {
     "id": "toulouse_brunette",
-    "label": "Toulouse \u2014 brunette",
+    "label": "Toulouse — brunette",
     "tint": [
      0.42,
      0.25,
@@ -586,7 +608,7 @@
    },
    {
     "id": "toulouse_black",
-    "label": "Toulouse \u2014 black",
+    "label": "Toulouse — black",
     "tint": [
      0.12,
      0.11,
@@ -595,7 +617,7 @@
    },
    {
     "id": "toulouse_red",
-    "label": "Toulouse \u2014 red",
+    "label": "Toulouse — red",
     "tint": [
      0.95,
      0.32,
@@ -604,7 +626,7 @@
    },
    {
     "id": "toulouse_platinum",
-    "label": "Toulouse \u2014 platinum",
+    "label": "Toulouse — platinum",
     "tint": [
      1.25,
      1.18,

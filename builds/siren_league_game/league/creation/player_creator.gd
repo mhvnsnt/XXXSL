@@ -22,13 +22,17 @@ var _dial_targets: Dictionary = {} # morph name -> [[MeshInstance3D, blend_shape
 var _mesh_by_name: Dictionary = {}
 var _material_surfaces: Dictionary = {} # slot -> [[MeshInstance3D, surface, original_material], ...]
 
+# Eirie's authored look (user order 2026-12-10): "Keep this body" +
+# "Give Eirie this face and hair tho" — her body unchanged at full
+# strength, Nanami face template at full strength, red Toulouse hair,
+# blue iris, dramatic lashes.
 var _template_body := "eirie"
-var _template_face := "eirie"
+var _template_face := "nanami"
 var _template_body_strength := 1.0
 var _template_face_strength := 1.0
 var _face_values: Dictionary = {}
 var _body_values: Dictionary = {}
-var _swaps := {"iris": "authored", "lashes": "natural", "hair": "toulouse_authored"}
+var _swaps := {"iris": "blue", "lashes": "dramatic", "hair": "toulouse_red"}
 var _slider_controls: Dictionary = {}
 var _template_body_picker: OptionButton
 var _template_face_picker: OptionButton
@@ -46,7 +50,7 @@ func _ready() -> void:
 	_apply_all()
 	_load_recipes()
 	_refresh_recipe_picker()
-	_set_status("Pilot ready: Eirie template body + face. Slider work stays on top when templates change.")
+	_set_status("Pilot ready: Eirie's body kept, Nanami face, red Toulouse hair, blue iris, dramatic lashes. Slider work stays on top when templates change.")
 
 func _load_json(path: String) -> Dictionary:
 	if not FileAccess.file_exists(path):
@@ -494,6 +498,10 @@ func set_template_body(id: String) -> void:
 	_set_status("Body template: %s. Body slider offsets kept on top." % id.capitalize())
 
 func set_template_face(id: String) -> void:
+	# Eirie's original face is the named template piece
+	# eirie_original_face; old recipes saying "eirie" still resolve.
+	if id == "eirie":
+		id = "eirie_original_face"
 	_template_face = id
 	_apply_templates()
 	_sync_picker(_template_face_picker, id)
@@ -594,7 +602,9 @@ func load_recipe(recipe_name: String) -> bool:
 		_set_status("Recipe not found: " + recipe_name)
 		return false
 	_template_body = String(recipe.get("template_body", "eirie"))
-	_template_face = String(recipe.get("template_face", "eirie"))
+	_template_face = String(recipe.get("template_face", "nanami"))
+	if _template_face == "eirie":
+		_template_face = "eirie_original_face"
 	_template_body_strength = float(recipe.get("template_body_strength", 1.0))
 	_template_face_strength = float(recipe.get("template_face_strength", 1.0))
 	_face_values = (recipe.get("face_sliders", {}) as Dictionary).duplicate()

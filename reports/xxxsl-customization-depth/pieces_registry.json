@@ -1,0 +1,571 @@
+{
+ "date": "2026-12-11",
+ "standard": "Every gear piece separate swappable piece: source base kept exact, reskinned versions, no-colour base for recoloring, decal/logo zones, colourway slots. WWE 2K style and deeper.",
+ "piece_count": 8,
+ "pieces": [
+  {
+   "id": "helmet_football_cgtrader_full",
+   "name": "Football Helmet",
+   "slot": "helmets",
+   "sport": "football",
+   "source": "CGTrader free sports/equipment",
+   "price": "FREE",
+   "picture": "https://media.cgtrader.com/variants/U37rcbhGi1WhR9cYCYGbXd2T/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/Football%20Helmet.jpg",
+   "fit_state": "archive_verified_fbx_obj_pbr_1k_2k_4k_not_fitted",
+   "swappable": true,
+   "variants": {
+    "source_base": {
+     "description": "generic base exactly as it came from source, never overwritten",
+     "state": "held"
+    },
+    "reskinned": [
+     {
+      "name": "team_home",
+      "state": "defined_not_baked"
+     },
+     {
+      "name": "team_away",
+      "state": "defined_not_baked"
+     },
+     {
+      "name": "blackout",
+      "state": "defined_not_baked"
+     },
+     {
+      "name": "whiteout",
+      "state": "defined_not_baked"
+     },
+     {
+      "name": "chrome",
+      "state": "defined_not_baked"
+     }
+    ],
+    "no_colour_base": {
+     "description": "desaturated/white albedo + mask zones so player colour multiplies cleanly in game",
+     "state": "defined_not_baked",
+     "method": "keep AO/normal/roughness/metallic, replace BaseColor with neutral + zone mask (R=primary,G=secondary,B=accent,A=decal)"
+    }
+   },
+   "colourway_slots": [
+    {
+     "slot": "primary",
+     "recolorable": true
+    },
+    {
+     "slot": "secondary",
+     "recolorable": true
+    },
+    {
+     "slot": "accent",
+     "recolorable": true
+    },
+    {
+     "slot": "trim",
+     "recolorable": true
+    }
+   ],
+   "decal_logo_zones": [
+    {
+     "zone": "shell_left",
+     "use": "team logo"
+    },
+    {
+     "zone": "shell_right",
+     "use": "team logo mirrored"
+    },
+    {
+     "zone": "front_bumper",
+     "use": "wordmark/number"
+    },
+    {
+     "zone": "rear_bumper",
+     "use": "number/name"
+    },
+    {
+     "zone": "stripe_center",
+     "use": "stripe pattern"
+    }
+   ],
+   "material_controls": [
+    "colour HSV/hex",
+    "finish gloss/matte/metallic/pearlescent",
+    "pattern overlay",
+    "sticker/decal layers with position/size/rotation/skew/transparency",
+    "mirror L/R toggle"
+   ],
+   "notes": "PBR BaseColor/Normal/Roughness/Metallic/AO/Opacity at 1K/2K/4K verified in archive."
+  },
+  {
+   "id": "helmet_american_football_cgtrader",
+   "name": "American Football Helmet",
+   "slot": "helmets",
+   "sport": "football",
+   "source": "CGTrader free sports/equipment",
+   "price": "FREE",
+   "picture": "https://media.cgtrader.com/variants/Rzd3CWTYDe73Mnf22mML9wCL/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/helmet2.jpg",
+   "fit_state": "obj_verified_branding_retexture_needed_not_fitted",
+   "swappable": true,
+   "variants": {
+    "source_base": {
+     "description": "generic base exactly as it came from source, never overwritten",
+     "state": "held"
+    },
+    "reskinned": [
+     {
+      "name": "team_home",
+      "state": "defined_not_baked"
+     },
+     {
+      "name": "team_away",
+      "state": "defined_not_baked"
+     },
+     {
+      "name": "blackout",
+      "state": "defined_not_baked"
+     },
+     {
+      "name": "whiteout",
+      "state": "defined_not_baked"
+     }
+    ],
+    "no_colour_base": {
+     "description": "desaturated/white albedo + mask zones so player colour multiplies cleanly in game",
+     "state": "defined_not_baked",
+     "method": "keep AO/normal/roughness/metallic, replace BaseColor with neutral + zone mask (R=primary,G=secondary,B=accent,A=decal)"
+    }
+   },
+   "colourway_slots": [
+    {
+     "slot": "primary",
+     "recolorable": true
+    },
+    {
+     "slot": "secondary",
+     "recolorable": true
+    },
+    {
+     "slot": "accent",
+     "recolorable": true
+    },
+    {
+     "slot": "trim",
+     "recolorable": true
+    }
+   ],
+   "decal_logo_zones": [
+    {
+     "zone": "shell_left",
+     "use": "team logo"
+    },
+    {
+     "zone": "shell_right",
+     "use": "team logo mirrored"
+    },
+    {
+     "zone": "front_bumper",
+     "use": "wordmark"
+    }
+   ],
+   "material_controls": [
+    "colour HSV/hex",
+    "finish gloss/matte/metallic/pearlescent",
+    "pattern overlay",
+    "sticker/decal layers with position/size/rotation/skew/transparency",
+    "mirror L/R toggle"
+   ],
+   "notes": "Branded source filename; retexture to no-colour base first."
+  },
+  {
+   "id": "goggles_deluxe_swimming",
+   "name": "Deluxe Swimming Goggles",
+   "slot": "goggles",
+   "sport": "swimming",
+   "source": "CGTrader free",
+   "price": "FREE",
+   "picture": "https://media.cgtrader.com/variants/6XuNLz2i5WXq5MwFSokB2T3p/a26e47dab5f2d22c43d6c5ce4b4b46ecc30c70918878397cba1a10c1e35d7bfc/Preview%201.jpg",
+   "fit_state": "downloaded_not_fitted",
+   "swappable": true,
+   "variants": {
+    "source_base": {
+     "description": "generic base exactly as it came from source, never overwritten",
+     "state": "held"
+    },
+    "reskinned": [
+     {
+      "name": "team_home",
+      "state": "defined_not_baked"
+     },
+     {
+      "name": "blackout",
+      "state": "defined_not_baked"
+     },
+     {
+      "name": "neon",
+      "state": "defined_not_baked"
+     }
+    ],
+    "no_colour_base": {
+     "description": "desaturated/white albedo + mask zones so player colour multiplies cleanly in game",
+     "state": "defined_not_baked",
+     "method": "keep AO/normal/roughness/metallic, replace BaseColor with neutral + zone mask (R=primary,G=secondary,B=accent,A=decal)"
+    }
+   },
+   "colourway_slots": [
+    {
+     "slot": "primary",
+     "recolorable": true
+    },
+    {
+     "slot": "secondary",
+     "recolorable": true
+    },
+    {
+     "slot": "accent",
+     "recolorable": true
+    },
+    {
+     "slot": "trim",
+     "recolorable": true
+    }
+   ],
+   "decal_logo_zones": [
+    {
+     "zone": "strap",
+     "use": "logo/text"
+    },
+    {
+     "zone": "lens_frame",
+     "use": "accent colour"
+    }
+   ],
+   "material_controls": [
+    "colour HSV/hex",
+    "finish gloss/matte/metallic/pearlescent",
+    "pattern overlay",
+    "sticker/decal layers with position/size/rotation/skew/transparency",
+    "mirror L/R toggle"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "goggles_swim_lunettes",
+   "name": "Swim goggles (lunettes de bain)",
+   "slot": "goggles",
+   "sport": "swimming",
+   "source": "CGTrader free",
+   "price": "FREE",
+   "picture": null,
+   "fit_state": "fbx_downloaded_not_fitted",
+   "swappable": true,
+   "variants": {
+    "source_base": {
+     "description": "generic base exactly as it came from source, never overwritten",
+     "state": "held"
+    },
+    "reskinned": [
+     {
+      "name": "team_home",
+      "state": "defined_not_baked"
+     },
+     {
+      "name": "blackout",
+      "state": "defined_not_baked"
+     }
+    ],
+    "no_colour_base": {
+     "description": "desaturated/white albedo + mask zones so player colour multiplies cleanly in game",
+     "state": "defined_not_baked",
+     "method": "keep AO/normal/roughness/metallic, replace BaseColor with neutral + zone mask (R=primary,G=secondary,B=accent,A=decal)"
+    }
+   },
+   "colourway_slots": [
+    {
+     "slot": "primary",
+     "recolorable": true
+    },
+    {
+     "slot": "secondary",
+     "recolorable": true
+    },
+    {
+     "slot": "accent",
+     "recolorable": true
+    },
+    {
+     "slot": "trim",
+     "recolorable": true
+    }
+   ],
+   "decal_logo_zones": [
+    {
+     "zone": "strap",
+     "use": "logo/text"
+    }
+   ],
+   "material_controls": [
+    "colour HSV/hex",
+    "finish gloss/matte/metallic/pearlescent",
+    "pattern overlay",
+    "sticker/decal layers with position/size/rotation/skew/transparency",
+    "mirror L/R toggle"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "face_paint_nanami",
+   "name": "Nanami Makeup 0-4",
+   "slot": "face_paint",
+   "sport": "all",
+   "source": "RenderHub Voyage, already held",
+   "price": "FREE",
+   "picture": "pictures/Makeup 0.png",
+   "fit_state": "g8f_uv_texture_layer_not_wired",
+   "swappable": true,
+   "variants": {
+    "source_base": {
+     "description": "generic base exactly as it came from source, never overwritten",
+     "state": "held"
+    },
+    "reskinned": [
+     {
+      "name": "each makeup 0-4 as separate selectable",
+      "state": "defined_not_baked"
+     },
+     {
+      "name": "recolor tint per layer",
+      "state": "defined_not_baked"
+     }
+    ],
+    "no_colour_base": {
+     "description": "desaturated/white albedo + mask zones so player colour multiplies cleanly in game",
+     "state": "defined_not_baked",
+     "method": "keep AO/normal/roughness/metallic, replace BaseColor with neutral + zone mask (R=primary,G=secondary,B=accent,A=decal)"
+    }
+   },
+   "colourway_slots": [
+    {
+     "slot": "primary",
+     "recolorable": true
+    },
+    {
+     "slot": "secondary",
+     "recolorable": true
+    },
+    {
+     "slot": "accent",
+     "recolorable": true
+    },
+    {
+     "slot": "trim",
+     "recolorable": true
+    }
+   ],
+   "decal_logo_zones": [
+    {
+     "zone": "face_uv",
+     "use": "makeup/face paint layers, opacity + tint"
+    }
+   ],
+   "material_controls": [
+    "colour HSV/hex",
+    "finish gloss/matte/metallic/pearlescent",
+    "pattern overlay",
+    "sticker/decal layers with position/size/rotation/skew/transparency",
+    "mirror L/R toggle"
+   ],
+   "notes": "5 separate makeup layers, each selectable."
+  },
+  {
+   "id": "face_paint_anemi",
+   "name": "Anemi material set",
+   "slot": "face_paint",
+   "sport": "all",
+   "source": "RenderHub GordoElcorado, already held",
+   "price": "FREE",
+   "picture": null,
+   "fit_state": "g8f_uv_texture_layer_not_wired",
+   "swappable": true,
+   "variants": {
+    "source_base": {
+     "description": "generic base exactly as it came from source, never overwritten",
+     "state": "held"
+    },
+    "reskinned": [
+     {
+      "name": "makeup 0-3",
+      "state": "defined_not_baked"
+     },
+     {
+      "name": "lips 0-4",
+      "state": "defined_not_baked"
+     },
+     {
+      "name": "eyes 0-3",
+      "state": "defined_not_baked"
+     }
+    ],
+    "no_colour_base": {
+     "description": "desaturated/white albedo + mask zones so player colour multiplies cleanly in game",
+     "state": "defined_not_baked",
+     "method": "keep AO/normal/roughness/metallic, replace BaseColor with neutral + zone mask (R=primary,G=secondary,B=accent,A=decal)"
+    }
+   },
+   "colourway_slots": [
+    {
+     "slot": "primary",
+     "recolorable": true
+    },
+    {
+     "slot": "secondary",
+     "recolorable": true
+    },
+    {
+     "slot": "accent",
+     "recolorable": true
+    },
+    {
+     "slot": "trim",
+     "recolorable": true
+    }
+   ],
+   "decal_logo_zones": [
+    {
+     "zone": "face_uv",
+     "use": "makeup/lips/eyes layers"
+    }
+   ],
+   "material_controls": [
+    "colour HSV/hex",
+    "finish gloss/matte/metallic/pearlescent",
+    "pattern overlay",
+    "sticker/decal layers with position/size/rotation/skew/transparency",
+    "mirror L/R toggle"
+   ],
+   "notes": ""
+  },
+  {
+   "id": "helmet_football_cc0_placeholder",
+   "name": "Open face football helmet CC0",
+   "slot": "helmets",
+   "sport": "football",
+   "source": "3dassets.dev",
+   "price": "FREE",
+   "picture": "pictures/football_helmet.png",
+   "fit_state": "lowpoly_blockout_placeholder_below_quality_floor",
+   "swappable": true,
+   "variants": {
+    "source_base": {
+     "description": "generic base exactly as it came from source, never overwritten",
+     "state": "held"
+    },
+    "reskinned": [
+     {
+      "name": "team_home",
+      "state": "defined_not_baked"
+     }
+    ],
+    "no_colour_base": {
+     "description": "desaturated/white albedo + mask zones so player colour multiplies cleanly in game",
+     "state": "defined_not_baked",
+     "method": "keep AO/normal/roughness/metallic, replace BaseColor with neutral + zone mask (R=primary,G=secondary,B=accent,A=decal)"
+    }
+   },
+   "colourway_slots": [
+    {
+     "slot": "primary",
+     "recolorable": true
+    },
+    {
+     "slot": "secondary",
+     "recolorable": true
+    },
+    {
+     "slot": "accent",
+     "recolorable": true
+    },
+    {
+     "slot": "trim",
+     "recolorable": true
+    }
+   ],
+   "decal_logo_zones": [
+    {
+     "zone": "shell",
+     "use": "logo"
+    }
+   ],
+   "material_controls": [
+    "colour HSV/hex",
+    "finish gloss/matte/metallic/pearlescent",
+    "pattern overlay",
+    "sticker/decal layers with position/size/rotation/skew/transparency",
+    "mirror L/R toggle"
+   ],
+   "notes": "Placeholder only, below quality floor."
+  },
+  {
+   "id": "elbow_pad_placeholder",
+   "name": "Protective pad (elbow type)",
+   "slot": "elbow_pads",
+   "sport": "all",
+   "source": "polyfork.dev CC BY 4.0",
+   "price": "FREE",
+   "picture": "pictures/elbow_pad.png",
+   "fit_state": "lowpoly_blockout_placeholder_below_quality_floor",
+   "swappable": true,
+   "variants": {
+    "source_base": {
+     "description": "generic base exactly as it came from source, never overwritten",
+     "state": "held"
+    },
+    "reskinned": [
+     {
+      "name": "team_home",
+      "state": "defined_not_baked"
+     },
+     {
+      "name": "blackout",
+      "state": "defined_not_baked"
+     }
+    ],
+    "no_colour_base": {
+     "description": "desaturated/white albedo + mask zones so player colour multiplies cleanly in game",
+     "state": "defined_not_baked",
+     "method": "keep AO/normal/roughness/metallic, replace BaseColor with neutral + zone mask (R=primary,G=secondary,B=accent,A=decal)"
+    }
+   },
+   "colourway_slots": [
+    {
+     "slot": "primary",
+     "recolorable": true
+    },
+    {
+     "slot": "secondary",
+     "recolorable": true
+    },
+    {
+     "slot": "accent",
+     "recolorable": true
+    },
+    {
+     "slot": "trim",
+     "recolorable": true
+    }
+   ],
+   "decal_logo_zones": [
+    {
+     "zone": "pad_face",
+     "use": "logo/number"
+    }
+   ],
+   "material_controls": [
+    "colour HSV/hex",
+    "finish gloss/matte/metallic/pearlescent",
+    "pattern overlay",
+    "sticker/decal layers with position/size/rotation/skew/transparency",
+    "mirror L/R toggle"
+   ],
+   "notes": "Placeholder only; quality elbow pad still hunted. Left/right as separate pieces when quality file lands."
+  }
+ ]
+}

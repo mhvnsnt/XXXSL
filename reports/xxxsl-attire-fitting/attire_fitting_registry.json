@@ -1,0 +1,2590 @@
+{
+ "_about": "XXXSL attire options + per-body fitting measurements, user order 2026-12-11. D0 bare body is the league default for every girl below; Genesis 9 outfits are swappable attire options, never the default (Carolina Clothed sole exception, none of these girls). Measurements from game GLBs with authored morph defaults applied; circumference = ellipse approx of torso slice (arms excluded). Reference body Adya: pieces were fitted on her.",
+ "default_rule": {
+  "default_attire_id": "d0",
+  "label": "D0 \u2014 Default (bare body + hair/tattoos)",
+  "outfits_are": "swappable attire options worn over D0, each piece toggles independently"
+ },
+ "outfits": [
+  {
+   "id": "sexy_pleated_swimsuit",
+   "label": "Sexy Pleated Swimsuit",
+   "kind": "outfit",
+   "sport": "swimming",
+   "pieces": [
+    "sexy_pleated_swimsuit"
+   ],
+   "free": true
+  },
+  {
+   "id": "trainee_outfit",
+   "label": "Trainee Outfit",
+   "kind": "outfit",
+   "sport": "all_sport",
+   "pieces": [
+    "trainee_shirt",
+    "trainee_jeans",
+    "trainee_sneakers",
+    "trainee_suspenders"
+   ],
+   "free": true
+  },
+  {
+   "id": "london_streetwear",
+   "label": "London Streetwear",
+   "kind": "outfit",
+   "sport": "casual",
+   "pieces": [
+    "london_tanktop",
+    "london_pants",
+    "london_shoes"
+   ],
+   "free": true
+  },
+  {
+   "id": "kathy_tai_chi",
+   "label": "Kathy Tai Chi Addon",
+   "kind": "outfit",
+   "sport": "fighting",
+   "pieces": [
+    "kathy_tai_chi_top",
+    "kathy_tai_chi_pants"
+   ],
+   "free": true,
+   "status": "materials_only_no_geometry",
+   "note": "Addon materials only, zero .dsf geometry in zip; base outfit not held. Cannot be worn until base geometry is pulled. Saved as attire option, selectable=false until geometry lands."
+  }
+ ],
+ "characters": {
+  "adya": {
+   "girl": "Adya",
+   "base_family": "Genesis 9",
+   "glb": "models/adya_g9.glb",
+   "height_m": 1.6916,
+   "bust": {
+    "at_height_frac": 0.755,
+    "width_m": 0.3721,
+    "depth_m": 0.2222,
+    "circumference_m": 0.9484,
+    "verts": 377
+   },
+   "waist": {
+    "at_height_frac": 0.67,
+    "width_m": 0.2151,
+    "depth_m": 0.1817,
+    "circumference_m": 0.6244,
+    "verts": 208
+   },
+   "hips": {
+    "at_height_frac": 0.495,
+    "width_m": 0.3703,
+    "depth_m": 0.2123,
+    "circumference_m": 0.9319,
+    "verts": 461
+   },
+   "thigh_r": {
+    "width_m": 0.1259,
+    "depth_m": 0.1391,
+    "circumference_m": 0.4165
+   },
+   "knee_r": {
+    "width_m": 0.0974,
+    "depth_m": 0.1151,
+    "circumference_m": 0.3344
+   },
+   "calf_r": {
+    "width_m": 0.0991,
+    "depth_m": 0.1066,
+    "circumference_m": 0.3233
+   },
+   "ankle_r": {
+    "width_m": 0.0522,
+    "depth_m": 0.0784,
+    "circumference_m": 0.2071
+   },
+   "foot_length_m": 0.2212,
+   "foot_width_m": 0.0918
+  },
+  "gina": {
+   "girl": "Gina (HXD)",
+   "base_family": "Genesis 9",
+   "glb": "models/gina_g9.glb",
+   "height_m": 1.693,
+   "bust": {
+    "at_height_frac": 0.745,
+    "width_m": 0.3735,
+    "depth_m": 0.2629,
+    "circumference_m": 1.0072,
+    "verts": 339
+   },
+   "waist": {
+    "at_height_frac": 0.655,
+    "width_m": 0.1932,
+    "depth_m": 0.1725,
+    "circumference_m": 0.5749,
+    "verts": 211
+   },
+   "hips": {
+    "at_height_frac": 0.51,
+    "width_m": 0.3651,
+    "depth_m": 0.2408,
+    "circumference_m": 0.9618,
+    "verts": 312
+   },
+   "thigh_r": {
+    "width_m": 0.1322,
+    "depth_m": 0.1458,
+    "circumference_m": 0.4369
+   },
+   "knee_r": {
+    "width_m": 0.0999,
+    "depth_m": 0.1348,
+    "circumference_m": 0.3707
+   },
+   "calf_r": {
+    "width_m": 0.1029,
+    "depth_m": 0.1117,
+    "circumference_m": 0.3372
+   },
+   "ankle_r": {
+    "width_m": 0.0501,
+    "depth_m": 0.0764,
+    "circumference_m": 0.2007
+   },
+   "foot_length_m": 0.2207,
+   "foot_width_m": 0.093
+  },
+  "yasmin": {
+   "girl": "Yasmin",
+   "base_family": "Genesis 9",
+   "glb": "models/yasmin_g9.glb",
+   "height_m": 1.7097,
+   "bust": {
+    "at_height_frac": 0.76,
+    "width_m": 0.367,
+    "depth_m": 0.224,
+    "circumference_m": 0.942,
+    "verts": 390
+   },
+   "waist": {
+    "at_height_frac": 0.66,
+    "width_m": 0.1789,
+    "depth_m": 0.1311,
+    "circumference_m": 0.4898,
+    "verts": 219
+   },
+   "hips": {
+    "at_height_frac": 0.515,
+    "width_m": 0.3893,
+    "depth_m": 0.236,
+    "circumference_m": 0.9971,
+    "verts": 426
+   },
+   "thigh_r": {
+    "width_m": 0.1405,
+    "depth_m": 0.1488,
+    "circumference_m": 0.4545
+   },
+   "knee_r": {
+    "width_m": 0.1111,
+    "depth_m": 0.1252,
+    "circumference_m": 0.3714
+   },
+   "calf_r": {
+    "width_m": 0.1014,
+    "depth_m": 0.1143,
+    "circumference_m": 0.3391
+   },
+   "ankle_r": {
+    "width_m": 0.0569,
+    "depth_m": 0.0699,
+    "circumference_m": 0.1997
+   },
+   "foot_length_m": 0.2128,
+   "foot_width_m": 0.0958
+  },
+  "eirie": {
+   "girl": "Eirie",
+   "base_family": "Genesis 8",
+   "glb": "models/eirie_live.glb",
+   "height_m": 1.8206,
+   "bust": {
+    "at_height_frac": 0.745,
+    "width_m": 0.3636,
+    "depth_m": 0.3175,
+    "circumference_m": 1.071,
+    "verts": 216
+   },
+   "waist": {
+    "at_height_frac": 0.605,
+    "width_m": 0.105,
+    "depth_m": 0.3696,
+    "circumference_m": 0.8045,
+    "verts": 20
+   },
+   "hips": {
+    "at_height_frac": 0.445,
+    "width_m": 0.6197,
+    "depth_m": 0.4087,
+    "circumference_m": 1.6324,
+    "verts": 139
+   },
+   "thigh_r": {
+    "width_m": 0.273,
+    "depth_m": 0.2729,
+    "circumference_m": 0.8576
+   },
+   "knee_r": {
+    "width_m": 0.1939,
+    "depth_m": 0.1843,
+    "circumference_m": 0.5942
+   },
+   "calf_r": {
+    "width_m": 0.2069,
+    "depth_m": 0.206,
+    "circumference_m": 0.6487
+   },
+   "ankle_r": {
+    "width_m": 0.0965,
+    "depth_m": 0.1316,
+    "circumference_m": 0.3604
+   },
+   "foot_length_m": 0.236,
+   "foot_width_m": 0.1068
+  },
+  "arzu": {
+   "girl": "Arzu",
+   "base_family": "Genesis 8",
+   "glb": "models/arzu_live.glb",
+   "height_m": 1.7914,
+   "bust": {
+    "at_height_frac": 0.745,
+    "width_m": 0.3688,
+    "depth_m": 0.3233,
+    "circumference_m": 1.0884,
+    "verts": 285
+   },
+   "waist": {
+    "at_height_frac": 0.67,
+    "width_m": 0.27,
+    "depth_m": 0.2421,
+    "circumference_m": 0.805,
+    "verts": 106
+   },
+   "hips": {
+    "at_height_frac": 0.54,
+    "width_m": 0.4834,
+    "depth_m": 0.3349,
+    "circumference_m": 1.296,
+    "verts": 97
+   },
+   "thigh_r": {
+    "width_m": 0.1589,
+    "depth_m": 0.1716,
+    "circumference_m": 0.5193
+   },
+   "knee_r": {
+    "width_m": 0.1298,
+    "depth_m": 0.1424,
+    "circumference_m": 0.4278
+   },
+   "calf_r": {
+    "width_m": 0.1254,
+    "depth_m": 0.1226,
+    "circumference_m": 0.3897
+   },
+   "ankle_r": {
+    "width_m": 0.0664,
+    "depth_m": 0.0879,
+    "circumference_m": 0.2435
+   },
+   "foot_length_m": 0.2406,
+   "foot_width_m": 0.1142
+  },
+  "nanami": {
+   "girl": "Nanami",
+   "base_family": "Genesis 8",
+   "glb": "models/nanami_live.glb",
+   "height_m": 1.7909,
+   "bust": {
+    "at_height_frac": 0.755,
+    "width_m": 0.3679,
+    "depth_m": 0.2867,
+    "circumference_m": 1.0321,
+    "verts": 317
+   },
+   "waist": {
+    "at_height_frac": 0.655,
+    "width_m": 0.2192,
+    "depth_m": 0.1707,
+    "circumference_m": 0.6149,
+    "verts": 112
+   },
+   "hips": {
+    "at_height_frac": 0.49,
+    "width_m": 0.4231,
+    "depth_m": 0.238,
+    "circumference_m": 1.059,
+    "verts": 190
+   },
+   "thigh_r": {
+    "width_m": 0.1354,
+    "depth_m": 0.1568,
+    "circumference_m": 0.4597
+   },
+   "knee_r": {
+    "width_m": 0.1089,
+    "depth_m": 0.1234,
+    "circumference_m": 0.3654
+   },
+   "calf_r": {
+    "width_m": 0.104,
+    "depth_m": 0.1121,
+    "circumference_m": 0.3395
+   },
+   "ankle_r": {
+    "width_m": 0.0581,
+    "depth_m": 0.079,
+    "circumference_m": 0.2166
+   },
+   "foot_length_m": 0.238,
+   "foot_width_m": 0.1106
+  },
+  "anemi": {
+   "girl": "Anemi",
+   "base_family": "Genesis 8",
+   "glb": "models/anemi_live.glb",
+   "height_m": 1.7947,
+   "bust": {
+    "at_height_frac": 0.75,
+    "width_m": 0.3634,
+    "depth_m": 0.3345,
+    "circumference_m": 1.0968,
+    "verts": 306
+   },
+   "waist": {
+    "at_height_frac": 0.68,
+    "width_m": 0.2736,
+    "depth_m": 0.2424,
+    "circumference_m": 0.8112,
+    "verts": 104
+   },
+   "hips": {
+    "at_height_frac": 0.545,
+    "width_m": 0.487,
+    "depth_m": 0.3382,
+    "circumference_m": 1.3068,
+    "verts": 95
+   },
+   "thigh_r": {
+    "width_m": 0.154,
+    "depth_m": 0.1605,
+    "circumference_m": 0.4939
+   },
+   "knee_r": {
+    "width_m": 0.126,
+    "depth_m": 0.1421,
+    "circumference_m": 0.4214
+   },
+   "calf_r": {
+    "width_m": 0.1191,
+    "depth_m": 0.115,
+    "circumference_m": 0.3677
+   },
+   "ankle_r": {
+    "width_m": 0.0729,
+    "depth_m": 0.0946,
+    "circumference_m": 0.2643
+   },
+   "foot_length_m": 0.2435,
+   "foot_width_m": 0.1195
+  },
+  "meena": {
+   "girl": "Meena",
+   "base_family": "Genesis 8",
+   "glb": "models/meena_live.glb",
+   "height_m": 1.8118,
+   "bust": {
+    "at_height_frac": 0.77,
+    "width_m": 0.373,
+    "depth_m": 0.266,
+    "circumference_m": 1.0108,
+    "verts": 277
+   },
+   "waist": {
+    "at_height_frac": 0.67,
+    "width_m": 0.2727,
+    "depth_m": 0.2181,
+    "circumference_m": 0.7734,
+    "verts": 103
+   },
+   "hips": {
+    "at_height_frac": 0.535,
+    "width_m": 0.4194,
+    "depth_m": 0.2891,
+    "circumference_m": 1.1223,
+    "verts": 123
+   },
+   "thigh_r": {
+    "width_m": 0.1233,
+    "depth_m": 0.1538,
+    "circumference_m": 0.4366
+   },
+   "knee_r": {
+    "width_m": 0.1142,
+    "depth_m": 0.1279,
+    "circumference_m": 0.3806
+   },
+   "calf_r": {
+    "width_m": 0.1085,
+    "depth_m": 0.1148,
+    "circumference_m": 0.3509
+   },
+   "ankle_r": {
+    "width_m": 0.0616,
+    "depth_m": 0.0796,
+    "circumference_m": 0.2227
+   },
+   "foot_length_m": 0.2396,
+   "foot_width_m": 0.1115
+  },
+  "mukta": {
+   "girl": "Mukta",
+   "base_family": "Genesis 8",
+   "glb": "models/mukta_live.glb",
+   "height_m": 1.7926,
+   "bust": {
+    "at_height_frac": 0.76,
+    "width_m": 0.3731,
+    "depth_m": 0.2575,
+    "circumference_m": 0.9989,
+    "verts": 301
+   },
+   "waist": {
+    "at_height_frac": 0.655,
+    "width_m": 0.2582,
+    "depth_m": 0.1946,
+    "circumference_m": 0.7147,
+    "verts": 104
+   },
+   "hips": {
+    "at_height_frac": 0.49,
+    "width_m": 0.4085,
+    "depth_m": 0.2283,
+    "circumference_m": 1.0203,
+    "verts": 197
+   },
+   "thigh_r": {
+    "width_m": 0.137,
+    "depth_m": 0.1653,
+    "circumference_m": 0.4759
+   },
+   "knee_r": {
+    "width_m": 0.1138,
+    "depth_m": 0.1249,
+    "circumference_m": 0.3751
+   },
+   "calf_r": {
+    "width_m": 0.103,
+    "depth_m": 0.1132,
+    "circumference_m": 0.3398
+   },
+   "ankle_r": {
+    "width_m": 0.0585,
+    "depth_m": 0.08,
+    "circumference_m": 0.2188
+   },
+   "foot_length_m": 0.2406,
+   "foot_width_m": 0.1127
+  },
+  "gymbo_fantasy": {
+   "girl": "Gymbo Fantasy FBB",
+   "base_family": "Genesis 8",
+   "glb": "models/gymbo-fantasy_live.glb",
+   "height_m": 1.8906,
+   "bust": {
+    "at_height_frac": 0.765,
+    "width_m": 0.3759,
+    "depth_m": 0.4966,
+    "circumference_m": 1.377,
+    "verts": 61
+   },
+   "waist": {
+    "at_height_frac": 0.595,
+    "width_m": 0.3205,
+    "depth_m": 0.2738,
+    "circumference_m": 0.9349,
+    "verts": 116
+   },
+   "hips": {
+    "at_height_frac": 0.44,
+    "width_m": 0.495,
+    "depth_m": 0.3336,
+    "circumference_m": 1.3139,
+    "verts": 132
+   },
+   "thigh_r": {
+    "width_m": 0.2992,
+    "depth_m": 0.3142,
+    "circumference_m": 0.9637
+   },
+   "knee_r": {
+    "width_m": 0.1414,
+    "depth_m": 0.1802,
+    "circumference_m": 0.5069
+   },
+   "calf_r": {
+    "width_m": 0.2144,
+    "depth_m": 0.2145,
+    "circumference_m": 0.6737
+   },
+   "ankle_r": {
+    "width_m": 0.0837,
+    "depth_m": 0.1291,
+    "circumference_m": 0.3381
+   },
+   "foot_length_m": 0.3144,
+   "foot_width_m": 0.1378
+  },
+  "gymbo_bodybuilder": {
+   "girl": "Gymbo Female Bodybuilder",
+   "base_family": "Genesis 8",
+   "glb": "models/gymbo-bodybuilder_live.glb",
+   "height_m": 1.7718,
+   "bust": {
+    "at_height_frac": 0.755,
+    "width_m": 0.3733,
+    "depth_m": 0.3251,
+    "circumference_m": 1.0984,
+    "verts": 275
+   },
+   "waist": {
+    "at_height_frac": 0.625,
+    "width_m": 0.2604,
+    "depth_m": 0.1897,
+    "circumference_m": 0.7113,
+    "verts": 136
+   },
+   "hips": {
+    "at_height_frac": 0.45,
+    "width_m": 0.4749,
+    "depth_m": 0.2417,
+    "circumference_m": 1.1556,
+    "verts": 120
+   },
+   "thigh_r": {
+    "width_m": 0.1899,
+    "depth_m": 0.2137,
+    "circumference_m": 0.6346
+   },
+   "knee_r": {
+    "width_m": 0.1312,
+    "depth_m": 0.1331,
+    "circumference_m": 0.4151
+   },
+   "calf_r": {
+    "width_m": 0.1342,
+    "depth_m": 0.1429,
+    "circumference_m": 0.4354
+   },
+   "ankle_r": {
+    "width_m": 0.0656,
+    "depth_m": 0.0883,
+    "circumference_m": 0.2432
+   },
+   "foot_length_m": 0.2539,
+   "foot_width_m": 0.1127
+  },
+  "dani_vega": {
+   "girl": "Dani Vega",
+   "base_family": "Genesis 8 (authored)",
+   "glb": "models/dani_vega.glb",
+   "height_m": 1.7768,
+   "bust": {
+    "at_height_frac": 0.755,
+    "width_m": 0.3622,
+    "depth_m": 0.268,
+    "circumference_m": 0.9955,
+    "verts": 368
+   },
+   "waist": {
+    "at_height_frac": 0.655,
+    "width_m": 0.2285,
+    "depth_m": 0.1669,
+    "circumference_m": 0.625,
+    "verts": 123
+   },
+   "hips": {
+    "at_height_frac": 0.475,
+    "width_m": 0.4307,
+    "depth_m": 0.2213,
+    "circumference_m": 1.0506,
+    "verts": 130
+   },
+   "thigh_r": {
+    "width_m": 0.1364,
+    "depth_m": 0.1562,
+    "circumference_m": 0.4602
+   },
+   "knee_r": {
+    "width_m": 0.1166,
+    "depth_m": 0.1265,
+    "circumference_m": 0.3821
+   },
+   "calf_r": {
+    "width_m": 0.1127,
+    "depth_m": 0.1183,
+    "circumference_m": 0.3628
+   },
+   "ankle_r": {
+    "width_m": 0.0659,
+    "depth_m": 0.0791,
+    "circumference_m": 0.2282
+   },
+   "foot_length_m": 0.2365,
+   "foot_width_m": 0.1063
+  }
+ },
+ "pieces": {
+  "sexy_pleated_swimsuit": {
+   "verts": 95676,
+   "bbox_m": [
+    0.3292,
+    0.6475,
+    0.262
+   ],
+   "y_range_m": [
+    0.822,
+    1.4695
+   ],
+   "x_range_m": [
+    -0.1644,
+    0.1648
+   ],
+   "z_range_m": [
+    -0.1364,
+    0.1256
+   ],
+   "slug": "sexy_pleated_swimsuit",
+   "label": "Sexy Pleated Swimsuit",
+   "slot": "outfits/swimming",
+   "glb": "models/parts/g9-sexy-pleated-swimsuit.glb",
+   "fit_zones": [
+    "bust",
+    "waist",
+    "hips"
+   ],
+   "sha256": "e16b199efff65e0f8c7e452e6634b517f853687294d39a2bdf7130a62d562db6"
+  },
+  "trainee_shirt": {
+   "verts": 8222,
+   "bbox_m": [
+    0.3277,
+    0.309,
+    0.2477
+   ],
+   "y_range_m": [
+    1.1174,
+    1.4265
+   ],
+   "x_range_m": [
+    -0.1615,
+    0.1662
+   ],
+   "z_range_m": [
+    -0.1202,
+    0.1276
+   ],
+   "slug": "trainee_shirt",
+   "label": "Trainee Shirt",
+   "slot": "tops",
+   "glb": "models/parts/g9-trainee-shirt.glb",
+   "fit_zones": [
+    "bust",
+    "waist"
+   ],
+   "sha256": "adfc8da2db7b3c99383495d45e053af3c6fb326c328eafa4452d21136d85f528"
+  },
+  "trainee_jeans": {
+   "verts": 17398,
+   "bbox_m": [
+    0.3829,
+    0.3389,
+    0.2388
+   ],
+   "y_range_m": [
+    0.6819,
+    1.0208
+   ],
+   "x_range_m": [
+    -0.1915,
+    0.1914
+   ],
+   "z_range_m": [
+    -0.1385,
+    0.1003
+   ],
+   "slug": "trainee_jeans",
+   "label": "Trainee Jeans (shorts)",
+   "slot": "bottoms",
+   "glb": "models/parts/g9-trainee-jeans.glb",
+   "fit_zones": [
+    "waist",
+    "hips",
+    "thigh_r"
+   ],
+   "sha256": "493c2c555ec8b598d10664a6979db3d289fad60b97beb1fed86c41ba230d047f"
+  },
+  "trainee_sneakers": {
+   "verts": 78044,
+   "bbox_m": [
+    0.3657,
+    0.1515,
+    0.2527
+   ],
+   "y_range_m": [
+    -0.0153,
+    0.1362
+   ],
+   "x_range_m": [
+    -0.1828,
+    0.1828
+   ],
+   "z_range_m": [
+    -0.0954,
+    0.1573
+   ],
+   "slug": "trainee_sneakers",
+   "label": "Trainee Sneakers",
+   "slot": "footwear",
+   "glb": "models/parts/g9-trainee-sneakers.glb",
+   "fit_zones": [
+    "foot_length"
+   ],
+   "sha256": "eee62241c922015d1e920eef75ef9605ae91e813b1004dc5a45c45b90bbf60b7"
+  },
+  "trainee_suspenders": {
+   "verts": 50963,
+   "bbox_m": [
+    0.2806,
+    0.4523,
+    0.2347
+   ],
+   "y_range_m": [
+    0.9817,
+    1.434
+   ],
+   "x_range_m": [
+    -0.1419,
+    0.1387
+   ],
+   "z_range_m": [
+    -0.1301,
+    0.1046
+   ],
+   "slug": "trainee_suspenders",
+   "label": "Trainee Suspenders",
+   "slot": "accessories/torso",
+   "glb": "models/parts/g9-trainee-suspenders.glb",
+   "fit_zones": [
+    "bust",
+    "waist"
+   ],
+   "sha256": "1d40f8d78cb7c900e2c27a8244aae618ffdf911e91ee76f2694da0cd8d9515bc"
+  },
+  "london_tanktop": {
+   "verts": 63074,
+   "bbox_m": [
+    0.3815,
+    0.5565,
+    0.2836
+   ],
+   "y_range_m": [
+    0.8753,
+    1.4318
+   ],
+   "x_range_m": [
+    -0.1923,
+    0.1892
+   ],
+   "z_range_m": [
+    -0.1567,
+    0.1269
+   ],
+   "slug": "london_tanktop",
+   "label": "London Streetwear Tanktop",
+   "slot": "tops",
+   "glb": "models/parts/g9-london-tanktop.glb",
+   "fit_zones": [
+    "bust",
+    "waist"
+   ],
+   "sha256": "75512650fb7763f6c018bdb984ad132e21d6ec7bbb6fc0ea3afcfe18171c0b49"
+  },
+  "london_pants": {
+   "verts": 10145,
+   "bbox_m": [
+    0.3864,
+    0.9401,
+    0.253
+   ],
+   "y_range_m": [
+    0.0738,
+    1.014
+   ],
+   "x_range_m": [
+    -0.1947,
+    0.1917
+   ],
+   "z_range_m": [
+    -0.1547,
+    0.0983
+   ],
+   "slug": "london_pants",
+   "label": "London Streetwear Pants",
+   "slot": "bottoms",
+   "glb": "models/parts/g9-london-pants.glb",
+   "fit_zones": [
+    "waist",
+    "hips",
+    "thigh_r",
+    "calf_r"
+   ],
+   "sha256": "4fa6e70d932707db36b9d22d6cbdd6220360d71f917e1afa38fd1dc2378636da"
+  },
+  "london_shoes": {
+   "verts": 3806,
+   "bbox_m": [
+    0.358,
+    0.1272,
+    0.2592
+   ],
+   "y_range_m": [
+    -0.0152,
+    0.112
+   ],
+   "x_range_m": [
+    -0.179,
+    0.179
+   ],
+   "z_range_m": [
+    -0.1202,
+    0.139
+   ],
+   "slug": "london_shoes",
+   "label": "London Streetwear Shoes",
+   "slot": "footwear",
+   "glb": "models/parts/g9-london-shoes.glb",
+   "fit_zones": [
+    "foot_length"
+   ],
+   "sha256": "d423552cbf366b1db1398cb745e8e5914015fe165481964df0b5f6ba2a3952ec"
+  },
+  "kathy_tai_chi_top": {
+   "slug": "kathy_tai_chi_top",
+   "label": "Kathy Tai Chi Top (materials)",
+   "slot": "outfits/fighting",
+   "glb": null,
+   "fit_zones": [
+    "bust",
+    "waist"
+   ],
+   "status": "materials_only_no_geometry",
+   "verts": 0
+  },
+  "kathy_tai_chi_pants": {
+   "slug": "kathy_tai_chi_pants",
+   "label": "Kathy Tai Chi Pants (materials)",
+   "slot": "outfits/fighting",
+   "glb": null,
+   "fit_zones": [
+    "waist",
+    "hips"
+   ],
+   "status": "materials_only_no_geometry",
+   "verts": 0
+  }
+ },
+ "fit_matrix": {
+  "adya": {
+   "sexy_pleated_swimsuit": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0,
+     "waist": 1.0,
+     "hips": 1.0
+    },
+    "height_ratio_vs_adya": 1.0,
+    "recommended_scale_xyz": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "fitted_reference_body",
+    "selectable": true,
+    "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+   },
+   "trainee_shirt": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0,
+     "waist": 1.0
+    },
+    "height_ratio_vs_adya": 1.0,
+    "recommended_scale_xyz": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "fitted_reference_body",
+    "selectable": true,
+    "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+   },
+   "trainee_jeans": {
+    "zone_ratios_vs_adya": {
+     "waist": 1.0,
+     "hips": 1.0,
+     "thigh_r": 1.0
+    },
+    "height_ratio_vs_adya": 1.0,
+    "recommended_scale_xyz": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "fitted_reference_body",
+    "selectable": true,
+    "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+   },
+   "trainee_sneakers": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 1.0
+    },
+    "height_ratio_vs_adya": 1.0,
+    "recommended_scale_xyz": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "fitted_reference_body",
+    "selectable": true,
+    "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+   },
+   "trainee_suspenders": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0,
+     "waist": 1.0
+    },
+    "height_ratio_vs_adya": 1.0,
+    "recommended_scale_xyz": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "fitted_reference_body",
+    "selectable": true,
+    "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+   },
+   "london_tanktop": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0,
+     "waist": 1.0
+    },
+    "height_ratio_vs_adya": 1.0,
+    "recommended_scale_xyz": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "fitted_reference_body",
+    "selectable": true,
+    "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+   },
+   "london_pants": {
+    "zone_ratios_vs_adya": {
+     "waist": 1.0,
+     "hips": 1.0,
+     "thigh_r": 1.0,
+     "calf_r": 1.0
+    },
+    "height_ratio_vs_adya": 1.0,
+    "recommended_scale_xyz": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "fitted_reference_body",
+    "selectable": true,
+    "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+   },
+   "london_shoes": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 1.0
+    },
+    "height_ratio_vs_adya": 1.0,
+    "recommended_scale_xyz": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "fitted_reference_body",
+    "selectable": true,
+    "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+   },
+   "kathy_tai_chi_top": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   },
+   "kathy_tai_chi_pants": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   }
+  },
+  "gina": {
+   "sexy_pleated_swimsuit": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.062,
+     "waist": 0.9207,
+     "hips": 1.0321
+    },
+    "height_ratio_vs_adya": 1.0008,
+    "recommended_scale_xyz": [
+     1.062,
+     1.0008,
+     1.062
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "same G9 base: morph-delta transfer from Adya shape to Gina (HXD) shape, re-skin to her rig"
+   },
+   "trainee_shirt": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.062,
+     "waist": 0.9207
+    },
+    "height_ratio_vs_adya": 1.0008,
+    "recommended_scale_xyz": [
+     1.062,
+     1.0008,
+     1.062
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "same G9 base: morph-delta transfer from Adya shape to Gina (HXD) shape, re-skin to her rig"
+   },
+   "trainee_jeans": {
+    "zone_ratios_vs_adya": {
+     "waist": 0.9207,
+     "hips": 1.0321,
+     "thigh_r": 1.049
+    },
+    "height_ratio_vs_adya": 1.0008,
+    "recommended_scale_xyz": [
+     1.049,
+     1.0008,
+     1.049
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "same G9 base: morph-delta transfer from Adya shape to Gina (HXD) shape, re-skin to her rig"
+   },
+   "trainee_sneakers": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 0.9977
+    },
+    "height_ratio_vs_adya": 1.0008,
+    "recommended_scale_xyz": [
+     0.9977,
+     0.9977,
+     0.9977
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "direct_fit_same_base_minor_delta",
+    "selectable": true,
+    "fit_method": "same G9 base: morph-delta transfer from Adya shape to Gina (HXD) shape, re-skin to her rig"
+   },
+   "trainee_suspenders": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.062,
+     "waist": 0.9207
+    },
+    "height_ratio_vs_adya": 1.0008,
+    "recommended_scale_xyz": [
+     1.062,
+     1.0008,
+     1.062
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "same G9 base: morph-delta transfer from Adya shape to Gina (HXD) shape, re-skin to her rig"
+   },
+   "london_tanktop": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.062,
+     "waist": 0.9207
+    },
+    "height_ratio_vs_adya": 1.0008,
+    "recommended_scale_xyz": [
+     1.062,
+     1.0008,
+     1.062
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "same G9 base: morph-delta transfer from Adya shape to Gina (HXD) shape, re-skin to her rig"
+   },
+   "london_pants": {
+    "zone_ratios_vs_adya": {
+     "waist": 0.9207,
+     "hips": 1.0321,
+     "thigh_r": 1.049,
+     "calf_r": 1.043
+    },
+    "height_ratio_vs_adya": 1.0008,
+    "recommended_scale_xyz": [
+     1.049,
+     1.0008,
+     1.049
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "same G9 base: morph-delta transfer from Adya shape to Gina (HXD) shape, re-skin to her rig"
+   },
+   "london_shoes": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 0.9977
+    },
+    "height_ratio_vs_adya": 1.0008,
+    "recommended_scale_xyz": [
+     0.9977,
+     0.9977,
+     0.9977
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "direct_fit_same_base_minor_delta",
+    "selectable": true,
+    "fit_method": "same G9 base: morph-delta transfer from Adya shape to Gina (HXD) shape, re-skin to her rig"
+   },
+   "kathy_tai_chi_top": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   },
+   "kathy_tai_chi_pants": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   }
+  },
+  "yasmin": {
+   "sexy_pleated_swimsuit": {
+    "zone_ratios_vs_adya": {
+     "bust": 0.9933,
+     "waist": 0.7844,
+     "hips": 1.07
+    },
+    "height_ratio_vs_adya": 1.0107,
+    "recommended_scale_xyz": [
+     1.07,
+     1.0107,
+     1.07
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "same G9 base: morph-delta transfer from Adya shape to Yasmin shape, re-skin to her rig"
+   },
+   "trainee_shirt": {
+    "zone_ratios_vs_adya": {
+     "bust": 0.9933,
+     "waist": 0.7844
+    },
+    "height_ratio_vs_adya": 1.0107,
+    "recommended_scale_xyz": [
+     0.9933,
+     1.0107,
+     0.9933
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "same G9 base: morph-delta transfer from Adya shape to Yasmin shape, re-skin to her rig"
+   },
+   "trainee_jeans": {
+    "zone_ratios_vs_adya": {
+     "waist": 0.7844,
+     "hips": 1.07,
+     "thigh_r": 1.0912
+    },
+    "height_ratio_vs_adya": 1.0107,
+    "recommended_scale_xyz": [
+     1.0912,
+     1.0107,
+     1.0912
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "same G9 base: morph-delta transfer from Adya shape to Yasmin shape, re-skin to her rig"
+   },
+   "trainee_sneakers": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 0.962
+    },
+    "height_ratio_vs_adya": 1.0107,
+    "recommended_scale_xyz": [
+     0.962,
+     0.962,
+     0.962
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "direct_fit_same_base_minor_delta",
+    "selectable": true,
+    "fit_method": "same G9 base: morph-delta transfer from Adya shape to Yasmin shape, re-skin to her rig"
+   },
+   "trainee_suspenders": {
+    "zone_ratios_vs_adya": {
+     "bust": 0.9933,
+     "waist": 0.7844
+    },
+    "height_ratio_vs_adya": 1.0107,
+    "recommended_scale_xyz": [
+     0.9933,
+     1.0107,
+     0.9933
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "same G9 base: morph-delta transfer from Adya shape to Yasmin shape, re-skin to her rig"
+   },
+   "london_tanktop": {
+    "zone_ratios_vs_adya": {
+     "bust": 0.9933,
+     "waist": 0.7844
+    },
+    "height_ratio_vs_adya": 1.0107,
+    "recommended_scale_xyz": [
+     0.9933,
+     1.0107,
+     0.9933
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "same G9 base: morph-delta transfer from Adya shape to Yasmin shape, re-skin to her rig"
+   },
+   "london_pants": {
+    "zone_ratios_vs_adya": {
+     "waist": 0.7844,
+     "hips": 1.07,
+     "thigh_r": 1.0912,
+     "calf_r": 1.0489
+    },
+    "height_ratio_vs_adya": 1.0107,
+    "recommended_scale_xyz": [
+     1.0912,
+     1.0107,
+     1.0912
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "same G9 base: morph-delta transfer from Adya shape to Yasmin shape, re-skin to her rig"
+   },
+   "london_shoes": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 0.962
+    },
+    "height_ratio_vs_adya": 1.0107,
+    "recommended_scale_xyz": [
+     0.962,
+     0.962,
+     0.962
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "direct_fit_same_base_minor_delta",
+    "selectable": true,
+    "fit_method": "same G9 base: morph-delta transfer from Adya shape to Yasmin shape, re-skin to her rig"
+   },
+   "kathy_tai_chi_top": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   },
+   "kathy_tai_chi_pants": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   }
+  },
+  "eirie": {
+   "sexy_pleated_swimsuit": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.1293,
+     "waist": 1.2884,
+     "hips": 1.7517
+    },
+    "height_ratio_vs_adya": 1.0763,
+    "recommended_scale_xyz": [
+     1.7517,
+     1.0763,
+     1.7517
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Eirie body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_shirt": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.1293,
+     "waist": 1.2884
+    },
+    "height_ratio_vs_adya": 1.0763,
+    "recommended_scale_xyz": [
+     1.2884,
+     1.0763,
+     1.2884
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Eirie body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_jeans": {
+    "zone_ratios_vs_adya": {
+     "waist": 1.2884,
+     "hips": 1.7517,
+     "thigh_r": 2.0591
+    },
+    "height_ratio_vs_adya": 1.0763,
+    "recommended_scale_xyz": [
+     2.0591,
+     1.0763,
+     2.0591
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Eirie body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_sneakers": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 1.0669
+    },
+    "height_ratio_vs_adya": 1.0763,
+    "recommended_scale_xyz": [
+     1.0669,
+     1.0669,
+     1.0669
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Eirie body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_suspenders": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.1293,
+     "waist": 1.2884
+    },
+    "height_ratio_vs_adya": 1.0763,
+    "recommended_scale_xyz": [
+     1.2884,
+     1.0763,
+     1.2884
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Eirie body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_tanktop": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.1293,
+     "waist": 1.2884
+    },
+    "height_ratio_vs_adya": 1.0763,
+    "recommended_scale_xyz": [
+     1.2884,
+     1.0763,
+     1.2884
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Eirie body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_pants": {
+    "zone_ratios_vs_adya": {
+     "waist": 1.2884,
+     "hips": 1.7517,
+     "thigh_r": 2.0591,
+     "calf_r": 2.0065
+    },
+    "height_ratio_vs_adya": 1.0763,
+    "recommended_scale_xyz": [
+     2.0591,
+     1.0763,
+     2.0591
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Eirie body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_shoes": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 1.0669
+    },
+    "height_ratio_vs_adya": 1.0763,
+    "recommended_scale_xyz": [
+     1.0669,
+     1.0669,
+     1.0669
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Eirie body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "kathy_tai_chi_top": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   },
+   "kathy_tai_chi_pants": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   }
+  },
+  "arzu": {
+   "sexy_pleated_swimsuit": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.1476,
+     "waist": 1.2892,
+     "hips": 1.3907
+    },
+    "height_ratio_vs_adya": 1.059,
+    "recommended_scale_xyz": [
+     1.3907,
+     1.059,
+     1.3907
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Arzu body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_shirt": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.1476,
+     "waist": 1.2892
+    },
+    "height_ratio_vs_adya": 1.059,
+    "recommended_scale_xyz": [
+     1.2892,
+     1.059,
+     1.2892
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Arzu body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_jeans": {
+    "zone_ratios_vs_adya": {
+     "waist": 1.2892,
+     "hips": 1.3907,
+     "thigh_r": 1.2468
+    },
+    "height_ratio_vs_adya": 1.059,
+    "recommended_scale_xyz": [
+     1.3907,
+     1.059,
+     1.3907
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Arzu body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_sneakers": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 1.0877
+    },
+    "height_ratio_vs_adya": 1.059,
+    "recommended_scale_xyz": [
+     1.0877,
+     1.0877,
+     1.0877
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Arzu body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_suspenders": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.1476,
+     "waist": 1.2892
+    },
+    "height_ratio_vs_adya": 1.059,
+    "recommended_scale_xyz": [
+     1.2892,
+     1.059,
+     1.2892
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Arzu body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_tanktop": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.1476,
+     "waist": 1.2892
+    },
+    "height_ratio_vs_adya": 1.059,
+    "recommended_scale_xyz": [
+     1.2892,
+     1.059,
+     1.2892
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Arzu body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_pants": {
+    "zone_ratios_vs_adya": {
+     "waist": 1.2892,
+     "hips": 1.3907,
+     "thigh_r": 1.2468,
+     "calf_r": 1.2054
+    },
+    "height_ratio_vs_adya": 1.059,
+    "recommended_scale_xyz": [
+     1.3907,
+     1.059,
+     1.3907
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Arzu body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_shoes": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 1.0877
+    },
+    "height_ratio_vs_adya": 1.059,
+    "recommended_scale_xyz": [
+     1.0877,
+     1.0877,
+     1.0877
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Arzu body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "kathy_tai_chi_top": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   },
+   "kathy_tai_chi_pants": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   }
+  },
+  "nanami": {
+   "sexy_pleated_swimsuit": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0883,
+     "waist": 0.9848,
+     "hips": 1.1364
+    },
+    "height_ratio_vs_adya": 1.0587,
+    "recommended_scale_xyz": [
+     1.1364,
+     1.0587,
+     1.1364
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Nanami body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_shirt": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0883,
+     "waist": 0.9848
+    },
+    "height_ratio_vs_adya": 1.0587,
+    "recommended_scale_xyz": [
+     1.0883,
+     1.0587,
+     1.0883
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Nanami body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_jeans": {
+    "zone_ratios_vs_adya": {
+     "waist": 0.9848,
+     "hips": 1.1364,
+     "thigh_r": 1.1037
+    },
+    "height_ratio_vs_adya": 1.0587,
+    "recommended_scale_xyz": [
+     1.1364,
+     1.0587,
+     1.1364
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Nanami body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_sneakers": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 1.0759
+    },
+    "height_ratio_vs_adya": 1.0587,
+    "recommended_scale_xyz": [
+     1.0759,
+     1.0759,
+     1.0759
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Nanami body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_suspenders": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0883,
+     "waist": 0.9848
+    },
+    "height_ratio_vs_adya": 1.0587,
+    "recommended_scale_xyz": [
+     1.0883,
+     1.0587,
+     1.0883
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Nanami body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_tanktop": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0883,
+     "waist": 0.9848
+    },
+    "height_ratio_vs_adya": 1.0587,
+    "recommended_scale_xyz": [
+     1.0883,
+     1.0587,
+     1.0883
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Nanami body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_pants": {
+    "zone_ratios_vs_adya": {
+     "waist": 0.9848,
+     "hips": 1.1364,
+     "thigh_r": 1.1037,
+     "calf_r": 1.0501
+    },
+    "height_ratio_vs_adya": 1.0587,
+    "recommended_scale_xyz": [
+     1.1364,
+     1.0587,
+     1.1364
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Nanami body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_shoes": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 1.0759
+    },
+    "height_ratio_vs_adya": 1.0587,
+    "recommended_scale_xyz": [
+     1.0759,
+     1.0759,
+     1.0759
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Nanami body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "kathy_tai_chi_top": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   },
+   "kathy_tai_chi_pants": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   }
+  },
+  "anemi": {
+   "sexy_pleated_swimsuit": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.1565,
+     "waist": 1.2992,
+     "hips": 1.4023
+    },
+    "height_ratio_vs_adya": 1.0609,
+    "recommended_scale_xyz": [
+     1.4023,
+     1.0609,
+     1.4023
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Anemi body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_shirt": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.1565,
+     "waist": 1.2992
+    },
+    "height_ratio_vs_adya": 1.0609,
+    "recommended_scale_xyz": [
+     1.2992,
+     1.0609,
+     1.2992
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Anemi body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_jeans": {
+    "zone_ratios_vs_adya": {
+     "waist": 1.2992,
+     "hips": 1.4023,
+     "thigh_r": 1.1858
+    },
+    "height_ratio_vs_adya": 1.0609,
+    "recommended_scale_xyz": [
+     1.4023,
+     1.0609,
+     1.4023
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Anemi body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_sneakers": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 1.1008
+    },
+    "height_ratio_vs_adya": 1.0609,
+    "recommended_scale_xyz": [
+     1.1008,
+     1.1008,
+     1.1008
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Anemi body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_suspenders": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.1565,
+     "waist": 1.2992
+    },
+    "height_ratio_vs_adya": 1.0609,
+    "recommended_scale_xyz": [
+     1.2992,
+     1.0609,
+     1.2992
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Anemi body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_tanktop": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.1565,
+     "waist": 1.2992
+    },
+    "height_ratio_vs_adya": 1.0609,
+    "recommended_scale_xyz": [
+     1.2992,
+     1.0609,
+     1.2992
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Anemi body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_pants": {
+    "zone_ratios_vs_adya": {
+     "waist": 1.2992,
+     "hips": 1.4023,
+     "thigh_r": 1.1858,
+     "calf_r": 1.1373
+    },
+    "height_ratio_vs_adya": 1.0609,
+    "recommended_scale_xyz": [
+     1.4023,
+     1.0609,
+     1.4023
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Anemi body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_shoes": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 1.1008
+    },
+    "height_ratio_vs_adya": 1.0609,
+    "recommended_scale_xyz": [
+     1.1008,
+     1.1008,
+     1.1008
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Anemi body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "kathy_tai_chi_top": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   },
+   "kathy_tai_chi_pants": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   }
+  },
+  "meena": {
+   "sexy_pleated_swimsuit": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0658,
+     "waist": 1.2386,
+     "hips": 1.2043
+    },
+    "height_ratio_vs_adya": 1.0711,
+    "recommended_scale_xyz": [
+     1.2386,
+     1.0711,
+     1.2386
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Meena body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_shirt": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0658,
+     "waist": 1.2386
+    },
+    "height_ratio_vs_adya": 1.0711,
+    "recommended_scale_xyz": [
+     1.2386,
+     1.0711,
+     1.2386
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Meena body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_jeans": {
+    "zone_ratios_vs_adya": {
+     "waist": 1.2386,
+     "hips": 1.2043,
+     "thigh_r": 1.0483
+    },
+    "height_ratio_vs_adya": 1.0711,
+    "recommended_scale_xyz": [
+     1.2386,
+     1.0711,
+     1.2386
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Meena body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_sneakers": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 1.0832
+    },
+    "height_ratio_vs_adya": 1.0711,
+    "recommended_scale_xyz": [
+     1.0832,
+     1.0832,
+     1.0832
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Meena body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_suspenders": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0658,
+     "waist": 1.2386
+    },
+    "height_ratio_vs_adya": 1.0711,
+    "recommended_scale_xyz": [
+     1.2386,
+     1.0711,
+     1.2386
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Meena body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_tanktop": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0658,
+     "waist": 1.2386
+    },
+    "height_ratio_vs_adya": 1.0711,
+    "recommended_scale_xyz": [
+     1.2386,
+     1.0711,
+     1.2386
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Meena body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_pants": {
+    "zone_ratios_vs_adya": {
+     "waist": 1.2386,
+     "hips": 1.2043,
+     "thigh_r": 1.0483,
+     "calf_r": 1.0854
+    },
+    "height_ratio_vs_adya": 1.0711,
+    "recommended_scale_xyz": [
+     1.2386,
+     1.0711,
+     1.2386
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Meena body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_shoes": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 1.0832
+    },
+    "height_ratio_vs_adya": 1.0711,
+    "recommended_scale_xyz": [
+     1.0832,
+     1.0832,
+     1.0832
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Meena body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "kathy_tai_chi_top": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   },
+   "kathy_tai_chi_pants": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   }
+  },
+  "mukta": {
+   "sexy_pleated_swimsuit": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0532,
+     "waist": 1.1446,
+     "hips": 1.0949
+    },
+    "height_ratio_vs_adya": 1.0597,
+    "recommended_scale_xyz": [
+     1.1446,
+     1.0597,
+     1.1446
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Mukta body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_shirt": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0532,
+     "waist": 1.1446
+    },
+    "height_ratio_vs_adya": 1.0597,
+    "recommended_scale_xyz": [
+     1.1446,
+     1.0597,
+     1.1446
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Mukta body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_jeans": {
+    "zone_ratios_vs_adya": {
+     "waist": 1.1446,
+     "hips": 1.0949,
+     "thigh_r": 1.1426
+    },
+    "height_ratio_vs_adya": 1.0597,
+    "recommended_scale_xyz": [
+     1.1446,
+     1.0597,
+     1.1446
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Mukta body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_sneakers": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 1.0877
+    },
+    "height_ratio_vs_adya": 1.0597,
+    "recommended_scale_xyz": [
+     1.0877,
+     1.0877,
+     1.0877
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Mukta body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_suspenders": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0532,
+     "waist": 1.1446
+    },
+    "height_ratio_vs_adya": 1.0597,
+    "recommended_scale_xyz": [
+     1.1446,
+     1.0597,
+     1.1446
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Mukta body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_tanktop": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0532,
+     "waist": 1.1446
+    },
+    "height_ratio_vs_adya": 1.0597,
+    "recommended_scale_xyz": [
+     1.1446,
+     1.0597,
+     1.1446
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Mukta body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_pants": {
+    "zone_ratios_vs_adya": {
+     "waist": 1.1446,
+     "hips": 1.0949,
+     "thigh_r": 1.1426,
+     "calf_r": 1.051
+    },
+    "height_ratio_vs_adya": 1.0597,
+    "recommended_scale_xyz": [
+     1.1446,
+     1.0597,
+     1.1446
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Mukta body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_shoes": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 1.0877
+    },
+    "height_ratio_vs_adya": 1.0597,
+    "recommended_scale_xyz": [
+     1.0877,
+     1.0877,
+     1.0877
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Mukta body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "kathy_tai_chi_top": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   },
+   "kathy_tai_chi_pants": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   }
+  },
+  "gymbo_fantasy": {
+   "sexy_pleated_swimsuit": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.4519,
+     "waist": 1.4973,
+     "hips": 1.4099
+    },
+    "height_ratio_vs_adya": 1.1176,
+    "recommended_scale_xyz": [
+     1.4973,
+     1.1176,
+     1.4973
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Gymbo Fantasy FBB body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_shirt": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.4519,
+     "waist": 1.4973
+    },
+    "height_ratio_vs_adya": 1.1176,
+    "recommended_scale_xyz": [
+     1.4973,
+     1.1176,
+     1.4973
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Gymbo Fantasy FBB body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_jeans": {
+    "zone_ratios_vs_adya": {
+     "waist": 1.4973,
+     "hips": 1.4099,
+     "thigh_r": 2.3138
+    },
+    "height_ratio_vs_adya": 1.1176,
+    "recommended_scale_xyz": [
+     2.3138,
+     1.1176,
+     2.3138
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Gymbo Fantasy FBB body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_sneakers": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 1.4213
+    },
+    "height_ratio_vs_adya": 1.1176,
+    "recommended_scale_xyz": [
+     1.4213,
+     1.4213,
+     1.4213
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Gymbo Fantasy FBB body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_suspenders": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.4519,
+     "waist": 1.4973
+    },
+    "height_ratio_vs_adya": 1.1176,
+    "recommended_scale_xyz": [
+     1.4973,
+     1.1176,
+     1.4973
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Gymbo Fantasy FBB body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_tanktop": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.4519,
+     "waist": 1.4973
+    },
+    "height_ratio_vs_adya": 1.1176,
+    "recommended_scale_xyz": [
+     1.4973,
+     1.1176,
+     1.4973
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Gymbo Fantasy FBB body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_pants": {
+    "zone_ratios_vs_adya": {
+     "waist": 1.4973,
+     "hips": 1.4099,
+     "thigh_r": 2.3138,
+     "calf_r": 2.0838
+    },
+    "height_ratio_vs_adya": 1.1176,
+    "recommended_scale_xyz": [
+     2.3138,
+     1.1176,
+     2.3138
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Gymbo Fantasy FBB body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_shoes": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 1.4213
+    },
+    "height_ratio_vs_adya": 1.1176,
+    "recommended_scale_xyz": [
+     1.4213,
+     1.4213,
+     1.4213
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Gymbo Fantasy FBB body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "kathy_tai_chi_top": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   },
+   "kathy_tai_chi_pants": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   }
+  },
+  "gymbo_bodybuilder": {
+   "sexy_pleated_swimsuit": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.1582,
+     "waist": 1.1392,
+     "hips": 1.24
+    },
+    "height_ratio_vs_adya": 1.0474,
+    "recommended_scale_xyz": [
+     1.24,
+     1.0474,
+     1.24
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Gymbo Female Bodybuilder body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_shirt": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.1582,
+     "waist": 1.1392
+    },
+    "height_ratio_vs_adya": 1.0474,
+    "recommended_scale_xyz": [
+     1.1582,
+     1.0474,
+     1.1582
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Gymbo Female Bodybuilder body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_jeans": {
+    "zone_ratios_vs_adya": {
+     "waist": 1.1392,
+     "hips": 1.24,
+     "thigh_r": 1.5236
+    },
+    "height_ratio_vs_adya": 1.0474,
+    "recommended_scale_xyz": [
+     1.5236,
+     1.0474,
+     1.5236
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Gymbo Female Bodybuilder body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_sneakers": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 1.1478
+    },
+    "height_ratio_vs_adya": 1.0474,
+    "recommended_scale_xyz": [
+     1.1478,
+     1.1478,
+     1.1478
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Gymbo Female Bodybuilder body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_suspenders": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.1582,
+     "waist": 1.1392
+    },
+    "height_ratio_vs_adya": 1.0474,
+    "recommended_scale_xyz": [
+     1.1582,
+     1.0474,
+     1.1582
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Gymbo Female Bodybuilder body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_tanktop": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.1582,
+     "waist": 1.1392
+    },
+    "height_ratio_vs_adya": 1.0474,
+    "recommended_scale_xyz": [
+     1.1582,
+     1.0474,
+     1.1582
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Gymbo Female Bodybuilder body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_pants": {
+    "zone_ratios_vs_adya": {
+     "waist": 1.1392,
+     "hips": 1.24,
+     "thigh_r": 1.5236,
+     "calf_r": 1.3467
+    },
+    "height_ratio_vs_adya": 1.0474,
+    "recommended_scale_xyz": [
+     1.5236,
+     1.0474,
+     1.5236
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "extreme_refit_delta_transfer",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Gymbo Female Bodybuilder body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_shoes": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 1.1478
+    },
+    "height_ratio_vs_adya": 1.0474,
+    "recommended_scale_xyz": [
+     1.1478,
+     1.1478,
+     1.1478
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Gymbo Female Bodybuilder body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "kathy_tai_chi_top": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   },
+   "kathy_tai_chi_pants": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   }
+  },
+  "dani_vega": {
+   "sexy_pleated_swimsuit": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0497,
+     "waist": 1.001,
+     "hips": 1.1274
+    },
+    "height_ratio_vs_adya": 1.0504,
+    "recommended_scale_xyz": [
+     1.1274,
+     1.0504,
+     1.1274
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Dani Vega body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_shirt": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0497,
+     "waist": 1.001
+    },
+    "height_ratio_vs_adya": 1.0504,
+    "recommended_scale_xyz": [
+     1.0497,
+     1.0504,
+     1.0497
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Dani Vega body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_jeans": {
+    "zone_ratios_vs_adya": {
+     "waist": 1.001,
+     "hips": 1.1274,
+     "thigh_r": 1.1049
+    },
+    "height_ratio_vs_adya": 1.0504,
+    "recommended_scale_xyz": [
+     1.1274,
+     1.0504,
+     1.1274
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Dani Vega body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_sneakers": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 1.0692
+    },
+    "height_ratio_vs_adya": 1.0504,
+    "recommended_scale_xyz": [
+     1.0692,
+     1.0692,
+     1.0692
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Dani Vega body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "trainee_suspenders": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0497,
+     "waist": 1.001
+    },
+    "height_ratio_vs_adya": 1.0504,
+    "recommended_scale_xyz": [
+     1.0497,
+     1.0504,
+     1.0497
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Dani Vega body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_tanktop": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0497,
+     "waist": 1.001
+    },
+    "height_ratio_vs_adya": 1.0504,
+    "recommended_scale_xyz": [
+     1.0497,
+     1.0504,
+     1.0497
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Dani Vega body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_pants": {
+    "zone_ratios_vs_adya": {
+     "waist": 1.001,
+     "hips": 1.1274,
+     "thigh_r": 1.1049,
+     "calf_r": 1.1222
+    },
+    "height_ratio_vs_adya": 1.0504,
+    "recommended_scale_xyz": [
+     1.1274,
+     1.0504,
+     1.1274
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Dani Vega body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "london_shoes": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 1.0692
+    },
+    "height_ratio_vs_adya": 1.0504,
+    "recommended_scale_xyz": [
+     1.0692,
+     1.0692,
+     1.0692
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "refit_delta_transfer_reskin",
+    "selectable": false,
+    "fit_method": "cross-base G9->G8: morph-delta transfer onto Dani Vega body, re-skin to her rig, clearance check 0 verts inside body"
+   },
+   "kathy_tai_chi_top": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   },
+   "kathy_tai_chi_pants": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   }
+  }
+ }
+}

@@ -1,6 +1,6 @@
 {
- "_about": "XXXSL create-a-player pilot feed. Genesis 8 Female base with stored template morph recipes and additive SY200 feature/body dials. Template flavour stays underneath player slider offsets. Captivating Gaze, Art Theory, Alternative Genders, Adya and Gina are consumed from the parallel RenderHub lane once landed; they are not duplicated here.",
- "version": 1,
+ "_about": "XXXSL create-a-player build-out feed. Phased 2K-style flow (Template, Face, Body, Hair & Eyes, Attire, Gear, Accessories, Depth, Finish) in our own code, grounded in the held wwe2k-cak CAS catalogue structure (50 CAS jtables incl. FACE_PAINT and ELBOW_PADS; payloads Oodle/jsfb-locked, no meshes) plus Tekken/DAZ/MakeHuman/MPFB/GNM organisation research. Commercial meshes/code are not copied; system structure is matched. Template flavour stays underneath player offsets; swapped-out originals stay named selectable pieces.",
+ "version": 2,
  "pilot": {
   "id": "eirie",
   "label": "Eirie (Genesis 8 pilot)",
@@ -70,7 +70,7 @@
  "template_faces": [
   {
    "id": "eirie_original_face",
-   "label": "Eirie — original face",
+   "label": "Eirie \u2014 original face",
    "key": "tpl_face_eirie",
    "piece_file": "league/data/template_pieces/eirie_original_face.json",
    "note": "Eirie's original face, saved as a named selectable template piece (user rule 2026-12-10: swapped-out originals are never lost). Nanami face is her default; this stays selectable and usable on other models."
@@ -493,7 +493,7 @@
   "iris": [
    {
     "id": "authored",
-    "label": "Eirie — original iris",
+    "label": "Eirie \u2014 original iris",
     "tint": [
      1,
      1,
@@ -550,7 +550,7 @@
   "lashes": [
    {
     "id": "natural",
-    "label": "Eirie — original lashes (natural)",
+    "label": "Eirie \u2014 original lashes (natural)",
     "morphs": {},
     "piece_file": "league/data/template_pieces/eirie_original_lashes.json"
    },
@@ -589,7 +589,7 @@
   "hair": [
    {
     "id": "toulouse_authored",
-    "label": "Eirie — original hair (Toulouse authored)",
+    "label": "Eirie \u2014 original hair (Toulouse authored)",
     "tint": [
      1,
      1,
@@ -599,7 +599,7 @@
    },
    {
     "id": "toulouse_brunette",
-    "label": "Toulouse — brunette",
+    "label": "Toulouse \u2014 brunette",
     "tint": [
      0.42,
      0.25,
@@ -608,7 +608,7 @@
    },
    {
     "id": "toulouse_black",
-    "label": "Toulouse — black",
+    "label": "Toulouse \u2014 black",
     "tint": [
      0.12,
      0.11,
@@ -617,7 +617,7 @@
    },
    {
     "id": "toulouse_red",
-    "label": "Toulouse — red",
+    "label": "Toulouse \u2014 red",
     "tint": [
      0.95,
      0.32,
@@ -626,7 +626,7 @@
    },
    {
     "id": "toulouse_platinum",
-    "label": "Toulouse — platinum",
+    "label": "Toulouse \u2014 platinum",
     "tint": [
      1.25,
      1.18,
@@ -642,6 +642,701 @@
      1,
      1
     ]
+   }
+  ],
+  "skin_tone": [
+   {
+    "id": "authored",
+    "label": "Authored skin (Eirie)",
+    "tint": [
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "fair_cool",
+    "label": "Fair cool (test tint)",
+    "tint": [
+     1.08,
+     0.98,
+     0.95
+    ]
+   },
+   {
+    "id": "golden",
+    "label": "Golden (test tint)",
+    "tint": [
+     1.05,
+     0.82,
+     0.62
+    ]
+   },
+   {
+    "id": "warm_brown",
+    "label": "Warm brown (test tint)",
+    "tint": [
+     0.82,
+     0.58,
+     0.42
+    ]
+   },
+   {
+    "id": "deep_warm",
+    "label": "Deep warm (test tint)",
+    "tint": [
+     0.45,
+     0.3,
+     0.24
+    ]
+   },
+   {
+    "id": "deep_cool",
+    "label": "Deep cool (test tint)",
+    "tint": [
+     0.5,
+     0.36,
+     0.32
+    ]
+   }
+  ]
+ },
+ "creator_features": {
+  "phase2_catalogue": false,
+  "phase3_coverage": false,
+  "phase4_depth": false
+ },
+ "creator_phases": [
+  {
+   "id": "template",
+   "label": "1 Template",
+   "camera": "front"
+  },
+  {
+   "id": "face",
+   "label": "2 Face",
+   "camera": "face"
+  },
+  {
+   "id": "body",
+   "label": "3 Body",
+   "camera": "front"
+  },
+  {
+   "id": "hair_eyes",
+   "label": "4 Hair & Eyes",
+   "camera": "face"
+  },
+  {
+   "id": "attire",
+   "label": "5 Attire",
+   "camera": "front"
+  },
+  {
+   "id": "gear",
+   "label": "6 Gear",
+   "camera": "front"
+  },
+  {
+   "id": "accessories",
+   "label": "7 Accessories",
+   "camera": "front"
+  },
+  {
+   "id": "depth",
+   "label": "8 Depth",
+   "camera": "front"
+  },
+  {
+   "id": "finish",
+   "label": "9 Finish",
+   "camera": "front"
+  }
+ ],
+ "test_characters": [
+  {
+   "id": "eirie_main",
+   "label": "Eirie \u2014 main testing model",
+   "recipe_name": "Eirie",
+   "note": "Kept body, Nanami face, red Toulouse hair, blue iris, dramatic lashes. Main testing model for morph/face/body variations, skin tones and textures (user, 2026-12-10).",
+   "recipe": {
+    "template_body": "eirie",
+    "template_face": "nanami",
+    "template_body_strength": 1.0,
+    "template_face_strength": 1.0,
+    "face_sliders": {},
+    "body_sliders": {},
+    "swaps": {
+     "iris": "blue",
+     "lashes": "dramatic",
+     "hair": "toulouse_red",
+     "skin_tone": "authored"
+    }
+   }
+  },
+  {
+   "id": "eirie_clone",
+   "label": "Eirie Clone \u2014 second testing character",
+   "recipe_name": "Eirie Clone",
+   "note": "Clone copy under a different name for skin-tone variations, facial features across phenotypes, and parts swapping; similar body unless parts/textures are switched (user, 2026-12-10). Rename in Finish.",
+   "recipe": {
+    "template_body": "eirie",
+    "template_face": "nanami",
+    "template_body_strength": 1.0,
+    "template_face_strength": 1.0,
+    "face_sliders": {},
+    "body_sliders": {},
+    "swaps": {
+     "iris": "blue",
+     "lashes": "dramatic",
+     "hair": "toulouse_red",
+     "skin_tone": "deep_warm"
+    }
+   }
+  }
+ ],
+ "phenotype_presets": [
+  {
+   "id": "none",
+   "label": "None (clear preset offsets)",
+   "face": {},
+   "body": {}
+  },
+  {
+   "id": "strong_brow_jaw",
+   "label": "Phenotype test \u2014 strong brow + jaw",
+   "face": {
+    "brow_heavy": 0.5,
+    "jaw_width": 0.4,
+    "cheekbones": 0.3
+   },
+   "body": {}
+  },
+  {
+   "id": "soft_round",
+   "label": "Phenotype test \u2014 soft round face",
+   "face": {
+    "cheeks_round": 0.6,
+    "jaw_narrow": 0.3,
+    "lip_lower": 0.3
+   },
+   "body": {}
+  },
+  {
+   "id": "wide_nose_full_lips",
+   "label": "Phenotype test \u2014 wide nose + full lips",
+   "face": {
+    "nose_width": 0.6,
+    "lip_upper": 0.5,
+    "lip_lower": 0.5,
+    "eye_size": 0.2
+   },
+   "body": {}
+  },
+  {
+   "id": "narrow_long",
+   "label": "Phenotype test \u2014 narrow long face",
+   "face": {
+    "nose_length": 0.5,
+    "head_width": -0.3,
+    "cheeks_hollow": 0.4
+   },
+   "body": {
+    "neck_width": -0.2
+   }
+  },
+  {
+   "id": "athletic_build",
+   "label": "Phenotype test \u2014 athletic build",
+   "face": {},
+   "body": {
+    "abs": 0.6,
+    "biceps": 0.5,
+    "thigh_muscle": 0.5,
+    "shoulder_width": 0.3
+   }
+  }
+ ],
+ "identity_options": [
+  {
+   "id": "tied_shirt",
+   "label": "Tied shirt"
+  },
+  {
+   "id": "crop_top",
+   "label": "Crop top"
+  },
+  {
+   "id": "pads_only",
+   "label": "Pads only"
+  },
+  {
+   "id": "long_sleeve",
+   "label": "Long sleeve"
+  },
+  {
+   "id": "short_tights",
+   "label": "Short tights (vs shorts)"
+  },
+  {
+   "id": "arm_sleeve",
+   "label": "Arm sleeve"
+  },
+  {
+   "id": "gloves",
+   "label": "Gloves"
+  },
+  {
+   "id": "helmet",
+   "label": "Helmet"
+  },
+  {
+   "id": "visor",
+   "label": "Visor"
+  },
+  {
+   "id": "mouthpiece",
+   "label": "Mouthpiece"
+  },
+  {
+   "id": "accessory",
+   "label": "Signature accessory"
+  },
+  {
+   "id": "face_paint",
+   "label": "Face paint"
+  }
+ ],
+ "sport_contexts": [
+  {
+   "id": "none",
+   "label": "No sport (bare default)"
+  },
+  {
+   "id": "football",
+   "label": "Football"
+  },
+  {
+   "id": "basketball",
+   "label": "Basketball"
+  },
+  {
+   "id": "soccer",
+   "label": "Soccer"
+  },
+  {
+   "id": "swimming",
+   "label": "Swimming"
+  },
+  {
+   "id": "golf",
+   "label": "Golf"
+  },
+  {
+   "id": "fighting",
+   "label": "Fighting"
+  },
+  {
+   "id": "cycling",
+   "label": "Cycling"
+  }
+ ],
+ "gap_slots": {
+  "face_paint": {
+   "label": "Face paint",
+   "held": 0,
+   "organisation": "2K: FACE_PAINT + MAKE_UP + BODY_PAINT_* tables, layered paint pieces by region. Tekken: MAKE_UP texture slot (not a mesh). XXXSL: base/full-face, blush, dots, brows, eye makeup, lips, forehead designs; mirrored + partial variants; colour/material variants; opacity/offset controls; source name per piece.",
+   "fetch_queue": [
+    "RenderHub free: Lana for Genesis 8 Female (steelhand) \u2014 3 makeup options, 24 textures https://www.renderhub.com/steelhand/lana-for-genesis-8-female",
+    "RenderHub free: Kk Kate G8/G8.1 (melovephoto) \u2014 5 lip colours, 4 blush styles https://www.renderhub.com/melovephoto/kk-kate-character-for-genesis-8-8-1-female",
+    "RenderHub free: Emma G8.1 (Henrika) \u2014 tattoo MAT options https://www.renderhub.com/henrika/emma-for-genesis-8-1-female",
+    "DAZ forum free Makeup LIE presets G8F (layered image presets) https://gumroad.com/l/makeupLIE",
+    "Paid reference only, no buy without buy word: MMX Face Paint geoshell series (organisation model)"
+   ]
+  },
+  "elbow_pads": {
+   "label": "Elbow pads",
+   "held": 0,
+   "organisation": "2K: ELBOW_PADS table, paired left/right pads with colour/material variants. XXXSL: left/right pieces, strap + cup variants, colourways, fitted per arm.",
+   "fetch_queue": [
+    "No verified free quality sports elbow pad found 2026-12-10 search; visual catalogue browse CGTrader/RenderHub/Sketchfab free queues next",
+    "Paid lead only, no buy without buy word: CGTrader Knee Pad and Elbow Pad - PBR ($3) https://www.cgtrader.com/3d-models/character/clothing/knee-pad-and-elbow-pad-pbr"
+   ]
+  },
+  "swimming": {
+   "label": "Swimming gear",
+   "held": 0,
+   "organisation": "Per-sport shelf: swim cap, goggles + strap, nose clip, racing suit/team-kit variants, colourways; cap/goggles fitted per head/hair state. Bikinis are not tagged swimming.",
+   "fetch_queue": [
+    "CGTrader free: High poly Goggles pair https://www.cgtrader.com/free-3d-models/sports/equipment/high-poly-goggles",
+    "CGTrader free: Scuba Goggles And Snorkel (diving, cross-sport choice) https://www.cgtrader.com/free-3d-models/sports/equipment/scuba-goggles-and-snorkel",
+    "Paid lead only: RenderHub Swimming Cap and Goggles G8 Female ($9) https://www.renderhub.com/elena-shvets/swimming-cap-and-goggles-g8-female"
+   ]
+  },
+  "golf": {
+   "label": "Golf gear",
+   "held": 0,
+   "organisation": "Per-sport shelf: polo/top, skirt/shorts/pants, visor/cap, single golf glove left/right, shoes/spikes, colourways/team-kit variants.",
+   "fetch_queue": [
+    "Paid leads only, no buy without buy word: RenderHub Fairway Set G8F ($9), Fairway Polo ($6), Sporty Polo Outfit Set ($9)",
+    "CGTrader golf glove listings exist; free status unverified \u2014 visual check next"
+   ]
+  },
+  "fighting": {
+   "label": "Fighting gear",
+   "held": 0,
+   "organisation": "Per-sport shelf: boxing gloves, MMA gloves, hand wraps/tape, wrist tape, mouthpiece, headgear, shin/instep guards; left/right pieces, colourways. BJJ gi is the fighting uniform, no gi mesh held.",
+   "fetch_queue": [
+    "Paid leads only: RenderHub LykoModels MMA gloves/taped fist/wrist tape (~$5 each), MMA Outfit G8&G9 ($16.50)",
+    "No verified free quality boxing/MMA glove pair found 2026-12-10; visual catalogue browse next"
+   ]
+  },
+  "football_helmet_visor": {
+   "label": "Football helmet / visor",
+   "held": 0,
+   "organisation": "Separate swappable pieces: helmet shell, facemask style, visor, chinstrap, ear/jaw pads, decals/numbers, colourways. Cycling helmet is never football gear.",
+   "fetch_queue": [
+    "CGTrader free: AMERICAN FOOTBALL HELMET (Savagerender) https://www.cgtrader.com/free-3d-models/sports/equipment/american-football-helmet-9166f1cb-9820-4f3d-b9dd-fab41be9ca10",
+    "CGTrader free: Football helmet f5 https://www.cgtrader.com/free-3d-models/sports/equipment/football-helmet-f5",
+    "Sketchfab free CC-BY: football helmet (VioletLegend6699) https://sketchfab.com/3d-models/football-helmet-2b371bbbff0e4e2d91d0c3701c087ec4",
+    "Visor: no verified free quality visor found; paid Riddell packs exist, no buy without buy word"
+   ]
+  },
+  "brows": {
+   "label": "Brows",
+   "held": 0,
+   "organisation": "2K: EYEBROW table separate from hair/face paint. Tekken: face/face-hair slots. XXXSL: brow shape + colour pieces, fitted per face template.",
+   "fetch_queue": [
+    "Free G8 brow/makeup sets ride with face-paint fetch queue above"
+   ]
+  }
+ },
+ "deeper_sources": [
+  {
+   "name": "WWE 2K26 CAS (held catalogue)",
+   "state": "studied: 50 CAS jtables + registries + CAS_Screens; payloads locked",
+   "use": "slot taxonomy, phase flow, layer pools"
+  },
+  {
+   "name": "Tekken 7/8 customization",
+   "state": "studied: repo research + held tekken7 parts (31 hair, 2 face hair, 1 full head)",
+   "use": "slot IDs, MAKE_UP texture slot, accessory attach controls"
+  },
+  {
+   "name": "DAZ Genesis 8 / SY200",
+   "state": "held and driving pilot dials",
+   "use": "template morphs, additive dial library"
+  },
+  {
+   "name": "MakeHuman / MPFB",
+   "state": "researched 2026-12-10: macro phenotype sliders (gender/age/muscle/weight/height/proportions/cupsize/firmness + ancestry mix), CC0 base/targets, GPL code not used",
+   "use": "phenotype preset organisation; CC0 target fetch queue"
+  },
+  {
+   "name": "Google GNM",
+   "state": "researched 2026-12-10: parametric head model, identity/expression/pose spaces, Apache 2.0 per HF release",
+   "use": "identity/expression slider organisation; fetch queue"
+  },
+  {
+   "name": "MFPB",
+   "state": "read as MPFB (MakeHuman Plugin for Blender); if user meant another MFPB, name it and it gets pulled",
+   "use": "phenotype sub-panel organisation"
+  }
+ ],
+ "characters": [
+  {
+   "id": "eirie",
+   "label": "Eirie (main testing model)",
+   "role": "main_test_model",
+   "recipe": {
+    "_about": "Eirie's authored look, user order 2026-12-10: 'Keep this body' + 'Give Eirie this face and hair tho'. Body unchanged; Nanami face, red Toulouse hair, blue iris, dramatic lashes. Creator screen startup and game-spawn authored profile both use this.",
+    "recipe_version": 1,
+    "name": "Eirie",
+    "pilot": "eirie",
+    "template_body": "eirie",
+    "template_face": "nanami",
+    "template_body_strength": 1.0,
+    "template_face_strength": 1.0,
+    "face_sliders": {},
+    "body_sliders": {},
+    "swaps": {
+     "iris": "blue",
+     "lashes": "dramatic",
+     "hair": "toulouse_red"
+    }
+   }
+  },
+  {
+   "id": "mira_test",
+   "label": "Mira \u2014 Eirie clone (testing grounds, working name)",
+   "role": "clone_test_model",
+   "cloned_from": "eirie",
+   "recipe": {
+    "_about": "Clone of Eirie's current recipe (user order 2026-12-10): second character under a working name for skin-tone/phenotype/parts testing. Similar body by default; Eirie herself is never overwritten. Working name Mira is for the user's rename call.",
+    "recipe_version": 1,
+    "name": "Mira (Eirie clone \u2014 testing grounds)",
+    "pilot": "mira_test",
+    "template_body": "eirie",
+    "template_face": "nanami",
+    "template_body_strength": 1.0,
+    "template_face_strength": 1.0,
+    "face_sliders": {},
+    "body_sliders": {},
+    "swaps": {
+     "iris": "blue",
+     "lashes": "dramatic",
+     "hair": "toulouse_red"
+    }
+   }
+  }
+ ],
+ "testing_grounds": {
+  "_about": "Eirie testing grounds (user order 2026-12-10): Eirie is the main test model; Mira is her clone for skin-tone, texture, phenotype-feature and parts-swap testing. Skin tones are albedo multipliers over the same maps so texture detail is kept. Skin sets are held Genesis 8 diffuse sets (same UV layout) swapped per zone. Phenotype presets are feature-slider recipes riding on a template face; every value stays editable afterwards.",
+  "skin_tones": [
+   {
+    "id": "porcelain",
+    "label": "Porcelain",
+    "tint": [
+     1.08,
+     1.05,
+     1.02
+    ]
+   },
+   {
+    "id": "authored_fair",
+    "label": "Fair (authored)",
+    "tint": [
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "id": "light_tan",
+    "label": "Light tan",
+    "tint": [
+     0.92,
+     0.78,
+     0.66
+    ]
+   },
+   {
+    "id": "golden",
+    "label": "Golden",
+    "tint": [
+     0.82,
+     0.62,
+     0.45
+    ]
+   },
+   {
+    "id": "amber_brown",
+    "label": "Amber brown",
+    "tint": [
+     0.68,
+     0.46,
+     0.32
+    ]
+   },
+   {
+    "id": "deep_brown",
+    "label": "Deep brown",
+    "tint": [
+     0.5,
+     0.33,
+     0.23
+    ]
+   },
+   {
+    "id": "rich_deep",
+    "label": "Rich deep",
+    "tint": [
+     0.38,
+     0.25,
+     0.18
+    ]
+   }
+  ],
+  "skin_sets": [
+   {
+    "id": "eirie_authored",
+    "label": "Eirie skin (authored)",
+    "zones": {}
+   },
+   {
+    "id": "arzu",
+    "label": "Arzu skin",
+    "zones": {
+     "face": "res://models/arzu_Arzu Face_1001.jpg",
+     "torso": "res://models/arzu_Arzu Torso_1002.jpg",
+     "legs": "res://models/arzu_Arzu Legs_1003.jpg",
+     "arms": "res://models/arzu_Arzu Arms_1004.jpg"
+    }
+   },
+   {
+    "id": "nanami",
+    "label": "Nanami skin",
+    "zones": {
+     "face": "res://models/nanami_Nanami Face_C.jpg",
+     "torso": "res://models/nanami_Nanami Torso_C.jpg",
+     "legs": "res://models/nanami_Nanami Legs_C.jpg",
+     "arms": "res://models/nanami_Nanami Arms_C.jpg"
+    }
+   },
+   {
+    "id": "anemi",
+    "label": "Anemi skin",
+    "zones": {
+     "face": "res://models/anemi_Anemi FACE.jpg",
+     "torso": "res://models/anemi_Anemi TORSO.jpg",
+     "legs": "res://models/anemi_Anemi LEGS.jpg",
+     "arms": "res://models/anemi_Anemi ARMS.jpg"
+    }
+   },
+   {
+    "id": "meena",
+    "label": "Meena skin",
+    "zones": {
+     "face": "res://models/meena_MeenaG8Face.jpg",
+     "torso": "res://models/meena_MeenaG8Torso.jpg",
+     "legs": "res://models/meena_MeenaG8Legs.jpg",
+     "arms": "res://models/meena_MeenaG8Arms.jpg"
+    }
+   },
+   {
+    "id": "mukta",
+    "label": "Mukta skin",
+    "zones": {
+     "face": "res://models/mukta_MuktaG8Face.jpg",
+     "torso": "res://models/mukta_MuktaG8Torso.jpg",
+     "legs": "res://models/mukta_MuktaG8Legs.jpg",
+     "arms": "res://models/mukta_MuktaG8Arms.jpg"
+    }
+   }
+  ],
+  "phenotype_presets": [
+   {
+    "id": "none",
+    "label": "None (keep current face)",
+    "face_sliders": {}
+   },
+   {
+    "id": "northern_european",
+    "label": "Northern European features",
+    "template_face": "eirie_original_face",
+    "skin_tone": "porcelain",
+    "face_sliders": {
+     "nose_length": 0.35,
+     "nose_width": -0.15,
+     "lip_upper": -0.1,
+     "lip_lower": 0.0,
+     "cheekbones": 0.3,
+     "brow_heavy": 0.15,
+     "eye_size": 0.1,
+     "jaw_width": -0.1
+    }
+   },
+   {
+    "id": "mediterranean",
+    "label": "Mediterranean features",
+    "template_face": "arzu",
+    "skin_tone": "light_tan",
+    "face_sliders": {
+     "nose_length": 0.3,
+     "nose_width": 0.1,
+     "lip_upper": 0.3,
+     "lip_lower": 0.35,
+     "cheekbones": 0.35,
+     "brow_heavy": 0.4,
+     "eye_size": 0.25,
+     "eye_length": 0.2
+    }
+   },
+   {
+    "id": "middle_eastern",
+    "label": "Middle Eastern features",
+    "template_face": "arzu",
+    "skin_tone": "golden",
+    "face_sliders": {
+     "nose_length": 0.45,
+     "nose_width": 0.15,
+     "nose_tip": -0.1,
+     "lip_upper": 0.4,
+     "lip_lower": 0.4,
+     "brow_heavy": 0.55,
+     "eye_size": 0.3,
+     "eye_length": 0.3,
+     "cheekbones": 0.3
+    }
+   },
+   {
+    "id": "south_asian",
+    "label": "South Asian features",
+    "template_face": "meena",
+    "skin_tone": "amber_brown",
+    "face_sliders": {
+     "nose_width": 0.3,
+     "nose_length": 0.2,
+     "lip_upper": 0.45,
+     "lip_lower": 0.5,
+     "eye_size": 0.35,
+     "eye_length": 0.25,
+     "brow_heavy": 0.45,
+     "cheeks_round": 0.25
+    }
+   },
+   {
+    "id": "east_asian",
+    "label": "East Asian features",
+    "template_face": "nanami",
+    "skin_tone": "authored_fair",
+    "face_sliders": {
+     "eye_length": 0.3,
+     "eye_tilt": 0.35,
+     "eye_depth": -0.2,
+     "nose_width": -0.1,
+     "nose_length": -0.15,
+     "lip_upper": 0.15,
+     "lip_lower": 0.2,
+     "cheeks_round": 0.35,
+     "jaw_narrow": 0.3,
+     "forehead": 0.25
+    }
+   },
+   {
+    "id": "west_african",
+    "label": "West African features",
+    "template_face": "mukta",
+    "skin_tone": "deep_brown",
+    "face_sliders": {
+     "nose_width": 0.55,
+     "nose_length": 0.1,
+     "nose_bulbous": 0.4,
+     "lip_upper": 0.65,
+     "lip_lower": 0.7,
+     "mouth_size": 0.3,
+     "cheekbones": 0.4,
+     "eye_size": 0.3,
+     "jaw_width": 0.2,
+     "forehead": 0.2
+    }
+   },
+   {
+    "id": "latina_mixed",
+    "label": "Latina / mixed features",
+    "template_face": "anemi",
+    "skin_tone": "golden",
+    "face_sliders": {
+     "nose_width": 0.2,
+     "nose_length": 0.15,
+     "lip_upper": 0.5,
+     "lip_lower": 0.55,
+     "cheekbones": 0.4,
+     "eye_size": 0.35,
+     "eye_length": 0.2,
+     "brow_heavy": 0.35,
+     "jaw_width": 0.05
+    }
    }
   ]
  }

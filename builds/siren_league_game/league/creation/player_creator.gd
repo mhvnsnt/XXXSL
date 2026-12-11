@@ -275,7 +275,8 @@ func _strength_row(box: VBoxContainer, label_text: String, value: float, callbac
 	var row := HBoxContainer.new()
 	var label := Label.new()
 	label.text = label_text
-	label.custom_minimum_size = Vector2(150, 0)
+	label.custom_minimum_size = Vector2(250, 0)
+	label.clip_text = true
 	row.add_child(label)
 	var slider := HSlider.new()
 	slider.min_value = 0.0
@@ -600,7 +601,7 @@ func _build_depth_content() -> void:
 			for comp_v in _components.get("components", []):
 				var comp: Dictionary = comp_v
 				var cid := String(comp.get("id", ""))
-				_strength_row(box, String(comp.get("name", cid)), float(_component_strengths.get(cid, 0.0)), func(v: float) -> void:
+				_strength_row(box, String(comp.get("name", cid)).left(36), float(_component_strengths.get(cid, 0.0)), func(v: float) -> void:
 					set_component_strength(cid, v))
 				_note(box, String(comp.get("maker", "")) + " | " + str(comp.get("category", [])) + " | " + String(comp.get("status", "")))
 		"swap_library":

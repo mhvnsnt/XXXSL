@@ -115,3 +115,15 @@ slots is faked as held.
   fighting / football helmet-visor / brows): captures
   `review/signings2/creator2-phase3-{face-paint-gap,sport-gaps,coverage,summary}.png`,
   inspected.
+- Phase 3 landed commit 42af19e, verified from origin/main.
+- Phase 4 (depth: component additive dial sets with recipe strengths,
+  swap-out library, deeper sources; recipe v2 round-trip incl. parts/
+  identity/sport/components asserted): captures
+  `review/signings2/creator2-phase4-{depth,sources}.png` +
+  `creator2-final-{front,face}.png`, inspected.
+- Build-out complete. Remaining fetch/build jobs, named: zero-slot
+  claims (browser delegation), per-body fitting + mesh-on-pilot for
+  catalogue pieces, more hair styles fitted, skin-set map swaps,
+  Captivating Gaze iris textures + Art Theory/Alternative Genders dials
+  + Adya/Gina templates once RenderHub packs are consumed, MakeHuman
+  CC0 targets + GNM fetch, created-player entry into roster/team builder.

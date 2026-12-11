@@ -155,3 +155,9 @@ Per the standing work order in `ALL_MODELS_PHYSICS_RIGGING.md`; fetched + verifi
 - [component-gymbo-fantasy-fbb.md](component-gymbo-fantasy-fbb.md) — Gymbo Fantasy FBB morph — queued (RenderHub run, $0). Hyper-muscular component.
 - [component-gymbo-female-bodybuilder.md](component-gymbo-female-bodybuilder.md) — Gymbo Female Bodybuilder morph — queued (RenderHub run, $0). Muscle component.
 - [component-dankedoo-obese.md](component-dankedoo-obese.md) — dankedoo Obese Body Morph — named get (component build). The mass component of the free BBW stack.
+
+> **2026-12-11:** struck names (statues §G, user NO + conditional-yes
+> not proven default-capable §H) are canonical in
+> docs/REJECTED_CANDIDATES.md; inventory sheets for struck girls are
+> history only, never candidacy. Collection standard:
+> docs/COLLECTION_STANDARD.md.

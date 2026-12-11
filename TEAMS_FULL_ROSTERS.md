@@ -103,7 +103,7 @@ Bench:
 - **Evelynn** — OWNED · **MATCH 1 SIGNING** (succubus slot — a literal demon succubus, K/DA pack)
 - **Selene (Underworld)** — OWNED (unfiled) · **MATCH 1 SIGNING, PROVISIONAL** (vampire in the fanged-monster bench spot) — **MOVED TO THE CUTTERS, boss's ruling 2026-12-04.** She was fielded for the HellHounds in Match 1 and that record stands; going forward she is a Cutter (see §9) and this bench spot is OPEN again.
 
-**HellHounds unique girls: 18 fielded for Match 1 (8 owned incl. 6 Match-1 signings, 10 in flight) / 18 → 0 GAP for Match 1. Going forward (2026-12-04): 17 rostered + 1 OPEN — Selene's fanged-monster bench slot reopened by her move to the Cutters.**
+**HellHounds: 18/18 FULL (2026-12-09).** Selene's old bench slot was filled by Lilith (Vana3D), signed slot 18 on the boss's "Yes to her" — no open HellHounds slot remains.
 **2026-12-09 signing update:** Lilith (Vana3D) is **SIGNED** — boss's "Yes to her" for HellHounds slot 18 (the season gate). Her PF/TE roster row above carries the signing; the gens texture+morph upgrade remains a build task.
 Open hunts that continue even with the roster full: pig woman, true
 skeleton woman, true winged speed demon — the signings hold those spots
@@ -352,7 +352,7 @@ only be filled on-theme; the Alphas' GAPs only by girls who pass tryouts
 | San Antonio Stars | 5 | 18 | **13** | Tactical soldiers ×4, brute-fighters ×2, medic/scientist ×2, tall enforcer ×1, petite ×1, speed WR ×1, all-rounders ×2 |
 | Florida Fighters | 12 | 18 | **6** | Big grapplers ×2, heavy/sumo ×1, speedy strikers ×2, tall reach ×1 |
 | **TOTAL** | **103** | **144** | **43** | |
-| The Cutters (forming — outside the totals above) | 1 | 18 | **17** | Blood team; first named signing Selene (Underworld), moved from the HellHounds by the boss 2026-12-04 — the HellHounds' 0 GAP above is the Match 1 record; going forward they carry 1 OPEN slot (Selene's old bench spot) |
+| The Cutters (forming — outside the totals above) | 1 | 18 | **17** | Blood team; first named signing Selene (Underworld), moved from the HellHounds by the boss 2026-12-04 — the HellHounds' 0 GAP above is the Match 1 record; that bench spot was filled 2026-12-09 by Lilith (Vana3D) signed slot 18; HellHounds 18/18 FULL |
 
 Thinnest teams first for hunting: San Antonio Stars (13), Beach Queens (9), Mythical
 (8). Atlanta Alphas and HellHounds are FULL for Match 1 — their remaining work is

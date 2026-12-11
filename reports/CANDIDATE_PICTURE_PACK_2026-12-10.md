@@ -1,5 +1,18 @@
 # CANDIDATE PICTURE PACK — genuinely unanswered, for the boss's yes/no pass (2026-12-10)
 
+> **DEC 11 OUTCOME — pack closed.** Census: 41 pictured = 41 FREE /
+> 0 PAID; 11 default-capable (7 already in hand, never re-presented),
+> 8 statues struck (Claudia, E-Girl Vamp 2.0, Bloody Queen, Satanic
+> Witch, Ice Witch, Nocturna, Mora, Anna Blue), 22 unproven. Boss
+> verdicts Dec 11: NO to werewolf-pack girls, Ninja Vampire-girl,
+> Shalltear Bloodfallen; conditional YES to VELIXIA, Scarlet Witch,
+> VAESMIRA, Morwenna, Serana — none proven default-capable, all
+> struck, with Elf Woman and Elena likewise struck. Remaining live
+> pictured candidates from this pack are only those neither decided
+> nor struck below; struck names are history here and must never be
+> presented again (docs/REJECTED_CANDIDATES.md §G–H,
+> docs/COLLECTION_STANDARD.md).
+
 **STRUCK 2026-12-11 (collection standard, `docs/COLLECTION_STANDARD.md`):**
 Claudia, E-Girl Vamp 2.0, Bloody Queen, Satanic Witch, Ice Witch,
 Nocturna, Mora, Anna Blue are proven statues — automatically struck,

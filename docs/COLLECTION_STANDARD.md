@@ -69,3 +69,7 @@ Nocturna, Mora, Anna Blue. Reasons per girl in
 11 DEFAULT-CAPABLE, 8 STATUE, 22 UNPROVEN; 41 FREE, 0 PAID. The 22
 unproven get the file check; failures strike automatically under
 rule 2. Pack: `reports/CANDIDATE_PICTURE_PACK_2026-12-10.md`.
+
+AI-generated statues/models are the opposite of what XXXSL wants
+(user, 2026-12-11): never collect or present them unless he
+explicitly says so. Detailed quality work only.

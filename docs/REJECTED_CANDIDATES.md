@@ -174,3 +174,14 @@ owed" note for Mora and Anna Blue.
 | Nocturna | Listing states no rig |
 | Mora | Pictured pick not downloadable at all, no base file |
 | Anna Blue | Identity mismatch on record (two different models), no verified base file |
+
+## H. DEC 11 USER NO + CONDITIONAL-YES NOT PROVEN DEFAULT-CAPABLE
+
+User NO in chat 2026-12-11, struck, never present again:
+werewolf-pack zombie girl, werewolf-pack vampire girl,
+Ninja Vampire-girl, Shalltear Bloodfallen.
+
+Conditional YES given 2026-12-11 subject to bare base default proof;
+not proven default-capable, therefore automatically struck under
+docs/COLLECTION_STANDARD.md, never present again: VELIXIA,
+Scarlet Witch, VAESMIRA, Morwenna, Serana, Elf Woman, Elena.

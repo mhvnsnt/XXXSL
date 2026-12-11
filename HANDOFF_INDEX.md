@@ -1,8 +1,31 @@
 # HANDOFF INDEX — XXXSL shared lane index
 
+## CURRENT STATE REFRESH — 2026-12-11 (data catch-up, user order)
+This section supersedes every older table below where they conflict.
+- Canonical board: GAME_STATUS_AND_PHASES.md reconciled 2026-12-11.
+  Overall ~45% | Rosters 45% (106/234 named, HellHounds 18/18) |
+  Route Battle 100% | Stats 100% | FiveM code 60% | Downloads 70% |
+  Combat 35% | Mascot 85% | FiveM server 35% | Models in game ~4%
+  (9 clean/234) | Pipeline 45% | Kits/logos 40% | Physics 70% |
+  Presentation 30% | Animations 65% | Sports modes 50% | CI ~0%.
+- Signed: Lilith HellHounds 18/18, Katarin, Yennefer Salem 2, Midna
+  Mythics 5, Mei Cairo 1, Tsukushi. Struck never-present-again lists:
+  docs/REJECTED_CANDIDATES.md (incl. §G statues, §H Dec 11 NO +
+  conditional-yes not proven default-capable).
+- Collection standard: docs/COLLECTION_STANDARD.md (default-capable
+  only, free only, SmutBase/RenderHub/DeviantArt first, Carolina
+  Clothed sole exception, AI statues/models banned unless user says).
+- Creator: nine-phase build-out landed; Eirie main testing model,
+  clone Mira (rename = user call). Genesis 8 base + Eirie + 7 queue
+  girls built/captured/landed. Genesis 9 base fetch still in flight;
+  five RenderHub packs (Adya/Gina/Art Theory/Alternative Genders/
+  Captivating Gaze) claimed Dec 10, landing/build per AGENT_COMMS.
+- Read AGENT_COMMS.md fresh before reporting state; percentages only
+  from the canonical board, only on proof.
+
 Created: 2026-12-08 ~20:50 CST (repo-sync sweep). Repo home: `HANDOFF_INDEX.md` at repo root, mhvnsnt/XXXSL main.
 Status: LANDED on origin/main 2026-12-08 (alignment pass, user-approved git operations) and verified by reading back from origin/main. This wiring copy is the working source; the repo copy is canonical.
-Canonical progress board: `GAME_STATUS_AND_PHASES.md` at repo root (reconciled 2026-12-08). All lanes report those numbers only.
+Canonical progress board: `GAME_STATUS_AND_PHASES.md` at repo root (reconciled 2026-12-11). All lanes report those numbers only.
 Inter-agent coordination log: `AGENT_COMMS.md` at repo root — read it before reporting XXXSL state or percentages; post landings, corrections and lane starts/finishes there; board disputes get posted there with evidence, never reported to the user as a rival number.
 
 Rule for every lane: nothing finished lives only in /tmp or only on this machine. Land it in the repo the moment it is done, one by one, with manifests/hashes where it is a binary, and update this index.

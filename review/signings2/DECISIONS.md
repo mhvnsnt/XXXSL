@@ -67,3 +67,32 @@
 
 - 2026-12-09 — Lilith (Vana3D) (HellHounds slot 18, the season gate): **SIGNED — boss said "Yes to her."** File-proven bare+anatomy (vertex-group geometry), CC BY 4.0, 697-bone rig. Gens texture+morph upgrade still owed as a build task, not a signing condition.
 - 2026-12-09 — CORRECTION: Zarytha, MonsterGirl, Succubus ÜNAL, and Succubus Boss: **REJECTED (boss's verdict, already given in an earlier review).** The Dec 9 roster picture pack wrongly listed all four as live HellHounds bench candidates. They are struck from signing consideration and must not be presented again.
+
+## 2026-12-11 — candidate pass verdicts (boss, in chat)
+- VELIXIA (Portland Goths): YES conditional on bare base default file
+  check. Outcome: not proven default-capable — STRUCK under the
+  collection standard, never present again.
+- Scarlet Witch (Salem Witches): YES conditional on bare base default
+  check. Outcome: not proven default-capable — STRUCK.
+- VAESMIRA (Salem Witches): YES conditional. Outcome: not proven
+  default-capable — STRUCK.
+- Morwenna (Salem Witches): YES conditional. Outcome: not proven
+  default-capable — STRUCK.
+- Serana (Cutters): YES conditional. Outcome: not proven
+  default-capable — STRUCK. (Yennefer already signed Salem slot 2;
+  Serana was a separate Cutters candidate.)
+- Elf Woman (Mythics) and Elena (Florida Fighters): bare-base-default
+  check asked by boss; not proven default-capable — STRUCK.
+- Werewolf-pack zombie girl + vampire girl (Cutters): **NO**. Struck.
+- Ninja Vampire-girl (Cutters): **NO**. Struck.
+- Shalltear Bloodfallen (Cutters): **NO**. Struck.
+- Statues struck under collection standard (never shown again):
+  Claudia, E-Girl Vamp 2.0, Bloody Queen, Satanic Witch, Ice Witch,
+  Nocturna, Mora, Anna Blue. Carolina Clothed is the sole
+  clothed-default exception.
+- Standing: only default-capable, only free; SmutBase/RenderHub/
+  DeviantArt first; AI-generated statues/models never collected or
+  presented unless boss explicitly says so; already-in-hand girls
+  never re-presented; every presentation tags PAID/FREE and
+  DEFAULT-CAPABLE/STATUE/UNPROVEN next to the picture, free and paid
+  as separate batches.

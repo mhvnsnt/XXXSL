@@ -1,6 +1,73 @@
 # GAP-FILL SIGNING PROPOSALS — XXXSL rosters
 
-> ⛔ **DENIED NAMES (2026-12-09):** the canonical struck list is `docs/REJECTED_CANDIDATES.md`. Any name on that list appearing below as a candidate, bench option, boss pick, or queue entry is **REJECTED — do not present, fetch, or propose her again.** This file is a dated planning snapshot; the canonical list governs.
+> **DATA CATCH-UP 2026-12-11 (user order: get all data caught up and up to
+> date, everything into the game).** Reconciled against DECISIONS.md,
+> docs/REJECTED_CANDIDATES.md and TEAMS_FULL_ROSTERS.md on origin/main.
+> Named slots **106 of 234**; HellHounds **18/18 FULL** (Lilith Vana3D
+> signed slot 18, 2026-12-09). Signed/decided: Katarin, Yennefer (Salem
+> slot 2), Midna (Mythics slot 5), Mei (Cairo slot 1), Tsukushi, Lilith.
+> Struck, never present again: Zuri Bennett, Petra Kovacs, Zarytha,
+> MonsterGirl, Succubus ÜNAL, Succubus Boss; Dec 11 statues Claudia,
+> E-Girl Vamp 2.0, Bloody Queen, Satanic Witch, Ice Witch, Nocturna,
+> Mora, Anna Blue; Dec 11 user NO: werewolf-pack zombie + vampire girls,
+> Ninja Vampire-girl, Shalltear Bloodfallen; Dec 11 conditional-yes girls
+> not proven default-capable and therefore struck under the collection
+> standard: VELIXIA, Scarlet Witch, VAESMIRA, Morwenna, Serana, Elf
+> Woman, Elena. Collection standard: docs/COLLECTION_STANDARD.md —
+> default-capable only, free only, SmutBase/RenderHub/DeviantArt first,
+> Carolina Clothed sole clothed-default exception, AI-generated
+> statues/models never collected or presented unless the user explicitly
+> says so. Rows below carry their reconciled state; any older
+> NEEDS BOSS PICK wording for a name above is superseded by this banner
+> and docs/REJECTED_CANDIDATES.md.
+
+
+> ## RECONCILED 2026-12-10 — read this first
+>
+> This file was a 2026-12-06 snapshot carrying 70 NEEDS BOSS PICK rows and
+> 13 READY TO ASSIGN rows, stale against the boss's decisions. It is now
+> reconciled row by row against `review/signings2/DECISIONS.md`,
+> `docs/REJECTED_CANDIDATES.md` (canonical struck list; § references in the
+> row tags below point there) and the current rosters. Every proposal row
+> now carries its true state: ✅ DECIDED, ⛔ REJECTED/STRUCK/EXCLUDED, or
+> UNANSWERED. Struck names are never presented again. The genuinely
+> unanswered candidates, with pictures, are in
+> `reports/CANDIDATE_PICTURE_PACK_2026-12-10.md`.
+>
+> **Decided since the snapshot:** Lilith (Vana3D) SIGNED HellHounds slot 18
+> (2026-12-09, boss "Yes to her") — **HellHounds are 18/18 FULL**, the four
+> bench names (Zarytha, MonsterGirl, Succubus ÜNAL, Succubus Boss) are
+> boss-REJECTED and struck. Katarin IN, Yennefer IN (Salem 2), Midna IN
+> (Mythics 5), Mei IN (Cairo 1), Tsukushi IN (Beach Queens 1), Shadowheart
+> IN (Salem 1), Fenwillow conditional YES (Mythics). Zuri Bennett and
+> Petra Kovacs are boss NOs. Named slots: **106 of 234** (was 105; Lilith).
+>
+> ### Genuinely unanswered, per team (2026-12-10 recount)
+>
+> | Team | Unanswered pictured (presentable now) | Unanswered, no picture yet | NEEDS HUNT slots |
+> |---|---|---|---|
+> | Atlanta Alphas | 0 | 0 | 0 (18/18) |
+> | HellHounds | 0 | 0 | 0 (18/18, Lilith signed) |
+> | Sleepy Hollow Mythics | 4 (Elf Woman, Caldreth, Frieren assignment, Katarin assignment) | 2 (Female Orc Warrior, Nualia) | 2 named types (valkyrie, mermaid) + slots reopened by strikes |
+> | Carolina Clothed's | 0 | 0 | 0 (full, 2 spare) |
+> | Cairo Sphinxes | 0 | 0 | 6 |
+> | Beach Queens | 0 | 1 (Holly Kringle) | 5 |
+> | San Antonio Stars | 0 | 0 | 11 (+2 reopened by Ronin/Raven strikes) |
+> | Florida Fighters | 5 (Elena; Laura/Marisa/Menat dual-roster; Master Raven Shinteo assignment) | 0 | 0 named; Petra slot reopened |
+> | The Cutters | 11 | 1 (Werewolf Girl, not presentable as pictured) | 3 (+2 reopened by kling/Karma strikes) |
+> | Salem Witches | 9 | 4 rows (AliSato, Witch Meen, TDA pack ×2) | ~3, pack count decides |
+> | Portland Goths | 6 | 6 rows (Ikumi, TDA Pastel, Pastel Winter, Arisa, G-O-T-H-I-C pack ×2) | 5 |
+> | Jersey Cheerleaders | 0 | 1 (Juliet Starling) | 10 (+7 seed rows struck) |
+> | Beverly Hills Bunnies | 0 | 0 | 18 |
+> | Unassigned hunt finds | 6 (Imseera, Taneesha, Yamely, Hikari, Fumiko 9, Aria T'Loak) | 0 | — |
+> | **TOTAL** | **41 pictured candidates awaiting a yes/no** | **15 rows awaiting a picture** | **63+ hunt slots** |
+>
+> Bare/anatomy state is stated per girl in the picture pack; UNPROVEN
+> means the file check has not landed and a yes stays conditional until
+> it does (standing rule). Licence is recorded per girl and, per the
+> boss's 2026-12-10 ruling, never decides inclusion.
+>
+> ---
 
 Date: 2026-12-06. Built from the repo at main (HEAD 161924a era).
 Sources: TEAMS_FULL_ROSTERS.md, TEAM_GROUPINGS.md, MASTER_REGISTRY.md,
@@ -34,7 +101,7 @@ VISUAL_HUNT_ROLES.md, XXXSL_DEC2026_UPDATES.md.
 
 ## The count (reconciled, because the docs disagree)
 
-- 13 teams × 18 = **234 slots**. Named today: **103**.
+- 13 teams × 18 = **234 slots**. Named today: **106** (103 at snapshot + Mei/Tsukushi adoptions counted in roster data + Lilith).
 - The audit headline "59 GAPs / 87 named / 146 rows" is STALE — the
   roster doc (2026-12-03) counts 103 named, 43 GAPs across its 8 teams.
   TEAM_GROUPINGS.md (2026-12-04) confirms the roster doc wins.
@@ -51,7 +118,7 @@ VISUAL_HUNT_ROLES.md, XXXSL_DEC2026_UPDATES.md.
 | Team | Named | Open | Fillable from library | Still needs hunt |
 |---|---|---|---|---|
 | Atlanta Alphas | 18 | 0 | — (full for play; 10 permanent builds owed) | 0 |
-| HellHounds | 17 | 1 | 1 | 0 |
+| HellHounds | 18 | 0 | 0 (Lilith signed) | 0 |
 | Sleepy Hollow Mythics | 10 | 8 | 8 | 0 (slots fill by theme; 4 exact hunt types have no exact girl) |
 | Carolina Clothed's | 20 | 0 | — (full, 2 spare) | 0 |
 | Cairo Sphinxes | 11 | 7 | 1 (Mei) | 6 |
@@ -84,18 +151,18 @@ No signing proposals — there is no open slot.
   a boss call (see Conflicts). Until their builds pass, the call-ups
   hold the spots.
 
-## 2. THE HELLHOUNDS — 17/18, 1 OPEN
+## 2. THE HELLHOUNDS — 18/18 FULL (Lilith Vana3D signed slot 18, 2026-12-09)
 
 Open slot: Selene's old fanged-monster bench slot (reopened when the
 boss moved Selene to the Cutters, 2026-12-04).
 
 | Slot | Type needed | Proposed girl | Source + status | Mark |
 |---|---|---|---|---|
-| 1 | Fanged-monster bench | **ZARYTHA** | Sketchfab · Atahan3D — IN FLIGHT (Sketchfab/CGTrader run); registry already tags her HellHounds bench; heavy-hitter demoness | NEEDS BOSS PICK |
-| 1 | Fanged-monster bench | **MonsterGirl** | Sketchfab · Tread — IN FLIGHT (same run); registry tags her HellHounds bench; pale succubus, silver-white hair, bat wings — the most game-ready of the bench finds (picture ID-verified) | NEEDS BOSS PICK |
-| 1 | Fanged-monster bench | **Succubus (ÜNAL)** | Sketchfab · Murat Can ÜNAL — IN FLIGHT (same run); registry tags her HellHounds bench; classic horns-and-wings succubus, light poly count | NEEDS BOSS PICK |
-| 1 | Fanged-monster bench | **Succubus Boss** | Sketchfab · SuccubusInSc — IN FLIGHT (same run); registry tags her HellHounds bench; low-poly Blockbench style — weakest on realism, flagged honestly | NEEDS BOSS PICK |
-| 1 | Fanged-monster bench | **Lilith — original succubus (Urgarulga)** | SmutBase — HUNT FIND (VISUAL_HUNT_DEMONS.md §5), free on maker's own page; horns, bat wings, tail; NOT in any download run yet — needs routing | NEEDS BOSS PICK |
+| 1 | Fanged-monster bench | **ZARYTHA** | Sketchfab · Atahan3D — IN FLIGHT (Sketchfab/CGTrader run); registry already tags her HellHounds bench; heavy-hitter demoness | NEEDS BOSS PICK — **⛔ REJECTED — boss NO (REJECTED_CANDIDATES §A)** |
+| 1 | Fanged-monster bench | **MonsterGirl** | Sketchfab · Tread — IN FLIGHT (same run); registry tags her HellHounds bench; pale succubus, silver-white hair, bat wings — the most game-ready of the bench finds (picture ID-verified) | NEEDS BOSS PICK — **⛔ REJECTED — boss NO (§A)** |
+| 1 | Fanged-monster bench | **Succubus (ÜNAL)** | Sketchfab · Murat Can ÜNAL — IN FLIGHT (same run); registry tags her HellHounds bench; classic horns-and-wings succubus, light poly count | NEEDS BOSS PICK — **⛔ REJECTED — boss NO (§A)** |
+| 1 | Fanged-monster bench | **Succubus Boss** | Sketchfab · SuccubusInSc — IN FLIGHT (same run); registry tags her HellHounds bench; low-poly Blockbench style — weakest on realism, flagged honestly | NEEDS BOSS PICK — **⛔ REJECTED — boss NO (§A)** |
+| 1 | Fanged-monster bench | **Lilith — original succubus (Urgarulga)** | SmutBase — HUNT FIND (VISUAL_HUNT_DEMONS.md §5), free on maker's own page; horns, bat wings, tail; NOT in any download run yet — needs routing | NEEDS BOSS PICK — **SLOT CLOSED — Lilith (Vana3D) SIGNED HellHounds 18, 2026-12-09; Urgarulga has no verified picture, not presentable** |
 
 Boss picks ONE of the five; the other four stay bench depth.
 Honest count note: Lilith v2.0 and Lilith REWORK hold two roster slots
@@ -116,17 +183,17 @@ not by those exact types.
 
 | Slot | Type needed | Proposed girl | Source + status | Mark |
 |---|---|---|---|---|
-| 1 | Elf archer (tall, slim, pointed ears) | **Sylvera** | Sketchfab · Atahan3D — IN FLIGHT; elf enchantress, emerald hair, pointed ears | NEEDS BOSS PICK |
-| 1 | Elf archer (tall, slim, pointed ears) | **Fenwillow** | Sketchfab · Atahan3D — IN FLIGHT; woodland elf mage, picture ID-verified | NEEDS BOSS PICK |
-| 1 | Elf archer (tall, slim, pointed ears) | **Elf Woman** | Sketchfab · vsevideovalera — IN FLIGHT; high-elf warrior, lightest poly count of the elf finds | NEEDS BOSS PICK |
-| 1 | Elf archer (tall, slim, pointed ears) | **Frieren** | SmutBase — IN FLIGHT (Batch D); elf mage, white twin-tails | NEEDS BOSS PICK |
+| 1 | Elf archer (tall, slim, pointed ears) | **Sylvera** | Sketchfab · Atahan3D — IN FLIGHT; elf enchantress, emerald hair, pointed ears | NEEDS BOSS PICK — **⛔ STRUCK — statue/unusable (§C)** |
+| 1 | Elf archer (tall, slim, pointed ears) | **Fenwillow** | Sketchfab · Atahan3D — IN FLIGHT; woodland elf mage, picture ID-verified | NEEDS BOSS PICK — **✅ DECIDED — boss YES conditional 2026-12-07 (D0 check owed)** |
+| 1 | Elf archer (tall, slim, pointed ears) | **Elf Woman** | Sketchfab · vsevideovalera — IN FLIGHT; high-elf warrior, lightest poly count of the elf finds | NEEDS BOSS PICK — **UNANSWERED — pictured; file-state conflict flagged (§D note), treat file unverified** |
+| 1 | Elf archer (tall, slim, pointed ears) | **Frieren** | SmutBase — IN FLIGHT (Batch D); elf mage, white twin-tails | NEEDS BOSS PICK — **UNANSWERED assignment — clean in-engine; team call owed** |
 | 2 | Valkyrie / warrior-angel (tall, armoured, winged — NOT a demon) | — | No winged warrior-angel anywhere in the records | NEEDS HUNT |
-| 3 | Amazon warrior (Line, tall 1.15–1.30, heavy muscle) | **Female Orc Warrior** | Sketchfab · Bugra Work — IN FLIGHT; green orc warrior in armor — the team's orc bruiser | NEEDS BOSS PICK |
-| 4 | Monster-girl power (lamia / centaur-type or equivalent) | **Goblin Warrior Girl** | Sketchfab · kostikim — IN FLIGHT; green goblin warrior, spear-and-shield shortstack — the only monster-girl body type in the tags | NEEDS BOSS PICK |
-| 5 | Fairy / pixie (petite 0.85–0.92, fastest on the team) | **Midna (imp form)** | SmutBase — IN FLIGHT (Batch D); small Twili trickster — closest to a petite fairy-type in the tags; NOT a literal fairy | NEEDS BOSS PICK |
+| 3 | Amazon warrior (Line, tall 1.15–1.30, heavy muscle) | **Female Orc Warrior** | Sketchfab · Bugra Work — IN FLIGHT; green orc warrior in armor — the team's orc bruiser | NEEDS BOSS PICK — **UNANSWERED — no verified picture, not presentable yet** |
+| 4 | Monster-girl power (lamia / centaur-type or equivalent) | **Goblin Warrior Girl** | Sketchfab · kostikim — IN FLIGHT; green goblin warrior, spear-and-shield shortstack — the only monster-girl body type in the tags | NEEDS BOSS PICK — **⛔ STRUCK — statue-reject (§C)** |
+| 5 | Fairy / pixie (petite 0.85–0.92, fastest on the team) | **Midna (imp form)** | SmutBase — IN FLIGHT (Batch D); small Twili trickster — closest to a petite fairy-type in the tags; NOT a literal fairy | NEEDS BOSS PICK — **✅ DECIDED — IN, Mythics slot 5 (2026-12-08)** |
 | 6 | Mermaid / sea-fantasy (tall, long build) | — | No mermaid or sea-fantasy girl anywhere in the records | NEEDS HUNT |
-| 7 | Alien #2 (different look from Zero Gravity Alien) | **NEXMORA** | Sketchfab · Atahan3D — IN FLIGHT; biomechanical alien empress | NEEDS BOSS PICK |
-| 8 | Witch / sorceress #2 (dark-magic look, different from Morrigan) | **NOCTHERIA** | Sketchfab · Atahan3D — IN FLIGHT; faceless dark-fantasy empress — ONLY if the boss rules Mythics over Salem (dual-team call, see Conflicts) | NEEDS BOSS PICK |
+| 7 | Alien #2 (different look from Zero Gravity Alien) | **NEXMORA** | Sketchfab · Atahan3D — IN FLIGHT; biomechanical alien empress | NEEDS BOSS PICK — **⛔ STRUCK — statue/unusable (§C)** |
+| 8 | Witch / sorceress #2 (dark-magic look, different from Morrigan) | **NOCTHERIA** | Sketchfab · Atahan3D — IN FLIGHT; faceless dark-fantasy empress — ONLY if the boss rules Mythics over Salem (dual-team call, see Conflicts) | NEEDS BOSS PICK — **⛔ STRUCK — covering-is-the-character (§C); dual-team call moot** |
 
 Adoption batch (also fills the roster to 18 — the remaining tags are
 depth, boss picks the best 18 of 22): **Nualia** (SFMLab, dark-elf
@@ -158,7 +225,7 @@ library — the rest is a hunt, not a grouping problem.
 
 | Slot | Type needed | Proposed girl | Source + status | Mark |
 |---|---|---|---|---|
-| 1 | (any — squad needs bodies) | **Mei** | SmutBase · gorodork, Mei Definitive — OWNED; Overwatch girl, in the registry pool but never slotted in the roster doc | READY TO ASSIGN |
+| 1 | (any — squad needs bodies) | **Mei** | SmutBase · gorodork, Mei Definitive — OWNED; Overwatch girl, in the registry pool but never slotted in the roster doc | READY TO ASSIGN — **✅ DECIDED — IN, Cairo slot 1 (2026-12-08)** |
 | 2 | Tank | — | No other Overwatch girl in the library | NEEDS HUNT |
 | 3 | Tank | — | No other Overwatch girl in the library | NEEDS HUNT |
 | 4 | Speed / flanker | — | No other Overwatch girl in the library | NEEDS HUNT |
@@ -176,10 +243,10 @@ strikers ×2, beach all-rounders ×3.
 
 | Slot | Type needed | Proposed girl | Source + status | Mark |
 |---|---|---|---|---|
-| 1 | (any — squad needs bodies) | **Tsukushi** | SmutBase · Mustard, Tsukushi (DOAXVV) — OWNED; DOA-family girl, in the registry but never slotted | READY TO ASSIGN |
-| 2 | (any — squad needs bodies) | **Hitomi** | GTA5-Mods, Hitomi (DOA5) add-on ped — OWNED; DOA girl, in the registry but never slotted | READY TO ASSIGN |
-| 3 | Big grappler (line power) | **Holly Kringle** | Grab3D "Mrs. Claus" (CC0) — OWNED; REALLY FAT / BBW body, the exact body type the GAP asks for — honest caveat: her look is a festive toon Mrs. Claus, so this is a body-type fit, not a look fit | NEEDS BOSS PICK |
-| 4 | Big grappler / heavy power | **Mai Shiranui** | SmutBase + GTA ped (DOA5 guest) — OWNED; rostered with Fighting — dual-roster is the boss's call, flagged in the roster doc | NEEDS BOSS PICK |
+| 1 | (any — squad needs bodies) | **Tsukushi** | SmutBase · Mustard, Tsukushi (DOAXVV) — OWNED; DOA-family girl, in the registry but never slotted | READY TO ASSIGN — **✅ DECIDED — IN, Beach Queens slot 1 (conditional yes, file PASS)** |
+| 2 | (any — squad needs bodies) | **Hitomi** | GTA5-Mods, Hitomi (DOA5) add-on ped — OWNED; DOA girl, in the registry but never slotted | READY TO ASSIGN — **⛔ STRUCK — cannot go bare (§B)** |
+| 3 | Big grappler (line power) | **Holly Kringle** | Grab3D "Mrs. Claus" (CC0) — OWNED; REALLY FAT / BBW body, the exact body type the GAP asks for — honest caveat: her look is a festive toon Mrs. Claus, so this is a body-type fit, not a look fit | NEEDS BOSS PICK — **UNANSWERED — no picture located, not presentable yet** |
+| 4 | Big grappler / heavy power | **Mai Shiranui** | SmutBase + GTA ped (DOA5 guest) — OWNED; rostered with Fighting — dual-roster is the boss's call, flagged in the roster doc | NEEDS BOSS PICK — **⛔ STRUCK — GTA port cannot go bare (§B); Shinteo G8F Mai is a different model, not struck, not this row** |
 | 5 | Petite ninja | — | No petite DOA-style girl in the records | NEEDS HUNT |
 | 6 | Tall model (long reach forward) | — | No tall DOA-style girl in the records | NEEDS HUNT |
 | 7 | Speedy striker | — | No DOA-style striker in the records | NEEDS HUNT |
@@ -195,8 +262,8 @@ slots stay a hunt. This file will not force an off-theme girl in.
 
 | Slot | Type needed | Proposed girl | Source + status | Mark |
 |---|---|---|---|---|
-| 1 | Tactical soldier | **Ronin** | GTA5-Mods · alex189, Ronin (Rogue Company) — OWNED; tactical operator, the GAP spec's own ask | READY TO ASSIGN |
-| 2 | Tactical soldier | **Raven** | itch.io · Grigory Petrov, Raven — free female soldier — OWNED; the second tactical fit in the pool | READY TO ASSIGN |
+| 1 | Tactical soldier | **Ronin** | GTA5-Mods · alex189, Ronin (Rogue Company) — OWNED; tactical operator, the GAP spec's own ask | READY TO ASSIGN — **⛔ STRUCK — cannot go bare (§B)** |
+| 2 | Tactical soldier | **Raven** | itch.io · Grigory Petrov, Raven — free female soldier — OWNED; the second tactical fit in the pool | READY TO ASSIGN — **⛔ STRUCK — cannot go bare (§B)** |
 | 3 | Tactical soldier | — | No other soldier-type girl in the records | NEEDS HUNT |
 | 4 | Tactical soldier | — | No other soldier-type girl in the records | NEEDS HUNT |
 | 5 | Brute-fighter | — | No RE-style brute in the records | NEEDS HUNT |
@@ -225,12 +292,12 @@ Atlanta provisionals.
 
 | Slot | Type needed | Proposed girl | Source + status | Mark |
 |---|---|---|---|---|
-| 1 | Big grappler / heavy power | **Petra Kovacs** | 1DesignTool "Boxer" (free commercial use) — OWNED; super-muscular boxer-build powerhouse; the GAP list literally asks for this body type | READY TO ASSIGN |
-| 2 | Speedy striker | **Elena** | Sketchfab · Bancho (CC) — IN FLIGHT (Sketchfab/CGTrader run); Street Fighter girl, unassigned | NEEDS BOSS PICK |
-| 3 | Big grappler | **Laura Matsuda** | SmutBase · Darber — OWNED; Street Fighter girl, currently an Atlanta provisional — dual-roster or transfer is the boss's call | NEEDS BOSS PICK |
-| 4 | Big grappler / heavy | **Marisa** | SmutBase · Vana3d — OWNED; Street Fighter 6 power build, currently an Atlanta provisional — dual-roster or transfer is the boss's call | NEEDS BOSS PICK |
-| 5 | Speedy striker | **Menat** | SmutBase · hobossy — OWNED; Street Fighter girl, currently an Atlanta provisional — dual-roster or transfer is the boss's call | NEEDS BOSS PICK |
-| 6 | Tall reach | **Master Raven** | Open3DLab · AD-8 Renders, Tekken 7 Master Raven — OWNED; Tekken girl, currently an Atlanta provisional — dual-roster or transfer is the boss's call | NEEDS BOSS PICK |
+| 1 | Big grappler / heavy power | **Petra Kovacs** | 1DesignTool "Boxer" (free commercial use) — OWNED; super-muscular boxer-build powerhouse; the GAP list literally asks for this body type | READY TO ASSIGN — **⛔ REJECTED — boss NO 2026-12-08 (§A)** |
+| 2 | Speedy striker | **Elena** | Sketchfab · Bancho (CC) — IN FLIGHT (Sketchfab/CGTrader run); Street Fighter girl, unassigned | NEEDS BOSS PICK — **UNANSWERED — pictured** |
+| 3 | Big grappler | **Laura Matsuda** | SmutBase · Darber — OWNED; Street Fighter girl, currently an Atlanta provisional — dual-roster or transfer is the boss's call | NEEDS BOSS PICK — **UNANSWERED dual-roster/transfer call — pictured; Atlanta provisional, clean in-engine** |
+| 4 | Big grappler / heavy | **Marisa** | SmutBase · Vana3d — OWNED; Street Fighter 6 power build, currently an Atlanta provisional — dual-roster or transfer is the boss's call | NEEDS BOSS PICK — **UNANSWERED dual-roster/transfer call — pictured; Atlanta provisional, clean in-engine** |
+| 5 | Speedy striker | **Menat** | SmutBase · hobossy — OWNED; Street Fighter girl, currently an Atlanta provisional — dual-roster or transfer is the boss's call | NEEDS BOSS PICK — **UNANSWERED dual-roster/transfer call — pictured; Atlanta provisional** |
+| 6 | Tall reach | **Master Raven** | Open3DLab · AD-8 Renders, Tekken 7 Master Raven — OWNED; Tekken girl, currently an Atlanta provisional — dual-roster or transfer is the boss's call | NEEDS BOSS PICK — **⛔ ROW STRUCK — AD-8 port deleted (§E); live Shinteo G8F version not struck, assignment call UNANSWERED, pictured** |
 
 With Elena + Petra + all four transfers: 12 + 6 = 18 — FULL.
 (Also noted, not proposed as a slot: a second **Nina Williams** model
@@ -249,20 +316,20 @@ are 13, not 14.
 
 | Slot | Type needed | Proposed girl | Source + status | Mark |
 |---|---|---|---|---|
-| 1 | Vampire (captain material) | **Serana** | Sketchfab, Serana the Vampire (Skyrim), rigged — IN FLIGHT; registry tags her Cutters, captain material | NEEDS BOSS PICK |
-| 2 | Vampire | **Jeanette Voerman** | Sketchfab · Scou3er (VtM: Bloodlines) — IN FLIGHT | NEEDS BOSS PICK |
-| 3 | Vampire | **Shalltear Bloodfallen** | Sketchfab · Shizu (Overlord) — IN FLIGHT | NEEDS BOSS PICK |
-| 4 | Vampire | **Vampire (kling)** | Sketchfab · verena stabel — IN FLIGHT | NEEDS BOSS PICK |
-| 5 | Vampire | **Vampire Girl (Karma)** | Sketchfab · Karma — IN FLIGHT (see count caution above) | NEEDS BOSS PICK |
-| 6 | Vampire | **Vampire Remade (Karma)** | Sketchfab · Karma — IN FLIGHT (probably the same girl as #5, second version) | NEEDS BOSS PICK |
-| 7 | Vampire | **Ninja Vampire-girl** | Sketchfab · Woroking — IN FLIGHT; CC BY-ND (download only, no edits) | NEEDS BOSS PICK |
-| 8 | Vampire | **Claudia** | DeviantArt · NekaSan (MMD) — QUEUED (DeviantArt list, waits on account sign-in) | NEEDS BOSS PICK |
-| 9 | Vampire | **E-Girl Vamp 2.0** | DeviantArt · AnaeaVampireMMD — QUEUED | NEEDS BOSS PICK |
-| 10 | Vampire | **Bloody Queen** | DeviantArt · AnaeaVampireMMD — QUEUED | NEEDS BOSS PICK |
-| 11 | Satanic / occult | **Satanic Witch** | DeviantArt · MijumaruNr1 (MMD) — QUEUED; occult-styled human witch — Cutters, not HellHounds, per the registry | NEEDS BOSS PICK |
-| 12 | Werewolf | **Werewolf Girl** | DeviantArt · Shuriisa (MMD werewolf/zombie/vampire pack) — QUEUED; the pack's zombie + vampire girls are bench depth in the same file | NEEDS BOSS PICK |
-| 13 | (bench depth — pack) | **Werewolf pack — zombie girl** | Same Shuriisa pack as #12 — QUEUED | NEEDS BOSS PICK |
-| 14 | (bench depth — pack) | **Werewolf pack — vampire girl** | Same Shuriisa pack as #12 — QUEUED | NEEDS BOSS PICK |
+| 1 | Vampire (captain material) | **Serana** | Sketchfab, Serana the Vampire (Skyrim), rigged — IN FLIGHT; registry tags her Cutters, captain material | NEEDS BOSS PICK — **UNANSWERED — pictured** |
+| 2 | Vampire | **Jeanette Voerman** | Sketchfab · Scou3er (VtM: Bloodlines) — IN FLIGHT | NEEDS BOSS PICK — **UNANSWERED — pictured** |
+| 3 | Vampire | **Shalltear Bloodfallen** | Sketchfab · Shizu (Overlord) — IN FLIGHT | NEEDS BOSS PICK — **UNANSWERED — pictured** |
+| 4 | Vampire | **Vampire (kling)** | Sketchfab · verena stabel — IN FLIGHT | NEEDS BOSS PICK — **⛔ STRUCK — licence/source-blocked, never fetch (§D)** |
+| 5 | Vampire | **Vampire Girl (Karma)** | Sketchfab · Karma — IN FLIGHT (see count caution above) | NEEDS BOSS PICK — **⛔ STRUCK — licence/source-blocked, never fetch (§D)** |
+| 6 | Vampire | **Vampire Remade (Karma)** | Sketchfab · Karma — IN FLIGHT (probably the same girl as #5, second version) | NEEDS BOSS PICK — **UNANSWERED — pictured (different listing, not struck)** |
+| 7 | Vampire | **Ninja Vampire-girl** | Sketchfab · Woroking — IN FLIGHT; CC BY-ND (download only, no edits) | NEEDS BOSS PICK — **UNANSWERED — pictured (CC BY-ND recorded)** |
+| 8 | Vampire | **Claudia** | DeviantArt · NekaSan (MMD) — QUEUED (DeviantArt list, waits on account sign-in) | NEEDS BOSS PICK — **UNANSWERED — pictured** |
+| 9 | Vampire | **E-Girl Vamp 2.0** | DeviantArt · AnaeaVampireMMD — QUEUED | NEEDS BOSS PICK — **UNANSWERED — pictured** |
+| 10 | Vampire | **Bloody Queen** | DeviantArt · AnaeaVampireMMD — QUEUED | NEEDS BOSS PICK — **UNANSWERED — pictured** |
+| 11 | Satanic / occult | **Satanic Witch** | DeviantArt · MijumaruNr1 (MMD) — QUEUED; occult-styled human witch — Cutters, not HellHounds, per the registry | NEEDS BOSS PICK — **UNANSWERED — pictured** |
+| 12 | Werewolf | **Werewolf Girl** | DeviantArt · Shuriisa (MMD werewolf/zombie/vampire pack) — QUEUED; the pack's zombie + vampire girls are bench depth in the same file | NEEDS BOSS PICK — **UNANSWERED — not presentable: pack werewolf reads male in maker preview** |
+| 13 | (bench depth — pack) | **Werewolf pack — zombie girl** | Same Shuriisa pack as #12 — QUEUED | NEEDS BOSS PICK — **UNANSWERED — pictured (shared pack image)** |
+| 14 | (bench depth — pack) | **Werewolf pack — vampire girl** | Same Shuriisa pack as #12 — QUEUED | NEEDS BOSS PICK — **UNANSWERED — pictured (shared pack image)** |
 | 15 | (any blood-theme) | — | No further blood-theme girl in the records | NEEDS HUNT |
 | 16 | (any blood-theme) | — | No further blood-theme girl in the records | NEEDS HUNT |
 | 17 | (any blood-theme) | — | No further blood-theme girl in the records | NEEDS HUNT |
@@ -280,24 +347,24 @@ individual count is not in any record).
 
 | Slot | Type needed | Proposed girl | Source + status | Mark |
 |---|---|---|---|---|
-| 1 | Witch (first member — TEAMS.md names her) | **Shadowheart** | SmutBase · Mustard, Shadowheart (BG3) Alpha 5 — OWNED; dark cleric look; TEAMS.md names her a Salem first member | READY TO ASSIGN |
-| 2 | Sorceress | **Yennefer** | SmutBase — IN FLIGHT (Batch D direct route); sorceress, unassigned — the most on-theme unassigned girl in the library for a witch team | NEEDS BOSS PICK |
-| 3 | Witch (captain material) | **Kalestra** | Sketchfab · Alena, Kalestra the Sorceress — IN FLIGHT; registry tags her Salem, captain material | NEEDS BOSS PICK |
-| 4 | Witch | **Morwenna** | Sketchfab · Atahan3D, MORWENNA // The Pale Widow — IN FLIGHT; registry tags her Salem | NEEDS BOSS PICK |
-| 5 | Witch | **VAESMIRA** | Sketchfab · Atahan3D — IN FLIGHT | NEEDS BOSS PICK |
-| 6 | Witch | **DUSKRELLA** | Sketchfab · Atahan3D — IN FLIGHT | NEEDS BOSS PICK |
-| 7 | Witch | **Scarlet Witch** | Sketchfab · YE YE + 3D Share — IN FLIGHT (two versions, one girl) | NEEDS BOSS PICK |
-| 8 | Witch | **Swamp Witch** | Sketchfab · Blue Spirit — IN FLIGHT | NEEDS BOSS PICK |
-| 9 | Witch | **Ice Witch** | Sketchfab · lucia.m.criscuolo — IN FLIGHT | NEEDS BOSS PICK |
-| 10 | Witch | **Evil Witch** | Sketchfab · Mirriliem — IN FLIGHT | NEEDS BOSS PICK |
-| 11 | Witch | **Witch 2** | Sketchfab · MATICS 0456 — IN FLIGHT | NEEDS BOSS PICK |
-| 12 | Witch | **Anna Frolova's Witch** | Sketchfab · Anna Frolova — IN FLIGHT | NEEDS BOSS PICK |
-| 13 | Witch | **Voodo Woman** | Sketchfab · drifter33 — IN FLIGHT | NEEDS BOSS PICK |
-| 14 | Witch | **AliSato Witch** | DeviantArt · AliSato (MMD) — QUEUED | NEEDS BOSS PICK |
-| 15 | Witch | **Witch Meen** | DeviantArt · Meennie46 (MMD, pointed-hat witch) — QUEUED | NEEDS BOSS PICK |
-| 16 | Witch | **TDA Witches Pack** (count unknown) | DeviantArt · march12tev — QUEUED; multi-witch pack, individual count not in records — fills some or all of slots 16–18 once opened | NEEDS BOSS PICK |
-| 17 | Witch | **TDA Witches Pack** (count unknown) | Same pack as #16 | NEEDS BOSS PICK |
-| 18 | Witch | **NOCTHERIA** | Sketchfab · Atahan3D — IN FLIGHT; witch-empress — ONLY if the boss rules Salem over Mythics (dual-team call, see Conflicts); if she goes to Mythics, this slot is NEEDS HUNT | NEEDS BOSS PICK |
+| 1 | Witch (first member — TEAMS.md names her) | **Shadowheart** | SmutBase · Mustard, Shadowheart (BG3) Alpha 5 — OWNED; dark cleric look; TEAMS.md names her a Salem first member | READY TO ASSIGN — **✅ DECIDED — IN, Salem slot 1 (bare+anatomy file-confirmed)** |
+| 2 | Sorceress | **Yennefer** | SmutBase — IN FLIGHT (Batch D direct route); sorceress, unassigned — the most on-theme unassigned girl in the library for a witch team | NEEDS BOSS PICK — **✅ DECIDED — IN, Salem slot 2 (2026-12-08)** |
+| 3 | Witch (captain material) | **Kalestra** | Sketchfab · Alena, Kalestra the Sorceress — IN FLIGHT; registry tags her Salem, captain material | NEEDS BOSS PICK — **UNANSWERED — pictured** |
+| 4 | Witch | **Morwenna** | Sketchfab · Atahan3D, MORWENNA // The Pale Widow — IN FLIGHT; registry tags her Salem | NEEDS BOSS PICK — **UNANSWERED — pictured** |
+| 5 | Witch | **VAESMIRA** | Sketchfab · Atahan3D — IN FLIGHT | NEEDS BOSS PICK — **UNANSWERED — pictured** |
+| 6 | Witch | **DUSKRELLA** | Sketchfab · Atahan3D — IN FLIGHT | NEEDS BOSS PICK — **UNANSWERED — pictured** |
+| 7 | Witch | **Scarlet Witch** | Sketchfab · YE YE + 3D Share — IN FLIGHT (two versions, one girl) | NEEDS BOSS PICK — **UNANSWERED — pictured** |
+| 8 | Witch | **Swamp Witch** | Sketchfab · Blue Spirit — IN FLIGHT | NEEDS BOSS PICK — **UNANSWERED — pictured** |
+| 9 | Witch | **Ice Witch** | Sketchfab · lucia.m.criscuolo — IN FLIGHT | NEEDS BOSS PICK — **UNANSWERED — pictured** |
+| 10 | Witch | **Evil Witch** | Sketchfab · Mirriliem — IN FLIGHT | NEEDS BOSS PICK — **⛔ STRUCK — head/bust sculpt only (§C)** |
+| 11 | Witch | **Witch 2** | Sketchfab · MATICS 0456 — IN FLIGHT | NEEDS BOSS PICK — **⛔ EXCLUDED — listing removed 404 (§F, not a boss NO)** |
+| 12 | Witch | **Anna Frolova's Witch** | Sketchfab · Anna Frolova — IN FLIGHT | NEEDS BOSS PICK — **UNANSWERED — pictured** |
+| 13 | Witch | **Voodo Woman** | Sketchfab · drifter33 — IN FLIGHT | NEEDS BOSS PICK — **UNANSWERED — pictured** |
+| 14 | Witch | **AliSato Witch** | DeviantArt · AliSato (MMD) — QUEUED | NEEDS BOSS PICK — **UNANSWERED — no picture pulled yet** |
+| 15 | Witch | **Witch Meen** | DeviantArt · Meennie46 (MMD, pointed-hat witch) — QUEUED | NEEDS BOSS PICK — **UNANSWERED — listing/picture not located** |
+| 16 | Witch | **TDA Witches Pack** (count unknown) | DeviantArt · march12tev — QUEUED; multi-witch pack, individual count not in records — fills some or all of slots 16–18 once opened | NEEDS BOSS PICK — **UNANSWERED — pack, no picture pulled yet** |
+| 17 | Witch | **TDA Witches Pack** (count unknown) | Same pack as #16 | NEEDS BOSS PICK — **UNANSWERED — pack, no picture pulled yet** |
+| 18 | Witch | **NOCTHERIA** | Sketchfab · Atahan3D — IN FLIGHT; witch-empress — ONLY if the boss rules Salem over Mythics (dual-team call, see Conflicts); if she goes to Mythics, this slot is NEEDS HUNT | NEEDS BOSS PICK — **⛔ STRUCK — covering-is-the-character (§C); dual-team call moot** |
 
 ## 11. PORTLAND GOTHS — 0 owned / 18, 18 GAP on disk
 
@@ -306,19 +373,19 @@ Not one Goth is owned yet — every candidate is in flight or queued.
 
 | Slot | Type needed | Proposed girl | Source + status | Mark |
 |---|---|---|---|---|
-| 1 | Goth | **VYRA** | Sketchfab · Atahan3D, VYRA // The Thorn Doll — IN FLIGHT | NEEDS BOSS PICK |
-| 2 | Goth | **VELIXIA** | Sketchfab · Atahan3D, VELIXIA // The Pink Skull Siren — IN FLIGHT | NEEDS BOSS PICK |
-| 3 | Goth | **Mora** | Sketchfab · MoraAzul — IN FLIGHT | NEEDS BOSS PICK |
-| 4 | Goth | **Spectral Goth Punk** | Sketchfab · muaaz.asim — IN FLIGHT | NEEDS BOSS PICK |
-| 5 | Goth | **Cat Girl** | Sketchfab · VR Avatars — IN FLIGHT | NEEDS BOSS PICK |
-| 6 | Goth | **Nocturna** | Sketchfab · EnotoButerbrodo — IN FLIGHT | NEEDS BOSS PICK |
-| 7 | Goth | **Anna Blue** | Sketchfab · Seraphim Sarov (CC) — IN FLIGHT | NEEDS BOSS PICK |
-| 8 | Goth | **Ikumi Pastel Goth** | DeviantArt · LunarPhases (MMD) — QUEUED | NEEDS BOSS PICK |
-| 9 | Goth | **TDA Pastel Girl** | DeviantArt · mikumikudence (MMD) — QUEUED | NEEDS BOSS PICK |
-| 10 | Goth | **Pastel Winter Aoki** | DeviantArt · TentaInk (MMD) — QUEUED | NEEDS BOSS PICK |
-| 11 | Goth | **Arisa** | DeviantArt · PantheonMMD / skates99 — QUEUED | NEEDS BOSS PICK |
-| 12 | Goth | **G-O-T-H-I-C Pack Girls** (count unknown) | DeviantArt · hitosenpai — QUEUED; multi-girl pack, individual count not in records — fills some of slots 12–18 once opened | NEEDS BOSS PICK |
-| 13 | Goth | **G-O-T-H-I-C Pack Girls** (count unknown) | Same pack as #12 | NEEDS BOSS PICK |
+| 1 | Goth | **VYRA** | Sketchfab · Atahan3D, VYRA // The Thorn Doll — IN FLIGHT | NEEDS BOSS PICK — **⛔ STRUCK — statue/unusable (§C)** |
+| 2 | Goth | **VELIXIA** | Sketchfab · Atahan3D, VELIXIA // The Pink Skull Siren — IN FLIGHT | NEEDS BOSS PICK — **UNANSWERED — pictured** |
+| 3 | Goth | **Mora** | Sketchfab · MoraAzul — IN FLIGHT | NEEDS BOSS PICK — **UNANSWERED — pictured; skip-list in/out call owed (§F, not a NO)** |
+| 4 | Goth | **Spectral Goth Punk** | Sketchfab · muaaz.asim — IN FLIGHT | NEEDS BOSS PICK — **UNANSWERED — pictured** |
+| 5 | Goth | **Cat Girl** | Sketchfab · VR Avatars — IN FLIGHT | NEEDS BOSS PICK — **UNANSWERED — pictured** |
+| 6 | Goth | **Nocturna** | Sketchfab · EnotoButerbrodo — IN FLIGHT | NEEDS BOSS PICK — **UNANSWERED — pictured** |
+| 7 | Goth | **Anna Blue** | Sketchfab · Seraphim Sarov (CC) — IN FLIGHT | NEEDS BOSS PICK — **UNANSWERED — pictured; skip-list in/out call owed (§F, not a NO)** |
+| 8 | Goth | **Ikumi Pastel Goth** | DeviantArt · LunarPhases (MMD) — QUEUED | NEEDS BOSS PICK — **UNANSWERED — no picture pulled yet** |
+| 9 | Goth | **TDA Pastel Girl** | DeviantArt · mikumikudence (MMD) — QUEUED | NEEDS BOSS PICK — **UNANSWERED — no picture pulled yet** |
+| 10 | Goth | **Pastel Winter Aoki** | DeviantArt · TentaInk (MMD) — QUEUED | NEEDS BOSS PICK — **UNANSWERED — no picture pulled yet** |
+| 11 | Goth | **Arisa** | DeviantArt · PantheonMMD / skates99 — QUEUED | NEEDS BOSS PICK — **UNANSWERED — no picture pulled yet** |
+| 12 | Goth | **G-O-T-H-I-C Pack Girls** (count unknown) | DeviantArt · hitosenpai — QUEUED; multi-girl pack, individual count not in records — fills some of slots 12–18 once opened | NEEDS BOSS PICK — **UNANSWERED — pack, no picture pulled yet** |
+| 13 | Goth | **G-O-T-H-I-C Pack Girls** (count unknown) | Same pack as #12 | NEEDS BOSS PICK — **UNANSWERED — pack, no picture pulled yet** |
 | 14 | Goth | — | No further goth girl in the records | NEEDS HUNT |
 | 15 | Goth | — | No further goth girl in the records | NEEDS HUNT |
 | 16 | Goth | — | No further goth girl in the records | NEEDS HUNT |
@@ -340,14 +407,14 @@ group (with Evelynn, a seed, not a team).
 
 | Slot | Type needed | Proposed girl | Source + status | Mark |
 |---|---|---|---|---|
-| 1 | Cheerleader (ready-made) | **Juliet Starling** | GTA5-Mods, Juliet Starling from Lollipop Chainsaw ped — HUNT FIND (VISUAL_HUNT_ROLES.md), free on maker's page; blonde pigtails in the blue/pink "San Romero Knights" cheer uniform — a ready-made cheerleader character; NOT downloaded yet — needs the download flow | NEEDS BOSS PICK |
-| 2 | Pop-idol performer | **Ahri** | GTA5-Mods, K/DA ALL OUT pack — OWNED (loose files, needs a dlc build before she appears in game); pop idol, stage-performance act | READY TO ASSIGN |
-| 3 | Pop-idol performer | **Akali** | GTA5-Mods, K/DA ALL OUT pack — OWNED (same dlc-build note) | READY TO ASSIGN |
-| 4 | Pop-idol performer | **Kai'Sa** | GTA5-Mods, K/DA ALL OUT pack — OWNED (same dlc-build note) | READY TO ASSIGN |
-| 5 | Pop-idol performer | **Seraphine** | GTA5-Mods, K/DA ALL OUT pack — OWNED (same dlc-build note) | READY TO ASSIGN |
-| 6 | Bright stylized girl | **Zuri Bennett** | Microsoft Rocketbox · avatar Female_Party_02 (MIT) — OWNED; bright stylized look, closest to the team's cartoon energy | READY TO ASSIGN |
-| 7 | Bright stylized girl | **Pippa Novak** | itch.io · ManNeko, Low Poly Girl — OWNED; bright stylized look | READY TO ASSIGN |
-| 8 | Bright stylized girl | **Wren Halloway** | itch.io · RetroStyle Games, Stylized Female Character — OWNED; bright stylized look | READY TO ASSIGN |
+| 1 | Cheerleader (ready-made) | **Juliet Starling** | GTA5-Mods, Juliet Starling from Lollipop Chainsaw ped — HUNT FIND (VISUAL_HUNT_ROLES.md), free on maker's page; blonde pigtails in the blue/pink "San Romero Knights" cheer uniform — a ready-made cheerleader character; NOT downloaded yet — needs the download flow | NEEDS BOSS PICK — **UNANSWERED — no picture located, not presentable yet** |
+| 2 | Pop-idol performer | **Ahri** | GTA5-Mods, K/DA ALL OUT pack — OWNED (loose files, needs a dlc build before she appears in game); pop idol, stage-performance act | READY TO ASSIGN — **⛔ STRUCK — K/DA ped cannot go bare (§B)** |
+| 3 | Pop-idol performer | **Akali** | GTA5-Mods, K/DA ALL OUT pack — OWNED (same dlc-build note) | READY TO ASSIGN — **⛔ STRUCK — K/DA ped cannot go bare (§B)** |
+| 4 | Pop-idol performer | **Kai'Sa** | GTA5-Mods, K/DA ALL OUT pack — OWNED (same dlc-build note) | READY TO ASSIGN — **⛔ STRUCK — K/DA ped cannot go bare (§B)** |
+| 5 | Pop-idol performer | **Seraphine** | GTA5-Mods, K/DA ALL OUT pack — OWNED (same dlc-build note) | READY TO ASSIGN — **⛔ STRUCK — K/DA ped cannot go bare (§B)** |
+| 6 | Bright stylized girl | **Zuri Bennett** | Microsoft Rocketbox · avatar Female_Party_02 (MIT) — OWNED; bright stylized look, closest to the team's cartoon energy | READY TO ASSIGN — **⛔ REJECTED — boss NO 2026-12-07 (§A)** |
+| 7 | Bright stylized girl | **Pippa Novak** | itch.io · ManNeko, Low Poly Girl — OWNED; bright stylized look | READY TO ASSIGN — **⛔ STRUCK — cannot go bare (§B)** |
+| 8 | Bright stylized girl | **Wren Halloway** | itch.io · RetroStyle Games, Stylized Female Character — OWNED; bright stylized look | READY TO ASSIGN — **⛔ STRUCK — cannot go bare (§B)** |
 | 9 | Cheerleader | — | No further cheer girl in the records | NEEDS HUNT |
 | 10 | Cheerleader | — | No further cheer girl in the records | NEEDS HUNT |
 | 11 | Cheerleader | — | No further cheer girl in the records | NEEDS HUNT |

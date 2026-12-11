@@ -21,26 +21,36 @@ Auto-run approved by user 2026-12-03 — daily cron `renderhub-daily-freebies` a
 - [x] VFox Beatrice (VFoxGames) — 2026-12-04 (G8 ZIP on disk; G9 ZIP 34.6 MB pending — download link failed 9 attempts, item secured in account library, retry later)
 
 ## QUEUE (in order)
-1. [ ] Vikings Lagertha (DazWraps)
-2. [ ] Jane for Genesis 8/8.1 (Sonne)
-3. [ ] Hippy Girl (al5929)
-4. [ ] MOR Hanee Morphs (Morghana)
-5. [ ] VFox Jennifer (VFoxGames)
-6. [ ] VFox Hikari (VFoxGames)
-7. [ ] VFox Cindy — June Gift (VFoxGames)
-8. [ ] VFox Erika — September Gift (VFoxGames)
-9. [ ] VFox Daniella — August Gift (VFoxGames)
-10. [ ] VFox Molly — July Gift (VFoxGames)
-11. [ ] Sarah Sadie (Ohnomen)
-12. [ ] Evelyn (Hyp-St)
-13. [ ] Valerie (Sonne — G8/8.1 only)
-14. [ ] Lucy Joyner (Ohnomen — G8F only)
-15. [ ] Ermine (undeadcrabb — use feminine preset)
-16. [ ] Adya Morph (warloc)
-17. [ ] HXD Gina (HXD — morph only)
-18. [ ] Art Theory Body Morphs
-19. [ ] Alternative Genders for G9 (utility)
-20. [ ] Captivating Gaze (eye presets)
+> **Catch-up 2026-12-11:** items 1–15 below were already owned/in
+> downloads (zero daily slots). Items 16–20 (Adya Morph, HXD Gina,
+> Art Theory Body Morphs, Alternative Genders for G9, Captivating
+> Gaze) were claimed FREE on 2026-12-10 — see AGENT_COMMS for landing
+> state per pack; Lagertha licence Personal Use Only recorded, NOT
+> league-blocked (user ruling Dec 10: licences don't decide
+> inclusion). **Dani Vega is first in the next free run, under her
+> own name, never Lucia.** Item 21 Sexy Pleated Swimsuit stays queued
+> after her. Free only; nothing bought without explicit buy words.
+
+1. [x] (already owned) Vikings Lagertha (DazWraps)
+2. [x] (already owned) Jane for Genesis 8/8.1 (Sonne)
+3. [x] (already owned) Hippy Girl (al5929)
+4. [x] (already owned) MOR Hanee Morphs (Morghana)
+5. [x] (already owned) VFox Jennifer (VFoxGames)
+6. [x] (already owned) VFox Hikari (VFoxGames)
+7. [x] (already owned) VFox Cindy — June Gift (VFoxGames)
+8. [x] (already owned) VFox Erika — September Gift (VFoxGames)
+9. [x] (already owned) VFox Daniella — August Gift (VFoxGames)
+10. [x] (already owned) VFox Molly — July Gift (VFoxGames)
+11. [x] (already owned) Sarah Sadie (Ohnomen)
+12. [x] (already owned) Evelyn (Hyp-St)
+13. [x] (already owned) Valerie (Sonne — G8/8.1 only)
+14. [x] (already owned) Lucy Joyner (Ohnomen — G8F only)
+15. [x] (already owned) Ermine (undeadcrabb — use feminine preset)
+16. [x] (claimed 2026-12-10) Adya Morph (warloc)
+17. [x] (claimed 2026-12-10) HXD Gina (HXD — morph only)
+18. [x] (claimed 2026-12-10) Art Theory Body Morphs
+19. [x] (claimed 2026-12-10) Alternative Genders for G9 (utility)
+20. [x] (claimed 2026-12-10) Captivating Gaze (eye presets)
 21. [ ] Sexy Pleated Swimsuit (yuke)
 22. [ ] Trainee Outfit Freebie (KuraiKya)
 23. [ ] London Streetwear (KuraiKya)

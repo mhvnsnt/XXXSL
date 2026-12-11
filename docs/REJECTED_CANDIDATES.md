@@ -148,3 +148,29 @@ model-inventory/INDEX.md, the Sketchfab fetch queue, and banner pointers
 on SIGNING_PROPOSALS.md / TEAM_GROUPINGS.md / open-spots-plan.md /
 physique-fill-plan.md. Historical hunt docs keep their text; this list
 governs.*
+
+
+## G. STATUES — struck under the collection standard (user order, 2026-12-11)
+
+Standing rule (`docs/COLLECTION_STANDARD.md`): only default-capable
+models are collected — bare base body underneath, clothes removable
+and swappable, full anatomy, shape keys/morphs, near DAZ/Genesis 8
+quality, free only, SmutBase/RenderHub/DeviantArt first. A model that
+cannot go bare base default is a statue and is **automatically
+struck and never shown again**. Sole exception: the Carolina Clothed
+team, the only team allowed clothed-default models. The 8 below are
+the proven statues from the 2026-12-11 census of the 41 pictured
+candidates (11 default-capable, 8 statue, 22 unproven; 41 free,
+0 paid). This section supersedes any older "skip list / boss call
+owed" note for Mora and Anna Blue.
+
+| Name | Why she is a statue |
+|---|---|
+| Claudia | DeviantArt MMD, download link dead, no obtainable base file |
+| E-Girl Vamp 2.0 | DeviantArt MMD showcase-only, author refused download, no base file |
+| Bloody Queen | DeviantArt MMD friends-only even signed in, no obtainable base file |
+| Satanic Witch | DeviantArt MMD preview-only, no model file at all |
+| Ice Witch | Listing states not rigged, skinned for posing only |
+| Nocturna | Listing states no rig |
+| Mora | Pictured pick not downloadable at all, no base file |
+| Anna Blue | Identity mismatch on record (two different models), no verified base file |

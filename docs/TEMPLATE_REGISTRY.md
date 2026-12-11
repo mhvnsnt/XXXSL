@@ -1,0 +1,816 @@
+# XXXSL Template Registry
+
+User order 2026-12-11: everything into the repo, organized and labeled, made into templates and usable things: faces, bodies, parts, clothing.
+
+Repo main head verified: `07efb1f53eaaaa80fd13af9d7598c226e3232f9d` · **780 named selectable templates** · 461 with repo path present on main · 363 pictured.
+
+
+## bodies (48)
+
+- **Adya G9** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/adya_g9.glb`
+- **Anemi** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/anemi.glb`
+- **Anemi Baked** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/anemi_baked.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/anemi_baked_Anemi TORSO.jpg`
+- **Anemi Live** · slot `body_base` · IN REPO · `builds/siren_league_game/models/anemi_live.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/anemi_live_g8f_eyelashes_rgba.png`
+- **Arzu** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/arzu.glb`
+- **Arzu Baked** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/arzu_baked.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/arzu_baked_Arzu TorsoB_1002.jpg`
+- **Arzu Live** · slot `body_base` · IN REPO · `builds/siren_league_game/models/arzu_live.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/arzu_live_g8f_eyelashes_rgba.png`
+- **Creator Pilot Eirie** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/creator_pilot_eirie.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/creator_pilot_eirie_Eirie_Kimotahla_torso_05.png`
+- **Dani Vega** · slot `body_base` · IN REPO · `builds/siren_league_game/models/dani_vega.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/dani_vega_Eye-1.png`
+- **Eirie** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/eirie.glb`
+- **Eirie Baked** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/eirie_baked.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/eirie_baked_Eirie_Kimotahla_torso_05.png`
+- **Eirie Live** · slot `body_base` · IN REPO · `builds/siren_league_game/models/eirie_live.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/eirie_live_Eirie_Kimotahla_torso_05.png`
+- **Frieren** · slot `body_base` · IN REPO · `builds/siren_league_game/models/frieren.glb`
+- **Frieren Baked** · slot `body_base` · IN REPO · `builds/siren_league_game/models/frieren_baked.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/frieren_baked_tex_body.png`
+- **Genesis9 Morphlib** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/genesis9_morphlib.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/genesis9_morphlib_2048_Genesis9_Eyelashes01_C.png`
+- **Gina G9** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/gina_g9.glb`
+- **Gymbo-Bodybuilder** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/gymbo-bodybuilder.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/gymbo-bodybuilder_live_g8f_eyelashes_rgba.png`
+- **Gymbo-Bodybuilder Baked** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/gymbo-bodybuilder_baked.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/gymbo-bodybuilder_baked_G8FBaseTorsoMapB_1002.jpg`
+- **Gymbo-Bodybuilder Live** · slot `body_base` · IN REPO · `builds/siren_league_game/models/gymbo-bodybuilder_live.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/gymbo-bodybuilder_live_g8f_eyelashes_rgba.png`
+- **Gymbo-Fantasy** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/gymbo-fantasy.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/gymbo-fantasy_live_g8f_eyelashes_rgba.png`
+- **Gymbo-Fantasy Baked** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/gymbo-fantasy_baked.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/gymbo-fantasy_baked_G8FBaseTorsoMapB_1002.jpg`
+- **Gymbo-Fantasy Live** · slot `body_base` · IN REPO · `builds/siren_league_game/models/gymbo-fantasy_live.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/gymbo-fantasy_live_g8f_eyelashes_rgba.png`
+- **Katarin** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/katarin.glb`
+- **Katarin Baked** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/katarin_baked.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/katarin_baked_TrishTorso_NM_1002.png`
+- **Laura Matsuda** · slot `body_base` · IN REPO · `builds/siren_league_game/models/laura_matsuda.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/laura_matsuda_SSS.png`
+- **Lucia Hobossy** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/lucia_hobossy.glb` · picture `/home/hatch/workspace/xxxsl-recovery/intake-2026-12-06/preview-lucia-hobossy.png`
+- **Lucia Sk1P** · slot `body_base` · IN REPO · `builds/siren_league_game/models/lucia_sk1p.glb` · picture `/home/hatch/workspace/xxxsl-recovery/intake-2026-12-06/preview-lucia-sk1p.png`
+- **Mandy** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/mandy.glb`
+- **Marisa** · slot `body_base` · IN REPO · `builds/siren_league_game/models/marisa.glb`
+- **Meena** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/meena.glb`
+- **Meena Baked** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/meena_baked.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/meena_baked_MeenaG8TorsoB.jpg`
+- **Meena Live** · slot `body_base` · IN REPO · `builds/siren_league_game/models/meena_live.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/meena_live_g8f_eyelashes_rgba.png`
+- **Mei** · slot `body_base` · IN REPO · `builds/siren_league_game/models/mei.glb`
+- **Menat** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/menat.glb`
+- **Midna** · slot `body_base` · IN REPO · `builds/siren_league_game/models/midna.glb`
+- **Mukta** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/mukta.glb`
+- **Mukta Baked** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/mukta_baked.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/mukta_baked_MuktaG8TorsoB.jpg`
+- **Mukta Live** · slot `body_base` · IN REPO · `builds/siren_league_game/models/mukta_live.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/mukta_live_g8f_eyelashes_rgba.png`
+- **Nanami** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/nanami.glb`
+- **Nanami Baked** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/nanami_baked.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/nanami_baked_Nanami Torso_B.jpg`
+- **Nanami Live** · slot `body_base` · IN REPO · `builds/siren_league_game/models/nanami_live.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/nanami_live_g8f_eyelashes_rgba.png`
+- **Pilot Female Walkloop** · slot `body_base` · IN REPO · `builds/siren_league_game/models/pilot_female_walkloop.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/showcase_shots/pilot_quaternius_walkloop.png`
+- **Probe Ph** · slot `body_base` · IN REPO · `builds/siren_league_game/models/probe_ph.glb`
+- **Shadowheart** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/shadowheart.glb`
+- **Valentina** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/valentina.glb`
+- **Vicki** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/vicki.glb`
+- **Vicki Std** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/vicki_std.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/vicki_std_head normal.png`
+- **Yasmin G9** · slot `body_base` · STAGED/LOCAL · `builds/siren_league_game/models/yasmin_g9.glb`
+
+## faces (15)
+
+- **Eirie — original face** · slot `face_template` · IN REPO · `builds/siren_league_game/league/data/template_pieces/eirie_original_face.json` · picture `/home/hatch/workspace/xxxsl-review/signings2/eirie-original-face-selectable.png`
+- **Eirie — original hair (Toulouse authored)** · slot `hair` · IN REPO · `builds/siren_league_game/league/data/template_pieces/eirie_original_hair.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/creator_pilot_eirie_toulouse_strands_rgba.png`
+- **Eirie — original iris** · slot `iris` · IN REPO · `builds/siren_league_game/league/data/template_pieces/eirie_original_iris.json` · picture `/home/hatch/workspace/xxxsl-review/signings2/eirie-original-face-selectable.png`
+- **Eirie — original lashes (natural)** · slot `lashes` · IN REPO · `builds/siren_league_game/league/data/template_pieces/eirie_original_lashes.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/creator_pilot_eirie_g8f_eyelashes_rgba.png`
+- **bayonetta face/body morph profile (510 keys)** · slot `face_morphs` · IN REPO · `builds/siren_league_game/league/data/morph_profiles.json` · picture `/home/hatch/workspace/xxxsl-review/signings2/morphprofile-mandy-facecrop.png`
+- **cammy face/body morph profile (251 keys)** · slot `face_morphs` · IN REPO · `builds/siren_league_game/league/data/morph_profiles.json` · picture `/home/hatch/workspace/xxxsl-review/signings2/morphprofile-mandy-facecrop.png`
+- **esau face/body morph profile (60 keys)** · slot `face_morphs` · IN REPO · `builds/siren_league_game/league/data/morph_profiles.json` · picture `/home/hatch/workspace/xxxsl-review/signings2/morphprofile-mandy-facecrop.png`
+- **hsien_ko face/body morph profile (122 keys)** · slot `face_morphs` · IN REPO · `builds/siren_league_game/league/data/morph_profiles.json` · picture `/home/hatch/workspace/xxxsl-review/signings2/morphprofile-mandy-facecrop.png`
+- **lilith face/body morph profile (23 keys)** · slot `face_morphs` · IN REPO · `builds/siren_league_game/league/data/morph_profiles.json` · picture `/home/hatch/workspace/xxxsl-review/signings2/morphprofile-mandy-facecrop.png`
+- **malevola face/body morph profile (550 keys)** · slot `face_morphs` · IN REPO · `builds/siren_league_game/league/data/morph_profiles.json` · picture `/home/hatch/workspace/xxxsl-review/signings2/morphprofile-mandy-facecrop.png`
+- **marisa face/body morph profile (3 keys)** · slot `face_morphs` · IN REPO · `builds/siren_league_game/league/data/morph_profiles.json` · picture `/home/hatch/workspace/xxxsl-review/signings2/morphprofile-mandy-facecrop.png`
+- **master_raven face/body morph profile (3 keys)** · slot `face_morphs` · IN REPO · `builds/siren_league_game/league/data/morph_profiles.json` · picture `/home/hatch/workspace/xxxsl-review/signings2/morphprofile-mandy-facecrop.png`
+- **menat face/body morph profile (245 keys)** · slot `face_morphs` · IN REPO · `builds/siren_league_game/league/data/morph_profiles.json` · picture `/home/hatch/workspace/xxxsl-review/signings2/morphprofile-mandy-facecrop.png`
+- **mileena face/body morph profile (7 keys)** · slot `face_morphs` · IN REPO · `builds/siren_league_game/league/data/morph_profiles.json` · picture `/home/hatch/workspace/xxxsl-review/signings2/morphprofile-mandy-facecrop.png`
+- **thrud face/body morph profile (792 keys)** · slot `face_morphs` · IN REPO · `builds/siren_league_game/league/data/morph_profiles.json` · picture `/home/hatch/workspace/xxxsl-review/signings2/morphprofile-mandy-facecrop.png`
+
+## clothing (48)
+
+- **Dani Vega Attires** · slot `outfits` · IN REPO · `builds/siren_league_game/models/attires/dani_vega_attires.glb` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/dani_vega_Eye-1.png`
+- **Frieren Attires** · slot `outfits` · IN REPO · `builds/siren_league_game/models/attires/frieren_attires.glb`
+- **Gerudo 1 Attires** · slot `outfits` · IN REPO · `builds/siren_league_game/models/attires/gerudo_1_attires.glb`
+- **Gerudo 2 Attires** · slot `outfits` · IN REPO · `builds/siren_league_game/models/attires/gerudo_2_attires.glb`
+- **Gerudo 3 Attires** · slot `outfits` · IN REPO · `builds/siren_league_game/models/attires/gerudo_3_attires.glb`
+- **Gerudo 4 Attires** · slot `outfits` · IN REPO · `builds/siren_league_game/models/attires/gerudo_4_attires.glb`
+- **Gerudo 5 Attires** · slot `outfits` · IN REPO · `builds/siren_league_game/models/attires/gerudo_5_attires.glb`
+- **Katarin Attires** · slot `outfits` · IN REPO · `builds/siren_league_game/models/attires/katarin_attires.glb`
+- **Laura Attires** · slot `outfits` · IN REPO · `builds/siren_league_game/models/attires/laura_attires.glb`
+- **Lilith Attires** · slot `outfits` · IN REPO · `builds/siren_league_game/models/attires/lilith_attires.glb`
+- **Lucia Hobossy Attires** · slot `outfits` · IN REPO · `builds/siren_league_game/models/attires/lucia_hobossy_attires.glb` · picture `/home/hatch/workspace/xxxsl-recovery/intake-2026-12-06/preview-lucia-hobossy.png`
+- **Lucia Sk1P Attires** · slot `outfits` · IN REPO · `builds/siren_league_game/models/attires/lucia_sk1p_attires.glb` · picture `/home/hatch/workspace/xxxsl-recovery/intake-2026-12-06/preview-lucia-sk1p.png`
+- **Mandy Attires** · slot `outfits` · IN REPO · `builds/siren_league_game/models/attires/mandy_attires.glb`
+- **Marisa Attires** · slot `outfits` · IN REPO · `builds/siren_league_game/models/attires/marisa_attires.glb`
+- **Mei Attires** · slot `outfits` · IN REPO · `builds/siren_league_game/models/attires/mei_attires.glb`
+- **Midna Attires** · slot `outfits` · IN REPO · `builds/siren_league_game/models/attires/midna_attires.glb`
+- **Valentina Attires** · slot `outfits` · IN REPO · `builds/siren_league_game/models/attires/valentina_attires.glb`
+- **Vicki Attires** · slot `outfits` · IN REPO · `builds/siren_league_game/models/attires/vicki_attires.glb`
+- **Yennefer Attires** · slot `outfits` · IN REPO · `builds/siren_league_game/models/attires/yennefer_attires.glb`
+- **Mandy attire set (2 attires, 12 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/mandy.json`
+- **Vicki attire set (2 attires, 14 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/vicki.json`
+- **Lucia (hobossy) attire set (1 attires, 6 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/lucia_hobossy.json` · picture `/home/hatch/workspace/xxxsl-recovery/intake-2026-12-06/preview-lucia-hobossy.png`
+- **Valentina attire set (2 attires, 5 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/valentina.json`
+- **Roku (gifdoozer) attire set (1 attires, 7 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/roku.json` · picture `/home/hatch/workspace/xxxsl-recovery/intake-2026-12-06/preview-roku-gifdoozer.png`
+- **Lucia (Sk1p) attire set (2 attires, 7 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/lucia_sk1p.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/lucia_sk1p_G8FBaseTorsoMapS_1002.jpg`
+- **Pilot (Quaternius base) attire set (0 attires, 0 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/pilot.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/creator_pilot_eirie_G8FBaseTorsoMapB_1002.jpg`
+- **Mei attire set (5 attires, 31 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/mei.json`
+- **Frieren attire set (2 attires, 7 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/frieren.json`
+- **Midna (imp form) attire set (1 attires, 4 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/midna.json`
+- **Laura Matsuda attire set (6 attires, 28 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/laura.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/laura_matsuda_SSS.png`
+- **Marisa attire set (2 attires, 13 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/marisa.json`
+- **Menat attire set (2 attires, 13 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/menat.json`
+- **Master Raven attire set (7 attires, 29 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/master_raven.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **Katarin attire set (2 attires, 15 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/katarin.json`
+- **Yennefer attire set (15 attires, 71 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/yennefer.json`
+- **Savera (Gerudo 1, adoption record) attire set (1 attires, 12 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/gerudo_1.json`
+- **Tamira (Gerudo 2, adoption record) attire set (1 attires, 5 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/gerudo_2.json`
+- **Gerudo 3 (unnamed, adoption depth) attire set (1 attires, 4 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/gerudo_3.json`
+- **Gerudo 4 (unnamed, adoption depth) attire set (1 attires, 4 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/gerudo_4.json`
+- **Gerudo 5 (unnamed, adoption depth) attire set (1 attires, 4 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/gerudo_5.json`
+- **Caldreth attire set (1 attires, 5 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/caldreth.json`
+- **Lilith (Vana3D) attire set (1 attires, 8 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/lilith.json`
+- **Roku (gifdoozer) attire set (1 attires, 0 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/roku_gifdoozer.json` · picture `/home/hatch/workspace/xxxsl-recovery/intake-2026-12-06/preview-roku-gifdoozer.png`
+- **Shadowheart attire set (4 attires, 0 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/shadowheart.json`
+- **Dani Vega attire set (2 attires, 7 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/dani_vega.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/dani_vega_Eye-1.png`
+- **Adya attire set (4 attires, 10 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/adya_g9.json`
+- **Gina (HXD) attire set (4 attires, 10 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/gina_g9.json` · picture `/home/hatch/workspace/xxxsl-g9build/daz-lib/People/Genesis 9/Characters/HXD/HXD Gina/HXD Gina Body Remove.duf.png`
+- **Yasmin attire set (4 attires, 10 pieces)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/attires/yasmin_g9.json`
+
+## parts (355)
+
+- **outfit_top (material set)** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **outfit_skirt (material set)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **outfit_panties (material set)** · slot `underwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **outfit_boots (material set)** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **outfit_arms (material set)** · slot `arm_sleeves` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **dani_vega_top** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/dani_vega_Eye-1.png`
+- **dani_vega_shorts** · slot `shorts` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/dani_vega_Eye-1.png`
+- **dani_vega_shoes** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/dani_vega_Eye-1.png`
+- **dani_vega_bandana** · slot `headwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/dani_vega_Eye-1.png`
+- **dani_vega_earrings** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/dani_vega_Eye-1.png`
+- **dani_vega_bra** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/dani_vega_Eye-1.png`
+- **dani_vega_panties** · slot `underwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/dani_vega_Eye-1.png`
+- **Dress** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Shirt** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Top shirt** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Pants** · slot `pants` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **boots** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **earrings L** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **earrings R** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Acce_Parts__Mt_Metal_Alpha** · slot `unclassified` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-git/teams-kit/alpha-backup-20261206-handmask/beverly-hills-bunnies-accessories-alpha.png`
+- **Arm_Armor_Parts__Mt_Metal** · slot `arm_sleeves` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Arm_Gaiter__Mt_Cloth** · slot `arm_sleeves` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **ArmRing__Mt_Metal** · slot `upper_arm_bands` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **ArmRing_Pattern__Mt_Metal_Alpha** · slot `upper_arm_bands` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Circlet_Jewelry_2__Mt_Gem2** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **FaceVeil_1__Mt_Cloth** · slot `masks` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **FaceVeil_Chain__Mt_Metal_Alpha** · slot `masks` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **FaceVeil_Part__Mt_Metal** · slot `masks` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Hair_Acce_3__Mt_Gem1** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **SeeThrough__Mt_SeeThrough** · slot `torso_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Sword_L__Mt_Sword** · slot `weapons` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Acce_Parts__Mt_Metal_Alpha.001** · slot `unclassified` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-git/teams-kit/alpha-backup-20261206-handmask/beverly-hills-bunnies-accessories-alpha.png`
+- **Arm_Armor_Parts__Mt_Metal.001** · slot `arm_sleeves` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Arm_Gaiter__Mt_Cloth.001** · slot `arm_sleeves` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Nacklace_4__Mt_Gem** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **SeeThrough__Mt_SeeThrough.001** · slot `torso_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **ArmRing__Mt_Metal.001** · slot `upper_arm_bands` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **ArmRing_Pattern__Mt_Metal_Alpha.001** · slot `upper_arm_bands` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Nacklace_2__Mt_Gem** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Pants_Bf__Mt_Cloth** · slot `pants` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **ArmRing__Mt_Metal.002** · slot `upper_arm_bands` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **ArmRing_Pattern__Mt_Metal_Alpha.002** · slot `upper_arm_bands` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Nacklace_2__Mt_Gem.001** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Pants_Bf__Mt_Cloth.001** · slot `pants` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **ArmRing__Mt_Metal.003** · slot `upper_arm_bands` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **ArmRing_Pattern__Mt_Metal_Alpha.003** · slot `upper_arm_bands` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Nacklace_2__Mt_Gem.002** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Pants_Bf__Mt_Cloth.002** · slot `pants` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Ice_Armor** · slot `torso_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Dress** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Collar** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Crown** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **High Crown** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **boots_fluff_left** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **boots_fluff_Right** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Left Arm** · slot `arm_sleeves` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-g9build/daz-lib/data/Daz 3D/Genesis 9/Base/Morphs/Daz 3D/Base Pose/body_ctrl_ArmsFrntBckLeft.png`
+- **Right Arm** · slot `arm_sleeves` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-g9build/daz-lib/data/Daz 3D/Genesis 9/Base/Morphs/Daz 3D/Base Pose/body_ctrl_ArmsFrntBckRight.png`
+- **Top** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Pants** · slot `pants` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Necklace** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **GoldHeadpiece** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Disc** · slot `weapons` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Top_Dress** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **L.Top** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **L.Pants** · slot `pants` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **L.Socks** · slot `socks` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **L.Bracelet** · slot `wrist_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **LA..Top** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **LA..Short** · slot `shorts` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **LA.Panty** · slot `underwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **LA..Shoes** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **LA..Neckless** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **LB. Bra** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **LB.Panty** · slot `underwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **LB.Bikini** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **LB.Blouse** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **LB.Bra** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **LB.Shoes** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **LB.Bracelet** · slot `wrist_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **LB.Earrings** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **LB.Glasses** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **LB. Stomach** · slot `torso_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **LS.Shirt** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **LS.Anklets** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **LS.Earrings** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Socks** · slot `socks` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Short Socks** · slot `socks` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Long Socks** · slot `socks` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Socks Hole** · slot `socks` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Socks Holes** · slot `socks` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Chain** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Lilith_Corset** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Lilith_Gown** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Lilith_Loincloth** · slot `underwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Lilith_Top** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Lilith_Sleeves** · slot `arm_sleeves` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Lilith_Shoulderpads** · slot `upper_body_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Lilith_Veil_Head** · slot `headwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Lilith_Veil_Shoulders** · slot `upper_body_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **ris_tanktopcropped** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **shortsjeans_** · slot `shorts` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Shoe.L** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Shoe.R** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **braceletchain_** · slot `wrist_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **piercingshoop_** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Top** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Shorts** · slot `shorts` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- ** Shoes** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- ** Bandana** · slot `headwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- ** Earrings** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Bra** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Panties** · slot `underwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **tanktopcropped_fr1_004_slim_un_full/geom00_0** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **shortsjeans_fr1_004_regular_mw_high_full/geom00_0** · slot `shorts` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **shoesflipflops_fr1_002_slider_fh_full/geom00_0** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **shoesflipflops_fr1_002_slider_fh_full/geom00_0.001** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **braceletbangle_fr1_007_regular_ws00_full/geom00_0** · slot `wrist_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **necklacependant_fr1_005_small_ws02_full/geom00_0** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **watchsmart_fr1_000_regular_ws00_full/geom00_0** · slot `wrist_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **undiesgstring_.001** · slot `underwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **brabikini_** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **undiesgstring_** · slot `underwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **shoesflipflops_** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **shoesflipflops_.001** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **1.Top** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **1.Skirt** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **1.Pants** · slot `pants` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **1.Gloves** · slot `gloves` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **1.Footwear** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **2.Jacket** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **2.Shirt** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **2.Trousers** · slot `pants` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **2.Scarf** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **2.Belt** · slot `torso_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **2.Glasses** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **2.Jewels** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **2.Mocassini** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **T7 Master Raven Main Outfit - Body** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **T7 Master Raven Main Outfit - Arms** · slot `arm_sleeves` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **T7 Master Raven Main Outfit - Left Collarbone** · slot `torso_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **T7 Master Raven Main Outfit - Right Collarbone** · slot `torso_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **T7 Master Raven Main Outfit - Left Shoulder Guard** · slot `upper_body_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **T7 Master Raven Main Outfit - Right Shoulder Guard** · slot `upper_body_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **T7 Master Raven Main Outfit - Headpiece** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **T7 Master Raven Main Outfit - Cape** · slot `back_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **T7 Master Raven Main Outfit - Arms Bare** · slot `arm_sleeves` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **T7 Master Raven Suit Outfit - Upper** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **T7 Master Raven Suit Outfit - Lower** · slot `pants` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **T7 Master Raven Suit Outfit - Tie** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **T7 Master Raven Futuristic Outfit - Upper** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **T7 Master Raven Futuristic Outfit - Lower** · slot `pants` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **T7 Master Raven Bikini Outfit - Bra** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **T7 Master Raven Bikini Outfit - Upper** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **T7 Master Raven Bikini Outfit - Lower** · slot `underwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-g9build/daz-lib/People/Genesis 9/Clothing/Daz Originals/Base Clothing/Materials/G9 Base Bikini Coral Flowers.png`
+- **T7 Master Raven Bikini Outfit - Sandals** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **T7 Master Raven Bikini Outfit - Necklaces** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **T7 Master Raven Bikini Outfit - Bracelet** · slot `wrist_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **Aviator Glasses** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-everything/accessories/pictures/polypizza_aviator_sunglasses.jpg`
+- **Celeb Glasses** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Oval Glasses** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Rimless Glasses** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Round Glasses** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **T7 Master Raven Weapon - Back Sheath** · slot `back_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **T7 Master Raven Weapon - Back Sword** · slot `back_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **T7 Master Raven Weapon - Sheath** · slot `weapons` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **T7 Master Raven Weapon - Sword** · slot `weapons` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **Default_Outfit** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Default_Pants** · slot `pants` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-g9build/daz-lib/People/Genesis 9/Clothing/KuraiKya/Kathy/Kathy Tai Chi Outfit/Material/Pants/Default Pants 01.duf.png`
+- **Default_Boots** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Default_Gloves** · slot `gloves` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Default_Belts** · slot `torso_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Default_Neckfur** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Default_Arms** · slot `arm_sleeves` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Default_Backpack** · slot `back_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Default_Glasses** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **HairPin** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Gym_Top** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Gym_Shorts** · slot `shorts` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Gym_Socks** · slot `socks` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Gym_Gloves** · slot `gloves` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Micro_Bikini_Top** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Micro_Bikini_Bottom** · slot `underwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Micro_Aviator** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Micro_Bracelet** · slot `wrist_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Micro_Flipflops** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Micro_Nails** · slot `hand_finger_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Pajamas_Shirt** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Pajamas_Shorts** · slot `shorts` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Sexy_Dress** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Sexy_Panty** · slot `underwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Sexy_Shoes** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Sexy_Handbag** · slot `hand_finger_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Sexy_Pearl_Earrings** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-everything/accessories/pictures/polypizza_pearl_earrings.jpg`
+- **Sexy_Pearl_Necklace** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-everything/accessories/pictures/polypizza_pearl_necklace.jpg`
+- **Sexy_Bracelet** · slot `wrist_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Sexy_Glasses** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Sexy_Nails** · slot `hand_finger_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Menat Suit** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Menat Suit Top** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Menat Suit Bottom1** · slot `pants` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Menat Legging** · slot `tights` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Menat Arm Shaw** · slot `arm_sleeves` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/menat_G8FBaseArmsMapS_1004.jpg`
+- **CP_Menat Cloth 01** · slot `torso_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **CP_Menat Cloth 02** · slot `torso_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Menat Belt** · slot `torso_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Menat Collar** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Menat Glove** · slot `gloves` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **CP_Menat Crown** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Menat Crown 1** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Menat Crown 2** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Midna-Shirt** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Midna-TubeTop** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Midna-Panties** · slot `underwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Midna-Crown** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/midna_Crown_BaseColor.png`
+- **Roku Acc Choker** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Roku Acc Earring.L** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-everything/accessories/pictures/catalogue_gbj_penny_accessories_set_earrings_neckl.jpg`
+- **Roku Acc Earring.R** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-everything/accessories/pictures/catalogue_gbj_penny_accessories_set_earrings_neckl.jpg`
+- **Roku Acc Heels** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Roku Acc Piercings** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Roku Acc Thighs** · slot `tights` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Roku Acc Wrists** · slot `wrist_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **pending_bikini** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **pending_bunny** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **pending_sailor** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **pending_shibari** · slot `torso_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **pending_pants** · slot `pants` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Valentina Outfit - Dress** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Valentina Outfit - Shoes** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Valentina Outfit - Piercing** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Valentina Outfit - Ring** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Valentina Outfit - Watches** · slot `wrist_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **tanktop** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Shortsjeans** · slot `shorts` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Shoe.L** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Shoe.R** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **bracelet** · slot `wrist_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **necklace** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **piercing** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **spects** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **brabikini** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **gstringbikini** · slot `underwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **braceletchain** · slot `wrist_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **necklacependant** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **necklacependant.001** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **piercingsmulti** · slot `head_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Classic - Shirt** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Classic - Pants** · slot `pants` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Classic - Boots** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Classic - Gloves** · slot `gloves` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Classic - Necklace** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer DLC - Top** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer DLC - Skirt** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer DLC - Stockings** · slot `tights` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer DLC - Boots** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer DLC - Belt** · slot `torso_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer DLC - Feathers** · slot `upper_body_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer DLC - Gloves** · slot `gloves` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer DLC - Necklace** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer DLC - Scarf** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Destiny - Top** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Destiny - Corset** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Destiny - Pants** · slot `pants` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Destiny - Shoes** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Destiny - Shin Guard** · slot `knee_pads` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Destiny -Shoulder Guard** · slot `upper_body_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Destiny - Jewel** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Elementa - Outfit** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Elementa - Boots** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Elementa - Belt** · slot `torso_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Fire Mage - Top** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Fire Mage - Shorts** · slot `shorts` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Fire Mage - Boots** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Fire Mage - Choker** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Fire Mage - Gloves** · slot `gloves` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Extras - Leather Halter** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Extras - Leather Pants** · slot `pants` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Extras - Leather Shorts** · slot `shorts` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Extras - Prisoner Hood** · slot `headwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Arenaria Lace - Corset** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Arenaria Lace - Panty** · slot `underwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Arenaria Lace - Stockings** · slot `tights` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Arenaria Lace - Gloves** · slot `gloves` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Arenaria Lace - Mask** · slot `masks` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Arenaria Lace - Necklace** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/defect-study/texture-rerun/work/valentina/textures/Necklace_Color.png`
+- **Yennefer Lilac Lace - Top** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Lilac Lace - Panties** · slot `underwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Lilac Lace - Stockings** · slot `tights` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Nilf Lingerie - Bra** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Nilf Lingerie - Panties** · slot `underwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Nilf Lingerie - Garterbelt** · slot `tights` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Nilf Lingerie - Stockings** · slot `tights` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Luxury - Bra** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Luxury - Panty** · slot `underwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Modesty - Bra** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Modesty - Panty** · slot `underwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Mystique - Bra** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Mystique -  Veil** · slot `masks` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Mystique - Bra Bows** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Mystique - Corset Choker** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Mystique - Lace Gloves** · slot `gloves` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Mystique - Stockings** · slot `tights` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Mystique - Strappy Garter** · slot `tights` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Wild - Bra** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Wild - Thong** · slot `underwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Wolfsbane - Bra** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Wolfsbane - Panty** · slot `underwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Wolfsbane - Garter Belt** · slot `tights` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-git/teams-kit/san-antonio-stars/san-antonio-stars-belts-harness-garter-jewelry-alpha.png`
+- **Yennefer Wolfsbane - Stockings** · slot `tights` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Bondage - BodyHarness** · slot `torso_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Bondage - Collar Small Mesh** · slot `neck_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Bondage - Cuff LA Mesh** · slot `wrist_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Bondage - Cuff RA Mesh** · slot `wrist_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Bondage - Cuff LL Mesh** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Bondage - Cuff RL Mesh** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Bondage - Ball Gag** · slot `masks` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Yennefer Bondage - Blindfold** · slot `masks` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **AC Freebie Breast Animation for Genesis 8/8.1 Female** · slot `physics_sets` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-eirie-build/daz-lib/People/Genesis 8 Female/Developer Kit/Genesis 8 Female HeadSplit DFormer.png`
+- **Amy AiMei Morphs for Genesis 8 Female** · slot `face_morphs` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-eirie-build/daz-lib/People/Genesis 8 Female/Developer Kit/Genesis 8 Female HeadSplit DFormer.png`
+- **Bimbo Lips Morphs** · slot `face_morphs` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Cartoon Hair 50+ Pack (hairstyle pieces)** · slot `hairstyles` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **CGI Female Plus for Genesis 9** · slot `body_morphs` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-eirie-build/daz-lib/People/Genesis 8 Female/Developer Kit/Genesis 8 Female HeadSplit DFormer.png`
+- **Obese Body Morph for G8F** · slot `body_morphs` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/gymbo-bodybuilder_live_g8f_eyelashes_rgba.png`
+- **dankedoo Morph Family (G8F/G9)** · slot `face_morphs` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Felldude Freebies (Natural Breast Morphs + Skin Bump 8k)** · slot `body_morphs` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Female Plus 2.0** · slot `body_morphs` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **GD G8 Skin Patches (vitiligo / skin variation set)** · slot `skin_sets` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/signings2/testing-skinset-arzu-face.png`
+- **12 the Girls Morph Pack** · slot `face_morphs` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Fantasy Sized FBB Morph** · slot `body_morphs` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Female Bodybuilder Body Morph for Genesis 8/8.1 Female** · slot `body_morphs` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-eirie-build/daz-lib/People/Genesis 8 Female/Developer Kit/Genesis 8 Female HeadSplit DFormer.png`
+- **Fitness Body Morph for Genesis 8/8.1 Female** · slot `body_morphs` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-eirie-build/daz-lib/People/Genesis 8 Female/Developer Kit/Genesis 8 Female HeadSplit DFormer.png`
+- **G9 Nipple/Navel Displacement Maps + Sonsy Helpers (free slices)** · slot `skin_sets` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **ITF Dev Kit for Genesis 8 Female** · slot `anatomy_grafts` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-eirie-build/daz-lib/People/Genesis 8 Female/Developer Kit/Genesis 8 Female Dev Load.png`
+- **ITF Dev Kit for Genesis 9 - Volume 1** · slot `anatomy_grafts` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-eirie-build/daz-lib/People/Genesis 8 Female/Developer Kit/Genesis 8 Female Dev Load.png`
+- **3 Morphs for G9** · slot `body_morphs` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **MA G8F Torso Morphs 02** · slot `anatomy_grafts` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/lucia_sk1p_G8FBaseTorsoMapS_1002.jpg`
+- **Mia Sand - Body Morph for G8F** · slot `body_morphs` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/gymbo-bodybuilder_live_g8f_eyelashes_rgba.png`
+- **Pointed Breasts Morph for Genesis 8 Female** · slot `body_morphs` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-eirie-build/daz-lib/People/Genesis 8 Female/Developer Kit/Genesis 8 Female HeadSplit DFormer.png`
+- **Renderosity FreeStuff Face-Morph Shelf (G8F/G8.1F)** · slot `face_morphs` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-review/signings2/morphprofile-mandy-facecrop.png`
+- **SY Big Booty Genesis 9** · slot `body_morphs` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **SY 200 Free Morphs Genesis 8** · slot `body_morphs` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/FREE_Midwest_Make_Up_for_Genesis_9.jpg`
+- **SY 200 Free Morphs Merchant Resource G9** · slot `body_morphs` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Torso UVs for G3F Anatomical Elements** · slot `skin_sets` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json`
+- **Sport Cycling Helmet** · slot `helmets` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/parts/cgt_sport_cycling_helmet_sport_cycling_helmet_diffuse.png`
+- **Generic Protective Knee Pads** · slot `knee_pads` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/parts/cgt_knee_pad_r_generic_protective_knee_pads_basecolor.png`
+- **Soccer Jersey and Shorts (kit template)** · slot `team_kits` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-git/teams-kit/jersey-cheerleaders/jersey-cheerleaders-accessories-set-expanded-alpha.png`
+- **Sexy Pleated Swimsuit (Genesis 9)** · slot `outfits` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/parts/g9-sexy-pleated-swimsuit_1024_zer Pleated swimsuit Base Color 01.png`
+- **Trainee Shirt (Genesis 9)** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/parts/g9-trainee-shirt_1024_Trainee Shirt_Cotton_Voile_FRONT_2427_BaseColor.png`
+- **Trainee Jeans (Genesis 9)** · slot `pants` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/parts/g9-trainee-jeans_1024_Trainee Jeans_Jeans_BaseColor.png`
+- **Trainee Sneakers (Genesis 9)** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/parts/g9-trainee-sneakers_1024_Trainee Sneakers_Trainee_Sneakers_BaseColor.png`
+- **Trainee Suspenders (Genesis 9)** · slot `torso_accessories` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/parts/g9-trainee-suspenders_1024_Trainee Supenders_Cotton_Voile_FRONT_198561_BaseColor.png`
+- **London Streetwear TankTop (Genesis 9)** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/parts/g9-london-tanktop_1024_London Streetwear TankTop_London_Streetwear_Tanktop_BaseColor.png`
+- **London Streetwear Pants (Genesis 9)** · slot `pants` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/parts/g9-london-pants_1024_London Streetwear Pants_xmaterial_31e1462a5e14161_BaseColor.png`
+- **London Streetwear Shoes (Genesis 9)** · slot `footwear` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/parts/g9-london-shoes_1024_London Streetwear Shoes_xmaterial_fd3af5eade95071_BaseColor.png`
+- **Kathy Tai Chi Top materials x5 (Genesis 9 addon, no geometry)** · slot `bras_tops` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-g9build/daz-lib/Runtime/Textures/DAZ/Characters/Genesis9/Base/DevKit/Genesis9_Detail_Atlas_Texture_Arms_1004.png`
+- **Kathy Tai Chi Pants materials x5 (Genesis 9 addon, no geometry)** · slot `pants` · IN REPO · `builds/siren_league_game/league/data/parts_catalogue.json` · picture `/home/hatch/workspace/xxxsl-g9build/daz-lib/Runtime/Textures/KuraiKya/Kathy/Kathy Tai Chi Outfit/Addon/01/Shirt und Pants_Tai Chi_BaseColor.png`
+
+## components (25)
+
+- **SY 200 Free Morphs Genesis 8** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/FREE_Midwest_Make_Up_for_Genesis_9.jpg`
+- **SY Big Booty Genesis 9** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json`
+- **SY 200 Free Morphs Merchant Resource G9** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json`
+- **Bimbo Lips Morphs** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json`
+- **Female Bodybuilder Body Morph for Genesis 8/8.1 Female** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json` · picture `/home/hatch/workspace/xxxsl-eirie-build/daz-lib/People/Genesis 8 Female/Developer Kit/Genesis 8 Female HeadSplit DFormer.png`
+- **Fantasy Sized FBB Morph** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json`
+- **Fitness Body Morph for Genesis 8/8.1 Female** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json` · picture `/home/hatch/workspace/xxxsl-eirie-build/daz-lib/People/Genesis 8 Female/Developer Kit/Genesis 8 Female HeadSplit DFormer.png`
+- **ITF Dev Kit for Genesis 9 - Volume 1** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json` · picture `/home/hatch/workspace/xxxsl-eirie-build/daz-lib/People/Genesis 8 Female/Developer Kit/Genesis 8 Female Dev Load.png`
+- **ITF Dev Kit for Genesis 8 Female** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json` · picture `/home/hatch/workspace/xxxsl-eirie-build/daz-lib/People/Genesis 8 Female/Developer Kit/Genesis 8 Female Dev Load.png`
+- **3 Morphs for G9** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json`
+- **AC Freebie Breast Animation for Genesis 8/8.1 Female** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json` · picture `/home/hatch/workspace/xxxsl-eirie-build/daz-lib/People/Genesis 8 Female/Developer Kit/Genesis 8 Female HeadSplit DFormer.png`
+- **12 the Girls Morph Pack** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json`
+- **MA G8F Torso Morphs 02** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/lucia_sk1p_G8FBaseTorsoMapS_1002.jpg`
+- **Amy AiMei Morphs for Genesis 8 Female** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json` · picture `/home/hatch/workspace/xxxsl-eirie-build/daz-lib/People/Genesis 8 Female/Developer Kit/Genesis 8 Female HeadSplit DFormer.png`
+- **Renderosity FreeStuff Face-Morph Shelf (G8F/G8.1F)** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json` · picture `/home/hatch/workspace/xxxsl-review/signings2/morphprofile-mandy-facecrop.png`
+- **CGI Female Plus for Genesis 9** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json` · picture `/home/hatch/workspace/xxxsl-eirie-build/daz-lib/People/Genesis 8 Female/Developer Kit/Genesis 8 Female HeadSplit DFormer.png`
+- **Female Plus 2.0** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json`
+- **Mia Sand - Body Morph for G8F** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/gymbo-bodybuilder_live_g8f_eyelashes_rgba.png`
+- **Pointed Breasts Morph for Genesis 8 Female** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json` · picture `/home/hatch/workspace/xxxsl-eirie-build/daz-lib/People/Genesis 8 Female/Developer Kit/Genesis 8 Female HeadSplit DFormer.png`
+- **Obese Body Morph for G8F** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/gymbo-bodybuilder_live_g8f_eyelashes_rgba.png`
+- **dankedoo Morph Family (G8F/G9)** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json`
+- **Felldude Freebies (Natural Breast Morphs + Skin Bump 8k)** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json`
+- **G9 Nipple/Navel Displacement Maps + Sonsy Helpers (free slices)** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json`
+- **Torso UVs for G3F Anatomical Elements** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json`
+- **GD G8 Skin Patches (vitiligo / skin variation set)** · slot `None` · IN REPO · `builds/siren_league_game/league/data/components.json` · picture `/home/hatch/workspace/xxxsl-review/signings2/testing-skinset-arzu-face.png`
+
+## hair (54)
+
+- **hair_echo_long_green** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_o4saken_long01.png`
+- **hair_hollow_long_black** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-g9build/daz-lib/People/Genesis 9/Anatomy/Daz Originals/Base Anatomy/Eyebrows Fiber/Materials/OmniHair/G9 Eyebrows OmniHair Black.tip.png`
+- **hair_static_blond_beard** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-g9build/daz-lib/People/Genesis 9/Hair/Daz Originals/Base Hair/Materials/G9 Base dForce Pixie Hair Blonde.duf.png`
+- **hair_theory_locs_pinned** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json`
+- **cartoon-hair-50plus-thisisacting** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json`
+- **Hair_Beard** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json`
+- **Hair_Buns** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json`
+- **Hair_Buzzed** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json`
+- **Hair_Long** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_o4saken_long01.png`
+- **Hair_SimpleParted** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json`
+- **Eyebrows_Female** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json`
+- **Eyebrows_Regular** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json`
+- **cortu_shaggy_green_hair** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_cortu_shaggy_green_hair.png`
+- **cortu_short_messy_hair** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_cortu_short_messy_hair.png`
+- **cortu_straight_bangs** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_cortu_straight_bangs.png`
+- **cortu_strawberry_cloud_hair** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_cortu_strawberry_cloud_hair.png`
+- **culturalibre_hair_01** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_culturalibre_hair_01.png`
+- **culturalibre_hair_02** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_culturalibre_hair_02.png`
+- **culturalibre_hair_05** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_culturalibre_hair_05.png`
+- **culturalibre_hair_06** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_culturalibre_hair_06.png`
+- **elvs_double_mh_braid** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_elvs_double_mh_braid.png`
+- **elvs_french_braid_variation** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_elvs_french_braid_variation.png`
+- **elvs_reverse_french_braid_bun** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_elvs_reverse_french_braid_bun.png`
+- **elvs_unkempt_french_braid** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_elvs_unkempt_french_braid.png`
+- **faydaen_hair_1** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_faydaen_hair_1.png`
+- **learning_anime_hair** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_learning_anime_hair.png`
+- **littleright_bobcut_hair** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_littleright_bobcut_hair.png`
+- **o4saken_long01** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_o4saken_long01.png`
+- **rehmanpolanski_hair_bun_brown** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_rehmanpolanski_hair_bun_brown.png`
+- **sonntag78_blond_with_headband** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_sonntag78_blond_with_headband.png`
+- **sonntag78_junglebook_hair** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_sonntag78_junglebook_hair.png`
+- **toigo_blunt_bob** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_toigo_blunt_bob.png`
+- **toigo_blunt_bob_with_bangs** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_toigo_blunt_bob_with_bangs.png`
+- **toigo_curled_under_bob** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_toigo_curled_under_bob.png`
+- **toigo_curled_under_bob_with_bangs** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_toigo_curled_under_bob_with_bangs.png`
+- **toigo_inverted_bob** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_toigo_inverted_bob.png`
+- **toigo_inverted_bob_with_bangs** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_toigo_inverted_bob_with_bangs.png`
+- **afro01** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-system_afro01.png`
+- **bob01** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-system_bob01.png`
+- **bob02** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-system_bob02.png`
+- **braid01** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-system_braid01.png`
+- **long01** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-system_long01.png`
+- **ponytail01** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-system_ponytail01.png`
+- **short01** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-system_short01.png`
+- **short02** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-system_short02.png`
+- **short03** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-system_short03.png`
+- **short04** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-system_short04.png`
+- **Next-Gen Female Bun Bangs Hairstyle PBR** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-git/logos-generated/media-generation-beverly-hills-bunnies-logo-0-86e57e96-51a3-41a1-bd0f-580150328881-alpha.png`
+- **Female Long Straight Hair Free** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-g9build/daz-lib/People/Genesis 9/Hair/Daz Originals/Base Hair/Styles/G9 Base dForce Pixie Hair Style Straight.duf.png`
+- **RTK DBH Eden Club Traci Hair Short G8f** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-eirie-build/daz-lib/aniBlocks/aniMate/Ups & Downs/sit_in_chair-g8f.png`
+- **long hair free** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/hair/pictures/makehuman-hair01_o4saken_long01.png`
+- **Femail Hair Emma** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json`
+- **Quaternius Universal Base Characters 20 hairstyles** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json`
+- **Kasumi Arhoangel 7+1 hairstyles** · slot `hair` · STAGED/LOCAL · `reports/xxxsl-everything/hair/registry.json`
+
+## makeup_nails_facepaint (81)
+
+- **Nanami Eyelashes** · slot `eyelashes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Nanami_Eyelashes.png`
+- **Nanami Lips 0** · slot `lips` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Nanami_Lips 0.png`
+- **Nanami Lips 1** · slot `lips` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Nanami_Lips 1.png`
+- **Nanami Lips 2** · slot `lips` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Nanami_Lips 2.png`
+- **Nanami Lips 3** · slot `lips` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Nanami_Lips 3.png`
+- **Nanami Lips 4** · slot `lips` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Nanami_Lips 4.png`
+- **Nanami Makeup 0** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Nanami_Makeup 0.png`
+- **Nanami Makeup 1** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Nanami_Makeup 1.png`
+- **Nanami Makeup 2** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Nanami_Makeup 2.png`
+- **Nanami Makeup 3** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Nanami_Makeup 3.png`
+- **Nanami Makeup 4** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Nanami_Makeup 4.png`
+- **Nanami Nanami Eyebrows** · slot `eyebrows` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Nanami_Nanami Eyebrows.png`
+- **Anemi Anemi Eyebrows** · slot `eyebrows` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Anemi_Anemi Eyebrows.png`
+- **Anemi Eyelashes** · slot `eyelashes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Anemi_Eyelashes.png`
+- **Anemi Eyes 0** · slot `eyes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Anemi_Eyes 0.png`
+- **Anemi Eyes 1** · slot `eyes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Anemi_Eyes 1.png`
+- **Anemi Eyes 2** · slot `eyes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Anemi_Eyes 2.png`
+- **Anemi Eyes 3** · slot `eyes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Anemi_Eyes 3.png`
+- **Anemi Lips 0** · slot `lips` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Anemi_Lips 0.png`
+- **Anemi Lips 1** · slot `lips` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Anemi_Lips 1.png`
+- **Anemi Lips 2** · slot `lips` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Anemi_Lips 2.png`
+- **Anemi Lips 3** · slot `lips` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Anemi_Lips 3.png`
+- **Anemi Lips 4** · slot `lips` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Anemi_Lips 4.png`
+- **Anemi Makeup 0** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Anemi_Makeup 0.png`
+- **Anemi Makeup 1** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Anemi_Makeup 1.png`
+- **Anemi Makeup 2** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Anemi_Makeup 2.png`
+- **Anemi Makeup 3** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Anemi_Makeup 3.png`
+- **Arzu Arzu Eyebrows** · slot `eyebrows` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Arzu_Arzu Eyebrows.png`
+- **Arzu Eyelashes** · slot `eyelashes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Arzu_Eyelashes.png`
+- **Arzu Eyes 0** · slot `eyes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Arzu_Eyes 0.png`
+- **Arzu Eyes 1** · slot `eyes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Arzu_Eyes 1.png`
+- **Arzu Eyes 2** · slot `eyes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Arzu_Eyes 2.png`
+- **Arzu Lips 0** · slot `lips` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Arzu_Lips 0.png`
+- **Arzu Lips 1** · slot `lips` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Arzu_Lips 1.png`
+- **Arzu Lips 2** · slot `lips` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Arzu_Lips 2.png`
+- **Arzu Lips 3** · slot `lips` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Arzu_Lips 3.png`
+- **Arzu Makeup 0** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Arzu_Makeup 0.png`
+- **Arzu Makeup 1** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Arzu_Makeup 1.png`
+- **Arzu Makeup 2** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Arzu_Makeup 2.png`
+- **Arzu Makeup 3** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Arzu_Makeup 3.png`
+- **Captivating Gaze Arctic eyes** · slot `eyes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/CaptivatingGaze_Arctic.png`
+- **Captivating Gaze Bark eyes** · slot `eyes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/CaptivatingGaze_Bark.png`
+- **Captivating Gaze Onyx eyes** · slot `eyes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/CaptivatingGaze_Onyx.png`
+- **Captivating Gaze ash eyes** · slot `eyes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/CaptivatingGaze_ash.png`
+- **Captivating Gaze chestnut eyes** · slot `eyes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/CaptivatingGaze_chestnut.png`
+- **Captivating Gaze emerald eyes** · slot `eyes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/CaptivatingGaze_emerald.png`
+- **Captivating Gaze forest eyes** · slot `eyes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/CaptivatingGaze_forest.png`
+- **Captivating Gaze lavender eyes** · slot `eyes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/CaptivatingGaze_lavender.png`
+- **Captivating Gaze rhuby eyes** · slot `eyes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/CaptivatingGaze_rhuby.png`
+- **Captivating Gaze steel eyes** · slot `eyes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/CaptivatingGaze_steel.png`
+- **Captivating Gaze vamp eyes** · slot `eyes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/CaptivatingGaze_vamp.png`
+- **Captivating Gaze violet eyes** · slot `eyes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/CaptivatingGaze_violet.png`
+- **Captivating Gaze vulpine eyes** · slot `eyes` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/CaptivatingGaze_vulpine.png`
+- **Mei Micro_Nails** · slot `nails` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json`
+- **Mei Sexy_Nails** · slot `nails` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json`
+- **Bimbo Lips Morphs** · slot `lips` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json`
+- **Shadowheart nails diffuse** · slot `nails` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/shadowheart_nails_d.jpg`
+- **Valentina nails colour** · slot `nails` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/valentina_Nails_Color.jpg`
+- **Onyx vamp paint** · slot `face_paint` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/ONYX_face_vamppaint.png`
+- **Onyx chola paint** · slot `face_paint` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/ONYX_face_chola.png`
+- **Onyx street paint** · slot `face_paint` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/ONYX_face_street.png`
+- **Onyx straightjacket paint** · slot `face_paint` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/ONYX_face_straightjacket.png`
+- **Nail Art for Genesis 8 and 8.1 Female** · slot `nails` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Nail_Art_for_Genesis_8_and_8_1_Female.jpg`
+- **Tia for Genesis 8 Female makeup set** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Tia_for_Genesis_8_Female_makeup_set.jpg`
+- **Kk Grace makeup/nails set** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Kk_Grace_makeup_nails_set.jpg`
+- **Ginzyu makeup set** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Ginzyu_makeup_set.jpg`
+- **Aelfsi makeup set** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Aelfsi_makeup_set.jpg`
+- **Lavinia Alessia makeup set** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Lavinia_Alessia_makeup_set.jpg`
+- **Gaga lips/eyes set** · slot `lips` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Gaga_lips_eyes_set.jpg`
+- **Clown Face Tattoo For G8F** · slot `face_paint` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Clown_Face_Tattoo_For_G8F.jpg`
+- **FREE Midwest Make-Up for Genesis 9** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/FREE_Midwest_Make_Up_for_Genesis_9.jpg`
+- **Lana for Genesis 8 Female makeup set** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Lana_for_Genesis_8_Female_makeup_set.jpg`
+- **Make Up Halloween2020 Freebie G8F** · slot `face_paint` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/MakeUP_Star_G8F_Freebie.jpg`
+- **Make Up Herbst Freebie G8F** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/MakeUP_Star_G8F_Freebie.jpg`
+- **MakeUp Skull for G8F Freebie** · slot `face_paint` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/MakeUP_Star_G8F_Freebie.jpg`
+- **MakeUP Star G8F Freebie** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/MakeUP_Star_G8F_Freebie.jpg`
+- **Genesis 8 makeup LIE Collection** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Genesis_8_makeup_LIE_Collection.jpg`
+- **FLO Makeup For Genesis 8 Females** · slot `makeup` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Tia_for_Genesis_8_Female_makeup_set.jpg`
+- **War Paint For G8** · slot `face_paint` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-eirie-build/daz-lib/aniBlocks/aniMate/Dance/lean_forward_and_point-g8f.png`
+- **body-make-up** · slot `face_paint` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json`
+- **Ashley Graham ritual paint/makeup face textures** · slot `face_paint` · STAGED/LOCAL · `reports/xxxsl-everything/makeup-nails/registry.json` · picture `/home/hatch/workspace/xxxsl-git/onyx-front-study/ONYX_face_vamppaint.png`
+
+## accessories (56)
+
+- **Digital Wrist Watch** · slot `watches` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polyhaven_digital_wrist_watch.png`
+- **Fishermans Hat** · slot `hats_headwear` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polyhaven_fishermans_hat.png`
+- **Round Spectacles** · slot `glasses` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polyhaven_round_spectacles.png`
+- **Pocket Watch** · slot `watches` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polyhaven_pocket_watch.png`
+- **Vintage Pocket Watch** · slot `watches` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polyhaven_vintage_pocket_watch.png`
+- **Vintage Suitcase** · slot `bags` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polyhaven_vintage_suitcase.png`
+- **Hoop Earrings** · slot `earrings` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_hoop_earrings.jpg`
+- **Diamond Stud Earrings** · slot `earrings` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_diamond_stud_earrings.jpg`
+- **Pearl Earrings** · slot `earrings` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_pearl_earrings.jpg`
+- **Pearl Necklace** · slot `necklaces` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_pearl_necklace.jpg`
+- **Necklace Quaternius A** · slot `necklaces` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_necklace_quaternius_a.jpg`
+- **Necklace Quaternius B** · slot `necklaces` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_necklace_quaternius_b.jpg`
+- **Necklace Zsky** · slot `necklaces` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_necklace_zsky.jpg`
+- **Watch Poly** · slot `watches` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_watch_poly.jpg`
+- **Pearl Bracelet** · slot `bracelets` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_pearl_bracelet.jpg`
+- **Jewelry Set Poly** · slot `bracelets` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_jewelry_set_poly.jpg`
+- **Diamond Solitaire Ring** · slot `rings` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_diamond_solitaire_ring.jpg`
+- **Diamond Ring** · slot `rings` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_diamond_ring.jpg`
+- **Ring Poly** · slot `rings` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_ring_poly.jpg`
+- **Glasses Jeremy** · slot `glasses` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_glasses_jeremy.jpg`
+- **Aviator Sunglasses** · slot `glasses` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_aviator_sunglasses.jpg`
+- **Sunglasses Jeremy** · slot `glasses` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_sunglasses_jeremy.jpg`
+- **Sunglasses J-Toastie** · slot `glasses` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_sunglasses_j_toastie.jpg`
+- **Baseball Cap Poly** · slot `hats_headwear` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_baseball_cap_poly.jpg`
+- **Top Hat** · slot `hats_headwear` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_top_hat.jpg`
+- **Pirate Hat** · slot `hats_headwear` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_pirate_hat.jpg`
+- **Cowboy Hat** · slot `hats_headwear` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_cowboy_hat.jpg`
+- **Wizard Hat** · slot `hats_headwear` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_wizard_hat.jpg`
+- **Baseball Cap Jarlan** · slot `hats_headwear` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_baseball_cap_jarlan.jpg`
+- **Beanie** · slot `hats_headwear` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_beanie.jpg`
+- **Fedora** · slot `hats_headwear` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_fedora.jpg`
+- **Crown** · slot `hats_headwear` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_crown.jpg`
+- **Backpack Quaternius A** · slot `bags` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_backpack_quaternius_a.jpg`
+- **Bag Quaternius** · slot `bags` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_bag_quaternius.jpg`
+- **Backpack Quaternius B** · slot `bags` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_backpack_quaternius_b.jpg`
+- **Purse Jeremy** · slot `bags` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_purse_jeremy.jpg`
+- **Briefcase Poly** · slot `bags` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_briefcase_poly.jpg`
+- **Coin Pouch** · slot `bags` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/polypizza_coin_pouch.jpg`
+- **Wild Star Glasses for Genesis 8** · slot `glasses` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/catalogue_wild_star_glasses_for_genesis_8.jpg`
+- **GBJ Penny accessories set (earrings/necklace/bracelets/glasses/belt)** · slot `necklaces` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/catalogue_gbj_penny_accessories_set_earrings_neckl.jpg`
+- **MMD Cloud Earrings FREE DL** · slot `earrings` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/catalogue_mmd_cloud_earrings_free_dl.jpg`
+- **MMD Gold Dust Necklace DL** · slot `necklaces` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/catalogue_mmd_gold_dust_necklace_dl.jpg`
+- **MMD Zoedic Glasses DL** · slot `glasses` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/catalogue_mmd_zoedic_glasses_dl.jpg`
+- **Earring With Cuff And Chain** · slot `earrings` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/catalogue_earring_with_cuff_and_chain.jpg`
+- **Miss Pauling accessories (3 glasses, pearl necklace, helmet)** · slot `glasses` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/accessories/pictures/polypizza_pearl_necklace.jpg`
+- **Christie glasses x2** · slot `glasses` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `pictures/catalogue_christie_glasses_x2.png`
+- **CGTrader free earrings sweep** · slot `earrings` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/accessories/pictures/catalogue_mmd_cloud_earrings_free_dl.jpg`
+- **CGTrader free necklace sweep** · slot `necklaces` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json`
+- **CGTrader free wrist+watch sweep** · slot `watches` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/accessories/pictures/polyhaven_digital_wrist_watch.png`
+- **CGTrader free wristband sweep** · slot `wristbands` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json`
+- **CGTrader free bracelet sweep** · slot `bracelets` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json`
+- **CGTrader free ring sweep** · slot `rings` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/accessories/pictures/catalogue_mmd_cloud_earrings_free_dl.jpg`
+- **CGTrader free glasses sweep** · slot `glasses` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json`
+- **CGTrader free hat sweep** · slot `hats_headwear` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json`
+- **CGTrader free belt sweep** · slot `belts` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json`
+- **CGTrader free handbag sweep** · slot `bags` · STAGED/LOCAL · `reports/xxxsl-everything/accessories/registry.json`
+
+## footwear_pads_gloves (87)
+
+- **Vinish Running Shoe** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-running-shoe.webp`
+- **Vinish Court Sneaker** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-court-sneaker.webp`
+- **Vinish Canvas High Top** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-canvas-high-top.webp`
+- **Vinish Basketball Shoe** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-basketball-shoe.webp`
+- **Vinish Slip On Shoe** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-slip-on-shoe.webp`
+- **Vinish Trail Shoe** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-trail-shoe.webp`
+- **Vinish Oxford Shoe** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-oxford-shoe.webp`
+- **Vinish Monk Strap Shoe** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-monk-strap-shoe.webp`
+- **Vinish Penny Loafer** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-penny-loafer.webp`
+- **Vinish Ballet Flat** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-ballet-flat.webp`
+- **Vinish Leather Sandal** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-leather-sandal.webp`
+- **Vinish Flip Flops** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-flip-flops.webp`
+- **Vinish Soccer Cleats** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-soccer-cleats.webp`
+- **Vinish Football Cleat** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-football-cleat.webp`
+- **Vinish Football Shoulder Pads** · slot `pads` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-football-shoulder-pads.webp`
+- **Vinish Baseball Glove** · slot `gloves` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-baseball-glove.webp`
+- **Vinish Boxing Gloves** · slot `gloves` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-boxing-gloves.webp`
+- **Vinish Focus Mitts** · slot `gloves` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-focus-mitts.webp`
+- **Vinish Goalie Leg Pads** · slot `pads` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-goalie-leg-pads.webp`
+- **Vinish Ice Hockey Skate** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-ice-hockey-skate.webp`
+- **Vinish Figure Skate** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-figure-skate.webp`
+- **Vinish Speed Skate** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-speed-skate.webp`
+- **Vinish Steel Toe Work Boots** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-steel-toe-work-boots.webp`
+- **Vinish Climbing Shoes** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/vinish-climbing-shoes.webp`
+- **CGT knee pad L fitted** · slot `knee_pads` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/held-cgt-knee-pads-front.png`
+- **CGT knee pad R fitted** · slot `knee_pads` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/held-cgt-knee-pads-front.png`
+- **Protective pad elbow (polyfork)** · slot `elbow_pads` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/held-elbow-pad.png`
+- **G9 London shoes** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/parts/g9-london-shoes_1024_London Streetwear Shoes_xmaterial_fd3af5eade95071_BaseColor.png`
+- **G9 trainee sneakers** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/parts/g9-trainee-sneakers_1024_Trainee Sneakers_Trainee_Sneakers_BaseColor.png`
+- **vinish-boots-and-heels: block-heel-sandal** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **vinish-boots-and-heels: chelsea-boot** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/footwear-pads/pictures/renderhub-shehulk-boots-kneepads-gloves.jpg`
+- **vinish-boots-and-heels: combat-boot** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/footwear-pads/pictures/renderhub-shehulk-boots-kneepads-gloves.jpg`
+- **vinish-boots-and-heels: heeled-ankle-boot** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `/home/hatch/workspace/xxxsl-eirie-build/daz-lib/aniBlocks/aniMate/Dance/ankle_touch_and_point-g8f.png`
+- **vinish-boots-and-heels: hiking-boot** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/footwear-pads/pictures/renderhub-shehulk-boots-kneepads-gloves.jpg`
+- **vinish-boots-and-heels: kitten-heel-slingback** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **vinish-boots-and-heels: knee-high-boot** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/footwear-pads/pictures/renderhub-shehulk-boots-kneepads-gloves.jpg`
+- **vinish-boots-and-heels: platform-heels** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **vinish-boots-and-heels: rain-boot** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/footwear-pads/pictures/renderhub-shehulk-boots-kneepads-gloves.jpg`
+- **vinish-boots-and-heels: stiletto-pump** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **vinish-boots-and-heels: wedge-espadrille** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **vinish-boots-and-heels: western-boot** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/footwear-pads/pictures/renderhub-shehulk-boots-kneepads-gloves.jpg`
+- **vinish-gloves-scarves-and-belts: fingerless-wool-gloves** · slot `gloves` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/footwear-pads/pictures/renderhub-shehulk-boots-kneepads-gloves.jpg`
+- **vinish-gloves-scarves-and-belts: knitted-mittens-on-a-cord** · slot `gloves` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **vinish-gloves-scarves-and-belts: leather-work-gloves** · slot `gloves` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/footwear-pads/pictures/renderhub-shehulk-boots-kneepads-gloves.jpg`
+- **vinish-gloves-scarves-and-belts: padded-ski-gloves** · slot `gloves` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/footwear-pads/pictures/renderhub-shehulk-boots-kneepads-gloves.jpg`
+- **ashlane-footwear: sneaker_high_L** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **ashlane-footwear: sneaker_high_R** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **ashlane-footwear: sneaker_low_L** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **ashlane-footwear: sneaker_low_R** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **ashlane-footwear: theory_boot_L** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **ashlane-footwear: theory_boot_R** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **ashlane-footwear: wrestling_boot_L** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **ashlane-gloves: boxing_L** · slot `gloves` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **ashlane-gloves: boxing_R** · slot `gloves` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **ashlane-gloves: mma_L** · slot `gloves` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **ashlane-gloves: mma_R** · slot `gloves` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **ashlane-gloves: opera_theory_L** · slot `gloves` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **ashlane-gloves: opera_theory_R** · slot `gloves` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **ashlane-gloves: street_L** · slot `gloves` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **ashlane-gloves: street_R** · slot `gloves` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **ashlane-wristbands: pad_L** · slot `wristbands` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **ashlane-wristbands: pad_R** · slot `wristbands` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **ashlane-wristbands: sweatband_L** · slot `wristbands` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **ashlane-wristbands: sweatband_R** · slot `wristbands` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **ashlane-wristbands: wrap_L** · slot `wristbands` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **ashlane-wristbands: wrap_R** · slot `wristbands` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **3dassets-cleats: american-football-stadium-kit-cleat-pair-bc704c39** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `/home/hatch/workspace/xxxsl-git/teams-kit/san-antonio-stars/san-antonio-stars-socks-cleats-alpha.png`
+- **3dassets-hockey-gloves: ice-hockey-arena-and-locker-room-hockey-gloves-fad8a99c** · slot `gloves` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/footwear-pads/pictures/renderhub-shehulk-boots-kneepads-gloves.jpg`
+- **3dassets-knee-elbow-pads: skate-park-and-street-sports-knee-and-elbow-pad-set-c9198881** · slot `pads` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `/home/hatch/workspace/xxxsl-game/siren_league_game/models/parts/cgt_knee_pad_r_generic_protective_knee_pads_basecolor.png`
+- **3dassets-receiver-gloves: american-football-stadium-kit-receiver-gloves-6fdd5a07** · slot `gloves` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/footwear-pads/pictures/renderhub-shehulk-boots-kneepads-gloves.jpg`
+- **3dassets-shin-guards: ice-hockey-arena-and-locker-room-shin-guards-0fd9a962** · slot `shin_guards` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `/home/hatch/workspace/xxxsl-review/candidate-pack/florida-fighters/alt-master-raven-shinteo.jpg`
+- **Gloves and boots DAYZ assets** · slot `gloves+footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/footwear-pads/pictures/renderhub-shehulk-boots-kneepads-gloves.jpg`
+- **FootwearFusion Bundle** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **FREE 3D SPORT SHOES** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **Urban Skate Low shoes** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **Black lace-up chunky heel ankle boots** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **Sneaker Training shoes** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **Fortnite She-Hulk outfit (boots+knee pads+gloves)** · slot `footwear+knee_pads+gloves` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/renderhub-shehulk-boots-kneepads-gloves.jpg`
+- **Yuriko Watanabe outfit (shoes)** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **Thigh High Socks C6V3** · slot `socks` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `pictures/deviantart-thigh-high-socks.png`
+- **KSM Thigh High Boots** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/footwear-pads/pictures/deviantart-thigh-high-socks.png`
+- **Thigh Wedge Boots C6V3** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **Gauntlet Gloves C6V3 x2** · slot `gloves` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **Stiletto Thigh High Boots A03** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/footwear-pads/pictures/deviantart-thigh-high-socks.png`
+- **GB Raven G8F (gloves+sneakers)** · slot `gloves+footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **Football Cleats Evan Schimming** · slot `footwear` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+- **Socks oscarherry3d** · slot `socks` · STAGED/LOCAL · `reports/xxxsl-everything/footwear-pads/registry.json`
+
+## extras_tattoos (11)
+
+- **Geoshell Tattoo Sampler Pack G8F (8 designs)** · slot `tattoos` · STAGED/LOCAL · `reports/xxxsl-everything/extras/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Clown_Face_Tattoo_For_G8F.jpg`
+- **Tattoos for Isobel Redley & G8F (3, 8K)** · slot `tattoos` · STAGED/LOCAL · `reports/xxxsl-everything/extras/registry.json` · picture `/home/hatch/workspace/xxxsl-eirie-build/daz-lib/aniBlocks/aniMate/Dance/lean_forward_and_point-g8f.png`
+- **LIE Tattoo for Liza G8/G8.1F** · slot `tattoos` · STAGED/LOCAL · `reports/xxxsl-everything/extras/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Clown_Face_Tattoo_For_G8F.jpg`
+- **Hypno Girl 4 Tattoo for G8F** · slot `tattoos` · STAGED/LOCAL · `reports/xxxsl-everything/extras/registry.json` · picture `/home/hatch/workspace/xxxsl-everything/makeup-nails/pictures/Clown_Face_Tattoo_For_G8F.jpg`
+- **WWE World Champion Belt** · slot `championship_belts` · STAGED/LOCAL · `reports/xxxsl-everything/extras/registry.json`
+- **WWE World Tag Champion Belt** · slot `championship_belts` · STAGED/LOCAL · `reports/xxxsl-everything/extras/registry.json`
+- **WWE Belt Collection** · slot `championship_belts` · STAGED/LOCAL · `reports/xxxsl-everything/extras/registry.json`
+- **North American Heavyweight Wrestling Championship Belt** · slot `championship_belts` · STAGED/LOCAL · `reports/xxxsl-everything/extras/registry.json`
+- **ONE Championship Belt** · slot `championship_belts` · STAGED/LOCAL · `reports/xxxsl-everything/extras/registry.json`
+- **Stylized Wings (4 variants)** · slot `wings` · STAGED/LOCAL · `reports/xxxsl-everything/extras/registry.json`
+- **Dark Succubus Queen modular wings/horns/tail** · slot `wings_horns_tail` · STAGED/LOCAL · `reports/xxxsl-everything/extras/registry.json`

@@ -1,0 +1,352 @@
+# Sindel — GLB documentation log
+
+- **Status:** EXPORT-REPORT 2026-12-08: PASS (Blender 4.5.7). GLB in hand, verified this lane.
+- **Documented:** 2026-12-10 (GLB-19 lane) — read from the GLB file itself with pure-Python `refetch/colab-export/verify_glb.py` + `refetch/glb19_dump.py`. No Blender run; no file modified. Source counts below are from `first21-exported/EXPORT-REPORT.md` (2026-12-08 export lane), labelled "from record (SHA matched)" because that report's recorded GLB SHA-256 matches this file's SHA-256.
+
+## Source file (GLB in hand)
+
+- **File:** `landing-clone/builds/siren_league_game/models/sindel.glb` (read-only; the worktree is another lane's dirty checkout — nothing written there)
+- **Size:** 354,402,308 B
+- **SHA-256:** `2ae56ed4bf94c363617c66ffac3c4db197113d510927f19f63fac8b2e712229f`
+- **Generator:** Khronos glTF Blender I/O v4.5.51
+- **Source:** Source: `first21/sindel/sindel.blend`
+- **Source size:** 277,009,208 B; **source SHA-256:** `48e28a0eadbbbde433ffcb09bdb826baa516689aa12fb3eed59451dad758f3d7`
+- **Source counts — from record (SHA matched):** 219 meshes, 2,209 shape keys (0 muted), 508 bones, 255 images
+- **Morph-name check — from record (SHA matched):** source 456 unique names → GLB 455 unique names; missing 1; GLB-only 0. Missing: MeshTransfer [Basis]
+
+## Morph / shape-key counts (source vs GLB)
+
+- **GLB morph comparable total: 2205** (sum over meshes of the max targets in ONE primitive — do NOT use the raw per-primitive sum)
+- **GLB morph raw total: 6044** (per-primitive sum; over-counts where a mesh is split into several primitives repeating its morphs)
+- **GLB unique morph names: 455** (union of `targetNames` across meshes; this is the reliable comparison against the source)
+- **Source total shape keys (record):** see source counts above — note the source total sums keys per source mesh, so it is NOT directly comparable to the GLB comparable total when meshes were merged at export; the unique-name check above is the authoritative comparison.
+- **Per-mesh morphs (max in one primitive):**
+  - `DXMDbartenderTop`: 20
+  - `DXMDbartenderTop.001`: 20
+  - `DXMDbartenderTop.005`: 20
+  - `Sindel_B_Untitled.005`: 6
+  - `SIN_GEAR_B_001_Submesh0_0.002`: 6
+  - `SIN_GEAR_B_003_Submesh0_1.002`: 6
+  - `SIN_GEAR_B_014_Submesh0_0.002`: 6
+  - `SIN_GEAR_B_017_Submesh0_0.002`: 6
+  - `sindelnude`: 382
+  - `mesh.011`: 4
+  - `sindelnude.003`: 1
+  - `sindelnude.004`: 15
+  - `SkinD_Submesh0_2.000`: 16
+  - `SkinD_Submesh0_2.007`: 16
+  - `SkinD_Submesh0_2.008`: 16
+  - `SkinD_Submesh0_2.011`: 16
+  - `SkinD_Submesh0_2.009`: 19
+  - `SkinD_Submesh0_2.010`: 19
+  - `SkinD_Submesh0_2.002`: 20
+  - `SkinD_Submesh0_2.006`: 20
+  - `SkinD_Submesh0_2.003`: 6
+  - `SkinD_Submesh0_2.004`: 14
+  - `SkinE_Submesh0_1.004`: 19
+  - `SkinE_Submesh0_1.008`: 19
+  - `SkinE_Submesh0_1.002`: 4
+  - `SkinE_Submesh0_1.003`: 20
+  - `SkinE_Submesh0_1.007`: 20
+  - `SkinE_Submesh0_1.006`: 20
+  - `SkinE_Submesh0_1.005`: 29
+  - `DXMDSkirt`: 17
+  - `DXMDSkirt.001`: 16
+  - `Jacket.009`: 22
+  - `Thong_sm_0.004`: 17
+  - `Thong_sm_0.001`: 17
+  - `ThongC_40_-switch_malfunction.outfit_malfunction_fundoshi_b_0.1`: 24
+  - `sindelnude.002`: 5
+  - `VixenCollar`: 13
+  - `Vixenshoes.001`: 2
+  - `Vixenshoes`: 16
+  - `VixenShorts`: 20
+  - `VixenShorts.001`: 4
+  - `Vixenshoes.002`: 18
+  - `23_body_0.6_30_30`: 23
+  - `22_+dmg.chest_dr_nrm_0.7_40_40.006`: 16
+  - `22_+dmg.chest_dr_nrm_0.7_40_40.007`: 10
+  - `22_+dmg.chest_dr_nrm_0.7_40_40.002`: 27
+  - `22_+dmg.chest_dr_nrm_0.7_40_40.005`: 27
+  - `22_+dmg.chest_dr_nrm_0.7_40_40.004`: 16
+  - `Red Menace\MortalKombat11\SindelClothesMK9.mdl_Lower_MK9Bod.003`: 16
+  - `Red Menace\MortalKombat11\SindelClothesMK9.mdl_Lower_MK9Bod.004`: 16
+  - `Sindel_B_Untitled.003`: 10
+  - `Sindel_B_Untitled`: 20
+  - `Sindel_B_Untitled.004`: 20
+  - `Sindel_B_Untitled.007`: 20
+  - `Sindel_B_Untitled.009`: 18
+  - `Sindel_B_Untitled.008`: 16
+  - `Sindel_B_Untitled.011`: 16
+  - `Sindel_B_Untitled.015`: 16
+  - `Genesis3Female.000`: 46
+  - `Genesis3Female.014`: 16
+  - `Genesis3Female.011`: 16
+  - `Genesis3Female.001`: 7
+  - `Genesis3Female.012`: 7
+  - `Genesis3Female.013`: 7
+  - `Genesis3Female.007`: 7
+  - `Genesis3Female.006`: 13
+  - `Genesis3Female.008`: 13
+  - `Genesis3Female.005`: 13
+  - `Genesis3Female.009`: 12
+  - `Genesis3Female.004`: 36
+  - `Genesis3Female.010`: 36
+  - `SindelClothesElexisHeels.002`: 2
+  - `Mesh_0000.001`: 40
+  - `Mesh_0000.002`: 40
+  - `40_+switch malfunction.outfit normal base a_0.1_16_16.001`: 34
+  - `40_-switch malfunction.outfit malfunction base f_0.1_16_16.001`: 34
+  - `40_+switch malfunction.outfit normal base d_0.1_16_16.002`: 17
+  - `40_-switch malfunction.outfit malfunction base e_0.1_16_16.001`: 17
+  - `Naked_Elexis_reference.smd`: 24
+  - `41_outfit trans d_0.1_16_16`: 20
+  - `41_outfit trans d_0.1_16_16.001`: 20
+  - `SindelClothesElexis.001`: 37
+  - `SindelClothesElexis.003`: 36
+  - `SindelClothesElexis`: 6
+  - `Naked_Elexis_reference.smd.001`: 22
+  - `40_outfit base.part.004_0.1_16_16`: 17
+  - `40_outfit base.part.004_0.1_16_16.002`: 16
+  - `40_outfit base.part.004_0.1_16_16.001`: 16
+  - `SindelClothesElexis.004`: 4
+  - `SindelClothesElexis.002`: 20
+  - `ref.001`: 6
+  - `SindelClothesElexisHeels`: 2
+  - `SindelClothesElexisHeels.001`: 2
+  - `Sin1BodySuit_BadGirl_Bodysuit.001`: 42
+  - `Vixenshoes.003`: 8
+  - `Sin1BodySuit_BadGirl_Bodysuit.000`: 42
+  - `Sin1BodySuit_BadGirl_Bodysuit.002`: 42
+  - `Sin1BodySuit_BadGirl_Bodysuit.005`: 42
+  - `Sin1BodySuit_BadGirl_Bodysuit.003`: 42
+  - `Sin1BodySuit_BadGirl_Bodysuit.007`: 42
+  - `Sin1Boots_Submesh0_2.001`: 16
+  - `Sin1Gloves_PringlesGloves`: 4
+  - `Plane.017`: 1
+
+### Face keys
+
+- **The file does not distinguish face keys from body keys.** All morphs live on merged body mesh(es); there is no separate head/face mesh carrying its own keys, so no file-separated face-key count exists. Do not invent one.
+- **Keyword scan of morph names (indicative only, NOT a file count):** 172 distinct face-related names, 82 distinct body-related names. Sample face names: BikiniLowerClipFix, Face, Lower Face, LwrLipFwd, Middle Face, NostrilCompressor, PupilDilation, Tongue, Upper Face, VixenShirtsELowerClippingFix, ctrlleft_innerBrowLowerer, ctrlleft_lipPuckerer
+
+## Rig
+
+- **Skins:** 1 — `Skelly` (477 joints)
+- **Joints (distinct, across all skins):** 477 (summed per-skin: 477; distinct is the true count when skins share joints)
+- **Nodes:** 662
+
+## Materials / textures
+
+- **Materials:** 85; **with baseColor texture:** 14; **flat colour only:** 71
+- **Textured materials:** `SIN_HAIR_A`, `sindel_eyelashes`, `sin_feathers_d_color`, `hair_diff_002_a_chi`, `HairCS_D`, `Ptail_D`, `HairFR_d`, `HairFR_d2`, `Hair_Elexis_D`, `JAD_HAIR_H_Color0`, `SindelMK9AltBody`, `o-a_base`, `o-g_base`, `elexisbra_T`
+- **Flat materials:** `sindel_fingernails`, `sin_gear_a_014_color_velvet`, `sin_gear_a_014_color`, `sin_gear_a_015_color`, `sin_gear_a_016_color`, `sin_gear_a_004_color`, `sin_gear_a_005_color_Silk`, `sin_gear_a_005_color`, `sin_gear_a_007_color`, `sin_gear_a_007_color_Silk`, `sin_gear_a_008_color`, `sin_gear_a_009_color`, `SIN_HAIR_Flower`, `SIN_SKIN_D_Color_Silk`, `bartender_top_d`, `Sindel_Diff_B`, `Sindel_Diff_B_Metal`, `Sindel_Diff_B_S`, `sin_gear_b_001_color`, `sin_gear_b_001_color_silk`, `sin_gear_b_003_color`, `sin_gear_b_003_color_silk`, `sin_gear_b_014_color`, `sin_gear_b_014_color_silk`, `sin_gear_b_017_color`, `sindel_torso`, `sindel_legs`, `sindel_arms`, `sindel_gens`, `sindel_face`, `sindel_eyeoverlay`, `sindel_teeth`, `sindel_fingernails.012`, `sindel_eyes_lens`, `sindel_eyes_iris`, `sindel_eyes_sclera`, `sin_skin_d_color`, `sin_skin_d_color_Metal`, `sin_skin_e_color`, `SIN_SKIN_E_Silk`, `sin_skin_e_metal`, `boots_d`, `Thong_d`, `thongc`, `sindel_toenails`, `vixen_d`, `SlaveGirl_diffuse`, `Suit`, `Sindel_Diff`, `Sindel_Diff_Metallic`, `dressheels_color`, `Dress_d`, `o-c_base`, `o-a_base.001`, `o-f_base`, `Necklace`, `glasses_01`, `glasses_01_opaque`, `bikini`, `bikini_metal`, `elexisbra_met`, `elexisbra`, `char14_accessories_d_high`, `elexispanties`, `cri_02_01_base`, `boots`, `elexisheels_color`, `Base_Bodysuit_Mat`, `sin1straps`, `Sin1Boots_D`, `sin1gloves`
+- **Images embedded:** 1 (177 B total)
+- **Image sizes:** {"['PNG', 1, 1]": 1}
+- **Image names:** `Image`
+
+## Contents
+
+- **Meshes:** 184 (904,377 verts total)
+  - `smd_bone_vis` — 1 primitive(s), 960 verts, 0 morphs
+  - `Plane.006` — 1 primitive(s), 2,576 verts, 0 morphs
+  - `Plane.005` — 1 primitive(s), 634 verts, 0 morphs
+  - `Cube.002` — 1 primitive(s), 882 verts, 0 morphs
+  - `Cube.001` — 1 primitive(s), 7,678 verts, 0 morphs
+  - `Cube.004` — 1 primitive(s), 7,678 verts, 0 morphs
+  - `Genesis3Female.002` — 1 primitive(s), 2,590 verts, 0 morphs
+  - `Genesis3Female.003` — 1 primitive(s), 2,590 verts, 0 morphs
+  - `Submesh0_0.018` — 2 primitive(s), 6,510 verts, 0 morphs
+  - `Submesh0_1.015` — 1 primitive(s), 5,877 verts, 0 morphs
+  - `Submesh0_0.020` — 1 primitive(s), 6,761 verts, 0 morphs
+  - `Submesh0_1.004` — 1 primitive(s), 3,963 verts, 0 morphs
+  - `Submesh0_2` — 2 primitive(s), 6,359 verts, 0 morphs
+  - `Submesh0_2.001` — 1 primitive(s), 111 verts, 0 morphs
+  - `Submesh0_1.007` — 2 primitive(s), 4,749 verts, 0 morphs
+  - `Submesh0_0.012` — 1 primitive(s), 4,377 verts, 0 morphs
+  - `Submesh0_0.013` — 1 primitive(s), 5,119 verts, 0 morphs
+  - `Submesh0_0` — 2 primitive(s), 14,273 verts, 0 morphs
+  - `Submesh0_0.006` — 2 primitive(s), 14,349 verts, 0 morphs
+  - `Plane.013` — 1 primitive(s), 256 verts, 0 morphs
+  - `Submesh0_0.014` — 1 primitive(s), 6,919 verts, 0 morphs
+  - `Submesh0_0.008` — 1 primitive(s), 14,026 verts, 0 morphs
+  - `Submesh0_0.011` — 2 primitive(s), 16,251 verts, 0 morphs
+  - `Submesh0_1.001` — 2 primitive(s), 15,470 verts, 0 morphs
+  - `Submesh0_0.001` — 1 primitive(s), 5,163 verts, 0 morphs
+  - `Submesh0_1.000` — 1 primitive(s), 5,159 verts, 0 morphs
+  - `Submesh0_0.004` — 1 primitive(s), 5,084 verts, 0 morphs
+  - `Cube.003` — 1 primitive(s), 245 verts, 0 morphs
+  - `Submesh0_0.005` — 1 primitive(s), 5,163 verts, 0 morphs
+  - `Submesh0_0.002` — 1 primitive(s), 7,703 verts, 0 morphs
+  - `Plane.014` — 1 primitive(s), 144 verts, 0 morphs
+  - `Submesh0_0.009` — 1 primitive(s), 8,316 verts, 0 morphs
+  - `6` — 2 primitive(s), 5,808 verts, 0 morphs
+  - `6.003` — 2 primitive(s), 5,808 verts, 0 morphs
+  - `6.005` — 2 primitive(s), 12,279 verts, 0 morphs
+  - `6.006` — 2 primitive(s), 12,279 verts, 0 morphs
+  - `6.001` — 2 primitive(s), 14,257 verts, 0 morphs
+  - `6.002` — 2 primitive(s), 14,257 verts, 0 morphs
+  - `Plane.015` — 1 primitive(s), 144 verts, 0 morphs
+  - `Submesh0_0.003` — 1 primitive(s), 10,564 verts, 0 morphs
+  - `DXMDbartenderTop` — 1 primitive(s), 572 verts, 20 morphs
+  - `DXMDbartenderTop.001` — 1 primitive(s), 572 verts, 20 morphs
+  - `DXMDbartenderTop.005` — 1 primitive(s), 572 verts, 20 morphs
+  - `Sindel_B_Untitled.005` — 3 primitive(s), 3,912 verts, 6 morphs
+  - `SIN_GEAR_B_001_Submesh0_0.002` — 2 primitive(s), 5,956 verts, 6 morphs
+  - `SIN_GEAR_B_003_Submesh0_1.002` — 2 primitive(s), 5,008 verts, 6 morphs
+  - `SIN_GEAR_B_014_Submesh0_0.002` — 2 primitive(s), 8,340 verts, 6 morphs
+  - `SIN_GEAR_B_017_Submesh0_0.002` — 1 primitive(s), 11,058 verts, 6 morphs
+  - `sindelnude` — 8 primitive(s), 68,516 verts, 382 morphs
+  - `mesh.011` — 1 primitive(s), 5,395 verts, 4 morphs
+  - `mesh.001` — 1 primitive(s), 3,597 verts, 0 morphs
+  - `sindelnude.003` — 3 primitive(s), 1,924 verts, 1 morphs
+  - `sindelnude.004` — 8 primitive(s), 68,533 verts, 15 morphs
+  - `SkinD_Submesh0_2.000` — 1 primitive(s), 780 verts, 16 morphs
+  - `SkinD_Submesh0_2.007` — 1 primitive(s), 693 verts, 16 morphs
+  - `SkinD_Submesh0_2.008` — 1 primitive(s), 780 verts, 16 morphs
+  - `SkinD_Submesh0_2.011` — 1 primitive(s), 780 verts, 16 morphs
+  - `SkinD_Submesh0_2.009` — 3 primitive(s), 8,211 verts, 19 morphs
+  - `SkinD_Submesh0_2.010` — 3 primitive(s), 8,221 verts, 19 morphs
+  - `SkinD_Submesh0_2.002` — 1 primitive(s), 1,458 verts, 20 morphs
+  - `SkinD_Submesh0_2.006` — 2 primitive(s), 2,936 verts, 20 morphs
+  - `SkinD_Submesh0_2.003` — 3 primitive(s), 6,794 verts, 6 morphs
+  - `SkinD_Submesh0_2.004` — 2 primitive(s), 5,486 verts, 14 morphs
+  - `SkinD_Submesh0_2.001` — 3 primitive(s), 25,234 verts, 0 morphs
+  - `Plane.007` — 1 primitive(s), 1,040 verts, 0 morphs
+  - `Plane.008` — 1 primitive(s), 585 verts, 0 morphs
+  - `Plane.011` — 1 primitive(s), 96 verts, 0 morphs
+  - `Plane.010` — 1 primitive(s), 896 verts, 0 morphs
+  - `Cube.005` — 1 primitive(s), 117 verts, 0 morphs
+  - `Plane.009` — 1 primitive(s), 576 verts, 0 morphs
+  - `SkinD_Submesh0_2.013` — 1 primitive(s), 2,939 verts, 0 morphs
+  - `SkinD_Submesh0_2.014` — 1 primitive(s), 577 verts, 0 morphs
+  - `Plane.012` — 1 primitive(s), 832 verts, 0 morphs
+  - `SkinE_Submesh0_1` — 3 primitive(s), 5,297 verts, 0 morphs
+  - `SkinE_Submesh0_1.004` — 3 primitive(s), 5,396 verts, 19 morphs
+  - `SkinE_Submesh0_1.008` — 3 primitive(s), 5,400 verts, 19 morphs
+  - `SkinE_Submesh0_1.002` — 2 primitive(s), 7,440 verts, 4 morphs
+  - `SkinE_Submesh0_1.003` — 3 primitive(s), 14,660 verts, 20 morphs
+  - `SkinE_Submesh0_1.007` — 3 primitive(s), 13,587 verts, 20 morphs
+  - `SkinE_Submesh0_1.006` — 3 primitive(s), 14,493 verts, 20 morphs
+  - `SkinE_Submesh0_1.005` — 1 primitive(s), 7,352 verts, 29 morphs
+  - `DXMDSkirt` — 1 primitive(s), 928 verts, 17 morphs
+  - `DXMDSkirt.001` — 1 primitive(s), 928 verts, 16 morphs
+  - `Jacket.009` — 1 primitive(s), 380 verts, 22 morphs
+  - `Thong_sm_0.004` — 1 primitive(s), 380 verts, 17 morphs
+  - `Thong_sm_0.001` — 1 primitive(s), 380 verts, 17 morphs
+  - `ThongC_40_-switch_malfunction.outfit_malfunction_fundoshi_b_0.1` — 1 primitive(s), 392 verts, 24 morphs
+  - `sindelnude.002` — 1 primitive(s), 2,590 verts, 5 morphs
+  - `Plane.004` — 1 primitive(s), 1,312 verts, 0 morphs
+  - `VixenCollar` — 1 primitive(s), 486 verts, 13 morphs
+  - `outfit03:0.002` — 1 primitive(s), 274 verts, 0 morphs
+  - `Vixenshoes.001` — 1 primitive(s), 4,064 verts, 2 morphs
+  - `Vixenshoes` — 1 primitive(s), 6,673 verts, 16 morphs
+  - `VixenShorts` — 1 primitive(s), 266 verts, 20 morphs
+  - `VixenShorts.001` — 1 primitive(s), 266 verts, 4 morphs
+  - `Vixenshoes.002` — 1 primitive(s), 4,408 verts, 18 morphs
+  - `VixenStars` — 1 primitive(s), 126 verts, 0 morphs
+  - `23_body_0.6_30_30` — 1 primitive(s), 172 verts, 23 morphs
+  - `7_Object006_0.1_16_16.001` — 1 primitive(s), 6,064 verts, 0 morphs
+  - `Submesh0_0.015` — 2 primitive(s), 31,698 verts, 0 morphs
+  - `Submesh0_0.007` — 2 primitive(s), 5,296 verts, 0 morphs
+  - `25_hair_0_0_0` — 2 primitive(s), 21,127 verts, 0 morphs
+  - `HairFrancesca` — 2 primitive(s), 11,447 verts, 0 morphs
+  - `ref` — 1 primitive(s), 622 verts, 0 morphs
+  - `JAD_HAIR_H` — 1 primitive(s), 19,973 verts, 0 morphs
+  - `JAD_HAIR_H.001` — 1 primitive(s), 19,973 verts, 0 morphs
+  - `22_+dmg.chest_dr_nrm_0.7_40_40.006` — 2 primitive(s), 3,174 verts, 16 morphs
+  - `22_+dmg.chest_dr_nrm_0.7_40_40.003` — 1 primitive(s), 479 verts, 0 morphs
+  - `22_+dmg.chest_dr_nrm_0.7_40_40.007` — 2 primitive(s), 1,614 verts, 10 morphs
+  - `22_+dmg.chest_dr_nrm_0.7_40_40.002` — 2 primitive(s), 2,865 verts, 27 morphs
+  - `22_+dmg.chest_dr_nrm_0.7_40_40.005` — 2 primitive(s), 2,796 verts, 27 morphs
+  - `22_+dmg.chest_dr_nrm_0.7_40_40.004` — 2 primitive(s), 464 verts, 16 morphs
+  - `Red Menace\MortalKombat11\SindelClothesMK9.mdl_Lower_MK9Bod.003` — 2 primitive(s), 458 verts, 16 morphs
+  - `Red Menace\MortalKombat11\SindelClothesMK9.mdl_Lower_MK9Bod.004` — 2 primitive(s), 458 verts, 16 morphs
+  - `Sindel_B_Untitled.003` — 2 primitive(s), 1,258 verts, 10 morphs
+  - `Sindel_B_Untitled` — 2 primitive(s), 1,856 verts, 20 morphs
+  - `Sindel_B_Untitled.001` — 3 primitive(s), 692 verts, 0 morphs
+  - `Sindel_B_Untitled.004` — 3 primitive(s), 5,168 verts, 20 morphs
+  - `Sindel_B_Untitled.007` — 3 primitive(s), 5,148 verts, 20 morphs
+  - `Sindel_B_Untitled.012` — 3 primitive(s), 370 verts, 0 morphs
+  - `Sindel_B_Untitled.009` — 3 primitive(s), 1,902 verts, 18 morphs
+  - `Sindel_B_Untitled.008` — 3 primitive(s), 1,104 verts, 16 morphs
+  - `Sindel_B_Untitled.011` — 3 primitive(s), 1,902 verts, 16 morphs
+  - `Sindel_B_Untitled.015` — 3 primitive(s), 1,902 verts, 16 morphs
+  - `Genesis3Female.000` — 1 primitive(s), 16,519 verts, 46 morphs
+  - `Genesis3Female.014` — 1 primitive(s), 4,196 verts, 16 morphs
+  - `Genesis3Female.011` — 1 primitive(s), 2,372 verts, 16 morphs
+  - `Genesis3Female.001` — 1 primitive(s), 3,134 verts, 7 morphs
+  - `Genesis3Female.012` — 1 primitive(s), 2,158 verts, 7 morphs
+  - `Genesis3Female.013` — 1 primitive(s), 3,134 verts, 7 morphs
+  - `Genesis3Female.007` — 1 primitive(s), 2,141 verts, 7 morphs
+  - `Genesis3Female.006` — 1 primitive(s), 1,690 verts, 13 morphs
+  - `Genesis3Female.008` — 1 primitive(s), 2,299 verts, 13 morphs
+  - `Genesis3Female.005` — 1 primitive(s), 2,077 verts, 13 morphs
+  - `Genesis3Female.009` — 1 primitive(s), 1,540 verts, 12 morphs
+  - `Genesis3Female.004` — 1 primitive(s), 2,483 verts, 36 morphs
+  - `Genesis3Female.010` — 1 primitive(s), 1,957 verts, 36 morphs
+  - `SindelClothesElexisHeels.002` — 1 primitive(s), 2,498 verts, 2 morphs
+  - `Mesh_0000.001` — 1 primitive(s), 873 verts, 40 morphs
+  - `Mesh_0000.002` — 1 primitive(s), 921 verts, 40 morphs
+  - `40_+switch malfunction.outfit normal base a_0.1_16_16.001` — 2 primitive(s), 4,311 verts, 34 morphs
+  - `40_-switch malfunction.outfit malfunction base f_0.1_16_16.001` — 3 primitive(s), 3,822 verts, 34 morphs
+  - `40_+switch malfunction.outfit normal base d_0.1_16_16.002` — 2 primitive(s), 1,013 verts, 17 morphs
+  - `40_-switch malfunction.outfit malfunction base e_0.1_16_16.001` — 2 primitive(s), 987 verts, 17 morphs
+  - `necklace.001` — 1 primitive(s), 322 verts, 0 morphs
+  - `necklace.002` — 1 primitive(s), 294 verts, 0 morphs
+  - `glasses` — 2 primitive(s), 866 verts, 0 morphs
+  - `Naked_Elexis_reference.smd` — 2 primitive(s), 1,244 verts, 24 morphs
+  - `41_outfit trans d_0.1_16_16` — 3 primitive(s), 1,420 verts, 20 morphs
+  - `41_outfit trans d_0.1_16_16.001` — 3 primitive(s), 1,420 verts, 20 morphs
+  - `SindelClothesElexis.001` — 3 primitive(s), 4,248 verts, 37 morphs
+  - `SindelClothesElexis.003` — 1 primitive(s), 4,046 verts, 36 morphs
+  - `SindelClothesElexis` — 1 primitive(s), 873 verts, 6 morphs
+  - `Naked_Elexis_reference.smd.001` — 2 primitive(s), 1,608 verts, 22 morphs
+  - `40_outfit base.part.004_0.1_16_16` — 1 primitive(s), 610 verts, 17 morphs
+  - `40_outfit base.part.004_0.1_16_16.002` — 1 primitive(s), 610 verts, 16 morphs
+  - `40_outfit base.part.004_0.1_16_16.001` — 1 primitive(s), 610 verts, 16 morphs
+  - `SindelClothesElexis.004` — 1 primitive(s), 1,506 verts, 4 morphs
+  - `SindelClothesElexis.002` — 1 primitive(s), 1,506 verts, 20 morphs
+  - `ref.001` — 1 primitive(s), 830 verts, 6 morphs
+  - `SindelClothesElexisHeels` — 1 primitive(s), 2,498 verts, 2 morphs
+  - `SindelClothesElexisHeels.001` — 1 primitive(s), 1,712 verts, 2 morphs
+  - `Sin1BodySuit_BadGirl_Bodysuit.001` — 1 primitive(s), 5,936 verts, 42 morphs
+  - `Vixenshoes.003` — 1 primitive(s), 294 verts, 8 morphs
+  - `Sin1BodySuit_BadGirl_Bodysuit.000` — 1 primitive(s), 5,936 verts, 42 morphs
+  - `Sin1BodySuit_BadGirl_Bodysuit.002` — 1 primitive(s), 5,936 verts, 42 morphs
+  - `Sin1BodySuit_BadGirl_Bodysuit.005` — 1 primitive(s), 5,936 verts, 42 morphs
+  - `Sin1BodySuit_BadGirl_Bodysuit.003` — 1 primitive(s), 5,942 verts, 42 morphs
+  - `Sin1BodySuit_BadGirl_Bodysuit.007` — 1 primitive(s), 5,942 verts, 42 morphs
+  - `Sin1Boots_Submesh0_2.001` — 1 primitive(s), 7,015 verts, 16 morphs
+  - `Sin1Gloves_PringlesGloves` — 1 primitive(s), 6,348 verts, 4 morphs
+  - `Cube.007` — 1 primitive(s), 329 verts, 0 morphs
+  - `Plane.016` — 1 primitive(s), 323 verts, 0 morphs
+  - `Mesh_0000.003` — 1 primitive(s), 328 verts, 0 morphs
+  - `40_+switch malfunction.outfit normal base a_0.1_16_16.002` — 1 primitive(s), 238 verts, 0 morphs
+  - `Plane.017` — 1 primitive(s), 561 verts, 1 morphs
+  - `Plane.018` — 1 primitive(s), 544 verts, 0 morphs
+  - `Cube.006` — 1 primitive(s), 268 verts, 0 morphs
+  - `Plane.019` — 1 primitive(s), 54 verts, 0 morphs
+  - `Plane.020` — 1 primitive(s), 238 verts, 0 morphs
+  - `Plane.021` — 1 primitive(s), 360 verts, 0 morphs
+  - `Cube.009` — 1 primitive(s), 292 verts, 0 morphs
+  - `Cube.008` — 1 primitive(s), 697 verts, 0 morphs
+  - `Cube.010` — 1 primitive(s), 735 verts, 0 morphs
+- **Hair / eyes:** Many hair meshes: `HairFrancesca`, `25_hair_0_0_0`, `JAD_HAIR_H` / `.001`, `HairFR_d` / `HairFR_d2`, `HairCS_D`, `Hair_Elexis_D`, `Ptail_D`; hair materials textured (`SIN_HAIR_A`, `hair_diff_002_a_chi`, `HairCS_D`, `HairFR_d`, `HairFR_d2`, `Hair_Elexis_D`, `JAD_HAIR_H_Color0`) — the textured minority. Eyes: `sindel_eyes_iris` / `sindel_eyes_sclera` / `sindel_eyes_lens` / `sindel_eyeoverlay` all flat; `sindel_eyelashes` textured; teeth flat.
+- **Animations / actions / poses in the GLB:** 0 — none. (Any motion comes from clips applied at runtime, not from this file.)
+
+## Bare-base verdict
+
+- **YES geometrically — bare base present, effectively UNTEXTURED in this GLB.** Meshes `sindelnude` (382 morphs) + `sindelnude.002` (5) / `.003` (1) / `.004` (15); materials `sindel_gens`, `sindel_torso`, `sindel_legs`, `sindel_arms`, `sindel_face` — but only 14/85 materials have a baseColor texture and the GLB carries exactly ONE image, a 1×1 px 177-byte placeholder named `Image`. Skin therefore renders flat in-engine from this file even though the nude geometry (incl. `Naked_Elexis_reference` meshes) is all present. Outfits are many separate meshes (MK9 bodysuit, Elexis outfit, Vixen outfit, bartender top, skirt, jacket, thongs, bodysuits, boots, gloves, glasses, necklace).
+
+## What's missing / broken
+
+- Texture loss is the defect: 255 source images → 1 placeholder image in the GLB (same class of failure as Karlach/Lucia/Thrud/Valentina — image datablocks with no pixel data at export time). 1 morph name absent (`MeshTransfer [Basis]`). The file also carries scene clutter: `Plane.*` / `Cube.*` meshes, `smd_bone_vis`, `ref` / `ref.001` meshes. No animations in the GLB (0).
+
+## Notes
+
+- This file needs the same re-export treatment as Karlach/Lucia (relink textures in an export copy, LANE3 export) before it can be called textured; as-shipped it is a nude-geometry file with no usable skin textures.
+
+## Repo status
+
+- **Staging/landing:** NOT done by this lane. The GLB lives in `landing-clone` (another lane's dirty checkout); the coordinator stages and lands centrally. Do not split, copy, or push from this lane.

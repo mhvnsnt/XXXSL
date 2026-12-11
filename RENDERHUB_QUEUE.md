@@ -27,9 +27,10 @@ Auto-run approved by user 2026-12-03 — daily cron `renderhub-daily-freebies` a
 > Gaze) were claimed FREE on 2026-12-10 — see AGENT_COMMS for landing
 > state per pack; Lagertha licence Personal Use Only recorded, NOT
 > league-blocked (user ruling Dec 10: licences don't decide
-> inclusion). **Dani Vega is first in the next free run, under her
-> own name, never Lucia.** Item 21 Sexy Pleated Swimsuit stays queued
-> after her. Free only; nothing bought without explicit buy words.
+> inclusion). **Dani Vega DONE 2026-12-11 under her own name, never Lucia,**
+> with items 21-24 (Sexy Pleated Swimsuit, Trainee Outfit, London
+> Streetwear, Kathy Tai Chi) claimed the same day; all five landed
+> in repo commit e0639f57 by batched direct push. Free only; nothing bought without explicit buy words.
 
 1. [x] (already owned) Vikings Lagertha (DazWraps)
 2. [x] (already owned) Jane for Genesis 8/8.1 (Sonne)
@@ -51,10 +52,10 @@ Auto-run approved by user 2026-12-03 — daily cron `renderhub-daily-freebies` a
 18. [x] (claimed 2026-12-10) Art Theory Body Morphs
 19. [x] (claimed 2026-12-10) Alternative Genders for G9 (utility)
 20. [x] (claimed 2026-12-10) Captivating Gaze (eye presets)
-21. [ ] Sexy Pleated Swimsuit (yuke)
-22. [ ] Trainee Outfit Freebie (KuraiKya)
-23. [ ] London Streetwear (KuraiKya)
-24. [ ] Kathy Tai Chi Outfit (KuraiKya)
+21. [x] (claimed 2026-12-11, landed) Sexy Pleated Swimsuit (yuke)
+22. [x] (claimed 2026-12-11, landed) Trainee Outfit Freebie (KuraiKya)
+23. [x] (claimed 2026-12-11, landed) London Streetwear (KuraiKya)
+24. [x] (claimed 2026-12-11, landed) Kathy Tai Chi Outfit (KuraiKya)
 25. [ ] dForce Sexy Top G9 (mbit)
 26. [ ] Activist Shirt Textures Set 1
 27. [ ] Small Sunglasses (Hyxod)

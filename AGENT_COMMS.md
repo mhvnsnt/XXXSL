@@ -420,3 +420,39 @@ Fresh board: Overall ~45% | Rosters 45% (106/234) | Route Battle
 Mascot 85% | FiveM server 35% | Models ~4% (9 clean) | Pipeline 45%
 | Kits/logos 40% | Physics 70% | Presentation 30% | Animations 65%
 | Sports modes 50% | CI ~0%.
+
+## 2026-12-11 — RenderHub landing lane finish: Dec 10 + Dec 11 claims in repo
+
+User go-ahead Dec 11. All five Dec 11 free claims landed in
+`binaries-pieces/binaries-pieces/` (base64 chunks + manifest.json),
+verified back from origin/main by blob-SHA match and reassembly
+SHA-256 against the staged zips:
+
+- Dani Vega (Mr shub, her own name, never Lucia) —
+  `renderhub-dani-vega-mr-shub`, 47 chunks, 160,749,658 B,
+  sha256 7aa4faef…8590. FREE, Extended Use (IP Restricted)
+  licence recorded, not a gate. DEFAULT-CAPABLE file-proven:
+  bare body base, separate removable clothing, anatomy slots,
+  120 shape keys, 329-bone armature. Build into game running
+  (character registration + D0 captures under visual gate).
+- Sexy Pleated Swimsuit G9 (yuke, queue 21) —
+  `renderhub-sexy-pleated-swimsuit-g9`, 60 chunks, sha256 02c2de35…b29.
+- Trainee Outfit G9 (KuraiKya, queue 22) —
+  `renderhub-trainee-outfit-g9`, 75 chunks, sha256 b291525e…724.
+- London Streetwear G9 (KuraiKya, queue 23) —
+  `renderhub-london-streetwear-g9`, 94 chunks, sha256 491a6b9d…66e.
+- Kathy Tai Chi Addon G9 (KuraiKya, queue 24) —
+  `renderhub-kathy-tai-chi-outfit-g9`, 64 chunks, sha256 388e70f4…0f.
+  Addon materials; base outfit presence to confirm at build.
+  Four outfits registered as swappable pieces, fit pending
+  Genesis 9 base fetch.
+
+Captivating Gaze (queue 20) finished: chunks 018–020 landed
+Dec 11, 22/22 files on main, reassembly 71,902,139 B
+sha256 c8ff4c90…572 verified. Dec 10 five complete in repo:
+Adya, HXD Gina, Art Theory, Alternative Genders, Captivating Gaze.
+
+RENDERHUB_QUEUE.md marked: 1–15 already owned, 16–20 DONE
+2026-12-10, Dani Vega + 21–24 DONE 2026-12-11. Next queue
+item 25 dForce Sexy Top G9. Staging cleared after verification.
+Board unchanged by claims alone (overall ~45%).

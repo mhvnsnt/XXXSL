@@ -103,3 +103,9 @@ slots is faked as held.
   skin-tone testing): capture driver `tests/creator_buildout_capture.tscn`,
   captures `review/signings2/creator2-phase1-*.png` +
   `creator2-clone-testing.png`, inspected.
+- Phase 1 landed commit 1caa8df, verified from origin/main.
+- Phase 2 (catalogue attire/gear/accessories, colourways, identity
+  toggles, sport context + per-sport defaults): captures
+  `review/signings2/creator2-phase2-{attire,gear,accessories}.png`,
+  inspected; cycling default helmet asserted, football does not claim
+  it as a default.

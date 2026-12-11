@@ -1,0 +1,528 @@
+{
+ "_about": "XXXSL attire set \u2014 Genesis 9 build 2026-12-11. D0 bare body is the league DEFAULT; outfits below are swappable attire options worn over D0, every piece toggles independently. Fitting measured per body vs Adya reference (attire_fitting_registry.json).",
+ "girl": "Adya",
+ "slug": "adya_g9",
+ "team": null,
+ "team_status": "unassigned (OPEN free agent)",
+ "measurements": {
+  "height_m": 1.6916,
+  "bust": {
+   "at_height_frac": 0.755,
+   "width_m": 0.3721,
+   "depth_m": 0.2222,
+   "circumference_m": 0.9484,
+   "verts": 377
+  },
+  "waist": {
+   "at_height_frac": 0.67,
+   "width_m": 0.2151,
+   "depth_m": 0.1817,
+   "circumference_m": 0.6244,
+   "verts": 208
+  },
+  "hips": {
+   "at_height_frac": 0.495,
+   "width_m": 0.3703,
+   "depth_m": 0.2123,
+   "circumference_m": 0.9319,
+   "verts": 461
+  },
+  "thigh_r": {
+   "width_m": 0.1259,
+   "depth_m": 0.1391,
+   "circumference_m": 0.4165
+  },
+  "foot_length_m": 0.2212
+ },
+ "default_attire": {
+  "id": "d0",
+  "label": "D0 \u2014 Default (bare body)",
+  "is_default": true,
+  "rule": "League default: bare body; every outfit layer OFF. Bald D0 (packs ship no hair).",
+  "glb": "models/adya_g9.glb"
+ },
+ "attires": [
+  {
+   "id": "sexy_pleated_swimsuit",
+   "label": "Sexy Pleated Swimsuit",
+   "kind": "source",
+   "sport": "swimming",
+   "pieces": [
+    {
+     "piece_id": "sexy_pleated_swimsuit",
+     "glb": "models/parts/g9-sexy-pleated-swimsuit.glb",
+     "slot": "outfits/swimming",
+     "fit": {
+      "zone_ratios_vs_adya": {
+       "bust": 1.0,
+       "waist": 1.0,
+       "hips": 1.0
+      },
+      "height_ratio_vs_adya": 1.0,
+      "recommended_scale_xyz": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+      "verdict": "fitted_reference_body",
+      "selectable": true,
+      "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+     }
+    }
+   ],
+   "selectable": true
+  },
+  {
+   "id": "trainee_outfit",
+   "label": "Trainee Outfit",
+   "kind": "source",
+   "sport": "all_sport",
+   "pieces": [
+    {
+     "piece_id": "trainee_shirt",
+     "glb": "models/parts/g9-trainee-shirt.glb",
+     "slot": "tops",
+     "fit": {
+      "zone_ratios_vs_adya": {
+       "bust": 1.0,
+       "waist": 1.0
+      },
+      "height_ratio_vs_adya": 1.0,
+      "recommended_scale_xyz": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+      "verdict": "fitted_reference_body",
+      "selectable": true,
+      "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+     }
+    },
+    {
+     "piece_id": "trainee_jeans",
+     "glb": "models/parts/g9-trainee-jeans.glb",
+     "slot": "bottoms",
+     "fit": {
+      "zone_ratios_vs_adya": {
+       "waist": 1.0,
+       "hips": 1.0,
+       "thigh_r": 1.0
+      },
+      "height_ratio_vs_adya": 1.0,
+      "recommended_scale_xyz": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+      "verdict": "fitted_reference_body",
+      "selectable": true,
+      "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+     }
+    },
+    {
+     "piece_id": "trainee_sneakers",
+     "glb": "models/parts/g9-trainee-sneakers.glb",
+     "slot": "footwear",
+     "fit": {
+      "zone_ratios_vs_adya": {
+       "foot_length": 1.0
+      },
+      "height_ratio_vs_adya": 1.0,
+      "recommended_scale_xyz": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+      "verdict": "fitted_reference_body",
+      "selectable": true,
+      "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+     }
+    },
+    {
+     "piece_id": "trainee_suspenders",
+     "glb": "models/parts/g9-trainee-suspenders.glb",
+     "slot": "accessories/torso",
+     "fit": {
+      "zone_ratios_vs_adya": {
+       "bust": 1.0,
+       "waist": 1.0
+      },
+      "height_ratio_vs_adya": 1.0,
+      "recommended_scale_xyz": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+      "verdict": "fitted_reference_body",
+      "selectable": true,
+      "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+     }
+    }
+   ],
+   "selectable": true
+  },
+  {
+   "id": "london_streetwear",
+   "label": "London Streetwear",
+   "kind": "source",
+   "sport": "casual",
+   "pieces": [
+    {
+     "piece_id": "london_tanktop",
+     "glb": "models/parts/g9-london-tanktop.glb",
+     "slot": "tops",
+     "fit": {
+      "zone_ratios_vs_adya": {
+       "bust": 1.0,
+       "waist": 1.0
+      },
+      "height_ratio_vs_adya": 1.0,
+      "recommended_scale_xyz": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+      "verdict": "fitted_reference_body",
+      "selectable": true,
+      "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+     }
+    },
+    {
+     "piece_id": "london_pants",
+     "glb": "models/parts/g9-london-pants.glb",
+     "slot": "bottoms",
+     "fit": {
+      "zone_ratios_vs_adya": {
+       "waist": 1.0,
+       "hips": 1.0,
+       "thigh_r": 1.0,
+       "calf_r": 1.0
+      },
+      "height_ratio_vs_adya": 1.0,
+      "recommended_scale_xyz": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+      "verdict": "fitted_reference_body",
+      "selectable": true,
+      "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+     }
+    },
+    {
+     "piece_id": "london_shoes",
+     "glb": "models/parts/g9-london-shoes.glb",
+     "slot": "footwear",
+     "fit": {
+      "zone_ratios_vs_adya": {
+       "foot_length": 1.0
+      },
+      "height_ratio_vs_adya": 1.0,
+      "recommended_scale_xyz": [
+       1.0,
+       1.0,
+       1.0
+      ],
+      "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+      "verdict": "fitted_reference_body",
+      "selectable": true,
+      "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+     }
+    }
+   ],
+   "selectable": true
+  },
+  {
+   "id": "kathy_tai_chi",
+   "label": "Kathy Tai Chi Addon",
+   "kind": "source",
+   "sport": "fighting",
+   "pieces": [
+    {
+     "piece_id": "kathy_tai_chi_top",
+     "glb": null,
+     "slot": "outfits/fighting",
+     "fit": {
+      "verdict": "blocked_no_geometry",
+      "selectable": false
+     }
+    },
+    {
+     "piece_id": "kathy_tai_chi_pants",
+     "glb": null,
+     "slot": "outfits/fighting",
+     "fit": {
+      "verdict": "blocked_no_geometry",
+      "selectable": false
+     }
+    }
+   ],
+   "selectable": false,
+   "status": "materials_only_no_geometry",
+   "note": "Addon materials only, zero .dsf geometry in zip; base outfit not held. Cannot be worn until base geometry is pulled. Saved as attire option, selectable=false until geometry lands."
+  }
+ ],
+ "piece_library": [
+  {
+   "piece_id": "sexy_pleated_swimsuit",
+   "glb": "models/parts/g9-sexy-pleated-swimsuit.glb",
+   "slot": "outfits/swimming",
+   "original": {
+    "source": "original",
+    "selectable": true
+   },
+   "reskin_eligible": true,
+   "reskins": [],
+   "fit": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0,
+     "waist": 1.0,
+     "hips": 1.0
+    },
+    "height_ratio_vs_adya": 1.0,
+    "recommended_scale_xyz": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "fitted_reference_body",
+    "selectable": true,
+    "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+   }
+  },
+  {
+   "piece_id": "trainee_shirt",
+   "glb": "models/parts/g9-trainee-shirt.glb",
+   "slot": "tops",
+   "original": {
+    "source": "original",
+    "selectable": true
+   },
+   "reskin_eligible": true,
+   "reskins": [],
+   "fit": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0,
+     "waist": 1.0
+    },
+    "height_ratio_vs_adya": 1.0,
+    "recommended_scale_xyz": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "fitted_reference_body",
+    "selectable": true,
+    "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+   }
+  },
+  {
+   "piece_id": "trainee_jeans",
+   "glb": "models/parts/g9-trainee-jeans.glb",
+   "slot": "bottoms",
+   "original": {
+    "source": "original",
+    "selectable": true
+   },
+   "reskin_eligible": true,
+   "reskins": [],
+   "fit": {
+    "zone_ratios_vs_adya": {
+     "waist": 1.0,
+     "hips": 1.0,
+     "thigh_r": 1.0
+    },
+    "height_ratio_vs_adya": 1.0,
+    "recommended_scale_xyz": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "fitted_reference_body",
+    "selectable": true,
+    "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+   }
+  },
+  {
+   "piece_id": "trainee_sneakers",
+   "glb": "models/parts/g9-trainee-sneakers.glb",
+   "slot": "footwear",
+   "original": {
+    "source": "original",
+    "selectable": true
+   },
+   "reskin_eligible": true,
+   "reskins": [],
+   "fit": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 1.0
+    },
+    "height_ratio_vs_adya": 1.0,
+    "recommended_scale_xyz": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "fitted_reference_body",
+    "selectable": true,
+    "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+   }
+  },
+  {
+   "piece_id": "trainee_suspenders",
+   "glb": "models/parts/g9-trainee-suspenders.glb",
+   "slot": "accessories/torso",
+   "original": {
+    "source": "original",
+    "selectable": true
+   },
+   "reskin_eligible": true,
+   "reskins": [],
+   "fit": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0,
+     "waist": 1.0
+    },
+    "height_ratio_vs_adya": 1.0,
+    "recommended_scale_xyz": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "fitted_reference_body",
+    "selectable": true,
+    "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+   }
+  },
+  {
+   "piece_id": "london_tanktop",
+   "glb": "models/parts/g9-london-tanktop.glb",
+   "slot": "tops",
+   "original": {
+    "source": "original",
+    "selectable": true
+   },
+   "reskin_eligible": true,
+   "reskins": [],
+   "fit": {
+    "zone_ratios_vs_adya": {
+     "bust": 1.0,
+     "waist": 1.0
+    },
+    "height_ratio_vs_adya": 1.0,
+    "recommended_scale_xyz": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "fitted_reference_body",
+    "selectable": true,
+    "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+   }
+  },
+  {
+   "piece_id": "london_pants",
+   "glb": "models/parts/g9-london-pants.glb",
+   "slot": "bottoms",
+   "original": {
+    "source": "original",
+    "selectable": true
+   },
+   "reskin_eligible": true,
+   "reskins": [],
+   "fit": {
+    "zone_ratios_vs_adya": {
+     "waist": 1.0,
+     "hips": 1.0,
+     "thigh_r": 1.0,
+     "calf_r": 1.0
+    },
+    "height_ratio_vs_adya": 1.0,
+    "recommended_scale_xyz": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "fitted_reference_body",
+    "selectable": true,
+    "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+   }
+  },
+  {
+   "piece_id": "london_shoes",
+   "glb": "models/parts/g9-london-shoes.glb",
+   "slot": "footwear",
+   "original": {
+    "source": "original",
+    "selectable": true
+   },
+   "reskin_eligible": true,
+   "reskins": [],
+   "fit": {
+    "zone_ratios_vs_adya": {
+     "foot_length": 1.0
+    },
+    "height_ratio_vs_adya": 1.0,
+    "recommended_scale_xyz": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "scale_note": "Starting scale only. Final fit is per-body morph-delta transfer + conform, never uniform scale alone (user rule).",
+    "verdict": "fitted_reference_body",
+    "selectable": true,
+    "fit_method": "authored on Adya (G9) via Diffeomorphic morphed import + nearest-vertex morph-delta transfer"
+   }
+  },
+  {
+   "piece_id": "kathy_tai_chi_top",
+   "glb": null,
+   "slot": "outfits/fighting",
+   "original": {
+    "source": "original",
+    "selectable": false
+   },
+   "reskin_eligible": true,
+   "reskins": [],
+   "fit": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   }
+  },
+  {
+   "piece_id": "kathy_tai_chi_pants",
+   "glb": null,
+   "slot": "outfits/fighting",
+   "original": {
+    "source": "original",
+    "selectable": false
+   },
+   "reskin_eligible": true,
+   "reskins": [],
+   "fit": {
+    "verdict": "blocked_no_geometry",
+    "selectable": false
+   }
+  }
+ ],
+ "selectable_summary": {
+  "default": "d0",
+  "outfit_options": 4,
+  "pieces": 10,
+  "selectable_now": 8
+ }
+}

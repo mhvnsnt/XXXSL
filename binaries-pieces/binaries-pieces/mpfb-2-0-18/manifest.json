@@ -1,0 +1,24 @@
+{
+ "slug": "mpfb-2-0-18",
+ "source_file": "mpfb2-latest.zip",
+ "size": 44967536,
+ "sha256": "1c61c0ff128840aa4b54d0fcd2df9bd0ddd506303437dc400a75d32a651cb97e",
+ "pieces": [
+  {
+   "name": "piece-000",
+   "size": 20971520,
+   "sha256": "993ba232f66886d79f2c6b3c0e5940fb78d914840a68da0edf1e4b31e5e398d4"
+  },
+  {
+   "name": "piece-001",
+   "size": 20971520,
+   "sha256": "b3820b3de91956c138d5b5c83ee9a8d7d2c0952cd786acd334744ffe3ed313bd"
+  },
+  {
+   "name": "piece-002",
+   "size": 3024496,
+   "sha256": "39b696c7222a5cab63c64c33959216e0a98e5d7d162ab2331c68c68cb89575c3"
+  }
+ ],
+ "reassembly": "cat piece-* > mpfb2-latest.zip"
+}

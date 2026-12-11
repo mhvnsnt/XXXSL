@@ -1,0 +1,24 @@
+{
+ "slug": "google-gnm-head",
+ "source_file": "gnm_head.npz",
+ "size": 53328601,
+ "sha256": "61d78bbfb4ad8e0b38495804a4caef3214d3df00f8c3f68761e63b41ce3747eb",
+ "pieces": [
+  {
+   "name": "piece-000",
+   "size": 20971520,
+   "sha256": "f9eb35fce10803b1266e1ee9bbac9e68a1e3dee135840d336b34d88df60f4bbb"
+  },
+  {
+   "name": "piece-001",
+   "size": 20971520,
+   "sha256": "c37701f6933cb19d55096a7c8929daebc42493b4ae0d55ea4fe92bb5b6c76acc"
+  },
+  {
+   "name": "piece-002",
+   "size": 11385561,
+   "sha256": "36f38d5cfdd34b3633ac986d0cfc610c0c9f9c89299114cbd79496b7d4c93650"
+  }
+ ],
+ "reassembly": "cat piece-* > gnm_head.npz"
+}

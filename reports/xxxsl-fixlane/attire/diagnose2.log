@@ -1,0 +1,200 @@
+23:05:09 | INFO: Data are loaded, start creating Blender stuff
+23:05:09 | INFO: Blender create Mesh node dani_vega_body_mesh
+23:05:10 | INFO: Blender create Mesh node dani_vega_eyelashes_mesh
+23:05:10 | INFO: Blender create Mesh node dani_vega_eyelashes_g8_mesh
+23:05:10 | INFO: Blender create Mesh node dani_vega_hair_mesh
+23:05:10 | INFO: glTF import finished in 1.59s
+DANI POSE hip head [0.0, -0.016, 1.052] matrix_basis [[1.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 1.0]]
+DANI POSE pelvis head [0.0, -0.017, 1.07] matrix_basis [[1.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 1.0]]
+DANI POSE upper_arm.L head [0.151, 0.047, 1.447] matrix_basis [[1.0, 0.0, 0.0, 0.0], [-0.0, 1.0, -0.0, 0.0], [-0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 1.0]]
+DANI POSE upper_arm.R head [-0.151, 0.047, 1.447] matrix_basis [[1.0, -0.0, -0.0, -0.0], [0.0, 1.0, -0.0, 0.0], [0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 1.0]]
+DANI POSE thigh.L head [0.088, -0.0, 0.961] matrix_basis [[1.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, -0.0], [0.0, 0.0, 1.0, -0.0], [0.0, 0.0, 0.0, 1.0]]
+DANI POSE head head [-0.0, 0.019, 1.615] matrix_basis [[1.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 1.0]]
+DANI POSE neck head [-0.0, 0.04, 1.537] matrix_basis [[1.0, 0.0, 0.0, -0.0], [-0.0, 1.0, 0.0, 0.0], [-0.0, -0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 1.0]]
+DANI BODY torso slices (|x|<0.35)
+ z=0.05 n=1694 x[-0.287,0.287] y[-0.130,0.106]
+ z=0.10 n=190 x[-0.241,0.241] y[-0.013,0.096]
+ z=0.30 n=90 x[-0.235,0.235] y[0.003,0.121]
+ z=0.50 n=162 x[-0.204,0.204] y[-0.041,0.091]
+ z=0.70 n=111 x[-0.211,0.211] y[-0.088,0.093]
+ z=0.85 n=183 x[-0.218,0.218] y[-0.106,0.116]
+ z=0.95 n=653 x[-0.196,0.198] y[-0.097,0.145]
+ z=1.05 n=163 x[-0.172,0.172] y[-0.119,0.121]
+ z=1.15 n=150 x[-0.122,0.122] y[-0.112,0.051]
+ z=1.25 n=324 x[-0.350,0.347] y[-0.123,0.092]
+ z=1.35 n=548 x[-0.301,0.301] y[-0.149,0.123]
+ z=1.45 n=221 x[-0.218,0.218] y[-0.065,0.123]
+ z=1.55 n=246 x[-0.065,0.065] y[-0.086,0.090]
+ z=1.65 n=2500 x[-0.089,0.089] y[-0.110,0.105]
+ z=1.75 n=202 x[-0.075,0.075] y[-0.086,0.095]
+23:05:11 | INFO: Data are loaded, start creating Blender stuff
+23:05:11 | INFO: Blender create Mesh node M_EYE
+23:05:11 | INFO: Blender create Mesh node M_Head_Caruncle
+23:05:11 | INFO: Blender create Mesh node M_Teeth
+23:05:11 | INFO: Blender create Mesh node M_Body
+23:05:11 | INFO: Blender create Mesh node M_Tongue
+23:05:11 | INFO: Blender create Mesh node M_Head
+23:05:11 | INFO: Blender create Mesh node M_MouthBag
+23:05:11 | INFO: Blender create Mesh node M_transB_eyelash
+23:05:11 | INFO: Blender create Mesh node M_Hair
+23:05:11 | INFO: Blender create Mesh node M_Pierce
+23:05:11 | INFO: Blender create Mesh node M_Jacket
+23:05:11 | INFO: Blender create Mesh node M_Brassiere
+23:05:11 | INFO: Blender create Mesh node M_L_Wrist
+23:05:11 | INFO: Blender create Mesh node M_R_Wrist
+23:05:11 | INFO: Blender create Mesh node M_Bottoms
+23:05:11 | INFO: Blender create Mesh node M_Tights
+23:05:11 | INFO: Blender create Mesh node M_L_Kneepad
+23:05:11 | INFO: Blender create Mesh node M_R_Kneepad
+23:05:11 | INFO: Blender create Mesh node M_Shoes
+23:05:11 | INFO: glTF import finished in 0.94s
+/home/hatch/workspace/xxxsl-fixlane/attire/diagnose2.py:33: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if m.use_nodes:
+ALEXA POSE J_Hips posehead [0.0, 0.0, 1.087] resthead [0.0, 0.0, 1.087] resttail [0.065, -0.0, 1.087] basis [[1.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 1.0]] bonematrix_local [[-0.0, 1.0, 0.0, 0.0], [0.0, -0.0, 1.0, 0.0], [1.0, -0.0, -0.0, 1.087], [0.0, 0.0, 0.0, 1.0]]
+ALEXA POSE J_Shoulder_L posehead [0.17, -0.0, 1.552] resthead [0.17, -0.0, 1.552] resttail [0.188, 0.0, 1.62] basis [[1.0, -0.0, -0.0, -0.0], [0.0, 1.0, -0.0, -0.0], [0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 1.0]] bonematrix_local [[0.966, 0.257, -0.003, 0.17], [-0.004, 0.002, -1.0, -0.0], [-0.257, 0.966, 0.003, 1.552], [0.0, 0.0, 0.0, 1.0]]
+ALEXA POSE J_Shoulder_R posehead [-0.17, -0.0, 1.552] resthead [-0.17, -0.0, 1.552] resttail [-0.152, -0.0, 1.484] basis [[1.0, 0.0, 0.0, -0.0], [0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 1.0, -0.0], [0.0, 0.0, 0.0, 1.0]] bonematrix_local [[-0.966, 0.257, 0.003, -0.17], [-0.004, -0.002, -1.0, -0.0], [-0.257, -0.966, 0.003, 1.552], [0.0, 0.0, 0.0, 1.0]]
+ALEXA POSE J_Elbow_L posehead [0.442, -0.001, 1.479] resthead [0.442, -0.001, 1.479] resttail [0.468, -0.001, 1.573] basis [[1.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, -0.0], [0.0, 0.0, 1.0, -0.0], [0.0, 0.0, 0.0, 1.0]] bonematrix_local [[0.907, 0.257, -0.334, 0.442], [-0.346, 0.002, -0.938, -0.001], [-0.241, 0.966, 0.091, 1.479], [0.0, 0.0, 0.0, 1.0]]
+ALEXA POSE J_Elbow_R posehead [-0.442, -0.001, 1.479] resthead [-0.442, -0.001, 1.479] resttail [-0.417, -0.001, 1.385] basis [[1.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, -0.0], [0.0, 0.0, 1.0, -0.0], [0.0, 0.0, 0.0, 1.0]] bonematrix_local [[-0.907, 0.257, 0.334, -0.442], [-0.346, -0.002, -0.938, -0.001], [-0.241, -0.966, 0.091, 1.479], [0.0, 0.0, 0.0, 1.0]]
+ALEXA POSE J_Leg_L posehead [0.107, 0.001, 1.016] resthead [0.107, 0.001, 1.016] resttail [-0.164, -0.0, 0.992] basis [[1.0, 0.0, -0.0, -0.0], [-0.0, 1.0, -0.0, 0.0], [-0.0, 0.0, 1.0, -0.0], [0.0, 0.0, 0.0, 1.0]] bonematrix_local [[0.087, -0.996, 0.0, 0.107], [-0.035, -0.003, 0.999, 0.001], [-0.996, -0.087, -0.035, 1.016], [0.0, 0.0, 0.0, 1.0]]
+ALEXA POSE J_Leg_R posehead [-0.107, 0.001, 1.016] resthead [-0.107, 0.001, 1.016] resttail [-0.378, 0.002, 1.04] basis [[1.0, -0.0, -0.0, 0.0], [0.0, 1.0, 0.0, -0.0], [-0.0, -0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 1.0]] bonematrix_local [[-0.087, -0.996, 0.0, -0.107], [-0.035, 0.003, 0.999, 0.001], [-0.996, 0.087, -0.035, 1.016], [0.0, 0.0, 0.0, 1.0]]
+ALEXA POSE J_Head posehead [0.0, -0.021, 1.776] resthead [0.0, -0.021, 1.776] resttail [0.034, -0.021, 1.776] basis [[1.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 1.0]] bonematrix_local [[0.0, 1.0, 0.0, 0.0], [0.0, -0.0, 1.0, -0.021], [1.0, -0.0, -0.0, 1.776], [0.0, 0.0, 0.0, 1.0]]
+ALEXA M_Body
+ z=0.05 n=908 x[-0.259,0.259] y[-0.186,0.069]
+ z=0.10 n=214 x[-0.228,0.228] y[-0.059,0.062]
+ z=0.30 n=108 x[-0.223,0.223] y[-0.032,0.081]
+ z=0.50 n=138 x[-0.210,0.210] y[-0.056,0.070]
+ z=0.70 n=140 x[-0.193,0.193] y[-0.096,0.074]
+ z=0.85 n=110 x[-0.211,0.211] y[-0.118,0.090]
+ z=0.95 n=203 x[-0.215,0.215] y[-0.119,0.138]
+ z=1.05 n=136 x[-0.205,0.205] y[-0.138,0.143]
+ z=1.15 n=198 x[-0.203,0.202] y[-0.164,0.101]
+ z=1.25 n=189 x[-0.172,0.172] y[-0.182,0.058]
+ z=1.35 n=177 x[-0.173,0.174] y[-0.184,0.078]
+ z=1.45 n=225 x[-0.348,0.348] y[-0.199,0.100]
+ z=1.55 n=355 x[-0.349,0.349] y[-0.116,0.099]
+ z=1.65 n=92 x[-0.172,0.172] y[-0.002,0.070]
+ALEXA M_Jacket
+ z=1.15 n=92 x[-0.251,0.233] y[-0.188,0.182]
+ z=1.25 n=131 x[-0.242,0.233] y[-0.263,0.181]
+ z=1.35 n=208 x[-0.234,0.229] y[-0.269,0.164]
+ z=1.45 n=737 x[-0.348,0.350] y[-0.249,0.133]
+ z=1.55 n=704 x[-0.350,0.348] y[-0.164,0.123]
+ z=1.65 n=431 x[-0.210,0.195] y[-0.051,0.088]
+ALEXA M_Brassiere
+ z=1.25 n=571 x[-0.177,0.176] y[-0.195,0.070]
+ z=1.35 n=192 x[-0.182,0.183] y[-0.226,0.091]
+ z=1.45 n=347 x[-0.188,0.188] y[-0.220,0.102]
+ z=1.55 n=527 x[-0.162,0.163] y[-0.126,0.101]
+ z=1.65 n=226 x[-0.141,0.141] y[-0.062,0.077]
+ALEXA M_Bottoms
+ z=0.70 n=64 x[-0.315,0.312] y[-0.260,0.228]
+ z=0.85 n=953 x[-0.308,0.304] y[-0.261,0.227]
+ z=0.95 n=179 x[-0.270,0.260] y[-0.221,0.189]
+ z=1.05 n=209 x[-0.233,0.230] y[-0.197,0.158]
+ z=1.15 n=355 x[-0.215,0.214] y[-0.182,0.120]
+ z=1.25 n=187 x[-0.188,0.177] y[-0.109,0.064]
+ALEXA M_Tights
+ z=0.30 n=108 x[-0.223,0.224] y[-0.033,0.083]
+ z=0.50 n=142 x[-0.211,0.212] y[-0.057,0.072]
+ z=0.70 n=139 x[-0.194,0.195] y[-0.097,0.076]
+ z=0.85 n=194 x[-0.213,0.213] y[-0.125,0.093]
+ z=0.95 n=248 x[-0.216,0.216] y[-0.120,0.141]
+ z=1.05 n=167 x[-0.211,0.210] y[-0.144,0.148]
+ z=1.15 n=233 x[-0.206,0.206] y[-0.125,0.108]
+ALEXA M_Hair
+ z=1.45 n=210 x[-0.151,0.173] y[0.109,0.173]
+ z=1.55 n=386 x[-0.171,0.161] y[0.095,0.188]
+ z=1.65 n=438 x[-0.159,0.168] y[-0.127,0.170]
+ z=1.75 n=1076 x[-0.169,0.173] y[-0.137,0.164]
+ALEXA M_Head
+ z=1.55 n=18 x[-0.052,0.052] y[-0.085,-0.075]
+ z=1.65 n=157 x[-0.104,0.104] y[-0.076,0.065]
+ z=1.75 n=1229 x[-0.097,0.100] y[-0.166,0.070]
+MATCOL jm_body [0.8, 0.8, 0.8, 1.0] alpha 1.0 rough 0.8
+MATCOL jm_bottoms [0.8, 0.8, 0.8, 1.0] alpha 1.0 rough 0.8
+MATCOL jm_brassiere [0.8, 0.8, 0.8, 1.0] alpha 1.0 rough 0.8
+MATCOL jm_eye [0.8, 0.8, 0.8, 1.0] alpha 1.0 rough 0.8
+MATCOL jm_eyelash [0.8, 0.8, 0.8, 1.0] alpha 1.0 rough 0.8
+MATCOL jm_hair_flat [0.78, 0.66, 0.42, 1.0] alpha 1.0 rough 0.8
+MATCOL jm_head [0.8, 0.8, 0.8, 1.0] alpha 1.0 rough 0.8
+MATCOL jm_head_caruncle [0.8, 0.8, 0.8, 1.0] alpha 1.0 rough 0.8
+MATCOL jm_jacket [0.8, 0.8, 0.8, 1.0] alpha 1.0 rough 0.8
+MATCOL jm_l_kneepad [0.8, 0.8, 0.8, 1.0] alpha 1.0 rough 0.8
+MATCOL jm_l_wrist [0.8, 0.8, 0.8, 1.0] alpha 1.0 rough 0.8
+MATCOL jm_mouthbag_flat [0.25, 0.08, 0.1, 1.0] alpha 1.0 rough 0.8
+MATCOL jm_pierce [0.8, 0.8, 0.8, 1.0] alpha 1.0 rough 0.8
+MATCOL jm_r_kneepad [0.8, 0.8, 0.8, 1.0] alpha 1.0 rough 0.8
+MATCOL jm_r_wrist [0.8, 0.8, 0.8, 1.0] alpha 1.0 rough 0.8
+MATCOL jm_shoes [0.8, 0.8, 0.8, 1.0] alpha 1.0 rough 0.8
+MATCOL jm_teeth_flat [0.95, 0.95, 0.92, 1.0] alpha 1.0 rough 0.8
+MATCOL jm_tights [0.8, 0.8, 0.8, 1.0] alpha 1.0 rough 0.8
+MATCOL jm_tongue_flat [0.45, 0.15, 0.18, 1.0] alpha 1.0 rough 0.8
+23:05:12 | INFO: Data are loaded, start creating Blender stuff
+23:05:12 | INFO: Blender create Mesh node M_Pierce
+23:05:12 | INFO: Blender create Mesh node M_Tights
+23:05:12 | INFO: Blender create Mesh node M_Brassiere
+23:05:12 | INFO: Blender create Mesh node M_Shoes
+23:05:12 | INFO: Blender create Mesh node M_Jacket
+23:05:12 | INFO: Blender create Mesh node M_Hair
+23:05:12 | INFO: Blender create Mesh node M_Hair_SC_NoBraids
+23:05:13 | INFO: glTF import finished in 0.77s
+/home/hatch/workspace/xxxsl-fixlane/attire/diagnose2.py:45: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if m.use_nodes:
+BIANCA POSE J_Hips posehead [0.0, 0.0, 1.087] resthead [0.0, 0.0, 1.087] basis [[1.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 1.0]]
+BIANCA POSE J_Shoulder_L posehead [0.136, -0.036, 0.61] resthead [0.136, -0.036, 0.61] basis [[1.0, -0.0, 0.0, 0.0], [0.0, 1.0, -0.0, -0.0], [-0.0, 0.0, 1.0, -0.0], [0.0, 0.0, 0.0, 1.0]]
+BIANCA POSE J_Shoulder_R posehead [-0.136, -0.036, 0.61] resthead [-0.136, -0.036, 0.61] basis [[1.0, 0.0, 0.0, 0.0], [-0.0, 1.0, 0.0, 0.0], [-0.0, -0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 1.0]]
+BIANCA POSE J_Elbow_L posehead [0.408, -0.101, 0.646] resthead [0.408, -0.101, 0.646] basis [[1.0, 0.0, 0.0, -0.0], [0.0, 1.0, 0.0, -0.0], [0.0, 0.0, 1.0, -0.0], [0.0, 0.0, 0.0, 1.0]]
+BIANCA POSE J_Head posehead [0.0, -0.021, 0.398] resthead [0.0, -0.021, 0.398] basis [[1.0, 0.0, 0.0, -0.0], [0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 1.0, -0.0], [0.0, 0.0, 0.0, 1.0]]
+BIANCA POSE J_Leg_L posehead [-0.107, 0.001, 1.158] resthead [-0.107, 0.001, 1.158] basis [[1.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 1.0, -0.0], [0.0, 0.0, 0.0, 1.0]]
+BIANCA M_Jacket
+ z=1.25 n=119 x[-0.200,0.200] y[-0.027,0.105]
+ z=1.35 n=247 x[-0.203,0.202] y[-0.190,0.113]
+ z=1.45 n=416 x[-0.348,0.348] y[-0.195,0.121]
+ z=1.55 n=400 x[-0.346,0.348] y[-0.149,0.115]
+ z=1.65 n=678 x[-0.225,0.225] y[-0.058,0.093]
+BIANCA M_Brassiere
+ z=1.35 n=223 x[-0.179,0.176] y[-0.166,0.095]
+ z=1.45 n=187 x[-0.194,0.194] y[-0.174,0.113]
+ z=1.55 n=154 x[-0.140,0.140] y[-0.115,0.110]
+ z=1.65 n=265 x[-0.074,0.073] y[-0.060,0.079]
+BIANCA M_Tights
+ z=0.30 n=112 x[-0.231,0.231] y[-0.038,0.089]
+ z=0.50 n=208 x[-0.228,0.229] y[-0.078,0.089]
+ z=0.70 n=167 x[-0.208,0.210] y[-0.106,0.094]
+ z=0.85 n=117 x[-0.225,0.225] y[-0.135,0.120]
+ z=0.95 n=178 x[-0.226,0.226] y[-0.130,0.159]
+ z=1.05 n=113 x[-0.210,0.207] y[-0.124,0.163]
+ z=1.15 n=195 x[-0.182,0.181] y[-0.146,0.118]
+BIANCA M_Hair
+ z=0.50 n=24 x[0.024,0.040] y[0.218,0.231]
+ z=0.70 n=50 x[0.007,0.038] y[0.201,0.234]
+ z=0.85 n=97 x[-0.002,0.040] y[0.203,0.248]
+ z=0.95 n=82 x[0.003,0.045] y[0.207,0.243]
+ z=1.05 n=83 x[-0.004,0.045] y[0.203,0.246]
+ z=1.15 n=105 x[-0.011,0.045] y[0.207,0.252]
+ z=1.25 n=99 x[-0.017,0.040] y[0.208,0.251]
+ z=1.35 n=125 x[-0.014,0.043] y[0.205,0.251]
+ z=1.45 n=96 x[-0.030,0.040] y[0.197,0.246]
+ z=1.55 n=165 x[-0.082,0.073] y[-0.138,0.234]
+ z=1.65 n=252 x[-0.089,0.078] y[-0.124,0.230]
+ z=1.75 n=589 x[-0.088,0.089] y[-0.124,0.228]
+BIANCA M_Hair_SC_NoBraids
+ z=1.55 n=34 x[-0.084,0.077] y[-0.138,-0.101]
+ z=1.65 n=106 x[-0.087,0.082] y[-0.124,-0.081]
+ z=1.75 n=443 x[-0.093,0.093] y[-0.126,0.071]
+BIANCA M_Shoes
+ z=0.05 n=677 x[-0.269,0.269] y[-0.195,0.081]
+ z=0.10 n=472 x[-0.241,0.239] y[-0.092,0.076]
+ z=0.30 n=308 x[-0.234,0.234] y[-0.046,0.092]
+BIANCA M_Pierce
+ z=1.75 n=96 x[-0.092,0.092] y[-0.059,0.007]
+MATCOL jm_brassiere [0.8, 0.8, 0.8, 1.0] alpha 1.0
+MATCOL jm_hair_flat [0.05, 0.05, 0.05, 1.0] alpha 1.0
+MATCOL jm_hair_sc_nobraids_flat [0.05, 0.05, 0.05, 1.0] alpha 1.0
+MATCOL jm_jacket [0.8, 0.8, 0.8, 1.0] alpha 1.0
+MATCOL jm_pierce [0.8, 0.8, 0.8, 1.0] alpha 1.0
+MATCOL jm_shoes [0.8, 0.8, 0.8, 1.0] alpha 1.0
+MATCOL jm_tights [0.8, 0.8, 0.8, 1.0] alpha 1.0
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit

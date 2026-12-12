@@ -12,7 +12,7 @@ const PLAYER_MODEL := "res://models/eirie_baked.glb" # baked UAL clips: Idle/Wal
 const SAVE_PATH := "user://island_career.json"
 
 const DISTRICTS := [
-	{"id":"plaza","name":"CENTRAL PLAZA","sub":"Locker - Creator - Spawn","pos":Vector3(0,0,0),"size":36.0,"color":Color(0.45,0.43,0.40),"target":"","prompt":""},
+	{"id":"plaza","name":"CENTRAL PLAZA","sub":"Locker - Creator - Spawn","pos":Vector3(0,0,0),"size":36.0,"color":Color(0.34,0.32,0.29),"target":"","prompt":""},
 	{"id":"football","name":"FOOTBALL FIELD","sub":"Team Route Battle - OPEN","pos":Vector3(85,0,0),"size":42.0,"color":Color(0.13,0.42,0.16),"target":"res://league/team_battle/team_battle.tscn","prompt":"E - Enter Team Route Battle"},
 	{"id":"gym","name":"FIGHT GYM & DOJO","sub":"3D Fighter - OPEN","pos":Vector3(-85,0,-10),"size":38.0,"color":Color(0.42,0.30,0.22),"target":"res://modules/fighter3d/scenes/title.tscn","prompt":"E - Enter the Fight Gym"},
 	{"id":"arena","name":"WRESTLING ARENA","sub":"Lot reserved - coming soon","pos":Vector3(-85,0,45),"size":40.0,"color":Color(0.30,0.18,0.42),"target":"","prompt":"Wrestling Arena - lot reserved. This mode isn't built yet."},
@@ -66,12 +66,16 @@ func _ready() -> void:
 	_build_ground()
 	_build_roads()
 	for d in DISTRICTS: _build_district(d)
+	_build_player()
+	# --proof trims 2 baked girls: hub peak OOMs the 6GB VM cell
+	# when neighbouring lanes hold memory (proof9.log). Game runs full.
+	var proof_mode := OS.get_cmdline_user_args().has("--proof")
+	for g in GUESTS.slice(0, 2) if proof_mode else GUESTS: _place_guest(g)
+	if not proof_mode:
+		for w in WALKERS: _place_walker(w)
 	for d in DOORS: _build_door(d)
 	_build_landmarks()
-	_build_player()
-	for g in GUESTS: _place_guest(g)
 	_place_env_models()
-	for w in WALKERS: _place_walker(w)
 	_build_hud()
 	if OS.get_cmdline_user_args().has("--tour"): start_tour()
 	if OS.get_cmdline_user_args().has("--proof"): _proof()
@@ -125,7 +129,7 @@ func _box(size: Vector3, pos: Vector3, color: Color, rough := 0.95) -> MeshInsta
 	add_child(mi); return mi
 
 func _build_ground() -> void:
-	_tbox(Vector3(320,1,320), Vector3(0,-0.51,0), "grass", Color(0.85,1.0,0.85), 60.0)
+	_tbox(Vector3(320,1,320), Vector3(0,-0.51,0), "grass", Color(0.60,0.76,0.56), 60.0)
 	_box(Vector3(1100,1,1100), Vector3(0,-1.05,0), Color(0.05,0.25,0.45), 0.25)
 	_tbox(Vector3(320,0.3,26), Vector3(0,-0.2,148), "sand", Color.WHITE, 40.0) # south beach sand
 	var body := StaticBody3D.new()
@@ -135,7 +139,7 @@ func _build_ground() -> void:
 
 func _road(a: Vector2, b: Vector2) -> void:
 	var d := b - a; var len := d.length()
-	var mi := _tbox(Vector3(len,0.12,9), Vector3((a.x+b.x)/2,-0.02,(a.y+b.y)/2), "asphalt", Color.WHITE, len/6.0)
+	var mi := _tbox(Vector3(len,0.12,9), Vector3((a.x+b.x)/2,-0.02,(a.y+b.y)/2), "asphalt", Color(0.58,0.58,0.62), len/6.0)
 	mi.rotation.y = -atan2(d.y,d.x)
 
 func _build_roads() -> void:
@@ -147,7 +151,7 @@ func _build_roads() -> void:
 
 func _label(text: String, pos: Vector3, size: int, color: Color) -> void:
 	var l := Label3D.new(); l.text = text; l.font_size = size
-	l.pixel_size = 0.006; l.billboard = BaseMaterial3D.BILLBOARD_ENABLED
+	l.pixel_size = 0.0045; l.billboard = BaseMaterial3D.BILLBOARD_ENABLED
 	l.modulate = color; l.outline_size = 12
 	l.outline_modulate = Color(0,0,0,0.85); l.position = pos; add_child(l)
 
@@ -176,31 +180,84 @@ func _build_district(d: Dictionary) -> void:
 		"beach": tex = "sand"
 		"snow": tex = "snow"
 		"bmx": tex = "gravel"
-	_tbox(Vector3(size+3,0.24,size+3), pos+Vector3(0,-0.10,0), tex, (d["color"] as Color).darkened(0.2).lerp(Color.WHITE,0.55), size/5.0)
-	_tbox(Vector3(size,0.26,size), pos+Vector3(0,-0.08,0), tex, (d["color"] as Color).lerp(Color.WHITE,0.65), size/5.0)
-	_label(d["name"]+"\n"+d["sub"], pos+Vector3(0,6.0,0), 110, Color.WHITE)
+	_tbox(Vector3(size+2,0.16,size+2), pos+Vector3(0,-0.07,0), tex, (d["color"] as Color).darkened(0.25).lerp(Color.WHITE,0.45), size/5.0)
+	_tbox(Vector3(size,0.18,size), pos+Vector3(0,-0.06,0), tex, (d["color"] as Color).lerp(Color.WHITE,0.42), size/5.0)
+	_label(d["name"]+"\n"+d["sub"], pos+Vector3(0,5.4,0), 88, Color.WHITE)
 	for cx in [-1.0,1.0]:
 		for cz in [-1.0,1.0]:
 			_floodlight(pos+Vector3(cx*(size*0.5-1.5),0,cz*(size*0.5-1.5)))
 	if d["id"] != "plaza": _gate(pos, d)
 
+## Pulled PBR env model placement (assets/env_models, Poly Haven CC0).
+## scale may be Vector3 for non-uniform (rock peak). Coast rocks mesh
+## is 59x3.3x42 m with min-y -1.98, so small scales + y lift needed.
+func _env(model: String, pos: Vector3, scale_v: Variant, rot_y := 0.0) -> void:
+	var path := "res://assets/env_models/" + model
+	if not ResourceLoader.exists(path):
+		print("HubWorld: env model missing ", path); return
+	var inst := (load(path) as PackedScene).instantiate() as Node3D
+	inst.position = pos
+	inst.scale = scale_v if scale_v is Vector3 else Vector3.ONE * float(scale_v)
+	inst.rotation.y = rot_y
+	var stack: Array[Node] = [inst]
+	while not stack.is_empty():
+		var n0: Node = stack.pop_back()
+		if n0 is MeshInstance3D: (n0 as MeshInstance3D).cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+		for c0 in n0.get_children(): stack.append(c0)
+	if model == ENV_FENCE:
+		stack = [inst]
+		while not stack.is_empty():
+			var cur: Node = stack.pop_back()
+			if cur is MeshInstance3D:
+				var mi := cur as MeshInstance3D
+				for si in mi.mesh.get_surface_count():
+					var m := mi.get_active_material(si)
+					if m is StandardMaterial3D:
+						var dm := (m as StandardMaterial3D).duplicate() as StandardMaterial3D
+						dm.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA_SCISSOR
+						dm.alpha_scissor_threshold = 0.35
+						mi.set_surface_override_material(si, dm)
+			for c in cur.get_children(): stack.append(c)
+	add_child(inst)
+
+const ENV_TREE := "island_tree_01/island_tree_01_1k.gltf"
+const ENV_BENCH := "painted_wooden_bench/painted_wooden_bench_1k.gltf"
+const ENV_PLANTER := "planter_box_01/planter_box_01_1k.gltf"
+const ENV_FENCE := "modular_chainlink_fence/modular_chainlink_fence_1k.gltf"
+const ENV_BARRIER := "concrete_road_barrier/concrete_road_barrier_1k.gltf"
+const ENV_ROCKS := "coast_rocks_01/coast_rocks_01_1k.gltf"
+const ENV_WHALE := "bronze_whale_statue/bronze_whale_statue_1k.gltf"
+
 func _build_door(d: Dictionary) -> void:
-	_box(Vector3(5,4.5,0.6), d["pos"]+Vector3(0,2.25,1.5), Color(0.20,0.22,0.30), 0.5)
-	_label(d["name"], d["pos"]+Vector3(0,5.4,0), 90, Color(0.9,0.95,1.0))
-	_gate(d["pos"], d, Vector3(7,4,7))
+	# Real gate furniture instead of the old flat blue wall slab that
+	# filled the spawn foreground: barriers + planters flank the
+	# opening, fence panel behind, sign above.
+	var p: Vector3 = d["pos"]
+	_env(ENV_BARRIER, p+Vector3(-2.6,0,1.2), 1.4, 0.0)
+	_env(ENV_BARRIER, p+Vector3(2.6,0,1.2), 1.4, 0.0)
+	_env(ENV_PLANTER, p+Vector3(-2.6,0,-0.6), 1.6, 0.0)
+	_env(ENV_PLANTER, p+Vector3(2.6,0,-0.6), 1.6, 0.0)
+	_label(d["name"], p+Vector3(0,4.2,0), 80, Color(0.9,0.95,1.0))
+	_gate(p, d, Vector3(7,4,7))
 
 func _build_landmarks() -> void:
-	# Snow peak (north landmark, visible from spawn)
-	var peak := MeshInstance3D.new()
-	var cone := CylinderMesh.new(); cone.top_radius = 2.0; cone.bottom_radius = 30.0; cone.height = 34.0
-	var mat := StandardMaterial3D.new(); mat.albedo_color = Color(0.92,0.95,1.0); mat.roughness = 0.6
-	cone.material = mat; peak.mesh = cone; peak.position = Vector3(0,16,-150); add_child(peak)
-	# Plaza fountain ring
-	var ring := MeshInstance3D.new()
-	var torus := TorusMesh.new(); torus.inner_radius = 3.2; torus.outer_radius = 4.0
-	var m2 := StandardMaterial3D.new(); m2.albedo_color = Color(0.55,0.58,0.62); m2.metallic = 0.4; m2.roughness = 0.35
-	torus.material = m2; ring.mesh = torus; ring.position = Vector3(0,0.4,0); add_child(ring)
-	_box(Vector3(6.4,0.5,6.4), Vector3(0,0.1,0), Color(0.15,0.45,0.65), 0.2)
+	# Snow peak: real coast-rock massif (stretched tall) + second
+	# shoulder + trees, replacing the white procedural pyramid cone.
+	_env(ENV_ROCKS, Vector3(0,12.5,-148), Vector3(0.7,7.0,0.7), 0.4)
+	_env(ENV_ROCKS, Vector3(-26,4.6,-140), Vector3(0.4,2.6,0.4), 2.2)
+	_env(ENV_ROCKS, Vector3(27,3.8,-142), Vector3(0.35,2.1,0.35), 4.0)
+	_env(ENV_TREE, Vector3(-14,0,-128), 1.1, 0.7)
+	_env(ENV_TREE, Vector3(15,0,-126), 0.9, 2.4)
+	# Plaza centrepiece: bronze whale statue on a concrete PBR plinth
+	# ringed with planters, replacing the torus + blue box "pool".
+	var plinth := MeshInstance3D.new()
+	var cyl := CylinderMesh.new(); cyl.top_radius = 3.4; cyl.bottom_radius = 3.8; cyl.height = 0.55
+	cyl.material = _pbr("concrete", Color.WHITE, 3.0)
+	plinth.mesh = cyl; plinth.position = Vector3(0,0.28,0); add_child(plinth)
+	_env(ENV_WHALE, Vector3(0,0.55,0), 2.0, 2.2)
+	for a in range(6):
+		var ang := TAU * float(a) / 6.0
+		_env(ENV_PLANTER, Vector3(sin(ang)*4.6,0,cos(ang)*4.6), 1.5, ang)
 
 func _find_skeleton(n: Node) -> Skeleton3D:
 	var best: Skeleton3D = null
@@ -308,26 +365,41 @@ func _place_guest(g: Dictionary) -> void:
 
 var _walkers: Array = []
 func _place_env_models() -> void:
-	var spots := [
-		["island_tree_01/island_tree_01_1k.gltf", Vector3(-16,0,-12), 1.0, 0.4],
-		["island_tree_01/island_tree_01_1k.gltf", Vector3(18,0,-16), 0.8, 2.1],
-		["painted_wooden_bench/painted_wooden_bench_1k.gltf", Vector3(-6,0,7), 1.0, 3.14],
-		["painted_wooden_bench/painted_wooden_bench_1k.gltf", Vector3(6,0,7), 1.0, 3.14],
-		["planter_box_01/planter_box_01_1k.gltf", Vector3(-10,0,-6), 1.0, 0.0],
-		["planter_box_01/planter_box_01_1k.gltf", Vector3(10,0,-6), 1.0, 0.0],
-		["bronze_whale_statue/bronze_whale_statue_1k.gltf", Vector3(0,0,26), 1.0, 3.14],
-		["coast_rocks_01/coast_rocks_01_1k.gltf", Vector3(-26,0,128), 1.0, 0.7],
-		["coast_rocks_01/coast_rocks_01_1k.gltf", Vector3(28,0,132), 0.7, 2.4],
-		["concrete_road_barrier/concrete_road_barrier_1k.gltf", Vector3(45,0,62), 1.0, 0.0],
-		["modular_chainlink_fence/modular_chainlink_fence_1k.gltf", Vector3(85,0,38), 1.0, 0.0],
-	]
-	for sp in spots:
-		var path := "res://assets/env_models/" + String(sp[0])
-		if not ResourceLoader.exists(path):
-			print("HubWorld: env model missing ", path); continue
-		var inst := (load(path) as PackedScene).instantiate() as Node3D
-		inst.position = sp[1]; inst.scale = Vector3.ONE * float(sp[2]); inst.rotation.y = float(sp[3])
-		add_child(inst)
+	# Plaza dressing
+	_env(ENV_TREE, Vector3(-16,0,-12), 1.0, 0.4)
+	_env(ENV_TREE, Vector3(18,0,-16), 0.8, 2.1)
+	_env(ENV_BENCH, Vector3(-6,0,7), 1.4, 3.14)
+	_env(ENV_BENCH, Vector3(6,0,7), 1.4, 3.14)
+	_env(ENV_BENCH, Vector3(-7,0,-7), 1.4, 0.6)
+	_env(ENV_BENCH, Vector3(7,0,-7), 1.4, -0.6)
+	_env(ENV_PLANTER, Vector3(-10,0,-6), 1.6, 0.0)
+	_env(ENV_PLANTER, Vector3(10,0,-6), 1.6, 0.0)
+	# Per-district real props so lots read as places, not pads+signs:
+	# fenced courts/fields, barrier-lined skate/BMX/gym, beach rocks.
+	for d in DISTRICTS:
+		var p: Vector3 = d["pos"]; var half: float = float(d["size"]) * 0.5 - 2.0
+		match d["id"]:
+			"football","soccer","basketball","tennis_golf","baseball":
+				for fx in [-0.45, 0.45]:
+					_env(ENV_FENCE, p+Vector3(fx*half*1.4,0.95,-half), 1.3, 0.0)
+				_env(ENV_BENCH, p+Vector3(-half+2,0,0), 1.4, 1.57)
+				_env(ENV_TREE, p+Vector3(-half,0,half), 0.9, 0.5)
+			"gym","arena","mascot","skate","bmx","pool":
+				for fx in [-0.5, 0.5]:
+					_env(ENV_BARRIER, p+Vector3(fx*half*1.6,0,-half), 1.5, 0.0)
+				_env(ENV_FENCE, p+Vector3(-half,0.95,0), 1.3, 1.57)
+				_env(ENV_PLANTER, p+Vector3(-half+2,0,half-2), 1.6, 0.0)
+			"beach":
+				_env(ENV_ROCKS, p+Vector3(-24,0.35,14), 0.18, 0.7)
+				_env(ENV_ROCKS, p+Vector3(26,0.3,16), 0.14, 2.4)
+				_env(ENV_TREE, p+Vector3(-14,0,-6), 1.0, 0.3)
+				_env(ENV_TREE, p+Vector3(14,0,-8), 0.9, 1.8)
+				_env(ENV_BENCH, p+Vector3(0,0,-4), 1.4, 3.14)
+			"snow":
+				_env(ENV_ROCKS, p+Vector3(-16,0.5,8), Vector3(0.2,1.2,0.2), 1.3)
+				_env(ENV_ROCKS, p+Vector3(17,0.4,6), Vector3(0.16,0.9,0.16), 3.1)
+				_env(ENV_TREE, p+Vector3(-10,0,14), 1.0, 0.9)
+				_env(ENV_TREE, p+Vector3(11,0,15), 0.9, 2.2)
 	print("HubWorld: env models placed")
 
 func _place_walker(w: Dictionary) -> void:
@@ -471,20 +543,20 @@ func _proof_cam(pos: Vector3, look: Vector3) -> void:
 	cam.position = pos; cam.look_at(look, Vector3.UP)
 
 func _proof() -> void:
-	await get_tree().create_timer(2.5).timeout
+	await get_tree().create_timer(1.5).timeout
 	_save_shot("hubworld_pbr_idle")
-	await get_tree().create_timer(0.6).timeout
+	await get_tree().create_timer(0.4).timeout
 	# Close-up: player idle, front (arm-fix proof)
 	_player.position = Vector3(0,0.1,6); _player.rotation.y = 0.0
 	_proof_cam(Vector3(0,1.35,9.4), Vector3(0,1.05,6))
-	await get_tree().create_timer(1.2).timeout
+	await get_tree().create_timer(0.7).timeout
 	_save_shot("hubfix_player_idle_close")
-	await get_tree().create_timer(0.6).timeout
+	await get_tree().create_timer(0.4).timeout
 	# Close-up: guest arzu Idle_Talking, front three-quarter
 	_proof_cam(Vector3(-3.2,1.4,0.4), Vector3(-4.5,1.0,-3))
-	await get_tree().create_timer(1.2).timeout
+	await get_tree().create_timer(0.7).timeout
 	_save_shot("hubfix_guest_talking_close")
-	await get_tree().create_timer(0.6).timeout
+	await get_tree().create_timer(0.4).timeout
 	# Walk: restore follow cam, player walks north past guests
 	_cam_free = false
 	var cam := _cam_rig.get_child(0) as Camera3D
@@ -494,19 +566,19 @@ func _proof() -> void:
 	await get_tree().create_timer(2.2).timeout
 	_save_shot("hubworld_pbr_walk")
 	_tour_dir = Vector3.ZERO; _tour = false
-	await get_tree().create_timer(0.6).timeout
+	await get_tree().create_timer(0.4).timeout
 	# Close-up: player walk cycle frozen front three-quarter
 	_player.position = Vector3(2.5,0.1,6); _player.rotation.y = 0.4
 	_player_ap.play("Walk"); _player_ap.advance(0.45); _player_ap.pause()
 	_proof_cam(Vector3(3.9,1.35,9.2), Vector3(2.5,1.0,6))
-	await get_tree().create_timer(0.8).timeout
+	await get_tree().create_timer(0.5).timeout
 	_save_shot("hubfix_player_walk_close")
-	await get_tree().create_timer(0.6).timeout
+	await get_tree().create_timer(0.4).timeout
 	# Wide hub from raised south-east: districts + structures
 	_proof_cam(Vector3(38,26,52), Vector3(0,0,-20))
-	await get_tree().create_timer(1.0).timeout
+	await get_tree().create_timer(0.7).timeout
 	_save_shot("hubfix_hub_wide")
-	await get_tree().create_timer(0.6).timeout
+	await get_tree().create_timer(0.4).timeout
 	print("HubWorld: PROOF DONE player_clip=", _player_ap.current_animation if _player_ap else "none")
 	get_tree().quit()
 

@@ -1,0 +1,81 @@
+/home/hatch/workspace/xxxsl-fixlane/attire/fit_attire.py:198: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  sc.world = bpy.data.worlds.new('W'); sc.world.use_nodes = True
+23:14:46 | INFO: Data are loaded, start creating Blender stuff
+23:14:46 | INFO: Blender create Mesh node dani_vega_body_mesh
+23:14:48 | INFO: Blender create Mesh node dani_vega_eyelashes_mesh
+23:14:48 | INFO: Blender create Mesh node dani_vega_eyelashes_g8_mesh
+23:14:48 | INFO: Blender create Mesh node dani_vega_hair_mesh
+23:14:49 | INFO: glTF import finished in 3.00s
+23:14:50 | INFO: Data are loaded, start creating Blender stuff
+23:14:50 | INFO: Blender create Mesh node M_EYE
+23:14:50 | INFO: Blender create Mesh node M_Head_Caruncle
+23:14:50 | INFO: Blender create Mesh node M_Teeth
+23:14:50 | INFO: Blender create Mesh node M_Body
+23:14:51 | INFO: Blender create Mesh node M_Tongue
+23:14:51 | INFO: Blender create Mesh node M_Head
+23:14:51 | INFO: Blender create Mesh node M_MouthBag
+23:14:51 | INFO: Blender create Mesh node M_transB_eyelash
+23:14:51 | INFO: Blender create Mesh node M_Hair
+23:14:51 | INFO: Blender create Mesh node M_Pierce
+23:14:51 | INFO: Blender create Mesh node M_Jacket
+23:14:52 | INFO: Blender create Mesh node M_Brassiere
+23:14:52 | INFO: Blender create Mesh node M_L_Wrist
+23:14:52 | INFO: Blender create Mesh node M_R_Wrist
+23:14:52 | INFO: Blender create Mesh node M_Bottoms
+23:14:52 | INFO: Blender create Mesh node M_Tights
+23:14:52 | INFO: Blender create Mesh node M_L_Kneepad
+23:14:52 | INFO: Blender create Mesh node M_R_Kneepad
+23:14:52 | INFO: Blender create Mesh node M_Shoes
+23:14:52 | INFO: glTF import finished in 2.79s
+00:22.579  gpu.vulkan       | WARNING Unable to initialize a Vulkan 1.1 instance.
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+01:00.612  render           | Saved: '/home/hatch/workspace/xxxsl-fixlane/attire/captures/dani-alexa.png'
+02:43.296  render           | Saved: '/home/hatch/workspace/xxxsl-fixlane/attire/captures/dani-alexa-34.png'
+04:20.216  render           | Saved: '/home/hatch/workspace/xxxsl-fixlane/attire/captures/dani-alexa-face.png'
+05:54.906  render           | Saved: '/home/hatch/workspace/xxxsl-fixlane/attire/captures/dani-alexa-torso.png'
+07:28.257  render           | Saved: '/home/hatch/workspace/xxxsl-fixlane/attire/captures/dani-alexa-sleeve.png'
+08:59.698  render           | Saved: '/home/hatch/workspace/xxxsl-fixlane/attire/captures/dani-alexa-back.png'
+SRC PROFILE {0.025: [0.258, -0.186, 0.067], 0.075: [0.245, -0.132, 0.067], 0.125: [0.225, -0.045, 0.06], 0.175: [0.214, -0.023, 0.065], 0.225: [0.218, -0.026, 0.071], 0.275: [0.221, -0.029, 0.076], 0.325: [0.224, -0.034, 0.085], 0.375: [0.224, -0.038, 0.087], 0.425: [0.223, -0.042, 0.086], 0.475: [0.216, -0.046, 0.076], 0.525: [0.205, -0.069, 0.065], 0.575: [0.197, -0.071, 0.061], 0.625: [0.192, -0.07, 0.066], 0.675: [0.193, -0.089, 0.074], 0.725: [0.199, -0.104, 0.08], 0.775: [0.205, -0.111, 0.087], 0.825: [0.208, -0.118, 0.09], 0.875: [0.214, -0.12, 0.093], 0.925: [0.215, -0.12, 0.123], 0.975: [0.212, -0.119, 0.142], 1.025: [0.207, -0.128, 0.143], 1.075: [0.204, -0.151, 0.141], 1.125: [0.203, -0.164, 0.124], 1.175: [0.201, -0.169, 0.087], 1.225: [0.19, -0.18, 0.055], 1.275: [0.164, -0.186, 0.064], 1.325: [0.173, -0.187, 0.073], 1.375: [0.176, -0.192, 0.084], 1.425: [0.184, -0.199, 0.097]}
+DANI PROFILE {0.025: [0.286, -0.13, 0.103], 0.075: [0.277, -0.096, 0.105], 0.125: [0.237, 0.009, 0.094], 0.175: [0.227, 0.017, 0.101], 0.225: [0.231, 0.011, 0.109], 0.275: [0.234, 0.003, 0.119], 0.325: [0.236, -0.005, 0.124], 0.375: [0.236, -0.009, 0.124], 0.425: [0.233, -0.017, 0.121], 0.475: [0.216, -0.035, 0.099], 0.525: [0.198, -0.05, 0.084], 0.575: [0.19, -0.061, 0.074], 0.625: [0.199, -0.071, 0.085], 0.675: [0.208, -0.083, 0.092], 0.725: [0.214, -0.094, 0.096], 0.775: [0.218, -0.103, 0.097], 0.825: [0.218, -0.106, 0.107], 0.875: [0.215, -0.106, 0.134], 0.925: [0.203, -0.103, 0.144], 0.975: [0.196, -0.109, 0.145], 1.025: [0.182, -0.118, 0.133], 1.075: [0.166, -0.119, 0.102], 1.125: [0.141, -0.116, 0.058], 1.175: [0.119, -0.115, 0.057], 1.225: [0.128, -0.12, 0.078], 1.275: [0.145, -0.145, 0.099], 1.325: [0.149, -0.145, 0.117], 1.375: [0.147, -0.136, 0.129], 1.425: [0.083, -0.092, 0.129]}
+HIDE source body part alexa_M_EYE
+HIDE source body part alexa_M_Head_Caruncle
+HIDE source body part alexa_M_Teeth
+HIDE source body part alexa_M_Body
+HIDE source body part alexa_M_Tongue
+HIDE source body part alexa_M_Head
+HIDE source body part alexa_M_MouthBag
+HIDE source body part alexa_M_transB_eyelash
+FIT alexa_M_Hair bbox mn=[-0.137, -0.096, 1.338] mx=[0.138, 0.209, 1.809]
+FIT alexa_M_Pierce bbox mn=[-0.075, 0.001, 1.598] mx=[0.084, 0.026, 1.639]
+FIT alexa_M_Jacket bbox mn=[-0.542, -0.221, 1.044] mx=[0.529, 0.18, 1.561]
+FIT alexa_M_Brassiere bbox mn=[-0.153, -0.179, 1.173] mx=[0.154, 0.13, 1.566]
+FIT alexa_M_L_Wrist bbox mn=[0.449, -0.052, 1.069] mx=[0.517, 0.019, 1.133]
+FIT alexa_M_R_Wrist bbox mn=[-0.517, -0.052, 1.069] mx=[-0.449, 0.019, 1.134]
+FIT alexa_M_Bottoms bbox mn=[-0.347, -0.244, 0.593] mx=[0.328, 0.229, 1.194]
+FIT alexa_M_Tights bbox mn=[-0.237, -0.116, 0.118] mx=[0.237, 0.151, 1.137]
+FIT alexa_M_L_Kneepad bbox mn=[0.057, -0.072, 0.409] mx=[0.233, 0.121, 0.584]
+FIT alexa_M_R_Kneepad bbox mn=[-0.233, -0.074, 0.409] mx=[-0.059, 0.121, 0.584]
+FIT alexa_M_Shoes bbox mn=[-0.298, -0.139, 0.005] mx=[0.298, 0.131, 0.468]
+WEIGHTS alexa_M_Hair: 43 Dani groups
+WEIGHTS alexa_M_Pierce: 8 Dani groups
+WEIGHTS alexa_M_Jacket: 31 Dani groups
+WEIGHTS alexa_M_Brassiere: 16 Dani groups
+WEIGHTS alexa_M_L_Wrist: 4 Dani groups
+WEIGHTS alexa_M_R_Wrist: 4 Dani groups
+WEIGHTS alexa_M_Bottoms: 11 Dani groups
+WEIGHTS alexa_M_Tights: 15 Dani groups
+WEIGHTS alexa_M_L_Kneepad: 2 Dani groups
+WEIGHTS alexa_M_R_Kneepad: 2 Dani groups
+WEIGHTS alexa_M_Shoes: 30 Dani groups
+RENDERED dani-alexa.png
+RENDERED dani-alexa-34.png
+RENDERED dani-alexa-face.png
+RENDERED dani-alexa-torso.png
+RENDERED dani-alexa-sleeve.png
+RENDERED dani-alexa-back.png
+DONE
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit

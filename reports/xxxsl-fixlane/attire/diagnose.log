@@ -1,0 +1,349 @@
+23:04:40 | INFO: Data are loaded, start creating Blender stuff
+23:04:40 | INFO: Blender create Mesh node dani_vega_body_mesh
+23:04:41 | INFO: Blender create Mesh node dani_vega_eyelashes_mesh
+23:04:41 | INFO: Blender create Mesh node dani_vega_eyelashes_g8_mesh
+23:04:41 | INFO: Blender create Mesh node dani_vega_hair_mesh
+23:04:41 | INFO: glTF import finished in 1.40s
+
+=== dani_vega.glb ===
+OBJ dani_vega type=ARMATURE parent=- loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(1.4549, 1.0101, 1.9088)
+  bones=329
+  BONE elbowPoleP.L head=[0.4486, -0.0115, 1.1342] tail=[0.6904, -0.0586, 0.8806] len=0.3536 parent=arm_parent.L
+  BONE upper_arm.L head=[0.1508, 0.0465, 1.4467] tail=[0.3203, 0.0487, 1.2689] len=0.2457 parent=arm_parent.L
+  BONE forearm.L head=[0.3203, 0.0487, 1.2689] tail=[0.4973, -0.0209, 1.0832] len=0.2658 parent=upper_arm.L
+  BONE hand.L head=[0.4973, -0.0209, 1.0832] tail=[0.6743, -0.0906, 0.8975] len=0.2658 parent=forearm.L
+  BONE hand0.L head=[0.4973, -0.0209, 1.0832] tail=[0.5037, -0.021, 1.0769] len=0.009 parent=hand.L
+  BONE elbowPoleP.R head=[-0.4486, -0.0116, 1.1342] tail=[-0.6905, -0.0587, 0.8804] len=0.3537 parent=arm_parent.R
+  BONE upper_arm.R head=[-0.1507, 0.0465, 1.4468] tail=[-0.3203, 0.0487, 1.2689] len=0.2457 parent=arm_parent.R
+  BONE forearm.R head=[-0.3203, 0.0487, 1.2689] tail=[-0.4973, -0.021, 1.0832] len=0.2659 parent=upper_arm.R
+  BONE hand.R head=[-0.4973, -0.021, 1.0832] tail=[-0.6743, -0.0908, 0.8974] len=0.2659 parent=forearm.R
+  BONE hand0.R head=[-0.4973, -0.021, 1.0832] tail=[-0.5038, -0.0211, 1.0769] len=0.0091 parent=hand.R
+  BONE DEF-spine head=[0.0, -0.0012, 1.0687] tail=[0.0, -0.0157, 1.1467] len=0.0793 parent=hip
+  BONE DEF-spine-1 head=[0.0, -0.0157, 1.1467] tail=[0.0, -0.0137, 1.2218] len=0.0751 parent=DEF-spine
+  BONE DEF-chest head=[0.0, -0.0137, 1.2218] tail=[0.0, 0.0196, 1.3449] len=0.1276 parent=DEF-spine-1
+  BONE DEF-chest-1 head=[0.0, 0.0221, 1.3538] tail=[0.0, 0.022, 1.4726] len=0.1188 parent=DEF-chest
+  BONE clavicle.L head=[0.0371, 0.0411, 1.4651] tail=[0.1521, 0.0481, 1.4686] len=0.1153 parent=DEF-chest-1
+  BONE elbowPoleA.L head=[0.4486, -0.0115, 1.1342] tail=[0.7465, -0.0695, 0.8217] len=0.4356 parent=armSocket.L
+  BONE clavicle.R head=[-0.037, 0.0411, 1.4651] tail=[-0.1521, 0.0481, 1.4686] len=0.1153 parent=DEF-chest-1
+  BONE elbowPoleA.R head=[-0.4486, -0.0116, 1.1342] tail=[-0.7466, -0.0696, 0.8216] len=0.4357 parent=armSocket.R
+  BONE neck head=[-0.0, 0.0403, 1.537] tail=[-0.0, 0.0349, 1.573] len=0.0364 parent=DEF-chest-1
+  BONE neck-1 head=[-0.0, 0.0241, 1.5696] tail=[-0.0, 0.0173, 1.615] len=0.0459 parent=neck
+  BONE head head=[-0.0, 0.0187, 1.6151] tail=[-0.0, 0.0183, 1.6477] len=0.0326 parent=neck-1
+  BONE neckhead head=[-0.0, 0.0403, 1.537] tail=[0.0, 0.0169, 1.6534] len=0.1188 parent=DEF-chest-1
+  BONE kneePoleP.L head=[0.1932, 0.0407, 0.184] tail=[0.2684, 0.0697, -0.3697] len=0.5595 parent=hip
+  BONE kneePoleP.R head=[-0.1932, 0.0407, 0.1839] tail=[-0.2683, 0.0697, -0.3694] len=0.5592 parent=hip
+  BONE thigh.L head=[0.0877, -0.0, 0.9612] tail=[0.1493, 0.014, 0.5074] len=0.4582 parent=leg_parent.L
+  BONE shin.L head=[0.1493, 0.014, 0.5074] tail=[0.2065, 0.0458, 0.0857] len=0.4268 parent=thigh.L
+  BONE foot.L head=[0.2065, 0.0458, 0.0857] tail=[0.2094, 0.0378, 0.082] len=0.0093 parent=shin.L
+  BONE toe.L head=[0.2472, -0.0699, 0.0325] tail=[0.2507, -0.08, 0.0301] len=0.011 parent=tarsal.L
+  BONE big_toe.01.L head=[0.2167, -0.0774, 0.0321] tail=[0.2257, -0.1002, 0.0246] len=0.0256 parent=toe.L
+  BONE big_toe.02.L head=[0.2245, -0.1009, 0.0254] tail=[0.2335, -0.1236, 0.018] len=0.0256 parent=big_toe.01.L
+  BONE small_toe_1.01.L head=[0.2394, -0.0786, 0.0362] tail=[0.247, -0.0977, 0.0281] len=0.0221 parent=toe.L
+  BONE small_toe_1.02.L head=[0.2464, -0.0988, 0.0307] tail=[0.254, -0.1179, 0.0225] len=0.0221 parent=small_toe_1.01.L
+  BONE small_toe_2.01.L head=[0.2546, -0.0762, 0.0375] tail=[0.2604, -0.0927, 0.029] len=0.0194 parent=toe.L
+  BONE small_toe_2.02.L head=[0.2599, -0.0938, 0.0314] tail=[0.2657, -0.1103, 0.0228] len=0.0194 parent=small_toe_2.01.L
+  BONE small_toe_3.01.L head=[0.2646, -0.0702, 0.0354] tail=[0.269, -0.0827, 0.0282] len=0.0151 parent=toe.L
+  BONE small_toe_3.02.L head=[0.2691, -0.0836, 0.0302] tail=[0.2735, -0.0962, 0.023] len=0.0151 parent=small_toe_3.01.L
+  BONE small_toe_4.01.L head=[0.2782, -0.0632, 0.0339] tail=[0.2807, -0.0728, 0.0281] len=0.0114 parent=toe.L
+  BONE small_toe_4.02.L head=[0.2806, -0.0736, 0.0298] tail=[0.283, -0.0832, 0.024] len=0.0114 parent=small_toe_4.01.L
+  BONE toe.marker.L head=[0.2632, -0.1159, 0.0325] tail=[0.2632, -0.1159, 0.0434] len=0.011 parent=toe.L
+  BONE thigh.R head=[-0.0877, -0.0, 0.961] tail=[-0.1493, 0.014, 0.5075] len=0.4579 parent=leg_parent.R
+  BONE shin.R head=[-0.1493, 0.014, 0.5075] tail=[-0.2066, 0.0458, 0.0856] len=0.4269 parent=thigh.R
+  BONE foot.R head=[-0.2066, 0.0458, 0.0856] tail=[-0.2094, 0.0378, 0.0819] len=0.0093 parent=shin.R
+  BONE toe.R head=[-0.2472, -0.0699, 0.0324] tail=[-0.2507, -0.08, 0.0301] len=0.011 parent=tarsal.R
+  BONE big_toe.01.R head=[-0.2167, -0.0774, 0.0321] tail=[-0.2257, -0.1002, 0.0246] len=0.0256 parent=toe.R
+  BONE big_toe.02.R head=[-0.2245, -0.1009, 0.0254] tail=[-0.2335, -0.1236, 0.018] len=0.0256 parent=big_toe.01.R
+  BONE small_toe_1.01.R head=[-0.2394, -0.0786, 0.0363] tail=[-0.247, -0.0977, 0.0281] len=0.0221 parent=toe.R
+  BONE small_toe_1.02.R head=[-0.2464, -0.0988, 0.0307] tail=[-0.254, -0.1179, 0.0225] len=0.0221 parent=small_toe_1.01.R
+  BONE small_toe_2.01.R head=[-0.2546, -0.0762, 0.0375] tail=[-0.2604, -0.0926, 0.029] len=0.0194 parent=toe.R
+  BONE small_toe_2.02.R head=[-0.2599, -0.0938, 0.0314] tail=[-0.2657, -0.1103, 0.0228] len=0.0194 parent=small_toe_2.01.R
+  BONE small_toe_3.01.R head=[-0.2646, -0.0702, 0.0354] tail=[-0.269, -0.0827, 0.0282] len=0.0151 parent=toe.R
+  BONE small_toe_3.02.R head=[-0.2691, -0.0836, 0.0302] tail=[-0.2735, -0.0962, 0.023] len=0.0151 parent=small_toe_3.01.R
+  BONE small_toe_4.01.R head=[-0.2782, -0.0632, 0.0339] tail=[-0.2807, -0.0728, 0.0281] len=0.0114 parent=toe.R
+  BONE small_toe_4.02.R head=[-0.2806, -0.0736, 0.0298] tail=[-0.283, -0.0832, 0.024] len=0.0114 parent=small_toe_4.01.R
+  BONE toe.marker.R head=[-0.2632, -0.1159, 0.0324] tail=[-0.2632, -0.1159, 0.0434] len=0.011 parent=toe.R
+  BONE MCH-spine head=[0.0, -0.0012, 1.0687] tail=[0.0, -0.0045, 1.0864] len=0.018 parent=hip
+  BONE spine head=[0.0, -0.0012, 1.0687] tail=[0.0, -0.0157, 1.1467] len=0.0793 parent=MCH-spine
+  BONE MCH-spine-1 head=[0.0, -0.0157, 1.1467] tail=[0.0, -0.0136, 1.226] len=0.0793 parent=spine
+  BONE spine-1 head=[0.0, -0.0157, 1.1467] tail=[0.0, -0.0137, 1.2218] len=0.0751 parent=MCH-spine-1
+  BONE MCH-chest head=[0.0, -0.0137, 1.2218] tail=[0.0, 0.0059, 1.2943] len=0.0751 parent=spine-1
+  BONE chest head=[0.0, -0.0137, 1.2218] tail=[0.0, 0.0221, 1.3538] len=0.1368 parent=MCH-chest
+  BONE MCH-chest-1 head=[0.0, 0.0221, 1.3538] tail=[0.0, 0.022, 1.4907] len=0.1368 parent=chest
+  BONE chest-1 head=[0.0, 0.0221, 1.3538] tail=[0.0, 0.022, 1.4907] len=0.1368 parent=MCH-chest-1
+  BONE pelvis head=[0.0, -0.017, 1.0702] tail=[0.0, -0.017, 0.9313] len=0.1388 parent=hip
+  BONE kneePoleA.L head=[0.1932, 0.0407, 0.184] tail=[0.2987, 0.0814, -0.5931] len=0.7853 parent=legSocket.L
+  BONE kneePoleA.R head=[-0.1932, 0.0407, 0.1839] tail=[-0.2987, 0.0814, -0.5931] len=0.7852 parent=legSocket.R
+OBJ dani_vega_body type=MESH parent=dani_vega loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(1.2432, 0.2947, 1.7768)
+  bbox mn=[-0.622, -0.15, 0.0087] mx=[0.6212, 0.1447, 1.7856] verts=20307 mats=['Torso-3', 'Face-3', 'Lips-3', 'Teeth-3', 'Legs-3', 'Arms-3', 'Pupils-3', 'EyeMoisture-4', 'Fingernails-3', 'Cornea-3', 'Irises-3', 'Sclera-3', 'Toenails-3', 'Genitalia-1', 'Anus-2'] vgroups=329 mods=[('ARMATURE', 'dani_vega')]
+  EVAL bbox mn=[-0.622, -0.15, 0.0087] mx=[0.6212, 0.1447, 1.7856]
+OBJ dani_vega_eyelashes type=MESH parent=dani_vega loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.1089, 0.0179, 0.0204)
+  bbox mn=[-0.0545, -0.0877, 1.6612] mx=[0.0545, -0.0698, 1.6816] verts=1128 mats=['7_Eyelashes_1_0_0.001-1'] vgroups=329 mods=[('ARMATURE', 'dani_vega')]
+  EVAL bbox mn=[-0.0545, -0.0877, 1.6612] mx=[0.0545, -0.0698, 1.6816]
+OBJ dani_vega_eyelashes_g8 type=MESH parent=dani_vega loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.1071, 0.0187, 0.0186)
+  bbox mn=[-0.0536, -0.0865, 1.6623] mx=[0.0536, -0.0679, 1.6809] verts=490 mats=['EyeMoisture-5', 'Eyelashes-1'] vgroups=329 mods=[('ARMATURE', 'dani_vega')]/home/hatch/workspace/xxxsl-fixlane/attire/diagnose.py:32: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if m.use_nodes:
+
+  EVAL bbox mn=[-0.0536, -0.0865, 1.6623] mx=[0.0536, -0.0679, 1.6809]
+OBJ dani_vega_hair_rig type=ARMATURE parent=dani_vega loc=(0.0, -1.637, 0.0385) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.1809, 0.2555, 1.8431)
+  bones=9
+OBJ dani_vega_hair type=MESH parent=dani_vega_hair_rig loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.184, 0.288, 0.3245)
+  bbox mn=[-0.0921, -0.0866, 1.4747] mx=[0.0919, 0.2014, 1.7992] verts=20285 mats=['27_Hair02_0.1_1_0.001-1', '7_HairBase_1_0_0.001-1'] vgroups=9 mods=[('ARMATURE', 'dani_vega_hair_rig')]
+  EVAL bbox mn=[-0.0921, -0.0866, 1.4747] mx=[0.0919, 0.2014, 1.7992]
+OBJ Icosphere type=MESH parent=- loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(1.9021, 2.0, 2.0)
+  bbox mn=[-0.9511, -1.0, -1.0] mx=[0.9511, 1.0, 1.0] verts=42 mats=[] vgroups=0 mods=[]
+  EVAL bbox mn=[-0.9511, -1.0, -1.0] mx=[0.9511, 1.0, 1.0]
+OBJ Icosphere.001 type=MESH parent=- loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(1.9021, 2.0, 2.0)
+  bbox mn=[-0.9511, -1.0, -1.0] mx=[0.9511, 1.0, 1.0] verts=42 mats=[] vgroups=0 mods=[]
+  EVAL bbox mn=[-0.9511, -1.0, -1.0] mx=[0.9511, 1.0, 1.0]
+IMAGES [('Arms-C', (4096, 4096)), ('C_BG_DEF_Default_Hair_01_Clip_C', (2048, 2048)), ('C_BG_DEF_Default_Hair_01_Clip_N', (2048, 2048)), ('dani_vega_gens_diffuse', (2048, 2048)), ('Eye-1', (2048, 2048)), ('Face-C', (4096, 4096)), ('G8_1FEyelashesO', (1024, 1024)), ('G8FBaseMouthMapD_1005', (2048, 2048)), ('GensMapNM_Default_1009', (2048, 2048)), ('Legs-C', (4096, 4096)), ('SW_Toulouse_06B', (750, 750)), ('Torso-C', (4096, 4096))]
+MAT 27_Hair02_0.1_1_0.001-1 nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'FRAME', 'MATH', 'MATH', 'C_BG_DEF_Default_Hair_01_Clip_C', 'NORMAL_MAP', 'C_BG_DEF_Default_Hair_01_Clip_N'] blend=HASHED alpha=DITHERED
+MAT 7_Eyelashes_1_0_0.001-1 nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'FRAME', 'MATH', 'MATH', 'G8_1FEyelashesO'] blend=HASHED alpha=DITHERED
+MAT 7_HairBase_1_0_0.001-1 nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'FRAME', 'MATH', 'MATH', 'SW_Toulouse_06B'] blend=HASHED alpha=DITHERED
+MAT Anus-2 nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'dani_vega_gens_diffuse', 'UVMAP', 'NORMAL_MAP', 'GensMapNM_Default_1009', 'UVMAP'] blend=HASHED alpha=DITHERED
+MAT Arms-3 nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'Arms-C'] blend=HASHED alpha=DITHERED
+MAT Cornea-3 nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL'] blend=BLEND alpha=BLENDED
+MAT Eyelashes-1 nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL'] blend=HASHED alpha=DITHERED
+MAT EyeMoisture-4 nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL'] blend=BLEND alpha=BLENDED
+MAT EyeMoisture-5 nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL'] blend=HASHED alpha=DITHERED
+MAT Face-3 nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'Face-C'] blend=HASHED alpha=DITHERED
+MAT Fingernails-3 nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'Arms-C'] blend=HASHED alpha=DITHERED
+MAT Genitalia-1 nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'dani_vega_gens_diffuse', 'UVMAP', 'NORMAL_MAP', 'GensMapNM_Default_1009', 'UVMAP'] blend=HASHED alpha=DITHERED
+MAT Irises-3 nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'Eye-1'] blend=HASHED alpha=DITHERED
+MAT Legs-3 nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'Legs-C'] blend=HASHED alpha=DITHERED
+MAT Lips-3 nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'Face-C'] blend=HASHED alpha=DITHERED
+MAT Pupils-3 nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'Eye-1'] blend=HASHED alpha=DITHERED
+MAT Sclera-3 nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'Eye-1'] blend=HASHED alpha=DITHERED
+MAT Teeth-3 nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'G8FBaseMouthMapD_1005'] blend=HASHED alpha=DITHERED
+MAT Toenails-3 nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'Legs-C'] blend=HASHED alpha=DITHERED
+MAT Torso-3 nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'Torso-C'] blend=HASHED alpha=DITHERED
+23:04:43 | INFO: Data are loaded, start creating Blender stuff
+23:04:43 | INFO: Blender create Mesh node M_EYE
+23:04:43 | INFO: Blender create Mesh node M_Head_Caruncle
+23:04:43 | INFO: Blender create Mesh node M_Teeth
+23:04:43 | INFO: Blender create Mesh node M_Body
+23:04:43 | INFO: Blender create Mesh node M_Tongue
+23:04:43 | INFO: Blender create Mesh node M_Head
+23:04:43 | INFO: Blender create Mesh node M_MouthBag
+23:04:43 | INFO: Blender create Mesh node M_transB_eyelash
+23:04:43 | INFO: Blender create Mesh node M_Hair
+23:04:43 | INFO: Blender create Mesh node M_Pierce
+23:04:43 | INFO: Blender create Mesh node M_Jacket
+23:04:43 | INFO: Blender create Mesh node M_Brassiere
+23:04:44 | INFO: Blender create Mesh node M_L_Wrist
+23:04:44 | INFO: Blender create Mesh node M_R_Wrist
+23:04:44 | INFO: Blender create Mesh node M_Bottoms
+23:04:44 | INFO: Blender create Mesh node M_Tights
+23:04:44 | INFO: Blender create Mesh node M_L_Kneepad
+23:04:44 | INFO: Blender create Mesh node M_R_Kneepad
+23:04:44 | INFO: Blender create Mesh node M_Shoes
+23:04:44 | INFO: glTF import finished in 0.78s
+
+=== alexa_attire.glb ===
+OBJ Armature type=ARMATURE parent=- loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(1.6717, 0.4101, 1.9337)
+  bones=176
+  BONE J_FootIK_R head=[0.0, 0.0, 0.0] tail=[0.0, 0.0, 1.087] len=1.087 parent=J_Root
+  BONE J_FootIK_L head=[0.0, 0.0, 0.0] tail=[0.0, 0.0, 1.087] len=1.087 parent=J_Root
+  BONE J_Hips head=[0.0, 0.0, 1.087] tail=[0.0654, -0.0, 1.087] len=0.0654 parent=J_Root
+  BONE J_Spine1 head=[0.0, -0.0, 1.1524] tail=[0.1349, -0.0, 1.1524] len=0.1349 parent=J_Hips
+  BONE J_Spine2 head=[-0.0, -0.0, 1.2874] tail=[0.1216, -0.0, 1.2874] len=0.1216 parent=J_Spine1
+  BONE J_Chest head=[-0.0, 0.0188, 1.421] tail=[0.1269, 0.0188, 1.421] len=0.1269 parent=J_Spine2
+  BONE J_Neck head=[0.0, 0.0188, 1.6469] tail=[0.067, 0.0188, 1.6469] len=0.067 parent=J_Chest
+  BONE J_Head head=[0.0, -0.0207, 1.7764] tail=[0.0336, -0.0207, 1.7764] len=0.0336 parent=J_Neck
+  BONE H_Neck_L_2 head=[0.0474, 0.0055, 1.7612] tail=[0.0142, 0.0055, 1.7658] len=0.0336 parent=J_Head
+  BONE H_Neck_R_2 head=[-0.0474, 0.0055, 1.7612] tail=[-0.0807, 0.0055, 1.7567] len=0.0336 parent=J_Head
+  BONE H_Neck_tw head=[0.0, -0.0008, 1.7111] tail=[0.067, -0.0008, 1.7111] len=0.067 parent=J_Neck
+  BONE J_Clavicle_L head=[0.0231, -0.0621, 1.5831] tail=[0.0482, -0.0533, 1.7434] len=0.1625 parent=J_Chest
+  BONE J_Shoulder_L head=[0.17, -0.0, 1.5519] tail=[0.188, 0.0001, 1.6196] len=0.07 parent=J_Clavicle_L
+  BONE J_Elbow_L head=[0.4425, -0.0011, 1.4794] tail=[0.4675, -0.0009, 1.5734] len=0.0973 parent=J_Shoulder_L
+  BONE J_Wrist_L head=[0.6973, -0.0982, 1.4117] tail=[0.7059, -0.0741, 1.4094] len=0.0258 parent=J_Elbow_L
+  BONE H_Elbow_L_tw01 head=[0.5307, -0.0347, 1.456] tail=[0.5558, -0.0346, 1.55] len=0.0973 parent=J_Elbow_L
+  BONE H_Elbow_L_tw02 head=[0.6164, -0.0674, 1.4332] tail=[0.6414, -0.0672, 1.5273] len=0.0973 parent=J_Elbow_L
+  BONE J_Clavicle_R head=[-0.0231, -0.0621, 1.5831] tail=[0.0021, -0.0709, 1.4228] len=0.1625 parent=J_Chest
+  BONE J_Shoulder_R head=[-0.17, -0.0, 1.5519] tail=[-0.152, -0.0001, 1.4843] len=0.07 parent=J_Clavicle_R
+  BONE J_Elbow_R head=[-0.4425, -0.0011, 1.4794] tail=[-0.4174, -0.0013, 1.3854] len=0.0973 parent=J_Shoulder_R
+  BONE J_Wrist_R head=[-0.6973, -0.0982, 1.4117] tail=[-0.6887, -0.1224, 1.4141] len=0.0258 parent=J_Elbow_R
+  BONE H_Elbow_R_tw01 head=[-0.5307, -0.0347, 1.456] tail=[-0.5057, -0.0349, 1.3619] len=0.0973 parent=J_Elbow_R
+  BONE H_Elbow_R_tw02 head=[-0.6164, -0.0674, 1.4332] tail=[-0.5913, -0.0675, 1.3392] len=0.0973 parent=J_Elbow_R
+  BONE H_Neck_L_1 head=[0.0267, -0.052, 1.6098] tail=[0.1525, -0.052, 1.5926] len=0.1269 parent=J_Chest
+  BONE H_Neck_R_1 head=[-0.0267, -0.052, 1.6098] tail=[0.099, -0.052, 1.627] len=0.1269 parent=J_Chest
+  BONE J_Knee_L head=[0.1449, -0.0145, 0.5816] tail=[0.1076, -0.0146, 0.5783] len=0.0375 parent=J_Leg_L
+  BONE J_Foot_L head=[0.1871, 0.0025, 0.0989] tail=[0.0652, 0.0022, 0.0882] len=0.1223 parent=J_Knee_L
+  BONE J_Toe_L head=[0.1927, -0.1034, 0.038] tail=[0.0533, -0.1038, 0.0258] len=0.14 parent=J_Foot_L
+  BONE H_Foot_L head=[0.1871, 0.0025, 0.0989] tail=[0.0652, 0.0022, 0.0882] len=0.1223 parent=J_Knee_L
+  BONE H_Toe_L head=[0.1927, -0.1034, 0.038] tail=[0.0533, -0.1038, 0.0258] len=0.14 parent=H_Foot_L
+  BONE H_Knee_Lower_L head=[0.1452, -0.0519, 0.5803] tail=[0.1078, -0.052, 0.577] len=0.0375 parent=J_Knee_L
+  BONE H_Knee_Upper_L head=[0.143, -0.0563, 0.605] tail=[-0.128, -0.0571, 0.5813] len=0.272 parent=J_Leg_L
+  BONE J_Knee_R head=[-0.1449, -0.0145, 0.5816] tail=[-0.1822, -0.0143, 0.5848] len=0.0375 parent=J_Leg_R
+  BONE J_Foot_R head=[-0.1871, 0.0025, 0.0989] tail=[-0.3089, 0.0029, 0.1096] len=0.1223 parent=J_Knee_R
+  BONE J_Toe_R head=[-0.1927, -0.1034, 0.038] tail=[-0.3322, -0.103, 0.0502] len=0.14 parent=J_Foot_R
+  BONE H_Foot_R head=[-0.1871, 0.0025, 0.0989] tail=[-0.3089, 0.0029, 0.1096] len=0.1223 parent=J_Knee_R
+  BONE H_Toe_R head=[-0.1927, -0.1034, 0.038] tail=[-0.3322, -0.103, 0.0502] len=0.14 parent=H_Foot_R
+  BONE H_Knee_Lower_R head=[-0.1452, -0.0519, 0.5803] tail=[-0.1825, -0.0518, 0.5835] len=0.0375 parent=J_Knee_R
+  BONE H_Knee_Upper_R head=[-0.143, -0.0563, 0.605] tail=[-0.414, -0.0555, 0.6287] len=0.272 parent=J_Leg_R
+OBJ M_EYE type=MESH parent=Armature loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.1092, 0.0268, 0.0352)
+  bbox mn=[-0.0535, -0.1275, 1.7893] mx=[0.0557, -0.1007, 1.8245] verts=626 mats=['jm_eye'] vgroups=175 mods=[('ARMATURE', 'Armature')]
+  EVAL bbox mn=[-0.0535, -0.1275, 1.7893] mx=[0.0557, -0.1007, 1.8245]
+OBJ M_Head_Caruncle type=MESH parent=Armature loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.1109, 0.0174, 0.0151)
+  bbox mn=[-0.0548, -0.1293, 1.7976] mx=[0.056, -0.1118, 1.8127] verts=446 mats=['jm_head_caruncle'] vgroups=175 mods=[('ARMATURE', 'Armature')]
+  EVAL bbox mn=[-0.0548, -0.1293, 1.7976] mx=[0.056, -0.1118, 1.8127]
+OBJ M_Teeth type=MESH parent=Armature loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.0706, 0.0851, 0.0485)
+  bbox mn=[-0.0366, -0.1342, 1.7033] mx=[0.0341, -0.0491, 1.7518] verts=4700 mats=['jm_teeth_flat'] vgroups=175 mods=[('ARMATURE', 'Armature')]
+  EVAL bbox mn=[-0.0366, -0.1342, 1.7033] mx=[0.0341, -0.0491, 1.7518]
+OBJ M_Body type=MESH parent=Armature loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(1.6166, 0.3435, 1.6381)
+  bbox mn=[-0.8083, -0.1987, 0.0062] mx=[0.8083, 0.1448, 1.6442] verts=12699 mats=['jm_body'] vgroups=175 mods=[('ARMATURE', 'Armature')]
+  EVAL bbox mn=[-0.8083, -0.1987, 0.0062] mx=[0.8083, 0.1448, 1.6442]
+OBJ M_Tongue type=MESH parent=Armature loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.043, 0.0555, 0.0138)
+  bbox mn=[-0.0228, -0.1289, 1.721] mx=[0.0203, -0.0734, 1.7348] verts=341 mats=['jm_tongue_flat'] vgroups=175 mods=[('ARMATURE', 'Armature')]
+  EVAL bbox mn=[-0.0228, -0.1289, 1.721] mx=[0.0203, -0.0734, 1.7348]
+OBJ M_Head type=MESH parent=Armature loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.2368, 0.2512, 0.3786)
+  bbox mn=[-0.1184, -0.1664, 1.5606] mx=[0.1184, 0.0848, 1.9392] verts=4035 mats=['jm_head'] vgroups=175 mods=[('ARMATURE', 'Armature')]
+  EVAL bbox mn=[-0.1184, -0.1664, 1.5606] mx=[0.1184, 0.0848, 1.9392]
+OBJ M_MouthBag type=MESH parent=Armature loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.0808, 0.0916, 0.0514)
+  bbox mn=[-0.0415, -0.1401, 1.7027] mx=[0.0393, -0.0485, 1.7541] verts=352 mats=['jm_mouthbag_flat'] vgroups=175 mods=[('ARMATURE', 'Armature')]
+  EVAL bbox mn=[-0.0415, -0.1401, 1.7027] mx=[0.0393, -0.0485, 1.7541]
+OBJ M_transB_eyelash type=MESH parent=Armature loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.1249, 0.0307, 0.0245)
+  bbox mn=[-0.0626, -0.1425, 1.7954] mx=[0.0623, -0.1118, 1.8199] verts=455 mats=['jm_eyelash'] vgroups=175 mods=[('ARMATURE', 'Armature')]
+  EVAL bbox mn=[-0.0626, -0.1425, 1.7954] mx=[0.0623, -0.1118, 1.8199]
+OBJ M_Hair type=MESH parent=Armature loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.3438, 0.3589, 0.5581)
+  bbox mn=[-0.1708, -0.1534, 1.4026] mx=[0.1729, 0.2056, 1.9608] verts=11026 mats=['jm_hair_flat'] vgroups=175 mods=[('ARMATURE', 'Armature')]
+  EVAL bbox mn=[-0.1708, -0.1534, 1.4026] mx=[0.1729, 0.2056, 1.9608]
+OBJ M_Pierce type=MESH parent=Armature loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.1985, 0.0296, 0.0505)
+  bbox mn=[-0.0937, -0.0385, 1.748] mx=[0.1049, -0.0089, 1.7986] verts=594 mats=['jm_pierce'] vgroups=175 mods=[('ARMATURE', 'Armature')]
+  EVAL bbox mn=[-0.0937, -0.0385, 1.748] mx=[0.1049, -0.0089, 1.7986]
+OBJ M_Jacket type=MESH parent=Armature loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(1.4667, 0.4535, 0.6012)
+  bbox mn=[-0.7411, -0.2688, 1.0858] mx=[0.7256, 0.1848, 1.687] verts=5847 mats=['jm_jacket'] vgroups=175 mods=[('ARMATURE', 'Armature')]
+  EVAL bbox mn=[-0.7411, -0.2688, 1.0858] mx=[0.7256, 0.1848, 1.687]
+OBJ M_Brassiere type=MESH parent=Armature loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.3766, 0.3293, 0.4797)
+  bbox mn=[-0.1878, -0.2256, 1.2156] mx=[0.1888, 0.1037, 1.6952] verts=3383 mats=['jm_brassiere'] vgroups=175 mods=[('ARMATURE', 'Armature')]
+  EVAL bbox mn=[-0.1878, -0.2256, 1.2156] mx=[0.1888, 0.1037, 1.6952]
+OBJ M_L_Wrist type=MESH parent=Armature loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.0785, 0.0795, 0.0586)
+  bbox mn=[0.636, -0.1318, 1.3906] mx=[0.7145, -0.0523, 1.4491] verts=251 mats=['jm_l_wrist'] vgroups=175 mods=[('ARMATURE', 'Armature')]
+  EVAL bbox mn=[0.636, -0.1318, 1.3906] mx=[0.7145, -0.0523, 1.4491]
+OBJ M_R_Wrist type=MESH parent=Armature loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.0782, 0.0797, 0.0587)
+  bbox mn=[-0.7145, -0.1319, 1.3906] mx=[-0.6363, -0.0522, 1.4493] verts=251 mats=['jm_r_wrist'] vgroups=175 mods=[('ARMATURE', 'Armature')]
+  EVAL bbox mn=[-0.7145, -0.1319, 1.3906] mx=[-0.6363, -0.0522, 1.4493]
+OBJ M_Bottoms type=MESH parent=Armature loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.6495, 0.4909, 0.5749)
+  bbox mn=[-0.3336, -0.2613, 0.6643] mx=[0.3159, 0.2296, 1.2392] verts=3797 mats=['jm_bottoms'] vgroups=175 mods=[('ARMATURE', 'Armature')]
+  EVAL bbox mn=[-0.3336, -0.2613, 0.6643] mx=[0.3159, 0.2296, 1.2392]
+OBJ M_Tights type=MESH parent=Armature loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.4497, 0.3018, 1.0396)
+  bbox mn=[-0.2248, -0.152, 0.1352] mx=[0.2249, 0.1498, 1.1747] verts=4138 mats=['jm_tights'] vgroups=175 mods=[('ARMATURE', 'Armature')]
+  EVAL bbox mn=[-0.2248, -0.152, 0.1352] mx=[0.2249, 0.1498, 1.1747]
+OBJ M_L_Kneepad type=MESH parent=Armature loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.1564, 0.1608, 0.1861)
+  bbox mn=[0.057, -0.0876, 0.4697] mx=[0.2134, 0.0732, 0.6557] verts=646 mats=['jm_l_kneepad'] vgroups=175 mods=[('ARMATURE', 'Armature')]
+  EVAL bbox mn=[0.057, -0.0876, 0.4697] mx=[0.2134, 0.0732, 0.6557]
+OBJ M_R_Kneepad type=MESH parent=Armature loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.1552, 0.1624, 0.1868)
+  bbox mn=[-0.2135, -0.0891, 0.4691] mx=[-0.0583, 0.0733, 0.6558] verts=595 mats=['jm_r_kneepad'] vgroups=175 mods=[('ARMATURE', 'Armature')]
+  EVAL bbox mn=[-0.2135, -0.0891, 0.4691] mx=[-0.0583, 0.0733, 0.6558]
+OBJ M_Shoes type=MESH parent=Armature loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.5387, 0.2865, 0.5374)
+  bbox mn=[-0.2693, -0.1933, 0.0002] mx=[0.2694, 0.0932, 0.5377] verts=4907 mats=['jm_shoes'] vgroups=175 mods=[('ARMATURE', 'Armature')]
+  EVAL bbox mn=[-0.2693, -0.1933, 0.0002] mx=[0.2694, 0.0932, 0.5377]
+OBJ Icosphere type=MESH parent=- loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(1.9021, 2.0, 2.0)
+  bbox mn=[-0.9511, -1.0, -1.0] mx=[0.9511, 1.0, 1.0] verts=42 mats=[] vgroups=0 mods=[]
+  EVAL bbox mn=[-0.9511, -1.0, -1.0] mx=[0.9511, 1.0, 1.0]
+IMAGES [('body_color', (2048, 1024)), ('bottoms_color', (1024, 1024)), ('brassiere_color', (1024, 1024)), ('eye_color', (256, 256)), ('eyelash_color', (512, 256)), ('head_caruncle_color', (1024, 1024)), ('jacket_color', (1024, 1024)), ('l_kneepad_color', (512, 512)), ('l_wrist_color', (256, 128)), ('pierce_color', (512, 512)), ('r_kneepad_color', (512, 512)), ('r_wrist_color', (256, 128)), ('shoes_color', (1024, 1024)), ('tights_color', (1024, 1024))]
+MAT jm_body nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'body_color'] blend=HASHED alpha=DITHERED
+MAT jm_bottoms nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'FRAME', 'MATH', 'MATH', 'bottoms_color'] blend=HASHED alpha=DITHERED
+MAT jm_brassiere nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'brassiere_color'] blend=HASHED alpha=DITHERED
+MAT jm_eye nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'eye_color'] blend=HASHED alpha=DITHERED
+MAT jm_eyelash nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'FRAME', 'MATH', 'MATH', 'eyelash_color'] blend=HASHED alpha=DITHERED
+MAT jm_hair_flat nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL'] blend=HASHED alpha=DITHERED
+MAT jm_head nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'head_caruncle_color'] blend=HASHED alpha=DITHERED
+MAT jm_head_caruncle nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'head_caruncle_color'] blend=HASHED alpha=DITHERED
+MAT jm_jacket nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'jacket_color'] blend=HASHED alpha=DITHERED
+MAT jm_l_kneepad nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'l_kneepad_color'] blend=HASHED alpha=DITHERED
+MAT jm_l_wrist nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'l_wrist_color'] blend=HASHED alpha=DITHERED
+MAT jm_mouthbag_flat nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL'] blend=HASHED alpha=DITHERED
+MAT jm_pierce nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'FRAME', 'MATH', 'MATH', 'pierce_color'] blend=HASHED alpha=DITHERED
+MAT jm_r_kneepad nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'r_kneepad_color'] blend=HASHED alpha=DITHERED
+MAT jm_r_wrist nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'r_wrist_color'] blend=HASHED alpha=DITHERED
+MAT jm_shoes nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'shoes_color'] blend=HASHED alpha=DITHERED
+MAT jm_teeth_flat nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL'] blend=HASHED alpha=DITHERED
+MAT jm_tights nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'tights_color'] blend=HASHED alpha=DITHERED
+MAT jm_tongue_flat nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL'] blend=HASHED alpha=DITHERED
+23:04:44 | INFO: Data are loaded, start creating Blender stuff
+23:04:44 | INFO: Blender create Mesh node M_Pierce
+23:04:44 | INFO: Blender create Mesh node M_Tights
+23:04:44 | INFO: Blender create Mesh node M_Brassiere
+23:04:44 | INFO: Blender create Mesh node M_Shoes
+23:04:44 | INFO: Blender create Mesh node M_Jacket
+23:04:44 | INFO: Blender create Mesh node M_Hair
+23:04:44 | INFO: Blender create Mesh node M_Hair_SC_NoBraids
+23:04:44 | INFO: glTF import finished in 0.36s
+
+=== bianca_attire.glb ===
+OBJ bianca_belair_2019 type=ARMATURE parent=- loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(2.3956, 0.7741, 2.3038)
+  bones=232
+  BONE J_FootIK_R head=[0.0, 0.0, 0.0] tail=[0.0, 0.0, 1.087] len=1.087 parent=J_Root
+  BONE J_FootIK_L head=[0.0, 0.0, 0.0] tail=[0.0, 0.0, 1.087] len=1.087 parent=J_Root
+  BONE J_Hips head=[0.0, 0.0, 1.087] tail=[-0.0654, 0.0, 1.087] len=0.0654 parent=J_Root
+  BONE J_Spine1 head=[0.0, -0.0, 1.0216] tail=[-0.1349, -0.0, 1.0216] len=0.1349 parent=J_Hips
+  BONE J_Spine2 head=[0.0, -0.0, 0.8867] tail=[-0.1216, -0.0, 0.8867] len=0.1216 parent=J_Spine1
+  BONE J_Chest head=[0.0, 0.0188, 0.7531] tail=[-0.1269, 0.0188, 0.7531] len=0.1269 parent=J_Spine2
+  BONE J_Neck head=[0.0, 0.0188, 0.5271] tail=[-0.067, 0.0188, 0.5271] len=0.067 parent=J_Chest
+  BONE J_Head head=[0.0, -0.0207, 0.3977] tail=[-0.044, -0.0207, 0.3977] len=0.044 parent=J_Neck
+  BONE H_Neck_L_2 head=[-0.0474, 0.0055, 0.4128] tail=[-0.0038, 0.0034, 0.4073] len=0.044 parent=J_Head
+  BONE H_Neck_R_2 head=[0.0474, 0.0055, 0.4128] tail=[0.0911, 0.0076, 0.4184] len=0.044 parent=J_Head
+  BONE H_Neck_tw head=[0.0, -0.0008, 0.463] tail=[-0.067, -0.0008, 0.463] len=0.067 parent=J_Neck
+  BONE J_Clavicle_L head=[-0.0231, -0.0621, 0.591] tail=[-0.0542, -0.0115, 0.7422] len=0.1625 parent=J_Chest
+  BONE J_Shoulder_L head=[0.1361, -0.0358, 0.61] tail=[0.1305, -0.0217, 0.6783] len=0.07 parent=J_Clavicle_L
+  BONE J_Elbow_L head=[0.4082, -0.1007, 0.6458] tail=[0.4004, -0.081, 0.7408] len=0.0973 parent=J_Shoulder_L
+  BONE J_Wrist_L head=[0.639, -0.2529, 0.6964] tail=[0.6535, -0.2319, 0.6933] len=0.0258 parent=J_Elbow_L
+  BONE H_Elbow_L_tw01 head=[0.4881, -0.1534, 0.6634] tail=[0.4803, -0.1337, 0.7583] len=0.0973 parent=J_Elbow_L
+  BONE H_Elbow_L_tw02 head=[0.5657, -0.2045, 0.6804] tail=[0.5579, -0.1848, 0.7753] len=0.0973 parent=J_Elbow_L
+  BONE J_Clavicle_R head=[0.0231, -0.0621, 0.591] tail=[-0.0081, -0.1127, 0.4397] len=0.1625 parent=J_Chest
+  BONE J_Shoulder_R head=[-0.1361, -0.0358, 0.61] tail=[-0.1418, -0.05, 0.5417] len=0.07 parent=J_Clavicle_R
+  BONE J_Elbow_R head=[-0.4082, -0.1007, 0.6458] tail=[-0.416, -0.1204, 0.5509] len=0.0973 parent=J_Shoulder_R
+  BONE J_Wrist_R head=[-0.639, -0.2529, 0.6964] tail=[-0.6244, -0.2739, 0.6996] len=0.0258 parent=J_Elbow_R
+  BONE H_Elbow_R_tw01 head=[-0.4881, -0.1534, 0.6634] tail=[-0.4959, -0.1731, 0.5684] len=0.0973 parent=J_Elbow_R
+  BONE H_Elbow_R_tw02 head=[-0.5657, -0.2045, 0.6804] tail=[-0.5735, -0.2242, 0.5854] len=0.0973 parent=J_Elbow_R
+  BONE H_Neck_L_1 head=[-0.0267, -0.052, 0.5642] tail=[-0.1525, -0.058, 0.5803] len=0.1269 parent=J_Chest
+  BONE H_Neck_R_1 head=[0.0267, -0.052, 0.5642] tail=[-0.099, -0.0459, 0.5482] len=0.1269 parent=J_Chest
+  BONE J_Knee_L head=[-0.145, 0.0157, 1.5925] tail=[-0.1077, 0.0159, 1.5958] len=0.0375 parent=J_Leg_L
+  BONE J_Foot_L head=[-0.1873, 0.0661, 2.0728] tail=[-0.0655, 0.0669, 2.0835] len=0.1223 parent=J_Knee_L
+  BONE J_Toe_L head=[-0.1927, -0.0353, 2.141] tail=[-0.0532, -0.0345, 2.1532] len=0.14 parent=J_Foot_L
+  BONE H_Foot_L head=[-0.1873, 0.0661, 2.0728] tail=[-0.0655, 0.0669, 2.0835] len=0.1223 parent=J_Knee_L
+  BONE H_Toe_L head=[-0.1927, -0.0353, 2.141] tail=[-0.0532, -0.0345, 2.1532] len=0.14 parent=H_Foot_L
+  BONE H_Knee_Lower_L head=[-0.1451, -0.0215, 1.5964] tail=[-0.1078, -0.0213, 1.5997] len=0.0375 parent=J_Knee_L
+  BONE H_Knee_Upper_L head=[-0.1429, -0.0277, 1.572] tail=[0.128, -0.026, 1.5958] len=0.272 parent=J_Leg_L
+  BONE J_Knee_R head=[0.145, 0.0157, 1.5925] tail=[0.1823, 0.0155, 1.5892] len=0.0375 parent=J_Leg_R
+  BONE J_Foot_R head=[0.1873, 0.0661, 2.0728] tail=[0.3092, 0.0654, 2.0621] len=0.1223 parent=J_Knee_R
+  BONE J_Toe_R head=[0.1927, -0.0353, 2.141] tail=[0.3321, -0.0362, 2.1288] len=0.14 parent=J_Foot_R
+  BONE H_Foot_R head=[0.1873, 0.0661, 2.0728] tail=[0.3092, 0.0654, 2.0621] len=0.1223 parent=J_Knee_R
+  BONE H_Toe_R head=[0.1927, -0.0353, 2.141] tail=[0.3321, -0.0362, 2.1288] len=0.14 parent=H_Foot_R
+  BONE H_Knee_Lower_R head=[0.1451, -0.0215, 1.5964] tail=[0.1824, -0.0218, 1.5931] len=0.0375 parent=J_Knee_R
+  BONE H_Knee_Upper_R head=[0.1429, -0.0277, 1.572] tail=[0.4139, -0.0293, 1.5483] len=0.272 parent=J_Leg_R
+OBJ M_Pierce type=MESH parent=bianca_belair_2019 loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.1848, 0.071, 0.0741)
+  bbox mn=[-0.0924, -0.0617, 1.6867] mx=[0.0924, 0.0093, 1.7609] verts=204 mats=['jm_pierce'] vgroups=232 mods=[('ARMATURE', 'bianca_belair_2019')]
+  EVAL bbox mn=[-0.0924, -0.0617, 1.6867] mx=[0.0924, 0.0093, 1.7609]
+OBJ M_Tights type=MESH parent=bianca_belair_2019 loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.472, 0.3116, 1.0509)
+  bbox mn=[-0.2361, -0.1463, 0.1534] mx=[0.2359, 0.1653, 1.2044] verts=3359 mats=['jm_tights'] vgroups=232 mods=[('ARMATURE', 'bianca_belair_2019')]
+  EVAL bbox mn=[-0.2361, -0.1463, 0.1534] mx=[0.2359, 0.1653, 1.2044]
+OBJ M_Brassiere type=MESH parent=bianca_belair_2019 loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.3885, 0.2879, 0.3936)
+  bbox mn=[-0.1943, -0.1744, 1.3039] mx=[0.1941, 0.1136, 1.6975] verts=1805 mats=['jm_brassiere'] vgroups=232 mods=[('ARMATURE', 'bianca_belair_2019')]
+  EVAL bbox mn=[-0.1943, -0.1744, 1.3039] mx=[0.1941, 0.1136, 1.6975]
+OBJ M_Shoes type=MESH parent=bianca_belair_2019 loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.5397, 0.3008, 0.4606)
+  bbox mn=[-0.2698, -0.1955, -0.0] mx=[0.2698, 0.1053, 0.4605] verts=4115 mats=['jm_shoes'] vgroups=232 mods=[('ARMATURE', 'bianca_belair_2019')]
+  EVAL bbox mn=[-0.2698, -0.1955, -0.0] mx=[0.2698, 0.1053, 0.4605]
+OBJ M_Jacket type=MESH parent=bianca_belair_2019 loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(1.4406, 0.3153, 0.4434)
+  bbox mn=[-0.7204, -0.1946, 1.2352] mx=[0.7202, 0.1206, 1.6786] verts=5189 mats=['jm_jacket'] vgroups=232 mods=[('ARMATURE', 'bianca_belair_2019')]
+  EVAL bbox mn=[-0.7204, -0.1946, 1.2352] mx=[0.7202, 0.1206, 1.6786]
+OBJ M_Hair type=MESH parent=bianca_belair_2019 loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.2003, 0.3898, 1.5771)
+  bbox mn=[-0.1021, -0.1381, 0.4338] mx=[0.0983, 0.2516, 2.0108] verts=9188 mats=['jm_hair_flat'] vgroups=232 mods=[('ARMATURE', 'bianca_belair_2019')]
+  EVAL bbox mn=[-0.1021, -0.1381, 0.4338] mx=[0.0983, 0.2516, 2.0108]
+OBJ M_Hair_SC_NoBraids type=MESH parent=bianca_belair_2019 loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(0.2003, 0.2325, 0.4131)
+  bbox mn=[-0.1021, -0.1381, 1.5315] mx=[0.0983, 0.0944, 1.9446] verts=5488 mats=['jm_hair_sc_nobraids_flat'] vgroups=232 mods=[('ARMATURE', 'bianca_belair_2019')]
+  EVAL bbox mn=[-0.1021, -0.1381, 1.5315] mx=[0.0983, 0.0944, 1.9446]
+OBJ Icosphere type=MESH parent=- loc=(0.0, 0.0, 0.0) scale=(1.0, 1.0, 1.0) rot=(0.0, 0.0, 0.0) dims=(1.9021, 2.0, 2.0)
+  bbox mn=[-0.9511, -1.0, -1.0] mx=[0.9511, 1.0, 1.0] verts=42 mats=[] vgroups=0 mods=[]
+  EVAL bbox mn=[-0.9511, -1.0, -1.0] mx=[0.9511, 1.0, 1.0]
+IMAGES [('brassiere_color', (1024, 1024)), ('jacket_color', (1024, 1024)), ('pierce_color', (256, 256)), ('shoes_color', (1024, 1024)), ('tights_color', (1024, 1024))]
+MAT jm_brassiere nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'brassiere_color'] blend=HASHED alpha=DITHERED
+MAT jm_hair_flat nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL'] blend=HASHED alpha=DITHERED
+MAT jm_hair_sc_nobraids_flat nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL'] blend=HASHED alpha=DITHERED
+MAT jm_jacket nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'FRAME', 'MATH', 'MATH', 'jacket_color'] blend=HASHED alpha=DITHERED
+MAT jm_pierce nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'pierce_color'] blend=HASHED alpha=DITHERED
+MAT jm_shoes nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'shoes_color'] blend=HASHED alpha=DITHERED
+MAT jm_tights nodes=['BSDF_PRINCIPLED', 'OUTPUT_MATERIAL', 'tights_color'] blend=HASHED alpha=DITHERED
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:31:17)
+
+Blender quit

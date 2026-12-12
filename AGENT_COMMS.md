@@ -456,3 +456,42 @@ RENDERHUB_QUEUE.md marked: 1–15 already owned, 16–20 DONE
 2026-12-10, Dani Vega + 21–24 DONE 2026-12-11. Next queue
 item 25 dForce Sexy Top G9. Staging cleared after verification.
 Board unchanged by claims alone (overall ~45%).
+
+## 2026-12-12 — RenderHub daily freebies lane start + finish (queue 25-29)
+
+Lane start: daily RenderHub free run. Dani Vega already DONE 2026-12-11
+in repo under her own name, so not re-claimed. Next unchecked items
+25-29 taken in queue order. Board read fresh from origin/main:
+overall ~45% (canonical board 2026-12-11). Collection standard:
+free only, default-capable Genesis-base parts, no statues.
+
+Lane finish: 5/5 slots spent, all FREE on their own pages, none
+already owned (checked in My Downloads first, 50 -> 55 items),
+nothing bought. RenderHub after the 5th: daily limit of 5 reached.
+
+- Queue 25 dForce Sexy Top G9 (mbit) — FREE, Extended Use License recorded (not a gate),
+  default-capable swappable Genesis part, not a statue. `renderhub-dforce-sexy-top-g9`,
+  6 chunks, 18,235,509 B, sha256 b9fc773f…2b91,
+  zip verified (56 entries, testzip clean). Picture: https://cdn.renderhub.com/mbit/dforce-sexy-top-g9/dforce-sexy-top-g9-01.jpg
+- Queue 26 Activist Shirt Textures Set 1 for Gen 8 and Gen 9 Base Shirt (shadowyartsdirty) — FREE, Extended Use License recorded (not a gate),
+  default-capable swappable Genesis part, not a statue. `renderhub-activist-shirt-textures-set-1`,
+  3 chunks, 7,212,820 B, sha256 438e79ea…d746,
+  zip verified (145 entries, testzip clean). Picture: https://cdn.renderhub.com/shadowyartsdirty/activist-shirt-textures-set-1-for-gen-8-and-gen-9-base-shirt/activist-shirt-textures-set-1-for-gen-8-and-gen-9-base-shirt-01.jpg
+- Queue 27 Small Sunglasses (Hyxod) — FREE, Extended Use License recorded (not a gate),
+  default-capable swappable Genesis part, not a statue. `renderhub-small-sunglasses-hyxod`,
+  1 chunks, 653,224 B, sha256 be8611f5…76a1,
+  zip verified (17 entries, testzip clean). Picture: https://cdn.renderhub.com/hyxod/small-sunglasses/small-sunglasses-01.jpg
+- Queue 28 CyberGlasses for Genesis 9 (mbit) — FREE, Extended Use License recorded (not a gate),
+  default-capable swappable Genesis part, not a statue. `renderhub-cyberglasses-genesis-9`,
+  1 chunks, 2,865,998 B, sha256 e64f34e6…6561,
+  zip verified (180 entries, testzip clean). Picture: https://cdn.renderhub.com/mbit/cyberglasses-for-genesis-9/cyberglasses-for-genesis-9-01.jpg
+- Queue 29 DNM Swaninocence Genesis 9 Makeup (Nemmesea) — FREE, Extended Use License recorded (not a gate),
+  default-capable swappable Genesis part, not a statue. `renderhub-dnm-swaninocence-g9-makeup`,
+  1 chunks, 2,789,165 B, sha256 caa302e5…49ac,
+  zip verified (38 entries, testzip clean). Picture: https://cdn.renderhub.com/nemmesea/dnm-swaninocence-genesis-9-makeup/dnm-swaninocence-genesis-9-makeup-01.jpg
+
+Landed in binaries-pieces/binaries-pieces/ (base64 chunks +
+manifest.json), RENDERHUB_QUEUE.md items 25-29 marked DONE 2026-12-12.
+Next queue item 30 Meena (zaap) — check already-owned first (Dec 9
+landings included Meena/Mukta/Gymbo/Bimbo Lips per board notes).
+Board unchanged by claims alone (overall ~45%).

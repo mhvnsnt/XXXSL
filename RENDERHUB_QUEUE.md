@@ -27,7 +27,7 @@ Auto-run approved by user 2026-12-03 — daily cron `renderhub-daily-freebies` a
 > Gaze) were claimed FREE on 2026-12-10 — see AGENT_COMMS for landing
 > state per pack; Lagertha licence Personal Use Only recorded, NOT
 > league-blocked (user ruling Dec 10: licences don't decide
-> inclusion). **Dani Vega DONE 2026-12-11 under her own name, never Lucia,**
+> inclusion). **2026-12-12 run: items 25-29 claimed FREE and landed (dForce Sexy Top G9, Activist Shirt Textures Set 1, Small Sunglasses, CyberGlasses G9, DNM Swaninocence G9 Makeup); daily cap hit at 5, next item 30 Meena.** **Dani Vega DONE 2026-12-11 under her own name, never Lucia,**
 > with items 21-24 (Sexy Pleated Swimsuit, Trainee Outfit, London
 > Streetwear, Kathy Tai Chi) claimed the same day; all five landed
 > in repo commit e0639f57 by batched direct push. Free only; nothing bought without explicit buy words.
@@ -56,11 +56,11 @@ Auto-run approved by user 2026-12-03 — daily cron `renderhub-daily-freebies` a
 22. [x] (claimed 2026-12-11, landed) Trainee Outfit Freebie (KuraiKya)
 23. [x] (claimed 2026-12-11, landed) London Streetwear (KuraiKya)
 24. [x] (claimed 2026-12-11, landed) Kathy Tai Chi Outfit (KuraiKya)
-25. [ ] dForce Sexy Top G9 (mbit)
-26. [ ] Activist Shirt Textures Set 1
-27. [ ] Small Sunglasses (Hyxod)
-28. [ ] CyberGlasses (mbit)
-29. [ ] DNM Swaninocence G9 Makeup
+25. [x] (claimed 2026-12-12, landed) dForce Sexy Top G9 (mbit)
+26. [x] (claimed 2026-12-12, landed) Activist Shirt Textures Set 1
+27. [x] (claimed 2026-12-12, landed) Small Sunglasses (Hyxod)
+28. [x] (claimed 2026-12-12, landed) CyberGlasses (mbit)
+29. [x] (claimed 2026-12-12, landed) DNM Swaninocence G9 Makeup
 30. [ ] Meena (zaap)
 31. [ ] Mukta (zaap)
 32. [ ] Thelma Character Morph (Flaunts3D)

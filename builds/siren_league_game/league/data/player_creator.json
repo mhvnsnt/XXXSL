@@ -22,7 +22,8 @@
     "iris": "blue",
     "lashes": "dramatic",
     "hair": "toulouse_red"
-   }
+   },
+   "_default_lock": "Jay Dec 11 17:08: Nanami face + red Toulouse hair + blue iris + dramatic lashes is Eirie DEFAULT everywhere; original face/hair/iris/lashes are named template options only, never default. Proof must run on creator_pilot_eirie.glb (69 dials incl tpl_face_nanami), never a baked-face stand-in GLB."
   }
  },
  "template_bodies": [
@@ -69,21 +70,22 @@
  ],
  "template_faces": [
   {
+   "id": "nanami",
+   "label": "Nanami — Eirie default face",
+   "key": "tpl_face_nanami",
+   "note": "Eirie DEFAULT face everywhere (Jay Dec 10, reconfirmed Dec 11 17:08). Old face is a named template option only, never default."
+  },
+  {
    "id": "eirie_original_face",
-   "label": "Eirie \u2014 original face",
+   "label": "Eirie — original face",
    "key": "tpl_face_eirie",
    "piece_file": "league/data/template_pieces/eirie_original_face.json",
-   "note": "Eirie's original face, saved as a named selectable template piece (user rule 2026-12-10: swapped-out originals are never lost). Nanami face is her default; this stays selectable and usable on other models."
+   "note": "Eirie's original face, saved as a named selectable template piece (user rule 2026-12-10: swapped-out originals are never lost). Nanami face is her default; this stays selectable and usable on other models. Named option only, never the default (Jay Dec 11)."
   },
   {
    "id": "arzu",
    "label": "Arzu",
    "key": "tpl_face_arzu"
-  },
-  {
-   "id": "nanami",
-   "label": "Nanami",
-   "key": "tpl_face_nanami"
   },
   {
    "id": "anemi",
@@ -492,8 +494,17 @@
  "swaps": {
   "iris": [
    {
+    "id": "blue",
+    "label": "Blue",
+    "tint": [
+     0.35,
+     0.62,
+     1.0
+    ]
+   },
+   {
     "id": "authored",
-    "label": "Eirie \u2014 original iris",
+    "label": "Eirie — original iris",
     "tint": [
      1,
      1,
@@ -508,15 +519,6 @@
      1.0,
      0.62,
      0.22
-    ]
-   },
-   {
-    "id": "blue",
-    "label": "Blue",
-    "tint": [
-     0.35,
-     0.62,
-     1.0
     ]
    },
    {
@@ -549,8 +551,18 @@
   ],
   "lashes": [
    {
+    "id": "dramatic",
+    "label": "Dramatic",
+    "morphs": {
+     "PHMEyelashesCurl": 1.0,
+     "PHMEyelashesLengthUpper": 1.0,
+     "PHMEyelashesLengthLower": 0.7,
+     "PHMEyelashesTopPoint": 0.7
+    }
+   },
+   {
     "id": "natural",
-    "label": "Eirie \u2014 original lashes (natural)",
+    "label": "Eirie — original lashes (natural)",
     "morphs": {},
     "piece_file": "league/data/template_pieces/eirie_original_lashes.json"
    },
@@ -570,16 +582,6 @@
     }
    },
    {
-    "id": "dramatic",
-    "label": "Dramatic",
-    "morphs": {
-     "PHMEyelashesCurl": 1.0,
-     "PHMEyelashesLengthUpper": 1.0,
-     "PHMEyelashesLengthLower": 0.7,
-     "PHMEyelashesTopPoint": 0.7
-    }
-   },
-   {
     "id": "none",
     "label": "None",
     "hidden": true,
@@ -588,8 +590,17 @@
   ],
   "hair": [
    {
+    "id": "toulouse_red",
+    "label": "Toulouse — red",
+    "tint": [
+     0.95,
+     0.32,
+     0.16
+    ]
+   },
+   {
     "id": "toulouse_authored",
-    "label": "Eirie \u2014 original hair (Toulouse authored)",
+    "label": "Eirie — original hair (Toulouse authored)",
     "tint": [
      1,
      1,
@@ -599,7 +610,7 @@
    },
    {
     "id": "toulouse_brunette",
-    "label": "Toulouse \u2014 brunette",
+    "label": "Toulouse — brunette",
     "tint": [
      0.42,
      0.25,
@@ -608,7 +619,7 @@
    },
    {
     "id": "toulouse_black",
-    "label": "Toulouse \u2014 black",
+    "label": "Toulouse — black",
     "tint": [
      0.12,
      0.11,
@@ -616,17 +627,8 @@
     ]
    },
    {
-    "id": "toulouse_red",
-    "label": "Toulouse \u2014 red",
-    "tint": [
-     0.95,
-     0.32,
-     0.16
-    ]
-   },
-   {
     "id": "toulouse_platinum",
-    "label": "Toulouse \u2014 platinum",
+    "label": "Toulouse — platinum",
     "tint": [
      1.25,
      1.18,
@@ -646,58 +648,254 @@
   ],
   "skin_tone": [
    {
+    "id": "porcelain",
+    "label": "01 Porcelain",
+    "tint": [
+     1.1,
+     1.06,
+     1.03
+    ],
+    "kind": "tint_over_authored_texture",
+    "note": "Same authored Eirie skin texture, tint multiplier only (Jay Dec 11 17:57 spectrum). Nanami face + red Toulouse hair unchanged."
+   },
+   {
+    "id": "ivory",
+    "label": "02 Ivory",
+    "tint": [
+     1.06,
+     1.01,
+     0.97
+    ],
+    "kind": "tint_over_authored_texture",
+    "note": "Same authored Eirie skin texture, tint multiplier only (Jay Dec 11 17:57 spectrum). Nanami face + red Toulouse hair unchanged."
+   },
+   {
+    "id": "fair_cool",
+    "label": "03 Fair cool",
+    "tint": [
+     1.03,
+     0.97,
+     0.94
+    ],
+    "kind": "tint_over_authored_texture",
+    "note": "Same authored Eirie skin texture, tint multiplier only (Jay Dec 11 17:57 spectrum). Nanami face + red Toulouse hair unchanged."
+   },
+   {
     "id": "authored",
-    "label": "Authored skin (Eirie)",
+    "label": "04 Fair authored (Eirie default skin)",
     "tint": [
      1,
      1,
      1
-    ]
+    ],
+    "kind": "tint_over_authored_texture",
+    "note": "Same authored Eirie skin texture, tint multiplier only (Jay Dec 11 17:57 spectrum). Nanami face + red Toulouse hair unchanged."
    },
    {
-    "id": "fair_cool",
-    "label": "Fair cool (test tint)",
+    "id": "light_beige",
+    "label": "05 Light beige",
     "tint": [
-     1.08,
-     0.98,
-     0.95
-    ]
+     0.97,
+     0.88,
+     0.78
+    ],
+    "kind": "tint_over_authored_texture",
+    "note": "Same authored Eirie skin texture, tint multiplier only (Jay Dec 11 17:57 spectrum). Nanami face + red Toulouse hair unchanged."
    },
    {
-    "id": "golden",
-    "label": "Golden (test tint)",
+    "id": "sand",
+    "label": "06 Sand",
     "tint": [
-     1.05,
+     0.93,
      0.82,
+     0.7
+    ],
+    "kind": "tint_over_authored_texture",
+    "note": "Same authored Eirie skin texture, tint multiplier only (Jay Dec 11 17:57 spectrum). Nanami face + red Toulouse hair unchanged."
+   },
+   {
+    "id": "honey",
+    "label": "07 Honey",
+    "tint": [
+     0.9,
+     0.76,
      0.62
-    ]
+    ],
+    "kind": "tint_over_authored_texture",
+    "note": "Same authored Eirie skin texture, tint multiplier only (Jay Dec 11 17:57 spectrum). Nanami face + red Toulouse hair unchanged."
+   },
+   {
+    "id": "golden_tan",
+    "label": "08 Golden tan",
+    "tint": [
+     0.86,
+     0.68,
+     0.54
+    ],
+    "kind": "tint_over_authored_texture",
+    "note": "Same authored Eirie skin texture, tint multiplier only (Jay Dec 11 17:57 spectrum). Nanami face + red Toulouse hair unchanged."
+   },
+   {
+    "id": "amber",
+    "label": "09 Amber",
+    "tint": [
+     0.78,
+     0.58,
+     0.45
+    ],
+    "kind": "tint_over_authored_texture",
+    "note": "Same authored Eirie skin texture, tint multiplier only (Jay Dec 11 17:57 spectrum). Nanami face + red Toulouse hair unchanged."
    },
    {
     "id": "warm_brown",
-    "label": "Warm brown (test tint)",
+    "label": "10 Warm brown",
     "tint": [
-     0.82,
-     0.58,
-     0.42
-    ]
+     0.7,
+     0.5,
+     0.39
+    ],
+    "kind": "tint_over_authored_texture",
+    "note": "Same authored Eirie skin texture, tint multiplier only (Jay Dec 11 17:57 spectrum). Nanami face + red Toulouse hair unchanged."
+   },
+   {
+    "id": "chestnut",
+    "label": "11 Chestnut",
+    "tint": [
+     0.62,
+     0.43,
+     0.33
+    ],
+    "kind": "tint_over_authored_texture",
+    "note": "Same authored Eirie skin texture, tint multiplier only (Jay Dec 11 17:57 spectrum). Nanami face + red Toulouse hair unchanged."
+   },
+   {
+    "id": "mahogany",
+    "label": "12 Mahogany",
+    "tint": [
+     0.54,
+     0.36,
+     0.28
+    ],
+    "kind": "tint_over_authored_texture",
+    "note": "Same authored Eirie skin texture, tint multiplier only (Jay Dec 11 17:57 spectrum). Nanami face + red Toulouse hair unchanged."
    },
    {
     "id": "deep_warm",
-    "label": "Deep warm (test tint)",
+    "label": "13 Deep warm",
     "tint": [
      0.45,
-     0.3,
-     0.24
-    ]
+     0.27,
+     0.2
+    ],
+    "kind": "tint_over_authored_texture",
+    "note": "Same authored Eirie skin texture, tint multiplier only (Jay Dec 11 17:57 spectrum). Nanami face + red Toulouse hair unchanged."
    },
    {
     "id": "deep_cool",
-    "label": "Deep cool (test tint)",
+    "label": "14 Deep cool",
     "tint": [
-     0.5,
-     0.36,
-     0.32
-    ]
+     0.42,
+     0.28,
+     0.24
+    ],
+    "kind": "tint_over_authored_texture",
+    "note": "Same authored Eirie skin texture, tint multiplier only (Jay Dec 11 17:57 spectrum). Nanami face + red Toulouse hair unchanged."
+   },
+   {
+    "id": "espresso",
+    "label": "15 Espresso",
+    "tint": [
+     0.34,
+     0.21,
+     0.16
+    ],
+    "kind": "tint_over_authored_texture",
+    "note": "Same authored Eirie skin texture, tint multiplier only (Jay Dec 11 17:57 spectrum). Nanami face + red Toulouse hair unchanged."
+   },
+   {
+    "id": "rich_deep",
+    "label": "16 Rich deep",
+    "tint": [
+     0.26,
+     0.16,
+     0.12
+    ],
+    "kind": "tint_over_authored_texture",
+    "note": "Same authored Eirie skin texture, tint multiplier only (Jay Dec 11 17:57 spectrum). Nanami face + red Toulouse hair unchanged."
+   }
+  ],
+  "anatomy_texture": [
+   {
+    "id": "authored_eirie",
+    "label": "Eirie authored anatomy texture",
+    "status": "in game",
+    "note": "Areola + vagina detail painted in authored torso map; tinted with skin tone."
+   },
+   {
+    "id": "g8f_base",
+    "label": "Genesis 8 Female base skin/anatomy",
+    "status": "in hand (core subset torso/face/arms/legs maps)",
+    "note": "Same G8 UV zones; map swap wiring owed."
+   },
+   {
+    "id": "nanami_skinset",
+    "label": "Nanami skin set anatomy",
+    "status": "recorded, map swap owed",
+    "note": "Torso zone map recorded in testing_grounds.skin_sets."
+   },
+   {
+    "id": "arzu_skinset",
+    "label": "Arzu skin set anatomy",
+    "status": "recorded, map swap owed",
+    "note": "Torso zone map recorded."
+   },
+   {
+    "id": "anemi_skinset",
+    "label": "Anemi skin set anatomy",
+    "status": "recorded, map swap owed",
+    "note": "Torso zone map recorded."
+   },
+   {
+    "id": "meena_skinset",
+    "label": "Meena skin set anatomy",
+    "status": "recorded, map swap owed",
+    "note": "Torso zone map recorded."
+   },
+   {
+    "id": "mukta_skinset",
+    "label": "Mukta skin set anatomy",
+    "status": "recorded, map swap owed",
+    "note": "Torso zone map recorded."
+   },
+   {
+    "id": "mpfb_makeskin",
+    "label": "MPFB MakeSkin / Enhanced Skin",
+    "status": "in hand (node trees pulled)",
+    "note": "Procedural skin detail route, CC0 assets; bake/wire owed."
+   },
+   {
+    "id": "itf_dev_kit_g8f",
+    "label": "ITF Dev Kit G8F anatomy + nipples",
+    "status": "owed, $0 queued browser",
+    "note": "RenderHub InTheFlesh, components.json; nothing paid."
+   },
+   {
+    "id": "ma_torso_morphs",
+    "label": "MA G8F Torso Morphs 02",
+    "status": "owed, freebie queued browser",
+    "note": "DeviantArt MythosArcane freebie terms."
+   },
+   {
+    "id": "gd_skin_patches",
+    "label": "GD skin patches",
+    "status": "catalogued, owed",
+    "note": "components.json queued/catalogued only."
+   },
+   {
+    "id": "daz_anatomical_elements",
+    "label": "DAZ Genesis anatomical elements",
+    "status": "owed, paid - Jay call",
+    "note": "Character Essentials paid; not bought."
    }
   ]
  },
@@ -756,7 +954,7 @@
  "test_characters": [
   {
    "id": "eirie_main",
-   "label": "Eirie \u2014 main testing model",
+   "label": "Eirie — main testing model",
    "recipe_name": "Eirie",
    "note": "Kept body, Nanami face, red Toulouse hair, blue iris, dramatic lashes. Main testing model for morph/face/body variations, skin tones and textures (user, 2026-12-10).",
    "recipe": {
@@ -776,7 +974,7 @@
   },
   {
    "id": "eirie_clone",
-   "label": "Eirie Clone \u2014 second testing character",
+   "label": "Eirie Clone — second testing character",
    "recipe_name": "Eirie Clone",
    "note": "Clone copy under a different name for skin-tone variations, facial features across phenotypes, and parts swapping; similar body unless parts/textures are switched (user, 2026-12-10). Rename in Finish.",
    "recipe": {
@@ -804,7 +1002,7 @@
   },
   {
    "id": "strong_brow_jaw",
-   "label": "Phenotype test \u2014 strong brow + jaw",
+   "label": "Phenotype test — strong brow + jaw",
    "face": {
     "brow_heavy": 0.5,
     "jaw_width": 0.4,
@@ -814,7 +1012,7 @@
   },
   {
    "id": "soft_round",
-   "label": "Phenotype test \u2014 soft round face",
+   "label": "Phenotype test — soft round face",
    "face": {
     "cheeks_round": 0.6,
     "jaw_narrow": 0.3,
@@ -824,7 +1022,7 @@
   },
   {
    "id": "wide_nose_full_lips",
-   "label": "Phenotype test \u2014 wide nose + full lips",
+   "label": "Phenotype test — wide nose + full lips",
    "face": {
     "nose_width": 0.6,
     "lip_upper": 0.5,
@@ -835,7 +1033,7 @@
   },
   {
    "id": "narrow_long",
-   "label": "Phenotype test \u2014 narrow long face",
+   "label": "Phenotype test — narrow long face",
    "face": {
     "nose_length": 0.5,
     "head_width": -0.3,
@@ -847,7 +1045,7 @@
   },
   {
    "id": "athletic_build",
-   "label": "Phenotype test \u2014 athletic build",
+   "label": "Phenotype test — athletic build",
    "face": {},
    "body": {
     "abs": 0.6,
@@ -947,9 +1145,9 @@
    "held": 0,
    "organisation": "2K: FACE_PAINT + MAKE_UP + BODY_PAINT_* tables, layered paint pieces by region. Tekken: MAKE_UP texture slot (not a mesh). XXXSL: base/full-face, blush, dots, brows, eye makeup, lips, forehead designs; mirrored + partial variants; colour/material variants; opacity/offset controls; source name per piece.",
    "fetch_queue": [
-    "RenderHub free: Lana for Genesis 8 Female (steelhand) \u2014 3 makeup options, 24 textures https://www.renderhub.com/steelhand/lana-for-genesis-8-female",
-    "RenderHub free: Kk Kate G8/G8.1 (melovephoto) \u2014 5 lip colours, 4 blush styles https://www.renderhub.com/melovephoto/kk-kate-character-for-genesis-8-8-1-female",
-    "RenderHub free: Emma G8.1 (Henrika) \u2014 tattoo MAT options https://www.renderhub.com/henrika/emma-for-genesis-8-1-female",
+    "RenderHub free: Lana for Genesis 8 Female (steelhand) — 3 makeup options, 24 textures https://www.renderhub.com/steelhand/lana-for-genesis-8-female",
+    "RenderHub free: Kk Kate G8/G8.1 (melovephoto) — 5 lip colours, 4 blush styles https://www.renderhub.com/melovephoto/kk-kate-character-for-genesis-8-8-1-female",
+    "RenderHub free: Emma G8.1 (Henrika) — tattoo MAT options https://www.renderhub.com/henrika/emma-for-genesis-8-1-female",
     "DAZ forum free Makeup LIE presets G8F (layered image presets) https://gumroad.com/l/makeupLIE",
     "Paid reference only, no buy without buy word: MMX Face Paint geoshell series (organisation model)"
    ]
@@ -979,7 +1177,7 @@
    "organisation": "Per-sport shelf: polo/top, skirt/shorts/pants, visor/cap, single golf glove left/right, shoes/spikes, colourways/team-kit variants.",
    "fetch_queue": [
     "Paid leads only, no buy without buy word: RenderHub Fairway Set G8F ($9), Fairway Polo ($6), Sporty Polo Outfit Set ($9)",
-    "CGTrader golf glove listings exist; free status unverified \u2014 visual check next"
+    "CGTrader golf glove listings exist; free status unverified — visual check next"
    ]
   },
   "fighting": {
@@ -1068,13 +1266,13 @@
   },
   {
    "id": "mira_test",
-   "label": "Mira \u2014 Eirie clone (testing grounds, working name)",
+   "label": "Mira — Eirie clone (testing grounds, working name)",
    "role": "clone_test_model",
    "cloned_from": "eirie",
    "recipe": {
     "_about": "Clone of Eirie's current recipe (user order 2026-12-10): second character under a working name for skin-tone/phenotype/parts testing. Similar body by default; Eirie herself is never overwritten. Working name Mira is for the user's rename call.",
     "recipe_version": 1,
-    "name": "Mira (Eirie clone \u2014 testing grounds)",
+    "name": "Mira (Eirie clone — testing grounds)",
     "pilot": "mira_test",
     "template_body": "eirie",
     "template_face": "nanami",
@@ -1095,16 +1293,34 @@
   "skin_tones": [
    {
     "id": "porcelain",
-    "label": "Porcelain",
+    "label": "01 Porcelain",
     "tint": [
-     1.08,
-     1.05,
-     1.02
+     1.1,
+     1.06,
+     1.03
     ]
    },
    {
-    "id": "authored_fair",
-    "label": "Fair (authored)",
+    "id": "ivory",
+    "label": "02 Ivory",
+    "tint": [
+     1.06,
+     1.01,
+     0.97
+    ]
+   },
+   {
+    "id": "fair_cool",
+    "label": "03 Fair cool",
+    "tint": [
+     1.03,
+     0.97,
+     0.94
+    ]
+   },
+   {
+    "id": "authored",
+    "label": "04 Fair authored (Eirie default skin)",
     "tint": [
      1,
      1,
@@ -1112,48 +1328,111 @@
     ]
    },
    {
-    "id": "light_tan",
-    "label": "Light tan",
+    "id": "light_beige",
+    "label": "05 Light beige",
     "tint": [
-     0.92,
-     0.78,
-     0.66
+     0.97,
+     0.88,
+     0.78
     ]
    },
    {
-    "id": "golden",
-    "label": "Golden",
+    "id": "sand",
+    "label": "06 Sand",
     "tint": [
+     0.93,
      0.82,
-     0.62,
+     0.7
+    ]
+   },
+   {
+    "id": "honey",
+    "label": "07 Honey",
+    "tint": [
+     0.9,
+     0.76,
+     0.62
+    ]
+   },
+   {
+    "id": "golden_tan",
+    "label": "08 Golden tan",
+    "tint": [
+     0.86,
+     0.68,
+     0.54
+    ]
+   },
+   {
+    "id": "amber",
+    "label": "09 Amber",
+    "tint": [
+     0.78,
+     0.58,
      0.45
     ]
    },
    {
-    "id": "amber_brown",
-    "label": "Amber brown",
+    "id": "warm_brown",
+    "label": "10 Warm brown",
     "tint": [
-     0.68,
-     0.46,
-     0.32
+     0.7,
+     0.5,
+     0.39
     ]
    },
    {
-    "id": "deep_brown",
-    "label": "Deep brown",
+    "id": "chestnut",
+    "label": "11 Chestnut",
     "tint": [
-     0.5,
-     0.33,
-     0.23
+     0.62,
+     0.43,
+     0.33
+    ]
+   },
+   {
+    "id": "mahogany",
+    "label": "12 Mahogany",
+    "tint": [
+     0.54,
+     0.36,
+     0.28
+    ]
+   },
+   {
+    "id": "deep_warm",
+    "label": "13 Deep warm",
+    "tint": [
+     0.45,
+     0.27,
+     0.2
+    ]
+   },
+   {
+    "id": "deep_cool",
+    "label": "14 Deep cool",
+    "tint": [
+     0.42,
+     0.28,
+     0.24
+    ]
+   },
+   {
+    "id": "espresso",
+    "label": "15 Espresso",
+    "tint": [
+     0.34,
+     0.21,
+     0.16
     ]
    },
    {
     "id": "rich_deep",
-    "label": "Rich deep",
+    "label": "16 Rich deep",
     "tint": [
-     0.38,
-     0.25,
-     0.18
+     0.26,
+     0.16,
+     0.12
     ]
    }
   ],
@@ -1240,7 +1519,7 @@
     "id": "mediterranean",
     "label": "Mediterranean features",
     "template_face": "arzu",
-    "skin_tone": "light_tan",
+    "skin_tone": "sand",
     "face_sliders": {
      "nose_length": 0.3,
      "nose_width": 0.1,
@@ -1256,7 +1535,7 @@
     "id": "middle_eastern",
     "label": "Middle Eastern features",
     "template_face": "arzu",
-    "skin_tone": "golden",
+    "skin_tone": "golden_tan",
     "face_sliders": {
      "nose_length": 0.45,
      "nose_width": 0.15,
@@ -1273,7 +1552,7 @@
     "id": "south_asian",
     "label": "South Asian features",
     "template_face": "meena",
-    "skin_tone": "amber_brown",
+    "skin_tone": "amber",
     "face_sliders": {
      "nose_width": 0.3,
      "nose_length": 0.2,
@@ -1289,7 +1568,7 @@
     "id": "east_asian",
     "label": "East Asian features",
     "template_face": "nanami",
-    "skin_tone": "authored_fair",
+    "skin_tone": "authored",
     "face_sliders": {
      "eye_length": 0.3,
      "eye_tilt": 0.35,
@@ -1307,7 +1586,7 @@
     "id": "west_african",
     "label": "West African features",
     "template_face": "mukta",
-    "skin_tone": "deep_brown",
+    "skin_tone": "mahogany",
     "face_sliders": {
      "nose_width": 0.55,
      "nose_length": 0.1,
@@ -1325,7 +1604,7 @@
     "id": "latina_mixed",
     "label": "Latina / mixed features",
     "template_face": "anemi",
-    "skin_tone": "golden",
+    "skin_tone": "golden_tan",
     "face_sliders": {
      "nose_width": 0.2,
      "nose_length": 0.15,

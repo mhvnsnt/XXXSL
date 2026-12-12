@@ -15,11 +15,23 @@ extends Control
 ## happens where a fitted GLB exists (never present unfitted as fitted).
 ## Zero slots (face paint, elbow pads, swimming/golf/fighting gear,
 ## football helmet/visor) are named in-UI with their fetch queues.
+##
+## Template library (Jay 2026-12-11): named templates like WWE 2K
+## face/body templates, organized face/body/hair/eyes/skin/clothing/
+## accessories/full look. Holds BOTH real wrestler/character templates
+## (morphable) AND WWE 2K CAW default male+female bases, plus MPFB/GNM
+## sets (league/data/template_library.json). Save-as-template + name
+## your template + apply, in game; player saves merge over the seeds
+## from user://created_templates.json. Free color change for skin,
+## hair, eyes, clothing and accessories on top of preset tints.
+## Originals stay original; edits are separate named variants.
 
 const DATA_PATH := "res://league/data/player_creator.json"
 const CATALOGUE_PATH := "res://league/data/parts_catalogue.json"
 const COMPONENTS_PATH := "res://league/data/components.json"
 const SAVE_PATH := "user://created_players.json"
+const LIBRARY_PATH := "res://league/data/template_library.json"
+const TEMPLATE_SAVE_PATH := "user://created_templates.json"
 const HUB_SCENE := "res://league/hub/hub.tscn"
 
 const ATTIRE_SLOTS := ["bras_tops", "underwear", "pants", "shorts", "tights", "outfits", "team_kits"]
@@ -66,6 +78,11 @@ var _identity: Dictionary = {} # option id -> bool
 var _sport_context := "none"
 var _component_strengths: Dictionary = {}
 var _phenotype_preset := "none"
+var _library: Dictionary = {}
+var _user_templates: Dictionary = {} # category -> {name -> entry}
+var _colors: Dictionary = {} # skin/hair/eyes/clothing/accessories -> [r,g,b] custom override
+var _library_category := "face"
+var _applied_bases: Dictionary = {} # caw/mpfb/gnm/wrestler base choices recorded plainly
 
 var _phase := "template"
 var _submenu := ""
@@ -78,12 +95,16 @@ var _template_body_picker: OptionButton
 var _template_face_picker: OptionButton
 var _swap_pickers: Dictionary = {}
 var _recipe_name: LineEdit
+var _template_name: LineEdit
+var _color_chips: Dictionary = {}
 var _recipe_picker: OptionButton
 var _recipes: Dictionary = {}
 var _view := "front"
 
 func _ready() -> void:
 	_data = _load_json(DATA_PATH)
+	_library = _load_json(LIBRARY_PATH)
+	_load_user_templates()
 	_catalogue = _load_json(CATALOGUE_PATH)
 	_components = _load_json(COMPONENTS_PATH)
 	_build_ui()
@@ -275,8 +296,7 @@ func _strength_row(box: VBoxContainer, label_text: String, value: float, callbac
 	var row := HBoxContainer.new()
 	var label := Label.new()
 	label.text = label_text
-	label.custom_minimum_size = Vector2(250, 0)
-	label.clip_text = true
+	label.custom_minimum_size = Vector2(150, 0)
 	row.add_child(label)
 	var slider := HSlider.new()
 	slider.min_value = 0.0
@@ -339,7 +359,7 @@ func _groups(entries: Array) -> Array:
 func _submenus_for(phase_id: String) -> Array:
 	match phase_id:
 		"template":
-			return [["testing", "Testing characters"], ["body_face", "Body + face templates"], ["phenotype", "Phenotype presets"]]
+			return [["library", "Template library"], ["body_face", "Body + face templates"], ["testing", "Testing characters"], ["phenotype", "Phenotype presets"]]
 		"face":
 			var subs: Array = [["all", "All face sliders"]]
 			for g in _groups(_data.get("face_sliders", [])):
@@ -395,6 +415,8 @@ func _rebuild_content() -> void:
 	_swap_pickers.clear()
 	_recipe_name = null
 	_recipe_picker = null
+	_template_name = null
+	_color_chips.clear()
 	match _phase:
 		"template": _build_template_content()
 		"face": _build_slider_content("face", _data.get("face_sliders", []))
@@ -406,7 +428,9 @@ func _rebuild_content() -> void:
 
 func _build_template_content() -> void:
 	var box := _content_box
-	if _submenu == "testing":
+	if _submenu == "library":
+		_build_library_content()
+	elif _submenu == "testing":
 		_heading(box, "TESTING CHARACTERS")
 		_note(box, "Eirie is the main testing model. Her clone is the second testing character, under a different name, for skin-tone variations, facial features across phenotypes, and parts swapping. Similar body unless parts/textures are switched.")
 		_picker_row(box, "Testing character", _data.get("test_characters", []), _test_character, set_test_character)
@@ -434,6 +458,306 @@ func _build_template_content() -> void:
 		reset.text = "Reset slider offsets (keep templates + swaps)"
 		reset.pressed.connect(reset_offsets)
 		box.add_child(reset)
+
+# ------------------------------------------------------- template library
+
+func library_categories() -> Array:
+	return _library.get("categories", [])
+
+func library_entries(category: String) -> Array:
+	var out: Array = []
+	for entry_v in _library.get("entries", []):
+		var entry: Dictionary = entry_v
+		if String(entry.get("category", "")) == category:
+			out.append(entry)
+	# Clothing/accessories entries are generated from the parts catalogue
+	# so the library never drifts from the 338 held pieces.
+	var catalogue_slots: Array = ((_library.get("catalogue_categories", {}) as Dictionary).get(category, []))
+	for slot_v in catalogue_slots:
+		for part_v in _slot_pieces(String(slot_v)):
+			var part: Dictionary = part_v
+			out.append({
+				"id": "part:" + String(part.get("id", "")),
+				"label": String(part.get("name", "?")) + " (" + _slot_label(String(slot_v)) + ")",
+				"category": category, "klass": "character",
+				"status": "in game, fitted: " + String(part.get("fitted_state", "?")),
+				"source": String(part.get("source", "")),
+				"apply": {"part_slot": String(slot_v), "part_id": String(part.get("id", ""))},
+			})
+	var mine: Dictionary = _user_templates.get(category, {})
+	var names := mine.keys()
+	names.sort()
+	for template_name in names:
+		out.append(mine[template_name])
+	return out
+
+## Library opens on the CURRENT look, which on startup is Eirie's saved
+## default (Nanami face, red Toulouse hair, blue iris, dramatic lashes;
+## Jay Dec 11 17:08). Never open on the first listed entry: that put
+## "Eirie - original face" in the picker as if it were the default.
+func _library_selected_entry_id(entries: Array) -> String:
+	var want := ""
+	match _library_category:
+		"face":
+			want = "nanami_face_default_note" if _template_face == "nanami" else _template_face
+		"body":
+			want = "body_" + _template_body
+		"hair":
+			want = "hair_" + String(_swaps.get("hair", "toulouse_red"))
+		"eyes":
+			want = "iris_" + String(_swaps.get("iris", "blue"))
+		"skin":
+			want = "skin_tone_" + String(_swaps.get("skin_tone", "authored"))
+		"full_look":
+			want = "eirie_new_look"
+	for entry_v in entries:
+		if String((entry_v as Dictionary).get("id", "")) == want:
+			return want
+	return String((entries[0] as Dictionary).get("id", "")) if not entries.is_empty() else ""
+
+func _build_library_content() -> void:
+	var box := _content_box
+	_heading(box, "TEMPLATE LIBRARY")
+	_note(box, "Named templates like WWE 2K face/body templates: real wrestler/character templates and WWE 2K CAW default male+female bases, plus MPFB/GNM sets. Pick a category, apply a template, or save what you have made as your own named template. Originals stay original; your edits save as separate named variants.")
+	_picker_row(box, "Category", library_categories(), _library_category, func(id: String) -> void:
+		_library_category = id
+		_rebuild_content())
+	var entries := library_entries(_library_category)
+	_heading(box, _library_category.replace("_", " ").to_upper() + " TEMPLATES (" + str(entries.size()) + ")")
+	var picker_entries: Array = []
+	for entry_v in entries:
+		var entry: Dictionary = entry_v
+		picker_entries.append({"id": String(entry.get("id", "")), "label": String(entry.get("label", "?")) + "  [" + String(entry.get("klass", "")).replace("_", " ") + "]"})
+	var selected_id := _library_selected_entry_id(entries)
+	var picker := _picker_row(box, "Template", picker_entries, selected_id, func(_id: String) -> void: pass)
+	var apply_button := Button.new()
+	apply_button.text = "Apply selected template"
+	apply_button.pressed.connect(func() -> void:
+		if picker.item_count > 0 and picker.selected >= 0:
+			apply_template(_library_category, String(picker.get_item_metadata(picker.selected))))
+	box.add_child(apply_button)
+	var detail := _entry_by_id(entries, selected_id)
+	if not detail.is_empty():
+		_note(box, "Selected (current look / Eirie default on open): " + String(detail.get("label", "")) + " — " + String(detail.get("status", "")) + ". " + String(detail.get("source", "")))
+	_heading(box, "SAVE AS TEMPLATE")
+	_note(box, "Saves the current " + _library_category.replace("_", " ") + " as your named template. It joins this category list and stays yours; nothing original is overwritten.")
+	_template_name = LineEdit.new()
+	_template_name.placeholder_text = "Name your template"
+	_template_name.text = "My " + _library_category.replace("_", " ") + " template"
+	box.add_child(_template_name)
+	var save_button := Button.new()
+	save_button.text = "Save as template"
+	save_button.pressed.connect(func() -> void:
+		save_as_template(_library_category, _template_name.text)
+		_rebuild_content())
+	box.add_child(save_button)
+	var delete_button := Button.new()
+	delete_button.text = "Delete my selected template"
+	delete_button.pressed.connect(func() -> void:
+		if picker.item_count > 0 and picker.selected >= 0:
+			delete_user_template(_library_category, String(picker.get_item_metadata(picker.selected)))
+			_rebuild_content())
+	box.add_child(delete_button)
+	_heading(box, "COLORS")
+	for slot_v in _library.get("color_slots", []):
+		var slot: Dictionary = slot_v
+		_color_row(box, String(slot.get("id", "")), String(slot.get("label", "")))
+
+func _color_row(box: VBoxContainer, slot: String, label_text: String) -> void:
+	var row := HBoxContainer.new()
+	var label := Label.new()
+	label.text = label_text
+	label.custom_minimum_size = Vector2(150, 0)
+	row.add_child(label)
+	var chip := ColorRect.new()
+	chip.custom_minimum_size = Vector2(34, 22)
+	chip.color = current_color(slot)
+	row.add_child(chip)
+	_color_chips[slot] = chip
+	var picker := ColorPickerButton.new()
+	picker.text = "Change"
+	picker.color = current_color(slot)
+	picker.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	picker.color_changed.connect(func(c: Color) -> void: set_color(slot, c))
+	row.add_child(picker)
+	var clear := Button.new()
+	clear.text = "Preset"
+	clear.pressed.connect(func() -> void:
+		clear_color(slot)
+		_rebuild_content())
+	row.add_child(clear)
+	box.add_child(row)
+
+func current_color(slot: String) -> Color:
+	var custom: Array = _colors.get(slot, [])
+	if custom.size() >= 3:
+		return Color(float(custom[0]), float(custom[1]), float(custom[2]))
+	match slot:
+		"skin":
+			var e := _entry_by_id((_data.get("swaps", {}) as Dictionary).get("skin_tone", []), String(_swaps.get("skin_tone", "authored")))
+			var t: Array = e.get("tint", [1, 1, 1])
+			return Color(float(t[0]), float(t[1]), float(t[2]))
+		"hair":
+			var e2 := _entry_by_id((_data.get("swaps", {}) as Dictionary).get("hair", []), String(_swaps.get("hair", "toulouse_red")))
+			var t2: Array = e2.get("tint", [1, 1, 1])
+			return Color(float(t2[0]), float(t2[1]), float(t2[2]))
+		"eyes":
+			var e3 := _entry_by_id((_data.get("swaps", {}) as Dictionary).get("iris", []), String(_swaps.get("iris", "blue")))
+			var t3: Array = e3.get("tint", [1, 1, 1])
+			return Color(float(t3[0]), float(t3[1]), float(t3[2]))
+	return Color.WHITE
+
+func set_color(slot: String, color: Color) -> void:
+	_colors[slot] = [color.r, color.g, color.b]
+	if slot in ["clothing", "accessories"]:
+		for part_slot in _parts.keys():
+			var is_clothing := String(part_slot) in ATTIRE_SLOTS
+			if (slot == "clothing") == is_clothing:
+				(_parts[part_slot] as Dictionary)["color"] = [color.r, color.g, color.b]
+	_apply_colors()
+	if _color_chips.has(slot) and is_instance_valid(_color_chips[slot]):
+		(_color_chips[slot] as ColorRect).color = color
+	var fitted: int = (_material_surfaces.get(slot, []) as Array).size()
+	_set_status(slot.capitalize() + " color set" + (" on the model." if fitted > 0 else " (recorded + preview chip; no fitted piece on the pilot yet, applies when the piece is fitted)."))
+
+func clear_color(slot: String) -> void:
+	_colors.erase(slot)
+	_apply_all()
+	_set_status(slot.capitalize() + " color back to preset.")
+
+func _apply_colors() -> void:
+	_apply_swaps()
+	for slot in ["clothing", "accessories"]:
+		var custom: Array = _colors.get(slot, [])
+		if custom.size() >= 3:
+			_tint_materials(slot, custom)
+
+func _template_slice(category: String) -> Dictionary:
+	match category:
+		"face":
+			return {"template_face": _template_face, "template_face_strength": _template_face_strength,
+				"face_sliders": _face_values.duplicate(), "phenotype_preset": _phenotype_preset,
+				"colors": {"eyes": _colors.get("eyes", [])}}
+		"body":
+			return {"template_body": _template_body, "template_body_strength": _template_body_strength,
+				"body_sliders": _body_values.duplicate()}
+		"hair":
+			return {"swap_slot": "hair", "swap_id": String(_swaps.get("hair", "")),
+				"colors": {"hair": _colors.get("hair", [])}}
+		"eyes":
+			return {"swaps": {"iris": String(_swaps.get("iris", "")), "lashes": String(_swaps.get("lashes", ""))},
+				"colors": {"eyes": _colors.get("eyes", [])}}
+		"skin":
+			return {"swap_slot": "skin_tone", "swap_id": String(_swaps.get("skin_tone", "authored")),
+				"colors": {"skin": _colors.get("skin", [])}}
+		"clothing", "accessories":
+			var slots: Array = ATTIRE_SLOTS if category == "clothing" else GEAR_SLOTS + ACCESSORY_SLOTS
+			var parts: Dictionary = {}
+			for slot in slots:
+				if _parts.has(slot):
+					parts[slot] = (_parts[slot] as Dictionary).duplicate(true)
+			return {"parts": parts, "colors": {category: _colors.get(category, [])}}
+		"full_look":
+			return {"recipe": recipe_dict("template")}
+	return {}
+
+func save_as_template(category: String, template_name: String) -> bool:
+	template_name = template_name.strip_edges()
+	if template_name == "":
+		template_name = "My " + category.replace("_", " ") + " template"
+	if not _user_templates.has(category):
+		_user_templates[category] = {}
+	(_user_templates[category] as Dictionary)[template_name] = {
+		"id": "user:" + category + ":" + template_name,
+		"label": template_name, "category": category, "klass": "user",
+		"sex": "any", "status": "my saved template", "morphable": true,
+		"source": "saved in game " + Time.get_date_string_from_system(),
+		"apply": _template_slice(category),
+	}
+	var ok := _write_user_templates()
+	_set_status("Saved template '" + template_name + "' in " + category.replace("_", " ") + "." if ok else "Template save failed.")
+	return ok
+
+func delete_user_template(category: String, entry_id: String) -> bool:
+	var mine: Dictionary = _user_templates.get(category, {})
+	for template_name in mine.keys():
+		if String((mine[template_name] as Dictionary).get("id", "")) == entry_id:
+			mine.erase(template_name)
+			_write_user_templates()
+			_set_status("Deleted my template '" + String(template_name) + "'.")
+			return true
+	_set_status("Only your own saved templates can be deleted; library originals stay.")
+	return false
+
+func _load_user_templates() -> void:
+	_user_templates.clear()
+	if FileAccess.file_exists(TEMPLATE_SAVE_PATH):
+		var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(TEMPLATE_SAVE_PATH))
+		if parsed is Dictionary:
+			_user_templates = parsed
+
+func _write_user_templates() -> bool:
+	var f := FileAccess.open(TEMPLATE_SAVE_PATH, FileAccess.WRITE)
+	if f == null:
+		return false
+	f.store_string(JSON.stringify(_user_templates, "\t"))
+	f.close()
+	return true
+
+func apply_template(category: String, entry_id: String) -> bool:
+	var entry := _entry_by_id(library_entries(category), entry_id)
+	if entry.is_empty():
+		_set_status("Template not found: " + entry_id)
+		return false
+	var a: Dictionary = entry.get("apply", {})
+	var label := String(entry.get("label", entry_id))
+	if a.has("caw_base") or a.has("mpfb_base") or a.has("gnm_base") or a.has("wrestler_template"):
+		for key in ["caw_base", "mpfb_base", "gnm_base", "wrestler_template"]:
+			if a.has(key):
+				_applied_bases[key] = String(a[key])
+		_set_status(label + ": slot chosen and recorded. " + String(entry.get("status", "")) + " — morphs/colors keep working on the current base until that base file lands; nothing faked.")
+		return true
+	if a.has("recipe"):
+		_apply_recipe_dict(a["recipe"])
+	elif a.has("test_character"):
+		set_test_character(String(a["test_character"]))
+	if a.has("template_face"):
+		set_template_face(String(a["template_face"]))
+	if a.has("template_face_strength"):
+		_template_face_strength = float(a["template_face_strength"])
+	if a.has("template_body"):
+		set_template_body(String(a["template_body"]))
+	if a.has("template_body_strength"):
+		_template_body_strength = float(a["template_body_strength"])
+	if a.has("phenotype_preset"):
+		apply_phenotype_preset(String(a["phenotype_preset"]))
+	# Saved sliders land after the preset so a named template restores
+	# exactly what was saved, preset included.
+	if a.has("face_sliders"):
+		_face_values = (a["face_sliders"] as Dictionary).duplicate()
+	if a.has("body_sliders"):
+		_body_values = (a["body_sliders"] as Dictionary).duplicate()
+	if a.has("swap_slot"):
+		set_swap(String(a["swap_slot"]), String(a.get("swap_id", "")))
+	if a.has("swaps"):
+		for slot in (a["swaps"] as Dictionary).keys():
+			set_swap(String(slot), String((a["swaps"] as Dictionary)[slot]))
+	if a.has("part_slot"):
+		select_part(String(a["part_slot"]), String(a.get("part_id", "")))
+	if a.has("parts"):
+		for slot in (a["parts"] as Dictionary).keys():
+			_parts[slot] = ((a["parts"] as Dictionary)[slot] as Dictionary).duplicate(true)
+	if a.has("skin_set"):
+		_applied_bases["skin_set"] = String(a["skin_set"])
+	if a.has("colors"):
+		for slot in (a["colors"] as Dictionary).keys():
+			var c: Array = (a["colors"] as Dictionary)[slot]
+			if c.size() >= 3:
+				_colors[slot] = c.duplicate()
+	_apply_all()
+	_apply_colors()
+	_set_status("Applied template: " + label + " (" + String(entry.get("status", "")) + "). Slider work and colors stay editable on top.")
+	return true
 
 func _build_slider_content(kind: String, entries: Array) -> void:
 	var box := _content_box
@@ -475,12 +799,14 @@ func _build_hair_eyes_content() -> void:
 			_heading(box, "HAIR")
 			_note(box, "Toulouse hair fitted to the Genesis head and conformed to template/face morphs, colour variants or bald. Eirie's original hair stays selectable. More styles sit in the parts library (Cartoon Hair 50+ component, Tekken hair shelf) and fit per body next.")
 			_swap_pickers["hair"] = _picker_row(box, "Hair", swaps.get("hair", []), String(_swaps["hair"]), func(id: String) -> void: set_swap("hair", id))
+			_color_row(box, "hair", "Hair color")
 			if _feature("phase2_catalogue"):
 				_build_part_picker(box, "hairstyles")
 		"iris":
 			_heading(box, "EYES / IRIS")
 			_note(box, "Iris design and colour swap on the eye material. Eye shape stays in Face sliders. Captivating Gaze texture library joins from the RenderHub lane once consumed.")
 			_swap_pickers["iris"] = _picker_row(box, "Iris", swaps.get("iris", []), String(_swaps["iris"]), func(id: String) -> void: set_swap("iris", id))
+			_color_row(box, "eyes", "Eye color")
 		"lashes":
 			_heading(box, "EYELASHES")
 			_note(box, "Genesis eyelash mesh styles: natural (Eirie original), curled, long, dramatic, or none.")
@@ -493,6 +819,10 @@ func _build_hair_eyes_content() -> void:
 			_heading(box, "SKIN TONE (TESTING TINTS)")
 			_note(box, "Tint over the authored skin maps for tone testing on Eirie and her clone. Real skin-set swaps replace the maps; held skin sets are listed below and recorded in the recipe.")
 			_swap_pickers["skin_tone"] = _picker_row(box, "Skin tone", swaps.get("skin_tone", []), String(_swaps.get("skin_tone", "authored")), func(id: String) -> void: set_swap("skin_tone", id))
+			_color_row(box, "skin", "Skin color")
+			_heading(box, "ANATOMY TEXTURE")
+			_note(box, "Areola/vagina/skin-detail texture options. Authored Eirie anatomy is in game and tints with skin tone; other sets are named options with status in the data - map swap wiring owed where noted, nothing faked.")
+			_swap_pickers["anatomy_texture"] = _picker_row(box, "Anatomy texture", swaps.get("anatomy_texture", []), String(_swaps.get("anatomy_texture", "authored_eirie")), func(id: String) -> void: set_swap("anatomy_texture", id))
 			if _feature("phase2_catalogue"):
 				_build_part_picker(box, "skin_sets")
 
@@ -584,6 +914,8 @@ func _build_part_picker(box: VBoxContainer, slot: String) -> void:
 			colourways.append({"id": "team_kit", "label": "Team kit colourway"})
 		_picker_row(box, "Colourway", colourways, String(selected.get("colourway", "original")), func(id: String) -> void:
 			set_colourway(slot, id))
+		_color_row(box, "clothing" if slot in ATTIRE_SLOTS else "accessories",
+			"Clothing color" if slot in ATTIRE_SLOTS else "Accessory color")
 		_note(box, "Source: " + String(part.get("source", part.get("manifest", ""))))
 		_note(box, "Fitted: " + String(part.get("fitted_state", "?")) + " on " + str(part.get("fitted_bodies", [])) + " | Sports: " + str(part.get("sports", [])) + " | Default for: " + str(part.get("sport_default_for", [])))
 		_note(box, "Licence recorded: " + String(part.get("licence", "")))
@@ -601,7 +933,7 @@ func _build_depth_content() -> void:
 			for comp_v in _components.get("components", []):
 				var comp: Dictionary = comp_v
 				var cid := String(comp.get("id", ""))
-				_strength_row(box, String(comp.get("name", cid)).left(36), float(_component_strengths.get(cid, 0.0)), func(v: float) -> void:
+				_strength_row(box, String(comp.get("name", cid)), float(_component_strengths.get(cid, 0.0)), func(v: float) -> void:
 					set_component_strength(cid, v))
 				_note(box, String(comp.get("maker", "")) + " | " + str(comp.get("category", [])) + " | " + String(comp.get("status", "")))
 		"swap_library":
@@ -683,6 +1015,11 @@ func summary_text() -> String:
 		var part := _part_by_id(String(sel.get("id", "")))
 		lines.append("  " + _slot_label(String(slot)) + ": " + String(part.get("name", sel.get("id", ""))) + " [" + String(sel.get("colourway", "original")) + "] fitted=" + String(part.get("fitted_state", "?")))
 	lines.append("Component strengths: " + str(_component_strengths))
+	lines.append("Custom colors: " + str(_colors))
+	lines.append("Chosen bases (CAW/MPFB/GNM/wrestler): " + str(_applied_bases))
+	for category_v in library_categories():
+		var cid := String((category_v as Dictionary).get("id", ""))
+		lines.append("Template library " + cid + ": " + str(library_entries(cid).size()) + " templates")
 	return "\n".join(lines)
 
 func coverage_summary() -> Dictionary:
@@ -717,10 +1054,10 @@ func _build_stage() -> void:
 	var viewport: SubViewport = find_child("CreatorViewport", true, false)
 	var env := Environment.new()
 	env.background_mode = Environment.BG_COLOR
-	env.background_color = Color(0.075, 0.085, 0.12)
+	env.background_color = Color(0.82, 0.86, 0.92)
 	env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
 	env.ambient_light_color = Color(0.72, 0.76, 0.88)
-	env.ambient_light_energy = 0.42
+	env.ambient_light_energy = 0.75
 	env.tonemap_mode = Environment.TONE_MAPPER_AGX
 	var world_env := WorldEnvironment.new()
 	world_env.environment = env
@@ -741,7 +1078,7 @@ func _build_stage() -> void:
 	disc.bottom_radius = 1.05
 	disc.height = 0.05
 	var floor_mat := StandardMaterial3D.new()
-	floor_mat.albedo_color = Color(0.13, 0.14, 0.19)
+	floor_mat.albedo_color = Color(0.62, 0.66, 0.72)
 	floor_mat.metallic = 0.35
 	floor_mat.roughness = 0.35
 	disc.material = floor_mat
@@ -820,12 +1157,16 @@ func _collect_model_parts(root: Node) -> void:
 						continue
 					var mat_name := mat.resource_name
 					var slot := ""
-					if "Irises" in mat_name:
+					if "Irises" in mat_name or "Pupils" in mat_name:
 						slot = "iris"
 					elif "Eyelashes" in mat_name:
 						slot = "lashes"
 					elif "Hair" in mat_name or mat_name.begins_with("Base-"):
 						slot = "hair"
+					elif "Top" in mat_name or "Shirt" in mat_name or "Pants" in mat_name or "Skirt" in mat_name or "Dress" in mat_name or "Outfit" in mat_name or "Cloth" in mat_name or "Jersey" in mat_name or "Shorts" in mat_name or "Bra" in mat_name:
+						slot = "clothing"
+					elif "Hat" in mat_name or "Glasses" in mat_name or "Necklace" in mat_name or "Belt" in mat_name or "Wrist" in mat_name or "Knee" in mat_name or "Elbow" in mat_name or "Glove" in mat_name or "Shoe" in mat_name or "Boot" in mat_name or "Mask" in mat_name or "Helmet" in mat_name:
+						slot = "accessories"
 					elif mat_name.begins_with("Torso") or mat_name.begins_with("Face") or mat_name.begins_with("Lips") or mat_name.begins_with("Legs") or mat_name.begins_with("Arms") or mat_name.begins_with("EyeSocket") or mat_name.begins_with("Fingernails") or mat_name.begins_with("Toenails"):
 						slot = "skin_tone"
 					if slot != "":
@@ -835,7 +1176,16 @@ func _collect_model_parts(root: Node) -> void:
 
 # ------------------------------------------------------------- applying
 
+var _missing_dial_warned: Dictionary = {}
+
 func _set_morph(key: String, value: float) -> void:
+	if not _dial_targets.has(key):
+		# Loud, not silent: a stand-in GLB without tpl_face_nanami showed
+		# Eirie's baked old face while state said Nanami (Dec 11 proof).
+		if not _missing_dial_warned.has(key):
+			_missing_dial_warned[key] = true
+			push_warning("Creator pilot GLB is missing dial " + key + " - picture will NOT match the selected template. Use creator_pilot_eirie.glb (69 dials).")
+		return
 	for target in _dial_targets.get(key, []):
 		(target[0] as MeshInstance3D).set_blend_shape_value(int(target[1]), value)
 
@@ -883,6 +1233,11 @@ func _apply_swaps() -> void:
 	_tint_materials("skin_tone", skin.get("tint", [1, 1, 1]))
 	var hair_entry := _entry_by_id(swaps.get("hair", []), String(_swaps.get("hair", "toulouse_authored")))
 	_tint_materials("hair", hair_entry.get("tint", [1, 1, 1]))
+	# Free color overrides ride on top of preset tints.
+	for pair in [["eyes", "iris"], ["skin", "skin_tone"], ["hair", "hair"]]:
+		var custom: Array = _colors.get(pair[0], [])
+		if custom.size() >= 3:
+			_tint_materials(pair[1], custom)
 	for mesh_name in _mesh_by_name.keys():
 		if "Hair" in String(mesh_name):
 			(_mesh_by_name[mesh_name] as MeshInstance3D).visible = not bool(hair_entry.get("hidden", false))
@@ -1015,7 +1370,7 @@ func _set_status(text: String) -> void:
 
 func recipe_dict(recipe_name: String) -> Dictionary:
 	return {
-		"recipe_version": 2,
+		"recipe_version": 3,
 		"name": recipe_name,
 		"pilot": String((_data.get("pilot", {}) as Dictionary).get("id", "eirie")),
 		"test_character": _test_character,
@@ -1031,6 +1386,8 @@ func recipe_dict(recipe_name: String) -> Dictionary:
 		"identity": _identity.duplicate(),
 		"sport_context": _sport_context,
 		"component_strengths": _component_strengths.duplicate(),
+		"colors": _colors.duplicate(true),
+		"applied_bases": _applied_bases.duplicate(),
 	}
 
 func _load_recipes() -> void:
@@ -1105,15 +1462,40 @@ func load_recipe(recipe_name: String) -> bool:
 	_identity = (recipe.get("identity", {}) as Dictionary).duplicate()
 	_sport_context = String(recipe.get("sport_context", "none"))
 	_component_strengths = (recipe.get("component_strengths", {}) as Dictionary).duplicate()
+	_colors = (recipe.get("colors", {}) as Dictionary).duplicate(true)
+	_applied_bases = (recipe.get("applied_bases", {}) as Dictionary).duplicate()
 	if _recipe_name != null:
 		_recipe_name.text = recipe_name
 	_apply_all()
+	_apply_colors()
 	_rebuild_content()
 	_set_status("Loaded recipe '%s'." % recipe_name)
 	return true
 
+func _apply_recipe_dict(recipe: Dictionary) -> void:
+	_template_body = String(recipe.get("template_body", _template_body))
+	_template_face = String(recipe.get("template_face", _template_face))
+	if _template_face == "eirie":
+		_template_face = "eirie_original_face"
+	_template_body_strength = float(recipe.get("template_body_strength", 1.0))
+	_template_face_strength = float(recipe.get("template_face_strength", 1.0))
+	_face_values = (recipe.get("face_sliders", {}) as Dictionary).duplicate()
+	_body_values = (recipe.get("body_sliders", {}) as Dictionary).duplicate()
+	var recipe_swaps: Dictionary = recipe.get("swaps", {})
+	for slot in recipe_swaps.keys():
+		_swaps[slot] = String(recipe_swaps[slot])
+	if recipe.has("parts"):
+		_parts = (recipe.get("parts", {}) as Dictionary).duplicate(true)
+	if recipe.has("colors"):
+		_colors = (recipe.get("colors", {}) as Dictionary).duplicate(true)
+	_apply_all()
+	_apply_colors()
+
 func dial_count() -> int:
 	return _dial_targets.size()
+
+func has_dial(key: String) -> bool:
+	return _dial_targets.has(key)
 
 func current_recipe_for_test() -> Dictionary:
 	return recipe_dict(_recipe_name.text if _recipe_name != null else "Test")

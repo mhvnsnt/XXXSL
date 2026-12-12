@@ -1,0 +1,540 @@
+{
+ "generated": "2026-12-12",
+ "pilot": "eirie_baked.glb",
+ "families": {
+  "daz_g8": {
+   "pelvis": "hip",
+   "spine": [
+    "abdomenLower",
+    "abdomenUpper",
+    "chestLower",
+    "chestUpper"
+   ],
+   "twist": "*Twist x6",
+   "fingers": "l/r Index/Mid/Ring/Pinky/Thumb 1-3 + carpals",
+   "note": "canonical league family; A-pose rest, compensate +49.5deg arm delta vs UAL T-pose (hub fix measured)"
+  },
+  "rigify_def": {
+   "pelvis": "DEF-hips",
+   "note": "strip MCH-/VIS-/tweak helpers at export; deform DEF- only"
+  },
+  "mhx_ashley": {
+   "pelvis": "hip/DEF-spine",
+   "note": "FootCtrl/Leg_IK helpers never shipped as deform; drive via runtime IK"
+  },
+  "ue_ual2_cmu": {
+   "pelvis": "pelvis",
+   "spine": [
+    "spine_01",
+    "spine_02",
+    "spine_03"
+   ],
+   "note": "animation source family (UAL2 43 clips, CMU 2542)"
+  },
+  "custom": {
+   "note": "declare family + profile test before signing use"
+  }
+ },
+ "models": [
+  {
+   "file": "adya_g9.glb",
+   "mb": 10.9,
+   "joints": 248,
+   "morph_targets": 0,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 0
+  },
+  {
+   "file": "anemi.glb",
+   "mb": 11.2,
+   "joints": 188,
+   "morph_targets": 0,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 0
+  },
+  {
+   "file": "anemi_baked.glb",
+   "mb": 26.2,
+   "joints": 188,
+   "morph_targets": 0,
+   "anims": 45,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 0
+  },
+  {
+   "file": "anemi_live.glb",
+   "mb": 47.7,
+   "joints": 274,
+   "morph_targets": 1174,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 2
+  },
+  {
+   "file": "arzu.glb",
+   "mb": 22.8,
+   "joints": 188,
+   "morph_targets": 0,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 0
+  },
+  {
+   "file": "arzu_baked.glb",
+   "mb": 37.9,
+   "joints": 188,
+   "morph_targets": 0,
+   "anims": 45,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 0
+  },
+  {
+   "file": "arzu_live.glb",
+   "mb": 59.3,
+   "joints": 274,
+   "morph_targets": 1174,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 2
+  },
+  {
+   "file": "creator_pilot_eirie.glb",
+   "mb": 91.5,
+   "joints": 274,
+   "morph_targets": 1046,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 2
+  },
+  {
+   "file": "dani_vega.glb",
+   "mb": 59.7,
+   "joints": 338,
+   "morph_targets": 1785,
+   "anims": 0,
+   "family": "rigify_def",
+   "helper_named": 5,
+   "hair_named": 10
+  },
+  {
+   "file": "eirie.glb",
+   "mb": 56.0,
+   "joints": 188,
+   "morph_targets": 0,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 0
+  },
+  {
+   "file": "eirie_baked.glb",
+   "mb": 71.9,
+   "joints": 188,
+   "morph_targets": 0,
+   "anims": 45,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 0
+  },
+  {
+   "file": "eirie_live.glb",
+   "mb": 92.6,
+   "joints": 274,
+   "morph_targets": 1174,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 2
+  },
+  {
+   "file": "frieren.glb",
+   "mb": 15.8,
+   "joints": 712,
+   "morph_targets": 140,
+   "anims": 0,
+   "family": "rigify_def",
+   "helper_named": 197,
+   "hair_named": 5
+  },
+  {
+   "file": "frieren_baked.glb",
+   "mb": 62.4,
+   "joints": 712,
+   "morph_targets": 140,
+   "anims": 45,
+   "family": "rigify_def",
+   "helper_named": 197,
+   "hair_named": 5
+  },
+  {
+   "file": "genesis9_morphlib.glb",
+   "mb": 20.6,
+   "joints": 248,
+   "morph_targets": 840,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 0
+  },
+  {
+   "file": "gina_g9.glb",
+   "mb": 10.9,
+   "joints": 248,
+   "morph_targets": 0,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 0
+  },
+  {
+   "file": "gymbo-bodybuilder.glb",
+   "mb": 10.3,
+   "joints": 188,
+   "morph_targets": 0,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 0
+  },
+  {
+   "file": "gymbo-bodybuilder_baked.glb",
+   "mb": 25.3,
+   "joints": 188,
+   "morph_targets": 0,
+   "anims": 45,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 0
+  },
+  {
+   "file": "gymbo-bodybuilder_live.glb",
+   "mb": 46.8,
+   "joints": 274,
+   "morph_targets": 1174,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 2
+  },
+  {
+   "file": "gymbo-fantasy.glb",
+   "mb": 10.3,
+   "joints": 188,
+   "morph_targets": 0,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 0
+  },
+  {
+   "file": "gymbo-fantasy_baked.glb",
+   "mb": 25.3,
+   "joints": 188,
+   "morph_targets": 0,
+   "anims": 45,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 0
+  },
+  {
+   "file": "gymbo-fantasy_live.glb",
+   "mb": 46.8,
+   "joints": 274,
+   "morph_targets": 1174,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 2
+  },
+  {
+   "file": "katarin.glb",
+   "mb": 252.8,
+   "joints": 308,
+   "morph_targets": 2700,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 6,
+   "hair_named": 15
+  },
+  {
+   "file": "katarin_baked.glb",
+   "mb": 261.0,
+   "joints": 308,
+   "morph_targets": 2700,
+   "anims": 45,
+   "family": "daz_g8",
+   "helper_named": 6,
+   "hair_named": 15
+  },
+  {
+   "file": "laura_matsuda.glb",
+   "mb": 46.4,
+   "joints": 1123,
+   "morph_targets": 261,
+   "anims": 0,
+   "family": "rigify_def",
+   "helper_named": 376,
+   "hair_named": 1
+  },
+  {
+   "file": "lilith_fitted.glb",
+   "mb": 52.4,
+   "joints": 698,
+   "morph_targets": 138,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 0
+  },
+  {
+   "file": "lilith_textured.glb",
+   "mb": 52.4,
+   "joints": 698,
+   "morph_targets": 138,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 0
+  },
+  {
+   "file": "lucia_hobossy.glb",
+   "mb": 301.0,
+   "joints": 801,
+   "morph_targets": 7405,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 12,
+   "hair_named": 363
+  },
+  {
+   "file": "lucia_sk1p.glb",
+   "mb": 62.3,
+   "joints": 338,
+   "morph_targets": 1785,
+   "anims": 6,
+   "family": "rigify_def",
+   "helper_named": 5,
+   "hair_named": 10
+  },
+  {
+   "file": "mandy.glb",
+   "mb": 271.4,
+   "joints": 423,
+   "morph_targets": 7405,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 12,
+   "hair_named": 42
+  },
+  {
+   "file": "marisa.glb",
+   "mb": 99.4,
+   "joints": 877,
+   "morph_targets": 4,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 9
+  },
+  {
+   "file": "meena.glb",
+   "mb": 47.0,
+   "joints": 188,
+   "morph_targets": 0,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 0
+  },
+  {
+   "file": "meena_baked.glb",
+   "mb": 62.0,
+   "joints": 188,
+   "morph_targets": 0,
+   "anims": 45,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 0
+  },
+  {
+   "file": "meena_live.glb",
+   "mb": 83.5,
+   "joints": 274,
+   "morph_targets": 1174,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 2
+  },
+  {
+   "file": "mei.glb",
+   "mb": 57.6,
+   "joints": 901,
+   "morph_targets": 58,
+   "anims": 0,
+   "family": "rigify_def",
+   "helper_named": 195,
+   "hair_named": 35
+  },
+  {
+   "file": "menat.glb",
+   "mb": 142.7,
+   "joints": 763,
+   "morph_targets": 4574,
+   "anims": 0,
+   "family": "rigify_def",
+   "helper_named": 180,
+   "hair_named": 44
+  },
+  {
+   "file": "midna.glb",
+   "mb": 43.7,
+   "joints": 1745,
+   "morph_targets": 67,
+   "anims": 0,
+   "family": "rigify_def",
+   "helper_named": 466,
+   "hair_named": 182
+  },
+  {
+   "file": "mukta.glb",
+   "mb": 48.0,
+   "joints": 188,
+   "morph_targets": 0,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 0
+  },
+  {
+   "file": "mukta_baked.glb",
+   "mb": 63.0,
+   "joints": 188,
+   "morph_targets": 0,
+   "anims": 45,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 0
+  },
+  {
+   "file": "mukta_live.glb",
+   "mb": 84.5,
+   "joints": 274,
+   "morph_targets": 1174,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 2
+  },
+  {
+   "file": "nanami.glb",
+   "mb": 31.0,
+   "joints": 188,
+   "morph_targets": 0,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 0
+  },
+  {
+   "file": "nanami_baked.glb",
+   "mb": 46.0,
+   "joints": 188,
+   "morph_targets": 0,
+   "anims": 45,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 0
+  },
+  {
+   "file": "nanami_live.glb",
+   "mb": 67.5,
+   "joints": 274,
+   "morph_targets": 1174,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 2
+  },
+  {
+   "file": "pilot_female_walkloop.glb",
+   "mb": 1.2,
+   "joints": 65,
+   "morph_targets": 0,
+   "anims": 1,
+   "family": "ue_ual2_cmu",
+   "helper_named": 0,
+   "hair_named": 0
+  },
+  {
+   "file": "probe_ph.glb",
+   "mb": 64.7,
+   "joints": 516,
+   "morph_targets": 6214,
+   "anims": 0,
+   "family": "rigify_def",
+   "helper_named": 5,
+   "hair_named": 16
+  },
+  {
+   "file": "shadowheart.glb",
+   "mb": 214.2,
+   "joints": 516,
+   "morph_targets": 6214,
+   "anims": 0,
+   "family": "rigify_def",
+   "helper_named": 5,
+   "hair_named": 16
+  },
+  {
+   "file": "valentina.glb",
+   "mb": 300.8,
+   "joints": 579,
+   "morph_targets": 3406,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 5
+  },
+  {
+   "file": "vicki.glb",
+   "mb": 273.3,
+   "joints": 387,
+   "morph_targets": 7418,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 12,
+   "hair_named": 10
+  },
+  {
+   "file": "vicki_std.glb",
+   "mb": 332.1,
+   "joints": 423,
+   "morph_targets": 7421,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 12,
+   "hair_named": 42
+  },
+  {
+   "file": "yasmin_g9.glb",
+   "mb": 10.9,
+   "joints": 248,
+   "morph_targets": 0,
+   "anims": 0,
+   "family": "daz_g8",
+   "helper_named": 0,
+   "hair_named": 0
+  }
+ ]
+}

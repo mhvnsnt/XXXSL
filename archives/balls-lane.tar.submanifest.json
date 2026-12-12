@@ -1,0 +1,28 @@
+{
+  "original": "balls-lane.tar",
+  "size": 37242880,
+  "sha256": "c6f83dbe7950fc65f526ff66be348270c55ad474d42fd1103811c86fddd3f0e2",
+  "subpieces": [
+    {
+      "name": "balls-lane.tar.sub00",
+      "size": 10485760,
+      "sha256": "e6cb6d5616e86933b6897c4fde20a5b566e11e082d2dd2b5104dae2cbe21a88a"
+    },
+    {
+      "name": "balls-lane.tar.sub01",
+      "size": 10485760,
+      "sha256": "ef7ce7f23eb43e1737be8114bb7f4beb6e733549064b564f96783f46b9644396"
+    },
+    {
+      "name": "balls-lane.tar.sub02",
+      "size": 10485760,
+      "sha256": "743bb19401ded9c4b4c0a02aa84d7f519acbd79b81cf12bdf69ec73b8d22cb85"
+    },
+    {
+      "name": "balls-lane.tar.sub03",
+      "size": 5785600,
+      "sha256": "b4cdc8a0ad0a58dd31db0142e2d2f48c21eac64a8be0d5e325d128e5f0c95eeb"
+    }
+  ],
+  "note": "20MiB piece split into 10MiB subpieces for GitHub blob upload; concatenate subpieces in order to restore piece, verify sha256"
+}

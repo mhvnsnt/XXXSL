@@ -1,0 +1,1871 @@
+{
+ "_about": "XXXSL creator template library (Jay 2026-12-11 16:39/16:42). Named templates like WWE 2K face/body templates, organized by category and class. Holds BOTH real wrestler/character face+body templates (morphable) AND WWE 2K CAW default male+female face/body bases, plus MPFB/GNM sets. Player-saved templates live in user://created_templates.json and merge over these seeds in game. Originals stay original; edits are separate named variants. Clothing/accessories entries are generated in game from parts_catalogue.json (338 parts) so they never drift from the catalogue.",
+ "version": 1,
+ "categories": [
+  {
+   "id": "face",
+   "label": "Face templates"
+  },
+  {
+   "id": "body",
+   "label": "Body templates"
+  },
+  {
+   "id": "hair",
+   "label": "Hair templates"
+  },
+  {
+   "id": "eyes",
+   "label": "Eyes templates"
+  },
+  {
+   "id": "skin",
+   "label": "Skin templates"
+  },
+  {
+   "id": "clothing",
+   "label": "Clothing templates"
+  },
+  {
+   "id": "accessories",
+   "label": "Accessories templates"
+  },
+  {
+   "id": "full_look",
+   "label": "Full look templates"
+  }
+ ],
+ "classes": [
+  {
+   "id": "character",
+   "label": "Real wrestler / character"
+  },
+  {
+   "id": "caw_default",
+   "label": "WWE 2K CAW default base"
+  },
+  {
+   "id": "mpfb",
+   "label": "MPFB / MakeHuman"
+  },
+  {
+   "id": "gnm",
+   "label": "Google GNM"
+  },
+  {
+   "id": "original_piece",
+   "label": "Saved original piece"
+  },
+  {
+   "id": "anatomy_texture",
+   "label": "Anatomy texture"
+  },
+  {
+   "id": "user",
+   "label": "My saved templates"
+  }
+ ],
+ "catalogue_categories": {
+  "clothing": [
+   "bras_tops",
+   "underwear",
+   "pants",
+   "shorts",
+   "tights",
+   "outfits",
+   "team_kits"
+  ],
+  "accessories": [
+   "head_accessories",
+   "masks",
+   "headwear",
+   "neck_accessories",
+   "upper_body_accessories",
+   "back_accessories",
+   "torso_accessories",
+   "helmets",
+   "knee_pads",
+   "elbow_pads",
+   "gloves",
+   "footwear",
+   "socks",
+   "arm_sleeves",
+   "upper_arm_bands",
+   "wrist_accessories",
+   "hand_finger_accessories"
+  ]
+ },
+ "color_slots": [
+  {
+   "id": "skin",
+   "label": "Skin color"
+  },
+  {
+   "id": "hair",
+   "label": "Hair color"
+  },
+  {
+   "id": "eyes",
+   "label": "Eye color"
+  },
+  {
+   "id": "clothing",
+   "label": "Clothing color"
+  },
+  {
+   "id": "accessories",
+   "label": "Accessory color"
+  }
+ ],
+ "entries": [
+  {
+   "id": "nanami_face_default_note",
+   "label": "Nanami face — Eirie new-look default",
+   "category": "face",
+   "klass": "character",
+   "sex": "female",
+   "source": "Eirie new look, Jay order 2026-12-10 (commit d1b2b34)",
+   "apply": {
+    "template_face": "nanami"
+   },
+   "note": "Eirie DEFAULT face everywhere. Same morph as the Nanami face template.",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "nanami",
+   "label": "Nanami — Eirie default face",
+   "category": "face",
+   "klass": "character",
+   "sex": "female",
+   "source": "Genesis 8 creator pilot morph tpl_face_nanami",
+   "apply": {
+    "template_face": "nanami"
+   },
+   "piece_file": "",
+   "note": "Eirie DEFAULT face everywhere (Jay Dec 10, reconfirmed Dec 11 17:08). Old face is a named template option only, never default.",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "eirie_original_face",
+   "label": "Eirie — original face",
+   "category": "face",
+   "klass": "character",
+   "sex": "female",
+   "source": "Genesis 8 creator pilot morph tpl_face_eirie",
+   "apply": {
+    "template_face": "eirie_original_face"
+   },
+   "piece_file": "league/data/template_pieces/eirie_original_face.json",
+   "note": "Eirie's original face, saved as a named selectable template piece (user rule 2026-12-10: swapped-out originals are never lost). Nanami face is her default; this stays selectable and usable on other models. Named option only, never the default (Jay Dec 11).",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "arzu",
+   "label": "Arzu",
+   "category": "face",
+   "klass": "character",
+   "sex": "female",
+   "source": "Genesis 8 creator pilot morph tpl_face_arzu",
+   "apply": {
+    "template_face": "arzu"
+   },
+   "piece_file": "",
+   "note": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "anemi",
+   "label": "Anemi",
+   "category": "face",
+   "klass": "character",
+   "sex": "female",
+   "source": "Genesis 8 creator pilot morph tpl_face_anemi",
+   "apply": {
+    "template_face": "anemi"
+   },
+   "piece_file": "",
+   "note": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "meena",
+   "label": "Meena",
+   "category": "face",
+   "klass": "character",
+   "sex": "female",
+   "source": "Genesis 8 creator pilot morph tpl_face_meena",
+   "apply": {
+    "template_face": "meena"
+   },
+   "piece_file": "",
+   "note": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "mukta",
+   "label": "Mukta",
+   "category": "face",
+   "klass": "character",
+   "sex": "female",
+   "source": "Genesis 8 creator pilot morph tpl_face_mukta",
+   "apply": {
+    "template_face": "mukta"
+   },
+   "piece_file": "",
+   "note": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "body_eirie",
+   "label": "Eirie body",
+   "category": "body",
+   "klass": "character",
+   "sex": "female",
+   "source": "Genesis 8 creator pilot morph tpl_body_eirie",
+   "apply": {
+    "template_body": "eirie"
+   },
+   "note": "Eirie body is her kept original body and the creator default.",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "body_arzu",
+   "label": "Arzu body",
+   "category": "body",
+   "klass": "character",
+   "sex": "female",
+   "source": "Genesis 8 creator pilot morph tpl_body_arzu",
+   "apply": {
+    "template_body": "arzu"
+   },
+   "note": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "body_nanami",
+   "label": "Nanami body",
+   "category": "body",
+   "klass": "character",
+   "sex": "female",
+   "source": "Genesis 8 creator pilot morph tpl_body_nanami",
+   "apply": {
+    "template_body": "nanami"
+   },
+   "note": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "body_anemi",
+   "label": "Anemi body",
+   "category": "body",
+   "klass": "character",
+   "sex": "female",
+   "source": "Genesis 8 creator pilot morph tpl_body_anemi",
+   "apply": {
+    "template_body": "anemi"
+   },
+   "note": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "body_meena",
+   "label": "Meena body",
+   "category": "body",
+   "klass": "character",
+   "sex": "female",
+   "source": "Genesis 8 creator pilot morph tpl_body_meena",
+   "apply": {
+    "template_body": "meena"
+   },
+   "note": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "body_mukta",
+   "label": "Mukta body",
+   "category": "body",
+   "klass": "character",
+   "sex": "female",
+   "source": "Genesis 8 creator pilot morph tpl_body_mukta",
+   "apply": {
+    "template_body": "mukta"
+   },
+   "note": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "body_gymbo_fantasy",
+   "label": "Gymbo Fantasy FBB body",
+   "category": "body",
+   "klass": "character",
+   "sex": "female",
+   "source": "Genesis 8 creator pilot morph tpl_body_gymbo_fantasy",
+   "apply": {
+    "template_body": "gymbo_fantasy"
+   },
+   "note": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "body_gymbo_bodybuilder",
+   "label": "Gymbo Bodybuilder body",
+   "category": "body",
+   "klass": "character",
+   "sex": "female",
+   "source": "Genesis 8 creator pilot morph tpl_body_gymbo_bodybuilder",
+   "apply": {
+    "template_body": "gymbo_bodybuilder"
+   },
+   "note": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "hair_toulouse_red",
+   "label": "Toulouse red — Eirie new-look default",
+   "category": "hair",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.hair",
+   "apply": {
+    "swap_slot": "hair",
+    "swap_id": "toulouse_red"
+   },
+   "tint": [
+    0.95,
+    0.32,
+    0.16
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "hair_toulouse_authored",
+   "label": "Eirie — original hair (Toulouse authored)",
+   "category": "hair",
+   "klass": "original_piece",
+   "sex": "female",
+   "source": "player_creator swaps.hair",
+   "apply": {
+    "swap_slot": "hair",
+    "swap_id": "toulouse_authored"
+   },
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "piece_file": "league/data/template_pieces/eirie_original_hair.json",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "hair_toulouse_brunette",
+   "label": "Toulouse — brunette",
+   "category": "hair",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.hair",
+   "apply": {
+    "swap_slot": "hair",
+    "swap_id": "toulouse_brunette"
+   },
+   "tint": [
+    0.42,
+    0.25,
+    0.16
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "hair_toulouse_black",
+   "label": "Toulouse — black",
+   "category": "hair",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.hair",
+   "apply": {
+    "swap_slot": "hair",
+    "swap_id": "toulouse_black"
+   },
+   "tint": [
+    0.12,
+    0.11,
+    0.13
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "hair_toulouse_platinum",
+   "label": "Toulouse — platinum",
+   "category": "hair",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.hair",
+   "apply": {
+    "swap_slot": "hair",
+    "swap_id": "toulouse_platinum"
+   },
+   "tint": [
+    1.25,
+    1.18,
+    0.95
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "hair_none",
+   "label": "None / bald",
+   "category": "hair",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.hair",
+   "apply": {
+    "swap_slot": "hair",
+    "swap_id": "none"
+   },
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "iris_blue",
+   "label": "Blue iris — Eirie new-look default",
+   "category": "eyes",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.iris",
+   "apply": {
+    "swap_slot": "iris",
+    "swap_id": "blue"
+   },
+   "tint": [
+    0.35,
+    0.62,
+    1.0
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "iris_authored",
+   "label": "Eirie — original iris",
+   "category": "eyes",
+   "klass": "original_piece",
+   "sex": "female",
+   "source": "player_creator swaps.iris",
+   "apply": {
+    "swap_slot": "iris",
+    "swap_id": "authored"
+   },
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "piece_file": "league/data/template_pieces/eirie_original_iris.json",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "iris_amber",
+   "label": "Amber",
+   "category": "eyes",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.iris",
+   "apply": {
+    "swap_slot": "iris",
+    "swap_id": "amber"
+   },
+   "tint": [
+    1.0,
+    0.62,
+    0.22
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "iris_green",
+   "label": "Green",
+   "category": "eyes",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.iris",
+   "apply": {
+    "swap_slot": "iris",
+    "swap_id": "green"
+   },
+   "tint": [
+    0.35,
+    0.95,
+    0.55
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "iris_violet",
+   "label": "Violet",
+   "category": "eyes",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.iris",
+   "apply": {
+    "swap_slot": "iris",
+    "swap_id": "violet"
+   },
+   "tint": [
+    0.72,
+    0.42,
+    1.0
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "iris_grey",
+   "label": "Grey",
+   "category": "eyes",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.iris",
+   "apply": {
+    "swap_slot": "iris",
+    "swap_id": "grey"
+   },
+   "tint": [
+    0.72,
+    0.76,
+    0.82
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "lashes_dramatic",
+   "label": "Dramatic lashes — Eirie new-look default",
+   "category": "eyes",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.lashes",
+   "apply": {
+    "swap_slot": "lashes",
+    "swap_id": "dramatic"
+   },
+   "tint": null,
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "lashes_natural",
+   "label": "Eirie — original lashes (natural)",
+   "category": "eyes",
+   "klass": "original_piece",
+   "sex": "female",
+   "source": "player_creator swaps.lashes",
+   "apply": {
+    "swap_slot": "lashes",
+    "swap_id": "natural"
+   },
+   "tint": null,
+   "piece_file": "league/data/template_pieces/eirie_original_lashes.json",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "lashes_curled",
+   "label": "Curled",
+   "category": "eyes",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.lashes",
+   "apply": {
+    "swap_slot": "lashes",
+    "swap_id": "curled"
+   },
+   "tint": null,
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "lashes_long",
+   "label": "Long",
+   "category": "eyes",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.lashes",
+   "apply": {
+    "swap_slot": "lashes",
+    "swap_id": "long"
+   },
+   "tint": null,
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "lashes_none",
+   "label": "None",
+   "category": "eyes",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.lashes",
+   "apply": {
+    "swap_slot": "lashes",
+    "swap_id": "none"
+   },
+   "tint": null,
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "skin_tone_porcelain",
+   "label": "01 Porcelain",
+   "category": "skin",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.skin_tone",
+   "apply": {
+    "swap_slot": "skin_tone",
+    "swap_id": "porcelain"
+   },
+   "tint": [
+    1.1,
+    1.06,
+    1.03
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "skin_tone_ivory",
+   "label": "02 Ivory",
+   "category": "skin",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.skin_tone",
+   "apply": {
+    "swap_slot": "skin_tone",
+    "swap_id": "ivory"
+   },
+   "tint": [
+    1.06,
+    1.01,
+    0.97
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "skin_tone_fair_cool",
+   "label": "03 Fair cool",
+   "category": "skin",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.skin_tone",
+   "apply": {
+    "swap_slot": "skin_tone",
+    "swap_id": "fair_cool"
+   },
+   "tint": [
+    1.03,
+    0.97,
+    0.94
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "skin_tone_authored",
+   "label": "04 Fair authored (Eirie default skin)",
+   "category": "skin",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.skin_tone",
+   "apply": {
+    "swap_slot": "skin_tone",
+    "swap_id": "authored"
+   },
+   "tint": [
+    1,
+    1,
+    1
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "skin_tone_light_beige",
+   "label": "05 Light beige",
+   "category": "skin",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.skin_tone",
+   "apply": {
+    "swap_slot": "skin_tone",
+    "swap_id": "light_beige"
+   },
+   "tint": [
+    0.97,
+    0.88,
+    0.78
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "skin_tone_sand",
+   "label": "06 Sand",
+   "category": "skin",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.skin_tone",
+   "apply": {
+    "swap_slot": "skin_tone",
+    "swap_id": "sand"
+   },
+   "tint": [
+    0.93,
+    0.82,
+    0.7
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "skin_tone_honey",
+   "label": "07 Honey",
+   "category": "skin",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.skin_tone",
+   "apply": {
+    "swap_slot": "skin_tone",
+    "swap_id": "honey"
+   },
+   "tint": [
+    0.9,
+    0.76,
+    0.62
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "skin_tone_golden_tan",
+   "label": "08 Golden tan",
+   "category": "skin",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.skin_tone",
+   "apply": {
+    "swap_slot": "skin_tone",
+    "swap_id": "golden_tan"
+   },
+   "tint": [
+    0.86,
+    0.68,
+    0.54
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "skin_tone_amber",
+   "label": "09 Amber",
+   "category": "skin",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.skin_tone",
+   "apply": {
+    "swap_slot": "skin_tone",
+    "swap_id": "amber"
+   },
+   "tint": [
+    0.78,
+    0.58,
+    0.45
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "skin_tone_warm_brown",
+   "label": "10 Warm brown",
+   "category": "skin",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.skin_tone",
+   "apply": {
+    "swap_slot": "skin_tone",
+    "swap_id": "warm_brown"
+   },
+   "tint": [
+    0.7,
+    0.5,
+    0.39
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "skin_tone_chestnut",
+   "label": "11 Chestnut",
+   "category": "skin",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.skin_tone",
+   "apply": {
+    "swap_slot": "skin_tone",
+    "swap_id": "chestnut"
+   },
+   "tint": [
+    0.62,
+    0.43,
+    0.33
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "skin_tone_mahogany",
+   "label": "12 Mahogany",
+   "category": "skin",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.skin_tone",
+   "apply": {
+    "swap_slot": "skin_tone",
+    "swap_id": "mahogany"
+   },
+   "tint": [
+    0.54,
+    0.36,
+    0.28
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "skin_tone_deep_warm",
+   "label": "13 Deep warm",
+   "category": "skin",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.skin_tone",
+   "apply": {
+    "swap_slot": "skin_tone",
+    "swap_id": "deep_warm"
+   },
+   "tint": [
+    0.45,
+    0.27,
+    0.2
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "skin_tone_deep_cool",
+   "label": "14 Deep cool",
+   "category": "skin",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.skin_tone",
+   "apply": {
+    "swap_slot": "skin_tone",
+    "swap_id": "deep_cool"
+   },
+   "tint": [
+    0.42,
+    0.28,
+    0.24
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "skin_tone_espresso",
+   "label": "15 Espresso",
+   "category": "skin",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.skin_tone",
+   "apply": {
+    "swap_slot": "skin_tone",
+    "swap_id": "espresso"
+   },
+   "tint": [
+    0.34,
+    0.21,
+    0.16
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "skin_tone_rich_deep",
+   "label": "16 Rich deep",
+   "category": "skin",
+   "klass": "character",
+   "sex": "female",
+   "source": "player_creator swaps.skin_tone",
+   "apply": {
+    "swap_slot": "skin_tone",
+    "swap_id": "rich_deep"
+   },
+   "tint": [
+    0.26,
+    0.16,
+    0.12
+   ],
+   "piece_file": "",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "anatomy_authored_eirie",
+   "label": "Eirie authored anatomy texture (anatomy texture)",
+   "category": "skin",
+   "klass": "anatomy_texture",
+   "sex": "female",
+   "source": "player_creator swaps.anatomy_texture; Areola + vagina detail painted in authored torso map; tinted with skin tone.",
+   "status": "in game",
+   "apply": {
+    "swap_slot": "anatomy_texture",
+    "swap_id": "authored_eirie"
+   },
+   "morphable": true
+  },
+  {
+   "id": "anatomy_g8f_base",
+   "label": "Genesis 8 Female base skin/anatomy (anatomy texture)",
+   "category": "skin",
+   "klass": "anatomy_texture",
+   "sex": "female",
+   "source": "player_creator swaps.anatomy_texture; Same G8 UV zones; map swap wiring owed.",
+   "status": "in hand (core subset torso/face/arms/legs maps)",
+   "apply": {
+    "swap_slot": "anatomy_texture",
+    "swap_id": "g8f_base"
+   },
+   "morphable": true
+  },
+  {
+   "id": "anatomy_nanami_skinset",
+   "label": "Nanami skin set anatomy (anatomy texture)",
+   "category": "skin",
+   "klass": "anatomy_texture",
+   "sex": "female",
+   "source": "player_creator swaps.anatomy_texture; Torso zone map recorded in testing_grounds.skin_sets.",
+   "status": "recorded, map swap owed",
+   "apply": {
+    "swap_slot": "anatomy_texture",
+    "swap_id": "nanami_skinset"
+   },
+   "morphable": true
+  },
+  {
+   "id": "anatomy_arzu_skinset",
+   "label": "Arzu skin set anatomy (anatomy texture)",
+   "category": "skin",
+   "klass": "anatomy_texture",
+   "sex": "female",
+   "source": "player_creator swaps.anatomy_texture; Torso zone map recorded.",
+   "status": "recorded, map swap owed",
+   "apply": {
+    "swap_slot": "anatomy_texture",
+    "swap_id": "arzu_skinset"
+   },
+   "morphable": true
+  },
+  {
+   "id": "anatomy_anemi_skinset",
+   "label": "Anemi skin set anatomy (anatomy texture)",
+   "category": "skin",
+   "klass": "anatomy_texture",
+   "sex": "female",
+   "source": "player_creator swaps.anatomy_texture; Torso zone map recorded.",
+   "status": "recorded, map swap owed",
+   "apply": {
+    "swap_slot": "anatomy_texture",
+    "swap_id": "anemi_skinset"
+   },
+   "morphable": true
+  },
+  {
+   "id": "anatomy_meena_skinset",
+   "label": "Meena skin set anatomy (anatomy texture)",
+   "category": "skin",
+   "klass": "anatomy_texture",
+   "sex": "female",
+   "source": "player_creator swaps.anatomy_texture; Torso zone map recorded.",
+   "status": "recorded, map swap owed",
+   "apply": {
+    "swap_slot": "anatomy_texture",
+    "swap_id": "meena_skinset"
+   },
+   "morphable": true
+  },
+  {
+   "id": "anatomy_mukta_skinset",
+   "label": "Mukta skin set anatomy (anatomy texture)",
+   "category": "skin",
+   "klass": "anatomy_texture",
+   "sex": "female",
+   "source": "player_creator swaps.anatomy_texture; Torso zone map recorded.",
+   "status": "recorded, map swap owed",
+   "apply": {
+    "swap_slot": "anatomy_texture",
+    "swap_id": "mukta_skinset"
+   },
+   "morphable": true
+  },
+  {
+   "id": "anatomy_mpfb_makeskin",
+   "label": "MPFB MakeSkin / Enhanced Skin (anatomy texture)",
+   "category": "skin",
+   "klass": "anatomy_texture",
+   "sex": "female",
+   "source": "player_creator swaps.anatomy_texture; Procedural skin detail route, CC0 assets; bake/wire owed.",
+   "status": "in hand (node trees pulled)",
+   "apply": {
+    "swap_slot": "anatomy_texture",
+    "swap_id": "mpfb_makeskin"
+   },
+   "morphable": true
+  },
+  {
+   "id": "anatomy_itf_dev_kit_g8f",
+   "label": "ITF Dev Kit G8F anatomy + nipples (anatomy texture)",
+   "category": "skin",
+   "klass": "anatomy_texture",
+   "sex": "female",
+   "source": "player_creator swaps.anatomy_texture; RenderHub InTheFlesh, components.json; nothing paid.",
+   "status": "owed, $0 queued browser",
+   "apply": {
+    "swap_slot": "anatomy_texture",
+    "swap_id": "itf_dev_kit_g8f"
+   },
+   "morphable": true
+  },
+  {
+   "id": "anatomy_ma_torso_morphs",
+   "label": "MA G8F Torso Morphs 02 (anatomy texture)",
+   "category": "skin",
+   "klass": "anatomy_texture",
+   "sex": "female",
+   "source": "player_creator swaps.anatomy_texture; DeviantArt MythosArcane freebie terms.",
+   "status": "owed, freebie queued browser",
+   "apply": {
+    "swap_slot": "anatomy_texture",
+    "swap_id": "ma_torso_morphs"
+   },
+   "morphable": true
+  },
+  {
+   "id": "anatomy_gd_skin_patches",
+   "label": "GD skin patches (anatomy texture)",
+   "category": "skin",
+   "klass": "anatomy_texture",
+   "sex": "female",
+   "source": "player_creator swaps.anatomy_texture; components.json queued/catalogued only.",
+   "status": "catalogued, owed",
+   "apply": {
+    "swap_slot": "anatomy_texture",
+    "swap_id": "gd_skin_patches"
+   },
+   "morphable": true
+  },
+  {
+   "id": "anatomy_daz_anatomical_elements",
+   "label": "DAZ Genesis anatomical elements (anatomy texture)",
+   "category": "skin",
+   "klass": "anatomy_texture",
+   "sex": "female",
+   "source": "player_creator swaps.anatomy_texture; Character Essentials paid; not bought.",
+   "status": "owed, paid - Jay call",
+   "apply": {
+    "swap_slot": "anatomy_texture",
+    "swap_id": "daz_anatomical_elements"
+   },
+   "morphable": true
+  },
+  {
+   "id": "skinset_eirie_authored",
+   "label": "Eirie skin (authored) (skin set)",
+   "category": "skin",
+   "klass": "character",
+   "sex": "female",
+   "source": "testing_grounds.skin_sets; zone maps recorded, swap wiring owed",
+   "status": "in game (authored)",
+   "apply": {
+    "skin_set": "eirie_authored"
+   },
+   "morphable": true
+  },
+  {
+   "id": "skinset_arzu",
+   "label": "Arzu skin (skin set)",
+   "category": "skin",
+   "klass": "character",
+   "sex": "female",
+   "source": "testing_grounds.skin_sets; zone maps recorded, swap wiring owed",
+   "status": "recorded, map swap owed",
+   "apply": {
+    "skin_set": "arzu"
+   },
+   "morphable": true
+  },
+  {
+   "id": "skinset_nanami",
+   "label": "Nanami skin (skin set)",
+   "category": "skin",
+   "klass": "character",
+   "sex": "female",
+   "source": "testing_grounds.skin_sets; zone maps recorded, swap wiring owed",
+   "status": "recorded, map swap owed",
+   "apply": {
+    "skin_set": "nanami"
+   },
+   "morphable": true
+  },
+  {
+   "id": "skinset_anemi",
+   "label": "Anemi skin (skin set)",
+   "category": "skin",
+   "klass": "character",
+   "sex": "female",
+   "source": "testing_grounds.skin_sets; zone maps recorded, swap wiring owed",
+   "status": "recorded, map swap owed",
+   "apply": {
+    "skin_set": "anemi"
+   },
+   "morphable": true
+  },
+  {
+   "id": "skinset_meena",
+   "label": "Meena skin (skin set)",
+   "category": "skin",
+   "klass": "character",
+   "sex": "female",
+   "source": "testing_grounds.skin_sets; zone maps recorded, swap wiring owed",
+   "status": "recorded, map swap owed",
+   "apply": {
+    "skin_set": "meena"
+   },
+   "morphable": true
+  },
+  {
+   "id": "skinset_mukta",
+   "label": "Mukta skin (skin set)",
+   "category": "skin",
+   "klass": "character",
+   "sex": "female",
+   "source": "testing_grounds.skin_sets; zone maps recorded, swap wiring owed",
+   "status": "recorded, map swap owed",
+   "apply": {
+    "skin_set": "mukta"
+   },
+   "morphable": true
+  },
+  {
+   "id": "pheno_strong_brow_jaw",
+   "label": "Phenotype test — strong brow + jaw",
+   "category": "face",
+   "klass": "mpfb",
+   "sex": "any",
+   "source": "MPFB/MakeHuman macro phenotype organisation (CC0 targets owed)",
+   "apply": {
+    "phenotype_preset": "strong_brow_jaw"
+   },
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "pheno_soft_round",
+   "label": "Phenotype test — soft round face",
+   "category": "face",
+   "klass": "mpfb",
+   "sex": "any",
+   "source": "MPFB/MakeHuman macro phenotype organisation (CC0 targets owed)",
+   "apply": {
+    "phenotype_preset": "soft_round"
+   },
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "pheno_wide_nose_full_lips",
+   "label": "Phenotype test — wide nose + full lips",
+   "category": "face",
+   "klass": "mpfb",
+   "sex": "any",
+   "source": "MPFB/MakeHuman macro phenotype organisation (CC0 targets owed)",
+   "apply": {
+    "phenotype_preset": "wide_nose_full_lips"
+   },
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "pheno_narrow_long",
+   "label": "Phenotype test — narrow long face",
+   "category": "face",
+   "klass": "mpfb",
+   "sex": "any",
+   "source": "MPFB/MakeHuman macro phenotype organisation (CC0 targets owed)",
+   "apply": {
+    "phenotype_preset": "narrow_long"
+   },
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "pheno_athletic_build",
+   "label": "Phenotype test — athletic build",
+   "category": "face",
+   "klass": "mpfb",
+   "sex": "any",
+   "source": "MPFB/MakeHuman macro phenotype organisation (CC0 targets owed)",
+   "apply": {
+    "phenotype_preset": "athletic_build"
+   },
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "tgpheno_northern_european",
+   "label": "Northern European features (testing grounds)",
+   "category": "face",
+   "klass": "mpfb",
+   "sex": "female",
+   "source": "testing_grounds.phenotype_presets",
+   "apply": {
+    "face_sliders": {
+     "nose_length": 0.35,
+     "nose_width": -0.15,
+     "lip_upper": -0.1,
+     "lip_lower": 0.0,
+     "cheekbones": 0.3,
+     "brow_heavy": 0.15,
+     "eye_size": 0.1,
+     "jaw_width": -0.1
+    }
+   },
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "tgpheno_mediterranean",
+   "label": "Mediterranean features (testing grounds)",
+   "category": "face",
+   "klass": "mpfb",
+   "sex": "female",
+   "source": "testing_grounds.phenotype_presets",
+   "apply": {
+    "face_sliders": {
+     "nose_length": 0.3,
+     "nose_width": 0.1,
+     "lip_upper": 0.3,
+     "lip_lower": 0.35,
+     "cheekbones": 0.35,
+     "brow_heavy": 0.4,
+     "eye_size": 0.25,
+     "eye_length": 0.2
+    }
+   },
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "tgpheno_middle_eastern",
+   "label": "Middle Eastern features (testing grounds)",
+   "category": "face",
+   "klass": "mpfb",
+   "sex": "female",
+   "source": "testing_grounds.phenotype_presets",
+   "apply": {
+    "face_sliders": {
+     "nose_length": 0.45,
+     "nose_width": 0.15,
+     "nose_tip": -0.1,
+     "lip_upper": 0.4,
+     "lip_lower": 0.4,
+     "brow_heavy": 0.55,
+     "eye_size": 0.3,
+     "eye_length": 0.3,
+     "cheekbones": 0.3
+    }
+   },
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "tgpheno_south_asian",
+   "label": "South Asian features (testing grounds)",
+   "category": "face",
+   "klass": "mpfb",
+   "sex": "female",
+   "source": "testing_grounds.phenotype_presets",
+   "apply": {
+    "face_sliders": {
+     "nose_width": 0.3,
+     "nose_length": 0.2,
+     "lip_upper": 0.45,
+     "lip_lower": 0.5,
+     "eye_size": 0.35,
+     "eye_length": 0.25,
+     "brow_heavy": 0.45,
+     "cheeks_round": 0.25
+    }
+   },
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "tgpheno_east_asian",
+   "label": "East Asian features (testing grounds)",
+   "category": "face",
+   "klass": "mpfb",
+   "sex": "female",
+   "source": "testing_grounds.phenotype_presets",
+   "apply": {
+    "face_sliders": {
+     "eye_length": 0.3,
+     "eye_tilt": 0.35,
+     "eye_depth": -0.2,
+     "nose_width": -0.1,
+     "nose_length": -0.15,
+     "lip_upper": 0.15,
+     "lip_lower": 0.2,
+     "cheeks_round": 0.35,
+     "jaw_narrow": 0.3,
+     "forehead": 0.25
+    }
+   },
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "tgpheno_west_african",
+   "label": "West African features (testing grounds)",
+   "category": "face",
+   "klass": "mpfb",
+   "sex": "female",
+   "source": "testing_grounds.phenotype_presets",
+   "apply": {
+    "face_sliders": {
+     "nose_width": 0.55,
+     "nose_length": 0.1,
+     "nose_bulbous": 0.4,
+     "lip_upper": 0.65,
+     "lip_lower": 0.7,
+     "mouth_size": 0.3,
+     "cheekbones": 0.4,
+     "eye_size": 0.3,
+     "jaw_width": 0.2,
+     "forehead": 0.2
+    }
+   },
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "tgpheno_latina_mixed",
+   "label": "Latina / mixed features (testing grounds)",
+   "category": "face",
+   "klass": "mpfb",
+   "sex": "female",
+   "source": "testing_grounds.phenotype_presets",
+   "apply": {
+    "face_sliders": {
+     "nose_width": 0.2,
+     "nose_length": 0.15,
+     "lip_upper": 0.5,
+     "lip_lower": 0.55,
+     "cheekbones": 0.4,
+     "eye_size": 0.35,
+     "eye_length": 0.2,
+     "brow_heavy": 0.35,
+     "jaw_width": 0.05
+    }
+   },
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "eirie_new_look",
+   "label": "Eirie — new look (saved default)",
+   "category": "full_look",
+   "klass": "character",
+   "sex": "female",
+   "source": "Jay order 2026-12-10, commit d1b2b34: body kept, Nanami face, red Toulouse hair, blue iris, dramatic lashes",
+   "apply": {
+    "recipe": {
+     "_about": "Eirie's authored look, user order 2026-12-10: 'Keep this body' + 'Give Eirie this face and hair tho'. Body unchanged; Nanami face, red Toulouse hair, blue iris, dramatic lashes. Creator screen startup and game-spawn authored profile both use this.",
+     "recipe_version": 1,
+     "name": "Eirie",
+     "pilot": "eirie",
+     "template_body": "eirie",
+     "template_face": "nanami",
+     "template_body_strength": 1.0,
+     "template_face_strength": 1.0,
+     "face_sliders": {},
+     "body_sliders": {},
+     "swaps": {
+      "iris": "blue",
+      "lashes": "dramatic",
+      "hair": "toulouse_red"
+     },
+     "_default_lock": "Jay Dec 11 17:08: Nanami face + red Toulouse hair + blue iris + dramatic lashes is Eirie DEFAULT everywhere; original face/hair/iris/lashes are named template options only, never default. Proof must run on creator_pilot_eirie.glb (69 dials incl tpl_face_nanami), never a baked-face stand-in GLB."
+    }
+   },
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "eirie_original_look",
+   "label": "Eirie — original look",
+   "category": "full_look",
+   "klass": "original_piece",
+   "sex": "female",
+   "source": "template_pieces/eirie_original_{face,hair,iris,lashes}.json",
+   "apply": {
+    "recipe": {
+     "template_body": "eirie",
+     "template_face": "eirie_original_face",
+     "template_body_strength": 1.0,
+     "template_face_strength": 1.0,
+     "face_sliders": {},
+     "body_sliders": {},
+     "swaps": {
+      "hair": "toulouse_authored",
+      "iris": "authored",
+      "lashes": "natural",
+      "skin_tone": "authored"
+     }
+    }
+   },
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "testchar_eirie_main",
+   "label": "Eirie — main testing model",
+   "category": "full_look",
+   "klass": "character",
+   "sex": "female",
+   "source": "test_characters",
+   "apply": {
+    "test_character": "eirie_main"
+   },
+   "note": "Kept body, Nanami face, red Toulouse hair, blue iris, dramatic lashes. Main testing model for morph/face/body variations, skin tones and textures (user, 2026-12-10).",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "testchar_eirie_clone",
+   "label": "Eirie Clone — second testing character",
+   "category": "full_look",
+   "klass": "character",
+   "sex": "female",
+   "source": "test_characters",
+   "apply": {
+    "test_character": "eirie_clone"
+   },
+   "note": "Clone copy under a different name for skin-tone variations, facial features across phenotypes, and parts swapping; similar body unless parts/textures are switched (user, 2026-12-10). Rename in Finish.",
+   "morphable": true,
+   "status": "in game"
+  },
+  {
+   "id": "wwe2k_caw_female_face_default",
+   "label": "WWE 2K CAW default female face template",
+   "category": "face",
+   "klass": "caw_default",
+   "sex": "female",
+   "source": "WWE 2K create-a-wrestler default base; CAS catalogue held, geometry owed (gear/template hunt lane)",
+   "status": "slot ready, base file owed",
+   "apply": {
+    "caw_base": "female_face"
+   },
+   "morphable": true
+  },
+  {
+   "id": "wwe2k_caw_female_body_default",
+   "label": "WWE 2K CAW default female body template",
+   "category": "body",
+   "klass": "caw_default",
+   "sex": "female",
+   "source": "WWE 2K create-a-wrestler default base; CAS catalogue held, geometry owed (gear/template hunt lane)",
+   "status": "slot ready, base file owed",
+   "apply": {
+    "caw_base": "female_body"
+   },
+   "morphable": true
+  },
+  {
+   "id": "wwe2k_caw_female_full_default",
+   "label": "WWE 2K CAW default female creator base (full look)",
+   "category": "full_look",
+   "klass": "caw_default",
+   "sex": "female",
+   "source": "WWE 2K create-a-wrestler default base; geometry owed",
+   "status": "slot ready, base file owed",
+   "apply": {
+    "caw_base": "female_full"
+   },
+   "morphable": true
+  },
+  {
+   "id": "wwe2k_caw_male_face_default",
+   "label": "WWE 2K CAW default male face template",
+   "category": "face",
+   "klass": "caw_default",
+   "sex": "male",
+   "source": "WWE 2K create-a-wrestler default base; CAS catalogue held, geometry owed (gear/template hunt lane)",
+   "status": "slot ready, base file owed",
+   "apply": {
+    "caw_base": "male_face"
+   },
+   "morphable": true
+  },
+  {
+   "id": "wwe2k_caw_male_body_default",
+   "label": "WWE 2K CAW default male body template",
+   "category": "body",
+   "klass": "caw_default",
+   "sex": "male",
+   "source": "WWE 2K create-a-wrestler default base; CAS catalogue held, geometry owed (gear/template hunt lane)",
+   "status": "slot ready, base file owed",
+   "apply": {
+    "caw_base": "male_body"
+   },
+   "morphable": true
+  },
+  {
+   "id": "wwe2k_caw_male_full_default",
+   "label": "WWE 2K CAW default male creator base (full look)",
+   "category": "full_look",
+   "klass": "caw_default",
+   "sex": "male",
+   "source": "WWE 2K create-a-wrestler default base; geometry owed",
+   "status": "slot ready, base file owed",
+   "apply": {
+    "caw_base": "male_full"
+   },
+   "morphable": true
+  },
+  {
+   "id": "wwe_alexa_bliss_face",
+   "label": "Alexa Bliss face template (WWE 2K)",
+   "category": "face",
+   "klass": "character",
+   "sex": "female",
+   "source": "Held WWE 2K default-attire GLB in repo sources; morph-key bake onto creator base owed",
+   "status": "model held, morph wiring owed",
+   "apply": {
+    "wrestler_template": "alexa_bliss_face"
+   },
+   "morphable": true
+  },
+  {
+   "id": "wwe_alexa_bliss_body",
+   "label": "Alexa Bliss body template (WWE 2K)",
+   "category": "body",
+   "klass": "character",
+   "sex": "female",
+   "source": "Held WWE 2K default-attire GLB in repo sources; morph-key bake onto creator base owed",
+   "status": "model held, morph wiring owed",
+   "apply": {
+    "wrestler_template": "alexa_bliss_body"
+   },
+   "morphable": true
+  },
+  {
+   "id": "wwe_bianca_belair_face",
+   "label": "Bianca Belair face template (WWE 2K)",
+   "category": "face",
+   "klass": "character",
+   "sex": "female",
+   "source": "Held WWE 2K default-attire GLB in repo sources; morph-key bake onto creator base owed",
+   "status": "model held, morph wiring owed",
+   "apply": {
+    "wrestler_template": "bianca_belair_face"
+   },
+   "morphable": true
+  },
+  {
+   "id": "wwe_bianca_belair_body",
+   "label": "Bianca Belair body template (WWE 2K)",
+   "category": "body",
+   "klass": "character",
+   "sex": "female",
+   "source": "Held WWE 2K default-attire GLB in repo sources; morph-key bake onto creator base owed",
+   "status": "model held, morph wiring owed",
+   "apply": {
+    "wrestler_template": "bianca_belair_body"
+   },
+   "morphable": true
+  },
+  {
+   "id": "wwe_stephanie_mcmahon_face",
+   "label": "Stephanie McMahon face template (WWE 2K)",
+   "category": "face",
+   "klass": "character",
+   "sex": "female",
+   "source": "Held WWE 2K default-attire GLB in repo sources; morph-key bake onto creator base owed",
+   "status": "model held, morph wiring owed",
+   "apply": {
+    "wrestler_template": "stephanie_mcmahon_face"
+   },
+   "morphable": true
+  },
+  {
+   "id": "wwe_stephanie_mcmahon_body",
+   "label": "Stephanie McMahon body template (WWE 2K)",
+   "category": "body",
+   "klass": "character",
+   "sex": "female",
+   "source": "Held WWE 2K default-attire GLB in repo sources; morph-key bake onto creator base owed",
+   "status": "model held, morph wiring owed",
+   "apply": {
+    "wrestler_template": "stephanie_mcmahon_body"
+   },
+   "morphable": true
+  },
+  {
+   "id": "wwe_chyna_face",
+   "label": "Chyna face template (WWE 2K)",
+   "category": "face",
+   "klass": "character",
+   "sex": "female",
+   "source": "Held WWE 2K default-attire GLB in repo sources; morph-key bake onto creator base owed",
+   "status": "model held, morph wiring owed",
+   "apply": {
+    "wrestler_template": "chyna_face"
+   },
+   "morphable": true
+  },
+  {
+   "id": "wwe_chyna_body",
+   "label": "Chyna body template (WWE 2K)",
+   "category": "body",
+   "klass": "character",
+   "sex": "female",
+   "source": "Held WWE 2K default-attire GLB in repo sources; morph-key bake onto creator base owed",
+   "status": "model held, morph wiring owed",
+   "apply": {
+    "wrestler_template": "chyna_body"
+   },
+   "morphable": true
+  },
+  {
+   "id": "wwe_kelly_kelly_face",
+   "label": "Kelly Kelly face template (WWE 2K)",
+   "category": "face",
+   "klass": "character",
+   "sex": "female",
+   "source": "Held WWE 2K default-attire GLB in repo sources; morph-key bake onto creator base owed",
+   "status": "model held, morph wiring owed",
+   "apply": {
+    "wrestler_template": "kelly_kelly_face"
+   },
+   "morphable": true
+  },
+  {
+   "id": "wwe_kelly_kelly_body",
+   "label": "Kelly Kelly body template (WWE 2K)",
+   "category": "body",
+   "klass": "character",
+   "sex": "female",
+   "source": "Held WWE 2K default-attire GLB in repo sources; morph-key bake onto creator base owed",
+   "status": "model held, morph wiring owed",
+   "apply": {
+    "wrestler_template": "kelly_kelly_body"
+   },
+   "morphable": true
+  },
+  {
+   "id": "wwe_lita_face",
+   "label": "Lita face template (WWE 2K)",
+   "category": "face",
+   "klass": "character",
+   "sex": "female",
+   "source": "Held WWE 2K default-attire GLB in repo sources; morph-key bake onto creator base owed",
+   "status": "model held, morph wiring owed",
+   "apply": {
+    "wrestler_template": "lita_face"
+   },
+   "morphable": true
+  },
+  {
+   "id": "wwe_lita_body",
+   "label": "Lita body template (WWE 2K)",
+   "category": "body",
+   "klass": "character",
+   "sex": "female",
+   "source": "Held WWE 2K default-attire GLB in repo sources; morph-key bake onto creator base owed",
+   "status": "model held, morph wiring owed",
+   "apply": {
+    "wrestler_template": "lita_body"
+   },
+   "morphable": true
+  },
+  {
+   "id": "wwe_torrie_wilson_face",
+   "label": "Torrie Wilson face template (WWE 2K)",
+   "category": "face",
+   "klass": "character",
+   "sex": "female",
+   "source": "Held WWE 2K default-attire GLB in repo sources; morph-key bake onto creator base owed",
+   "status": "model held, morph wiring owed",
+   "apply": {
+    "wrestler_template": "torrie_wilson_face"
+   },
+   "morphable": true
+  },
+  {
+   "id": "wwe_torrie_wilson_body",
+   "label": "Torrie Wilson body template (WWE 2K)",
+   "category": "body",
+   "klass": "character",
+   "sex": "female",
+   "source": "Held WWE 2K default-attire GLB in repo sources; morph-key bake onto creator base owed",
+   "status": "model held, morph wiring owed",
+   "apply": {
+    "wrestler_template": "torrie_wilson_body"
+   },
+   "morphable": true
+  },
+  {
+   "id": "mpfb_female_face_base",
+   "label": "MPFB MakeHuman female face base",
+   "category": "face",
+   "klass": "mpfb",
+   "sex": "female",
+   "source": "MPFB/MakeHuman CC0 base+targets; fetch/bake owed (template sets hunt lane)",
+   "status": "slot ready, base file owed",
+   "apply": {
+    "mpfb_base": "female_face"
+   },
+   "morphable": true
+  },
+  {
+   "id": "mpfb_female_body_base",
+   "label": "MPFB MakeHuman female body base",
+   "category": "body",
+   "klass": "mpfb",
+   "sex": "female",
+   "source": "MPFB/MakeHuman CC0 base+targets; fetch/bake owed (template sets hunt lane)",
+   "status": "slot ready, base file owed",
+   "apply": {
+    "mpfb_base": "female_body"
+   },
+   "morphable": true
+  },
+  {
+   "id": "mpfb_male_face_base",
+   "label": "MPFB MakeHuman male face base",
+   "category": "face",
+   "klass": "mpfb",
+   "sex": "male",
+   "source": "MPFB/MakeHuman CC0 base+targets; fetch/bake owed (template sets hunt lane)",
+   "status": "slot ready, base file owed",
+   "apply": {
+    "mpfb_base": "male_face"
+   },
+   "morphable": true
+  },
+  {
+   "id": "mpfb_male_body_base",
+   "label": "MPFB MakeHuman male body base",
+   "category": "body",
+   "klass": "mpfb",
+   "sex": "male",
+   "source": "MPFB/MakeHuman CC0 base+targets; fetch/bake owed (template sets hunt lane)",
+   "status": "slot ready, base file owed",
+   "apply": {
+    "mpfb_base": "male_body"
+   },
+   "morphable": true
+  },
+  {
+   "id": "gnm_head_identity",
+   "label": "Google GNM head — identity templates",
+   "category": "face",
+   "klass": "gnm",
+   "sex": "any",
+   "source": "Google GNM parametric head, identity space (Apache 2.0); fetch/bake owed (template sets hunt lane)",
+   "status": "slot ready, base file owed",
+   "apply": {
+    "gnm_base": "identity"
+   },
+   "morphable": true
+  },
+  {
+   "id": "gnm_head_expression",
+   "label": "Google GNM head — expression templates",
+   "category": "face",
+   "klass": "gnm",
+   "sex": "any",
+   "source": "Google GNM parametric head, expression space (Apache 2.0); fetch/bake owed (template sets hunt lane)",
+   "status": "slot ready, base file owed",
+   "apply": {
+    "gnm_base": "expression"
+   },
+   "morphable": true
+  }
+ ]
+}

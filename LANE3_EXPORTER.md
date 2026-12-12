@@ -216,3 +216,13 @@ skips the unmute step will report the same loss again.
 ## What Jay must tap or do
 
 Nothing right now — the proof is done and the procedure is written; the Tifa re-export waits on her source file reaching a machine with Blender 5, which needs the other computer.
+
+## STANDING RULE — the exporter, no regressions (Jay, Dec 8 ~19:00 CST)
+
+Jay's repeated order, recorded here because agents kept regressing to hand-written export scripts:
+
+- **The ONLY exporter is Blender's own glTF 2.0 exporter** (`bpy.ops.export_scene.gltf`, Khronos glTF-Blender-IO, ships inside Blender, free), with the §2 procedure above. No third-party exporter, no paid tool, no new software — and no hand-written export script.
+- **No custom export script, ever.** No script that does material surgery, texture downscaling, re-rigging, or tattoo compositing inside the export step. The Gemma v2 export script (`export_gemma_v2.py`) is the banned route: it produced black skin, missing hair, wrong eyes, flat hair, and a dropped normal map.
+- **No `export_morph=False`, no `export_morph_normal=False`.** The aelia script is fixed to `True` + unmute step (committed in the clone Dec 8, rides the next push); export_model.py is not in this checkout (whole route_battle_3d folder missing on disk here) — still owed. If the standard exporter runs out of memory, wait for a quiet window and retry — never flip a switch to False.
+- **Fix problems in the SOURCE file, not in the export.** Eyes, hair, skin, or missing pieces get fixed in the `.blend` (or an export copy of it), then the standard exporter runs on it.
+- **This rule goes in every agent's brief.** Every subagent doing export/render work carries it. It is also in AGENTS.md and MEMORY.md. If a future turn contradicts it, the rule wins.

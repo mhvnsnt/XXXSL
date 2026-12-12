@@ -1,0 +1,18 @@
+{
+  "original": "christie_v1.zip.part0003",
+  "size": 20971520,
+  "sha256": "1b472f06518342b4b1fd2f7e8d2f8ba696c88ad7d441214bc27f8a81c9bf9230",
+  "subpieces": [
+    {
+      "name": "christie_v1.zip.part0003.sub00",
+      "size": 10485760,
+      "sha256": "9e594a41caee8c04569edf8738244e2a520bbdc3a3f8b4c250a1fa8c5dce700e"
+    },
+    {
+      "name": "christie_v1.zip.part0003.sub01",
+      "size": 10485760,
+      "sha256": "68ba0c5224da5aa55cfd18c1483e8bb706bd5b4549fe069101f05f3465498112"
+    }
+  ],
+  "note": "20MiB piece split into 10MiB subpieces for GitHub blob upload; concatenate subpieces in order to restore piece, verify sha256"
+}

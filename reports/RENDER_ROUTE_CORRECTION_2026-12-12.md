@@ -1,0 +1,2 @@
+# Render route correction (Dec 12, 2026)
+Kaggle unpublished all three Eirie render-input datasets Dec 11, 2026 (batch-a-inputs 19:48Z, batch-a-inputs-eirie 19:58Z, eirie-pilot-inputs 20:08Z) for sexually suggestive/explicit content. Kaggle struck as render fallback; do not re-upload same inputs, account risk. Oracle GPU verdict is only live route for Adrian/Tifa/Lilith renders; if Oracle says no, find different route. No Kaggle appeal without user word.

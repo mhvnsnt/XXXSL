@@ -1,0 +1,37 @@
+blenders: ['/home/hatch/workspace/gta6-sports-league-mod/renders/blender5/blender', '/home/hatch/workspace/gta6-sports-league-mod/renders/blender-4.2.9-linux-x64/blender', '/usr/bin/blender']
+[run] sojourn (RAM avail 2507 MB) /home/hatch/workspace/.girlwork/extracts/nn/sojourn/Sojourn_1.0_release.blend
+    -> measured pick=Sojourn_Nude_Body via blender5
+[run] marisa (RAM avail 2794 MB) /home/hatch/workspace/gta6-sports-league-mod/downloads/Marisa_model.blend
+    -> measured pick=0.Body.Female via blender5
+[run] karlach (RAM avail 4369 MB) /home/hatch/workspace/gta6-sports-league-mod/chunk_store_upload/karlach.blend
+    -> measured pick=Karlach Mesh via blender5
+[run] tifa (RAM avail 4154 MB) /home/hatch/workspace/gta6-sports-league-mod/downloads/Tifa-FFVIIR-Mustard_tifa5_v1_11_0.blend
+blenders: ['/home/hatch/workspace/gta6-sports-league-mod/renders/blender5/blender', '/home/hatch/workspace/gta6-sports-league-mod/renders/blender-4.2.9-linux-x64/blender']
+[skip] sojourn already measured
+[skip] marisa already measured
+[skip] karlach already measured
+blenders: ['/home/hatch/workspace/gta6-sports-league-mod/renders/blender5/blender', '/home/hatch/workspace/gta6-sports-league-mod/renders/blender-4.2.9-linux-x64/blender']
+[run] sojourn (RAM avail 2678 MB) /home/hatch/workspace/.girlwork/extracts/nn/sojourn/Sojourn_1.0_release.blend
+    -> measured pick=Sojourn_Nude_Body via blender5
+[run] marisa (RAM avail 3056 MB) /home/hatch/workspace/gta6-sports-league-mod/downloads/Marisa_model.blend
+    -> measured pick=0.Body.Female via blender5
+[run] karlach (RAM avail 3172 MB) /home/hatch/workspace/gta6-sports-league-mod/chunk_store_upload/karlach.blend
+    -> via /home/hatch/workspace/gta6-sports-league-mod/renders/blender5/blender: no result ["                            |   OBKarlach/hand.R/BONE_READY() via 'Ready -> Done'", "                            |   OBKarlach/hand.R/BONE_CONSTRAINTS() via 'Constraints -> Ready'\x00", '02:23.606  depsgraph        | WARNING Detected 6 dependency cycles']
+    -> measured pick=Karlach Mesh via blender-4.2.9-linux-x64
+[run] tifa (RAM avail 3208 MB) /home/hatch/workspace/gta6-sports-league-mod/downloads/Tifa-FFVIIR-Mustard_tifa5_v1_11_0.blend
+    -> via /home/hatch/workspace/gta6-sports-league-mod/renders/blender5/blender: no result ['00:42.999  blend            | Read blend: "/home/hatch/workspace/gta6-sports-league-mod/downloads/Tifa-FFVIIR-Mustard_tifa5_v1_11_0.blend"']
+    -> via /home/hatch/workspace/gta6-sports-league-mod/renders/blender-4.2.9-linux-x64/blender: no result ['    with open(path, "w") as f:', '         ^^^^^^^^^^^^^^^', "OSError: [Errno 122] Disk quota exceeded: '/home/hatch/workspace/gta6-sports-league-mod/builds/siren_league_game/league/data/native_nude_results/tifa.json'"]
+[fail] tifa
+[run] nico (RAM avail 2726 MB) /home/hatch/workspace/gta6-sports-league-mod/downloads/NiCo_model.blend
+    -> measured pick=NiCO Body via blender5
+[run] tina (RAM avail 4084 MB) /home/hatch/workspace/gta6-sports-league-mod/downloads/Tina-Armstrong_model.blend
+    -> measured pick=Tina Body via blender5
+[run] aerith (RAM avail 2373 MB) /home/hatch/workspace/.girlwork/extracts/nn/aerith/Aerith_v2.2_by_mokujinh.blend
+    -> measured pick=Aerith Body via blender5
+[run] jessie (RAM avail 4200 MB) /home/hatch/workspace/gta6-sports-league-mod/downloads/Jessie-Rasberry_model.blend
+    -> measured pick=Jessie Body via blender5
+[run] mila (RAM avail 2758 MB) /home/hatch/workspace/.girlwork/extracts/nn/mila/Mila_v1_1_2.blend
+blenders: ['/home/hatch/workspace/gta6-sports-league-mod/renders/blender5/blender', '/home/hatch/workspace/gta6-sports-league-mod/renders/blender-4.2.9-linux-x64/blender', '/usr/bin/blender']
+[skip] sojourn already measured
+[skip] marisa already measured
+[skip] karlach already measured

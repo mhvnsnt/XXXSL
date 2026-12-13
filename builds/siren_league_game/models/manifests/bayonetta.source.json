@@ -1,0 +1,1470 @@
+{
+ "armatures": {
+  "Genesis 8 Female": {
+   "bone_count": 352,
+   "bone_parents": {
+    "master": null,
+    "hip": "master",
+    "spine": "hip",
+    "spine.twk": "spine",
+    "spine-1": "spine",
+    "spine-1.twk": "spine-1",
+    "chest": "spine-1",
+    "chest.twk": "chest",
+    "pectoral.L": "chest.twk",
+    "pectoral.R": "chest.twk",
+    "chest-1": "chest",
+    "chest-1.twk": "chest-1",
+    "clavicle.L": "chest-1",
+    "armSocket.L": "clavicle.L",
+    "elbowPoleA.L": "armSocket.L",
+    "clavicle.R": "chest-1",
+    "armSocket.R": "clavicle.R",
+    "elbowPoleA.R": "armSocket.R",
+    "neck": "chest-1",
+    "neck.twk": "neck",
+    "neck-1": "neck",
+    "neck-1.twk": "neck-1",
+    "head": "neck-1",
+    "upperTeeth": "head",
+    "lowerJaw": "head",
+    "lowerTeeth": "lowerJaw",
+    "tongue01": "lowerTeeth",
+    "tongue02": "tongue01",
+    "tongue03": "tongue02",
+    "tongue04": "tongue03",
+    "lowerFaceRig": "lowerJaw",
+    "nasolabialLower.L": "lowerFaceRig",
+    "nasolabialLower.R": "lowerFaceRig",
+    "nasolabialMouthCorner.L": "lowerFaceRig",
+    "nasolabialMouthCorner.R": "lowerFaceRig",
+    "lipCorner.L": "lowerFaceRig",
+    "lipLowerOuter.L": "lowerFaceRig",
+    "lipLowerInner.L": "lowerFaceRig",
+    "lipLowerMiddle": "lowerFaceRig",
+    "lipLowerInner.R": "lowerFaceRig",
+    "lipLowerOuter.R": "lowerFaceRig",
+    "lipCorner.R": "lowerFaceRig",
+    "lipBelow": "lowerFaceRig",
+    "chin": "lowerFaceRig",
+    "cheekLower.L": "lowerFaceRig",
+    "cheekLower.R": "lowerFaceRig",
+    "belowJaw": "lowerFaceRig",
+    "jawClench.L": "lowerFaceRig",
+    "jawClench.R": "lowerFaceRig",
+    "upperFaceRig": "head",
+    "browInner.R": "upperFaceRig",
+    "browMid.R": "upperFaceRig",
+    "browOuter.R": "upperFaceRig",
+    "browInner.L": "upperFaceRig",
+    "browMid.L": "upperFaceRig",
+    "browOuter.L": "upperFaceRig",
+    "centerBrow": "upperFaceRig",
+    "midNoseBridge": "upperFaceRig",
+    "eyelidInner.L": "upperFaceRig",
+    "eyelidUpperInner.L": "upperFaceRig",
+    "eyelidUpper.L": "upperFaceRig",
+    "eyelidUpperOuter.L": "upperFaceRig",
+    "eyelidOuter.L": "upperFaceRig",
+    "eyelidLowerOuter.L": "upperFaceRig",
+    "eyelidLower.L": "upperFaceRig",
+    "eyelidLowerInner.L": "upperFaceRig",
+    "eyelidInner.R": "upperFaceRig",
+    "eyelidUpperInner.R": "upperFaceRig",
+    "eyelidUpper.R": "upperFaceRig",
+    "eyelidUpperOuter.R": "upperFaceRig",
+    "eyelidOuter.R": "upperFaceRig",
+    "eyelidLowerOuter.R": "upperFaceRig",
+    "eyelidLower.R": "upperFaceRig",
+    "eyelidLowerInner.R": "upperFaceRig",
+    "squintInner.L": "upperFaceRig",
+    "squintOuter.L": "upperFaceRig",
+    "squintInner.R": "upperFaceRig",
+    "squintOuter.R": "upperFaceRig",
+    "cheekUpper.L": "upperFaceRig",
+    "cheekUpper.R": "upperFaceRig",
+    "nose": "upperFaceRig",
+    "nostril.L": "upperFaceRig",
+    "nostril.R": "upperFaceRig",
+    "lipBelowNose.L": "upperFaceRig",
+    "lipBelowNose.R": "upperFaceRig",
+    "lipNasolabialCrease.L": "upperFaceRig",
+    "lipNasolabialCrease.R": "upperFaceRig",
+    "nasolabialUpper.L": "upperFaceRig",
+    "nasolabialUpper.R": "upperFaceRig",
+    "nasolabialMiddle.L": "upperFaceRig",
+    "nasolabialMiddle.R": "upperFaceRig",
+    "lipUpperMiddle": "upperFaceRig",
+    "lipUpperOuter.L": "upperFaceRig",
+    "lipUpperInner.L": "upperFaceRig",
+    "lipUpperInner.R": "upperFaceRig",
+    "lipUpperOuter.R": "upperFaceRig",
+    "ear.L": "head",
+    "ear.R": "head",
+    "lEyeGaze": "head",
+    "eye.L": "lEyeGaze",
+    "rEyeGaze": "head",
+    "eye.R": "rEyeGaze",
+    "gaze0": "head",
+    "mch.medio": "head",
+    "mch.padre.L": "head",
+    "mch.eye.L": "mch.padre.L",
+    "mch.padre.R": "head",
+    "mch.eye.R": "mch.padre.R",
+    "mch.mira": "head",
+    "eye_close.L": "head",
+    "neckhead": "chest-1",
+    "pelvis": "hip",
+    "pelvis.twk": "pelvis",
+    "lLabiumMajora1": "pelvis.twk",
+    "lLabiumMajora2": "pelvis.twk",
+    "rLabiumMajora1": "pelvis.twk",
+    "rLabiumMajora2": "pelvis.twk",
+    "Clitoris": "pelvis.twk",
+    "Right Small Labia1": "pelvis.twk",
+    "Right Small Labia 2": "pelvis.twk",
+    "Right Small Labia 3": "pelvis.twk",
+    "Right Small Labia 4": "pelvis.twk",
+    "Left Small Labia 1": "pelvis.twk",
+    "Left Small Labia 2": "pelvis.twk",
+    "Left Small Labia 3": "pelvis.twk",
+    "Left Small Labia 4": "pelvis.twk",
+    "Vagina": "pelvis.twk",
+    "Rectum": "pelvis.twk",
+    "Colon": "Rectum",
+    "legSocket.L": "pelvis",
+    "kneePoleA.L": "legSocket.L",
+    "legSocket.R": "pelvis",
+    "kneePoleA.R": "legSocket.R",
+    "butt.L": "pelvis",
+    "butt.R": "pelvis",
+    "DEF-vag_mid_2.L": "pelvis",
+    "DEF-vag_mid_4": "pelvis",
+    "DEF-vag_mid_1": "pelvis",
+    "DEF-vag_mid_2.R": "pelvis",
+    "pussy": "pelvis",
+    "anus": "pelvis",
+    "back": "hip",
+    "arm_parent.L": "hip",
+    "upper_arm.L": "arm_parent.L",
+    "forearm.L": "upper_arm.L",
+    "hand.L": "forearm.L",
+    "hand0.L": "hand.L",
+    "hand.twk.L": "hand0.L",
+    "thumb.01.L": "hand.twk.L",
+    "thumb.02.L": "thumb.01.L",
+    "thumb.03.L": "thumb.02.L",
+    "thumb.L": "thumb.01.L",
+    "palm_index.L": "hand.twk.L",
+    "f_index.01.L": "palm_index.L",
+    "f_index.02.L": "f_index.01.L",
+    "f_index.03.L": "f_index.02.L",
+    "index.L": "palm_index.L",
+    "middle.L": "palm_index.L",
+    "palm_middle.L": "hand.twk.L",
+    "f_middle.01.L": "palm_middle.L",
+    "f_middle.02.L": "f_middle.01.L",
+    "f_middle.03.L": "f_middle.02.L",
+    "ring.L": "palm_middle.L",
+    "pinky.L": "palm_middle.L",
+    "palm_ring.L": "hand.twk.L",
+    "f_ring.01.L": "palm_ring.L",
+    "f_ring.02.L": "f_ring.01.L",
+    "f_ring.03.L": "f_ring.02.L",
+    "palm_pinky.L": "hand.twk.L",
+    "f_pinky.01.L": "palm_pinky.L",
+    "f_pinky.02.L": "f_pinky.01.L",
+    "f_pinky.03.L": "f_pinky.02.L",
+    "ik_thumb.L": "hand.twk.L",
+    "ik_index.L": "hand.twk.L",
+    "ik_middle.L": "hand.twk.L",
+    "ik_ring.L": "hand.twk.L",
+    "ik_pinky.L": "hand.twk.L",
+    "forearm.bend.L": "upper_arm.L",
+    "forearm.twist.L": "forearm.bend.L",
+    "forearm.twist.twk.L": "forearm.twist.L",
+    "forearm.bend.twk.L": "forearm.bend.L",
+    "upper_arm.bend.L": "arm_parent.L",
+    "upper_arm.twist.L": "upper_arm.bend.L",
+    "upper_arm.twist.twk.L": "upper_arm.twist.L",
+    "upper_arm.bend.twk.L": "upper_arm.bend.L",
+    "upper_arm.fk.L": "arm_parent.L",
+    "forearm.fk.L": "upper_arm.fk.L",
+    "hand.fk.L": "forearm.fk.L",
+    "upper_arm.ik.L": "arm_parent.L",
+    "forearm.ik.L": "upper_arm.ik.L",
+    "hand0.ik.L": "forearm.ik.L",
+    "forearm.ik.twist.L": "forearm.ik.L",
+    "upper_arm.ik.twist.L": "upper_arm.ik.L",
+    "elbow.link.L": "upper_arm.ik.L",
+    "elbowPoleP.L": "arm_parent.L",
+    "elbow.pt.ik.L": "arm_parent.L",
+    "leg_parent.L": "hip",
+    "thigh.bend.L": "leg_parent.L",
+    "thigh.twist.L": "thigh.bend.L",
+    "thigh.twist.twk.L": "thigh.twist.L",
+    "thigh.bend.twk.L": "thigh.bend.L",
+    "thigh.L": "leg_parent.L",
+    "shin.L": "thigh.L",
+    "foot.L": "shin.L",
+    "foot.twk.L": "foot.L",
+    "tarsal.L": "foot.twk.L",
+    "toe.L": "tarsal.L",
+    "small_toe_4.01.L": "toe.L",
+    "small_toe_4.02.L": "small_toe_4.01.L",
+    "small_toe_3.01.L": "toe.L",
+    "small_toe_3.02.L": "small_toe_3.01.L",
+    "small_toe_2.01.L": "toe.L",
+    "small_toe_2.02.L": "small_toe_2.01.L",
+    "small_toe_1.01.L": "toe.L",
+    "small_toe_1.02.L": "small_toe_1.01.L",
+    "big_toe.01.L": "toe.L",
+    "big_toe.02.L": "big_toe.01.L",
+    "toe.marker.L": "toe.L",
+    "ball.marker.L": "foot.L",
+    "heel.marker.L": "foot.L",
+    "shin.bend.L": "thigh.L",
+    "shin.twist.L": "shin.bend.L",
+    "shin.twist.twk.L": "shin.twist.L",
+    "shin.bend.twk.L": "shin.bend.L",
+    "thigh.fk.L": "leg_parent.L",
+    "shin.fk.L": "thigh.fk.L",
+    "foot.fk.L": "shin.fk.L",
+    "toe.fk.L": "foot.fk.L",
+    "toe.inv.fk.L": "toe.fk.L",
+    "foot.inv.fk.L": "foot.fk.L",
+    "thigh.ik.L": "leg_parent.L",
+    "shin.ik.L": "thigh.ik.L",
+    "shin.ik.twist.L": "shin.ik.L",
+    "thigh.ik.twist.L": "thigh.ik.L",
+    "knee.link.L": "thigh.ik.L",
+    "kneePoleP.L": "hip",
+    "knee.pt.ik.L": "kneePoleP.L",
+    "arm_parent.R": "hip",
+    "upper_arm.R": "arm_parent.R",
+    "forearm.R": "upper_arm.R",
+    "hand.R": "forearm.R",
+    "hand0.R": "hand.R",
+    "hand.twk.R": "hand0.R",
+    "thumb.01.R": "hand.twk.R",
+    "thumb.02.R": "thumb.01.R",
+    "thumb.03.R": "thumb.02.R",
+    "thumb.R": "thumb.01.R",
+    "palm_index.R": "hand.twk.R",
+    "f_index.01.R": "palm_index.R",
+    "f_index.02.R": "f_index.01.R",
+    "f_index.03.R": "f_index.02.R",
+    "index.R": "palm_index.R",
+    "middle.R": "palm_index.R",
+    "palm_middle.R": "hand.twk.R",
+    "f_middle.01.R": "palm_middle.R",
+    "f_middle.02.R": "f_middle.01.R",
+    "f_middle.03.R": "f_middle.02.R",
+    "ring.R": "palm_middle.R",
+    "pinky.R": "palm_middle.R",
+    "palm_ring.R": "hand.twk.R",
+    "f_ring.01.R": "palm_ring.R",
+    "f_ring.02.R": "f_ring.01.R",
+    "f_ring.03.R": "f_ring.02.R",
+    "palm_pinky.R": "hand.twk.R",
+    "f_pinky.01.R": "palm_pinky.R",
+    "f_pinky.02.R": "f_pinky.01.R",
+    "f_pinky.03.R": "f_pinky.02.R",
+    "ik_thumb.R": "hand.twk.R",
+    "ik_index.R": "hand.twk.R",
+    "ik_middle.R": "hand.twk.R",
+    "ik_ring.R": "hand.twk.R",
+    "ik_pinky.R": "hand.twk.R",
+    "forearm.bend.R": "upper_arm.R",
+    "forearm.twist.R": "forearm.bend.R",
+    "forearm.twist.twk.R": "forearm.twist.R",
+    "forearm.bend.twk.R": "forearm.bend.R",
+    "upper_arm.bend.R": "arm_parent.R",
+    "upper_arm.twist.R": "upper_arm.bend.R",
+    "upper_arm.twist.twk.R": "upper_arm.twist.R",
+    "upper_arm.bend.twk.R": "upper_arm.bend.R",
+    "upper_arm.fk.R": "arm_parent.R",
+    "forearm.fk.R": "upper_arm.fk.R",
+    "hand.fk.R": "forearm.fk.R",
+    "upper_arm.ik.R": "arm_parent.R",
+    "forearm.ik.R": "upper_arm.ik.R",
+    "hand0.ik.R": "forearm.ik.R",
+    "forearm.ik.twist.R": "forearm.ik.R",
+    "upper_arm.ik.twist.R": "upper_arm.ik.R",
+    "elbow.link.R": "upper_arm.ik.R",
+    "elbowPoleP.R": "arm_parent.R",
+    "elbow.pt.ik.R": "arm_parent.R",
+    "leg_parent.R": "hip",
+    "thigh.bend.R": "leg_parent.R",
+    "thigh.twist.R": "thigh.bend.R",
+    "thigh.twist.twk.R": "thigh.twist.R",
+    "thigh.bend.twk.R": "thigh.bend.R",
+    "thigh.R": "leg_parent.R",
+    "shin.R": "thigh.R",
+    "foot.R": "shin.R",
+    "foot.twk.R": "foot.R",
+    "tarsal.R": "foot.twk.R",
+    "toe.R": "tarsal.R",
+    "small_toe_4.01.R": "toe.R",
+    "small_toe_4.02.R": "small_toe_4.01.R",
+    "small_toe_3.01.R": "toe.R",
+    "small_toe_3.02.R": "small_toe_3.01.R",
+    "small_toe_2.01.R": "toe.R",
+    "small_toe_2.02.R": "small_toe_2.01.R",
+    "small_toe_1.01.R": "toe.R",
+    "small_toe_1.02.R": "small_toe_1.01.R",
+    "big_toe.01.R": "toe.R",
+    "big_toe.02.R": "big_toe.01.R",
+    "toe.marker.R": "toe.R",
+    "ball.marker.R": "foot.R",
+    "heel.marker.R": "foot.R",
+    "shin.bend.R": "thigh.R",
+    "shin.twist.R": "shin.bend.R",
+    "shin.twist.twk.R": "shin.twist.R",
+    "shin.bend.twk.R": "shin.bend.R",
+    "thigh.fk.R": "leg_parent.R",
+    "shin.fk.R": "thigh.fk.R",
+    "foot.fk.R": "shin.fk.R",
+    "toe.fk.R": "foot.fk.R",
+    "toe.inv.fk.R": "toe.fk.R",
+    "foot.inv.fk.R": "foot.fk.R",
+    "thigh.ik.R": "leg_parent.R",
+    "shin.ik.R": "thigh.ik.R",
+    "shin.ik.twist.R": "shin.ik.R",
+    "thigh.ik.twist.R": "thigh.ik.R",
+    "knee.link.R": "thigh.ik.R",
+    "kneePoleP.R": "hip",
+    "knee.pt.ik.R": "kneePoleP.R",
+    "hand.ik.L": "master",
+    "foot.ik.L": "master",
+    "toe.rev.L": "foot.ik.L",
+    "foot.rev.L": "toe.rev.L",
+    "ankle.ik.L": "foot.rev.L",
+    "foot.inv.ik.L": "foot.rev.L",
+    "toe.inv.ik.L": "toe.rev.L",
+    "ankle.L": "master",
+    "hand.ik.R": "master",
+    "foot.ik.R": "master",
+    "toe.rev.R": "foot.ik.R",
+    "foot.rev.R": "toe.rev.R",
+    "ankle.ik.R": "foot.rev.R",
+    "foot.inv.ik.R": "foot.rev.R",
+    "toe.inv.ik.R": "toe.rev.R",
+    "ankle.R": "master",
+    "gaze1": "master",
+    "gaze": "gaze1",
+    "gaze.L": "gaze",
+    "gaze.R": "gaze"
+   },
+   "max_depth": 14
+  },
+  "hair": {
+   "bone_count": 11,
+   "bone_parents": {
+    "head": null,
+    "hair.L.1": "head",
+    "hair.L.2": "hair.L.1",
+    "hair.L.3": "hair.L.2",
+    "hair.L.4": "hair.L.3",
+    "hair.R.1": "head",
+    "hair.R.2": "hair.R.1",
+    "hair.R.3": "hair.R.2",
+    "hair.R.4": "hair.R.3",
+    "hair.A.1": "head",
+    "hair.A.2": "hair.A.1"
+   },
+   "max_depth": 4
+  }
+ },
+ "meshes": {
+  "27_jewelCBack_0.6_0_0.079": {
+   "shape_keys": 0,
+   "verts": 1933
+  },
+  "Bayonetta Summoning FormEyebrow": {
+   "shape_keys": 1,
+   "verts": 4389
+  },
+  "Bayonetta Summoning FormEyebrow.001": {
+   "shape_keys": 0,
+   "verts": 265
+  },
+  "Bayonetta Summoning FormEyes.002": {
+   "shape_keys": 0,
+   "verts": 363
+  },
+  "Bayonetta Summoning FormEyes.003": {
+   "shape_keys": 0,
+   "verts": 363
+  },
+  "Bayonetta Summoning FormGlassesGlass": {
+   "shape_keys": 0,
+   "verts": 3928
+  },
+  "Bayonetta Summoning FormSuitLower.034": {
+   "shape_keys": 420,
+   "verts": 16913
+  },
+  "Bayonetta Summoning FormSuitLower.096": {
+   "shape_keys": 0,
+   "verts": 14782
+  },
+  "cs_eyelid2": {
+   "shape_keys": 0,
+   "verts": 20
+  },
+  "Genesis 8 Female Eyelashes": {
+   "shape_keys": 0,
+   "verts": 464
+  },
+  "Genesis 8 Female Mesh.005": {
+   "shape_keys": 507,
+   "verts": 17979
+  },
+  "GP_Hair 1": {
+   "shape_keys": 0,
+   "verts": 23424
+  },
+  "GZM_Ball010End": {
+   "shape_keys": 0,
+   "verts": 26
+  },
+  "GZM_Ball025": {
+   "shape_keys": 0,
+   "verts": 26
+  },
+  "GZM_Ball025End": {
+   "shape_keys": 0,
+   "verts": 26
+  },
+  "GZM_Circle025": {
+   "shape_keys": 0,
+   "verts": 38
+  },
+  "GZM_CircleChest": {
+   "shape_keys": 0,
+   "verts": 68
+  },
+  "GZM_CircleHips": {
+   "shape_keys": 0,
+   "verts": 68
+  },
+  "GZM_CircleSpine": {
+   "shape_keys": 0,
+   "verts": 68
+  },
+  "GZM_CrownHips": {
+   "shape_keys": 0,
+   "verts": 64
+  },
+  "GZM_Cube025": {
+   "shape_keys": 0,
+   "verts": 8
+  },
+  "GZM_Ellipse": {
+   "shape_keys": 0,
+   "verts": 32
+  },
+  "GZM_FaceHead": {
+   "shape_keys": 0,
+   "verts": 8
+  },
+  "GZM_FaceJaw": {
+   "shape_keys": 0,
+   "verts": 8
+  },
+  "GZM_Foot": {
+   "shape_keys": 0,
+   "verts": 16
+  },
+  "GZM_FootIK": {
+   "shape_keys": 0,
+   "verts": 32
+  },
+  "GZM_FootRev": {
+   "shape_keys": 0,
+   "verts": 4
+  },
+  "GZM_Gaze": {
+   "shape_keys": 0,
+   "verts": 32
+  },
+  "GZM_Hand": {
+   "shape_keys": 0,
+   "verts": 16
+  },
+  "GZM_HandIK": {
+   "shape_keys": 0,
+   "verts": 32
+  },
+  "GZM_Head": {
+   "shape_keys": 0,
+   "verts": 16
+  },
+  "GZM_Jaw": {
+   "shape_keys": 0,
+   "verts": 16
+  },
+  "GZM_Knuckle": {
+   "shape_keys": 0,
+   "verts": 18
+  },
+  "GZM_LoLid": {
+   "shape_keys": 0,
+   "verts": 12
+  },
+  "GZM_Master": {
+   "shape_keys": 0,
+   "verts": 43
+  },
+  "GZM_Neck": {
+   "shape_keys": 0,
+   "verts": 16
+  },
+  "GZM_Pectoral": {
+   "shape_keys": 0,
+   "verts": 16
+  },
+  "GZM_Root": {
+   "shape_keys": 0,
+   "verts": 32
+  },
+  "GZM_Shoulder": {
+   "shape_keys": 0,
+   "verts": 8
+  },
+  "GZM_Toe": {
+   "shape_keys": 0,
+   "verts": 16
+  },
+  "GZM_ToeRev": {
+   "shape_keys": 0,
+   "verts": 4
+  },
+  "GZM_Tongue": {
+   "shape_keys": 0,
+   "verts": 8
+  },
+  "GZM_UpLid": {
+   "shape_keys": 0,
+   "verts": 12
+  }
+ },
+ "source_blend": "/home/hatch/workspace/.girlwork/extracts/bayonetta/bayonetta 1.1 model.blend",
+ "materials": {
+  "27_jewelCBack_0.6_0_0": {
+   "image": "jewels_dif.tga",
+   "normal": "jewels_nrm.tga",
+   "images": [
+    "jewels_dif.tga",
+    "jewels_nrm.tga"
+   ],
+   "blend_partners": []
+  },
+  "24_shoes_0.6_0_0": {
+   "image": "shoes_dif.tga",
+   "normal": "shoes_nrm.tga",
+   "images": [
+    "shoes_ao.tga",
+    "shoes_dif.tga",
+    "shoes_nrm.tga",
+    "shoes_spc.tga"
+   ],
+   "blend_partners": []
+  },
+  "27_jewelD_0.6_0_0": {
+   "image": "jewels_dif.tga",
+   "normal": "jewels_nrm.tga",
+   "images": [
+    "jewels_dif.tga",
+    "jewels_nrm.tga"
+   ],
+   "blend_partners": []
+  },
+  "Material082": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "matuge5": {
+   "image": "pl0013_5.png.003",
+   "normal": null,
+   "images": [
+    "pl0013_5.png.003"
+   ],
+   "blend_partners": []
+  },
+  "M_Mayuge1": {
+   "image": "pl0013_5.png.002",
+   "normal": null,
+   "images": [
+    "pl0013_5.png.002"
+   ],
+   "blend_partners": []
+  },
+  "_draw_highlight_eye_L2": {
+   "image": "Bayonetta3DefaultEyeD.png",
+   "normal": "Bayonetta3DefaultEyeN.png",
+   "images": [
+    "Bayo3EyeM.png",
+    "Bayonetta3DefaultEyeD.png",
+    "Bayonetta3DefaultEyeN.png"
+   ],
+   "blend_partners": []
+  },
+  "Torso-3": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "Face-3": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "Lips-3": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "Teeth-3": {
+   "image": "G8FBaseMouthMapD_1005",
+   "normal": null,
+   "images": [
+    "G8FBaseMouthMapB_1005",
+    "G8FBaseMouthMapD_1005"
+   ],
+   "blend_partners": []
+  },
+  "Ears-3": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "Legs-3": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "EyeSocket-3": {
+   "image": "face texture",
+   "normal": null,
+   "images": [
+    "G8FBaseFaceMapB_1001",
+    "G8FBaseFaceMapS_1001",
+    "face texture"
+   ],
+   "blend_partners": []
+  },
+  "Mouth-3": {
+   "image": "G8FBaseMouthMapD_1005",
+   "normal": null,
+   "images": [
+    "G8FBaseMouthMapB_1005",
+    "G8FBaseMouthMapD_1005"
+   ],
+   "blend_partners": []
+  },
+  "Arms-3": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "Pupils-3": {
+   "image": "G8FBaseEyes01_1007",
+   "normal": null,
+   "images": [
+    "G8FBaseEyes01_1007",
+    "G8FBaseEyesB_1007"
+   ],
+   "blend_partners": []
+  },
+  "EyeMoisture-4": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "Fingernails-3": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "Cornea-3": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "Irises-3": {
+   "image": "G8FBaseEyes01_1007",
+   "normal": null,
+   "images": [
+    "G8FBaseEyes01_1007",
+    "G8FBaseEyesB_1007"
+   ],
+   "blend_partners": []
+  },
+  "Sclera-3": {
+   "image": "G8FBaseEyes01_1007",
+   "normal": null,
+   "images": [
+    "G8FBaseEyes01_1007",
+    "G8FBaseEyesB_1007"
+   ],
+   "blend_partners": []
+  },
+  "Toenails-3": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "GP_Torso-1": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "GP_Vagina-1": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "GP_Labia Minora-1": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "GP_Rectum-1": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "GP_Torso_Back-1": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "Material114.001": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "es0050_plastic1.001": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "es0050_metal1.001": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "pl0000_BackRibon.001": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "Material01.002": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "Material093.001": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "WatchMat.002": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "Material00.001": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "Helmet_M_StraightA.002": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "Helmet_M_TextureB1.002": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "ue_M_StraightA_summon.001": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "M_NewCloth.001": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "Material140.001": {
+   "image": "pl0013_5.png.001",
+   "normal": null,
+   "images": [
+    "pl0013_5.png.001"
+   ],
+   "blend_partners": []
+  },
+  "ue_M_StraightA.001": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "mituami_M_TextureB1.001": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "M_Ribon.002": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "M_Accs": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "EyeMoisture-5": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "Eyelashes-1": {
+   "image": null,
+   "normal": null,
+   "images": [
+    "G8FBaseEyelashes_1006"
+   ],
+   "blend_partners": []
+  },
+  "Hairs2-1": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  },
+  "Hairs1-1": {
+   "image": null,
+   "normal": null,
+   "images": [],
+   "blend_partners": []
+  }
+ },
+ "blend_partners": [],
+ "images": {
+  "Ara_Yeong_face_nm.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Ara_Yeong_face_nm.jpg"
+  },
+  "arms texture copia": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "arms texture copia.png"
+  },
+  "Arms_Jessie_B.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Arms_Jessie_B.jpg"
+  },
+  "Arms_Jessie_S.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Arms_Jessie_S.jpg"
+  },
+  "Bayo3EyeM.png": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Bayo3EyeM.png"
+  },
+  "Bayonetta3DefaultAccAO.png": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Bayonetta3DefaultAccAO.png"
+  },
+  "Bayonetta3DefaultAccD.png": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Bayonetta3DefaultAccD.png"
+  },
+  "Bayonetta3DefaultAccN.png": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Bayonetta3DefaultAccN.png"
+  },
+  "Bayonetta3DefaultAccSRM.png": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Bayonetta3DefaultAccSRM.png"
+  },
+  "Bayonetta3DefaultBodyAO.png.001": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Bayonetta3DefaultBodyAO.png"
+  },
+  "Bayonetta3DefaultBodyD.png.001": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Bayonetta3DefaultBodyD.png"
+  },
+  "Bayonetta3DefaultBodyN.png.001": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Bayonetta3DefaultBodyN.png"
+  },
+  "Bayonetta3DefaultBodySRM.png.001": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Bayonetta3DefaultBodySRM.png"
+  },
+  "Bayonetta3DefaultClockAO.png.001": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Bayonetta3DefaultClockAO.png"
+  },
+  "Bayonetta3DefaultClockD.png.001": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Bayonetta3DefaultClockD.png"
+  },
+  "Bayonetta3DefaultClockGemD.png.001": {
+   "size": [
+    256,
+    256
+   ],
+   "filepath": "Bayonetta3DefaultClockGemD.png"
+  },
+  "Bayonetta3DefaultClockN.png.001": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Bayonetta3DefaultClockN.png"
+  },
+  "Bayonetta3DefaultClockSRM.png.001": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Bayonetta3DefaultClockSRM.png"
+  },
+  "Bayonetta3DefaultEyeD.png": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Bayonetta3DefaultEyeD.png"
+  },
+  "Bayonetta3DefaultEyeN.png": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Bayonetta3DefaultEyeN.png"
+  },
+  "Bayonetta3DefaultGlassesD.png": {
+   "size": [
+    256,
+    256
+   ],
+   "filepath": "Bayonetta3DefaultGlassesD.png"
+  },
+  "Bayonetta3DefaultGlassesN.png": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Bayonetta3DefaultGlassesN.png"
+  },
+  "Bayonetta3DefaultGlassesSRM.png": {
+   "size": [
+    256,
+    256
+   ],
+   "filepath": "Bayonetta3DefaultGlassesSRM.png"
+  },
+  "Bayonetta3DefaultHairA.png.001": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Bayonetta3DefaultHairA.png"
+  },
+  "Bayonetta3DefaultHairD.png.001": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Bayonetta3DefaultHairD.png"
+  },
+  "Bayonetta3DefaultHairN.png.001": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Bayonetta3DefaultHairN.png"
+  },
+  "Bayonetta3DefaultLaceD.png.001": {
+   "size": [
+    256,
+    256
+   ],
+   "filepath": "Bayonetta3DefaultLaceD.png"
+  },
+  "Bayonetta3DefaultLaceN.png.001": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Bayonetta3DefaultLaceN.png"
+  },
+  "Bayonetta6HairA.png.001": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Bayonetta6HairA.png"
+  },
+  "Bayonetta6HairAO.png.001": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Bayonetta6HairAO.png"
+  },
+  "Bayonetta6HairD.png.001": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Bayonetta6HairD.png"
+  },
+  "Bayonetta6HairN.png.001": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Bayonetta6HairN.png"
+  },
+  "DTHDR-RuinsB-500": {
+   "size": [
+    512,
+    256
+   ],
+   "filepath": "DTHDR-RuinsB-500.hdr"
+  },
+  "environment.png": {
+   "size": [
+    128,
+    128
+   ],
+   "filepath": "environment.png"
+  },
+  "face texture": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "face texture.png"
+  },
+  "Face_Jessie_B.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Face_Jessie_B.jpg"
+  },
+  "Face_Jessie_S.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Face_Jessie_S.jpg"
+  },
+  "G8FBaseEyelashes_1006": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "G8FBaseEyelashes_1006.jpg"
+  },
+  "G8FBaseEyes01_1007": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "G8FBaseEyes01_1007.jpg"
+  },
+  "G8FBaseEyesB_1007": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "G8FBaseEyesB_1007.jpg"
+  },
+  "G8FBaseFaceMapB_1001": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "G8FBaseFaceMapB_1001.jpg"
+  },
+  "G8FBaseFaceMapS_1001": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "G8FBaseFaceMapS_1001.jpg"
+  },
+  "G8FBaseMouthMapB_1005": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "G8FBaseMouthMapB_1005.jpg"
+  },
+  "G8FBaseMouthMapD_1005": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "G8FBaseMouthMapD_1005.jpg"
+  },
+  "G8FBaseTorsoMapB_1002": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "G8FBaseTorsoMapB_1002.jpg"
+  },
+  "GoldenPalace_Color": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "GoldenPalace_Color.jpg"
+  },
+  "GoldenPalace_Displacement": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "GoldenPalace_Displacement.jpg"
+  },
+  "GoldenPalace_NormalMap": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "GoldenPalace_NormalMap.jpg"
+  },
+  "GoldenPalace_Specularity": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "GoldenPalace_Specularity.jpg"
+  },
+  "GoldenPalace_Specularity.001": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "GoldenPalace_Specularity.jpg"
+  },
+  "GoldenPalace_Translucency": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "GoldenPalace_Translucency.jpg"
+  },
+  "GoldenPalace_Translucency.001": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "GoldenPalace_Translucency.jpg"
+  },
+  "GoldenPalace_Trasparency3": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "GoldenPalace_Trasparency3.jpg"
+  },
+  "GoldenPalace_WetMap": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "GoldenPalace_WetMap.jpg"
+  },
+  "GP_TW_Maj06_TM": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "GP_TW_Maj06_TM.jpg"
+  },
+  "GP_TW_Wrinkles_01_BM": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "GP_TW_Wrinkles_01_BM.jpg"
+  },
+  "GP_TW_Wrinkles_01_CM_A1": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "GP_TW_Wrinkles_01_CM_A1.jpg"
+  },
+  "GP_TW_Wrinkles_01_NM": {
+   "size": [
+    3000,
+    3000
+   ],
+   "filepath": "GP_TW_Wrinkles_01_NM.jpg"
+  },
+  "GP_TW_Wrinkles_01_SM": {
+   "size": [
+    3000,
+    3000
+   ],
+   "filepath": "GP_TW_Wrinkles_01_SM.jpg"
+  },
+  "Harley_Skin_Micro.png": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Harley_Skin_Micro.png"
+  },
+  "jewels_dif.tga": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "jewels_dif.tga"
+  },
+  "jewels_nrm.tga": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "jewels_nrm.tga"
+  },
+  "leg texture copia": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "leg texture copia.png"
+  },
+  "Legs_Jessie_B.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Legs_Jessie_B.jpg"
+  },
+  "Legs_Jessie_S.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Legs_Jessie_S.jpg"
+  },
+  "Mileena_arms_n.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Mileena_arms_n.png"
+  },
+  "Mileena_legs_n.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Mileena_legs_n.png"
+  },
+  "MileenaX_torso_n.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "MileenaX_torso_n.jpg"
+  },
+  "pl0013_5.png.001": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "pl0013_5.png"
+  },
+  "pl0013_5.png.002": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "pl0013_5.png"
+  },
+  "pl0013_5.png.003": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "pl0013_5.png"
+  },
+  "pl3200_58.tga": {
+   "size": [
+    128,
+    128
+   ],
+   "filepath": "pl3200_58.tga"
+  },
+  "pl3200_59.tga": {
+   "size": [
+    128,
+    128
+   ],
+   "filepath": "pl3200_59.tga"
+  },
+  "Render Result": {
+   "size": [
+    0,
+    0
+   ],
+   "filepath": ""
+  },
+  "shoes_ao.tga": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "shoes_ao.tga"
+  },
+  "shoes_dif.tga": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "shoes_dif.tga"
+  },
+  "shoes_nrm.tga": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "shoes_nrm.tga"
+  },
+  "shoes_spc.tga": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "shoes_spc.tga"
+  },
+  "torso texture copia": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "torso texture copia.png"
+  },
+  "torso texture.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "torso texture.png"
+  },
+  "Torso_Jessie_B.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Torso_Jessie_B.jpg"
+  },
+  "Torso_Jessie_S.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Torso_Jessie_S.jpg"
+  }
+ },
+ "preset": "XXXSL locked no-loss glTF export preset"
+}

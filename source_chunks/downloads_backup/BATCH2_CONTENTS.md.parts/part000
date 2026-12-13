@@ -1,0 +1,72 @@
+# Batch 2 (+ Sims + Thick) — verified on disk 2026-12-02, 09:36-09:37 CST
+
+These files landed in ~/workspace/browser_downloads/sess-770074659/ between
+09:30 and 09:36 CST (15:30-15:36 UTC) and were copied here with clean names
+and verified by opening each archive and listing its contents.
+Nothing here is installed into any game yet — files only.
+
+Total for this batch: 12 files, ~542 MB.
+
+## Files
+
+1. s_f_y_hooker_03.7z — 17.6 MB — 14 entries, full .ydd/.yft/.ymt/.ytd set
+   + Menyoo Hooker03 outfit. SHA256 830b5f6f8111713b3c9910f31fb414060598b4f0274e955eee266afffb50b209
+   Physics donor (butt physics, per ALL_MODELS_PHYSICS_RIGGING.md).
+2. a_f_y_scdressy_01.7z — 12.4 MB — 15 entries, full set + Menyoo Dressy outfit.
+   SHA256 2b24c15a24157576da2938b5646207d59a327401348084117ab443b6f92896f5
+3. EastSA03-Liz.7z — 39.9 MB — 16 entries, full set + OriginalModelBackup.
+   SHA256 5e861aa3194afc559cb5d19cda0c15cd6f5e1023e955df1ab497127eb3173e9b
+   EastSA 03 "Liz" — the like-her swappable version of EastSA 03.
+4. PersonalBartender.7z — 75.3 MB — 26 entries, full set + OriginalBk +
+   4 preview shots (extracted to renders/previews-batch2/PersonalBartender/Shots/).
+   Two looks in shot 01: curly dark hair and short blonde hair, lace outfit.
+   SHA256 c0304ca40c95614ebb5f2e35c87184a321a2da87d049a27ec2c7326eb3835a1a
+5. Xmas_u_f_y_spyactress.7z — 38.6 MB — 22 entries, full set + 5 Menyoo
+   outfits (Beach, Casual, Nude, Panties, Xmas) + Hard/Med/Low Jiggle .yed
+   files — a physics donor with a ready Nude outfit.
+   SHA256 f5889aa72191d879c5ca2a9dac2be4d729c533b92072479cb924c05d24868f26
+6. Velaire-VS-Skin-Freebie_1.zip — 5.7 MB — 5 entries: MP Female head
+   texture (mp_f_freemode_01 head_diff_010_a_ara.ytd) + 2 preview PNGs
+   (extracted to renders/previews-batch2/Freebie 1/).
+   SHA256 f0af40ec74f5ee27c4a8557a701e0b67ce9aa1782e53b4fbf6b40784e65e89ea
+7. Tourist_02.7z — 96.3 MB — 30 entries, full set + props file
+   (a_f_y_tourist_02_p.ydd) + OriginalsBK + 5 Capa preview PNGs
+   (extracted to renders/previews-batch2/Tourist_02/).
+   Capa.png checked: blonde, thick, white swimsuit top, seated outdoors.
+   SHA256 7f3c43588af8b636ee73d557ad8e1bac1804c1fbf10181a35ac457b65136e7cc
+8. PersonalStripperLite.zip — 75.7 MB — 29 entries, full set +
+   OriginalBackUp + 7 Menyoo outfits including 00Nude01.xml and
+   00Nude02.xml — Lexi Lane's nude-ready version.
+   SHA256 ef950a47959772413fbf359e198f97978684bec17bd9cc2bb614ec70f16c928f
+9. New_Hooker_Ped_02.7z — 13.4 MB — 11 entries, full set + BackUpOriginal.
+   SHA256 0c77af1c953b537cf04bbaf2c0a52a14656c068c0ebe2597c9c180942c0b691e
+10. Sims_V_Saldin93_v3.0.rar — 39.6 MB — NOT YET VERIFIED inside: no
+    unrar tool on this machine, so its entries were not listed.
+    SHA256 937d9738895565ba911db794e00e3c43452b89ec8289b9428d3a5fd529580428
+    This is the Sims 4 Custom Female pack (Megan, Ashley, Kayla, Vanessa).
+11. ThickNivBody-2024.7z — 48.5 MB — 170 entries, 24 .ydd, 72 .ytd,
+    11 Menyoo outfits. MP Female Thick body, 2024 version.
+    SHA256 1ebacd83348101f46394de99cc5b8e3fb43739b6011cf3f14ec2bac38259570d
+12. Beach01-2026.7z — 78.6 MB — 16 entries, Beach 01 (Summer Brooks)
+    full set (.ydd/.yft/.ymt/.ytd + .yld) + props file
+    (a_f_y_beach_01_p.ydd/.ytd) + .yed physics files.
+    SHA256 22a7b08506ce2c162a5b0e56abdc392445a74215b90ad423634f2d92780c563a
+
+## What this changes
+
+- The physics donors are now actually on disk: Hooker 03, scdressy,
+  Spyactress (with jiggle .yed files), Bartender, Tourist, StripperLite.
+- Lexi (StripperLite) and the Spy Actress now have ready nude outfits
+  in their downloads (00Nude01/02, Nude.xml).
+- Still to come (not in this batch, still downloading as of 09:37 CST):
+  Batch 3 remainder — Harley Quinn, Ada Wong, Mai Shiranui, Spider Suit —
+  and Batch 4/5 items (Maid, Amanda, Kinky Bodies, Realistic Naked, etc.).
+  Check ~/workspace/browser_downloads/sess-770074659/ for new arrivals.
+
+## Render status (separate work, in progress)
+
+Coral's first Blender render is being set up in renders/ — Blender
+(blender.tar.xz, 255 MB) and render_beach02.py are staged, Sollumz is
+staged under renders/blender_user/. No beach02_render.png exists yet
+as of 09:37 CST. That render is the main agent's in-flight work;
+this manifest does not claim it is done.

@@ -6,7 +6,8 @@ GLBs, artifact planes, duplicate body/hair variants rendering stacked,
 hair alpha-BLEND sorting, and gate manifests that do not describe the
 shipped file. Low-memory: mmap JSON chunk only, one girl at a time.
 
-Usage: python3 tests/defect_gate_check.py [girl ...]   (default: all 8)
+Usage: python3 tests/defect_gate_check.py [girl ...]   (default: all 7 in-game;
+Baker REMOVED-LOW-QUALITY by boss order 2026-12-14, out of the gate set)
 Exit 0 = clean, 3 = defects found (printed per girl). No gate loosening:
 a FAIL here blocks capture until fixed or root-caused in DEFECT_GATE.md.
 """
@@ -14,7 +15,9 @@ import json, mmap, os, re, struct, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MODELS = os.path.join(HERE, "..", "models")
-GIRLS = ["baker", "esau", "hsien_ko", "laura_matsuda",
+# Baker removed by boss order 2026-12-14 (low poly) — gate covers the
+# 7 remaining in-game girls until Shadowheart gate-passes into the slot.
+GIRLS = ["esau", "hsien_ko", "laura_matsuda",
          "lilith", "selene", "mileena", "marisa"]
 ARTIFACTS = {"plane"}
 DUP_BODIES = [("lilith_body_fem", "lilith_body_futa"),

@@ -439,8 +439,10 @@ def tifa(nodes):
             pieces.append(piece(n, "attire", part, set_id=sid, default_on=on))
     return pieces, sets
 
+# REMOVED by boss order 2026-12-14 (low poly): baker — never re-add.
+REMOVED_SLUGS = {"baker"}
 CLASSIFIERS = {
-    "laura_matsuda": laura, "karlach": karlach, "baker": baker,
+    "laura_matsuda": laura, "karlach": karlach,
     "bayonetta": bayonetta, "cammy": cammy, "esau": esau,
     "hsien_ko": hsien_ko, "lilith": lilith, "malevola": malevola,
     "marisa": marisa, "master_raven": master_raven, "menat": menat,
@@ -474,18 +476,121 @@ def missing_slots(pieces):
         miss["accessory"].append("Jewelry")
     return miss
 
+# ------------------------------------------------- default layer order
+# Boss's design (ATTIRE_SYSTEM.md, restated 2026-12-05): the default
+# attire order for every girl is NUDE first (the default base layer),
+# then BIKINI, then all her other attire sets. One exception, also his:
+# the Carolina Clothed's stay clothed as a team - their default base is
+# their shipped clothed set, never nude.
+CAROLINA_TEAM_TOKENS = ("carolina",)
+
+
+def is_carolina(girl):
+    team = (girl.get("identity", {}) or {}).get("team", "")
+    return any(t in team.lower() for t in CAROLINA_TEAM_TOKENS)
+
+
+def is_bikini_set(set_id):
+    return "bikini" in set_id or "swimsuit" in set_id
+
+
+def order_sets(sets):
+    """Nude first, bikini set(s) second, the rest in shipped order."""
+    nude = [s for s in sets if s["id"] == "nude"]
+    bikini = [s for s in sets
+              if s["id"] != "nude" and is_bikini_set(s["id"])]
+    rest = [s for s in sets
+            if s["id"] != "nude" and not is_bikini_set(s["id"])]
+    return nude + bikini + rest
+
+
+def default_set_for(girl, sets):
+    """Her default base layer: 'nude' for everyone except the Carolina
+    Clothed's, whose default is their first clothed set."""
+    if is_carolina(girl):
+        for s in sets:
+            if s["id"] != "nude":
+                return s["id"]
+    return "nude"
+
+
+def apply_default_base(pieces, default_set):
+    """Encode the default base layer in the pieces' default_on flags -
+    the state the Locker opens with and the fight-side fallback reads
+    (league/locker/locker_fight_apply.gd). Only ATTIRE pieces belong to
+    the base layer: with the nude default every attire piece starts off.
+    With a clothed default (Carolina) her shipped defaults stand as-is -
+    her shipped look IS her clothed default, variant pieces included.
+    Accessories and gear are separate systems: their shipped defaults
+    never change with the base layer."""
+    if default_set == "nude":
+        for p in pieces:
+            if p["system"] == "attire":
+                p["default_on"] = False
+    return pieces
+
+
+# ------------------------------------------------------- external gear
+# League gear-library pieces (league/data/gear_library.json): meshes that
+# are NOT in any girl's GLB - helmet, pads, gloves, cleats built on the
+# CC0 bases in assets/gear/ (see GEAR_BUILD.md). Every girl gets the
+# pieces appended as system "gear" with an "external" key; the Locker
+# attaches them to her skeleton at load. Because missing_slots() reads
+# piece labels, the covered standard slots drop out of "missing" on
+# their own. Per-girl bone fits live in gear_library.json ("fits") -
+# rollout completed 2026-12-05 with the attach audit in
+# tests/attire_gear_audit.gd (every girl, every piece, attached or the
+# reason recorded).
+GEAR_PIECE_LABELS = {
+    "helmet": "Football helmet (league gear)",
+    "shoulder_pads": "Shoulder pads (league gear)",
+    "glove_left": "Receiver glove L (league gear)",
+    "glove_right": "Receiver glove R (league gear)",
+    "cleat_left": "Football cleat L (league gear)",
+    "cleat_right": "Football cleat R (league gear)",
+    "mouthguard": "Mouthguard (league gear)",
+    "wrist_playbook": "QB wrist playbook (league gear)",
+}
+
+
+def external_gear_pieces():
+    lib_path = os.path.join(DATA, "gear_library.json")
+    if not os.path.exists(lib_path):
+        return []
+    lib = json.load(open(lib_path))
+    out = []
+    for gear_id in lib.get("pieces", {}):
+        out.append({"node": "gear." + gear_id,
+                    "label": GEAR_PIECE_LABELS.get(
+                        gear_id, gear_id.replace("_", " ").title()
+                        + " (league gear)"),
+                    "system": "gear", "default_on": False,
+                    "external": gear_id})
+    return out
+
+
 def main():
     pkgs = json.load(open(os.path.join(DATA, "character_packages.json")))
     out = {"_about": "Locker attire map: every wearable piece in each girl's "
                      "own GLB, classified into the three mix-and-match systems "
-                     "(ATTIRE_SYSTEM.md). Built by league/locker/"
-                     "build_attire_map.py from the GLBs' node lists. Pieces "
-                     "exist only where her file carries the mesh; standard "
-                     "slots she lacks are under 'missing' and show in the "
-                     "Locker as unavailable - never faked.",
+                     "(ATTIRE_SYSTEM.md), plus the league gear-library pieces "
+                     "(gear_library.json) appended for every girl. Built by "
+                     "league/locker/build_attire_map.py from the GLBs' node "
+                     "lists. Pieces exist only where her file carries the "
+                     "mesh; standard slots she lacks are under 'missing' and "
+                     "show in the Locker as unavailable - never faked. "
+                     "Default layer order (boss's design): sets are ordered "
+                     "nude, bikini, then her other sets; 'default_set' is "
+                     "her default base layer - 'nude' for every girl except "
+                     "the Carolina Clothed's, whose default is clothed. "
+                     "Attire default_on flags encode that default base; "
+                     "accessory/gear defaults are her shipped own and never "
+                     "change with the base layer.",
            "girls": {}}
     for girl in pkgs["girls"]:
         slug = girl["slug"]
+        if slug in REMOVED_SLUGS:
+            continue
         glb = os.path.join(MODELS, slug + ".glb")
         nodes = glb_nodes(glb)
         fn = CLASSIFIERS.get(slug)
@@ -494,16 +599,20 @@ def main():
         else:
             pieces, sets = fn(nodes)
         sets = sets + [{"id": "nude", "label": "Nude (attire off)"}]
-        entry = {"sets": sets, "pieces": pieces,
+        pieces = pieces + external_gear_pieces()
+        sets = order_sets(sets)
+        dset = default_set_for(girl, sets)
+        pieces = apply_default_base(pieces, dset)
+        entry = {"sets": sets, "pieces": pieces, "default_set": dset,
                  "missing": missing_slots(pieces)}
         out["girls"][slug] = entry
         counts = {}
         for p in pieces:
             counts[p["system"]] = counts.get(p["system"], 0) + 1
-        print("%-14s nodes=%2d  %s  sets=%s" % (
+        print("%-14s nodes=%2d  %s  sets=%s default=%s" % (
             slug, len(nodes),
             " ".join("%s=%d" % (k, counts[k]) for k in sorted(counts)),
-            [s["id"] for s in sets]))
+            [s["id"] for s in sets], dset))
     with open(os.path.join(DATA, "attire_map.json"), "w") as f:
         json.dump(out, f, indent=1)
     print("wrote league/data/attire_map.json")

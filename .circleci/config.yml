@@ -1,0 +1,50 @@
+# CircleCI — parallel second CI system for XXXSL.
+# NOTE: CircleCI does NOT auto-take-over when GitHub Actions dies.
+# It runs the same checks as a SECOND system; if GitHub is down or out of
+# minutes, these checks still run here, but nothing automatically switches
+# over — a human (or a later automation) has to look at CircleCI results.
+#
+# XXXSL has no GitHub Actions workflows at the repo root (design-docs repo:
+# Markdown plans + roster data), so there is no GitHub check to mirror 1:1.
+# This config validates the repo's real invariants instead:
+#   - roster.json parses and is a list of entries
+#   - roster.csv parses
+#   - the core docs (README.md, PLAN.md, LEAGUE_ROSTER_OFFICIAL.md) exist
+version: 2.1
+
+jobs:
+  validate:
+    docker:
+      - image: cimg/python:3.12
+    steps:
+      - checkout
+      - run:
+          name: Validate roster data and core docs
+          command: |
+            python3 - <<'PY'
+            import csv, json, os, sys
+
+            for required in ("README.md", "PLAN.md", "LEAGUE_ROSTER_OFFICIAL.md"):
+                assert os.path.isfile(required), f"missing core doc: {required}"
+
+            with open("roster.json", encoding="utf-8") as f:
+                roster = json.load(f)
+            assert isinstance(roster, list), "roster.json must be a JSON list"
+            assert roster, "roster.json is empty"
+            print(f"roster.json: {len(roster)} entries")
+
+            with open("roster.csv", encoding="utf-8", newline="") as f:
+                rows = list(csv.reader(f))
+            assert len(rows) > 1, "roster.csv has no data rows"
+            print(f"roster.csv: {len(rows) - 1} data rows")
+
+            md = [p for p in os.listdir(".") if p.endswith(".md")]
+            print(f"markdown docs: {len(md)}")
+            print("OK")
+            PY
+
+workflows:
+  version: 2
+  validate:
+    jobs:
+      - validate

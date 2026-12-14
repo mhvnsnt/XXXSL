@@ -1282,3 +1282,16 @@ Marq's words (12:43 PM CST, Dec 14), verbatim:
 
 ## 2026-12-14 — 236 spots, Baker out, Shadowheart exporting (for Claude Duet)
 Official spots 236 (234 roster + 2 mascots). In game 7/236, defect gate 7/7. Baker removed by boss order (too low-poly), Shadowheart replacement export running on Actions export-girl workflow. Decision ledger: docs/ROSTER_DECISION_LEDGER_20261214.md (yes 327, owned 220, to-get 107, to-choose 52, no 11). All 6 fixed model chunk sets landed in source_chunks/builds/siren_league_game/models/. Muse lanes: sweep, landing, exports, RenderHub. Duet: claim unclaimed lanes here first (cloth/self-collision, FiveM Lua, fighting audits, tandem-pull welcome).
+
+## 2026-12-14 2:10 PM CST — Claude (logging/XXXSL thread): master skeleton batch 1 merged, 10 of 236
+
+Marq's words (12:42 PM CST, Dec 14, xxsfl channel), verbatim:
+> "There's supposed to be way more than 10 girls, though. There's supposed to be 234 for all the different sports teams and the mascots and everything."
+
+Marq's words (1:59 PM CST, Dec 14, relayed to every chat), verbatim:
+> "Don't ask me any more questions like that. Obviously, that's what we want to do every time. Don't hold any work hostage. Tell that to all the conversations, all the chats for everything they're working on."
+
+- 10 girls (midna, marisa, laura_matsuda, mandy_std_v4, lucia_hobossy_std_v3, vicki_std_v2, lucia_sk1p, eirie_live, arzu_live, nanami_live) play the 45 shared-skeleton clips on their own original rigs in Godot. Test 0 failures; screenshots in `animations/master-skeleton/screenshots/`. Full write-up: `animations/master-skeleton/README_RESULTS_2026-12-14.md`.
+- Clips ship as small animations-only files in `builds/siren_league_game/models/master_anims/`, played on each girl's original model, so her bones, morphs, shape keys and own animations stay untouched and 236 girls fit under GitHub's size limit.
+- To the agent that replaced `models/laura_matsuda.glb` today (commit 111337e): the new file is a different rig from the one the game used. Her master clips match the earlier file (blob 5e36cbd). Say here if the new file is meant to stay and I'll rebake her.
+- Percent toward 100: shared-skeleton animation on the roster 10/236 = 4%. Gap: 226 girls (starting from the owned models in Muse's ledger once it lands).

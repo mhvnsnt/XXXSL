@@ -1,0 +1,279 @@
+# export_girl_standard.py — THE standard exporter (boss's order, 2026-12-05).
+#
+# Thin runner over the OFFICIAL Khronos glTF 2.0 exporter (io_scene_gltf2)
+# that ships with Blender, driven by the LOCKED no-loss preset in
+# export_preset_locked.json (same folder). It replaces the retired custom
+# scripts (export_girl.py / _v2 / _v3 / _lite in .girlwork/quarantine/),
+# which damaged files with bone renaming, scene pruning, and silent
+# fallback retries that dropped normal maps and morphs.
+#
+# This script:
+#   * opens the source .blend READ-ONLY (never saves it),
+#   * inventories the source (every armature: bone names, parents, depth;
+#     every mesh object: shape-key count excluding Basis),
+#   * exports the scene with the locked preset — no renaming, no pruning,
+#     no fallbacks; any exporter error FAILS the run,
+#   * writes the source inventory JSON next to the GLB for gate_glb.py.
+#
+# Usage:
+#   blender -b <source.blend> --python export_girl_standard.py -- \
+#       <out.glb> <inventory.json>
+#
+# Exit codes: 0 = exported + inventory written (gate still decides ship);
+#             2 = locked preset property missing in this Blender build;
+#             3 = export failed (nothing silently degraded).
+import bpy
+import json
+import os
+import sys
+
+# ---------------------------------------------------------------- preset
+HERE = os.path.dirname(os.path.abspath(__file__))
+with open(os.path.join(HERE, 'export_preset_locked.json')) as f:
+    PRESET = json.load(f)
+KW = dict(PRESET['locked_kwargs'])
+
+# Properties that MUST exist in this Blender's exporter; if the build lacks
+# one, we stop instead of exporting with a silently weaker setting.
+REQUIRED = ['export_def_bones', 'export_morph', 'export_skins',
+            'export_rest_position_armature', 'export_apply']
+
+argv = sys.argv[sys.argv.index('--') + 1:]
+OUT, INV_PATH = argv[0], argv[1]
+# Optional 3rd arg "inventory": write the source inventory and exit
+# BEFORE exporting (used by the staged chain, which gates part exports
+# against the FULL source inventory). Export behavior is unchanged.
+INVENTORY_ONLY = len(argv) > 2 and argv[2] == 'inventory'
+
+# ---------------------------------------------------------------- inventory
+def bone_depth(bone):
+    d, b = 0, bone
+    while b.parent is not None:
+        d += 1
+        b = b.parent
+    return d
+
+inventory = {'armatures': {}, 'meshes': {}, 'source_blend': bpy.data.filepath}
+for ob in bpy.data.objects:
+    if ob.type == 'ARMATURE':
+        bones = {}
+        max_depth = 0
+        for b in ob.data.bones:
+            bones[b.name] = b.parent.name if b.parent else None
+            max_depth = max(max_depth, bone_depth(b))
+        inventory['armatures'][ob.name] = {
+            'bone_count': len(bones), 'bone_parents': bones,
+            'max_depth': max_depth}
+    elif ob.type == 'MESH':
+        kb = ob.data.shape_keys.key_blocks if ob.data.shape_keys else []
+        inventory['meshes'][ob.name] = {
+            'shape_keys': max(0, len(kb) - 1),  # exclude Basis
+            'verts': len(ob.data.vertices)}
+
+# Texture inventory (2026-12-05): gate_glb.py verifies every source
+# texture lands in the export. Before this, the inventory recorded no
+# materials/images at all, so a texture-less export could pass the
+# gate — the hole this closes. Only materials actually carried by a
+# mesh in the scene are recorded.
+def _walk_images(node):
+    """All TEX_IMAGE nodes reachable backward from `node`."""
+    out, visited, stack = [], set(), [node]
+    while stack:
+        nd = stack.pop()
+        if id(nd) in visited:
+            continue
+        visited.add(id(nd))
+        if nd.type == 'TEX_IMAGE' and nd.image:
+            out.append(nd)
+        for inp in nd.inputs:
+            for l in inp.links:
+                stack.append(l.from_node)
+    return out
+
+
+def _pick_from_node(node, sock_name=None):
+    """The semantic pick of a texture chain: follow it down, at Mix
+    nodes take the first COLOR input (never the Factor — a factor
+    image is a mask/driver, not the slot's map), through groups and
+    utility nodes."""
+    depth = 0
+    while node is not None and depth < 10:
+        depth += 1
+        if node.type == 'TEX_IMAGE':
+            return node.image.name if node.image else None
+        nxt = None
+        if node.type in ('MIX', 'MIX_RGB'):
+            for cand in ('A', 'Color1', 'Color', 'Result'):
+                inp = node.inputs.get(cand)
+                if inp is not None and inp.links:
+                    nxt = (inp.links[0].from_node,
+                           inp.links[0].from_socket.name)
+                    break
+        elif node.type == 'GROUP' and node.node_tree:
+            for gn in node.node_tree.nodes:
+                if gn.type == 'GROUP_OUTPUT':
+                    inp = gn.inputs.get(sock_name)
+                    if inp is not None and inp.links:
+                        nxt = (inp.links[0].from_node,
+                               inp.links[0].from_socket.name)
+                    break
+        if nxt is None:
+            for inp in node.inputs:
+                if inp.links:
+                    nxt = (inp.links[0].from_node,
+                           inp.links[0].from_socket.name)
+                    break
+        if nxt is None:
+            return None
+        node, sock_name = nxt
+    return None
+
+
+def _base_color_pick(principled):
+    links = principled.inputs['Base Color'].links
+    if not links:
+        return None
+    return _pick_from_node(links[0].from_node, links[0].from_socket.name)
+
+
+def _mat_texture_info(mat):
+    info = {'image': None, 'normal': None, 'images': [],
+            'blend_partners': []}
+    if mat is None or not mat.use_nodes:
+        return info
+    # Census only the images that actually FEED the Principled BSDF
+    # (walked backward through whatever nodes the maker chained in).
+    # A TEX_IMAGE sitting on a dangling shader branch feeds nothing
+    # and no exporter can carry it; censusing it would fail every
+    # export for a loss that never happened. Images on live branches
+    # (diffuse/normal/roughness chains alike) are all recorded, and
+    # gate_glb.py requires every one of them in the export — with ONE
+    # named exception: an image that feeds Principled slots but is
+    # the semantic pick of NONE of them (a second diffuse blended
+    # per-pixel into Base Color by an SSS-style factor, a right-eye
+    # variant behind the left-eye pick, an AO multiplied into a tint
+    # chain) has no slot of its own in glTF — the format carries one
+    # map per slot and the exporter takes the pick. Those are
+    # recorded as blend_partners and NAMED in the gate report —
+    # documented, never silently dropped, and never excused if one
+    # is also a material's diffuse/normal pick.
+    slot_images = {}
+    slot_picks = {}
+    principled = None
+    for n in mat.node_tree.nodes:
+        if n.type == 'BSDF_PRINCIPLED':
+            principled = n
+            for inp in n.inputs:
+                for l in inp.links:
+                    slot_picks[inp.name] = _pick_from_node(
+                        l.from_node, l.from_socket.name)
+                    for tn in _walk_images(l.from_node):
+                        slot_images.setdefault(tn.image.name,
+                                               set()).add(inp.name)
+    # Images wired into a 'glTF Settings' group's Occlusion input are
+    # carried by the exporter as occlusionTexture — a real slot, so
+    # they are required like any other slot's images.
+    for n in mat.node_tree.nodes:
+        if n.type == 'GROUP' and n.node_tree and \
+                n.node_tree.name.lower() == 'gltf settings':
+            inp = n.inputs.get('Occlusion')
+            if inp is not None:
+                for l in inp.links:
+                    slot_picks['Occlusion'] = _pick_from_node(
+                        l.from_node, l.from_socket.name)
+                    for tn in _walk_images(l.from_node):
+                        slot_images.setdefault(tn.image.name,
+                                               set()).add('Occlusion')
+    pick = _base_color_pick(principled) if principled else None
+    # Principled inputs with no glTF home in this exporter at all:
+    # a texture driving Subsurface Scale is dropped whole (proven on
+    # Lilith: spine_sss is the slot's only image and appears nowhere
+    # in the export). An image feeding ONLY such slots is the same
+    # documented class as a blend partner — named, not counted lost.
+    NON_CARRIED_SLOTS = {'Subsurface Scale'}
+    partners = sorted(
+        name for name, slots in slot_images.items()
+        if all(s in NON_CARRIED_SLOTS or slot_picks.get(s) != name
+               for s in slots))
+    info['blend_partners'] = partners
+    info['images'] = sorted(set(slot_images) - set(partners))
+    info['image'] = pick
+    for n in mat.node_tree.nodes:
+        if n.type != 'BSDF_PRINCIPLED':
+            continue
+        for link in n.inputs['Normal'].links:
+            src = link.from_node
+            if src.type == 'NORMAL_MAP':
+                for l2 in src.inputs['Color'].links:
+                    if l2.from_node.type == 'TEX_IMAGE' and l2.from_node.image:
+                        info['normal'] = l2.from_node.image.name
+    return info
+
+inventory['materials'] = {}
+for ob in bpy.data.objects:
+    if ob.type != 'MESH':
+        continue
+    for slot in ob.material_slots:
+        mat = slot.material
+        if mat is not None and mat.name not in inventory['materials']:
+            inventory['materials'][mat.name] = _mat_texture_info(mat)
+inventory['blend_partners'] = sorted(
+    {p for v in inventory['materials'].values()
+     for p in v.get('blend_partners', [])})
+inventory['images'] = {
+    img.name: {'size': list(img.size),
+               'filepath': os.path.basename(img.filepath)
+               if img.filepath else ''}
+    for img in bpy.data.images}
+
+total_bones = sum(a['bone_count'] for a in inventory['armatures'].values())
+total_keys = sum(m['shape_keys'] for m in inventory['meshes'].values())
+print('SOURCE INVENTORY: %d bones, %d shape keys, %d meshes, '
+      '%d materials, %d images'
+      % (total_bones, total_keys, len(inventory['meshes']),
+         len(inventory['materials']), len(inventory['images'])))
+
+# ---------------------------------------------------------------- prep
+# The official exporter skips MUTED shape keys. Makers routinely ship
+# dial sets (DAZ-style FBM/PBM morphs) muted at value 0 — the key DATA
+# is in the source and the law says every key comes through. Unmuting
+# is an in-memory session toggle only: the source file is never saved,
+# muted keys sit at value 0 so the Basis shape does not change, and no
+# key, bone, or object is added, removed, or renamed by this step.
+unmuted = 0
+for ob in bpy.data.objects:
+    if ob.type == 'MESH' and ob.data.shape_keys:
+        for kb in ob.data.shape_keys.key_blocks:
+            if kb.mute:
+                kb.mute = False
+                unmuted += 1
+if unmuted:
+    print('PREP: unmuted %d shape keys in memory (source untouched)'
+          % unmuted)
+
+if INVENTORY_ONLY:
+    inventory['preset'] = PRESET['preset_name']
+    with open(INV_PATH, 'w') as f:
+        json.dump(inventory, f, indent=1)
+    print('INVENTORY ONLY ->', INV_PATH)
+    sys.exit(0)
+
+# ---------------------------------------------------------------- export
+props = bpy.ops.export_scene.gltf.get_rna_type().properties
+missing = [k for k in REQUIRED if k not in props]
+if missing:
+    print('FATAL: this Blender build lacks locked properties:', missing)
+    sys.exit(2)
+kw = {k: v for k, v in KW.items() if k in props}
+kw['filepath'] = OUT
+try:
+    bpy.ops.export_scene.gltf(**kw)
+except Exception as e:
+    print('EXPORT FAILED (no fallback, nothing degraded):', repr(e)[:300])
+    sys.exit(3)
+
+inventory['glb_bytes'] = os.path.getsize(OUT)
+inventory['preset'] = PRESET['preset_name']
+with open(INV_PATH, 'w') as f:
+    json.dump(inventory, f, indent=1)
+print('EXPORTED', OUT, inventory['glb_bytes'], 'bytes; inventory ->', INV_PATH)

@@ -1,0 +1,611 @@
+#!/usr/bin/env python3
+# gate_glb.py — THE gate (boss's order, 2026-12-05).
+#
+# Every GLB must pass BOTH checks before it can ship:
+#   1. The official Khronos glTF Validator (vendored release binary in
+#      vendor/gltf_validator-*) reports ZERO errors.
+#   2. Source-match: the GLB carries everything its source has —
+#      header length == file size (no truncation), skin joints >= source
+#      bones, morph targets >= source shape keys, and (when the source
+#      inventory records bone parents) every joint's nearest joint
+#      ancestor matches its source parent (a flattened hierarchy FAILs).
+#   3. Texture completeness (added 2026-12-05, boss's order — the hole
+#      that let texture-less exports ship): when the source inventory
+#      records materials/images, every source texture must be PRESENT
+#      in the GLB and REFERENCED by a material, and every textured
+#      source material must carry its diffuse (and its normal, when
+#      the source records one) in the export. Source-independent: an
+#      embedded image that is a tiny placeholder (1x1 / <200 bytes)
+#      yet referenced as a texture FAILs — that is the stub damage
+#      class. A source inventory that records no texture data leaves
+#      textures UNVERIFIED (warning), never silently passed.
+#
+# Usage:
+#   python3 gate_glb.py <file.glb> [--source <inventory-or-manifest.json>]
+#                       [--report <out.json>] [--no-validator]
+# Exit 0 = PASS, 3 = FAIL. A FAILing file must be quarantined, never
+# swapped into models/ (run_export_standard.sh enforces this).
+import glob
+import json
+import os
+import re
+import struct
+import subprocess
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+
+def find_validator():
+    hits = sorted(glob.glob(os.path.join(
+        HERE, 'vendor', 'gltf_validator-*', 'gltf_validator')))
+    return hits[-1] if hits else None
+
+
+def parse_glb(path):
+    """Return (gltf_json, declared_len, file_size). Raises on bad header."""
+    size = os.path.getsize(path)
+    with open(path, 'rb') as f:
+        head = f.read(20)
+        if len(head) < 20 or head[:4] != b'glTF':
+            raise ValueError('not a GLB file')
+        declared = struct.unpack('<I', head[8:12])[0]
+        jlen = struct.unpack('<I', head[12:16])[0]
+        if 20 + jlen > size:
+            raise ValueError('JSON chunk overruns file (truncated)')
+        return json.loads(f.read(jlen)), declared, size
+
+
+def parse_glb_bin(path):
+    """Return the BIN chunk bytes (b'' when the GLB has none)."""
+    with open(path, 'rb') as f:
+        data = f.read()
+    jlen = struct.unpack('<I', data[12:16])[0]
+    off = 20 + jlen
+    if off + 8 > len(data):
+        return b''
+    blen, btype = struct.unpack('<II', data[off:off + 8])
+    return data[off + 8:off + 8 + blen]
+
+
+def image_dimensions(raw):
+    """(width, height) from PNG IHDR or JPEG SOF headers, else None."""
+    if len(raw) >= 24 and raw[:8] == b'\x89PNG\r\n\x1a\n':
+        return struct.unpack('>II', raw[16:24])
+    if len(raw) >= 4 and raw[:2] == b'\xff\xd8':
+        i = 2
+        while i + 9 < len(raw):
+            if raw[i] != 0xFF:
+                i += 1
+                continue
+            marker = raw[i + 1]
+            if marker in (0xC0, 0xC1, 0xC2):
+                h, w = struct.unpack('>HH', raw[i + 5:i + 9])
+                return (w, h)
+            seg = struct.unpack('>H', raw[i + 2:i + 4])[0]
+            if seg < 2:
+                return None
+            i += 2 + seg
+    return None
+
+
+def norm_img(name):
+    """Normalize an image name for source<->GLB matching. Pipelines
+    spell the same image differently: file extension or '_jpg'-style
+    suffix, Blender .001 duplicate suffix, spaces vs underscores,
+    '!' sanitized to '_', UDIM sources recorded as '<udim>' while the
+    export carries the baked '.1001' tile. None of that is identity;
+    the alphanumeric core is."""
+    n = os.path.basename(str(name or '')).lower()
+    n = re.sub(r'\.\d{3}$', '', n)
+    n = re.sub(r'\.(png|jpe?g|tga|dds|bmp|webp|tiff?|texout)$', '', n)
+    n = re.sub(r'\.\d{3}$', '', n)
+    n = n.replace('<udim>', '_udim')
+    n = re.sub(r'\.10\d\d$', '_udim', n)
+    n = re.sub(r'[^a-z0-9]+', '_', n).strip('_')
+    n = re.sub(r'_(png|jpe?g|tga|dds|bmp|webp|tiff?|texout)$', '', n)
+    n = re.sub(r'_10\d\d$', '_udim', n)
+    return n
+
+
+def norm_mat(name):
+    """Normalize a material name: pipelines prefix materials with
+    'GLB_' - sometimes twice ('GLB_GLB_...' in the shipped fleet);
+    source inventories record the bare name. The prefix is not part
+    of the material's identity. Neither is a UDIM tile suffix: the
+    exporter splits a UDIM material into per-tile materials named
+    '<mat>.1001' etc., and Blender appends '.001'-style duplicate
+    suffixes; both are spelling, not identity (same doctrine as
+    norm_img)."""
+    n = str(name or '').strip()
+    while n.lower().startswith('glb_'):
+        n = n[4:]
+    n = re.sub(r'\.10\d\d$', '', n)
+    n = re.sub(r'\.\d{3}$', '', n)
+    return n.lower()
+
+
+def texture_facts(g, bin_data):
+    """Images / textures / per-material texture slots of a GLB."""
+    views = g.get('bufferViews', [])
+    images = []
+    for img in g.get('images', []):
+        row = {'name': img.get('name', ''), 'mime': img.get('mimeType'),
+               'bytes': None, 'size': None, 'stub': False}
+        bv = img.get('bufferView')
+        if bv is not None and bv < len(views):
+            v = views[bv]
+            start = v.get('byteOffset', 0)
+            raw = bin_data[start:start + v['byteLength']]
+            row['bytes'] = v['byteLength']
+            row['size'] = image_dimensions(raw)
+            if v['byteLength'] < 200 or (row['size'] and
+                                         (row['size'][0] <= 1 or
+                                          row['size'][1] <= 1)):
+                row['stub'] = True
+        images.append(row)
+    textures = []
+    bad_textures = []
+    for i, t in enumerate(g.get('textures', [])):
+        src = t.get('source')
+        if src is None or src >= len(images):
+            bad_textures.append(i)
+        textures.append(src)
+    def slot_img(tex_ref):
+        if tex_ref is None:
+            return None
+        ti = tex_ref.get('index')
+        if ti is None or ti >= len(textures):
+            return None
+        return textures[ti]
+    materials = []
+    referenced = set()
+    for m in g.get('materials', []):
+        pbr = m.get('pbrMetallicRoughness', {})
+        row = {'name': m.get('name', ''),
+               'baseColor': slot_img(pbr.get('baseColorTexture')),
+               'normal': slot_img(m.get('normalTexture')),
+               'metallicRoughness': slot_img(
+                   pbr.get('metallicRoughnessTexture')),
+               'emissive': slot_img(m.get('emissiveTexture')),
+               'occlusion': slot_img(m.get('occlusionTexture'))}
+        for k in ('baseColor', 'normal', 'metallicRoughness',
+                  'emissive', 'occlusion'):
+            if row[k] is not None:
+                referenced.add(row[k])
+        # Extension slots (KHR_materials_clearcoat / _specular /
+        # _sheen / _transmission ...) carry real texture references
+        # too; an image used only through an extension is USED.
+        def _walk_tex(o):
+            if isinstance(o, dict):
+                for k, v in o.items():
+                    if k.endswith('Texture') and isinstance(v, dict):
+                        ii = slot_img(v)
+                        if ii is not None:
+                            referenced.add(ii)
+                    _walk_tex(v)
+            elif isinstance(o, list):
+                for v in o:
+                    _walk_tex(v)
+        _walk_tex(m.get('extensions') or {})
+        materials.append(row)
+    return {'images': images, 'textures': textures,
+            'bad_textures': bad_textures, 'materials': materials,
+            'referenced_images': referenced}
+
+
+def glb_facts(g):
+    nodes = g.get('nodes', [])
+    parent = {}
+    for i, n in enumerate(nodes):
+        for c in n.get('children', []):
+            parent[c] = i
+
+    def depth(i):
+        d = 0
+        while i in parent:
+            i = parent[i]
+            d += 1
+        return d
+
+    joints = set()
+    skins = []
+    for s in g.get('skins', []):
+        skins.append(list(s.get('joints', [])))
+        joints.update(s.get('joints', []))
+    joint_depths = {j: depth(j) for j in joints}
+    morphs = {}
+    total_targets = 0
+    for m in g.get('meshes', []):
+        n = len(((m.get('extras') or {}).get('targetNames') or []))
+        morphs[m.get('name', '?')] = n
+        total_targets += n
+    return {
+        'joints': len(joints),
+        'skins': skins,
+        'joint_names': {j: nodes[j].get('name', '') for j in joints},
+        'max_joint_depth': max(joint_depths.values()) if joint_depths else 0,
+        'morph_targets_total': total_targets,
+        'morphs_by_mesh': morphs,
+        'mesh_count': len(g.get('meshes', [])),
+        'parent': parent,
+        'nodes': nodes,
+        'joint_set': joints,
+    }
+
+
+def source_reference(path):
+    """Normalize the three recorded source-inventory formats."""
+    with open(path) as f:
+        m = json.load(f)
+    ref = {'bones': None, 'shape_keys': None, 'bone_parents': None,
+           'armature_parents': None, 'format': None, 'tex': None}
+    if 'armatures' in m:  # export_girl_standard.py inventory
+        ref['format'] = 'standard-inventory'
+        ref['bones'] = sum(a['bone_count'] for a in m['armatures'].values())
+        ref['shape_keys'] = sum(x['shape_keys']
+                                for x in m.get('meshes', {}).values())
+        ref['armature_parents'] = {
+            name: a.get('bone_parents', {})
+            for name, a in m['armatures'].items()}
+        bp = {}
+        for a in m['armatures'].values():
+            bp.update(a.get('bone_parents', {}))
+        ref['bone_parents'] = bp
+        if 'materials' in m:  # texture inventory (2026-12-05 extension)
+            mats, imgs = {}, set()
+            for name, v in m['materials'].items():
+                entry = {'image': norm_img(v['image']) if v.get('image')
+                         else None,
+                         'normal': norm_img(v['normal']) if v.get('normal')
+                         else None}
+                if entry['image'] or entry['normal']:
+                    mats[norm_mat(name)] = entry
+                for f in v.get('images') or []:
+                    imgs.add(norm_img(f))
+                if entry['image']:
+                    imgs.add(entry['image'])
+                if entry['normal']:
+                    imgs.add(entry['normal'])
+            # Blend partners (census-classified in the inventory):
+            # images whose only Principled contact is a non-pick
+            # branch of a Base Color mix have no glTF slot. They are
+            # NAMED in the report, not counted as losses — unless one
+            # is also a recorded diffuse/normal pick, which is never
+            # excused.
+            partners = {norm_img(p)
+                        for p in m.get('blend_partners') or []}
+            picks = {e[k] for e in mats.values()
+                     for k in ('image', 'normal') if e[k]}
+            partners -= picks
+            imgs -= partners
+            ref['tex'] = {'images': imgs, 'materials': mats,
+                          'partners': partners}
+    elif 'armature_bones_source' in m:  # models/manifests/<slug>.json
+        ref['format'] = 'models-manifest'
+        ref['bones'] = m['armature_bones_source']
+        ref['shape_keys'] = sum(x.get('shape_keys_source', 0)
+                                for x in m.get('meshes', [])
+                                if x.get('carried'))
+        mats, imgs = {}, set()
+        for im in m.get('images', []):
+            if im.get('carried') and im.get('exists_in_source'):
+                imgs.add(norm_img(im['image']))
+        for mt in m.get('materials', []):
+            if not mt.get('carried') or mt.get('kind') != 'texture':
+                continue
+            entry = {'image': norm_img(mt['image']) if mt.get('image')
+                     else None,
+                     'normal': norm_img(mt['normal']) if mt.get('normal')
+                     else None}
+            if entry['image'] or entry['normal']:
+                mats[norm_mat(mt['material'])] = entry
+            if entry['image']:
+                imgs.add(entry['image'])
+            if entry['normal']:
+                imgs.add(entry['normal'])
+        if 'materials' in m or 'images' in m:
+            # The manifest records a texture inventory — possibly an
+            # empty one (her source genuinely carries no textures).
+            ref['tex'] = {'images': imgs, 'materials': mats}
+    elif 'armature_bones' in m:  # .girlwork export manifest
+        ref['format'] = 'girlwork-manifest'
+        bones = int(m.get('armature_bones') or 0)
+        ref['shape_keys'] = sum(o.get('shape_keys', 0)
+                                for o in m.get('source_objects', [])
+                                if o.get('type') == 'MESH')
+        ref['bones'] = bones
+        bp = {}
+        for amap in (m.get('bone_parents') or {}).values():
+            bp.update(amap)
+        ref['bone_parents'] = bp or None
+    return ref
+
+
+def hierarchy_mismatches(facts, bone_parents):
+    nodes, parent, jset = facts['nodes'], facts['parent'], facts['joint_set']
+    bad = []
+    for j in jset:
+        name = nodes[j].get('name', '')
+        if name not in bone_parents:
+            continue
+        anc = parent.get(j)
+        nearest = ''
+        while anc is not None:
+            if anc in jset:
+                nearest = nodes[anc].get('name', '')
+                break
+            anc = parent.get(anc)
+        if (bone_parents[name] or '') != nearest:
+            bad.append('%s: glb parent %r != source parent %r'
+                       % (name, nearest, bone_parents[name]))
+    return bad
+
+
+def hierarchy_mismatches_per_skin(facts, armature_parents):
+    """Check each skin against ITS OWN armature's parent map.
+
+    Multi-armature sources (e.g. a Rigify rig + its metarig) reuse bone
+    names with different parents; a merged name->parent dict produces
+    false mismatches. Per skin: pick the armature whose bone names best
+    match the skin's joint names, then compare each joint's nearest
+    same-skin joint ancestor to that armature's record.
+    """
+    nodes, parent = facts['nodes'], facts['parent']
+    bad = []
+    arm_maps = [m for m in armature_parents.values() if m]
+    for skin_joints in facts.get('skins', []):
+        jset = set(skin_joints)
+        name_set = {nodes[j].get('name', '') for j in skin_joints}
+        best, best_hit = None, -1
+        for amap in arm_maps:
+            hit = len(name_set & set(amap))
+            if hit > best_hit:
+                best, best_hit = amap, hit
+        if not best:
+            continue
+        for j in skin_joints:
+            name = nodes[j].get('name', '')
+            if name not in best:
+                continue
+            anc = parent.get(j)
+            nearest = ''
+            while anc is not None:
+                if anc in jset:
+                    nearest = nodes[anc].get('name', '')
+                    break
+                anc = parent.get(anc)
+            if (best[name] or '') != nearest:
+                bad.append('%s: glb parent %r != source parent %r'
+                           % (name, nearest, best[name]))
+    return bad
+
+
+def run_validator(path, _report_path=None):
+    binary = find_validator()
+    if not binary:
+        return {'ran': False, 'reason': 'validator binary not found'}
+    try:
+        proc = subprocess.run([binary, '-o', path],
+                              capture_output=True, timeout=900)
+        rep = json.loads(proc.stdout.decode('utf-8', 'replace'))
+        issues = rep.get('issues', {})
+        return {'ran': True, 'errors': issues.get('numErrors', -1),
+                'warnings': issues.get('numWarnings', -1),
+                'infos': issues.get('numInfos', -1),
+                'messages': [x.get('message', '')[:160]
+                             for x in issues.get('messages', [])
+                             if x.get('severity') == 0][:8]}
+    except subprocess.TimeoutExpired:
+        return {'ran': False, 'reason': 'validator timed out (>900 s)'}
+    except Exception as e:
+        return {'ran': False, 'reason': 'validator failed: %r' % (e,)[:200]}
+
+
+def gate(path, source=None, do_validator=True, vreport=None):
+    result = {'file': path, 'failures': [], 'warnings': []}
+    try:
+        g, declared, size = parse_glb(path)
+    except Exception as e:
+        result['failures'].append('unparseable GLB: %s' % e)
+        result['verdict'] = 'FAIL'
+        return result
+    result['bytes'] = size
+    if declared != size:
+        result['failures'].append(
+            'TRUNCATED: header declares %d bytes, file has %d'
+            % (declared, size))
+    facts = glb_facts(g)
+    result['joints'] = facts['joints']
+    result['max_joint_depth'] = facts['max_joint_depth']
+    result['morph_targets'] = facts['morph_targets_total']
+    result['meshes'] = facts['mesh_count']
+    if facts['joints'] >= 8 and facts['max_joint_depth'] <= 1:
+        result['failures'].append(
+            'FLAT HIERARCHY: %d joints, max depth %d'
+            % (facts['joints'], facts['max_joint_depth']))
+    if source:
+        ref = source_reference(source)
+        result['source'] = {k: ref[k] for k in ('bones', 'shape_keys',
+                                                'format')}
+        if ref['bones'] is not None and facts['joints'] < ref['bones']:
+            result['failures'].append(
+                'BONES SHORT: %d joints < %d source bones'
+                % (facts['joints'], ref['bones']))
+        if ref['shape_keys']:
+            if facts['morph_targets_total'] < ref['shape_keys']:
+                result['failures'].append(
+                    'SHAPE KEYS SHORT: %d targets < %d source keys'
+                    % (facts['morph_targets_total'], ref['shape_keys']))
+        if ref['armature_parents']:
+            bad = hierarchy_mismatches_per_skin(facts,
+                                                ref['armature_parents'])
+            if bad:
+                result['failures'].append(
+                    'HIERARCHY: %d joints have wrong parents, e.g. %s'
+                    % (len(bad), bad[0]))
+                result['hierarchy_mismatch_count'] = len(bad)
+        elif ref['bone_parents']:
+            bad = hierarchy_mismatches(facts, ref['bone_parents'])
+            if bad:
+                result['failures'].append(
+                    'HIERARCHY: %d joints have wrong parents, e.g. %s'
+                    % (len(bad), bad[0]))
+                result['hierarchy_mismatch_count'] = len(bad)
+    # --- texture completeness (2026-12-05 extension) ---
+    try:
+        bin_data = parse_glb_bin(path)
+    except Exception:
+        bin_data = b''
+    tf = texture_facts(g, bin_data)
+    tex_res = {
+        'images': len(tf['images']),
+        'textures': len(tf['textures']),
+        'materials': len(tf['materials']),
+        'materials_with_basecolor': sum(
+            1 for r in tf['materials'] if r['baseColor'] is not None),
+        'referenced_images': len(tf['referenced_images']),
+        'stub_images': [r['name'] for r in tf['images'] if r['stub']],
+        'status': 'NOT CHECKED (no source given)',
+    }
+    result['textures'] = tex_res
+    for ti in tf['bad_textures']:
+        result['failures'].append(
+            'TEXTURE: texture %d has no valid image source' % ti)
+    for ii in sorted(tf['referenced_images']):
+        if ii < len(tf['images']) and tf['images'][ii]['stub']:
+            result['failures'].append(
+                'STUB IMAGE: image %d (%s) is a placeholder but is '
+                'referenced as a texture' % (ii, tf['images'][ii]['name']))
+    if source:
+        tex = ref.get('tex')
+        if tex is None:
+            tex_res['status'] = 'UNVERIFIED'
+            result['warnings'].append(
+                'TEXTURES UNVERIFIED: source inventory records no '
+                'materials/images')
+        else:
+            tex_res['status'] = 'CHECKED'
+            tex_res['source_images'] = len(tex['images'])
+            if tex.get('partners'):
+                tex_res['blend_partners'] = sorted(tex['partners'])
+            glb_by_norm = {}
+            for idx, r in enumerate(tf['images']):
+                if norm_img(r['name']):
+                    glb_by_norm.setdefault(norm_img(r['name']), idx)
+                # The exporter channel-packs paired maps into ONE
+                # image named '<A>-<B>' (metallic + roughness is the
+                # standard pair). Both source maps ARE in the export,
+                # in separate channels — register the merged image
+                # under each constituent name as well, or the census
+                # reports a loss that never happened.
+                if '-' in r['name']:
+                    for part in r['name'].split('-'):
+                        if norm_img(part):
+                            glb_by_norm.setdefault(norm_img(part), idx)
+            named = len(glb_by_norm)
+            if tf['images'] and named * 2 < len(tf['images']):
+                # GLB image names unusable: fall back to raw counts.
+                if len(tf['images']) < len(tex['images']):
+                    result['failures'].append(
+                        'TEXTURES MISSING: source carries %d images, '
+                        'export has %d (image names unusable for '
+                        'per-image matching)'
+                        % (len(tex['images']), len(tf['images'])))
+                    tex_res['missing_images'] = ['<count-only check>']
+            else:
+                missing = [w for w in sorted(tex['images'])
+                           if w not in glb_by_norm]
+                if missing:
+                    result['failures'].append(
+                        'TEXTURES MISSING: %d source image(s) absent '
+                        'from export, e.g. %s'
+                        % (len(missing), missing[0]))
+                    tex_res['missing_images'] = missing
+                unref = [w for w in sorted(tex['images'])
+                         if glb_by_norm.get(w) is not None
+                         and glb_by_norm[w] not in tf['referenced_images']]
+                if unref:
+                    result['failures'].append(
+                        'TEXTURES UNREFERENCED: %d source image(s) '
+                        'embedded but used by no material, e.g. %s'
+                        % (len(unref), unref[0]))
+                    tex_res['unreferenced_images'] = unref
+            def img_name(idx):
+                if idx is None or idx >= len(tf['images']):
+                    return None
+                return norm_img(tf['images'][idx]['name'])
+            glb_mats = {norm_mat(r['name']): r for r in tf['materials']}
+            mat_bad = []
+            for mname, want in sorted(tex['materials'].items()):
+                row = glb_mats.get(mname)
+                if row is None:
+                    mat_bad.append('%s: material absent from export'
+                                   % mname)
+                    continue
+                if row['baseColor'] is None:
+                    mat_bad.append('%s: no diffuse texture in export'
+                                   % mname)
+                    continue
+                if want['image']:
+                    if 'emiss' in want['image']:
+                        if img_name(row['emissive']) != want['image']:
+                            mat_bad.append(
+                                '%s: source emissive %s not carried in '
+                                'the emissive slot'
+                                % (mname, want['image']))
+                    elif img_name(row['baseColor']) != want['image']:
+                        mat_bad.append(
+                            '%s: diffuse is %s, source carries %s'
+                            % (mname, img_name(row['baseColor']),
+                               want['image']))
+                if want['normal'] and want['normal'] != want['image']:
+                    if img_name(row['normal']) != want['normal']:
+                        mat_bad.append(
+                            '%s: normal is %s, source carries %s'
+                            % (mname, img_name(row['normal']),
+                               want['normal']))
+            if mat_bad:
+                result['failures'].append(
+                    'MATERIAL TEXTURES: %d source material(s) lost '
+                    'their maps, e.g. %s' % (len(mat_bad), mat_bad[0]))
+                tex_res['material_failures'] = mat_bad
+    if do_validator:
+        val = run_validator(path)
+        result['validator'] = val
+        if val.get('ran') and val.get('errors', 0) > 0:
+            result['failures'].append(
+                'KHRONOS VALIDATOR: %d errors' % val['errors'])
+        elif not val.get('ran'):
+            result['failures'].append(
+                'KHRONOS VALIDATOR DID NOT RUN: %s' % val.get('reason'))
+    result['verdict'] = 'FAIL' if result['failures'] else 'PASS'
+    return result
+
+
+def main():
+    args = sys.argv[1:]
+    path = args[0]
+    source = report = None
+    do_validator = True
+    i = 1
+    while i < len(args):
+        if args[i] == '--source':
+            source = args[i + 1]; i += 2
+        elif args[i] == '--report':
+            report = args[i + 1]; i += 2
+        elif args[i] == '--no-validator':
+            do_validator = False; i += 1
+        else:
+            i += 1
+    res = gate(path, source, do_validator)
+    text = json.dumps(res, indent=1)
+    if report:
+        with open(report, 'w') as f:
+            f.write(text)
+    print(text)
+    sys.exit(0 if res['verdict'] == 'PASS' else 3)
+
+
+if __name__ == '__main__':
+    main()

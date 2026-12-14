@@ -135,29 +135,87 @@ jobs:
           echo "textures unpacked: $(find work/textures -type f | wc -l) files"
           du -sh work/textures
 
-      - name: Cache Blender ${{ env.BLENDER_VERSION }}
+      # Cache the TARBALL, not the install dir, and save it explicitly
+      # with if: always() below: actions/cache's implicit post-save is
+      # skipped when the job fails (run 49363525324), so run
+      # 49365792947 had no cache, re-downloaded, and died exit 3 —
+      # download.blender.org bot-blocks runners (403) and the
+      # kernel.org mirror 404s for 5.0.1. Berkeley + Clarkson mirrors
+      # verified serving the exact tarball 2026-12-14.
+      - name: Restore cached Blender tarball
         id: blender-cache
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
-          path: ~/blender
-          key: blender-${{ env.BLENDER_VERSION }}-linux-x64
+          path: ~/blender-cache
+          key: blender-${{ env.BLENDER_VERSION }}-linux-x64-tarball-v2
 
-      - name: Install Blender ${{ env.BLENDER_VERSION }} headless
-        if: steps.blender-cache.outputs.cache-hit != 'true'
+      - name: Install Blender ${{ env.BLENDER_VERSION }} headless (idempotent)
         run: |
           set -euo pipefail
-          mkdir -p ~/blender
           TAR="blender-${BLENDER_VERSION}-linux-x64.tar.xz"
-          URLS="https://download.blender.org/release/Blender5.0/${TAR}
-          https://mirrors.edge.kernel.org/blender/release/Blender5.0/${TAR}"
-          ok=""
-          for url in $URLS; do
-            echo "trying $url"
-            if curl -fL --retry 3 -o "/tmp/${TAR}" "$url"; then ok=1; break; fi
-          done
-          [ -n "$ok" ] || { echo "FAIL: Blender download failed from all mirrors"; exit 3; }
-          tar -xJf "/tmp/${TAR}" -C ~/blender --strip-components=1
-          rm "/tmp/${TAR}"
+          EXPECTED_SIZE=374154072
+          mkdir -p ~/blender-cache work/logs
+          exec > >(tee work/logs/blender-install.log) 2>&1
+          df -h . ~; ls -la ~/blender-cache || true
+          if [ -x ~/blender/blender ] && \
+             ~/blender/blender --version 2>/dev/null | head -n1 | grep -q "Blender ${BLENDER_VERSION}"; then
+            echo "Blender ${BLENDER_VERSION} already installed and verified — skipping download"
+            exit 0
+          fi
+          TARBALL="$HOME/blender-cache/${TAR}"
+          tarball_ok() {
+            [ -f "$TARBALL" ] && \
+            [ "$(stat -c%s "$TARBALL")" = "$EXPECTED_SIZE" ] && \
+            tar -tJf "$TARBALL" > /dev/null 2>&1
+          }
+          if tarball_ok; then
+            echo "cached tarball verified (size + tar listing)"
+          else
+            rm -f "$TARBALL"
+            URLS="https://mirrors.ocf.berkeley.edu/blender/release/Blender5.0/${TAR}
+            https://mirror.clarkson.edu/blender/release/Blender5.0/${TAR}
+            https://download.blender.org/release/Blender5.0/${TAR}
+            https://mirrors.edge.kernel.org/blender/release/Blender5.0/${TAR}"
+            ok=""
+            for url in $URLS; do
+              echo "trying $url"
+              if curl -fL --retry 5 --retry-all-errors --retry-delay 5 \
+                   --connect-timeout 20 --max-time 900 \
+                   -A "Mozilla/5.0" -o "$TARBALL" "$url" && tarball_ok; then
+                ok=1; echo "downloaded + verified from $url"; break
+              fi
+              echo "mirror failed or tarball invalid: $url"
+              rm -f "$TARBALL"
+            done
+            [ -n "$ok" ] || { echo "FAIL: Blender ${BLENDER_VERSION} download failed from all mirrors"; ls -la ~/blender-cache; df -h .; exit 3; }
+          fi
+          rm -rf ~/blender.tmp ~/blender
+          mkdir -p ~/blender.tmp
+          tar -xJf "$TARBALL" -C ~/blender.tmp --strip-components=1
+          mv ~/blender.tmp ~/blender
+          ls -la ~/blender | head -n 20
+          ~/blender/blender --version | head -n1 | tee /tmp/blender-version.txt
+          grep -q "Blender ${BLENDER_VERSION}" /tmp/blender-version.txt || {
+            echo "FAIL: installed Blender is not ${BLENDER_VERSION} — refusing to downgrade/substitute"; exit 3; }
+
+      - name: Mark Blender tarball cacheable
+        id: tarball-check
+        if: always()
+        run: |
+          TAR="blender-${BLENDER_VERSION}-linux-x64.tar.xz"
+          if [ -f "$HOME/blender-cache/${TAR}" ] && \
+             [ "$(stat -c%s "$HOME/blender-cache/${TAR}")" = "374154072" ]; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Save Blender tarball to cache (even if later steps fail)
+        if: always() && steps.blender-cache.outputs.cache-hit != 'true' && steps.tarball-check.outputs.ok == 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: ~/blender-cache
+          key: blender-${{ env.BLENDER_VERSION }}-linux-x64-tarball-v2
 
       - name: Blender runtime deps + version check
         run: |
@@ -165,7 +223,9 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq libgl1 libegl1 libxkbcommon0 libsm6 \
             libxfixes3 libxi6 libxrender1 libxxf86vm1 > /dev/null
-          ~/blender/blender --version
+          ~/blender/blender --version | head -n1
+          ~/blender/blender --version | head -n1 | grep -q "Blender ${BLENDER_VERSION}" || {
+            echo "FAIL: Blender version mismatch, expected ${BLENDER_VERSION}"; exit 3; }
 
       - name: Relink textures on working copy (if textures given)
         if: inputs.textures_parts != ''

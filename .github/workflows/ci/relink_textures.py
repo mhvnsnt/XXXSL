@@ -28,9 +28,19 @@
 #     texture, no degradation);
 #   multi-tile (or single non-1001 tile) -> keep TILED, filepath AND
 #     filepath_raw carry the literal <UDIM> placeholder the exporter
-#     substitutes correctly, and pack() the tiles into the working
-#     blend as a belt-and-braces copy.
-# Counts are reported loud: de_udim / udim_kept / packed_now.
+#     substitutes correctly.
+# NEVER PACK A UDIM (fixed 2026-12-14 after Shadowheart run #6):
+# fix-3 pack()ed kept tiles; prep then direct-wired packed UDIMs
+# into Principled slots and export crashed x7 "UDIM packed images
+# are not supported for export" + AssertionError. Exporter source
+# (encode_image.py __encode_from_image_tile): tile bytes are read
+# from filepath_raw with <UDIM> substituted; a packed tile whose
+# file is not on disk yields b'' -> empty image -> crash. So a
+# packed TILED image is UNPACKED here: exact packed bytes per tile
+# written under <working blend dir>/udim_unpacked/<image>/, packed
+# data cleared, placeholder repointed at those files. Packed
+# non-UDIM images are still left alone (exporter reads those).
+# Counts are reported loud: de_udim / udim_kept / unpacked_now.
 #
 # FAIL RULE (fixed 2026-12-14 after Shadowheart run 49363525324):
 # only images actually USED by material node trees of mesh objects in
@@ -194,6 +204,70 @@ def apply_normalize(img, tiles):
     return action
 
 
+def is_packed(img):
+    return getattr(img, "packed_file", None) is not None or bool(
+        getattr(img, "packed_files", None))
+
+
+def write_packed_tiles(img, unpack_root):
+    """Write a packed UDIM image's exact tile bytes to disk.
+    Returns [(tile_number, path)]. Duck-typed: img.packed_files[]
+    with .filepath/.tile_number/.packed_file.data (Blender 5.0), or
+    a lone img.packed_file.data for a single packed tile."""
+    folder = os.path.join(
+        unpack_root,
+        re.sub(r"[^A-Za-z0-9._-]+", "_", img.name))
+    written = []
+    packed_files = list(getattr(img, "packed_files", None) or [])
+    if packed_files:
+        os.makedirs(folder, exist_ok=True)
+        for pf in packed_files:
+            base = os.path.basename(
+                (getattr(pf, "filepath", "") or "").replace("\\", "/"))
+            m = TILE_RE.search(base)
+            tile = getattr(pf, "tile_number", None) or (
+                int(m.group(1)) if m else 1001)
+            if not base:
+                base = "%s_%d.png" % (stem_of(img.name), tile)
+            path = os.path.join(folder, base)
+            with open(path, "wb") as fh:
+                fh.write(pf.packed_file.data)
+            written.append((int(tile), path))
+    elif getattr(img, "packed_file", None) is not None:
+        base = norm_name(img.filepath) or img.name
+        m = TILE_RE.search(base)
+        tile = int(m.group(1)) if m else 1001
+        if not m:
+            stem, ext = os.path.splitext(base)
+            base = "%s_%d%s" % (stem, tile, ext or ".png")
+        os.makedirs(folder, exist_ok=True)
+        path = os.path.join(folder, base)
+        with open(path, "wb") as fh:
+            fh.write(img.packed_file.data)
+        written.append((tile, path))
+    return sorted(written)
+
+
+def clear_packed(img, final_path, source):
+    """Clear packed data, then restore the final filepath: Blender's
+    unpack() resets filepath to //textures/<name> (verified 5.0.1),
+    which may not be where the exact tile bytes were written."""
+    try:
+        img.unpack()
+    except Exception:  # noqa: BLE001 - guard in prep re-checks
+        pass
+    img.source = source
+    img.filepath = final_path
+    try:
+        img.filepath_raw = final_path
+    except Exception:  # noqa: BLE001 - filepath already set
+        pass
+    try:
+        img.reload()
+    except Exception:  # noqa: BLE001 - caller reports via entry
+        pass
+
+
 def path_exists(filepath):
     """Existence check that understands <UDIM> placeholders."""
     if not filepath:
@@ -247,10 +321,21 @@ def main(argv):
     used = collect_used_images(bpy.data.objects)
     report = {"relinked": [], "used_missing": [], "warnings": [],
               "already_ok": [], "packed": [], "de_udim": [],
-              "udim_kept": [], "packed_now": []}
+              "udim_kept": [], "unpacked_now": []}
+    unpack_root = os.path.join(
+        os.path.dirname(os.path.abspath(out_blend)), "udim_unpacked")
 
     def normalize(img, entry):
-        """UDIM-normalize a resolved image; record + print loud."""
+        """UDIM-normalize a resolved image; record + print loud.
+        A packed UDIM is unpacked exact-bytes to udim_unpacked/
+        first (run #6: packed UDIM crashes the exporter)."""
+        if normalize_decision(getattr(img, "source", ""),
+                              getattr(img, "filepath", ""),
+                              [(1001, "")]) is None:
+            return
+        packed_tiles = []
+        if is_packed(img):
+            packed_tiles = write_packed_tiles(img, unpack_root)
         tiles = tile_files(img.filepath, index)
         own = bpy.path.abspath(img.filepath)
         m = TILE_RE.search(os.path.basename(own))
@@ -261,9 +346,20 @@ def main(argv):
             tiles = [(t, own if t == num else p) for t, p in tiles]
             if num not in [t for t, _ in tiles]:
                 tiles = sorted(tiles + [(num, own)])
+        if packed_tiles:
+            # Packed bytes are the source floor; they win over any
+            # same-pattern disk copy.
+            tiles = packed_tiles
         action = apply_normalize(img, tiles)
         if action is None:
             return
+        if packed_tiles:
+            clear_packed(img, img.filepath, img.source)
+            entry["unpacked_tiles"] = [p for _, p in packed_tiles]
+            report["unpacked_now"].append(entry)
+            print(f"UNPACKED {img.name}: {len(packed_tiles)} packed "
+                  f"UDIM tile(s) -> {img.filepath} "
+                  "(packed UDIM crashes exporter, run #6)")
         entry["udim_action"] = action
         entry["tiles"] = [t for t, _ in tiles]
         entry["final_filepath"] = img.filepath
@@ -275,15 +371,6 @@ def main(argv):
             report["udim_kept"].append(entry)
             print(f"UDIM-KEPT {img.name}: tiles "
                   f"{[t for t, _ in tiles]} -> {img.filepath}")
-            try:
-                img.pack()
-                report["packed_now"].append(entry)
-                print(f"PACKED {img.name} into working blend")
-            except Exception as exc:  # noqa: BLE001 - placeholder
-                # path still lets the exporter load tiles from disk
-                entry["pack_error"] = str(exc)
-                print(f"WARNING pack failed {img.name}: {exc} "
-                      "(<UDIM> placeholder path still set)")
 
     for img in bpy.data.images:
         users = used.get(img.name, [])
@@ -291,10 +378,10 @@ def main(argv):
                  "used_by": [list(u) for u in users]}
         if img.packed_file is not None:
             report["packed"].append(entry)
-            # Packed TILED images still hit the exporter's unhappy
-            # path load of filepath_raw; normalize the placeholder.
-            if img.filepath:
-                normalize(img, entry)
+            # Packed TILED images crash the exporter (run #6);
+            # normalize unpacks them exact-bytes. Packed non-UDIM
+            # images are left alone inside normalize.
+            normalize(img, entry)
             continue
         if is_special(img):
             entry["reason"] = "special datablock (Render Result/Viewer)"
@@ -349,7 +436,7 @@ def main(argv):
           f"packed={len(report['packed'])} "
           f"de_udim={len(report['de_udim'])} "
           f"udim_kept={len(report['udim_kept'])} "
-          f"packed_now={len(report['packed_now'])} "
+          f"unpacked_now={len(report['unpacked_now'])} "
           f"warnings={len(report['warnings'])} "
           f"used_missing={len(report['used_missing'])}")
     if report_path:

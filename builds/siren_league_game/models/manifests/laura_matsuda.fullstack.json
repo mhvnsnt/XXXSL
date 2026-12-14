@@ -1,0 +1,316 @@
+{
+ "slug": "laura_matsuda",
+ "char_id": "laura",
+ "verdict": "FAIL",
+ "class": "structural",
+ "checks": {
+  "physics_wired": {
+   "status": "pass",
+   "detail": "2/2 chains carry Daldri-method measured values"
+  },
+  "pinned_bones": {
+   "status": "pass",
+   "detail": "0 pinned bones over 1501 ticks (pelvis path 36.81 m)",
+   "count": 0
+  },
+  "stretch_audit": {
+   "status": "fail",
+   "detail": "max bone-length deviation 57.56% \u2014 exporter-era damage class"
+  },
+  "pose_fidelity": {
+   "status": "fail",
+   "detail": "95 bones on the broken-transfer list: fight/getup upperarm_l (79 deg, bridge); fight/getup lowerarm_l (58 deg, bridge); fight/getup hand_l (44 deg, bridge); fight/getup upperarm_r (119 deg, bridge); fight/getup lowerarm_r (51 deg, bridge); fight/getup hand_r (44 deg, bridge)",
+   "broken_count": 95
+  },
+  "correctives_active": {
+   "status": "na",
+   "detail": "no joint-encoded correctives in her source"
+  },
+  "softbody_zones": {
+   "status": "pass",
+   "detail": "2 SquishyFX zones from her own skin weights"
+  },
+  "cloth_chains": {
+   "status": "na",
+   "detail": "no cloth bones in her source"
+  },
+  "measurement_traceability": {
+   "status": "fail",
+   "detail": "mass 31.4 kg measured from her mesh (game-scaled; raw 31.4 kg); segments table:dempster_winter; chains measured:bake \u2014 OUTSIDE sanity band (volume measure flagged in her inventory)"
+  }
+ },
+ "measurement_inventory": {
+  "height_m": 1.4827,
+  "height_source": "GLB body-mesh bounding-box height (mesh wins over the skeleton estimate)",
+  "height_glb_skeleton_m": 1.3338,
+  "height_glb_mesh_m": 1.4827,
+  "height_native_model_measured_m": null,
+  "height_discrepancy_cm": 14.9,
+  "model_scale": 1.0,
+  "height_game_scaled_m": 1.4827,
+  "segment_lengths": {
+   "thigh_l": 0.3834,
+   "thigh_r": 0.3834,
+   "shank_l": 0.3755,
+   "shank_r": 0.3755,
+   "foot_l": 0.1099,
+   "foot_r": 0.1099,
+   "upper_arm_l": 0.1858,
+   "upper_arm_r": 0.1858,
+   "forearm_l": 0.2152,
+   "forearm_r": 0.2152,
+   "hand_l": 0.088,
+   "hand_r": 0.088,
+   "trunk_pelvis": 0.1159,
+   "trunk_lower": 0.1092,
+   "trunk_upper": 0.1319,
+   "trunk_chest": 0.1735,
+   "neck": 0.0336,
+   "head": 0.0336
+  },
+  "segment_lengths_source": "rest-skeleton distances via her retarget profile role map (retarget_profile)",
+  "role_map": {
+   "ball_l": "DEF-toe.L",
+   "ball_r": "DEF-toe.R",
+   "Head": "Head",
+   "calf_l": "calf_l",
+   "calf_r": "calf_r",
+   "clavicle_l": "clavicle_l",
+   "clavicle_r": "clavicle_r",
+   "foot_l": "foot_l",
+   "foot_r": "foot_r",
+   "hand_l": "hand_l",
+   "hand_r": "hand_r",
+   "index_01_l": "index_01_l",
+   "index_01_r": "index_01_r",
+   "index_02_l": "index_02_l",
+   "index_02_r": "index_02_r",
+   "index_03_l": "index_03_l",
+   "index_03_r": "index_03_r",
+   "lowerarm_l": "lowerarm_l",
+   "lowerarm_r": "lowerarm_r",
+   "middle_01_l": "middle_01_l",
+   "middle_01_r": "middle_01_r",
+   "middle_02_l": "middle_02_l",
+   "middle_02_r": "middle_02_r",
+   "middle_03_l": "middle_03_l",
+   "middle_03_r": "middle_03_r",
+   "neck_01": "neck_01",
+   "pelvis": "pelvis",
+   "pinky_01_l": "pinky_01_l",
+   "pinky_01_r": "pinky_01_r",
+   "pinky_02_l": "pinky_02_l",
+   "pinky_02_r": "pinky_02_r",
+   "pinky_03_l": "pinky_03_l",
+   "pinky_03_r": "pinky_03_r",
+   "ring_01_l": "ring_01_l",
+   "ring_01_r": "ring_01_r",
+   "ring_02_l": "ring_02_l",
+   "ring_02_r": "ring_02_r",
+   "ring_03_l": "ring_03_l",
+   "ring_03_r": "ring_03_r",
+   "spine_01": "spine_01",
+   "spine_02": "spine_02",
+   "spine_03": "spine_03",
+   "thigh_l": "thigh_l",
+   "thigh_r": "thigh_r",
+   "thumb_01_l": "thumb_01_l",
+   "thumb_01_r": "thumb_01_r",
+   "thumb_02_l": "thumb_02_l",
+   "thumb_02_r": "thumb_02_r",
+   "thumb_03_l": "thumb_03_l",
+   "thumb_03_r": "thumb_03_r",
+   "upperarm_l": "upperarm_l",
+   "upperarm_r": "upperarm_r"
+  },
+  "total_mass_kg": 31.41,
+  "total_volume_m3": 0.02991,
+  "mass_method": "signed-tetrahedron volume of her body mesh(es) x 1050 kg/m^3 (reference:density_1050)",
+  "body_mesh_choice": "node 'Body ' (mesh 'Body') only; Eyes, brows/lashes, Hair, Mouth, Tongue, Bracelet, Pants, Top, Socks, Shoes excluded",
+  "body_mesh_nodes": [
+   "Body "
+  ],
+  "total_mass_game_scaled_kg": 31.41,
+  "segment_masses": {
+   "head": {
+    "mass_kg": 2.18,
+    "fraction": 0.0694,
+    "source": "table:dempster_winter"
+   },
+   "trunk": {
+    "mass_kg": 13.651,
+    "fraction": 0.4346,
+    "source": "table:dempster_winter"
+   },
+   "upper_arm_l": {
+    "mass_kg": 0.851,
+    "fraction": 0.0271,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "upper_arm_r": {
+    "mass_kg": 0.851,
+    "fraction": 0.0271,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "forearm_l": {
+    "mass_kg": 0.509,
+    "fraction": 0.0162,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "forearm_r": {
+    "mass_kg": 0.509,
+    "fraction": 0.0162,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "hand_l": {
+    "mass_kg": 0.192,
+    "fraction": 0.0061,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "hand_r": {
+    "mass_kg": 0.192,
+    "fraction": 0.0061,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "thigh_l": {
+    "mass_kg": 4.448,
+    "fraction": 0.1416,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "thigh_r": {
+    "mass_kg": 4.448,
+    "fraction": 0.1416,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "shank_l": {
+    "mass_kg": 1.36,
+    "fraction": 0.0433,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "shank_r": {
+    "mass_kg": 1.36,
+    "fraction": 0.0433,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "foot_l": {
+    "mass_kg": 0.43,
+    "fraction": 0.0137,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "foot_r": {
+    "mass_kg": 0.43,
+    "fraction": 0.0137,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   }
+  },
+  "segment_masses_source": "table:dempster_winter \u2014 Winter, Biomechanics and Motor Control of Human Movement, from Dempster 1955 (TABLE fractions x her measured total mass)",
+  "chain_inventory": {
+   "DEF-breast.L": {
+    "kind": "soft",
+    "class": "soft",
+    "bone_count": 1,
+    "bones": [
+     "DEF-breast.L"
+    ],
+    "total_length_m": 0.0,
+    "mass_kg": 1.35854,
+    "l_com_m": 0.04,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 5.0,
+     "damp": 0.1,
+     "max_deg": 0.0,
+     "max_rad": 0.0
+    }
+   },
+   "DEF-breast.R": {
+    "kind": "soft",
+    "class": "soft",
+    "bone_count": 1,
+    "bones": [
+     "DEF-breast.R"
+    ],
+    "total_length_m": 0.0,
+    "mass_kg": 2.71635,
+    "l_com_m": 0.04,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 5.0,
+     "damp": 0.1,
+     "max_deg": 0.0,
+     "max_rad": 0.0
+    }
+   }
+  },
+  "soft_zone_volumes": {
+   "breast_l": {
+    "volume_m3": 0.000593,
+    "volume_l": 0.593,
+    "depth_m": 0.0591,
+    "zone_vertices": 745,
+    "zone_triangles": 1400,
+    "method": "mesh_weighted_prism_estimate",
+    "note": "ESTIMATE derived from her mesh (skin-weight prism), not an exact volume",
+    "anchor_bones": [
+     "DEF-breast.L"
+    ]
+   },
+   "breast_r": {
+    "volume_m3": 0.000585,
+    "volume_l": 0.585,
+    "depth_m": 0.0589,
+    "zone_vertices": 744,
+    "zone_triangles": 1394,
+    "method": "mesh_weighted_prism_estimate",
+    "note": "ESTIMATE derived from her mesh (skin-weight prism), not an exact volume",
+    "anchor_bones": [
+     "DEF-breast.R"
+    ]
+   },
+   "belly": {
+    "volume_m3": 0.007368,
+    "volume_l": 7.368,
+    "depth_m": 0.0843,
+    "zone_vertices": 816,
+    "zone_triangles": 1610,
+    "method": "mesh_weighted_prism_estimate",
+    "note": "ESTIMATE derived from her mesh (skin-weight prism), not an exact volume",
+    "anchor_bones": [
+     "spine_02",
+     "spine_01"
+    ]
+   }
+  },
+  "joint_ranges": {
+   "corrective_encoded": {},
+   "corrective_source": "measured:corrective_names (league/data/corrective_profiles.json)",
+   "anatomical_rom_table": {
+    "knee_flexion_deg": 140.0,
+    "elbow_flexion_deg": 149.0,
+    "neck_deg": 57.0,
+    "head_deg": 69.0,
+    "spine_segment_deg": 49.0,
+    "source": "table:anatomical_rom",
+    "citation": "AAOS/Dempster anatomical ROM as used by NaturalMotion (natural_motion.gd constants)"
+   }
+  },
+  "flags": [
+   "total_mass_kg 31.4 outside sanity band 35-160 kg (flagged, not fudged)",
+   "height discrepancy 14.9 cm between GLB skeleton estimate (1.334 m) and authoritative mesh height (1.483 m)"
+  ],
+  "generated_by": "league/tools/gen_measurement_inventory.py",
+  "date": "2026-12-05"
+ }
+}

@@ -1,0 +1,470 @@
+{
+ "slug": "hsien_ko",
+ "char_id": "hsien_ko",
+ "verdict": "FAIL",
+ "class": "structural",
+ "checks": {
+  "physics_wired": {
+   "status": "pass",
+   "detail": "15/15 chains carry Daldri-method measured values"
+  },
+  "pinned_bones": {
+   "status": "pass",
+   "detail": "0 pinned bones over 1501 ticks (pelvis path 36.41 m)",
+   "count": 0
+  },
+  "stretch_audit": {
+   "status": "fail",
+   "detail": "max bone-length deviation 6373.42% \u2014 exporter-era damage class"
+  },
+  "pose_fidelity": {
+   "status": "fail",
+   "detail": "no pose-fidelity audit on file (models/manifests/hsien_ko.posefidelity.json)"
+  },
+  "correctives_active": {
+   "status": "na",
+   "detail": "no joint-encoded correctives in her source"
+  },
+  "softbody_zones": {
+   "status": "pass",
+   "detail": "4 SquishyFX zones from her own skin weights"
+  },
+  "cloth_chains": {
+   "status": "pass",
+   "detail": "9 cloth chains simulated (of 52 cloth bones in source)"
+  },
+  "measurement_traceability": {
+   "status": "pass",
+   "detail": "mass 37.5 kg measured from her mesh (game-scaled; raw 22.6 kg); segments table:dempster_winter; chains measured:bake"
+  }
+ },
+ "measurement_inventory": {
+  "height_m": 1.3143,
+  "height_source": "GLB body-mesh bounding-box height (mesh wins over the skeleton estimate)",
+  "height_glb_skeleton_m": 1.1763,
+  "height_glb_mesh_m": 1.3143,
+  "height_native_model_measured_m": null,
+  "height_discrepancy_cm": 13.8,
+  "model_scale": 1.185,
+  "height_game_scaled_m": 1.5574,
+  "segment_lengths": {
+   "thigh_l": 0.3442,
+   "thigh_r": 0.3442,
+   "shank_l": 0.3331,
+   "shank_r": 0.3331,
+   "foot_l": 0.045,
+   "foot_r": 0.045,
+   "upper_arm_l": 0.2097,
+   "upper_arm_r": 0.2097,
+   "forearm_l": 0.2091,
+   "forearm_r": 0.2091,
+   "hand_l": 0.0626,
+   "hand_r": 0.0626,
+   "trunk_pelvis": 0.0117,
+   "trunk_lower": 0.0618,
+   "trunk_upper": 0.0594,
+   "trunk_chest": 0.2332,
+   "neck": 0.0288,
+   "head": 0.0288
+  },
+  "segment_lengths_source": "rest-skeleton distances via her retarget profile role map (retarget_profile)",
+  "role_map": {
+   "Head": "ValveBiped.Bip01_Head",
+   "calf_l": "ValveBiped.Bip01_L_Calf",
+   "clavicle_l": "ValveBiped.Bip01_L_Clavicle",
+   "thumb_01_l": "ValveBiped.Bip01_L_Finger0",
+   "thumb_02_l": "ValveBiped.Bip01_L_Finger01",
+   "thumb_03_l": "ValveBiped.Bip01_L_Finger02",
+   "index_01_l": "ValveBiped.Bip01_L_Finger1",
+   "index_02_l": "ValveBiped.Bip01_L_Finger11",
+   "index_03_l": "ValveBiped.Bip01_L_Finger12",
+   "middle_01_l": "ValveBiped.Bip01_L_Finger2",
+   "middle_02_l": "ValveBiped.Bip01_L_Finger21",
+   "middle_03_l": "ValveBiped.Bip01_L_Finger22",
+   "ring_01_l": "ValveBiped.Bip01_L_Finger3",
+   "ring_02_l": "ValveBiped.Bip01_L_Finger31",
+   "ring_03_l": "ValveBiped.Bip01_L_Finger32",
+   "pinky_01_l": "ValveBiped.Bip01_L_Finger4",
+   "pinky_02_l": "ValveBiped.Bip01_L_Finger41",
+   "pinky_03_l": "ValveBiped.Bip01_L_Finger42",
+   "foot_l": "ValveBiped.Bip01_L_Foot",
+   "lowerarm_l": "ValveBiped.Bip01_L_Forearm",
+   "hand_l": "ValveBiped.Bip01_L_Hand",
+   "thigh_l": "ValveBiped.Bip01_L_Thigh",
+   "ball_l": "ValveBiped.Bip01_L_Toe0",
+   "upperarm_l": "ValveBiped.Bip01_L_UpperArm",
+   "neck_01": "ValveBiped.Bip01_Neck",
+   "pelvis": "ValveBiped.Bip01_Pelvis",
+   "calf_r": "ValveBiped.Bip01_R_Calf",
+   "clavicle_r": "ValveBiped.Bip01_R_Clavicle",
+   "thumb_01_r": "ValveBiped.Bip01_R_Finger0",
+   "thumb_02_r": "ValveBiped.Bip01_R_Finger01",
+   "thumb_03_r": "ValveBiped.Bip01_R_Finger02",
+   "index_01_r": "ValveBiped.Bip01_R_Finger1",
+   "index_02_r": "ValveBiped.Bip01_R_Finger11",
+   "index_03_r": "ValveBiped.Bip01_R_Finger12",
+   "middle_01_r": "ValveBiped.Bip01_R_Finger2",
+   "middle_02_r": "ValveBiped.Bip01_R_Finger21",
+   "middle_03_r": "ValveBiped.Bip01_R_Finger22",
+   "ring_01_r": "ValveBiped.Bip01_R_Finger3",
+   "ring_02_r": "ValveBiped.Bip01_R_Finger31",
+   "ring_03_r": "ValveBiped.Bip01_R_Finger32",
+   "pinky_01_r": "ValveBiped.Bip01_R_Finger4",
+   "pinky_02_r": "ValveBiped.Bip01_R_Finger41",
+   "pinky_03_r": "ValveBiped.Bip01_R_Finger42",
+   "foot_r": "ValveBiped.Bip01_R_Foot",
+   "lowerarm_r": "ValveBiped.Bip01_R_Forearm",
+   "hand_r": "ValveBiped.Bip01_R_Hand",
+   "thigh_r": "ValveBiped.Bip01_R_Thigh",
+   "ball_r": "ValveBiped.Bip01_R_Toe0",
+   "upperarm_r": "ValveBiped.Bip01_R_UpperArm",
+   "spine_01": "ValveBiped.Bip01_Spine",
+   "spine_02": "ValveBiped.Bip01_Spine1",
+   "spine_03": "ValveBiped.Bip01_Spine2"
+  },
+  "total_mass_kg": 22.55,
+  "total_volume_m3": 0.02148,
+  "mass_method": "signed-tetrahedron volume of her body mesh(es) x 1050 kg/m^3 (reference:density_1050)",
+  "body_mesh_choice": "nodes 'LeiLei' (body) + 'Foot_L'/'Foot_R' (her feet ship as separate meshes on the body skin); Eyes, Hair, Toenails, 'blank' copy and all Outfit-skin meshes excluded",
+  "body_mesh_nodes": [
+   "LeiLei",
+   "Foot_L",
+   "Foot_R"
+  ],
+  "total_mass_game_scaled_kg": 37.52,
+  "segment_masses": {
+   "head": {
+    "mass_kg": 1.565,
+    "fraction": 0.0694,
+    "source": "table:dempster_winter"
+   },
+   "trunk": {
+    "mass_kg": 9.801,
+    "fraction": 0.4346,
+    "source": "table:dempster_winter"
+   },
+   "upper_arm_l": {
+    "mass_kg": 0.611,
+    "fraction": 0.0271,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "upper_arm_r": {
+    "mass_kg": 0.611,
+    "fraction": 0.0271,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "forearm_l": {
+    "mass_kg": 0.365,
+    "fraction": 0.0162,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "forearm_r": {
+    "mass_kg": 0.365,
+    "fraction": 0.0162,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "hand_l": {
+    "mass_kg": 0.138,
+    "fraction": 0.0061,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "hand_r": {
+    "mass_kg": 0.138,
+    "fraction": 0.0061,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "thigh_l": {
+    "mass_kg": 3.193,
+    "fraction": 0.1416,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "thigh_r": {
+    "mass_kg": 3.193,
+    "fraction": 0.1416,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "shank_l": {
+    "mass_kg": 0.976,
+    "fraction": 0.0433,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "shank_r": {
+    "mass_kg": 0.976,
+    "fraction": 0.0433,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "foot_l": {
+    "mass_kg": 0.309,
+    "fraction": 0.0137,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "foot_r": {
+    "mass_kg": 0.309,
+    "fraction": 0.0137,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   }
+  },
+  "segment_masses_source": "table:dempster_winter \u2014 Winter, Biomechanics and Motor Control of Human Movement, from Dempster 1955 (TABLE fractions x her measured total mass)",
+  "chain_inventory": {
+   "Butt_Root.L": {
+    "kind": "soft",
+    "class": "soft",
+    "bone_count": 2,
+    "bones": [
+     "Butt_Root.L",
+     "Butt.L"
+    ],
+    "total_length_m": 0.0,
+    "mass_kg": 0.12053,
+    "l_com_m": 0.0,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 5.0,
+     "damp": 0.1,
+     "max_deg": 359.93,
+     "max_rad": 6.282
+    }
+   },
+   "Butt_Root.R": {
+    "kind": "soft",
+    "class": "soft",
+    "bone_count": 2,
+    "bones": [
+     "Butt_Root.R",
+     "Butt.R"
+    ],
+    "total_length_m": 0.0,
+    "mass_kg": 0.12452,
+    "l_com_m": 0.0,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 5.0,
+     "damp": 0.1,
+     "max_deg": 359.93,
+     "max_rad": 6.282
+    }
+   },
+   "Skirt Back 00.L": {
+    "kind": "chain",
+    "class": "cloth",
+    "bone_count": null,
+    "bones": null,
+    "total_length_m": 0.5734,
+    "mass_kg": "pending_bake",
+    "mass_source": "pending_bake"
+   },
+   "Skirt Back 00.R": {
+    "kind": "chain",
+    "class": "cloth",
+    "bone_count": null,
+    "bones": null,
+    "total_length_m": 0.5734,
+    "mass_kg": "pending_bake",
+    "mass_source": "pending_bake"
+   },
+   "Skirt Front 00.L": {
+    "kind": "chain",
+    "class": "cloth",
+    "bone_count": null,
+    "bones": null,
+    "total_length_m": 0.6279,
+    "mass_kg": "pending_bake",
+    "mass_source": "pending_bake"
+   },
+   "Skirt Front 00.R": {
+    "kind": "chain",
+    "class": "cloth",
+    "bone_count": null,
+    "bones": null,
+    "total_length_m": 0.6279,
+    "mass_kg": "pending_bake",
+    "mass_source": "pending_bake"
+   },
+   "Skirt Frot Middle 00": {
+    "kind": "chain",
+    "class": "cloth",
+    "bone_count": null,
+    "bones": null,
+    "total_length_m": 0.6267,
+    "mass_kg": "pending_bake",
+    "mass_source": "pending_bake"
+   },
+   "Skirt Root": {
+    "kind": "soft",
+    "class": "cloth",
+    "bone_count": 1,
+    "bones": [
+     "Skirt Root"
+    ],
+    "total_length_m": 0.0,
+    "mass_kg": 1.07048,
+    "l_com_m": 0.04,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 5.0,
+     "damp": 0.1,
+     "max_deg": 0.0,
+     "max_rad": 0.0
+    }
+   },
+   "Skirt Side 00.L": {
+    "kind": "chain",
+    "class": "cloth",
+    "bone_count": null,
+    "bones": null,
+    "total_length_m": 0.5842,
+    "mass_kg": "pending_bake",
+    "mass_source": "pending_bake"
+   },
+   "Skirt Side 00.R": {
+    "kind": "chain",
+    "class": "cloth",
+    "bone_count": null,
+    "bones": null,
+    "total_length_m": 0.5842,
+    "mass_kg": "pending_bake",
+    "mass_source": "pending_bake"
+   },
+   "hair ctr": {
+    "kind": "soft",
+    "class": "hair",
+    "bone_count": 1,
+    "bones": [
+     "hair ctr"
+    ],
+    "total_length_m": 0.0,
+    "mass_kg": 0.22613,
+    "l_com_m": 0.04,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 5.0,
+     "damp": 0.1,
+     "max_deg": 0.0,
+     "max_rad": 0.0
+    }
+   },
+   "lPectoral_Root": {
+    "kind": "soft",
+    "class": "soft",
+    "bone_count": 2,
+    "bones": [
+     "lPectoral_Root",
+     "lPectoral"
+    ],
+    "total_length_m": 0.0,
+    "mass_kg": 0.71812,
+    "l_com_m": 0.0,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 5.0,
+     "damp": 0.1,
+     "max_deg": 359.97,
+     "max_rad": 6.2826
+    }
+   },
+   "rPectoral_Root": {
+    "kind": "soft",
+    "class": "soft",
+    "bone_count": 2,
+    "bones": [
+     "rPectoral_Root",
+     "rPectoral"
+    ],
+    "total_length_m": 0.0,
+    "mass_kg": 0.74311,
+    "l_com_m": 0.0,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 5.0,
+     "damp": 0.1,
+     "max_deg": 359.94,
+     "max_rad": 6.2821
+    }
+   },
+   "ribbon left 1a": {
+    "kind": "chain",
+    "class": "cloth",
+    "bone_count": 2,
+    "bones": [
+     "ribbon left 1a",
+     "ribbon left 1b"
+    ],
+    "total_length_m": 0.125,
+    "mass_kg": 4.45988,
+    "l_com_m": 0.1487,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 5.0,
+     "damp": 0.1,
+     "max_deg": 209.47,
+     "max_rad": 3.6559
+    }
+   },
+   "ribbon right 1a": {
+    "kind": "chain",
+    "class": "cloth",
+    "bone_count": 2,
+    "bones": [
+     "ribbon right 1a",
+     "ribbon right 1b"
+    ],
+    "total_length_m": 0.125,
+    "mass_kg": 4.46092,
+    "l_com_m": 0.1487,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 5.0,
+     "damp": 0.1,
+     "max_deg": 209.47,
+     "max_rad": 3.6559
+    }
+   }
+  },
+  "soft_zone_volumes": {
+   "belly": {
+    "volume_m3": 0.004163,
+    "volume_l": 4.163,
+    "depth_m": 0.0722,
+    "zone_vertices": 660,
+    "zone_triangles": 1250,
+    "method": "mesh_weighted_prism_estimate",
+    "note": "ESTIMATE derived from her mesh (skin-weight prism), not an exact volume",
+    "anchor_bones": [
+     "ValveBiped.Bip01_Spine1",
+     "ValveBiped.Bip01_Spine"
+    ]
+   }
+  },
+  "joint_ranges": {
+   "corrective_encoded": {},
+   "corrective_source": "measured:corrective_names (league/data/corrective_profiles.json)",
+   "anatomical_rom_table": {
+    "knee_flexion_deg": 140.0,
+    "elbow_flexion_deg": 149.0,
+    "neck_deg": 57.0,
+    "head_deg": 69.0,
+    "spine_segment_deg": 49.0,
+    "source": "table:anatomical_rom",
+    "citation": "AAOS/Dempster anatomical ROM as used by NaturalMotion (natural_motion.gd constants)"
+   }
+  },
+  "flags": [
+   "total_mass_kg 22.6 outside sanity band 35-160 kg (flagged, not fudged)",
+   "height discrepancy 13.8 cm between GLB skeleton estimate (1.176 m) and authoritative mesh height (1.314 m)"
+  ],
+  "generated_by": "league/tools/gen_measurement_inventory.py",
+  "date": "2026-12-05"
+ }
+}

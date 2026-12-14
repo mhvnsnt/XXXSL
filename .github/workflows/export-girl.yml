@@ -171,30 +171,39 @@ jobs:
         if: inputs.textures_parts != ''
         run: |
           set -euo pipefail
+          mkdir -p work/logs
           WORK="work/${GIRL}_working.blend"
+          # pipefail keeps Blender's exit code through tee; log +
+          # JSON report upload as artifact even on failure (run
+          # 49363525324 failed here with names only in admin logs).
           ~/blender/blender -b "$BLEND" \
             --python .github/workflows/ci/relink_textures.py -- \
-            "$PWD/work/textures" "$PWD/$WORK"
+            "$PWD/work/textures" "$PWD/$WORK" \
+            "$PWD/work/logs/relink-report.json" \
+            2>&1 | tee work/logs/relink.log
           echo "BLEND=$WORK" >> "$GITHUB_ENV"
 
       - name: Export with locked Khronos preset (no fallbacks)
         run: |
           set -euo pipefail
-          mkdir -p work/out "$MODELS/manifests"
+          mkdir -p work/out work/logs "$MODELS/manifests"
           ~/blender/blender -b "$BLEND" \
             --python "$TOOLS/export_girl_standard.py" -- \
             "$PWD/work/out/${GIRL}.glb" \
-            "$PWD/$MODELS/manifests/${GIRL}.source.json"
+            "$PWD/$MODELS/manifests/${GIRL}.source.json" \
+            2>&1 | tee work/logs/export.log
           ls -la work/out/
           sha256sum "work/out/${GIRL}.glb"
 
       - name: Gate (Khronos validator + counts in==out, loud FAIL)
         run: |
           set -euo pipefail
+          mkdir -p work/logs
           chmod +x "$TOOLS"/vendor/gltf_validator-*/gltf_validator || true
           python3 "$TOOLS/gate_glb.py" "work/out/${GIRL}.glb" \
             --source "$MODELS/manifests/${GIRL}.source.json" \
-            --report "$MODELS/manifests/${GIRL}.gate.json"
+            --report "$MODELS/manifests/${GIRL}.gate.json" \
+            2>&1 | tee work/logs/gate.log
           cat "$MODELS/manifests/${GIRL}.gate.json"
 
       - name: Chunk GLB (20 MB parts + MANIFEST, self-verified)
@@ -213,6 +222,18 @@ jobs:
           name: export-${{ inputs.girl }}
           path: |
             work/out/${{ inputs.girl }}.glb
+            builds/siren_league_game/models/manifests/${{ inputs.girl }}.source.json
+            builds/siren_league_game/models/manifests/${{ inputs.girl }}.gate.json
+          if-no-files-found: warn
+          retention-days: 30
+
+      - name: Upload log artifact (always, even on failure)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: export-${{ inputs.girl }}-logs
+          path: |
+            work/logs/**
             builds/siren_league_game/models/manifests/${{ inputs.girl }}.source.json
             builds/siren_league_game/models/manifests/${{ inputs.girl }}.gate.json
           if-no-files-found: warn

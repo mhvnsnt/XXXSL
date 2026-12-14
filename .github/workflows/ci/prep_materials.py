@@ -97,6 +97,36 @@
 # material with genuinely no diffuse-class/unclassified image
 # anywhere in its tree is still left as authored, loud —
 # diffuse is never invented from an opacity/normal map.
+#
+# LINKED-CHAIN + OUTPUT + SLOT REPLACEMENT (Shadowheart run
+# #10, 2026-12-14): gate FAIL same class (eyes_n missing;
+# bra/edge/eyemoisture/lace/panties/stockings/tear no diffuse;
+# head diffuse=lips AND normal=lips vs source headd/headn;
+# validator 0 errors). Verified gaps in fix 8: (1) diffuse
+# rescue replacement required candidate stem == material stem
+# exactly, but lowercase attached forms core to headd/headn
+# (unknown class), never equal to head — Lips survived;
+# (2) Base Color chain pick could be an opacity/alpha map
+# (stockings/lace/edge class) and rescue still required stem
+# equality, so the ranked diffuse candidate never wired;
+# (3) Normal slot already wired TEX_IMAGE->Normal Map was
+# accepted without validating the image (Lips as normal,
+# EyesN variant while exact paired eyes_n sat in tree);
+# (4) repaired Principled was never checked against the
+# Material Output chain — a Principled the output never
+# reaches (mix/group/transparent output) exports no diffuse
+# no matter how well prep wires it. Fixes: stem matching
+# tolerates one trailing role letter (headd~head, eyesn~eyes);
+# diffuse rescue fires whenever current pick is overlay or
+# known non-diffuse, or a stem-matched candidate beats a
+# non-stem current pick; normal wiring is validated and
+# replaced by the paired/stem normal candidate; Material
+# Output Surface is wired direct to the best repaired
+# Principled when its chain reaches none (or only one with
+# no Base Color texture while another carries one), original
+# output chain left disconnected, loud. Bra/panties/tear
+# still ship no diffuse map: left solid-color, loud — gate
+# decision separate, diffuse never invented.
 import json
 import os
 import re
@@ -270,6 +300,70 @@ def _is_overlay(name):
         w in joined for w in OVERLAY_TOKENS if len(w) >= 5)
 
 
+def stem_match_core(core, mat_core):
+    """Pure: cores match allowing one trailing role letter on
+    either side (run #10: headd~head, headn~head, eyesn~eyes;
+    exact equality missed every lowercase attached form)."""
+    if not core or not mat_core:
+        return False
+    if core == mat_core:
+        return True
+    for a, b in ((core, mat_core), (mat_core, core)):
+        if len(a) == len(b) + 1 and a.startswith(b) \
+                and a[-1] in "dnra":
+            return True
+    return False
+
+
+def name_stem_matches(name, material_name):
+    return stem_match_core(_stem_core(name),
+                           _stem_core(material_name))
+
+
+def diffuse_rescue_needed(current, candidate, material_name):
+    """Pure (run #10): wire ranked candidate over current Base
+    Color pick when there is no pick, the pick is overlay or
+    known non-diffuse (opacity chain pick on stockings/lace),
+    or a stem-matched candidate beats a non-stem pick
+    (Lips -> headd). A stem-matched current diffuse is kept."""
+    if not candidate or candidate == current:
+        return False
+    if not current:
+        return True
+    if _is_overlay(current) or classify_map_role(current) not in (
+            "diffuse", "unknown"):
+        return True
+    return name_stem_matches(candidate, material_name) and \
+        not name_stem_matches(current, material_name)
+
+
+def normal_replace_needed(current, candidate, material_name,
+                          diffuse_name=None):
+    """Pure (run #10): replace current Normal image with the
+    paired/stem candidate when current is overlay, known
+    non-normal, the exact paired form of the diffuse
+    (eyesd -> eyes_n beats an EyesN variant already wired),
+    or a stem-matched candidate beats a non-stem current
+    (Lips -> headn)."""
+    if not candidate or candidate == current:
+        return False
+    if not current:
+        return True
+    if _is_overlay(current) or classify_map_role(current) not in (
+            "normal", "unknown"):
+        return True
+    if diffuse_name and normal_candidate(
+            diffuse_name, [candidate]) == candidate:
+        return True
+    cand_stem = name_stem_matches(candidate, material_name) or \
+        (diffuse_name and stem_match_core(
+            _stem_core(candidate), _stem_core(diffuse_name)))
+    cur_stem = name_stem_matches(current, material_name) or \
+        (diffuse_name and stem_match_core(
+            _stem_core(current), _stem_core(diffuse_name)))
+    return bool(cand_stem and not cur_stem)
+
+
 def choose_diffuse_candidate(names, material_name=None):
     """Pure: ranked diffuse pick. Known roughness/normal/alpha/
     other maps are NEVER invented into Base Color (run #8:
@@ -285,7 +379,7 @@ def choose_diffuse_candidate(names, material_name=None):
         if role not in ("diffuse", "unknown"):
             continue
         core = _stem_core(name)
-        stem_match = bool(mat_core) and core == mat_core
+        stem_match = stem_match_core(core, mat_core)
         stem_overlap = bool(mat_core) and bool(core) and (
             core.endswith(mat_core) or mat_core.endswith(core))
         score = (stem_match, stem_overlap, not _is_overlay(name),
@@ -310,10 +404,8 @@ def choose_normal_candidate(names, material_name=None,
     cores.discard("")
     for name in normals:
         core = _stem_core(name)
-        # strip normal suffix residue: eyesn->eyes, headn->head
-        core = re.sub(r"(normal|nm|n)$", "", core)
-        if core and any(core == c or core.endswith(c)
-                        or c.endswith(core) for c in cores):
+        if any(stem_match_core(core, c) or core.endswith(c)
+               or c.endswith(core) for c in cores):
             return name
     return normals[0] if len(normals) == 1 else None
 
@@ -418,6 +510,38 @@ def new_tex_node(tree, image, ref_node=None):
             tree.links.new(vec.links[0].from_socket,
                            node.inputs["Vector"])
     return node
+
+
+def output_reached_principleds(tree):
+    """Principled nodes reachable backward from Material Output
+    Surface (through mix/group chains). Run #10: a repaired
+    Principled the output never reaches exports no diffuse."""
+    reached, visited, stack = [], set(), []
+    for node in tree.nodes:
+        if node.type == "OUTPUT_MATERIAL":
+            surf = node.inputs.get("Surface") \
+                if hasattr(node.inputs, "get") else None
+            if surf is not None:
+                stack += [link.from_node for link in surf.links]
+    while stack:
+        nd = stack.pop()
+        if nd is None or id(nd) in visited:
+            continue
+        visited.add(id(nd))
+        if nd.type == "BSDF_PRINCIPLED":
+            reached.append(nd)
+        if nd.type == "GROUP" and getattr(nd, "node_tree", None):
+            stack.extend(nd.node_tree.nodes)
+        for inp in nd.inputs:
+            for link in inp.links:
+                stack.append(link.from_node)
+    return reached
+
+
+def _principled_has_basecolor(pr):
+    inp = pr.inputs.get("Base Color") \
+        if hasattr(pr.inputs, "get") else None
+    return bool(inp is not None and inp.links)
 
 
 def repair_material(mat, report):
@@ -540,15 +664,14 @@ def repair_material(mat, report):
                 pool.remove(candidate)
                 candidate = choose_diffuse_candidate(pool,
                                                      mat.name)
-            rescue = None
-            if not name:
-                rescue = candidate
-            elif candidate and candidate != name and \
-                    _stem_core(candidate) == _stem_core(mat.name) \
-                    and (_is_overlay(name) or
-                         classify_map_role(name) not in
-                         ("diffuse", "unknown")):
-                rescue = candidate
+            # Run #10: rescue also fires over a linked chain
+            # whose pick is overlay/known non-diffuse (opacity
+            # pick on stockings/lace/edge) and when a
+            # stem-matched candidate (headd~head) beats a
+            # non-stem pick (Lips) — exact stem equality in
+            # fix 8 let both survive.
+            rescue = candidate if diffuse_rescue_needed(
+                name, candidate, mat.name) else None
             if not name and not rescue:
                 entry["repairs"].append(
                     "Base Color: no diffuse-class texture anywhere "
@@ -582,24 +705,55 @@ def repair_material(mat, report):
                 continue
             inp = pr.inputs[slot]
             ok = False
+            ok_name = None
             if inp.links and inp.links[0].from_node.type == \
                     "NORMAL_MAP":
                 nm = inp.links[0].from_node
                 col = nm.inputs.get("Color")
-                ok = bool(col and col.links and
-                          col.links[0].from_node.type == "TEX_IMAGE")
-            if ok:
-                continue
+                if col and col.links and \
+                        col.links[0].from_node.type == "TEX_IMAGE":
+                    ok = True
+                    img = col.links[0].from_node.image
+                    ok_name = img.name if img else None
             name, tex, head = slot_pick(pr, slot)
-            if name and classify_map_role(name) not in (
-                    "normal", "unknown"):
-                # chain pick is a bump/height/etc map, not the
+            if slot == "Normal":
+                # Run #10: already-wired Normal Map was accepted
+                # unvalidated (Lips as head normal; EyesN variant
+                # while exact paired eyes_n sat in tree and the
+                # gate censused it missing). Always compute the
+                # paired/stem candidate from the whole tree and
+                # replace an overlay/non-normal/non-stem pick.
+                diffuse, _t, _h = slot_pick(pr, "Base Color")
+                pool = {}
+                for node in tree.nodes:
+                    for tn in walk_tex_nodes(node):
+                        pool.setdefault(tn.image.name, tn)
+                candidate = choose_normal_candidate(
+                    list(pool), mat.name, diffuse)
+                current = ok_name or name
+                if candidate and normal_replace_needed(
+                        current, candidate, mat.name, diffuse):
+                    if wirable(candidate, entry, slot):
+                        entry["repairs"].append(
+                            "%s: current pick %s replaced by "
+                            "paired/stem normal %s (run #10)"
+                            % (slot, current, candidate))
+                        name = candidate
+                        tex = pool.get(candidate)
+                        ok = False
+                    else:
+                        continue
+                elif ok:
+                    continue
+            elif ok:
+                continue
+            if name and (classify_map_role(name) not in (
+                    "normal", "unknown") or _is_overlay(name)):
+                # chain pick is a bump/overlay/etc map, not the
                 # normal map; wiring it as Normal would degrade
                 name, tex = None, None
             if not name and slot == "Normal":
                 diffuse, _t, _h = slot_pick(pr, "Base Color")
-                # whole-tree pool (run #9: eyes_n sat outside the
-                # Principled slot census / underscore pairing)
                 pool = {}
                 for node in tree.nodes:
                     for tn in walk_tex_nodes(node):
@@ -634,6 +788,36 @@ def repair_material(mat, report):
                 % (slot,
                    ">".join(chain_types(head)) if head else "paired",
                    name, strength))
+    # Output wiring (run #10): exporter gathers the Principled
+    # reachable from Material Output. If that chain reaches
+    # none (mix/group/transparent output on DAZ clothing /
+    # eyemoisture class), or only one with no Base Color
+    # texture while another repaired Principled carries one,
+    # wire the best Principled direct to output; original
+    # output chain stays in tree, disconnected, loud.
+    outputs = [n for n in tree.nodes
+               if n.type == "OUTPUT_MATERIAL"
+               and n.inputs.get("Surface") is not None]
+    if outputs and principleds:
+        reached = output_reached_principleds(tree)
+        best = next((p for p in principleds
+                     if _principled_has_basecolor(p)),
+                    principleds[0])
+        if not reached or (best not in reached and
+                           _principled_has_basecolor(best) and
+                           not any(_principled_has_basecolor(p)
+                                   for p in reached)):
+            tree.links.new(best.outputs["BSDF"],
+                           outputs[0].inputs["Surface"])
+            entry["repairs"].append(
+                "Material Output: surface chain reached %s; "
+                "wired repaired Principled (Base Color %s) "
+                "direct to output, original chain disconnected "
+                "(run #10)"
+                % ("no Principled" if not reached else
+                   "only Principled(s) without Base Color texture",
+                   "wired" if _principled_has_basecolor(best)
+                   else "solid-color, no diffuse map in source"))
     report["materials"].append(entry)
     for line in entry["repairs"] + entry["clamps"]:
         print("PREP %s: %s" % (mat.name, line))

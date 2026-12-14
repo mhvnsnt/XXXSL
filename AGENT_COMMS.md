@@ -495,3 +495,64 @@ manifest.json), RENDERHUB_QUEUE.md items 25-29 marked DONE 2026-12-12.
 Next queue item 30 Meena (zaap) — check already-owned first (Dec 9
 landings included Meena/Mukta/Gymbo/Bimbo Lips per board notes).
 Board unchanged by claims alone (overall ~45%).
+
+## 2026-12-13 — RenderHub daily freebies lane start + finish (queue 32, 33, 35, 36, 37)
+
+Lane start ~11:11 CST: daily RenderHub free run. Queue, comms and
+canonical board read fresh from origin/main (overall ~45%).
+Collection standard: free only, default-capable Genesis-base packs,
+no statues, licences recorded never a gate.
+
+Already owned, verified in My Downloads first, 0 slots spent:
+item 30 Meena (landed 2026-12-08), item 31 Mukta (landed
+2026-12-09), item 34 Gymbo Female Bodybuilder Morph (landed
+2026-12-08/09). Item 43 Bimbo Lips also already landed 2026-12-09.
+
+Lane finish: 5/5 slots spent, all FREE on their own pages, nothing
+bought, My Downloads 55 -> 60, daily limit reached after the 5th.
+All Extended Use License (IP Restricted), recorded only. All
+Genesis-base morph/character packs (morph .dsf on Genesis base),
+default-capable, none standalone statues; anatomy comes from the
+Genesis base body, packs ship morphs (Icelynn/Ximena also skin).
+
+- Queue 32 Thelma Character Morph for G9 (flaunts3d) — FREE,
+  `renderhub-thelma-character-morph-g9`, 749,941 B,
+  sha256 e479f18e...b435, zip verified (26 entries, testzip clean).
+  Picture: https://www.renderhub.com/content/flaunts3d/thelma-character-morph-for-g9/galleries/1/0b0c5d40beed8cba2d6a4c1ee97e3c35.jpg
+- Queue 33 Tall One Character Morph for G8F and 8.1F
+  (AshenPortfolio) — FREE, `renderhub-tall-one-character-morph-g8f`,
+  864,929 B, sha256 91d690ab...155, zip verified (31 entries).
+  Picture: https://www.renderhub.com/content/ashenportfolio/tall-one-character-morph-for-g8f-and-8-1f/galleries/1/a8d2a24eaafb9a5be8b9b4f8ac9c0b0f.jpg
+- Queue 35 KK Mini Morph Genesis 8F (melovephoto) — FREE,
+  `renderhub-kk-mini-morph-g8f`, 366,668 B, sha256 29f844c6...eef,
+  zip verified (15 entries).
+  Picture: https://www.renderhub.com/content/melovephoto/kk-mini-morph-full-body-morph/galleries/1/6a02ca2b5fb6ee05d4d8d7b35ee8f7d6.jpg
+- Queue 36 Icelynn for Genesis 8 Female (Kusmana) — FREE,
+  `renderhub-icelynn-genesis-8-female`, 24,901,405 B,
+  sha256 47b51b1a...6a, zip verified (76 entries), 8 chunks staged.
+  Picture: https://www.renderhub.com/content/kusmana/icelynn-for-genesis-8-female/galleries/1/d4f5cd2e60a4ee1bc2d48b56c48bfde4.jpg
+- Queue 37 Ximena Azura for Genesis 8 Female (Kusmana) — FREE,
+  `renderhub-ximena-azura-genesis-8-female`, 37,142,548 B,
+  sha256 6497bd9c...59, zip verified (83 entries), 11 chunks staged.
+  Picture: https://www.renderhub.com/content/kusmana/ximena-azura-for-genesis-8-female-1/galleries/1/8dfe97bb3e07c34e26f7c9f0bba8dbb8.jpg
+
+Exact state: claimed and staged verified in durable workspace
+(goal hidden_files/renderhub-2026-12-13/, ZIPs + base64 chunks +
+manifests + updated queue/comms drafts), NOT yet in repo main.
+Repo landing needs the user's one go-ahead for the direct-push
+route (a repo safety check in this run blocked git work in the
+local checkout; the connector route would need ~6 approval taps
+for 85 MB of chunks, against the no-tap-spam rule). Next real
+claim item 38 Emma (Henrika). Board unchanged by claims alone
+(overall ~45%).
+
+## 2026-12-13 21:02 CST — disk-offload sweep: Dec 13 five LANDED
+Correction to the entry above: the five claims (Thelma, Tall One,
+KK Mini, Icelynn, Ximena Azura) are now landed in main under
+binaries-pieces/binaries-pieces/renderhub-* (base64 chunks +
+manifest.json, chunk reassembly sha256 verified against each
+manifest before landing), per the user's standing landing
+go-ahead for free claims (2026-12-13). No approval taps used.
+RENDERHUB_QUEUE.md items 30-37 and 43 marked accordingly.
+Local staging copies removed after origin/main verification.
+Board unchanged by claims alone (overall ~45%).

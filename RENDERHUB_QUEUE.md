@@ -27,7 +27,7 @@ Auto-run approved by user 2026-12-03 — daily cron `renderhub-daily-freebies` a
 > Gaze) were claimed FREE on 2026-12-10 — see AGENT_COMMS for landing
 > state per pack; Lagertha licence Personal Use Only recorded, NOT
 > league-blocked (user ruling Dec 10: licences don't decide
-> inclusion). **2026-12-12 run: items 25-29 claimed FREE and landed (dForce Sexy Top G9, Activist Shirt Textures Set 1, Small Sunglasses, CyberGlasses G9, DNM Swaninocence G9 Makeup); daily cap hit at 5, next item 30 Meena.** **Dani Vega DONE 2026-12-11 under her own name, never Lucia,**
+> inclusion). **2026-12-12 run: items 25-29 claimed FREE and landed (dForce Sexy Top G9, Activist Shirt Textures Set 1, Small Sunglasses, CyberGlasses G9, DNM Swaninocence G9 Makeup); daily cap hit at 5, next item 30 Meena.** **2026-12-13 run: items 30, 31, 34 already owned (0 slots); items 32, 33, 35, 36, 37 claimed FREE (5/5 slots, My Downloads 55 -> 60, daily cap reached), ZIPs verified, chunks/manifests landed in main 2026-12-13; next real claim item 38 Emma.** **Dani Vega DONE 2026-12-11 under her own name, never Lucia,**
 > with items 21-24 (Sexy Pleated Swimsuit, Trainee Outfit, London
 > Streetwear, Kathy Tai Chi) claimed the same day; all five landed
 > in repo commit e0639f57 by batched direct push. Free only; nothing bought without explicit buy words.
@@ -61,20 +61,20 @@ Auto-run approved by user 2026-12-03 — daily cron `renderhub-daily-freebies` a
 27. [x] (claimed 2026-12-12, landed) Small Sunglasses (Hyxod)
 28. [x] (claimed 2026-12-12, landed) CyberGlasses (mbit)
 29. [x] (claimed 2026-12-12, landed) DNM Swaninocence G9 Makeup
-30. [ ] Meena (zaap)
-31. [ ] Mukta (zaap)
-32. [ ] Thelma Character Morph (Flaunts3D)
-33. [ ] Tall One Character Morph (AshenPortfolio)
-34. [ ] Gymbo Female Bodybuilder Morph
-35. [ ] KK Mini Morph
-36. [ ] Icelynn (Kusmana)
-37. [ ] Ximena Azura (Kusmana)
+30. [x] (already owned, landed 2026-12-08; verified in My Downloads 2026-12-13, no slot spent) Meena (zaap)
+31. [x] (already owned, landed 2026-12-09; verified in My Downloads 2026-12-13, no slot spent) Mukta (zaap)
+32. [x] (claimed 2026-12-13 FREE, claimed FREE, landed 2026-12-13) Thelma Character Morph (Flaunts3D)
+33. [x] (claimed 2026-12-13 FREE, claimed FREE, landed 2026-12-13) Tall One Character Morph (AshenPortfolio)
+34. [x] (already owned, landed 2026-12-08/09; verified in My Downloads 2026-12-13, no slot spent) Gymbo Female Bodybuilder Morph
+35. [x] (claimed 2026-12-13 FREE, claimed FREE, landed 2026-12-13) KK Mini Morph
+36. [x] (claimed 2026-12-13 FREE, claimed FREE, landed 2026-12-13) Icelynn (Kusmana)
+37. [x] (claimed 2026-12-13 FREE, claimed FREE, landed 2026-12-13) Ximena Azura (Kusmana)
 38. [ ] Emma (Henrika)
 39. [ ] Naya
 40. [ ] VFox Harley for Genesis 8 Female (VFoxGames — the FREE one)
 41. [ ] VFox Delphine G9 (VFoxGames)
 42. [ ] Nadine for Genesis 9 (CaramelDream3D)
-43. [ ] Bimbo Lips Morph for G9 (XR71 — tool, not a character)
+43. [x] (already owned, landed 2026-12-09; no slot spent) Bimbo Lips Morph for G9 (XR71 — tool, not a character)
 44. [ ] SCH Demo Freebie — standalone G9 hair (Sensualspirit)
 45. [ ] Zero Gravity Alien for Genesis 9 (Henrika)
 46. [ ] Genesis 9 Female TopA2 (tobi999)

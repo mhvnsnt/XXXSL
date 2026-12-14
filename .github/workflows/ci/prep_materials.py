@@ -70,6 +70,33 @@
 # tile file exists; a single existing tile de-UDIMs to that exact
 # file; missing tiles fail loud in prep naming them. Guard: no
 # tile-incomplete TILED image reachable from Base Color.
+#
+# DIFFUSE RANKING + WHOLE-TREE RESCUE (Shadowheart run #9,
+# 2026-12-14): export SUCCEEDED (731,870,956 B, 517 joints,
+# 3,486 morphs, validator 0 errors); gate FAIL only on eyes_n
+# missing + 8 materials with no diffuse in export (bra-1,
+# edge-3, eyemoisture left-1, lace-1, panties-1,
+# stockings_garters-2, tear-1, shadowheart head diffuse=lips
+# vs source headd). Prep evidence: Body diffuse picked
+# GenitalsColor over BodyD, duplicate Head material picked
+# Lips.png — first diffuse-class in tree order, no ranking.
+# Package evidence (shadowheart.json): bra/panties/tear ship
+# NO diffuse map (opacity/normal/bump/metallicity only);
+# stockings ship Stockings Essential_Garters_Base.png; lace/
+# edge-class DAZ materials carry albedo-variation maps inside
+# group trees the Principled-path rescue never searched (it
+# only censused Principled slot inputs). Fixes: diffuse
+# candidates RANKED (material-stem match first: Body->BodyD,
+# Head->HeadD; makeup/overlay names Lips/Blush/Liner/Mask/
+# Genitals* never beat a stem-matched diffuse); Principled
+# diffuse rescue searches the WHOLE material tree incl. groups;
+# classify gains contains-rules (OpacityCutout=alpha,
+# AlbedoVariation=diffuse, LipsRoughnessMakeup=roughness,
+# _Base=diffuse); eyes_n paired-normal gains underscore form
+# (eyesd->eyes_n) + whole-tree normal-class fallback. A
+# material with genuinely no diffuse-class/unclassified image
+# anywhere in its tree is still left as authored, loud —
+# diffuse is never invented from an opacity/normal map.
 import json
 import os
 import re
@@ -117,12 +144,25 @@ def normal_candidate(diffuse_name, image_names):
                   diffuse_name, flags=re.I)
     cands = []
     if stem.endswith(("d", "D")):
-        cands.append(stem[:-1] + "n")
-    cands += [stem + "_n", stem + "n", stem + "_normal"]
+        # eyesd -> eyesn AND eyes_n (run #9: eyes_n shipped,
+        # pairing only tried the attached form and missed it)
+        cands += [stem[:-1] + "n", stem[:-1] + "_n",
+                  stem[:-1] + "N"]
+    cands += [stem + "_n", stem + "n", stem + "_normal",
+              stem + "Normal"]
     by_lower = {n.lower(): n for n in image_names}
     for c in cands:
         if c.lower() in by_lower:
             return by_lower[c.lower()]
+    # normalized fallback: eyes_n == eyesn == EyesN
+    def norm(s):
+        s = re.sub(r"\.(png|jpe?g|tga|dds|bmp|webp|tiff?)$", "",
+                   s, flags=re.I)
+        return re.sub(r"[^a-z0-9]", "", s.lower())
+    by_norm = {norm(n): n for n in image_names}
+    for c in cands:
+        if norm(c) in by_norm:
+            return by_norm[norm(c)]
     return None
 
 
@@ -132,8 +172,8 @@ ROLE_TOKENS = {
     "normal": {"n", "nm", "norm", "normal", "normalmap"},
     "alpha": {"a", "alpha", "opacity", "transparent",
               "transparency"},
-    "diffuse": {"d", "d2", "albedo", "basecolor", "diffuse",
-                "color", "colour", "cm"},
+    "diffuse": {"d", "d2", "albedo", "basecolor", "base",
+                "diffuse", "color", "colour", "cm"},
     "other": {"sss", "height", "bump", "displacement", "metallic",
               "metallicity", "metalness", "specular", "specularity",
               "translucency", "ao", "occlusion", "mask", "emission",
@@ -166,22 +206,116 @@ def classify_map_role(name):
             if any(joined.endswith(w) for w in words
                    if len(w) >= 4 or w == "sss"):
                 return role
+        # contains forms (run #9): OpacityCutout01_Thin is an
+        # alpha map, AlbedoVariation01_Light_Thin is diffuse,
+        # LipsRoughnessMakeup is roughness — role word buried
+        # mid-name, last token says nothing. Non-diffuse first
+        # so a buried opacity/roughness never reads diffuse.
+        for role in ("alpha", "roughness", "normal", "other",
+                     "diffuse"):
+            if any(w in joined for w in ROLE_TOKENS[role]
+                   if len(w) >= 5):
+                return role
     if len(stem) >= 2 and stem[-1] in ROLE_SUFFIX \
             and stem[-2].islower():
         return ROLE_SUFFIX[stem[-1]]
     return "unknown"
 
 
-def choose_diffuse_candidate(names):
-    """Pure: first diffuse-class name, else first unclassified,
-    else None. Known roughness/normal/alpha/other maps are NEVER
-    invented into Base Color (run #8: Xi Yue_Rh as diffuse)."""
+# Makeup/overlay maps: real diffuse-class images, but they are
+# a layer over the base diffuse, never the base itself when a
+# stem-matched diffuse exists (run #9: Lips beat HeadD on the
+# duplicate Head material, GenitalsColor beat BodyD on Body).
+OVERLAY_TOKENS = {"lips", "blush", "liner", "makeup", "genitals",
+                  "mask", "shadow", "shadows", "eyeliner",
+                  "eyeshadow", "tattoo", "decal", "overlay"}
+
+
+def _stem_core(name):
+    """Pure: normalized core of a material/image name with role
+    suffixes stripped. BodyD->body, GenitalsColor->genitals,
+    Shadowheart Body->body, bra-1->bra, Head.001->head."""
+    stem = re.sub(r"\.(png|jpe?g|tga|dds|bmp|webp|tiff?|exr|hdr)$",
+                  "", name or "", flags=re.I)
+    stem = re.sub(r"[._]<UDIM>$", "", stem, flags=re.I)
+    stem = re.sub(r"[._]1\d{3}$", "", stem)
+    stem = re.sub(r"\.\d+$", "", stem)          # Head.001
+    stem = re.sub(r"[-_ ]\d+$", "", stem)       # bra-1
+    tokens = [t.lower() for t in re.split(r"[^A-Za-z0-9]+", stem)
+              if t]
+    # drop leading owner/brand tokens that are not the part name
+    while len(tokens) > 1 and tokens[0] in (
+            "shadowheart", "su", "g9", "genesis9", "bl9", "gen9f"):
+        tokens.pop(0)
+    joined = "".join(tokens)
+    for suffix in ("basecolor", "albedo", "diffuse", "color",
+                   "colour", "base", "cm"):
+        if joined.endswith(suffix) and len(joined) > len(suffix):
+            joined = joined[:-len(suffix)]
+            break
+    else:
+        # capital-suffix DAZ form only: BodyD, ArmsD (not 'head')
+        raw = re.sub(r"[^A-Za-z0-9]", "", stem)
+        if len(raw) >= 2 and raw[-1] in ROLE_SUFFIX \
+                and raw[-2].islower():
+            joined = joined[:-1]
+    return joined
+
+
+def _is_overlay(name):
+    tokens = {t.lower() for t in
+              re.split(r"[^A-Za-z0-9]+", name or "") if t}
+    joined = re.sub(r"[^a-z]", "", (name or "").lower())
+    return bool(tokens & OVERLAY_TOKENS) or any(
+        w in joined for w in OVERLAY_TOKENS if len(w) >= 5)
+
+
+def choose_diffuse_candidate(names, material_name=None):
+    """Pure: ranked diffuse pick. Known roughness/normal/alpha/
+    other maps are NEVER invented into Base Color (run #8:
+    Xi Yue_Rh as diffuse). Ranking (run #9): material-stem
+    match first (Body->BodyD over GenitalsColor, Head->HeadD
+    over Lips), then non-overlay, then diffuse-class over
+    unclassified; original order breaks ties."""
     names = list(names)
-    for want in ("diffuse", "unknown"):
-        for name in names:
-            if classify_map_role(name) == want:
-                return name
-    return None
+    mat_core = _stem_core(material_name) if material_name else ""
+    best, best_score = None, None
+    for idx, name in enumerate(names):
+        role = classify_map_role(name)
+        if role not in ("diffuse", "unknown"):
+            continue
+        core = _stem_core(name)
+        stem_match = bool(mat_core) and core == mat_core
+        stem_overlap = bool(mat_core) and bool(core) and (
+            core.endswith(mat_core) or mat_core.endswith(core))
+        score = (stem_match, stem_overlap, not _is_overlay(name),
+                 role == "diffuse", -idx)
+        if best_score is None or score > best_score:
+            best, best_score = name, score
+    return best
+
+
+def choose_normal_candidate(names, material_name=None,
+                            diffuse_name=None):
+    """Pure: paired normal for the diffuse pick first (eyesd ->
+    eyes_n, run #9), else normal-class image whose stem overlaps
+    the material/diffuse stem, else a sole normal-class image."""
+    names = list(names)
+    paired = normal_candidate(diffuse_name, names)
+    if paired:
+        return paired
+    normals = [n for n in names
+               if classify_map_role(n) == "normal"]
+    cores = {_stem_core(material_name), _stem_core(diffuse_name)}
+    cores.discard("")
+    for name in normals:
+        core = _stem_core(name)
+        # strip normal suffix residue: eyesn->eyes, headn->head
+        core = re.sub(r"(normal|nm|n)$", "", core)
+        if core and any(core == c or core.endswith(c)
+                        or c.endswith(core) for c in cores):
+            return name
+    return normals[0] if len(normals) == 1 else None
 
 
 def walk_tex_nodes(node):
@@ -320,7 +454,8 @@ def repair_material(mat, report):
                 tex_by_name.setdefault(tn.image.name, tn)
         wirable_names = [n for n in tex_by_name
                          if wirable(n, entry, "Base Color")]
-        diffuse_name = choose_diffuse_candidate(wirable_names)
+        diffuse_name = choose_diffuse_candidate(wirable_names,
+                                                mat.name)
         outputs = [n for n in tree.nodes
                    if n.type == "OUTPUT_MATERIAL"]
         if diffuse_name and outputs:
@@ -382,41 +517,64 @@ def repair_material(mat, report):
             entry["repairs"].append(
                 "%s: chain %s -> direct TEX_IMAGE %s"
                 % (slot, ">".join(chain_types(head)), name))
-        # Diffuse rescue: Base Color carries no pick but the
-        # material's other slots hold a diffuse-class image
-        # (eyemoisture/tear: map wired only into Alpha/transparent
-        # branch). Wire that exact image as diffuse too.
-        if "Base Color" in pr.inputs and not is_direct(pr,
-                                                       "Base Color"):
+        # Diffuse rescue: Base Color carries no pick, or carries
+        # an overlay/non-diffuse pick while a stem-matched diffuse
+        # sits in the tree (run #9: bra/lace/panties/stockings/
+        # eyemoisture/tear exported with NO diffuse — rescue only
+        # censused Principled slot inputs, diffuse-class maps
+        # inside group trees were invisible; duplicate Head
+        # exported Lips over HeadD). Search the WHOLE material
+        # tree incl. groups, ranked; wire that exact image.
+        # Run #8 guard stands: known roughness/normal/alpha/other
+        # maps are never invented into Base Color.
+        if "Base Color" in pr.inputs:
             name, _tex, _head = slot_pick(pr, "Base Color")
+            tex_by_name = {}
+            for node in tree.nodes:
+                for tn in walk_tex_nodes(node):
+                    tex_by_name.setdefault(tn.image.name, tn)
+            pool = list(tex_by_name)
+            candidate = choose_diffuse_candidate(pool, mat.name)
+            while candidate and not wirable(candidate, entry,
+                                            "Base Color"):
+                pool.remove(candidate)
+                candidate = choose_diffuse_candidate(pool,
+                                                     mat.name)
+            rescue = None
             if not name:
-                alpha_name, alpha_tex, _ = slot_pick(pr, "Alpha")
-                # Run #8 guard: never invent diffuse from a known
-                # roughness/normal/alpha/other map.
-                rescue = alpha_name if alpha_name and \
-                    classify_map_role(alpha_name) in (
-                        "diffuse", "unknown") else None
-                if not rescue and slot_images:
-                    rescue = choose_diffuse_candidate(
-                        sorted(slot_images))
-                if not rescue and slot_images:
-                    entry["repairs"].append(
-                        "Base Color: no diffuse-class texture in "
-                        "material (maps: %s); diffuse NOT invented "
-                        "(run #8 guard)"
-                        % {n: classify_map_role(n)
-                           for n in sorted(slot_images)})
-                if rescue and wirable(rescue, entry, "Base Color"):
-                    node = new_tex_node(tree,
-                                        bpy.data.images[rescue],
-                                        alpha_tex)
-                    tree.links.new(node.outputs["Color"],
-                                   pr.inputs["Base Color"])
-                    entry["repairs"].append(
-                        "Base Color: no diffuse pick in source "
-                        "chain; wired exact material texture %s "
-                        "direct (transparent-material rescue)"
-                        % rescue)
+                rescue = candidate
+            elif candidate and candidate != name and \
+                    _stem_core(candidate) == _stem_core(mat.name) \
+                    and (_is_overlay(name) or
+                         classify_map_role(name) not in
+                         ("diffuse", "unknown")):
+                rescue = candidate
+            if not name and not rescue:
+                entry["repairs"].append(
+                    "Base Color: no diffuse-class texture anywhere "
+                    "in material tree (maps: %s); diffuse NOT "
+                    "invented (run #8/#9 guard)"
+                    % {n: classify_map_role(n)
+                       for n in sorted(tex_by_name)})
+            if rescue:
+                node = new_tex_node(tree,
+                                    bpy.data.images[rescue],
+                                    tex_by_name.get(rescue))
+                tree.links.new(node.outputs["Color"],
+                               pr.inputs["Base Color"])
+                if "Alpha" in node.outputs and \
+                        "Alpha" in pr.inputs and \
+                        not pr.inputs["Alpha"].links:
+                    tree.links.new(node.outputs["Alpha"],
+                                   pr.inputs["Alpha"])
+                entry["repairs"].append(
+                    "Base Color: %s; wired exact material texture "
+                    "%s direct (whole-tree ranked rescue, run #9)"
+                    % ("no diffuse pick in source chain"
+                       if not name else
+                       "source pick %s is overlay/non-diffuse, "
+                       "stem-matched diffuse exists" % name,
+                       rescue))
         # Normal repair: exporter needs TEX_IMAGE -> Normal Map ->
         # Principled Normal, nothing in between.
         for slot in NORMAL_SLOTS:
@@ -433,16 +591,22 @@ def repair_material(mat, report):
             if ok:
                 continue
             name, tex, head = slot_pick(pr, slot)
+            if name and classify_map_role(name) not in (
+                    "normal", "unknown"):
+                # chain pick is a bump/height/etc map, not the
+                # normal map; wiring it as Normal would degrade
+                name, tex = None, None
             if not name and slot == "Normal":
                 diffuse, _t, _h = slot_pick(pr, "Base Color")
-                name = normal_candidate(diffuse, slot_images)
-                tex = None
-                if name:
-                    for tn in tree.nodes:
-                        if tn.type == "TEX_IMAGE" and tn.image \
-                                and tn.image.name == name:
-                            tex = tn
-                            break
+                # whole-tree pool (run #9: eyes_n sat outside the
+                # Principled slot census / underscore pairing)
+                pool = {}
+                for node in tree.nodes:
+                    for tn in walk_tex_nodes(node):
+                        pool.setdefault(tn.image.name, tn)
+                name = choose_normal_candidate(
+                    list(pool), mat.name, diffuse)
+                tex = pool.get(name) if name else None
             if not name or not wirable(name, entry, slot):
                 continue
             strength = 1.0

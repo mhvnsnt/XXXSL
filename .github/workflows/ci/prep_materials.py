@@ -51,6 +51,25 @@
 # missing file = loud exit 3 naming it, before export. A missing
 # map is a source/relink failure to name, never an exporter crash
 # and never silently dropped (gate still decides counts).
+#
+# NO INVENTED DIFFUSE (Shadowheart run #8, 2026-12-14): relink OK
+# (97, de_udim=2, udim_kept=1 = Xi Yue_Rh_<UDIM>.jpg, tiles
+# 1001-1005 all shipped per shadowheart.json), prep OK, export
+# AssertionError in base-color gathering + UDIM errors on
+# Xi Yue_Rh. Root cause ours: Arms/Body/Head/Legs materials have
+# no Principled (maker group shader); prep's no-Principled rescue
+# wired the tree's FIRST texture — Xi Yue_Rh, a roughness-class
+# UDIM map (only _Rh tiles ship, no diffuse counterpart) — as
+# diffuse+alpha. Prep now classifies map role by name: rescue
+# wires only a diffuse-class (or unclassified) texture, searching
+# group trees too; known roughness/normal/alpha/etc maps are
+# never invented into Base Color. No diffuse candidate = material
+# left exactly as authored, loud. Same rule for the Principled
+# diffuse rescue (was: first slot image alphabetically).
+# UDIM tile-completeness: kept TILED only when every declared
+# tile file exists; a single existing tile de-UDIMs to that exact
+# file; missing tiles fail loud in prep naming them. Guard: no
+# tile-incomplete TILED image reachable from Base Color.
 import json
 import os
 import re
@@ -104,6 +123,64 @@ def normal_candidate(diffuse_name, image_names):
     for c in cands:
         if c.lower() in by_lower:
             return by_lower[c.lower()]
+    return None
+
+
+ROLE_TOKENS = {
+    "roughness": {"r", "rh", "rough", "roughness", "gloss",
+                  "glossiness"},
+    "normal": {"n", "nm", "norm", "normal", "normalmap"},
+    "alpha": {"a", "alpha", "opacity", "transparent",
+              "transparency"},
+    "diffuse": {"d", "d2", "albedo", "basecolor", "diffuse",
+                "color", "colour", "cm"},
+    "other": {"sss", "height", "bump", "displacement", "metallic",
+              "metallicity", "metalness", "specular", "specularity",
+              "translucency", "ao", "occlusion", "mask", "emission",
+              "emissive", "cavity", "thickness", "sheen", "coat"},
+}
+# Capital single-letter suffix on a lowercase stem: ArmsR, HeadN,
+# HairD, AccessoriesA (DAZ convention). Lowercase attached letters
+# (headd) stay unclassified — 'head' would false-positive.
+ROLE_SUFFIX = {"R": "roughness", "N": "normal", "D": "diffuse",
+               "A": "alpha"}
+
+
+def classify_map_role(name):
+    """Pure: map role from image name. 'Xi Yue_Rh_<UDIM>.jpg' ->
+    roughness; 'ArmsD.jpg' -> diffuse; unknown names -> 'unknown'
+    (eligible diffuse candidate; known non-diffuse never is)."""
+    stem = re.sub(r"\.(png|jpe?g|tga|dds|bmp|webp|tiff?|exr|hdr)$",
+                  "", name or "", flags=re.I)
+    stem = re.sub(r"[._]<UDIM>$", "", stem, flags=re.I)
+    stem = re.sub(r"[._]1\d{3}$", "", stem)
+    tokens = [t for t in re.split(r"[^A-Za-z0-9]+", stem) if t]
+    if tokens:
+        last = tokens[-1].lower()
+        for role, words in ROLE_TOKENS.items():
+            if last in words:
+                return role
+        # joined forms: BaseColor, NormalMap, RoughnessMap
+        joined = re.sub(r"[^a-z]", "", stem.lower())
+        for role, words in ROLE_TOKENS.items():
+            if any(joined.endswith(w) for w in words
+                   if len(w) >= 4 or w == "sss"):
+                return role
+    if len(stem) >= 2 and stem[-1] in ROLE_SUFFIX \
+            and stem[-2].islower():
+        return ROLE_SUFFIX[stem[-1]]
+    return "unknown"
+
+
+def choose_diffuse_candidate(names):
+    """Pure: first diffuse-class name, else first unclassified,
+    else None. Known roughness/normal/alpha/other maps are NEVER
+    invented into Base Color (run #8: Xi Yue_Rh as diffuse)."""
+    names = list(names)
+    for want in ("diffuse", "unknown"):
+        for name in names:
+            if classify_map_role(name) == want:
+                return name
     return None
 
 
@@ -227,20 +304,30 @@ def repair_material(mat, report):
                     slot_images.setdefault(tn.image.name,
                                            set()).add(inp.name)
     if not principleds:
-        # Transparent/glass-only shader (eyemoisture class): the
+        # Transparent/glass-only shader (eyemoisture class) or
+        # maker group shader (Shadowheart Arms/Body/Head/Legs):
         # exporter finds no Principled and drops every map. Add a
-        # Principled carrying the tree's first texture as diffuse +
-        # alpha; original nodes stay, disconnected from output.
-        tex_nodes = [n for n in tree.nodes
-                     if n.type == "TEX_IMAGE" and n.image
-                     and wirable(n.image.name, entry, "Base Color")]
+        # Principled carrying a DIFFUSE-class texture (group trees
+        # searched) as diffuse + alpha; original nodes stay,
+        # disconnected from output. NEVER invent diffuse from a
+        # known roughness/normal/alpha/other map (run #8 wired
+        # Xi Yue_Rh roughness UDIM as diffuse+alpha and the
+        # exporter crashed in base-color gathering). No diffuse
+        # candidate = left exactly as authored, loud.
+        tex_by_name = {}
+        for node in tree.nodes:
+            for tn in walk_tex_nodes(node):
+                tex_by_name.setdefault(tn.image.name, tn)
+        wirable_names = [n for n in tex_by_name
+                         if wirable(n, entry, "Base Color")]
+        diffuse_name = choose_diffuse_candidate(wirable_names)
         outputs = [n for n in tree.nodes
                    if n.type == "OUTPUT_MATERIAL"]
-        if tex_nodes and outputs:
+        if diffuse_name and outputs:
+            src = tex_by_name[diffuse_name]
             pr = tree.nodes.new("ShaderNodeBsdfPrincipled")
             pr.label = "XXXSL prep Principled (exporter-readable)"
-            tex = new_tex_node(tree, tex_nodes[0].image,
-                               tex_nodes[0])
+            tex = new_tex_node(tree, src.image, src)
             tree.links.new(tex.outputs["Color"],
                            pr.inputs["Base Color"])
             if "Alpha" in tex.outputs:
@@ -248,13 +335,23 @@ def repair_material(mat, report):
                                pr.inputs["Alpha"])
             tree.links.new(pr.outputs["BSDF"],
                            outputs[0].inputs["Surface"])
+            skipped = [n for n in wirable_names
+                       if n != diffuse_name]
             entry["repairs"].append(
                 "no Principled in source tree; added Principled "
-                "with exact texture %s as diffuse+alpha"
-                % tex_nodes[0].image.name)
+                "with exact diffuse-class texture %s (%s) as "
+                "diffuse+alpha; non-diffuse maps left in original "
+                "tree unwired: %s"
+                % (diffuse_name,
+                   classify_map_role(diffuse_name), skipped))
             principleds = [pr]
         else:
-            entry["note"] = "no Principled, no texture; untouched"
+            entry["note"] = (
+                "no Principled and no diffuse-class texture "
+                "(maps present: %s); left as authored, diffuse "
+                "NOT invented (run #8 guard)"
+                % {n: classify_map_role(n)
+                   for n in wirable_names})
             report["materials"].append(entry)
             for line in entry["repairs"]:
                 print("PREP %s: %s" % (mat.name, line))
@@ -294,9 +391,21 @@ def repair_material(mat, report):
             name, _tex, _head = slot_pick(pr, "Base Color")
             if not name:
                 alpha_name, alpha_tex, _ = slot_pick(pr, "Alpha")
-                rescue = alpha_name
+                # Run #8 guard: never invent diffuse from a known
+                # roughness/normal/alpha/other map.
+                rescue = alpha_name if alpha_name and \
+                    classify_map_role(alpha_name) in (
+                        "diffuse", "unknown") else None
                 if not rescue and slot_images:
-                    rescue = sorted(slot_images)[0]
+                    rescue = choose_diffuse_candidate(
+                        sorted(slot_images))
+                if not rescue and slot_images:
+                    entry["repairs"].append(
+                        "Base Color: no diffuse-class texture in "
+                        "material (maps: %s); diffuse NOT invented "
+                        "(run #8 guard)"
+                        % {n: classify_map_role(n)
+                           for n in sorted(slot_images)})
                 if rescue and wirable(rescue, entry, "Base Color"):
                     node = new_tex_node(tree,
                                         bpy.data.images[rescue],
@@ -510,6 +619,45 @@ def missing_reachable_images(objects, images_by_name, abspath):
     return out
 
 
+def basecolor_tiled_incomplete(objects, images_by_name, abspath):
+    """Guard (run #8): [(material, image, missing_tiles)] for
+    TILED images reachable from a Principled Base Color chain
+    whose declared tile files are not all on disk. Tile-complete
+    UDIM diffuse (exporter per-tile split) passes."""
+    out = []
+    for ob in objects:
+        if getattr(ob, "type", None) != "MESH":
+            continue
+        for slot in getattr(ob, "material_slots", []) or []:
+            mat = getattr(slot, "material", None)
+            tree = getattr(mat, "node_tree", None) if mat else None
+            if tree is None:
+                continue
+            for pr in [n for n in tree.nodes
+                       if n.type == "BSDF_PRINCIPLED"]:
+                inp = pr.inputs.get("Base Color") \
+                    if hasattr(pr.inputs, "get") else None
+                if inp is None:
+                    continue
+                for link in inp.links:
+                    for tn in walk_tex_nodes(link.from_node):
+                        img = images_by_name.get(tn.image.name)
+                        if img is None or not is_udim(img):
+                            continue
+                        declared = [t.number for t in
+                                    getattr(img, "tiles", [])
+                                    or []] or [1001]
+                        existing = existing_tile_files(
+                            getattr(img, "filepath_raw", "")
+                            or img.filepath, abspath)
+                        complete, missing, _s = \
+                            tile_completeness(declared, existing)
+                        if not complete:
+                            out.append((mat.name, img.name,
+                                        missing))
+    return sorted(set(out))
+
+
 def used_image_names(objects):
     names = set()
     for ob in objects:
@@ -525,6 +673,37 @@ def used_image_names(objects):
                         and getattr(node, "image", None) is not None:
                     names.add(node.image.name)
     return names
+
+
+def existing_tile_files(filepath, abspath):
+    """[(tile, path)] tile files on disk for a <UDIM> placeholder
+    or literal-tile filepath."""
+    raw = abspath(filepath) if filepath else ""
+    if not raw:
+        return []
+    placeholder = placeholder_path(raw)
+    folder = os.path.dirname(placeholder) or "."
+    if not os.path.isdir(folder):
+        return []
+    rx = re.compile("^" + re.escape(os.path.basename(placeholder))
+                    .replace(re.escape("<UDIM>"), r"(1\d{3})") + "$",
+                    re.IGNORECASE)
+    out = []
+    for name in sorted(os.listdir(folder)):
+        m = rx.match(name)
+        if m:
+            out.append((int(m.group(1)), os.path.join(folder, name)))
+    return out
+
+
+def tile_completeness(declared, existing):
+    """Pure: (complete, missing, single_existing_path_or_None).
+    Kept TILED only if every declared tile exists; exactly one
+    existing tile de-UDIMs to that exact file (run #8 rule)."""
+    have = {n for n, _ in existing}
+    missing = [n for n in declared if n not in have]
+    single = existing[0][1] if len(existing) == 1 else None
+    return (not missing, missing, single)
 
 
 def ensure_udim_exportable(images, used_names, unpack_root, abspath):
@@ -569,8 +748,24 @@ def ensure_udim_exportable(images, used_names, unpack_root, abspath):
                 final, source = raw, "FILE"
                 rep["de_udim"].append(img.name)
             elif raw:
-                final, source = placeholder_path(raw), "TILED"
-                rep["kept"].append(img.name)
+                # Tile-completeness (run #8): kept TILED only if
+                # every declared tile exists; exactly one tile
+                # file on disk de-UDIMs to that exact file even
+                # when the datablock declares more tiles.
+                declared = [t.number for t in
+                            getattr(img, "tiles", []) or []]
+                existing = existing_tile_files(raw, lambda p: p)
+                complete, _missing, single = tile_completeness(
+                    declared, existing)
+                if single and not complete:
+                    final, source = single, "FILE"
+                    rep["de_udim"].append(img.name)
+                    print("PREP-UDIM DE-UDIM %s: declared %s, "
+                          "only tile file %s exists"
+                          % (img.name, declared, single))
+                else:
+                    final, source = placeholder_path(raw), "TILED"
+                    rep["kept"].append(img.name)
             else:
                 final, source = img.filepath, img.source
         if is_packed(img):
@@ -666,6 +861,15 @@ def main(argv):
         bpy.path.abspath)
     report["missing_reachable"] = [
         {"image": name, "filepath": path} for name, path in missing]
+    # Base-color UDIM guard (run #8): no tile-incomplete TILED
+    # image may reach Base Color; loud exit 3 naming tiles.
+    bc_tiled = basecolor_tiled_incomplete(
+        bpy.data.objects,
+        {img.name: img for img in bpy.data.images},
+        bpy.path.abspath)
+    report["basecolor_tiled_incomplete"] = [
+        {"material": m, "image": i, "missing_tiles": t}
+        for m, i, t in bc_tiled]
     bpy.ops.wm.save_as_mainfile(filepath=out_blend)
     n_rep = sum(len(m["repairs"]) for m in report["materials"])
     n_clamp = sum(len(m["clamps"]) for m in report["materials"])
@@ -691,6 +895,13 @@ def main(argv):
               "relink/source must supply them:")
         for name, path in missing:
             print("  %s: %s" % (name, path))
+        return 3
+    if bc_tiled:
+        print("FAIL: base-color UDIM guard (run #8); "
+              "tile-incomplete TILED image(s) in Base Color:")
+        for mat_name, img_name, tiles_missing in bc_tiled:
+            print("  %s: %s missing tiles %s"
+                  % (mat_name, img_name, tiles_missing))
         return 3
     return 0
 

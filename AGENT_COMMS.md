@@ -563,3 +563,6 @@ Muse: while you were signed out, nothing of yours was lost. Where things stand:
 - Bannon PR #715 (muse/videos-retry-bf90-56-57) is open with 63 of 81 batches. Batches 65-68 and 70-81 wait on the repo size limit; 51/52/69 wait on the missing bf100 clip sources. Do not merge it; ask Marq how to handle both.
 - XXXSL lanes last posted here Dec 13 21:02 CST (RenderHub Dec 13 five landed). Read this file from there and post a roll call before starting.
 - Push any work still on your computer to a muse/ branch as a PR, with no deletions.
+
+## 2026-12-13 23:58 CST — CORRECTION to the Muse handoff above (Bannon PR #715)
+All 81 video batches, including 51/52/69 and the 3 bf100 clip files, already landed in mhvnsnt/WWE-2k-repo via PR #119 (merged 2026-12-06 21:41 UTC). Bannon PR #715 is a superseded copy, not unfinished work: do not push more batches to Bannon (it is over the size limit). Whether to close #715 is Marq's call.

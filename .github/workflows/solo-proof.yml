@@ -1,0 +1,117 @@
+# solo-proof — XXXSL solo-girl perfect-base proof on GitHub Actions.
+# STAGED 2026-12-14, UNTESTED parts marked inline. Defect gate order
+# (DEFECT_GATE.md): static defect_gate_check PASS for the girl first,
+# then solo capture 4 angles, stills uploaded as artifact for OUR
+# frame review. No still reaches the boss as proof until reviewed.
+#
+# UNTESTED: Godot download URL/version (local box runs a Godot_v4.7
+# build; public release asset name assumed), project autoloads under
+# sparse checkout (project.godot may reference scripts outside the
+# sparse set — if Godot errors on missing autoloads, widen the
+# sparse-checkout patterns), GPU-less rendering (llvmpipe via xvfb;
+# materials may render flat — stills are for defect review, and a
+# flat-looking still is a rendering caveat, not a model verdict).
+name: solo-proof
+
+on:
+  workflow_dispatch:
+    inputs:
+      girl:
+        description: "Girl slug (e.g. shadowheart)"
+        required: true
+        type: string
+      glb_parts:
+        description: "GLB chunk set to reassemble into models/<girl>.glb (blank = use committed models/<girl>.glb if present)"
+        required: false
+        type: string
+        default: ""
+      godot_url:
+        description: "Godot linux x86_64 zip URL (UNTESTED default)"
+        required: false
+        type: string
+        default: "https://github.com/godotengine/godot/releases/download/4.7-stable/Godot_v4.7-stable_linux.x86_64.zip"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: solo-proof
+  cancel-in-progress: false
+
+jobs:
+  solo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      GIRL: ${{ inputs.girl }}
+      GAME: builds/siren_league_game
+    steps:
+      - name: Sparse checkout (game scripts + this girl)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            .github/workflows
+            builds/siren_league_game/project.godot
+            builds/siren_league_game/tests
+            builds/siren_league_game/league/locker
+            builds/siren_league_game/models/manifests
+            builds/siren_league_game/models/${{ inputs.girl }}.glb
+            ${{ inputs.glb_parts }}
+          sparse-checkout-cone-mode: false
+
+      - name: Reassemble GLB from chunks (if given)
+        if: inputs.glb_parts != ''
+        run: |
+          set -euo pipefail
+          mkdir -p work/src "$GAME/models"
+          python3 .github/workflows/ci/reassemble.py --out-dir work/src \
+            "${{ inputs.glb_parts }}"
+          GLB="$(find work/src -name "${GIRL}.glb" -type f | head -n1)"
+          [ -n "$GLB" ] || { echo "FAIL: ${GIRL}.glb not reassembled"; exit 3; }
+          cp "$GLB" "$GAME/models/${GIRL}.glb"
+          ls -la "$GAME/models/${GIRL}.glb"
+          sha256sum "$GAME/models/${GIRL}.glb"
+
+      - name: Static defect gate (must PASS before capture)
+        run: |
+          set -euo pipefail
+          cd "$GAME"
+          python3 tests/defect_gate_check.py "$GIRL"
+
+      - name: Install Godot + xvfb (UNTESTED download)
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq xvfb libgl1-mesa-dri libegl1 \
+            libxkbcommon0 libasound2t64 > /dev/null || \
+          sudo apt-get install -y -qq xvfb libgl1-mesa-dri libegl1 \
+            libxkbcommon0 libasound2 > /dev/null
+          curl -fL --retry 3 -o /tmp/godot.zip "${{ inputs.godot_url }}"
+          mkdir -p ~/godot && unzip -q /tmp/godot.zip -d ~/godot
+          GODOT="$(find ~/godot -name 'Godot_*linux.x86_64' -type f | head -n1)"
+          [ -n "$GODOT" ] || { echo "FAIL: Godot binary not in zip"; ls -la ~/godot; exit 3; }
+          chmod +x "$GODOT"
+          echo "GODOT=$GODOT" >> "$GITHUB_ENV"
+          "$GODOT" --version || true
+
+      - name: Solo capture (4 angles)
+        run: |
+          set -euo pipefail
+          # solo_girl_capture.gd writes to a hardcoded OUT_DIR.
+          sudo mkdir -p /home/hatch/workspace/solo_frames
+          sudo chown -R "$(id -u)" /home/hatch
+          cd "$GAME"
+          SOLO_GIRL="$GIRL" xvfb-run -a "$GODOT" \
+            --resolution 960x540 --path . \
+            res://tests/solo_girl_capture.tscn
+          ls -la /home/hatch/workspace/solo_frames/
+
+      - name: Upload stills for frame review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: solo-${{ inputs.girl }}
+          path: /home/hatch/workspace/solo_frames/${{ inputs.girl }}_angle*.jpg
+          if-no-files-found: warn
+          retention-days: 30

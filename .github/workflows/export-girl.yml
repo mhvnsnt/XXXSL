@@ -1,0 +1,235 @@
+# export-girl — XXXSL girl export on GitHub Actions (boss order
+# 2026-12-14: stop letting VM memory be the blockage; repo is public,
+# Actions runners are free with ~16 GB RAM vs ~0.7 GB free on the VM).
+#
+# Chain, no fallbacks anywhere: sparse checkout (repo is huge; only
+# the tools + this girl's chunk sets) -> reassemble source chunks with
+# hash verification -> optional textures zip unpack + relink on a
+# working copy -> official Khronos exporter via the locked preset
+# (league/tools/export_girl_standard.py) -> gate_glb.py (Khronos
+# validator + source-match counts in==out) -> chunk GLB 20 MB parts +
+# MANIFEST -> commit chunk set + manifests -> artifact upload.
+# A gate FAIL commits nothing and fails the run loud.
+#
+# Upload map (parent, browser): this file -> .github/workflows/
+# export-girl.yml ; ci/* -> .github/workflows/ci/ (see README).
+name: export-girl
+
+on:
+  workflow_dispatch:
+    inputs:
+      girl:
+        description: "Girl slug (e.g. shadowheart)"
+        required: true
+        type: string
+      source_parts:
+        description: "Source .blend chunk set path (e.g. source_chunks/downloads_backup/Shadowheart_model.blend.parts)"
+        required: true
+        type: string
+      source_sha256:
+        description: "Expected SHA-256 of reassembled source .blend"
+        required: true
+        type: string
+      textures_parts:
+        description: "Optional textures .zip chunk set path (blank = none)"
+        required: false
+        type: string
+        default: ""
+      textures_sha256:
+        description: "Expected SHA-256 of reassembled textures .zip"
+        required: false
+        type: string
+        default: ""
+      blend_name:
+        description: "Reassembled blend filename (blank = derive from source_parts)"
+        required: false
+        type: string
+        default: ""
+      commit_output:
+        description: "Commit chunk set + manifests back to main on gate PASS"
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: export-girl
+  cancel-in-progress: false
+
+jobs:
+  export:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      GIRL: ${{ inputs.girl }}
+      SOURCE_PARTS: ${{ inputs.source_parts }}
+      SOURCE_SHA256: ${{ inputs.source_sha256 }}
+      TEXTURES_PARTS: ${{ inputs.textures_parts }}
+      TEXTURES_SHA256: ${{ inputs.textures_sha256 }}
+      BLENDER_VERSION: "5.0.1"
+      TOOLS: builds/siren_league_game/league/tools
+      MODELS: builds/siren_league_game/models
+    steps:
+      - name: Sparse checkout (tools + this girl's chunks only)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            .github/workflows
+            builds/siren_league_game/league/tools
+            builds/siren_league_game/models/manifests
+            source_chunks/REASSEMBLE.py
+            ${{ inputs.source_parts }}
+            ${{ inputs.textures_parts }}
+          sparse-checkout-cone-mode: false
+
+      - name: Show runner resources
+        run: |
+          free -h; df -h .; nproc
+          ls -la "$SOURCE_PARTS"
+
+      - name: Reassemble source blend (hash-verified, loud fail)
+        run: |
+          set -euo pipefail
+          mkdir -p work/src
+          # Fixed REASSEMBLE.py is staged in ci/ so this does not depend
+          # on the repo copy being current. --out-dir writes
+          # DIR/<original_path>; MANIFEST original_path for downloads
+          # sets is downloads/<file> (verify in README if a set differs).
+          python3 .github/workflows/ci/reassemble.py --out-dir work/src "$SOURCE_PARTS"
+          BLEND_NAME="${{ inputs.blend_name }}"
+          if [ -z "$BLEND_NAME" ]; then
+            BLEND_NAME="$(basename "$SOURCE_PARTS" .parts)"
+          fi
+          BLEND="$(find work/src -name "$BLEND_NAME" -type f | head -n1)"
+          if [ -z "$BLEND" ]; then
+            echo "FAIL: reassembled blend $BLEND_NAME not found under work/src"
+            find work/src -type f | head -n 50
+            exit 3
+          fi
+          echo "BLEND=$BLEND" >> "$GITHUB_ENV"
+          echo "BLEND_NAME=$BLEND_NAME" >> "$GITHUB_ENV"
+          ACTUAL="$(sha256sum "$BLEND" | cut -d' ' -f1)"
+          echo "source sha256: $ACTUAL (expected $SOURCE_SHA256)"
+          if [ "$ACTUAL" != "$SOURCE_SHA256" ]; then
+            echo "FAIL: source SHA-256 mismatch — refusing to export"
+            exit 3
+          fi
+
+      - name: Reassemble + unpack textures (if given)
+        if: inputs.textures_parts != ''
+        run: |
+          set -euo pipefail
+          python3 .github/workflows/ci/reassemble.py --out-dir work/src "$TEXTURES_PARTS"
+          ZIP="$(find work/src -name '*.zip' -type f | head -n1)"
+          if [ -z "$ZIP" ]; then echo "FAIL: textures zip not found"; exit 3; fi
+          if [ -n "$TEXTURES_SHA256" ]; then
+            ACTUAL="$(sha256sum "$ZIP" | cut -d' ' -f1)"
+            echo "textures sha256: $ACTUAL (expected $TEXTURES_SHA256)"
+            [ "$ACTUAL" = "$TEXTURES_SHA256" ] || { echo "FAIL: textures SHA mismatch"; exit 3; }
+          fi
+          mkdir -p work/textures
+          unzip -q "$ZIP" -d work/textures
+          echo "textures unpacked: $(find work/textures -type f | wc -l) files"
+          du -sh work/textures
+
+      - name: Cache Blender ${{ env.BLENDER_VERSION }}
+        id: blender-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/blender
+          key: blender-${{ env.BLENDER_VERSION }}-linux-x64
+
+      - name: Install Blender ${{ env.BLENDER_VERSION }} headless
+        if: steps.blender-cache.outputs.cache-hit != 'true'
+        run: |
+          set -euo pipefail
+          mkdir -p ~/blender
+          TAR="blender-${BLENDER_VERSION}-linux-x64.tar.xz"
+          URLS="https://download.blender.org/release/Blender5.0/${TAR}
+          https://mirrors.edge.kernel.org/blender/release/Blender5.0/${TAR}"
+          ok=""
+          for url in $URLS; do
+            echo "trying $url"
+            if curl -fL --retry 3 -o "/tmp/${TAR}" "$url"; then ok=1; break; fi
+          done
+          [ -n "$ok" ] || { echo "FAIL: Blender download failed from all mirrors"; exit 3; }
+          tar -xJf "/tmp/${TAR}" -C ~/blender --strip-components=1
+          rm "/tmp/${TAR}"
+
+      - name: Blender runtime deps + version check
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libgl1 libegl1 libxkbcommon0 libsm6 \
+            libxfixes3 libxi6 libxrender1 libxxf86vm1 > /dev/null
+          ~/blender/blender --version
+
+      - name: Relink textures on working copy (if textures given)
+        if: inputs.textures_parts != ''
+        run: |
+          set -euo pipefail
+          WORK="work/${GIRL}_working.blend"
+          ~/blender/blender -b "$BLEND" \
+            --python .github/workflows/ci/relink_textures.py -- \
+            "$PWD/work/textures" "$PWD/$WORK"
+          echo "BLEND=$WORK" >> "$GITHUB_ENV"
+
+      - name: Export with locked Khronos preset (no fallbacks)
+        run: |
+          set -euo pipefail
+          mkdir -p work/out "$MODELS/manifests"
+          ~/blender/blender -b "$BLEND" \
+            --python "$TOOLS/export_girl_standard.py" -- \
+            "$PWD/work/out/${GIRL}.glb" \
+            "$PWD/$MODELS/manifests/${GIRL}.source.json"
+          ls -la work/out/
+          sha256sum "work/out/${GIRL}.glb"
+
+      - name: Gate (Khronos validator + counts in==out, loud FAIL)
+        run: |
+          set -euo pipefail
+          chmod +x "$TOOLS"/vendor/gltf_validator-*/gltf_validator || true
+          python3 "$TOOLS/gate_glb.py" "work/out/${GIRL}.glb" \
+            --source "$MODELS/manifests/${GIRL}.source.json" \
+            --report "$MODELS/manifests/${GIRL}.gate.json"
+          cat "$MODELS/manifests/${GIRL}.gate.json"
+
+      - name: Chunk GLB (20 MB parts + MANIFEST, self-verified)
+        run: |
+          set -euo pipefail
+          DEST="source_chunks/${MODELS}/${GIRL}.glb.parts"
+          python3 .github/workflows/ci/chunk_glb.py \
+            "work/out/${GIRL}.glb" "$DEST" "${MODELS}/${GIRL}.glb"
+          ls -la "$DEST"
+          echo "DEST=$DEST" >> "$GITHUB_ENV"
+
+      - name: Upload artifact (GLB + manifests)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: export-${{ inputs.girl }}
+          path: |
+            work/out/${{ inputs.girl }}.glb
+            builds/siren_league_game/models/manifests/${{ inputs.girl }}.source.json
+            builds/siren_league_game/models/manifests/${{ inputs.girl }}.gate.json
+          if-no-files-found: warn
+          retention-days: 30
+
+      - name: Commit chunk set + manifests to main
+        if: inputs.commit_output
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --sparse "$DEST" \
+            "$MODELS/manifests/${GIRL}.source.json" \
+            "$MODELS/manifests/${GIRL}.gate.json"
+          git status --short
+          git commit -m "XXXSL export ${GIRL}: gate PASS chunk set + manifests (Actions)"
+          # Sweep/other lanes land on main constantly; rebase once and
+          # retry the push rather than failing the whole export.
+          git pull --rebase origin main || true
+          git push origin HEAD:main

@@ -1,0 +1,177 @@
+#!/usr/bin/env python3
+"""DEFECT GATE static check (2026-12-14) — run before ANY capture.
+
+Catches the classes that reached the boss: grey/untextured shipped
+GLBs, artifact planes, duplicate body/hair variants rendering stacked,
+hair alpha-BLEND sorting, and gate manifests that do not describe the
+shipped file. Low-memory: mmap JSON chunk only, one girl at a time.
+
+Usage: python3 tests/defect_gate_check.py [girl ...]   (default: all 8)
+Exit 0 = clean, 3 = defects found (printed per girl). No gate loosening:
+a FAIL here blocks capture until fixed or root-caused in DEFECT_GATE.md.
+"""
+import json, mmap, os, re, struct, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+MODELS = os.path.join(HERE, "..", "models")
+GIRLS = ["baker", "esau", "hsien_ko", "laura_matsuda",
+         "lilith", "selene", "mileena", "marisa"]
+ARTIFACTS = {"plane"}
+DUP_BODIES = [("lilith_body_fem", "lilith_body_futa"),
+              ("0.body.female", "0.body.futa"),
+              ("body.dmx", "bodyhdtail.dmx")]
+
+
+def norm(s):
+    return "".join(c for c in s.lower() if c.isalnum())
+
+
+def hide_coverage():
+    """Parse the REAL render-path hide lists by exact normalized name:
+    fight+locker (league/locker/locker_fight_apply.gd, also used by
+    locker.gd) and solo capture (tests/solo_girl_capture.gd). A
+    duplicate/artifact counts as handled ONLY if BOTH paths hide it;
+    anything not named in both lists still FAILs. This checks the
+    render path, it does not loosen the gate."""
+    fight = open(os.path.join(HERE, "..", "league", "locker",
+                              "locker_fight_apply.gd")).read()
+    solo = open(os.path.join(HERE, "solo_girl_capture.gd")).read()
+
+    def block(text, start_marker):
+        i = text.index(start_marker)
+        depth = 0
+        for j in range(i, len(text)):
+            if text[j] in "{[":
+                depth += 1
+            elif text[j] in "}]":
+                depth -= 1
+                if depth == 0:
+                    return text[i:j + 1]
+        return text[i:]
+
+    def keys(text):
+        return set(re.findall(r'"([a-z0-9]+)"\s*:', text))
+
+    def slug_map(text, marker):
+        seg = block(text, marker)
+        out = {}
+        for slug, inner in re.findall(r'"([a-z_0-9]+)"\s*:\s*[\{\[]([^\}\]]*)', seg):
+            out[slug] = set(re.findall(r'"([a-z0-9]+)"', inner))
+        return out
+
+    fight_all = keys(block(fight, "const ALWAYS_HIDE :="))
+    fight_slug = slug_map(fight, "const ALWAYS_HIDE_BY_SLUG :=")
+    solo_seg = solo[solo.index("const ALWAYS_HIDE :="):]
+    solo_all = set(re.findall(r'"([a-z0-9]+)"',
+                              solo_seg[:solo_seg.index("]")]))
+    solo_slug = slug_map(solo, "const HIDE_BY_SLUG :=")
+    return (fight_all, fight_slug), (solo_all, solo_slug)
+
+
+HIDE_PATHS = hide_coverage()
+
+
+def is_hidden(girl, node_name):
+    n = norm(node_name)
+    return all(n in all_ or n in by_slug.get(girl, set())
+               for all_, by_slug in HIDE_PATHS)
+
+
+def load_json(path):
+    f = open(path, "rb")
+    mm = mmap.mmap(f.fileno(), 0, access=mmap.ACCESS_READ)
+    clen, _ = struct.unpack("<II", mm[12:20])
+    j = json.loads(mm[20:20 + clen])
+    mm.close(); f.close()
+    return j
+
+
+def check(girl):
+    defects = []
+    path = os.path.join(MODELS, girl + ".glb")
+    j = load_json(path)
+    mats = j.get("materials", [])
+    images = j.get("images", [])
+    nodes = [n.get("name") or "" for n in j.get("nodes", [])]
+    mesh_nodes = [j["nodes"][i].get("name") or ""
+                  for i, n in enumerate(j.get("nodes", [])) if "mesh" in n]
+    # 1. Untextured / grey-mannequin shipped file.
+    textured = sum(1 for m in mats
+                   if (m.get("pbrMetallicRoughness") or {}).get("baseColorTexture"))
+    def is_grey(m):
+        f = (m.get("pbrMetallicRoughness") or {}).get("baseColorFactor")
+        return bool(f) and all(abs(c - 0.8) < 0.01 for c in f[:3])
+    grey = sum(1 for m in mats if is_grey(m))
+    if mats and textured == 0:
+        defects.append(f"NO base-color textures on any of {len(mats)} materials "
+                       f"({len(images)} images) — grey/flat render")
+    if grey:
+        defects.append(f"{grey}/{len(mats)} materials flat 0.8 grey factor")
+    # 2. Artifact + duplicate-variant nodes: handled ONLY if named in
+    #    BOTH render-path hide lists (fight/locker + solo capture),
+    #    verified by exact normalized name. Uncovered = FAIL.
+    for n in mesh_nodes:
+        if n.lower() in ARTIFACTS and not is_hidden(girl, n):
+            defects.append(f"artifact mesh node '{n}' in GLB and NOT in "
+                           f"both hide lists — it will render")
+    lower = [n.lower() for n in mesh_nodes]
+    for a, b in DUP_BODIES:
+        if a in lower and b in lower:
+            ha, hb = is_hidden(girl, a), is_hidden(girl, b)
+            if ha and hb:
+                defects.append(f"both body variants '{a}' + '{b}' hidden "
+                               f"— no body renders")
+            elif not ha and not hb:
+                defects.append(f"duplicate body variants '{a}' + '{b}' both "
+                               f"render (neither in both hide lists)")
+    hairs = [n for n in mesh_nodes if "hair" in n.lower()]
+    rendering_hairs = [n for n in hairs if not is_hidden(girl, n)]
+    if len(rendering_hairs) > 1:
+        defects.append(f"{len(rendering_hairs)} hair meshes render "
+                       f"{rendering_hairs} — exactly one may render")
+    # 3. Hair/lash alpha must be MASK, never BLEND (sorting see-through).
+    for m in mats:
+        if m.get("alphaMode") == "BLEND" and re.search(
+                r"hair|lash|brow", m.get("name") or "", re.I):
+            defects.append(f"hair material '{m.get('name')}' alphaMode=BLEND")
+    # 4. External image refs must exist beside the GLB.
+    for im in images:
+        uri = im.get("uri")
+        if uri and not uri.startswith("data:"):
+            if not os.path.exists(os.path.join(MODELS, uri)):
+                defects.append(f"external texture missing: {uri}")
+    # 5. Gate manifest must describe the shipped file.
+    gate_p = os.path.join(MODELS, "manifests", girl + ".gate.json")
+    if os.path.exists(gate_p):
+        gate = json.load(open(gate_p))
+        size = os.path.getsize(path)
+        if gate.get("bytes") not in (None, size):
+            defects.append(f"gate manifest bytes {gate.get('bytes')} != shipped "
+                           f"{size} — gate does not describe shipped file")
+        if gate.get("file") is not None and \
+                os.path.basename(gate["file"]) != f"{girl}.glb":
+            defects.append(f"gate manifest file '{gate.get('file')}' is not the "
+                           f"shipped GLB")
+    else:
+        defects.append("no gate manifest")
+    return defects
+
+
+def main():
+    girls = sys.argv[1:] or GIRLS
+    bad = 0
+    for g in girls:
+        d = check(g)
+        if d:
+            bad += 1
+            print(f"FAIL {g}:")
+            for x in d:
+                print(f"  - {x}")
+        else:
+            print(f"PASS {g}")
+    print(f"defect gate: {len(girls) - bad}/{len(girls)} clean")
+    return 3 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

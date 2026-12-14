@@ -39,6 +39,18 @@
 # single-1001 de-UDIMs to FILE, multi-tile keeps TILED with literal
 # <UDIM> in filepath AND filepath_raw, and every USED TILED image's
 # tile files exist on disk — else loud exit 3 before export.
+#
+# MISSING-FILE GUARD (Shadowheart run #7, 2026-12-14): prep wired
+# normal picks whose files do not exist under the referenced names
+# (Head_N.tif / Body_N.tif; package ships HeadN.jpg / BodyN.jpg —
+# relink now resolves those by normalized stem). The exporter then
+# crashed in gather_material on the missing files. Prep now NEVER
+# wires an image whose file is missing (skip is loud in the
+# report), and a final guard re-checks every image reachable from
+# a used material's Principled/output chain AFTER repairs: any
+# missing file = loud exit 3 naming it, before export. A missing
+# map is a source/relink failure to name, never an exporter crash
+# and never silently dropped (gate still decides counts).
 import json
 import os
 import re
@@ -104,6 +116,10 @@ def walk_tex_nodes(node):
         visited.add(id(nd))
         if nd.type == "TEX_IMAGE" and nd.image:
             out.append(nd)
+        if nd.type == "GROUP" and getattr(nd, "node_tree", None):
+            # run #7: textures inside groups are exporter-reachable
+            # through the group; census/guard must see them.
+            stack.extend(nd.node_tree.nodes)
         for inp in nd.inputs:
             for link in inp.links:
                 stack.append(link.from_node)
@@ -216,7 +232,8 @@ def repair_material(mat, report):
         # Principled carrying the tree's first texture as diffuse +
         # alpha; original nodes stay, disconnected from output.
         tex_nodes = [n for n in tree.nodes
-                     if n.type == "TEX_IMAGE" and n.image]
+                     if n.type == "TEX_IMAGE" and n.image
+                     and wirable(n.image.name, entry, "Base Color")]
         outputs = [n for n in tree.nodes
                    if n.type == "OUTPUT_MATERIAL"]
         if tex_nodes and outputs:
@@ -239,6 +256,8 @@ def repair_material(mat, report):
         else:
             entry["note"] = "no Principled, no texture; untouched"
             report["materials"].append(entry)
+            for line in entry["repairs"]:
+                print("PREP %s: %s" % (mat.name, line))
             return
     for pr in principleds:
         # Clamp out-of-range [0,1] factors (unlinked scalars only;
@@ -258,7 +277,7 @@ def repair_material(mat, report):
             if slot not in pr.inputs or is_direct(pr, slot):
                 continue
             name, tex, head = slot_pick(pr, slot)
-            if not name:
+            if not name or not wirable(name, entry, slot):
                 continue
             node = new_tex_node(tree, bpy.data.images[name], tex)
             out = "Alpha" if slot == "Alpha" else "Color"
@@ -278,7 +297,7 @@ def repair_material(mat, report):
                 rescue = alpha_name
                 if not rescue and slot_images:
                     rescue = sorted(slot_images)[0]
-                if rescue:
+                if rescue and wirable(rescue, entry, "Base Color"):
                     node = new_tex_node(tree,
                                         bpy.data.images[rescue],
                                         alpha_tex)
@@ -315,7 +334,7 @@ def repair_material(mat, report):
                                 and tn.image.name == name:
                             tex = tn
                             break
-            if not name:
+            if not name or not wirable(name, entry, slot):
                 continue
             strength = 1.0
             if inp.links:
@@ -414,6 +433,83 @@ def write_packed_tiles(img, unpack_root):
     return sorted(written)
 
 
+def image_file_ok(img, abspath):
+    """True if the exporter can read this image: packed non-UDIM,
+    or its file (UDIM: at least one tile file) exists on disk.
+    Run #7: Head_N.tif referenced, only HeadN.jpg shipped."""
+    if is_packed(img) and not is_udim(img):
+        return True
+    raw = abspath(img.filepath) if getattr(img, "filepath", "") \
+        else ""
+    if not raw:
+        return False
+    if "<udim>" in raw.lower():
+        folder = os.path.dirname(raw) or "."
+        if not os.path.isdir(folder):
+            return False
+        rx = re.compile("^" + re.escape(os.path.basename(raw))
+                        .replace(re.escape("<UDIM>"), r"1\d{3}")
+                        .replace(re.escape("<udim>"), r"1\d{3}")
+                        + "$", re.IGNORECASE)
+        return any(rx.match(n) for n in os.listdir(folder))
+    return os.path.exists(raw)
+
+
+def wirable(name, entry, slot):
+    """Gate every prep wiring on the file existing (run #7)."""
+    img = bpy.data.images[name]
+    if image_file_ok(img, bpy.path.abspath):
+        return True
+    msg = ("%s: SKIPPED wiring %s — file missing at %s; relink "
+           "must resolve it, exporter would crash (run #7 guard)"
+           % (slot, name, img.filepath))
+    entry["repairs"].append(msg)  # printed with entry repairs
+    return False
+
+
+def reachable_image_names(objects):
+    """Images the exporter can reach: TEX_IMAGEs in chains feeding
+    Principled inputs (or material output when no Principled) of
+    materials assigned to mesh objects. Post-repair guard scope."""
+    names = set()
+    for ob in objects:
+        if getattr(ob, "type", None) != "MESH":
+            continue
+        for slot in getattr(ob, "material_slots", []) or []:
+            mat = getattr(slot, "material", None)
+            tree = getattr(mat, "node_tree", None) if mat else None
+            if tree is None:
+                continue
+            principleds = [n for n in tree.nodes
+                           if n.type == "BSDF_PRINCIPLED"]
+            heads = []
+            if principleds:
+                for pr in principleds:
+                    for inp in pr.inputs:
+                        heads += [link.from_node
+                                  for link in inp.links]
+            else:
+                for node in tree.nodes:
+                    if node.type == "OUTPUT_MATERIAL":
+                        for inp in node.inputs:
+                            heads += [link.from_node
+                                      for link in inp.links]
+            for head in heads:
+                for tn in walk_tex_nodes(head):
+                    names.add(tn.image.name)
+    return names
+
+
+def missing_reachable_images(objects, images_by_name, abspath):
+    """Pure-ish guard: [(name, filepath)] reachable but unreadable."""
+    out = []
+    for name in sorted(reachable_image_names(objects)):
+        img = images_by_name.get(name)
+        if img is not None and not image_file_ok(img, abspath):
+            out.append((name, getattr(img, "filepath", "")))
+    return out
+
+
 def used_image_names(objects):
     names = set()
     for ob in objects:
@@ -461,7 +557,13 @@ def ensure_udim_exportable(images, used_names, unpack_root, abspath):
             # tile on disk de-UDIMs.
             raw = abspath(img.filepath) if img.filepath else ""
             m = TILE_RE.search(os.path.basename(raw))
-            if m and int(m.group(1)) == 1001 and \
+            if raw and not m and "<udim>" not in raw.lower() \
+                    and os.path.exists(raw):
+                # TILED datablock on a plain file (run #7 relink:
+                # Head_N.tif -> HeadN.jpg): de-UDIM to FILE.
+                final, source = raw, "FILE"
+                rep["de_udim"].append(img.name)
+            elif m and int(m.group(1)) == 1001 and \
                     not os.path.exists(placeholder_path(raw)
                                        .replace("<UDIM>", "1002")):
                 final, source = raw, "FILE"
@@ -554,6 +656,16 @@ def main(argv):
         if msg not in udim_failures:
             udim_failures.append(msg)
     report["udim_failures"] = udim_failures
+    # Final missing-file guard (run #7): every exporter-reachable
+    # image AFTER repairs must be readable, else loud exit 3 here
+    # naming it — never an exporter gather_material crash, never a
+    # silently dropped map.
+    missing = missing_reachable_images(
+        bpy.data.objects,
+        {img.name: img for img in bpy.data.images},
+        bpy.path.abspath)
+    report["missing_reachable"] = [
+        {"image": name, "filepath": path} for name, path in missing]
     bpy.ops.wm.save_as_mainfile(filepath=out_blend)
     n_rep = sum(len(m["repairs"]) for m in report["materials"])
     n_clamp = sum(len(m["clamps"]) for m in report["materials"])
@@ -572,6 +684,13 @@ def main(argv):
         print("FAIL: UDIM guard (exporter would crash, run #6):")
         for msg in udim_failures:
             print("  " + msg)
+        return 3
+    if missing:
+        print("FAIL: missing-file guard (exporter would crash, "
+              "run #7); reachable image file(s) unresolved — "
+              "relink/source must supply them:")
+        for name, path in missing:
+            print("  %s: %s" % (name, path))
         return 3
     return 0
 

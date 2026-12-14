@@ -42,6 +42,20 @@
 # non-UDIM images are still left alone (exporter reads those).
 # Counts are reported loud: de_udim / udim_kept / unpacked_now.
 #
+# NORMALIZED-STEM RUNG (fixed 2026-12-14 after Shadowheart run #7):
+# blend references Head_N.tif / Body_N.tif; the shipped package
+# carries the same maps as HeadN.jpg / BodyN.jpg (manifest
+# models_source_library/manifests/shadowheart.json). Basename, UDIM
+# and same-stem rungs all miss (head_n != headn), the images read as
+# unused warnings here, prep then wired them into Principled Normal
+# slots and the exporter crashed on the missing files. Ladder rung 4:
+# alphanumeric-only stem equality (separators _-. and spaces dropped,
+# case folded) — head_n == headn. Ambiguity guard: several candidate
+# files with DIFFERENT bytes -> no match (loud), never guess a map;
+# identical-byte duplicates resolve to the extension-ranked first.
+# collect_used_images also recurses into GROUP node trees now: a
+# texture used only inside a group was invisible to the used check.
+#
 # FAIL RULE (fixed 2026-12-14 after Shadowheart run 49363525324):
 # only images actually USED by material node trees of mesh objects in
 # the scene can fail the run (exit 3, listed with object/material).
@@ -50,6 +64,7 @@
 # blends routinely carry orphan image datablocks whose files were
 # never shipped, and they cannot affect the export. A used texture is
 # never invented and never silently dropped.
+import hashlib
 import json
 import os
 import re
@@ -76,15 +91,24 @@ def stem_of(name):
     return os.path.splitext(name)[0]
 
 
+def norm_stem(name):
+    """Alphanumeric-only lower stem: Head_N.tif -> headn == HeadN.jpg.
+    Maker renames that only move separators/case/extension still
+    name the same map (Shadowheart run #7)."""
+    return re.sub(r"[^a-z0-9]", "", stem_of(name.lower()))
+
+
 def build_index(tex_dir):
-    """Index every file under tex_dir by basename and by stem."""
-    by_basename, by_stem = {}, {}
+    """Index every file under tex_dir by basename, stem, norm stem."""
+    by_basename, by_stem, by_norm = {}, {}, {}
     for dirpath, _dirs, files in os.walk(tex_dir):
         for name in sorted(files):
             full = os.path.join(dirpath, name)
             by_basename.setdefault(name.lower(), []).append(full)
             by_stem.setdefault(stem_of(name.lower()), []).append(full)
-    return {"by_basename": by_basename, "by_stem": by_stem}
+            by_norm.setdefault(norm_stem(name), []).append(full)
+    return {"by_basename": by_basename, "by_stem": by_stem,
+            "by_norm": by_norm}
 
 
 def _rank(paths):
@@ -137,6 +161,23 @@ def find_match(filepath, index):
             if os.path.splitext(p.lower())[1] in IMAGE_EXTS]
     if hits:
         return _rank(hits)[0], "stem-ext", len(hits)
+    # Rung 4 (run #7): normalized stem, Head_N.tif -> HeadN.jpg.
+    # Several candidates are accepted only if byte-identical;
+    # different bytes under one normalized stem is ambiguous and
+    # must fail loud, never guess which map the maker meant.
+    hits = [p for p in index.get("by_norm", {}).get(norm_stem(base),
+                                                    [])
+            if os.path.splitext(p.lower())[1] in IMAGE_EXTS]
+    if hits:
+        ranked = _rank(hits)
+        if len(ranked) > 1:
+            digests = set()
+            for path in ranked:
+                with open(path, "rb") as fh:
+                    digests.add(hashlib.sha256(fh.read()).hexdigest())
+            if len(digests) > 1:
+                return None, "stem-normalized-ambiguous", len(ranked)
+        return ranked[0], "stem-normalized", len(ranked)
     return None, None, 0
 
 
@@ -168,6 +209,14 @@ def normalize_decision(source, filepath, tiles):
         return None
     if len(tiles) == 1 and tiles[0][0] == 1001:
         return "de-udim"
+    if not tiles and "<udim>" not in (filepath or "").lower() \
+            and not TILE_RE.search(
+                os.path.basename((filepath or "").replace("\\", "/"))):
+        # TILED datablock resolved to a plain file (run #7:
+        # Head_N.tif -> HeadN.jpg): no tiles exist, so it is a
+        # plain FILE image; keeping TILED invites exporter UDIM
+        # handling on a non-UDIM name.
+        return "de-udim"
     return "keep-tiled"
 
 
@@ -182,7 +231,9 @@ def apply_normalize(img, tiles):
         return None
     if action == "de-udim":
         img.source = "FILE"
-        img.filepath = tiles[0][1]
+        if tiles:
+            img.filepath = tiles[0][1]
+        # no tiles: plain resolved file stays (run #7 HeadN.jpg)
         if "<UDIM>" in img.name:
             img.name = img.name.replace("<UDIM>", "1001")
     else:
@@ -287,23 +338,34 @@ def path_exists(filepath):
 
 def collect_used_images(objects):
     """Map image name -> [(object_name, material_name)] for images
-    used by material node trees of mesh objects in the scene."""
+    used by material node trees of mesh objects in the scene.
+    Recurses into GROUP node trees (run #7: a texture used only
+    inside a group was invisible here, read as an unused warning,
+    then prep wired it and the exporter crashed on its file)."""
     used = {}
+
+    def scan(tree, obj_name, mat_name, seen):
+        if tree is None or id(tree) in seen:
+            return
+        seen.add(id(tree))
+        for node in tree.nodes:
+            if getattr(node, "type", None) == "TEX_IMAGE":
+                img = getattr(node, "image", None)
+                if img is not None:
+                    used.setdefault(img.name, []).append(
+                        (obj_name, mat_name))
+            elif getattr(node, "type", None) == "GROUP":
+                scan(getattr(node, "node_tree", None),
+                     obj_name, mat_name, seen)
+
     for obj in objects:
         if getattr(obj, "type", None) != "MESH":
             continue
         for slot in getattr(obj, "material_slots", []) or []:
             mat = getattr(slot, "material", None)
             tree = getattr(mat, "node_tree", None) if mat else None
-            if tree is None:
-                continue
-            for node in tree.nodes:
-                if getattr(node, "type", None) != "TEX_IMAGE":
-                    continue
-                img = getattr(node, "image", None)
-                if img is not None:
-                    used.setdefault(img.name, []).append(
-                        (obj.name, mat.name))
+            if tree is not None:
+                scan(tree, obj.name, mat.name, set())
     return used
 
 
@@ -365,7 +427,7 @@ def main(argv):
         entry["final_filepath"] = img.filepath
         if action == "de-udim":
             report["de_udim"].append(entry)
-            print(f"DE-UDIM {img.name}: single tile 1001 -> "
+            print(f"DE-UDIM {img.name}: plain/single-tile -> "
                   f"source=FILE {img.filepath}")
         else:
             report["udim_kept"].append(entry)
@@ -419,10 +481,16 @@ def main(argv):
                 entry["reload_error"] = str(exc)
             normalize(img, entry)
         elif users:
-            entry["reason"] = "no basename/UDIM/stem match under textures"
+            entry["reason"] = (
+                "normalized-stem candidates differ in bytes; "
+                "ambiguous, refusing to guess (run #7 guard)"
+                if method == "stem-normalized-ambiguous" else
+                "no basename/UDIM/stem/normalized-stem match "
+                "under textures")
+            entry["candidates"] = n
             report["used_missing"].append(entry)
             print(f"USED-MISSING {img.name}: {img.filepath} "
-                  f"used by {users}")
+                  f"used by {users} ({entry['reason']})")
         else:
             entry["reason"] = "unused/orphan datablock, file not shipped"
             report["warnings"].append(entry)

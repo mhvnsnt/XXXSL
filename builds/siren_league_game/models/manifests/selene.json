@@ -2,7 +2,7 @@
  "slug": "selene",
  "source_blend": "/home/hatch/workspace/.girlwork/wired/selene_rigged.blend",
  "glb": "selene.glb",
- "glb_bytes": 28068684,
+ "glb_bytes": 28762572,
  "height_m": 1.702,
  "armature": "Armature",
  "armature_bones_source": 55,
@@ -460,6 +460,46 @@
    "normal": null,
    "faces_in_source": 55240,
    "accounted": false
+  },
+  {
+   "material": "SeleneBootLeather",
+   "carried": true,
+   "kind": "texture",
+   "image": "color leather.jpg",
+   "via": "source-rar-wire-20261214",
+   "normal": null,
+   "faces_in_source": null,
+   "accounted": true
+  },
+  {
+   "material": "SeleneBootDetails",
+   "carried": true,
+   "kind": "texture",
+   "image": "details color.jpg",
+   "via": "source-rar-wire-20261214",
+   "normal": null,
+   "faces_in_source": null,
+   "accounted": true
+  },
+  {
+   "material": "SeleneCorset",
+   "carried": true,
+   "kind": "texture",
+   "image": "corsert color2.jpg",
+   "via": "source-rar-wire-20261214",
+   "normal": null,
+   "faces_in_source": null,
+   "accounted": true
+  },
+  {
+   "material": "SeleneEyes",
+   "carried": true,
+   "kind": "texture",
+   "image": "selenne blue eyes.jpg",
+   "via": "source-rar-wire-20261214",
+   "normal": null,
+   "faces_in_source": null,
+   "accounted": true
   }
  ],
  "images": [
@@ -492,13 +532,43 @@
     1020
    ],
    "exists_in_source": true
+  },
+  {
+   "image": "color leather.jpg",
+   "carried": true,
+   "picked": true,
+   "source_size": null,
+   "exists_in_source": true
+  },
+  {
+   "image": "details color.jpg",
+   "carried": true,
+   "picked": true,
+   "source_size": null,
+   "exists_in_source": true
+  },
+  {
+   "image": "corsert color2.jpg",
+   "carried": true,
+   "picked": true,
+   "source_size": null,
+   "exists_in_source": true
+  },
+  {
+   "image": "selenne blue eyes.jpg",
+   "carried": true,
+   "picked": true,
+   "source_size": null,
+   "exists_in_source": true
   }
  ],
  "package_only_files": [],
  "export_missing": [],
  "accounted_not_carried": [],
  "source_missing": [],
- "notes": [],
+ "notes": [
+  "2026-12-14: real boot leather/details, corset color2, blue-eyes textures wired from Selenne-V3-Underworld_Free3D.rar (sha256 4a8cc953859982f09aa75a10ee584060084683ecc6c3ab116e942b9f5f350052, recovered from local git chunk objects part000+part001). Hair mesh NOT in GLB (bald) - hair texture exists in source, geometry/skinning not safely provable by GLB surgery. Shipped GLB sha256 18fc660935ed4cee32e8d77f6c2d8a26e0a0945cf3d0e03b445b01b89a26b835."
+ ],
  "retargeted_armatures": {},
  "extra_skeletons": [],
  "extra_skeleton_meshes": [],

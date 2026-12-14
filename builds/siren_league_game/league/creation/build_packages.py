@@ -106,8 +106,11 @@ roster = json.load(open(os.path.join(DATA, "roster.json")))
 stats = json.load(open(os.path.join(DATA, "stats.json")))["girls"]
 roster_by_girl = {r["girl"]: r for r in roster}
 
+# REMOVED by boss order 2026-12-14 (low poly, not good enough): baker.
+# Never re-add; replacement Shadowheart joins only after gate PASS.
+REMOVED_SLUGS = {"baker"}
 SLUG_TO_STAT_NAME = {
-    "baker": "Day of the Dead Baker", "bayonetta": "Bayonetta",
+    "bayonetta": "Bayonetta",
     "cammy": "Cammy", "esau": "Female Dark Esau (Shesau)",
     "hsien_ko": "Hsien-Ko", "karlach": "Karlach",
     "laura_matsuda": "Laura Matsuda", "lilith": "Lilith (Diablo 4 v2.0)",
@@ -115,13 +118,6 @@ SLUG_TO_STAT_NAME = {
     "master_raven": "Master Raven", "menat": "Menat",
     "mileena": "Mileena", "thrud": "Thrud", "tifa": "Tifa Lockhart",
     "selene": "Selene (Underworld)",
-    # Signed girls whose in-game GLBs landed after the first 16 packages
-    # (2026-12-08 package extension pass).
-    "mei": "Mei", "katarin": "Katarin", "frieren": "Frieren",
-    "midna": "Midna", "mandy": "Mandy", "vicki": "Vicki",
-    "valentina": "Valentina", "shadowheart": "Shadowheart",
-    "lucia_hobossy": "Lucia (hobossy)", "lucia_sk1p": "Lucia (Sk1p)",
-    "dani_vega": "Dani Vega",
 }
 
 def tres_info(slug):
@@ -175,33 +171,12 @@ def derived(core, height_m):
     return {k: {kk: vv for kk, vv in v.items() if vv is not None} for k, v in out.items()}
 
 # --------------------------------------------------------------------- build
-# Add-only merge (per character_packages.json's own rule: shipped girls are
-# never edited): packages/inventory/maps for girls whose GLB is not in
-# models/ right now are preserved from the existing outputs; girls with a
-# GLB + manifest in models/ are (re)generated and replace their own entry.
-def _load_existing(name, default):
-    p = os.path.join(DATA, name)
-    if os.path.exists(p):
-        try:
-            return json.load(open(p))
-        except Exception:
-            pass
-    return default
-
-_old_pk = _load_existing("character_packages.json", {"girls": []})
-_old_inv = _load_existing("morph_inventory.json", {})
-_old_map = _load_existing("morph_map.json", {})
-_old_packages = {p["slug"]: p for p in _old_pk.get("girls", [])
-                 if isinstance(p, dict) and "slug" in p}
-
 inventory, morph_map, packages = {}, {}, []
 for glb in sorted(glob.glob(os.path.join(MODELS, "*.glb"))):
     slug = os.path.basename(glb)[:-4]
-    man_path = os.path.join(MODELS, "manifests", slug + ".json")
-    if not os.path.exists(man_path):
-        print("SKIP %-14s no manifest (not a packaged girl / probe GLB)" % slug)
-        continue
-    man = json.load(open(man_path))
+    if slug in REMOVED_SLUGS:
+        continue  # boss-removed 2026-12-14; source GLB kept, never re-add
+    man = json.load(open(os.path.join(MODELS, "manifests", slug + ".json")))
     targets = glb_targets(glb)
     girl_inv = {"meshes": {}, "total_targets": 0, "dials": 0, "correctives": 0}
     region_dials = {}   # region -> {dial name: [meshes]}
@@ -307,36 +282,6 @@ for glb in sorted(glob.glob(os.path.join(MODELS, "*.glb"))):
              "source": "planned layer (BIKINI_NUDE_LAYERS.md)", "meshes": 0},
         ],
     })
-
-# Merge: preserved entries keep their original order; regenerated entries
-# replace in place; brand-new girls append in build order.
-# Degraded-source guard: the fighter3d .tres layer is currently missing
-# from this machine (SYSTEMS_MODES_GAPFILL_REPORT §3), so a regenerated
-# package cannot reproduce the tres-sourced identity/stats/moveset/display
-# fields, and the attire lane's "wardrobe" enrichment is not this
-# generator's output at all. For a girl who already has a package, keep
-# her shipped record and refresh ONLY the GLB-derived sections (morphs +
-# model) from the current GLB; full regeneration resumes when the .tres
-# layer is recovered.
-_new_by_slug = {p["slug"]: p for p in packages}
-merged = []
-for slug, old in _old_packages.items():
-    if slug in _new_by_slug:
-        new = _new_by_slug.pop(slug)
-        refreshed = dict(old)
-        refreshed["morphs"] = new["morphs"]
-        refreshed["model"] = new["model"]
-        merged.append(refreshed)
-    else:
-        merged.append(old)
-        if slug in _old_inv:
-            inventory[slug] = _old_inv[slug]
-        if slug in _old_map:
-            morph_map[slug] = _old_map[slug]
-for p in packages:
-    if p["slug"] in _new_by_slug:
-        merged.append(p)
-packages = merged
 
 json.dump(inventory, open(os.path.join(DATA, "morph_inventory.json"), "w"), indent=1)
 json.dump(morph_map, open(os.path.join(DATA, "morph_map.json"), "w"), indent=1)

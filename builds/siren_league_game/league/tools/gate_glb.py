@@ -258,9 +258,18 @@ def source_reference(path):
                 entry = {'image': norm_img(v['image']) if v.get('image')
                          else None,
                          'normal': norm_img(v['normal']) if v.get('normal')
-                         else None}
+                         else None,
+                         'alpha': norm_img(v['alpha']) if v.get('alpha')
+                         else None,
+                         'faces': v.get('faces')}
                 if entry['image'] or entry['normal']:
                     mats[norm_mat(name)] = entry
+                if v.get('faces') == 0:
+                    # Zero-polygon slot: exporter emits neither the
+                    # material nor its maps; do not census them as
+                    # losses (another material using the same image
+                    # still censuses it through its own entry).
+                    continue
                 for f in v.get('images') or []:
                     imgs.add(norm_img(f))
                 if entry['image']:
@@ -503,6 +512,21 @@ def gate(path, source=None, do_validator=True, vreport=None):
                     for part in r['name'].split('-'):
                         if norm_img(part):
                             glb_by_norm.setdefault(norm_img(part), idx)
+                # Alpha-merged diffuse (proven Shadowheart run #5):
+                # when Alpha is a separate image, the Khronos
+                # exporter merges it INTO the baseColor image and
+                # names the result '<diffuse>_<alpha>' — RGB is the
+                # exact diffuse, A is the exact alpha. Register the
+                # merged image under BOTH constituents, but only
+                # when both are recorded source images of this
+                # export (no speculative prefix matching).
+                merged = norm_img(r['name'])
+                for want in sorted(tex['images']):
+                    if merged.startswith(want + '_'):
+                        rest = merged[len(want) + 1:]
+                        if rest in tex['images']:
+                            glb_by_norm.setdefault(want, idx)
+                            glb_by_norm.setdefault(rest, idx)
             named = len(glb_by_norm)
             if tf['images'] and named * 2 < len(tf['images']):
                 # GLB image names unusable: fall back to raw counts.
@@ -538,6 +562,12 @@ def gate(path, source=None, do_validator=True, vreport=None):
             glb_mats = {norm_mat(r['name']): r for r in tf['materials']}
             mat_bad = []
             for mname, want in sorted(tex['materials'].items()):
+                if want.get('faces') == 0:
+                    # Material slot assigned to zero polygons: the
+                    # exporter legitimately emits no such material
+                    # (mouth-cavity class). Census records faces;
+                    # absent faces data stays strict.
+                    continue
                 row = glb_mats.get(mname)
                 if row is None:
                     mat_bad.append('%s: material absent from export'
@@ -554,7 +584,14 @@ def gate(path, source=None, do_validator=True, vreport=None):
                                 '%s: source emissive %s not carried in '
                                 'the emissive slot'
                                 % (mname, want['image']))
-                    elif img_name(row['baseColor']) != want['image']:
+                    elif img_name(row['baseColor']) != want['image'] \
+                            and not (want.get('alpha') and
+                                     img_name(row['baseColor']) ==
+                                     want['image'] + '_' +
+                                     want['alpha']):
+                        # '<diffuse>_<alpha>' is the exporter's
+                        # alpha-merged baseColor image: RGB exact
+                        # diffuse, A exact alpha — present, not lost.
                         mat_bad.append(
                             '%s: diffuse is %s, source carries %s'
                             % (mname, img_name(row['baseColor']),

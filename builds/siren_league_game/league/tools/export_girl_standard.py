@@ -137,8 +137,8 @@ def _base_color_pick(principled):
 
 
 def _mat_texture_info(mat):
-    info = {'image': None, 'normal': None, 'images': [],
-            'blend_partners': []}
+    info = {'image': None, 'normal': None, 'alpha': None,
+            'images': [], 'blend_partners': []}
     if mat is None or not mat.use_nodes:
         return info
     # Census only the images that actually FEED the Principled BSDF
@@ -185,6 +185,11 @@ def _mat_texture_info(mat):
                         slot_images.setdefault(tn.image.name,
                                                set()).add('Occlusion')
     pick = _base_color_pick(principled) if principled else None
+    if principled is not None:
+        # Alpha pick: gate_glb.py accepts the exporter's
+        # alpha-merged '<diffuse>_<alpha>' baseColor image only
+        # against this recorded pair.
+        info['alpha'] = slot_picks.get('Alpha')
     # Principled inputs with no glTF home in this exporter at all:
     # a texture driving Subsurface Scale is dropped whole (proven on
     # Lilith: spine_sss is the slot's only image and appears nowhere
@@ -210,13 +215,28 @@ def _mat_texture_info(mat):
     return info
 
 inventory['materials'] = {}
+_face_counts = {}
+for ob in bpy.data.objects:
+    if ob.type != 'MESH':
+        continue
+    _slot_mats = [s.material.name if s.material else None
+                  for s in ob.material_slots]
+    for _poly in ob.data.polygons:
+        if _poly.material_index < len(_slot_mats):
+            _n = _slot_mats[_poly.material_index]
+            if _n:
+                _face_counts[_n] = _face_counts.get(_n, 0) + 1
 for ob in bpy.data.objects:
     if ob.type != 'MESH':
         continue
     for slot in ob.material_slots:
         mat = slot.material
         if mat is not None and mat.name not in inventory['materials']:
-            inventory['materials'][mat.name] = _mat_texture_info(mat)
+            _info = _mat_texture_info(mat)
+            # Faces assigned: a zero-face slot material is skipped
+            # by the exporter by design; gate must not demand it.
+            _info['faces'] = _face_counts.get(mat.name, 0)
+            inventory['materials'][mat.name] = _info
 inventory['blend_partners'] = sorted(
     {p for v in inventory['materials'].values()
      for p in v.get('blend_partners', [])})

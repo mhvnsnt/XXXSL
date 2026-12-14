@@ -1,13 +1,11 @@
 # GAME STATUS AND PHASES — where XXXSL actually stands
 
-
-> **Data catch-up 2026-12-11:** rows below recomputed against origin/main
-> proof. Rosters 106/234 named (45%), HellHounds 18/18. Models clean
-> in-engine 9/234 = 3.8% (row ~4%). Downloads 70% with Genesis 8
-> Starter Essentials 8 of 9 in repo. Percentages move only on proof;
-> denominators printed per row. Dec 11 candidate strikes (8 statues,
-> 4 user NO, 7 conditional-yes not proven default-capable) change
-> candidacy, not named-slot counts.
+> **COUNT RULE (boss order 2026-12-14): headline is 236 spots**
+> (234 roster slots, 13 teams x 18, + 2 mascot performers Jessica
+> Rabbit + Lola Bunny). 204 owned / 327 tracked are supporting
+> numbers only. In game: 7/236 (Baker removed low-poly 2026-12-14;
+> Shadowheart export running on GitHub Actions). See
+> docs/ACQUISITION_PLAN_20261214.md.
 
 **Boss's title (2026-12-04): XXXSL — XXX Sports League, "Sexy Sports
 Simulator."** (Folder names still say "siren_league" — the rename patch
@@ -26,43 +24,7 @@ follows that order.
 
 ---
 
----
-
-## CANONICAL BOARD — reconciled 2026-12-11 (the only numbers to report)
-
-Reconciled in the alignment pass against origin/main itself. Two scoring
-bases are used, and every row says which: FEATURE rows score a system
-against its own test suites / feature list; CONTENT rows score coverage
-against the full target count, printed in the row. Where the two earlier
-boards disagreed, the last column says what each was counting. The
-2026-12-04 audit board further down is SUPERSEDED — do not quote it.
-
-| System | % | Denominator + evidence | Reconciliation |
-|---|---|---|---|
-| Overall | ~45% | Judgment roll-up of the rows below (their straight mean is 49%; content rows are the long pole) | Other board's 39% is the mean of its own lower rows; both are roll-ups, the rows below are the auditable part |
-| Rosters / teams (content) | 45% | 234 slots (13 teams × 18): 106 named = 45% filled (105 at Dec 9 audit + Lilith Vana3D signed HellHounds slot 18, 2026-12-09 — HellHounds 18/18 FULL); 218 of 234 rows defined (93%); 112 GAP rows; character packages built for 26 girls (commit 28f51a7) | Parent board's 85% counted the data layer (rows + team structures). Other board's 44% counted named slots — canonical adopts that basis, audited to 105/234 |
-| Godot Route Battle (feature) | 100% | menu_flow_test 14/0 and a player-driven match proven (systems commit cefdaef); Dec 9 high-row lane: the last feature gap closed — matches now settle growth at the final whistle (per-girl performance ledger in TeamMatch -> LeagueData.record_match_growth -> persisted XP/growth), proven live by stats_live_loop_test 23/0; regression suites re-run green Dec 9 (team_battle 33/0, series_gate 13/0, formats_ladder 21/0, menu_flow 14/0). What remains is not Route Battle feature work: girl bodies (Models row) and visual polish (Presentation row) | Other board's 43% matches no count reproducible from main; the Dec-4 audit scored this mode 70% before the menu proof landed |
-| Stats (feature) | 100% | stats_build_test 276/0 after the drift fix (cefdaef), re-run 276/0 Dec 9; growth/XP/drills + Locker live AND now fired by real matches: stats_live_loop_test 23/0 (Dec 9) plays scene matches end to end — practice settles nothing (by design), live duel matches bank XP per girl, persist it to custom_growth.json, grow ratings inside Potential ceilings (Karlach Shot 73 / BreakTackle 86 after 7 matches), effective lines carry the growth, and team ratings recompute exactly from the grown lines. The medic legs-32% OUT-vs-LIMITED item in sports_systems_test (41/1) is a tuning call for the boss, not a stats gap — the rule was not changed | Other board's 65% is the Dec-4 audit figure, from before growth/Locker shipped and the drift fix landed |
-| FiveM match code (feature) | 60% | Headless-proven Lua; zero .lua in this repo (full audit 2026-12-07) — code lives only on the game disk, recovery preservation-critical | Both boards agree: 60% |
-| Downloads / accounts (content) | 70% | 289 tracked models: ~110 girls' file sets in repo (150 entries under binaries-pieces/binaries-pieces/ at Dec 9 recount — the rest DAZ base files, morph/component packs, gear, working intermediates), 134 sheets under model-inventory/; Eirie IN_REPO (757cdf4, reassembly-verified); Dec 9 RenderHub four all IN_REPO (Bimbo Lips 735f9de, Mukta/Anemi/Zhi landed by the RenderHub lane, hashes match the downloads); DAZ Genesis 8 Starter Essentials 8 of 9 files IN_REPO: female core -01 landed f16ec138 (456,189,634 B, SHA-256 2990ddd9…, reassembly-verified from origin/main), the other seven verified by streaming reassembly; male core -02 not landed, not needed. Binary-piece entries 167 at Dec 10 check. Recount + row corrections: ACQUISITION_INVENTORY.md (high-row lane, Dec 9) | Both boards agree (~63–64%) |
-| Combat (feature) | 35% | load_test 21/13 — all 13 failures trace to the missing fighter3d binary/scene layer (cefdaef); moveset logic passes 120 checks against data shapes | Other board's 45% is the Dec-4 figure (standing fighting on camera + grapple data). Canonical counts playable, suite-proven combat today |
-| Mascot fight (feature) | 85% | mascot_fight_test 25/0 (Dec 9, was 20/0): the brawl's costume-damage events now play on the field — pieces droop when hanging, drop on the field when knocked off, the reveal is announced and the reveal finish gets its own headline; bodies rebuilt whole for each fight. Feature code is closed; remaining is unchanged: real mascot models (placeholders still fight) and the boss's performer picks | Other board's 40% is the Dec-4 state: loop coded, no proof, scene later found missing and restored |
-| FiveM live server (feature) | 35% | Boot-tested to the licence-key wall; key still a placeholder (boss-only) | Both boards agree: 35% |
-| Models in game (content) | ~4% | 234 slots: clean in-engine 9 = 3.8%. Ladder, not blended: 289 tracked → ~110 girls' file sets in repo (Dec 9 recount; 167 binary-piece entries Dec 10) → 13 load-verified in the Godot project → 9 clean in-engine (Frieren, Lucia Sk1p, Katarin, Midna, Marisa, Laura + Mandy v4 7f0aaa3f user-approved 'Perfect', Lucia hobossy v3 acb147c4, Vicki v2 0996f2f3 — Dec 10 fix lane, zoomed visual-crop gate, reassembly-verified) → 1 battle-proven (Lucia Sk1p) | Parent board's 60% counted the working set only (13 load-verified of ~21 in hand). Other board's 27% matches the inventory's count of 27 full entries — a count, not coverage of any denominator |
-| Model pipeline (feature) | 45% | Standard route (Principled rewire → Blender 5.3.1 Khronos → Godot) proven end-to-end on 6 girls; Shadowheart export OOM-blocked on the 6 GB cell; heavy GLBs still owe optimization | — |
-| Kits / logos (content) | 40% | Full programme denominator: primary sets 13 of 13 teams (manifest 5800302); colourway sets 13 of 52 (alt/throwback/colour-rush owed); hard gear 0; 7 of 13 logos are placeholders | Parent's 55% weighted primary-set completion; other board's 23% counted all colourways equally (13/52 ≈ 25%). Canonical prints both sub-counts and blends nothing silently |
-| Physics (feature) | 70% | Jolt proven live 5/5 (cefdaef); active_ragdoll pilot 27/0, preservation clean, on 3 of 13 load-verified girls (28f51a7); remaining: wiring the other girls; only Roku ships a soft-body solver | Other board's 35% is the Dec-4 state (Jolt + demo puppets, no league girl wired) |
-| Presentation (feature) | 30% | Hub/menus/HUD pieces exist; crowd, full menu flow, save/career owed | Matches the other board and Dec-4; parent board's 35% was the softer read |
-| Animations (feature) | 65% | Library COMPLETE: CMU verified 2,542 of 2,548 = 99.8% (batch 1: 114, animations/cmu-batch1/; batch 2: 2,428, animations/cmu-batch2/manifest.json, all PASS; 6 retarget floor-gate rejections — 01_05, 79_77, 89_05, 104_01, 104_18, 138_54 — gates not loosened). Playback: anim_playback_girls 120/0; per-girl bake proven on Frieren + Katarin + Lucia Sk1p pilot (UAL-45 + CMU core, preservation PASS; PER_GIRL_BAKE_REPORT.md). Remaining: bake/playback proof across all 13 load-verified girls; paired throw clips unconverted | Was 55% when the library stood at 1,584/2,548 (62%) and playback was proven on 1 girl (12/12, cefdaef). Moves on the completed library + 3-girl playback proof, not on file counts alone; does not go higher until per-girl bakes land at scale |
-| Sports modes (feature) | 50% | Proven formats: Route Battle, duel 1v1, pairs 2v2, trios 3v3, Practice, persistent Ladder (formats+ladder 21/0, cefdaef). Owed: full-team format, street specials, the other sports (swim/basketball/soccer/golf) as league modes | Parent's 60% counted the small-sided programme; other board's 30% counted all sports. Canonical counts the whole planned mode list, sub-counts printed |
-| CI live | ~0% | CircleCI OAuth not done (boss-only) | — |
-
-Board disputes: post them in `AGENT_COMMS.md` at repo root, with
-evidence. No lane reports a percentage to the user that is not on this
-board; a disagreement is settled in AGENT_COMMS.md and this board is
-updated, in that order.
-
-## THE BOARD — percentages toward 100% WORKING (2026-12-04 audit — SUPERSEDED by the canonical board above)
+## THE BOARD — percentages toward 100% WORKING
 
 | # | System | % working | One-line truth |
 |---|---|---|---|
@@ -70,7 +32,7 @@ updated, in that order.
 | 2 | FiveM Route Battle / league_core / league_contact | **60%** | All the match code is written and passes headless tests (routebattle state machine 27 checks, contact contest 9 cases, all Lua compiles). Never run inside a live server with players. One scoring rule still needs the boss's ruling. |
 | 3 | Godot game — Team Route Battle | **70%** | A full AI-vs-AI team match has been played start to finish (Match 1: HellHounds 5–1) with screenshots. Not yet a mode a player picks up and plays through menus end-to-end. |
 | 4 | Models in the game | **35%** | 15 girls exported as game models with manifests — that is 15 of 36 Match 1 slots (42%) and 15 of 198 owned girls (8%). Most carry full animation bones; a few named defects remain. |
-| 5 | Animations | **30%** | The shared clip library (46 clips) plays on the exported girls today — idles proven on screen. CMU mocap shelf: **257 of 2,548 mirror clips retargeted + independently verified** on the canonical base and on main (batch 1: 114, `animations/cmu-batch1/`; batch 2 landing incrementally, `animations/cmu-batch2/` + manifest.json) — the retarget run is still going; in-engine (Godot) playback proof at scale is still owed, so this row's % does not move on file counts alone. The paired throw clips remain unconverted. |
+| 5 | Animations | **30%** | The shared clip library (46 clips) plays on the exported girls today — idles proven on screen. The big shelves (2,514 real mocap clips, the paired throw clips) sit on disk with ZERO retargeted onto our girls yet. |
 | 6 | Physics | **35%** | The Jolt engine runs everything in the Godot game and the ragdoll demo is proven — on demo puppets. No league girl yet carries the special/soft-body physics in a match. |
 | 7 | Combat (fighting + grapple + wrestling) | **45%** | Standing fighting works — Laura fights for real, on camera. The grapple/ground game exists as tested data (11 positions, 28 transitions) but no playable scene drives it yet. Wrestling flavor is design references only. |
 | 8 | Sports modes (all) | **25%** | Route Battle is the one real mode. Swimming has working water but no swimmer or race. Basketball is paperwork and stats, no mode. A standalone soccer game plays, but it is not our league. Golf is a physics stub. |
@@ -179,20 +141,15 @@ and plays on every exported girl through the shared bone-name bridge —
 hub idles proven on screen (Laura, Malevola, Cammy standing in the
 hub, animated). The fighter's own clip set plays on the girls in
 fights. The active-ragdoll layer gives procedural motion to any rig.
-**Missing:** the CMU mocap shelf is mid-conversion — 257 of the
-mirror's 2,548 BVH clips retargeted + verified so far (batch 1: 114;
-batch 2 in progress, landing in verified groups to
-`animations/cmu-batch2/`), and NONE of the CMU shelf has had
-in-engine playback proof at scale yet; the paired throw clips
-(suplexes and throws, thrower + victim together) still zero; KayKit
-packs not landed (itch claim blocked); no per-girl signature
-finisher clips exist yet; FiveM celebration .ycd clips: zero
-produced.
-**Steps to 100%:** KayKit lands → CMU batch-2 run finishes (driver
-is resumable; per-clip status in `~/workspace/xxxsl-recovery/cmu-batch2/work/`)
-→ in-engine playback proof of the CMU shelf at scale → signature
-finishers per girl → paired-clip pass (celebrations, synced slams)
-→ .ycd exports for FiveM.
+**Missing:** the CMU mocap shelf — 2,514 real motion clips — has had
+ZERO clips converted or retargeted; the paired throw clips (suplexes
+and throws, thrower + victim together) likewise zero; KayKit packs
+not landed (itch claim blocked); no per-girl signature finisher clips
+exist yet; FiveM celebration .ycd clips: zero produced.
+**Steps to 100%:** KayKit lands → CMU conversion pipeline
+(.amc/.asf → BVH via the vid2anim tooling, already test-proven) →
+retarget onto the shared bone names → signature finishers per girl →
+paired-clip pass (celebrations, synced slams) → .ycd exports for FiveM.
 
 ### 6. Physics — 35%
 

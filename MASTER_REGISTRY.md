@@ -76,7 +76,7 @@ bikini layer built from the same files). Team per TEAMS_FULL_ROSTERS.md.
 | Lara Croft | SmutBase · ChirpyChirp99 + GTA5-Mods · alex189 | Lara Croft SOTR Survivor (Blender) + Custom Casual ped v1.5a — 2 formats, 1 girl. MISSING files on record: Rise outfit textures part 2 + Main Outfit Assets Bundle (COMPLETENESS_AUDIT.md) | UNASSIGNED |
 | Tifa Lockhart | SmutBase · Mustard | Tifa FFVIIR v5 (her GTA ped version is NOT on disk) | UNASSIGNED |
 | Shadowheart | SmutBase · Mustard | Shadowheart (BG3) Alpha 5 (Alpha 6 does not exist — checked) | UNASSIGNED |
-| Android 18 | SmutBase · Mustard | Android 18 (Dragon Ball) v2 | UNASSIGNED |
+| Android 18 | SmutBase · Mustard | Android 18 (Dragon Ball) v2 | Detroit Dream Girls (first named girl, boss 2026-12-05 — see DETROIT_DREAM_GIRLS.md) |
 | Scarlet | SmutBase · Mustard | Scarlet (FFVIIR) v2 | UNASSIGNED |
 | Jessie Rasberry | SmutBase · Mustard | Jessie Rasberry (FFVIIR) v1.2.1 | UNASSIGNED |
 | Cassie Cage | SmutBase · Mustard | Cassie Cage (MK) v1 | Fighting squad |
@@ -351,7 +351,7 @@ UNASSIGNED.
 |---|---|---|---|---|---|
 | Tzarina Katarin | SmutBase · Keoming | Tzarina Katarin — Total War (Katarin-Full.zip) | OWNED (unfiled) | YES (Blender rule) | UNASSIGNED |
 | Selene (Underworld) | Free3D | Selenne V3 / Selene (Underworld) — vampire. NOT the HXD Selene in §4 — different girl | OWNED (unfiled) | UNKNOWN | The Cutters — SIGNED 2026-12-04 (boss's ruling: the vampire goes to the blood team; the Cutters' first named signing; supersedes her provisional HellHounds Match 1 signing) |
-| Paloma Duarte ★ | 1DesignTool | Day of the Dead Baker (GLB, Catrina skull face paint) — "La Catrina" | OWNED (unfiled) | UNKNOWN | HellHounds (skull-faced slot) |
+| Paloma Duarte ★ | Free3D | Day of the Dead Baker (GLB, Catrina skull face paint) — "La Catrina" | REMOVED-LOW-QUALITY boss order 2026-12-14 — do not re-add | UNKNOWN | REMOVED (was HellHounds skull-faced slot; Shadowheart takes the slot after gate PASS) |
 
 ---
 

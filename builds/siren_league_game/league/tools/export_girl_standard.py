@@ -24,6 +24,7 @@
 #             3 = export failed (nothing silently degraded).
 import bpy
 import json
+import re
 import os
 import sys
 
@@ -136,9 +137,125 @@ def _base_color_pick(principled):
     return _pick_from_node(links[0].from_node, links[0].from_socket.name)
 
 
+# Map-role classifier + no-diffuse census (run #11): COPIED
+# verbatim from ci/prep_materials.py — keep in sync. Inventory
+# records diffuse_pick + no_diffuse_source evidence so the gate
+# passes proven solid/alpha-only materials (bra/lingerie/
+# eyebrow: no diffuse map ships) while still failing a diffuse
+# that existed in source but was lost in export.
+ROLE_TOKENS = {
+    "roughness": {"r", "rh", "rough", "roughness", "gloss",
+                  "glossiness"},
+    "normal": {"n", "nm", "norm", "normal", "normalmap"},
+    "alpha": {"a", "alpha", "opacity", "transparent",
+              "transparency"},
+    "diffuse": {"d", "d2", "albedo", "basecolor", "base",
+                "diffuse", "color", "colour", "cm"},
+    "other": {"sss", "height", "bump", "displacement", "metallic",
+              "metallicity", "metalness", "specular", "specularity",
+              "translucency", "ao", "occlusion", "mask", "emission",
+              "emissive", "cavity", "thickness", "sheen", "coat"},
+}
+# Capital single-letter suffix on a lowercase stem: ArmsR, HeadN,
+# HairD, AccessoriesA (DAZ convention). Lowercase attached letters
+# (headd) stay unclassified — 'head' would false-positive.
+ROLE_SUFFIX = {"R": "roughness", "N": "normal", "D": "diffuse",
+               "A": "alpha"}
+
+
+def classify_map_role(name):
+    """Pure: map role from image name. 'Xi Yue_Rh_<UDIM>.jpg' ->
+    roughness; 'ArmsD.jpg' -> diffuse; unknown names -> 'unknown'
+    (eligible diffuse candidate; known non-diffuse never is)."""
+    stem = re.sub(r"\.(png|jpe?g|tga|dds|bmp|webp|tiff?|exr|hdr)$",
+                  "", name or "", flags=re.I)
+    stem = re.sub(r"[._]<UDIM>$", "", stem, flags=re.I)
+    stem = re.sub(r"[._]1\d{3}$", "", stem)
+    tokens = [t for t in re.split(r"[^A-Za-z0-9]+", stem) if t]
+    if tokens:
+        last = tokens[-1].lower()
+        for role, words in ROLE_TOKENS.items():
+            if last in words:
+                return role
+        # joined forms: BaseColor, NormalMap, RoughnessMap
+        joined = re.sub(r"[^a-z]", "", stem.lower())
+        for role, words in ROLE_TOKENS.items():
+            if any(joined.endswith(w) for w in words
+                   if len(w) >= 4 or w == "sss"):
+                return role
+        # contains forms (run #9): OpacityCutout01_Thin is an
+        # alpha map, AlbedoVariation01_Light_Thin is diffuse,
+        # LipsRoughnessMakeup is roughness — role word buried
+        # mid-name, last token says nothing. Non-diffuse first
+        # so a buried opacity/roughness never reads diffuse.
+        for role in ("alpha", "roughness", "normal", "other",
+                     "diffuse"):
+            if any(w in joined for w in ROLE_TOKENS[role]
+                   if len(w) >= 5):
+                return role
+    if len(stem) >= 2 and stem[-1] in ROLE_SUFFIX \
+            and stem[-2].islower():
+        return ROLE_SUFFIX[stem[-1]]
+    return "unknown"
+
+def paired_diffuse_for_alpha(alpha_name, image_names):
+    """Pure (run #11): diffuse datablock paired with an alpha
+    map in the tree — EyelashesA -> EyelashesD. The diffuse may
+    exist as a datablock with no node in this material's tree
+    (lash-1: package ships EyelashesD.jpg + EyelashesA.jpg, tree
+    wires only the alpha). Exact stem swap only, never a guess
+    among unrelated diffuse maps."""
+    if not alpha_name or classify_map_role(alpha_name) != "alpha":
+        return None
+    stem = re.sub(r"\.(png|jpe?g|tga|dds|bmp|webp|tiff?)$", "",
+                  alpha_name, flags=re.I)
+    cands = []
+    if stem.endswith(("a", "A")):
+        cands += [stem[:-1] + "d", stem[:-1] + "_d",
+                  stem[:-1] + "D", stem[:-1] + "_D"]
+    for suf in ("alpha", "opacity", "transparent", "transparency"):
+        if stem.lower().endswith(suf):
+            root = stem[:len(stem) - len(suf)].rstrip("_- ")
+            cands += [root + x for x in
+                      ("d", "_d", "D", "_D", "Albedo", "_Albedo",
+                       "BaseColor", "_BaseColor", "Color",
+                       "_Color", "Diffuse", "_Diffuse")]
+    def norm(x):
+        x = re.sub(r"\.(png|jpe?g|tga|dds|bmp|webp|tiff?)$", "",
+                   x, flags=re.I)
+        return re.sub(r"[^a-z0-9]", "", x.lower())
+    by_norm = {norm(n): n for n in image_names}
+    for c in cands:
+        hit = by_norm.get(norm(c))
+        if hit and classify_map_role(hit) in ("diffuse", "unknown"):
+            return hit
+    return None
+
+
+def no_diffuse_evidence(tree_names, all_image_names=()):
+    """Pure (run #11): evidence dict when a material's tree
+    carries NO diffuse-class/unclassified image and no paired
+    diffuse datablock exists for its alpha maps — solid-color /
+    alpha-card by source design (bra/lingerie: bump/metallicity/
+    normal/opacity only; eyebrow: no map at all). None when a
+    diffuse candidate exists anywhere (then prep must wire it
+    and the gate must still demand it)."""
+    roles = {n: classify_map_role(n) for n in sorted(tree_names)}
+    if any(r in ("diffuse", "unknown") for r in roles.values()):
+        return None
+    for n, r in roles.items():
+        if r == "alpha" and paired_diffuse_for_alpha(
+                n, all_image_names):
+            return None
+    return {"tree_images": roles,
+            "class": "solid/alpha-only, no diffuse map in source"}
+
+
 def _mat_texture_info(mat):
     info = {'image': None, 'normal': None, 'alpha': None,
-            'images': [], 'blend_partners': []}
+            'images': [], 'blend_partners': [],
+            'diffuse_pick': None, 'no_diffuse_source': False,
+            'diffuse_evidence': None, 'tree_images': []}
     if mat is None or not mat.use_nodes:
         return info
     # Census only the images that actually FEED the Principled BSDF
@@ -203,6 +320,33 @@ def _mat_texture_info(mat):
     info['blend_partners'] = partners
     info['images'] = sorted(set(slot_images) - set(partners))
     info['image'] = pick
+    # Whole-tree census (groups incl., dangling nodes incl.):
+    # a diffuse-class image anywhere in the tree means a diffuse
+    # EXISTED; gate demands it. None anywhere + no paired
+    # diffuse datablock for the tree's alpha maps = solid/
+    # alpha-only by source design, evidence recorded.
+    tree_names = set()
+    for n in mat.node_tree.nodes:
+        for tn in _walk_images(n):
+            tree_names.add(tn.image.name)
+        if n.type == 'GROUP' and n.node_tree:
+            for gn in n.node_tree.nodes:
+                for tn in _walk_images(gn):
+                    tree_names.add(tn.image.name)
+    info['tree_images'] = sorted(tree_names)
+    if pick and classify_map_role(pick) in ('diffuse', 'unknown'):
+        info['diffuse_pick'] = pick
+    evidence = no_diffuse_evidence(
+        tree_names, [i.name for i in bpy.data.images])
+    stamp = mat.get('xxxsl_no_diffuse_source')
+    if evidence is not None:
+        info['no_diffuse_source'] = True
+        info['diffuse_evidence'] = evidence
+    elif stamp:
+        # Prep stamped it but census now sees a diffuse: census
+        # wins, material stays strict; stamp recorded for audit.
+        info['diffuse_evidence'] = {'prep_stamp': str(stamp),
+                                    'census': 'diffuse exists'}
     for n in mat.node_tree.nodes:
         if n.type != 'BSDF_PRINCIPLED':
             continue

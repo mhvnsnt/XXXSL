@@ -163,6 +163,8 @@ def texture_facts(g, bin_data):
     for m in g.get('materials', []):
         pbr = m.get('pbrMetallicRoughness', {})
         row = {'name': m.get('name', ''),
+               'baseColorFactor': pbr.get('baseColorFactor',
+                                           [1, 1, 1, 1]),
                'baseColor': slot_img(pbr.get('baseColorTexture')),
                'normal': slot_img(m.get('normalTexture')),
                'metallicRoughness': slot_img(
@@ -261,8 +263,21 @@ def source_reference(path):
                          else None,
                          'alpha': norm_img(v['alpha']) if v.get('alpha')
                          else None,
-                         'faces': v.get('faces')}
-                if entry['image'] or entry['normal']:
+                         'faces': v.get('faces'),
+                         # Run #11 census: diffuse_pick is the
+                         # Base Color pick ONLY when diffuse-class;
+                         # no_diffuse_source + evidence prove the
+                         # tree ships no diffuse map at all
+                         # (solid/alpha-only by design).
+                         'diffuse_pick': norm_img(v['diffuse_pick'])
+                         if v.get('diffuse_pick') else None,
+                         'no_diffuse_source': bool(
+                             v.get('no_diffuse_source')),
+                         'diffuse_evidence': v.get(
+                             'diffuse_evidence'),
+                         'census': 'diffuse_pick' in v}
+                if entry['image'] or entry['normal'] or \
+                        entry['no_diffuse_source']:
                     mats[norm_mat(name)] = entry
                 if v.get('faces') == 0:
                     # Zero-polygon slot: exporter emits neither the
@@ -561,6 +576,7 @@ def gate(path, source=None, do_validator=True, vreport=None):
                 return norm_img(tf['images'][idx]['name'])
             glb_mats = {norm_mat(r['name']): r for r in tf['materials']}
             mat_bad = []
+            solid_mats = []
             for mname, want in sorted(tex['materials'].items()):
                 if want.get('faces') == 0:
                     # Material slot assigned to zero polygons: the
@@ -574,20 +590,52 @@ def gate(path, source=None, do_validator=True, vreport=None):
                                    % mname)
                     continue
                 if row['baseColor'] is None:
-                    mat_bad.append('%s: no diffuse texture in export'
-                                   % mname)
-                    continue
-                if want['image']:
-                    if 'emiss' in want['image']:
-                        if img_name(row['emissive']) != want['image']:
+                    if want.get('no_diffuse_source') and not \
+                            want.get('diffuse_pick'):
+                        # Census-proven solid/alpha-only source
+                        # material (run #11 bra/lingerie/eyebrow:
+                        # package ships bump/metallicity/normal/
+                        # opacity or no map, NO diffuse). Export
+                        # material present with a baseColorFactor
+                        # (glTF default [1,1,1,1] counts) = carried
+                        # exactly; demanding a diffuse texture
+                        # would demand a map that never existed.
+                        # Named in report, never silent. A diffuse
+                        # that EXISTED (diffuse_pick recorded, or
+                        # census found one in tree so
+                        # no_diffuse_source is False) still FAILs
+                        # below — limits not loosened.
+                        if row.get('baseColorFactor') is not None:
+                            solid_mats.append(mname)
+                        else:
+                            mat_bad.append(
+                                '%s: solid-color source material '
+                                'lost its baseColorFactor' % mname)
+                    else:
+                        mat_bad.append(
+                            '%s: no diffuse texture in export'
+                            % mname)
+                        continue
+                if want.get('diffuse_pick') or (
+                        want['image'] and not want.get('census')):
+                    if 'emiss' in (want.get('diffuse_pick')
+                                   or want['image']):
+                        if img_name(row['emissive']) != (
+                                want.get('diffuse_pick')
+                                or want['image']):
                             mat_bad.append(
                                 '%s: source emissive %s not carried in '
                                 'the emissive slot'
-                                % (mname, want['image']))
-                    elif img_name(row['baseColor']) != want['image'] \
+                                % (mname,
+                                   want.get('diffuse_pick')
+                                   or want['image']))
+                    elif img_name(row['baseColor']) != (
+                            want.get('diffuse_pick')
+                            or want['image']) \
                             and not (want.get('alpha') and
                                      img_name(row['baseColor']) ==
-                                     want['image'] + '_' +
+                                     (want.get('diffuse_pick')
+                                      or want['image']) + '_' +
                                      want['alpha']):
                         # '<diffuse>_<alpha>' is the exporter's
                         # alpha-merged baseColor image: RGB exact
@@ -595,13 +643,16 @@ def gate(path, source=None, do_validator=True, vreport=None):
                         mat_bad.append(
                             '%s: diffuse is %s, source carries %s'
                             % (mname, img_name(row['baseColor']),
-                               want['image']))
+                               want.get('diffuse_pick')
+                               or want['image']))
                 if want['normal'] and want['normal'] != want['image']:
                     if img_name(row['normal']) != want['normal']:
                         mat_bad.append(
                             '%s: normal is %s, source carries %s'
                             % (mname, img_name(row['normal']),
                                want['normal']))
+            if solid_mats:
+                tex_res['solid_color_materials'] = sorted(solid_mats)
             if mat_bad:
                 result['failures'].append(
                     'MATERIAL TEXTURES: %d source material(s) lost '

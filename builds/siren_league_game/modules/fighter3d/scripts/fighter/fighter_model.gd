@@ -1,5 +1,6 @@
 class_name FighterModel
 extends Node3D
+const LOCKER_FIGHT_APPLY := preload("res://league/locker/locker_fight_apply.gd")
 ## Skinned character visual for a Fighter. Built from CharacterData (body, skin texture,
 ## hair pieces) and driven by the fighter's logic each frame: logic picks the clip and,
 ## for timed clips, the exact playback time. The animation never drives gameplay.
@@ -156,10 +157,17 @@ var _cut_frames := 0 # frames left to hold the hair and tails at the pose after 
 var player: AnimationPlayer
 var _bridge: RetargetBridge # null only if the source rig failed to load
 var _natural: NaturalMotion # breathing / joint limits / jiggle, after the bridge
+var _corrective: CorrectiveDriver # DEV-RET-04: maker pose correctives, after natural motion
+var _floor: FloorContact # solver-level floor clamp / foot plant, last pose pass
+var _secondary: SecondaryPhysics # unified secondary physics: all soft tissue + follower chains
+var _squishy: SquishyLattice # SquishyFX soft-body lattice (null when she has no zones)
+var _ragdoll: RagdollBlend # gap 3: physical fold while down (null if unbuilt)
 var _rig: Node3D # the hidden UAL source rig the clips play on
 var _body: Node3D
 var _clip: StringName
 var _contacts := {} # bone index -> rest height above the sole
+var _pelvis_bone := -1 # model pelvis bone, for the root-motion gate below
+var _pelvis_rest_y := 0.0 # its rest height in skeleton space
 var _flash_material: ShaderMaterial
 var _flash_tween: Tween
 var face_weights := {} # shape -> current weight (without the blink)
@@ -202,10 +210,30 @@ func build(data: CharacterData, alt: bool = false) -> void:
 	var base_bone_count := skeleton.get_bone_count() # before hair/cloth springs add theirs
 	for mesh: MeshInstance3D in skeleton.find_children("*", "MeshInstance3D", true, false):
 		_use_face_piece(mesh, data.model_scene.resource_path, data.model_scene.resource_path)
-	for bone_name: StringName in CONTACT_BONES:
-		var bone := skeleton.find_bone(bone_name)
+	# Contact bones resolve through the girl's retarget profile roles:
+	# the standard names (foot_l/ball_l/...) are ROLES, and each rig's
+	# real bones carry her own names (Hsien-Ko: ValveBiped.Bip01_L_Foot /
+	# ..._Toe0). A literal-name lookup silently missed on such rigs and
+	# stored bone -1, which then errored every frame in the floor pass.
+	var contact_profile := RetargetBridge.load_profile(String(data.id))
+	var contact_bones: Dictionary = contact_profile.get("bones", {})
+	var role_names := {}
+	for bone_name_v in contact_bones:
+		var entry: Variant = contact_bones[bone_name_v]
+		if typeof(entry) == TYPE_DICTIONARY and entry.get("role", "") != "":
+			role_names[entry["role"]] = bone_name_v
+	for role_name: StringName in CONTACT_BONES:
+		var real_name := String(role_names.get(String(role_name), String(role_name)))
+		var bone := skeleton.find_bone(real_name)
+		if bone < 0 and real_name.contains(":"):
+			bone = skeleton.find_bone(real_name.replace(":", "_"))
+		if bone < 0:
+			continue # rig genuinely lacks this contact bone
 		# The rest-pose sole sits ~1 cm below the origin.
 		_contacts[bone] = skeleton.get_bone_global_rest(bone).origin.y + SOLE_BELOW_ORIGIN
+	_pelvis_bone = skeleton.find_bone(&"pelvis")
+	if _pelvis_bone >= 0:
+		_pelvis_rest_y = skeleton.get_bone_global_rest(_pelvis_bone).origin.y
 	for hair_scene in data.hair_scenes:
 		_attach_skinned(hair_scene, data.model_scene.resource_path)
 	var albedo := data.alt_body_albedo if alt and data.alt_body_albedo else data.body_albedo
@@ -219,6 +247,9 @@ func build(data: CharacterData, alt: bool = false) -> void:
 	_find_face()
 
 	_setup_retarget(data, base_bone_count)
+	# DEV-UI-01: her saved Locker look (attire / accessories / gear) is
+	# laid over the spawned model — see league/locker/locker_fight_apply.gd.
+	LOCKER_FIGHT_APPLY.apply_look(body, skeleton, data)
 	_keep_materials("%s/%s/%s" % [data.id, alt, realistic])
 
 
@@ -242,16 +273,65 @@ func _setup_retarget(data: CharacterData, base_bone_count: int) -> void:
 	player.callback_mode_process = AnimationMixer.ANIMATION_CALLBACK_MODE_PROCESS_MANUAL
 	if rig_skeleton:
 		_bridge = RetargetBridge.new()
+		_bridge.unify_soft = true # SecondaryPhysics owns soft tissue (below)
 		var profile := RetargetBridge.load_profile(String(data.id))
+		# Her own physics profile (segment lengths, chain sizes, soft
+		# tissue measured off her GLB) rides inside the profile dict so
+		# the bridge's chains and the secondary pass both read it.
+		var physics := SecondaryPhysics.load_physics(String(data.id))
+		if not physics.is_empty():
+			profile["__physics"] = physics
 		if not _bridge.setup(skeleton, rig_skeleton, profile, base_bone_count):
 			push_warning("Retarget bridge: %s (%s)" % [_bridge.rig_warning, data.id])
 		else:
+			var followers: Array = []
 			for cand: Node in _body.find_children("*", "Skeleton3D", true, false):
 				if cand != skeleton:
 					_bridge.add_follower(cand as Skeleton3D)
+					followers.append(cand)
 			_natural = NaturalMotion.new()
-			if not _natural.setup(skeleton, profile, base_bone_count):
+			if not _natural.setup(skeleton, profile, base_bone_count, false):
 				_natural = null
+			_corrective = CorrectiveDriver.new()
+			if not _corrective.setup(skeleton, profile, base_bone_count, String(data.id)):
+				_corrective = null
+			_floor = FloorContact.new()
+			if not _floor.setup(skeleton, profile, base_bone_count):
+				_floor = null
+			_secondary = SecondaryPhysics.new()
+			var secondary_main := _secondary.setup(skeleton, profile, base_bone_count)
+			# Follower chains must build even when the main skeleton has
+			# no soft bones (setup_followers works without setup()).
+			_secondary.setup_followers(followers, profile)
+			if not secondary_main and _secondary.follower_chains == 0:
+				_secondary = null
+			var zones_data := SquishyLattice.load_zones(String(data.id))
+			if not zones_data.is_empty():
+				_squishy = SquishyLattice.new()
+				if not _squishy.setup(skeleton, zones_data, _body):
+					_squishy = null
+			_ragdoll = RagdollBlend.new()
+			if not _ragdoll.setup(skeleton, profile):
+				_ragdoll = null
+
+
+## Hit reaction feed (fighter.gd _take_damage): strength is the
+## damage-scaled hit strength, dir the hit's travel direction in world
+## space; converted to skeleton space for the lattice.
+func on_hit(strength: float, dir: Vector3 = Vector3.ZERO) -> void:
+	if _squishy:
+		var local_dir := dir
+		if skeleton and skeleton.is_inside_tree() and dir.length() > 0.001:
+			local_dir = skeleton.global_transform.affine_inverse().basis * dir
+		_squishy.slap(strength, local_dir)
+
+
+## Gap 3 feed: the fighter is down on the mat (knockdown / KO, grounded).
+## Blends the physical ragdoll in and out; call every rendered frame.
+func set_down(down: bool, delta: float) -> void:
+	if _ragdoll:
+		_ragdoll.set_down(down)
+		_ragdoll.update(delta)
 
 
 ## Hands one copy of this look's materials to GameState to hold, so their shaders survive
@@ -273,6 +353,13 @@ func clip_length(clip: StringName) -> float:
 	return player.get_animation(clip).length if player.has_animation(clip) else 1.0
 
 
+## True when this model's player can play `clip` ("library/clip") — the same
+## resolution show_clip uses. FightEntrance asks this to pick a walk clip
+## without touching the player itself.
+func has_clip(clip: StringName) -> bool:
+	return player != null and player.has_animation(clip)
+
+
 ## Shows `clip`. With time >= 0 the clip is posed at that exact time (timed clips such as
 ## attacks); otherwise it free-runs at `speed` (loops such as idle and walk).
 func show_clip(clip: StringName, time: float, speed: float, delta: float) -> void:
@@ -291,13 +378,24 @@ func show_clip(clip: StringName, time: float, speed: float, delta: float) -> voi
 		player.seek(maxf(target - delta, 0.0), false)
 		player.advance(delta)
 	else:
+		# Gap 5: rescale the walk cycle to this model's own leg length, so
+		# her stance foot travels at the speed the fighter node moves and
+		# plants instead of skating (the clip was authored on the UAL rig).
+		if clip == &"fight/walk_guard" and _bridge:
+			speed *= _bridge.leg_ratio()
 		player.speed_scale = speed
 		player.advance(delta)
 	if _bridge:
 		_bridge.apply(delta)
 	if _natural:
 		_natural.apply(delta)
+	if _corrective:
+		_corrective.apply()
+	if _floor:
+		_floor.apply()
 	_keep_feet_above_floor()
+	if _squishy:
+		_squishy.apply(delta)
 	if hair_springs or cloth_springs:
 		_check_hair_cut()
 
@@ -305,11 +403,27 @@ func show_clip(clip: StringName, time: float, speed: float, delta: float) -> voi
 ## The UAL clips were authored for slightly different proportions and sink these bodies'
 ## feet a few cm into the floor. Lift the body so the lowest sole sits on the floor.
 ## Only ever lifts, so jumps and other airborne poses are unaffected.
+##
+## GAP 0 GUARD (2026-12-05): this correction is a few-centimetre fix for
+## UPRIGHT clips only. It must never override the clip's root channel:
+## when the pelvis is down near the mat (knockdown, get-up), the soles are
+## sideways and "lowest sole" is meaningless — the old code read Karlach's
+## knockdown feet as 1.11 m under the floor and hoisted her whole body by
+## exactly the amount her pelvis had dropped, pinning her pelvis at
+## standing height in world space (measured: skeleton pelvis 0.073 m,
+## world pelvis 1.097 m, lift 1.110 m). So: no lift while the pelvis is
+## below 55% of its rest height, and never more than MAX_FLOOR_LIFT.
+const MAX_FLOOR_LIFT := 0.15
 func _keep_feet_above_floor() -> void:
 	var lowest := INF
 	for bone: int in _contacts:
 		lowest = minf(lowest, skeleton.get_bone_global_pose(bone).origin.y - _contacts[bone])
-	_body.position.y = maxf(-lowest, 0.0)
+	var lift := clampf(-lowest, 0.0, MAX_FLOOR_LIFT)
+	if _pelvis_bone >= 0 and _pelvis_rest_y > 0.0:
+		var pelvis_y := skeleton.get_bone_global_pose(_pelvis_bone).origin.y
+		if pelvis_y < _pelvis_rest_y * 0.55:
+			lift = 0.0
+	_body.position.y = lift
 
 
 ## Brief additive color flash (hit/block feedback): strongest at the silhouette's edge and
@@ -841,6 +955,10 @@ func eye_position() -> Vector3:
 ## straight ahead. Targets beyond the eyes' reach are followed as far as they turn, ones
 ## behind the head are ignored. Purely cosmetic.
 func set_gaze(target: Vector3, delta: float) -> void:
+	# Gap 4: the same target drives head/neck tracking in the natural
+	# layer (LookAt-style), whether or not this rig has eye blend shapes.
+	if _natural:
+		_natural.set_look_target(target)
 	if _gaze_meshes.is_empty():
 		return
 	var aim := Vector2.ZERO

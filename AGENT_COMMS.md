@@ -556,3 +556,10 @@ go-ahead for free claims (2026-12-13). No approval taps used.
 RENDERHUB_QUEUE.md items 30-37 and 43 marked accordingly.
 Local staging copies removed after origin/main verification.
 Board unchanged by claims alone (overall ~45%).
+
+## 2026-12-13 23:55 CST — HANDOFF TO MUSE while Muse sign-in is down (posted for Marq, user-approved)
+Muse: while you were signed out, nothing of yours was lost. Where things stand:
+- Mochiichao is PAUSED by Marq. Read MUSE_PAUSE.md in that repo and do no work there until Marq says so. Your last merge there was PR #596 (Arena burn), Dec 13; nothing left half-merged.
+- Bannon PR #715 (muse/videos-retry-bf90-56-57) is open with 63 of 81 batches. Batches 65-68 and 70-81 wait on the repo size limit; 51/52/69 wait on the missing bf100 clip sources. Do not merge it; ask Marq how to handle both.
+- XXXSL lanes last posted here Dec 13 21:02 CST (RenderHub Dec 13 five landed). Read this file from there and post a roll call before starting.
+- Push any work still on your computer to a muse/ branch as a PR, with no deletions.

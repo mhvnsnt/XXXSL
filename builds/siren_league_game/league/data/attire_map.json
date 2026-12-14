@@ -1,110 +1,15 @@
 {
- "_about": "Locker attire map: every wearable piece in each girl's own GLB, classified into the three mix-and-match systems (ATTIRE_SYSTEM.md). Built by league/locker/build_attire_map.py from the GLBs' node lists. Pieces exist only where her file carries the mesh; standard slots she lacks are under 'missing' and show in the Locker as unavailable - never faked.",
+ "_about": "Locker attire map: every wearable piece in each girl's own GLB, classified into the three mix-and-match systems (ATTIRE_SYSTEM.md), plus the league gear-library pieces (gear_library.json) appended for every girl. Built by league/locker/build_attire_map.py from the GLBs' node lists. Pieces exist only where her file carries the mesh; standard slots she lacks are under 'missing' and show in the Locker as unavailable - never faked. Default layer order (boss's design): sets are ordered nude, bikini, then her other sets; 'default_set' is her default base layer - 'nude' for every girl except the Carolina Clothed's, whose default is clothed. Attire default_on flags encode that default base; accessory/gear defaults are her shipped own and never change with the base layer.",
  "girls": {
-  "baker": {
-   "sets": [
-    {
-     "id": "default",
-     "label": "Baker outfit"
-    },
-    {
-     "id": "nude",
-     "label": "Nude (attire off)"
-    }
-   ],
-   "pieces": [
-    {
-     "node": "day-of-the-dead-baker.body",
-     "label": "Body",
-     "system": "body",
-     "default_on": true
-    },
-    {
-     "node": "day-of-the-dead-baker.face",
-     "label": "Face",
-     "system": "body",
-     "default_on": true
-    },
-    {
-     "node": "day-of-the-dead-baker.hair",
-     "label": "Hair",
-     "system": "accessory",
-     "default_on": true,
-     "group": "hair",
-     "style": "default"
-    },
-    {
-     "node": "day-of-the-dead-baker.crown",
-     "label": "Crown",
-     "system": "accessory",
-     "default_on": true
-    },
-    {
-     "node": "day-of-the-dead-baker.blouse",
-     "label": "Blouse",
-     "system": "attire",
-     "default_on": true,
-     "set": "default"
-    },
-    {
-     "node": "day-of-the-dead-baker.sash",
-     "label": "Sash",
-     "system": "attire",
-     "default_on": true,
-     "set": "default"
-    },
-    {
-     "node": "day-of-the-dead-baker.skirt",
-     "label": "Skirt",
-     "system": "attire",
-     "default_on": true,
-     "set": "default"
-    },
-    {
-     "node": "day-of-the-dead-baker.apron",
-     "label": "Apron",
-     "system": "attire",
-     "default_on": true,
-     "set": "default"
-    },
-    {
-     "node": "day-of-the-dead-baker.shoes",
-     "label": "Shoes",
-     "system": "gear",
-     "default_on": true
-    },
-    {
-     "node": "day-of-the-dead-baker.prop",
-     "label": "Prop",
-     "system": "accessory",
-     "default_on": true
-    }
-   ],
-   "missing": {
-    "attire": [
-     "Bikini set",
-     "Team sports kit (planned layer - UNIFORMS_FULL.md)"
-    ],
-    "accessory": [
-     "Glasses",
-     "Jewelry"
-    ],
-    "gear": [
-     "Helmet",
-     "Shoulder pads",
-     "Gloves"
-    ]
-   }
-  },
   "bayonetta": {
    "sets": [
     {
-     "id": "default",
-     "label": "Catsuit"
-    },
-    {
      "id": "nude",
      "label": "Nude (attire off)"
+    },
+    {
+     "id": "default",
+     "label": "Catsuit"
     }
    ],
    "pieces": [
@@ -162,14 +67,14 @@
      "node": "Bayonetta Summoning FormSuitLower.034",
      "label": "Catsuit (lower)",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
      "node": "Bayonetta Summoning FormSuitLower.096",
      "label": "Catsuit (lower)",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
@@ -177,8 +82,65 @@
      "label": "Jewel",
      "system": "accessory",
      "default_on": true
+    },
+    {
+     "node": "gear.cleat_left",
+     "label": "Football cleat L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_left"
+    },
+    {
+     "node": "gear.cleat_right",
+     "label": "Football cleat R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_right"
+    },
+    {
+     "node": "gear.glove_left",
+     "label": "Receiver glove L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_left"
+    },
+    {
+     "node": "gear.glove_right",
+     "label": "Receiver glove R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_right"
+    },
+    {
+     "node": "gear.helmet",
+     "label": "Football helmet (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "helmet"
+    },
+    {
+     "node": "gear.mouthguard",
+     "label": "Mouthguard (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "mouthguard"
+    },
+    {
+     "node": "gear.shoulder_pads",
+     "label": "Shoulder pads (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "shoulder_pads"
+    },
+    {
+     "node": "gear.wrist_playbook",
+     "label": "QB wrist playbook (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "wrist_playbook"
     }
    ],
+   "default_set": "nude",
    "missing": {
     "attire": [
      "Bikini set",
@@ -188,9 +150,6 @@
      "Headwear"
     ],
     "gear": [
-     "Helmet",
-     "Shoulder pads",
-     "Gloves",
      "Footwear"
     ]
    }
@@ -198,20 +157,20 @@
   "cammy": {
    "sets": [
     {
-     "id": "classic",
-     "label": "Delta Red classic"
+     "id": "nude",
+     "label": "Nude (attire off)"
     },
     {
      "id": "bikini",
      "label": "Micro bikini"
     },
     {
-     "id": "extras",
-     "label": "Alt pieces"
+     "id": "classic",
+     "label": "Delta Red classic"
     },
     {
-     "id": "nude",
-     "label": "Nude (attire off)"
+     "id": "extras",
+     "label": "Alt pieces"
     }
    ],
    "pieces": [
@@ -337,7 +296,7 @@
      "node": "Tights",
      "label": "Tights",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "classic"
     },
     {
@@ -351,7 +310,7 @@
      "node": "Top",
      "label": "Top",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "classic"
     },
     {
@@ -389,7 +348,7 @@
      "node": "Jacket",
      "label": "Jacket",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "classic"
     },
     {
@@ -414,7 +373,7 @@
      "node": "Leotard",
      "label": "Leotard",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "classic"
     },
     {
@@ -491,8 +450,65 @@
      "system": "attire",
      "default_on": false,
      "set": "bikini"
+    },
+    {
+     "node": "gear.cleat_left",
+     "label": "Football cleat L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_left"
+    },
+    {
+     "node": "gear.cleat_right",
+     "label": "Football cleat R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_right"
+    },
+    {
+     "node": "gear.glove_left",
+     "label": "Receiver glove L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_left"
+    },
+    {
+     "node": "gear.glove_right",
+     "label": "Receiver glove R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_right"
+    },
+    {
+     "node": "gear.helmet",
+     "label": "Football helmet (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "helmet"
+    },
+    {
+     "node": "gear.mouthguard",
+     "label": "Mouthguard (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "mouthguard"
+    },
+    {
+     "node": "gear.shoulder_pads",
+     "label": "Shoulder pads (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "shoulder_pads"
+    },
+    {
+     "node": "gear.wrist_playbook",
+     "label": "QB wrist playbook (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "wrist_playbook"
     }
    ],
+   "default_set": "nude",
    "missing": {
     "attire": [
      "Team sports kit (planned layer - UNIFORMS_FULL.md)"
@@ -500,10 +516,7 @@
     "accessory": [
      "Glasses"
     ],
-    "gear": [
-     "Helmet",
-     "Shoulder pads"
-    ]
+    "gear": []
    }
   },
   "esau": {
@@ -545,8 +558,65 @@
      "label": "blank.001",
      "system": "ignore",
      "default_on": true
+    },
+    {
+     "node": "gear.cleat_left",
+     "label": "Football cleat L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_left"
+    },
+    {
+     "node": "gear.cleat_right",
+     "label": "Football cleat R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_right"
+    },
+    {
+     "node": "gear.glove_left",
+     "label": "Receiver glove L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_left"
+    },
+    {
+     "node": "gear.glove_right",
+     "label": "Receiver glove R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_right"
+    },
+    {
+     "node": "gear.helmet",
+     "label": "Football helmet (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "helmet"
+    },
+    {
+     "node": "gear.mouthguard",
+     "label": "Mouthguard (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "mouthguard"
+    },
+    {
+     "node": "gear.shoulder_pads",
+     "label": "Shoulder pads (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "shoulder_pads"
+    },
+    {
+     "node": "gear.wrist_playbook",
+     "label": "QB wrist playbook (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "wrist_playbook"
     }
    ],
+   "default_set": "nude",
    "missing": {
     "attire": [
      "Bikini set",
@@ -558,9 +628,6 @@
      "Jewelry"
     ],
     "gear": [
-     "Helmet",
-     "Shoulder pads",
-     "Gloves",
      "Footwear"
     ]
    }
@@ -568,12 +635,12 @@
   "hsien_ko": {
    "sets": [
     {
-     "id": "default",
-     "label": "Jiangshi outfit"
-    },
-    {
      "id": "nude",
      "label": "Nude (attire off)"
+    },
+    {
+     "id": "default",
+     "label": "Jiangshi outfit"
     }
    ],
    "pieces": [
@@ -643,21 +710,21 @@
      "node": "Outfit_Upper",
      "label": "Outfit Upper",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
      "node": "Top",
      "label": "Top",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
      "node": "Obi",
      "label": "Obi",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
@@ -671,21 +738,21 @@
      "node": "Obi_Ribbon",
      "label": "Obi Ribbon",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
      "node": "Pants",
      "label": "Pants",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
      "node": "Front_Skirt",
      "label": "Front Skirt",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
@@ -699,8 +766,65 @@
      "label": "Shoes R",
      "system": "gear",
      "default_on": true
+    },
+    {
+     "node": "gear.cleat_left",
+     "label": "Football cleat L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_left"
+    },
+    {
+     "node": "gear.cleat_right",
+     "label": "Football cleat R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_right"
+    },
+    {
+     "node": "gear.glove_left",
+     "label": "Receiver glove L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_left"
+    },
+    {
+     "node": "gear.glove_right",
+     "label": "Receiver glove R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_right"
+    },
+    {
+     "node": "gear.helmet",
+     "label": "Football helmet (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "helmet"
+    },
+    {
+     "node": "gear.mouthguard",
+     "label": "Mouthguard (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "mouthguard"
+    },
+    {
+     "node": "gear.shoulder_pads",
+     "label": "Shoulder pads (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "shoulder_pads"
+    },
+    {
+     "node": "gear.wrist_playbook",
+     "label": "QB wrist playbook (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "wrist_playbook"
     }
    ],
+   "default_set": "nude",
    "missing": {
     "attire": [
      "Bikini set",
@@ -710,22 +834,18 @@
      "Glasses",
      "Jewelry"
     ],
-    "gear": [
-     "Helmet",
-     "Shoulder pads",
-     "Gloves"
-    ]
+    "gear": []
    }
   },
   "karlach": {
    "sets": [
     {
-     "id": "barbarian",
-     "label": "Barbarian outfit"
-    },
-    {
      "id": "nude",
      "label": "Nude (attire off)"
+    },
+    {
+     "id": "barbarian",
+     "label": "Barbarian outfit"
     }
    ],
    "pieces": [
@@ -783,17 +903,74 @@
      "node": "Karlach Barbarian Pants",
      "label": "Barbarian Pants",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "barbarian"
     },
     {
      "node": "Karlach Barbarian Top",
      "label": "Barbarian Top",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "barbarian"
+    },
+    {
+     "node": "gear.cleat_left",
+     "label": "Football cleat L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_left"
+    },
+    {
+     "node": "gear.cleat_right",
+     "label": "Football cleat R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_right"
+    },
+    {
+     "node": "gear.glove_left",
+     "label": "Receiver glove L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_left"
+    },
+    {
+     "node": "gear.glove_right",
+     "label": "Receiver glove R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_right"
+    },
+    {
+     "node": "gear.helmet",
+     "label": "Football helmet (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "helmet"
+    },
+    {
+     "node": "gear.mouthguard",
+     "label": "Mouthguard (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "mouthguard"
+    },
+    {
+     "node": "gear.shoulder_pads",
+     "label": "Shoulder pads (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "shoulder_pads"
+    },
+    {
+     "node": "gear.wrist_playbook",
+     "label": "QB wrist playbook (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "wrist_playbook"
     }
    ],
+   "default_set": "nude",
    "missing": {
     "attire": [
      "Bikini set",
@@ -804,21 +981,18 @@
      "Headwear",
      "Jewelry"
     ],
-    "gear": [
-     "Helmet",
-     "Shoulder pads"
-    ]
+    "gear": []
    }
   },
   "laura_matsuda": {
    "sets": [
     {
-     "id": "default",
-     "label": "Default outfit"
-    },
-    {
      "id": "nude",
      "label": "Nude (attire off)"
+    },
+    {
+     "id": "default",
+     "label": "Default outfit"
     }
    ],
    "pieces": [
@@ -876,21 +1050,21 @@
      "node": "L.Pants",
      "label": "Pants",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
      "node": "L.Top",
      "label": "Top",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
      "node": "L.Socks",
      "label": "Socks",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
@@ -898,8 +1072,65 @@
      "label": "Shoes",
      "system": "gear",
      "default_on": true
+    },
+    {
+     "node": "gear.cleat_left",
+     "label": "Football cleat L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_left"
+    },
+    {
+     "node": "gear.cleat_right",
+     "label": "Football cleat R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_right"
+    },
+    {
+     "node": "gear.glove_left",
+     "label": "Receiver glove L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_left"
+    },
+    {
+     "node": "gear.glove_right",
+     "label": "Receiver glove R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_right"
+    },
+    {
+     "node": "gear.helmet",
+     "label": "Football helmet (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "helmet"
+    },
+    {
+     "node": "gear.mouthguard",
+     "label": "Mouthguard (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "mouthguard"
+    },
+    {
+     "node": "gear.shoulder_pads",
+     "label": "Shoulder pads (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "shoulder_pads"
+    },
+    {
+     "node": "gear.wrist_playbook",
+     "label": "QB wrist playbook (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "wrist_playbook"
     }
    ],
+   "default_set": "nude",
    "missing": {
     "attire": [
      "Bikini set",
@@ -909,22 +1140,18 @@
      "Glasses",
      "Headwear"
     ],
-    "gear": [
-     "Helmet",
-     "Shoulder pads",
-     "Gloves"
-    ]
+    "gear": []
    }
   },
   "lilith": {
    "sets": [
     {
-     "id": "default",
-     "label": "Gown"
-    },
-    {
      "id": "nude",
      "label": "Nude (attire off)"
+    },
+    {
+     "id": "default",
+     "label": "Gown"
     }
    ],
    "pieces": [
@@ -971,17 +1198,23 @@
      "default_on": true
     },
     {
+     "node": "Lilith_Body_Futa",
+     "label": "Lilith_Body_Futa",
+     "system": "body",
+     "default_on": true
+    },
+    {
      "node": "Lilith_Corset",
      "label": "Corset",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
      "node": "Lilith_Gown",
      "label": "Gown",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
@@ -994,21 +1227,21 @@
      "node": "Lilith_Top",
      "label": "Top",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
      "node": "Lilith_Sleeves",
      "label": "Sleeves",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
      "node": "Lilith_Loincloth",
      "label": "Loincloth",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
@@ -1022,8 +1255,65 @@
      "label": "Veil Shoulders",
      "system": "accessory",
      "default_on": true
+    },
+    {
+     "node": "gear.cleat_left",
+     "label": "Football cleat L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_left"
+    },
+    {
+     "node": "gear.cleat_right",
+     "label": "Football cleat R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_right"
+    },
+    {
+     "node": "gear.glove_left",
+     "label": "Receiver glove L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_left"
+    },
+    {
+     "node": "gear.glove_right",
+     "label": "Receiver glove R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_right"
+    },
+    {
+     "node": "gear.helmet",
+     "label": "Football helmet (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "helmet"
+    },
+    {
+     "node": "gear.mouthguard",
+     "label": "Mouthguard (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "mouthguard"
+    },
+    {
+     "node": "gear.shoulder_pads",
+     "label": "Shoulder pads (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "shoulder_pads"
+    },
+    {
+     "node": "gear.wrist_playbook",
+     "label": "QB wrist playbook (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "wrist_playbook"
     }
    ],
+   "default_set": "nude",
    "missing": {
     "attire": [
      "Bikini set",
@@ -1035,8 +1325,6 @@
      "Jewelry"
     ],
     "gear": [
-     "Helmet",
-     "Gloves",
      "Footwear"
     ]
    }
@@ -1044,12 +1332,12 @@
   "malevola": {
    "sets": [
     {
-     "id": "default",
-     "label": "Street clothes"
-    },
-    {
      "id": "nude",
      "label": "Nude (attire off)"
+    },
+    {
+     "id": "default",
+     "label": "Street clothes"
     }
    ],
    "pieces": [
@@ -1089,7 +1377,7 @@
      "node": "T-shirt",
      "label": "T-Shirt",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
@@ -1102,7 +1390,7 @@
      "node": "Shorts",
      "label": "Shorts",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
@@ -1122,8 +1410,65 @@
      "label": "Eye R",
      "system": "body",
      "default_on": true
+    },
+    {
+     "node": "gear.cleat_left",
+     "label": "Football cleat L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_left"
+    },
+    {
+     "node": "gear.cleat_right",
+     "label": "Football cleat R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_right"
+    },
+    {
+     "node": "gear.glove_left",
+     "label": "Receiver glove L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_left"
+    },
+    {
+     "node": "gear.glove_right",
+     "label": "Receiver glove R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_right"
+    },
+    {
+     "node": "gear.helmet",
+     "label": "Football helmet (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "helmet"
+    },
+    {
+     "node": "gear.mouthguard",
+     "label": "Mouthguard (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "mouthguard"
+    },
+    {
+     "node": "gear.shoulder_pads",
+     "label": "Shoulder pads (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "shoulder_pads"
+    },
+    {
+     "node": "gear.wrist_playbook",
+     "label": "QB wrist playbook (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "wrist_playbook"
     }
    ],
+   "default_set": "nude",
    "missing": {
     "attire": [
      "Bikini set",
@@ -1134,15 +1479,15 @@
      "Headwear",
      "Jewelry"
     ],
-    "gear": [
-     "Helmet",
-     "Shoulder pads",
-     "Gloves"
-    ]
+    "gear": []
    }
   },
   "marisa": {
    "sets": [
+    {
+     "id": "nude",
+     "label": "Nude (attire off)"
+    },
     {
      "id": "ring",
      "label": "Ring costume"
@@ -1150,13 +1495,21 @@
     {
      "id": "suit",
      "label": "Suit"
-    },
-    {
-     "id": "nude",
-     "label": "Nude (attire off)"
     }
    ],
    "pieces": [
+    {
+     "node": "0.Body.Female",
+     "label": "Body.Female",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "0.Body.Futa",
+     "label": "Body.Futa",
+     "system": "body",
+     "default_on": true
+    },
     {
      "node": "0.Eyebrows",
      "label": "Eyebrows",
@@ -1170,14 +1523,14 @@
      "default_on": true
     },
     {
-     "node": "0.EyeShadow",
-     "label": "EyeShadow",
+     "node": "0.Eyes",
+     "label": "Eyes",
      "system": "body",
      "default_on": true
     },
     {
-     "node": "0.Eyes",
-     "label": "Eyes",
+     "node": "0.EyeShadow",
+     "label": "EyeShadow",
      "system": "body",
      "default_on": true
     },
@@ -1200,9 +1553,15 @@
      "default_on": true
     },
     {
-     "node": "0.Body.Female",
-     "label": "Body.Female",
-     "system": "body",
+     "node": "1.Footwear",
+     "label": "Footwear",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "1.Gloves",
+     "label": "Gloves",
+     "system": "gear",
      "default_on": true
     },
     {
@@ -1214,45 +1573,45 @@
      "style": "default"
     },
     {
-     "node": "2.Hair",
-     "label": "Hair",
-     "system": "accessory",
-     "default_on": true,
-     "group": "hair",
-     "style": "default"
-    },
-    {
      "node": "1.Pants",
      "label": "Pants",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "ring"
-    },
-    {
-     "node": "1.Footwear",
-     "label": "Footwear",
-     "system": "gear",
-     "default_on": true
     },
     {
      "node": "1.Skirt",
      "label": "Skirt",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "ring"
     },
     {
      "node": "1.Top",
      "label": "Top",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "ring"
     },
     {
-     "node": "1.Gloves",
-     "label": "Gloves",
-     "system": "gear",
-     "default_on": true
+     "node": "2.Belt",
+     "label": "Belt",
+     "system": "accessory",
+     "default_on": false
+    },
+    {
+     "node": "2.Glasses",
+     "label": "Glasses",
+     "system": "accessory",
+     "default_on": false
+    },
+    {
+     "node": "2.Hair",
+     "label": "Hair",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
     },
     {
      "node": "2.Jacket",
@@ -1268,17 +1627,23 @@
      "default_on": false
     },
     {
+     "node": "2.Mocassini",
+     "label": "Mocassini",
+     "system": "gear",
+     "default_on": false
+    },
+    {
+     "node": "2.Scarf",
+     "label": "Scarf",
+     "system": "accessory",
+     "default_on": false
+    },
+    {
      "node": "2.Shirt",
      "label": "Shirt",
      "system": "attire",
      "default_on": false,
      "set": "suit"
-    },
-    {
-     "node": "2.Belt",
-     "label": "Belt",
-     "system": "accessory",
-     "default_on": false
     },
     {
      "node": "2.Trousers",
@@ -1288,24 +1653,69 @@
      "set": "suit"
     },
     {
-     "node": "2.Scarf",
-     "label": "Scarf",
-     "system": "accessory",
-     "default_on": false
+     "node": "Plane",
+     "label": "Plane",
+     "system": "body",
+     "default_on": true
     },
     {
-     "node": "2.Mocassini",
-     "label": "Mocassini",
+     "node": "gear.cleat_left",
+     "label": "Football cleat L (league gear)",
      "system": "gear",
-     "default_on": false
+     "default_on": false,
+     "external": "cleat_left"
     },
     {
-     "node": "2.Glasses",
-     "label": "Glasses",
-     "system": "accessory",
-     "default_on": false
+     "node": "gear.cleat_right",
+     "label": "Football cleat R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_right"
+    },
+    {
+     "node": "gear.glove_left",
+     "label": "Receiver glove L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_left"
+    },
+    {
+     "node": "gear.glove_right",
+     "label": "Receiver glove R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_right"
+    },
+    {
+     "node": "gear.helmet",
+     "label": "Football helmet (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "helmet"
+    },
+    {
+     "node": "gear.mouthguard",
+     "label": "Mouthguard (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "mouthguard"
+    },
+    {
+     "node": "gear.shoulder_pads",
+     "label": "Shoulder pads (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "shoulder_pads"
+    },
+    {
+     "node": "gear.wrist_playbook",
+     "label": "QB wrist playbook (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "wrist_playbook"
     }
    ],
+   "default_set": "nude",
    "missing": {
     "attire": [
      "Bikini set",
@@ -1314,14 +1724,19 @@
     "accessory": [
      "Headwear"
     ],
-    "gear": [
-     "Helmet",
-     "Shoulder pads"
-    ]
+    "gear": []
    }
   },
   "master_raven": {
    "sets": [
+    {
+     "id": "nude",
+     "label": "Nude (attire off)"
+    },
+    {
+     "id": "bikini",
+     "label": "Bikini Outfit"
+    },
     {
      "id": "main",
      "label": "Main Outfit"
@@ -1333,14 +1748,6 @@
     {
      "id": "futuristic",
      "label": "Futuristic Outfit"
-    },
-    {
-     "id": "bikini",
-     "label": "Bikini Outfit"
-    },
-    {
-     "id": "nude",
-     "label": "Nude (attire off)"
     }
    ],
    "pieces": [
@@ -1550,14 +1957,14 @@
      "node": "T7 Master Raven Main Outfit - Body",
      "label": "Body",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "main"
     },
     {
      "node": "T7 Master Raven Main Outfit - Arms",
      "label": "Arms",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "main"
     },
     {
@@ -1576,14 +1983,14 @@
      "node": "T7 Master Raven Main Outfit - Left Collarbone",
      "label": "Left Collarbone",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "main"
     },
     {
      "node": "T7 Master Raven Main Outfit - Right Collarbone",
      "label": "Right Collarbone",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "main"
     },
     {
@@ -1678,8 +2085,65 @@
      "label": "T7 Master Raven Collision Mesh - Body",
      "system": "ignore",
      "default_on": true
+    },
+    {
+     "node": "gear.cleat_left",
+     "label": "Football cleat L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_left"
+    },
+    {
+     "node": "gear.cleat_right",
+     "label": "Football cleat R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_right"
+    },
+    {
+     "node": "gear.glove_left",
+     "label": "Receiver glove L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_left"
+    },
+    {
+     "node": "gear.glove_right",
+     "label": "Receiver glove R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_right"
+    },
+    {
+     "node": "gear.helmet",
+     "label": "Football helmet (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "helmet"
+    },
+    {
+     "node": "gear.mouthguard",
+     "label": "Mouthguard (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "mouthguard"
+    },
+    {
+     "node": "gear.shoulder_pads",
+     "label": "Shoulder pads (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "shoulder_pads"
+    },
+    {
+     "node": "gear.wrist_playbook",
+     "label": "QB wrist playbook (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "wrist_playbook"
     }
    ],
+   "default_set": "nude",
    "missing": {
     "attire": [
      "Team sports kit (planned layer - UNIFORMS_FULL.md)"
@@ -1687,21 +2151,18 @@
     "accessory": [
      "Glasses"
     ],
-    "gear": [
-     "Helmet",
-     "Gloves"
-    ]
+    "gear": []
    }
   },
   "menat": {
    "sets": [
     {
-     "id": "default",
-     "label": "Fortune teller outfit"
-    },
-    {
      "id": "nude",
      "label": "Nude (attire off)"
+    },
+    {
+     "id": "default",
+     "label": "Fortune teller outfit"
     }
    ],
    "pieces": [
@@ -1741,14 +2202,14 @@
      "node": "CP_Menat Cloth 01",
      "label": "CP_Cloth 01",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
      "node": "CP_Menat Cloth 02",
      "label": "CP_Cloth 02",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
@@ -1761,7 +2222,7 @@
      "node": "Menat Arm Shaw",
      "label": "Arm Shaw",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
@@ -1798,31 +2259,88 @@
      "node": "Menat Legging",
      "label": "Legging",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
      "node": "Menat Suit",
      "label": "Suit",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
      "node": "Menat Suit Bottom1",
      "label": "Suit Bottom1",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
      "node": "Menat Suit Top",
      "label": "Suit Top",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
+    },
+    {
+     "node": "gear.cleat_left",
+     "label": "Football cleat L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_left"
+    },
+    {
+     "node": "gear.cleat_right",
+     "label": "Football cleat R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_right"
+    },
+    {
+     "node": "gear.glove_left",
+     "label": "Receiver glove L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_left"
+    },
+    {
+     "node": "gear.glove_right",
+     "label": "Receiver glove R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_right"
+    },
+    {
+     "node": "gear.helmet",
+     "label": "Football helmet (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "helmet"
+    },
+    {
+     "node": "gear.mouthguard",
+     "label": "Mouthguard (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "mouthguard"
+    },
+    {
+     "node": "gear.shoulder_pads",
+     "label": "Shoulder pads (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "shoulder_pads"
+    },
+    {
+     "node": "gear.wrist_playbook",
+     "label": "QB wrist playbook (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "wrist_playbook"
     }
    ],
+   "default_set": "nude",
    "missing": {
     "attire": [
      "Bikini set",
@@ -1833,8 +2351,6 @@
      "Jewelry"
     ],
     "gear": [
-     "Helmet",
-     "Shoulder pads",
      "Footwear"
     ]
    }
@@ -1842,28 +2358,20 @@
   "mileena": {
    "sets": [
     {
-     "id": "default",
-     "label": "Default outfit"
-    },
-    {
      "id": "nude",
      "label": "Nude (attire off)"
+    },
+    {
+     "id": "default",
+     "label": "Default outfit"
     }
    ],
    "pieces": [
     {
-     "node": "MileenaX_brows",
-     "label": "MileenaX_brows",
-     "system": "body",
-     "default_on": true
-    },
-    {
-     "node": "MileenaX_hair2",
-     "label": "Hair",
+     "node": "MileenaX_saiBack",
+     "label": "Sai (back)",
      "system": "accessory",
-     "default_on": true,
-     "group": "hair",
-     "style": "default"
+     "default_on": true
     },
     {
      "node": "MileenaX_body",
@@ -1878,16 +2386,18 @@
      "default_on": true
     },
     {
-     "node": "MileenaX_lashes",
-     "label": "MileenaX_lashes",
-     "system": "body",
-     "default_on": true
-    },
-    {
      "node": "MileenaX_eyes_cornea",
      "label": "MileenaX_eyes_cornea",
      "system": "body",
      "default_on": true
+    },
+    {
+     "node": "MileenaX_hair2",
+     "label": "Hair",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
     },
     {
      "node": "MileenaX_hairMKX",
@@ -1896,6 +2406,24 @@
      "default_on": true,
      "group": "hair",
      "style": "default"
+    },
+    {
+     "node": "MileenaX_lashes",
+     "label": "MileenaX_lashes",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "Plane",
+     "label": "Plane",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "MileenaX_brows",
+     "label": "MileenaX_brows",
+     "system": "body",
+     "default_on": true
     },
     {
      "node": "MileenaX_boots",
@@ -1913,7 +2441,7 @@
      "node": "MileenaX_top",
      "label": "Top",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
     },
     {
@@ -1935,19 +2463,82 @@
      "default_on": true
     },
     {
-     "node": "MileenaX_saiBack",
-     "label": "Sai (back)",
-     "system": "accessory",
+     "node": "MileenaX_saiHand.L",
+     "label": "MileenaX_saiHand.L",
+     "system": "body",
      "default_on": true
     },
     {
      "node": "MileenaX_mypanty",
      "label": "Panty",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "default"
+    },
+    {
+     "node": "MileenaX_saiHand.R",
+     "label": "MileenaX_saiHand.R",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "gear.cleat_left",
+     "label": "Football cleat L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_left"
+    },
+    {
+     "node": "gear.cleat_right",
+     "label": "Football cleat R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_right"
+    },
+    {
+     "node": "gear.glove_left",
+     "label": "Receiver glove L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_left"
+    },
+    {
+     "node": "gear.glove_right",
+     "label": "Receiver glove R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_right"
+    },
+    {
+     "node": "gear.helmet",
+     "label": "Football helmet (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "helmet"
+    },
+    {
+     "node": "gear.mouthguard",
+     "label": "Mouthguard (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "mouthguard"
+    },
+    {
+     "node": "gear.shoulder_pads",
+     "label": "Shoulder pads (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "shoulder_pads"
+    },
+    {
+     "node": "gear.wrist_playbook",
+     "label": "QB wrist playbook (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "wrist_playbook"
     }
    ],
+   "default_set": "nude",
    "missing": {
     "attire": [
      "Bikini set",
@@ -1958,10 +2549,7 @@
      "Headwear",
      "Jewelry"
     ],
-    "gear": [
-     "Helmet",
-     "Shoulder pads"
-    ]
+    "gear": []
    }
   },
   "selene": {
@@ -2301,8 +2889,65 @@
      "label": "leftEye",
      "system": "body",
      "default_on": true
+    },
+    {
+     "node": "gear.cleat_left",
+     "label": "Football cleat L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_left"
+    },
+    {
+     "node": "gear.cleat_right",
+     "label": "Football cleat R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_right"
+    },
+    {
+     "node": "gear.glove_left",
+     "label": "Receiver glove L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_left"
+    },
+    {
+     "node": "gear.glove_right",
+     "label": "Receiver glove R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_right"
+    },
+    {
+     "node": "gear.helmet",
+     "label": "Football helmet (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "helmet"
+    },
+    {
+     "node": "gear.mouthguard",
+     "label": "Mouthguard (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "mouthguard"
+    },
+    {
+     "node": "gear.shoulder_pads",
+     "label": "Shoulder pads (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "shoulder_pads"
+    },
+    {
+     "node": "gear.wrist_playbook",
+     "label": "QB wrist playbook (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "wrist_playbook"
     }
    ],
+   "default_set": "nude",
    "missing": {
     "attire": [
      "Bikini set",
@@ -2314,15 +2959,20 @@
      "Jewelry"
     ],
     "gear": [
-     "Helmet",
-     "Shoulder pads",
-     "Gloves",
      "Footwear"
     ]
    }
   },
   "thrud": {
    "sets": [
+    {
+     "id": "nude",
+     "label": "Nude (attire off)"
+    },
+    {
+     "id": "bikini",
+     "label": "Sunny bikini"
+    },
     {
      "id": "dress",
      "label": "Cage dress"
@@ -2338,14 +2988,6 @@
     {
      "id": "teddy",
      "label": "Teddy"
-    },
-    {
-     "id": "bikini",
-     "label": "Sunny bikini"
-    },
-    {
-     "id": "nude",
-     "label": "Nude (attire off)"
     }
    ],
    "pieces": [
@@ -2385,14 +3027,14 @@
      "node": "Cage_Dress",
      "label": "Cage Dress",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "dress"
     },
     {
      "node": "CageDress_Bra",
      "label": "CageDress Bra",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "dress"
     },
     {
@@ -2443,8 +3085,65 @@
      "system": "attire",
      "default_on": false,
      "set": "bikini"
+    },
+    {
+     "node": "gear.cleat_left",
+     "label": "Football cleat L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_left"
+    },
+    {
+     "node": "gear.cleat_right",
+     "label": "Football cleat R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_right"
+    },
+    {
+     "node": "gear.glove_left",
+     "label": "Receiver glove L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_left"
+    },
+    {
+     "node": "gear.glove_right",
+     "label": "Receiver glove R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_right"
+    },
+    {
+     "node": "gear.helmet",
+     "label": "Football helmet (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "helmet"
+    },
+    {
+     "node": "gear.mouthguard",
+     "label": "Mouthguard (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "mouthguard"
+    },
+    {
+     "node": "gear.shoulder_pads",
+     "label": "Shoulder pads (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "shoulder_pads"
+    },
+    {
+     "node": "gear.wrist_playbook",
+     "label": "QB wrist playbook (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "wrist_playbook"
     }
    ],
+   "default_set": "nude",
    "missing": {
     "attire": [
      "Team sports kit (planned layer - UNIFORMS_FULL.md)"
@@ -2455,15 +3154,24 @@
      "Jewelry"
     ],
     "gear": [
-     "Helmet",
-     "Shoulder pads",
-     "Gloves",
      "Footwear"
     ]
    }
   },
   "tifa": {
    "sets": [
+    {
+     "id": "nude",
+     "label": "Nude (attire off)"
+    },
+    {
+     "id": "bikini_a",
+     "label": "Bikini A"
+    },
+    {
+     "id": "swimsuit",
+     "label": "Swimsuit"
+    },
     {
      "id": "final_fantasy_default",
      "label": "Final Fantasy Default"
@@ -2493,14 +3201,6 @@
      "label": "Pajamas"
     },
     {
-     "id": "bikini_a",
-     "label": "Bikini A"
-    },
-    {
-     "id": "swimsuit",
-     "label": "Swimsuit"
-    },
-    {
      "id": "lingerie_a",
      "label": "Lingerie A"
     },
@@ -2523,10 +3223,6 @@
     {
      "id": "extras",
      "label": "Extras"
-    },
-    {
-     "id": "nude",
-     "label": "Nude (attire off)"
     }
    ],
    "pieces": [
@@ -2640,28 +3336,28 @@
      "node": "Tifa Final Fantasy Default - Panties",
      "label": "Panties",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "final_fantasy_default"
     },
     {
      "node": "Tifa Final Fantasy Default - Skirt",
      "label": "Skirt",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "final_fantasy_default"
     },
     {
      "node": "Tifa Final Fantasy Default - Stockings",
      "label": "Stockings",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "final_fantasy_default"
     },
     {
      "node": "Tifa Final Fantasy Default - Top",
      "label": "Top",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "final_fantasy_default"
     },
     {
@@ -2674,7 +3370,7 @@
      "node": "Tifa Final Fantasy Default - Skirt with Bones",
      "label": "Skirt with Bones",
      "system": "attire",
-     "default_on": true,
+     "default_on": false,
      "set": "final_fantasy_default"
     },
     {
@@ -2953,8 +3649,65 @@
      "label": "Straps Suit",
      "system": "accessory",
      "default_on": false
+    },
+    {
+     "node": "gear.cleat_left",
+     "label": "Football cleat L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_left"
+    },
+    {
+     "node": "gear.cleat_right",
+     "label": "Football cleat R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_right"
+    },
+    {
+     "node": "gear.glove_left",
+     "label": "Receiver glove L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_left"
+    },
+    {
+     "node": "gear.glove_right",
+     "label": "Receiver glove R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_right"
+    },
+    {
+     "node": "gear.helmet",
+     "label": "Football helmet (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "helmet"
+    },
+    {
+     "node": "gear.mouthguard",
+     "label": "Mouthguard (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "mouthguard"
+    },
+    {
+     "node": "gear.shoulder_pads",
+     "label": "Shoulder pads (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "shoulder_pads"
+    },
+    {
+     "node": "gear.wrist_playbook",
+     "label": "QB wrist playbook (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "wrist_playbook"
     }
    ],
+   "default_set": "nude",
    "missing": {
     "attire": [
      "Team sports kit (planned layer - UNIFORMS_FULL.md)"
@@ -2963,11 +3716,159 @@
      "Glasses",
      "Headwear"
     ],
-    "gear": [
-     "Helmet",
-     "Shoulder pads"
-    ]
+    "gear": []
    }
+  }
+ },
+ "removed_girls": {
+  "baker": {
+   "sets": [
+    {
+     "id": "nude",
+     "label": "Nude (attire off)"
+    },
+    {
+     "id": "default",
+     "label": "Baker outfit"
+    }
+   ],
+   "pieces": [
+    {
+     "node": "day-of-the-dead-baker.body",
+     "label": "Body",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "day-of-the-dead-baker.face",
+     "label": "Face",
+     "system": "body",
+     "default_on": true
+    },
+    {
+     "node": "day-of-the-dead-baker.hair",
+     "label": "Hair",
+     "system": "accessory",
+     "default_on": true,
+     "group": "hair",
+     "style": "default"
+    },
+    {
+     "node": "day-of-the-dead-baker.crown",
+     "label": "Crown",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "day-of-the-dead-baker.blouse",
+     "label": "Blouse",
+     "system": "attire",
+     "default_on": false,
+     "set": "default"
+    },
+    {
+     "node": "day-of-the-dead-baker.sash",
+     "label": "Sash",
+     "system": "attire",
+     "default_on": false,
+     "set": "default"
+    },
+    {
+     "node": "day-of-the-dead-baker.skirt",
+     "label": "Skirt",
+     "system": "attire",
+     "default_on": false,
+     "set": "default"
+    },
+    {
+     "node": "day-of-the-dead-baker.apron",
+     "label": "Apron",
+     "system": "attire",
+     "default_on": false,
+     "set": "default"
+    },
+    {
+     "node": "day-of-the-dead-baker.shoes",
+     "label": "Shoes",
+     "system": "gear",
+     "default_on": true
+    },
+    {
+     "node": "day-of-the-dead-baker.prop",
+     "label": "Prop",
+     "system": "accessory",
+     "default_on": true
+    },
+    {
+     "node": "gear.cleat_left",
+     "label": "Football cleat L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_left"
+    },
+    {
+     "node": "gear.cleat_right",
+     "label": "Football cleat R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "cleat_right"
+    },
+    {
+     "node": "gear.glove_left",
+     "label": "Receiver glove L (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_left"
+    },
+    {
+     "node": "gear.glove_right",
+     "label": "Receiver glove R (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "glove_right"
+    },
+    {
+     "node": "gear.helmet",
+     "label": "Football helmet (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "helmet"
+    },
+    {
+     "node": "gear.mouthguard",
+     "label": "Mouthguard (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "mouthguard"
+    },
+    {
+     "node": "gear.shoulder_pads",
+     "label": "Shoulder pads (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "shoulder_pads"
+    },
+    {
+     "node": "gear.wrist_playbook",
+     "label": "QB wrist playbook (league gear)",
+     "system": "gear",
+     "default_on": false,
+     "external": "wrist_playbook"
+    }
+   ],
+   "default_set": "nude",
+   "missing": {
+    "attire": [
+     "Bikini set",
+     "Team sports kit (planned layer - UNIFORMS_FULL.md)"
+    ],
+    "accessory": [
+     "Glasses",
+     "Jewelry"
+    ],
+    "gear": []
+   },
+   "_removed": "REMOVED-LOW-QUALITY by boss order 2026-12-14 12:26 CST: too low poly, not good enough for the game. Source files kept (add-only); do NOT re-add. Replacement: Shadowheart (prep, not yet gate-passed)."
   }
  }
 }

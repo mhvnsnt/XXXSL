@@ -243,6 +243,23 @@ jobs:
             2>&1 | tee work/logs/relink.log
           echo "BLEND=$WORK" >> "$GITHUB_ENV"
 
+      # Prep normalization (Shadowheart run #5 gate failures):
+      # direct-wire slot texture picks the exporter cannot read
+      # through maker node chains, clamp [0,1] factors authored
+      # out of glTF range. Working copy only, loud report, exact
+      # textures, nothing deleted. Runs whether or not textures
+      # were relinked; source blend is never saved.
+      - name: Prep materials on working copy (graph repair + clamps)
+        run: |
+          set -euo pipefail
+          mkdir -p work/logs
+          PREP="work/${GIRL}_prepped.blend"
+          ~/blender/blender -b "$BLEND" \
+            --python .github/workflows/ci/prep_materials.py -- \
+            "$PWD/$PREP" "$PWD/work/logs/prep-report.json" \
+            2>&1 | tee work/logs/prep.log
+          echo "BLEND=$PREP" >> "$GITHUB_ENV"
+
       - name: Export with locked Khronos preset (no fallbacks)
         run: |
           set -euo pipefail

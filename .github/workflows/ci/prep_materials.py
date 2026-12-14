@@ -410,6 +410,59 @@ def choose_normal_candidate(names, material_name=None,
     return normals[0] if len(normals) == 1 else None
 
 
+def paired_diffuse_for_alpha(alpha_name, image_names):
+    """Pure (run #11): diffuse datablock paired with an alpha
+    map in the tree — EyelashesA -> EyelashesD. The diffuse may
+    exist as a datablock with no node in this material's tree
+    (lash-1: package ships EyelashesD.jpg + EyelashesA.jpg, tree
+    wires only the alpha). Exact stem swap only, never a guess
+    among unrelated diffuse maps."""
+    if not alpha_name or classify_map_role(alpha_name) != "alpha":
+        return None
+    stem = re.sub(r"\.(png|jpe?g|tga|dds|bmp|webp|tiff?)$", "",
+                  alpha_name, flags=re.I)
+    cands = []
+    if stem.endswith(("a", "A")):
+        cands += [stem[:-1] + "d", stem[:-1] + "_d",
+                  stem[:-1] + "D", stem[:-1] + "_D"]
+    for suf in ("alpha", "opacity", "transparent", "transparency"):
+        if stem.lower().endswith(suf):
+            root = stem[:len(stem) - len(suf)].rstrip("_- ")
+            cands += [root + x for x in
+                      ("d", "_d", "D", "_D", "Albedo", "_Albedo",
+                       "BaseColor", "_BaseColor", "Color",
+                       "_Color", "Diffuse", "_Diffuse")]
+    def norm(x):
+        x = re.sub(r"\.(png|jpe?g|tga|dds|bmp|webp|tiff?)$", "",
+                   x, flags=re.I)
+        return re.sub(r"[^a-z0-9]", "", x.lower())
+    by_norm = {norm(n): n for n in image_names}
+    for c in cands:
+        hit = by_norm.get(norm(c))
+        if hit and classify_map_role(hit) in ("diffuse", "unknown"):
+            return hit
+    return None
+
+
+def no_diffuse_evidence(tree_names, all_image_names=()):
+    """Pure (run #11): evidence dict when a material's tree
+    carries NO diffuse-class/unclassified image and no paired
+    diffuse datablock exists for its alpha maps — solid-color /
+    alpha-card by source design (bra/lingerie: bump/metallicity/
+    normal/opacity only; eyebrow: no map at all). None when a
+    diffuse candidate exists anywhere (then prep must wire it
+    and the gate must still demand it)."""
+    roles = {n: classify_map_role(n) for n in sorted(tree_names)}
+    if any(r in ("diffuse", "unknown") for r in roles.values()):
+        return None
+    for n, r in roles.items():
+        if r == "alpha" and paired_diffuse_for_alpha(
+                n, all_image_names):
+            return None
+    return {"tree_images": roles,
+            "class": "solid/alpha-only, no diffuse map in source"}
+
+
 def walk_tex_nodes(node):
     out, visited, stack = [], set(), [node]
     while stack:
@@ -670,6 +723,17 @@ def repair_material(mat, report):
             # stem-matched candidate (headd~head) beats a
             # non-stem pick (Lips) — exact stem equality in
             # fix 8 let both survive.
+            if not candidate:
+                # Run #11 lash-1: diffuse datablock paired with
+                # the tree's alpha map but no node in this tree.
+                for tn_name in sorted(tex_by_name):
+                    paired = paired_diffuse_for_alpha(
+                        tn_name,
+                        [i.name for i in bpy.data.images])
+                    if paired and wirable(paired, entry,
+                                          "Base Color"):
+                        candidate = paired
+                        break
             rescue = candidate if diffuse_rescue_needed(
                 name, candidate, mat.name) else None
             if not name and not rescue:
@@ -818,6 +882,29 @@ def repair_material(mat, report):
                    "only Principled(s) without Base Color texture",
                    "wired" if _principled_has_basecolor(best)
                    else "solid-color, no diffuse map in source"))
+    # Run #11 census stamp: proven no-diffuse-source materials
+    # (bra/lingerie/eyebrow class) carry evidence into the
+    # inventory so the gate passes solid/alpha-only by design
+    # while still failing a diffuse that existed but was lost.
+    _tree_names = set()
+    for node in tree.nodes:
+        for tn in walk_tex_nodes(node):
+            _tree_names.add(tn.image.name)
+    _evidence = no_diffuse_evidence(
+        _tree_names, [i.name for i in bpy.data.images])
+    try:
+        if _evidence:
+            mat["xxxsl_no_diffuse_source"] = json.dumps(_evidence)
+            entry["no_diffuse_source"] = _evidence
+            entry["repairs"].append(
+                "no diffuse map in source (evidence %s); "
+                "solid/alpha-only, diffuse NOT invented, "
+                "census stamp set (run #11)" % _evidence)
+        elif "xxxsl_no_diffuse_source" in mat:
+            del mat["xxxsl_no_diffuse_source"]
+    except Exception as e:  # noqa: BLE001 - loud, not fatal
+        entry["repairs"].append(
+            "WARNING census stamp failed: %r" % (e,))
     report["materials"].append(entry)
     for line in entry["repairs"] + entry["clamps"]:
         print("PREP %s: %s" % (mat.name, line))

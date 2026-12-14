@@ -1,0 +1,78 @@
+{
+ "file": "/home/hatch/workspace/gta6-sports-league-mod/builds/siren_league_game/models/.staging-cammy.glb",
+ "failures": [
+  "STUB IMAGE: image 0 (Image) is a placeholder but is referenced as a texture",
+  "TEXTURES MISSING: 19 source image(s) absent from export, e.g. cammy_arms_d",
+  "MATERIAL TEXTURES: 6 source material(s) lost their maps, e.g. cloth_emblem: no diffuse texture in export",
+  "KHRONOS VALIDATOR: 9 errors"
+ ],
+ "warnings": [],
+ "bytes": 114675368,
+ "joints": 798,
+ "max_joint_depth": 26,
+ "morph_targets": 1359,
+ "meshes": 48,
+ "source": {
+  "bones": 797,
+  "shape_keys": 1359,
+  "format": "standard-inventory"
+ },
+ "textures": {
+  "images": 1,
+  "textures": 18,
+  "materials": 42,
+  "materials_with_basecolor": 3,
+  "referenced_images": 1,
+  "stub_images": [
+   "Image"
+  ],
+  "status": "CHECKED",
+  "source_images": 19,
+  "missing_images": [
+   "cammy_arms_d",
+   "cammy_eye_d",
+   "cammy_face_d_v2",
+   "cammy_leg_d",
+   "camo_texture",
+   "esf009_000_02_hair_albd",
+   "esf009_000_02_hair_atos_noesisao",
+   "esf009_000_02_hair_nrrc",
+   "esf009_001_01_clotha_1_cmask",
+   "esf009_001_01_clotha_dmask",
+   "esf009_001_01_clotha_n",
+   "esf009_002_01_clotha_1_cmask",
+   "esf009_002_01_clotha_albd",
+   "esf009_002_01_clotha_nrrc",
+   "eye_emissive",
+   "g8fbaseeyelashes_udim",
+   "g8fbaseeyesb_udim",
+   "g8fbasemouthmapb_udim",
+   "g8fbasemouthmapd_udim"
+  ],
+  "material_failures": [
+   "cloth_emblem: no diffuse texture in export",
+   "cloth_strapbuckles: no diffuse texture in export",
+   "cloth_strapholder: no diffuse texture in export",
+   "esf_cloth_badge: no diffuse texture in export",
+   "esf_cloth_bootsparts: no diffuse texture in export",
+   "hair: normal is None, source carries esf009_000_02_hair_nrrc"
+  ]
+ },
+ "validator": {
+  "ran": true,
+  "errors": 9,
+  "warnings": 48,
+  "infos": 294,
+  "messages": [
+   "Value -6 is out of range.",
+   "Value 1.4500000476837158 is out of range.",
+   "Value 1.4500000476837158 is out of range.",
+   "Value 1.4500000476837158 is out of range.",
+   "Value -6 is out of range.",
+   "Value 1.4500000476837158 is out of range.",
+   "Value 1.4500000476837158 is out of range.",
+   "Value 1.5799998044967651 is out of range."
+  ]
+ },
+ "verdict": "FAIL"
+}

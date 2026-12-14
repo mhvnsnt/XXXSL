@@ -1,0 +1,725 @@
+{
+ "slug": "esau",
+ "char_id": "esau",
+ "verdict": "FAIL",
+ "class": "structural",
+ "checks": {
+  "physics_wired": {
+   "status": "pass",
+   "detail": "28/28 chains carry Daldri-method measured values"
+  },
+  "pinned_bones": {
+   "status": "pass",
+   "detail": "0 pinned bones over 1501 ticks (pelvis path 51.86 m)",
+   "count": 0
+  },
+  "stretch_audit": {
+   "status": "fail",
+   "detail": "max bone-length deviation 95.78% \u2014 exporter-era damage class"
+  },
+  "pose_fidelity": {
+   "status": "fail",
+   "detail": "no pose-fidelity audit on file (models/manifests/esau.posefidelity.json)"
+  },
+  "correctives_active": {
+   "status": "na",
+   "detail": "2 correctives in her file, none joint-encoded \u2014 no drivers exist to wire (source truth)"
+  },
+  "softbody_zones": {
+   "status": "pass",
+   "detail": "4 SquishyFX zones from her own skin weights"
+  },
+  "cloth_chains": {
+   "status": "na",
+   "detail": "no cloth bones in her source"
+  },
+  "measurement_traceability": {
+   "status": "pass",
+   "detail": "mass 38.8 kg measured from her mesh (game-scaled; raw 57.4 kg); segments table:dempster_winter; chains measured:bake"
+  }
+ },
+ "measurement_inventory": {
+  "height_m": 1.6674,
+  "height_source": "GLB body-mesh bounding-box height (mesh wins over the skeleton estimate)",
+  "height_glb_skeleton_m": 0.7231,
+  "height_glb_mesh_m": 1.6674,
+  "height_native_model_measured_m": null,
+  "height_discrepancy_cm": 94.4,
+  "model_scale": 0.878,
+  "height_game_scaled_m": 1.464,
+  "segment_lengths": {
+   "thigh_l": 0.0485,
+   "thigh_r": 0.0485,
+   "shank_l": 0.0634,
+   "shank_r": 0.0634,
+   "foot_l": 0.0531,
+   "foot_r": 0.0531,
+   "upper_arm_l": 0.2228,
+   "upper_arm_r": 0.2228,
+   "forearm_l": 0.191,
+   "forearm_r": 0.191,
+   "hand_l": 0.1491,
+   "hand_r": 0.1491,
+   "trunk_pelvis": 0.1089,
+   "trunk_lower": 0.0889,
+   "trunk_upper": 0.1179,
+   "trunk_chest": 0.1767,
+   "neck": 0.0599,
+   "head": 0.0599
+  },
+  "segment_lengths_source": "rest-skeleton distances via her retarget profile role map (retarget_profile)",
+  "role_map": {
+   "Head": "Head",
+   "ball_l": "ball_l",
+   "ball_r": "ball_r",
+   "calf_l": "calf_l",
+   "calf_r": "calf_r",
+   "clavicle_l": "clavicle_l",
+   "clavicle_r": "clavicle_r",
+   "foot_l": "foot_l",
+   "foot_r": "foot_r",
+   "hand_l": "hand_l",
+   "hand_r": "hand_r",
+   "index_01_l": "index_01_l",
+   "index_01_r": "index_01_r",
+   "index_02_l": "index_02_l",
+   "index_02_r": "index_02_r",
+   "index_03_l": "index_03_l",
+   "index_03_r": "index_03_r",
+   "lowerarm_l": "lowerarm_l",
+   "lowerarm_r": "lowerarm_r",
+   "middle_01_l": "middle_01_l",
+   "middle_01_r": "middle_01_r",
+   "middle_02_l": "middle_02_l",
+   "middle_02_r": "middle_02_r",
+   "middle_03_l": "middle_03_l",
+   "middle_03_r": "middle_03_r",
+   "neck_01": "neck_01",
+   "pelvis": "pelvis",
+   "pinky_01_l": "pinky_01_l",
+   "pinky_01_r": "pinky_01_r",
+   "pinky_02_l": "pinky_02_l",
+   "pinky_02_r": "pinky_02_r",
+   "pinky_03_l": "pinky_03_l",
+   "pinky_03_r": "pinky_03_r",
+   "spine_01": "spine_01",
+   "spine_02": "spine_02",
+   "spine_03": "spine_03",
+   "thigh_l": "thigh_l",
+   "thigh_r": "thigh_r",
+   "thumb_01_l": "thumb_01_l",
+   "thumb_01_r": "thumb_01_r",
+   "thumb_02_l": "thumb_02_l",
+   "thumb_02_r": "thumb_02_r",
+   "thumb_03_l": "thumb_03_l",
+   "thumb_03_r": "thumb_03_r",
+   "upperarm_l": "upperarm_l",
+   "upperarm_r": "upperarm_r"
+  },
+  "total_mass_kg": 57.39,
+  "total_volume_m3": 0.05465,
+  "mass_method": "signed-tetrahedron volume of her body mesh(es) x 1050 kg/m^3 (reference:density_1050)",
+  "body_mesh_choice": "node 'Body.dmx' only; 'BodyHDTail.dmx' is a duplicate body+tail variant (excluded to avoid double-counting), 'blank' clamped copies and Hair excluded",
+  "body_mesh_nodes": [
+   "Body.dmx"
+  ],
+  "total_mass_game_scaled_kg": 38.84,
+  "segment_masses": {
+   "head": {
+    "mass_kg": 3.983,
+    "fraction": 0.0694,
+    "source": "table:dempster_winter"
+   },
+   "trunk": {
+    "mass_kg": 24.94,
+    "fraction": 0.4346,
+    "source": "table:dempster_winter"
+   },
+   "upper_arm_l": {
+    "mass_kg": 1.555,
+    "fraction": 0.0271,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "upper_arm_r": {
+    "mass_kg": 1.555,
+    "fraction": 0.0271,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "forearm_l": {
+    "mass_kg": 0.93,
+    "fraction": 0.0162,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "forearm_r": {
+    "mass_kg": 0.93,
+    "fraction": 0.0162,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "hand_l": {
+    "mass_kg": 0.35,
+    "fraction": 0.0061,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "hand_r": {
+    "mass_kg": 0.35,
+    "fraction": 0.0061,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "thigh_l": {
+    "mass_kg": 8.126,
+    "fraction": 0.1416,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "thigh_r": {
+    "mass_kg": 8.126,
+    "fraction": 0.1416,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "shank_l": {
+    "mass_kg": 2.485,
+    "fraction": 0.0433,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "shank_r": {
+    "mass_kg": 2.485,
+    "fraction": 0.0433,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "foot_l": {
+    "mass_kg": 0.786,
+    "fraction": 0.0137,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   },
+   "foot_r": {
+    "mass_kg": 0.786,
+    "fraction": 0.0137,
+    "per_side": true,
+    "source": "table:dempster_winter"
+   }
+  },
+  "segment_masses_source": "table:dempster_winter \u2014 Winter, Biomechanics and Motor Control of Human Movement, from Dempster 1955 (TABLE fractions x her measured total mass)",
+  "chain_inventory": {
+   "DEF-Hair": {
+    "kind": "chain",
+    "class": "hair",
+    "bone_count": 2,
+    "bones": [
+     "DEF-Hair",
+     "DEF-Hair.001"
+    ],
+    "total_length_m": 0.1223,
+    "mass_kg": 0.04143,
+    "l_com_m": 0.1084,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 85.0,
+     "damp": 2.2,
+     "max_deg": 1.99,
+     "max_rad": 0.0347
+    }
+   },
+   "DEF-Hair.002": {
+    "kind": "chain",
+    "class": "hair",
+    "bone_count": 2,
+    "bones": [
+     "DEF-Hair.002",
+     "DEF-Hair.003"
+    ],
+    "total_length_m": 0.1021,
+    "mass_kg": 0.06437,
+    "l_com_m": 0.0841,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 85.0,
+     "damp": 2.2,
+     "max_deg": 2.2,
+     "max_rad": 0.0383
+    }
+   },
+   "DEF-Hair.004": {
+    "kind": "chain",
+    "class": "hair",
+    "bone_count": 2,
+    "bones": [
+     "DEF-Hair.004",
+     "DEF-Hair.005"
+    ],
+    "total_length_m": 0.1021,
+    "mass_kg": 0.03784,
+    "l_com_m": 0.1093,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 85.0,
+     "damp": 2.2,
+     "max_deg": 2.01,
+     "max_rad": 0.035
+    }
+   },
+   "DEF-Hair.006": {
+    "kind": "chain",
+    "class": "hair",
+    "bone_count": 2,
+    "bones": [
+     "DEF-Hair.006",
+     "DEF-Hair.007"
+    ],
+    "total_length_m": 0.0925,
+    "mass_kg": 0.03013,
+    "l_com_m": 0.0953,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 85.0,
+     "damp": 2.2,
+     "max_deg": 1.93,
+     "max_rad": 0.0337
+    }
+   },
+   "DEF-Hair.008": {
+    "kind": "chain",
+    "class": "hair",
+    "bone_count": 2,
+    "bones": [
+     "DEF-Hair.008",
+     "DEF-Hair.009"
+    ],
+    "total_length_m": 0.0989,
+    "mass_kg": 0.03424,
+    "l_com_m": 0.1114,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 85.0,
+     "damp": 2.2,
+     "max_deg": 2.01,
+     "max_rad": 0.035
+    }
+   },
+   "DEF-Hair.010": {
+    "kind": "chain",
+    "class": "hair",
+    "bone_count": 2,
+    "bones": [
+     "DEF-Hair.010",
+     "DEF-Hair.011"
+    ],
+    "total_length_m": 0.0968,
+    "mass_kg": 0.03436,
+    "l_com_m": 0.0875,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 85.0,
+     "damp": 2.2,
+     "max_deg": 1.94,
+     "max_rad": 0.0338
+    }
+   },
+   "DEF-Hair.012": {
+    "kind": "chain",
+    "class": "hair",
+    "bone_count": 2,
+    "bones": [
+     "DEF-Hair.012",
+     "DEF-Hair.013"
+    ],
+    "total_length_m": 0.0727,
+    "mass_kg": 0.01852,
+    "l_com_m": 0.0715,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 85.0,
+     "damp": 2.2,
+     "max_deg": 2.17,
+     "max_rad": 0.0378
+    }
+   },
+   "DEF-Hair.014": {
+    "kind": "chain",
+    "class": "hair",
+    "bone_count": 2,
+    "bones": [
+     "DEF-Hair.014",
+     "DEF-Hair.015"
+    ],
+    "total_length_m": 0.086,
+    "mass_kg": 0.03391,
+    "l_com_m": 0.0947,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 85.0,
+     "damp": 2.2,
+     "max_deg": 2.2,
+     "max_rad": 0.0384
+    }
+   },
+   "DEF-Hair.016": {
+    "kind": "chain",
+    "class": "hair",
+    "bone_count": 2,
+    "bones": [
+     "DEF-Hair.016",
+     "DEF-Hair.017"
+    ],
+    "total_length_m": 0.0978,
+    "mass_kg": 0.047,
+    "l_com_m": 0.1056,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 85.0,
+     "damp": 2.2,
+     "max_deg": 2.27,
+     "max_rad": 0.0395
+    }
+   },
+   "DEF-Hair.018": {
+    "kind": "soft",
+    "class": null,
+    "bone_count": 1,
+    "bones": [
+     "DEF-Hair.018"
+    ],
+    "total_length_m": 0.0,
+    "mass_kg": "pending_bake",
+    "mass_source": "pending_bake"
+   },
+   "DEF-Hair.019": {
+    "kind": "soft",
+    "class": null,
+    "bone_count": 1,
+    "bones": [
+     "DEF-Hair.019"
+    ],
+    "total_length_m": 0.0,
+    "mass_kg": "pending_bake",
+    "mass_source": "pending_bake"
+   },
+   "DEF-Hair.020": {
+    "kind": "soft",
+    "class": null,
+    "bone_count": 1,
+    "bones": [
+     "DEF-Hair.020"
+    ],
+    "total_length_m": 0.0,
+    "mass_kg": "pending_bake",
+    "mass_source": "pending_bake"
+   },
+   "DEF-Hair.021": {
+    "kind": "soft",
+    "class": null,
+    "bone_count": 1,
+    "bones": [
+     "DEF-Hair.021"
+    ],
+    "total_length_m": 0.0,
+    "mass_kg": "pending_bake",
+    "mass_source": "pending_bake"
+   },
+   "DEF-Hair.022": {
+    "kind": "soft",
+    "class": null,
+    "bone_count": 1,
+    "bones": [
+     "DEF-Hair.022"
+    ],
+    "total_length_m": 0.0,
+    "mass_kg": "pending_bake",
+    "mass_source": "pending_bake"
+   },
+   "DEF-Hair.023": {
+    "kind": "soft",
+    "class": null,
+    "bone_count": 1,
+    "bones": [
+     "DEF-Hair.023"
+    ],
+    "total_length_m": 0.0,
+    "mass_kg": "pending_bake",
+    "mass_source": "pending_bake"
+   },
+   "DEF-Hair.024": {
+    "kind": "soft",
+    "class": null,
+    "bone_count": 1,
+    "bones": [
+     "DEF-Hair.024"
+    ],
+    "total_length_m": 0.0,
+    "mass_kg": "pending_bake",
+    "mass_source": "pending_bake"
+   },
+   "DEF-Hair.025": {
+    "kind": "soft",
+    "class": null,
+    "bone_count": 1,
+    "bones": [
+     "DEF-Hair.025"
+    ],
+    "total_length_m": 0.0,
+    "mass_kg": "pending_bake",
+    "mass_source": "pending_bake"
+   },
+   "DEF-Hair.026": {
+    "kind": "soft",
+    "class": null,
+    "bone_count": 1,
+    "bones": [
+     "DEF-Hair.026"
+    ],
+    "total_length_m": 0.0,
+    "mass_kg": "pending_bake",
+    "mass_source": "pending_bake"
+   },
+   "DEF-Hair.027": {
+    "kind": "soft",
+    "class": null,
+    "bone_count": 1,
+    "bones": [
+     "DEF-Hair.027"
+    ],
+    "total_length_m": 0.0,
+    "mass_kg": "pending_bake",
+    "mass_source": "pending_bake"
+   },
+   "DEF-Hair.028": {
+    "kind": "soft",
+    "class": null,
+    "bone_count": 1,
+    "bones": [
+     "DEF-Hair.028"
+    ],
+    "total_length_m": 0.0,
+    "mass_kg": "pending_bake",
+    "mass_source": "pending_bake"
+   },
+   "DEF-Hair.029": {
+    "kind": "chain",
+    "class": "hair",
+    "bone_count": 2,
+    "bones": [
+     "DEF-Hair.029",
+     "DEF-Hair.030"
+    ],
+    "total_length_m": 0.0744,
+    "mass_kg": 0.02501,
+    "l_com_m": 0.0673,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 75.0,
+     "damp": 1.9,
+     "max_deg": 2.14,
+     "max_rad": 0.0374
+    }
+   },
+   "DEF-Hair.031": {
+    "kind": "chain",
+    "class": "hair",
+    "bone_count": 2,
+    "bones": [
+     "DEF-Hair.031",
+     "DEF-Hair.032"
+    ],
+    "total_length_m": 0.0704,
+    "mass_kg": 0.02204,
+    "l_com_m": 0.0671,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 35.0,
+     "damp": 0.9,
+     "max_deg": 3.12,
+     "max_rad": 0.0545
+    }
+   },
+   "DEF-Hair.033": {
+    "kind": "chain",
+    "class": "hair",
+    "bone_count": 2,
+    "bones": [
+     "DEF-Hair.033",
+     "DEF-Hair.034"
+    ],
+    "total_length_m": 0.0881,
+    "mass_kg": 0.03271,
+    "l_com_m": 0.0826,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 45.0,
+     "damp": 1.2,
+     "max_deg": 3.34,
+     "max_rad": 0.0583
+    }
+   },
+   "DEF_Boob.L": {
+    "kind": "soft",
+    "class": "soft",
+    "bone_count": 2,
+    "bones": [
+     "DEF_Boob.L",
+     "DEF_Boob.L.001"
+    ],
+    "total_length_m": 0.0898,
+    "mass_kg": 0.06237,
+    "l_com_m": 0.078,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 55.0,
+     "damp": 1.4,
+     "max_deg": 3.72,
+     "max_rad": 0.0649
+    }
+   },
+   "DEF_Boob.R": {
+    "kind": "soft",
+    "class": "soft",
+    "bone_count": 2,
+    "bones": [
+     "DEF_Boob.R",
+     "DEF_Boob.R.001"
+    ],
+    "total_length_m": 0.0898,
+    "mass_kg": 0.06236,
+    "l_com_m": 0.078,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 55.0,
+     "damp": 1.4,
+     "max_deg": 3.72,
+     "max_rad": 0.0649
+    }
+   },
+   "DEF_Butt.L": {
+    "kind": "soft",
+    "class": null,
+    "bone_count": 1,
+    "bones": [
+     "DEF_Butt.L"
+    ],
+    "total_length_m": 0.0,
+    "mass_kg": "pending_bake",
+    "mass_source": "pending_bake"
+   },
+   "DEF_Butt.R": {
+    "kind": "soft",
+    "class": null,
+    "bone_count": 1,
+    "bones": [
+     "DEF_Butt.R"
+    ],
+    "total_length_m": 0.0,
+    "mass_kg": "pending_bake",
+    "mass_source": "pending_bake"
+   },
+   "DEF_Tail.001": {
+    "kind": "chain",
+    "class": "tail",
+    "bone_count": 11,
+    "bones": [
+     "DEF_Tail.001",
+     "DEF_Tail.003",
+     "DEF_Tail.005",
+     "DEF_Tail.006",
+     "DEF_Tail.007",
+     "DEF_Tail.008",
+     "DEF_Tail.009",
+     "DEF_Tail.010",
+     "DEF_Tail.011",
+     "DEF_Tail.012",
+     "DEF_Tail.014"
+    ],
+    "total_length_m": 0.6196,
+    "mass_kg": 0.47035,
+    "l_com_m": 0.1788,
+    "mass_source": "bake_chain_measurement.py measured block (copied)",
+    "bake": {
+     "stiff": 85.0,
+     "damp": 2.2,
+     "max_deg": 2.77,
+     "max_rad": 0.0483
+    }
+   }
+  },
+  "soft_zone_volumes": {
+   "breast_l": {
+    "volume_m3": 0.000729,
+    "volume_l": 0.729,
+    "depth_m": 0.0253,
+    "zone_vertices": 2073,
+    "zone_triangles": 3302,
+    "method": "mesh_weighted_prism_estimate",
+    "note": "ESTIMATE derived from her mesh (skin-weight prism), not an exact volume",
+    "anchor_bones": [
+     "DEF_Boob.L.001",
+     "DEF_Boob.L"
+    ]
+   },
+   "breast_r": {
+    "volume_m3": 0.000196,
+    "volume_l": 0.196,
+    "depth_m": 0.0821,
+    "zone_vertices": 82,
+    "zone_triangles": 80,
+    "method": "mesh_weighted_prism_estimate",
+    "note": "ESTIMATE derived from her mesh (skin-weight prism), not an exact volume",
+    "anchor_bones": [
+     "DEF_Boob.R.001",
+     "DEF_Boob.R"
+    ]
+   },
+   "butt_l": {
+    "volume_m3": 0.004742,
+    "volume_l": 4.742,
+    "depth_m": 0.0867,
+    "zone_vertices": 989,
+    "zone_triangles": 1051,
+    "method": "mesh_weighted_prism_estimate",
+    "note": "ESTIMATE derived from her mesh (skin-weight prism), not an exact volume",
+    "anchor_bones": [
+     "DEF_Butt.L.001",
+     "DEF_Butt.L"
+    ]
+   },
+   "belly": {
+    "volume_m3": 0.006922,
+    "volume_l": 6.922,
+    "depth_m": 0.0973,
+    "zone_vertices": 2194,
+    "zone_triangles": 2207,
+    "method": "mesh_weighted_prism_estimate",
+    "note": "ESTIMATE derived from her mesh (skin-weight prism), not an exact volume",
+    "anchor_bones": [
+     "spine_02",
+     "spine_01"
+    ]
+   }
+  },
+  "joint_ranges": {
+   "corrective_encoded": {},
+   "corrective_source": "measured:corrective_names (league/data/corrective_profiles.json)",
+   "anatomical_rom_table": {
+    "knee_flexion_deg": 140.0,
+    "elbow_flexion_deg": 149.0,
+    "neck_deg": 57.0,
+    "head_deg": 69.0,
+    "spine_segment_deg": 49.0,
+    "source": "table:anatomical_rom",
+    "citation": "AAOS/Dempster anatomical ROM as used by NaturalMotion (natural_motion.gd constants)"
+   }
+  },
+  "flags": [
+   "height discrepancy 94.4 cm between GLB skeleton estimate (0.723 m) and authoritative mesh height (1.667 m)",
+   "leg segment lengths (thigh+shank = 0.112 m) are implausibly short vs height 1.667 m \u2014 her rig's leg joints are clustered (measured as-is, not fudged)"
+  ],
+  "generated_by": "league/tools/gen_measurement_inventory.py",
+  "date": "2026-12-05"
+ }
+}

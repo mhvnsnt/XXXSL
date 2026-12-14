@@ -11,6 +11,27 @@
 # Packed images are left alone. The source blend is never saved; the
 # relinked scene is saved as the working copy for export.
 #
+# UDIM NORMALIZE (fixed 2026-12-14 after Shadowheart run #4):
+# ROOT CAUSE was ours: find_match spliced "<UDIM>" into the full
+# candidate path at the tile's BASENAME offset, mangling
+# /home/runner/work/.../Xi Yue_Rh_1001.jpg into
+# /home/runn1001ork/.../Xi Yue_Rh_1001.jpg; the Khronos exporter
+# then faithfully failed to read that path in __encode_unhappy_udim.
+# find_match now splices via udim_placeholder_path (basename-safe).
+# Defense in depth, because maker blends also carry source=TILED
+# images naming the literal first tile instead of the placeholder,
+# and the exporter's unhappy-UDIM path loads filepath_raw from disk
+# (packing alone does not bypass it):
+# So every resolved TILED / <UDIM> image is normalized here:
+#   single tile 1001 on disk -> de-UDIM: source=FILE, filepath=the
+#     actual tile file (exporter then reads image.pixels, exact
+#     texture, no degradation);
+#   multi-tile (or single non-1001 tile) -> keep TILED, filepath AND
+#     filepath_raw carry the literal <UDIM> placeholder the exporter
+#     substitutes correctly, and pack() the tiles into the working
+#     blend as a belt-and-braces copy.
+# Counts are reported loud: de_udim / udim_kept / packed_now.
+#
 # FAIL RULE (fixed 2026-12-14 after Shadowheart run 49363525324):
 # only images actually USED by material node trees of mesh objects in
 # the scene can fail the run (exit 3, listed with object/material).
@@ -97,16 +118,80 @@ def find_match(filepath, index):
         return _rank(hits)[0], "basename", len(hits)
     hits = _udim_candidates(base, index)
     if hits:
-        first = hits[0]
-        m = TILE_RE.search(os.path.basename(first))
-        if m and "<udim>" not in first.lower():
-            first = first[:m.start(1)] + "<UDIM>" + first[m.end(1):]
-        return first, "udim", len(hits)
+        # Placeholder via udim_placeholder_path, which splices at the
+        # BASENAME offset. The old code applied the basename span to
+        # the full path, mangling /home/runner/work/... into
+        # /home/runn1001ork/... (Shadowheart run #4 root cause).
+        return udim_placeholder_path(hits[0]), "udim", len(hits)
     hits = [p for p in index["by_stem"].get(stem_of(base), [])
             if os.path.splitext(p.lower())[1] in IMAGE_EXTS]
     if hits:
         return _rank(hits)[0], "stem-ext", len(hits)
     return None, None, 0
+
+
+def tile_files(filepath, index):
+    """[(tile_number, path)] for tile files on disk matching this
+    reference, one per tile number, extension-ranked."""
+    seen = {}
+    for path in _udim_candidates(norm_name(filepath), index):
+        m = TILE_RE.search(os.path.basename(path))
+        if m:
+            seen.setdefault(int(m.group(1)), path)
+    return sorted(seen.items())
+
+
+def udim_placeholder_path(tile_path):
+    """Actual tile path -> same path with <UDIM> for the tile number."""
+    folder, base = os.path.split(tile_path)
+    m = TILE_RE.search(base)
+    if not m:
+        return tile_path
+    return os.path.join(folder, base[:m.start(1)] + "<UDIM>"
+                        + base[m.end(1):])
+
+
+def normalize_decision(source, filepath, tiles):
+    """Pure decision: 'de-udim', 'keep-tiled', or None (not UDIM).
+    tiles = [(number, path)] on disk."""
+    if source != "TILED" and "<udim>" not in (filepath or "").lower():
+        return None
+    if len(tiles) == 1 and tiles[0][0] == 1001:
+        return "de-udim"
+    return "keep-tiled"
+
+
+def apply_normalize(img, tiles):
+    """Normalize one resolved image in place. Returns action taken
+    ('de-udim' / 'keep-tiled' / None). Duck-typed for unit tests:
+    img needs .name/.source/.filepath and optionally .filepath_raw,
+    .reload(), .pack()."""
+    action = normalize_decision(getattr(img, "source", ""),
+                                getattr(img, "filepath", ""), tiles)
+    if action is None:
+        return None
+    if action == "de-udim":
+        img.source = "FILE"
+        img.filepath = tiles[0][1]
+        if "<UDIM>" in img.name:
+            img.name = img.name.replace("<UDIM>", "1001")
+    else:
+        # Placeholder in both filepath and filepath_raw: the exporter
+        # substitutes <UDIM> in filepath_raw; a literal 1001 there is
+        # what it mangles.
+        placeholder = udim_placeholder_path(tiles[0][1]) if tiles \
+            else img.filepath
+        img.source = "TILED"
+        img.filepath = placeholder
+        try:
+            img.filepath_raw = placeholder
+        except Exception:  # noqa: BLE001 - filepath already set
+            pass
+    try:
+        img.reload()
+    except Exception:  # noqa: BLE001 - caller reports via entry
+        pass
+    return action
 
 
 def path_exists(filepath):
@@ -161,7 +246,44 @@ def main(argv):
     index = build_index(tex_dir)
     used = collect_used_images(bpy.data.objects)
     report = {"relinked": [], "used_missing": [], "warnings": [],
-              "already_ok": [], "packed": []}
+              "already_ok": [], "packed": [], "de_udim": [],
+              "udim_kept": [], "packed_now": []}
+
+    def normalize(img, entry):
+        """UDIM-normalize a resolved image; record + print loud."""
+        tiles = tile_files(img.filepath, index)
+        own = bpy.path.abspath(img.filepath)
+        m = TILE_RE.search(os.path.basename(own))
+        if m and os.path.exists(own):
+            # Prefer the image's own resolved tile file over a
+            # same-pattern copy elsewhere in the textures tree.
+            num = int(m.group(1))
+            tiles = [(t, own if t == num else p) for t, p in tiles]
+            if num not in [t for t, _ in tiles]:
+                tiles = sorted(tiles + [(num, own)])
+        action = apply_normalize(img, tiles)
+        if action is None:
+            return
+        entry["udim_action"] = action
+        entry["tiles"] = [t for t, _ in tiles]
+        entry["final_filepath"] = img.filepath
+        if action == "de-udim":
+            report["de_udim"].append(entry)
+            print(f"DE-UDIM {img.name}: single tile 1001 -> "
+                  f"source=FILE {img.filepath}")
+        else:
+            report["udim_kept"].append(entry)
+            print(f"UDIM-KEPT {img.name}: tiles "
+                  f"{[t for t, _ in tiles]} -> {img.filepath}")
+            try:
+                img.pack()
+                report["packed_now"].append(entry)
+                print(f"PACKED {img.name} into working blend")
+            except Exception as exc:  # noqa: BLE001 - placeholder
+                # path still lets the exporter load tiles from disk
+                entry["pack_error"] = str(exc)
+                print(f"WARNING pack failed {img.name}: {exc} "
+                      "(<UDIM> placeholder path still set)")
 
     for img in bpy.data.images:
         users = used.get(img.name, [])
@@ -169,6 +291,10 @@ def main(argv):
                  "used_by": [list(u) for u in users]}
         if img.packed_file is not None:
             report["packed"].append(entry)
+            # Packed TILED images still hit the exporter's unhappy
+            # path load of filepath_raw; normalize the placeholder.
+            if img.filepath:
+                normalize(img, entry)
             continue
         if is_special(img):
             entry["reason"] = "special datablock (Render Result/Viewer)"
@@ -188,6 +314,7 @@ def main(argv):
             continue
         if path_exists(bpy.path.abspath(img.filepath)):
             report["already_ok"].append(entry)
+            normalize(img, entry)
             continue
         hit, method, n = find_match(img.filepath, index)
         if hit:
@@ -203,6 +330,7 @@ def main(argv):
             except Exception as exc:  # noqa: BLE001 - report, gate decides
                 print(f"RELINK reload failed {img.name}: {exc}")
                 entry["reload_error"] = str(exc)
+            normalize(img, entry)
         elif users:
             entry["reason"] = "no basename/UDIM/stem match under textures"
             report["used_missing"].append(entry)
@@ -219,6 +347,9 @@ def main(argv):
     print(f"relinked={len(report['relinked'])} "
           f"already_ok={len(report['already_ok'])} "
           f"packed={len(report['packed'])} "
+          f"de_udim={len(report['de_udim'])} "
+          f"udim_kept={len(report['udim_kept'])} "
+          f"packed_now={len(report['packed_now'])} "
           f"warnings={len(report['warnings'])} "
           f"used_missing={len(report['used_missing'])}")
     if report_path:

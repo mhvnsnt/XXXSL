@@ -210,10 +210,12 @@
 # mesh-used material has NO reached Principled, or its
 # reached Principled Alpha input is linked but resolves
 # to no image (broken alpha wiring). Gate unchanged.
+import array
 import json
 import os
 import re
 import sys
+import time
 
 try:
     import bpy
@@ -261,6 +263,15 @@ CLAMP_01 = {
 # floor 0.55 scalar / gloss-mean roughness map unlinked to
 # 0.6 scalar named, normal strength capped 1. Diffuse
 # preserved exactly. No loosening, source never saved.
+# FIX 25 (export #24 hung 45m+ in prep): fix24 stats sliced
+# bpy image.pixels in Python per sample on 4K/8K images —
+# each slice access on the huge float buffer stalls, and
+# .001 duplicate datablocks re-decoded the same file. Fix:
+# stats read a scaled COPY (<=256px, bulk foreach_get, copy
+# removed, original untouched), cache by filepath+size, and
+# a hard cumulative time budget after which stats skip loud
+# (marker in the dump) instead of hanging prep. Fix24 PBR
+# correction unchanged.
 DIRECT_SLOTS = ("Base Color", "Alpha", "Roughness", "Metallic",
                 "Emission Color")
 NORMAL_SLOTS = ("Normal", "Coat Normal")
@@ -968,35 +979,88 @@ def pixel_stats_from_samples(samples):
 
 
 _PIXEL_STATS_CACHE = {}
+_PIXEL_STATS_SPENT = [0.0]  # cumulative seconds (FIX 25)
+STATS_MAX_DIM = 256         # scaled-copy ceiling (FIX 25)
+STATS_BUDGET_S = 60.0       # hard cumulative cap (FIX 25)
 
 
-def image_pixel_stats(img, max_samples=4096):
-    """Sampled pixel stats for a bpy image (FIX 24), cached
-    by name (TL02/Wet_Skin repeat across skin materials).
-    Never scales/mutates the image. None when unreadable
-    (UDIM size 0 / no pixels) — named by caller."""
-    name = getattr(img, "name", None)
-    if name in _PIXEL_STATS_CACHE:
-        return _PIXEL_STATS_CACHE[name]
-    stats = None
+def _stats_samples(img, w, h, max_samples):
+    """FIX 25: bulk-read samples, never Python-slice a huge
+    bpy pixel buffer. Large image -> scaled copy (original
+    untouched, copy removed); pixels via foreach_get into
+    an array('f'); slice fallback only on the small copy /
+    small image. Returns (samples, via)."""
+    total = w * h
+    work, via, ww, hh = img, "foreach", w, h
+    if max(w, h) > STATS_MAX_DIM \
+            and callable(getattr(img, "copy", None)):
+        work = img.copy()
+        via = "scaled-copy"
+        scale = STATS_MAX_DIM / float(max(w, h))
+        ww = max(1, int(w * scale))
+        hh = max(1, int(h * scale))
+        work.scale(ww, hh)
+        total = ww * hh
     try:
-        size = list(getattr(img, "size", []) or [])
-        pixels = getattr(img, "pixels", None)
-        if len(size) >= 2 and size[0] and size[1] \
-                and pixels is not None:
-            total = int(size[0]) * int(size[1])
-            step = max(1, total // max_samples)
-            samples = []
-            for idx in range(0, total, step):
-                base = idx * 4
-                px = pixels[base:base + 4]
-                if px is not None and len(px) >= 4:
-                    samples.append(px)
+        pixels = getattr(work, "pixels", None)
+        if pixels is None:
+            return [], via
+        step = max(1, total // max_samples)
+        if callable(getattr(pixels, "foreach_get", None)):
+            buf = array.array("f", [0.0]) * (total * 4)
+            pixels.foreach_get(buf)
+            return [buf[i * 4:i * 4 + 4]
+                    for i in range(0, total, step)], via
+        if total > STATS_MAX_DIM * STATS_MAX_DIM:
+            return [], via + "-skipped-large"
+        return [pixels[i * 4:i * 4 + 4]
+                for i in range(0, total, step)
+                if len(pixels[i * 4:i * 4 + 4]) >= 4], \
+            via + "-slice"
+    finally:
+        if work is not img and bpy is not None:
+            try:
+                bpy.data.images.remove(work)
+            except Exception:
+                pass
+
+
+def image_pixel_stats(img, max_samples=1024):
+    """Sampled pixel stats for a bpy image (FIX 24/25),
+    cached by filepath+size (.001 duplicates of one file
+    compute once). Original never scaled/mutated. Hard
+    cumulative budget: past it, returns a loud skip marker
+    instead of hanging prep. None when unreadable."""
+    if img is None:
+        return None
+    size = list(getattr(img, "size", []) or [])
+    key = (getattr(img, "filepath", None)
+           or getattr(img, "name", None),
+           tuple(size[:2]))
+    if key in _PIXEL_STATS_CACHE:
+        return _PIXEL_STATS_CACHE[key]
+    if _PIXEL_STATS_SPENT[0] > STATS_BUDGET_S:
+        stats = {"skipped": "stats-budget-exceeded",
+                 "spent_s": round(_PIXEL_STATS_SPENT[0], 1)}
+        _PIXEL_STATS_CACHE[key] = stats
+        return stats
+    stats = None
+    t0 = time.monotonic()
+    try:
+        if len(size) >= 2 and size[0] and size[1]:
+            samples, via = _stats_samples(
+                img, int(size[0]), int(size[1]), max_samples)
             stats = pixel_stats_from_samples(samples)
+            if stats is not None:
+                stats["via"] = via
+                stats["ms"] = int(
+                    (time.monotonic() - t0) * 1000)
+            elif via.endswith("skipped-large"):
+                stats = {"skipped": via}
     except Exception:  # dump/decision aid, never blocks prep
         stats = None
-    if name is not None:
-        _PIXEL_STATS_CACHE[name] = stats
+    _PIXEL_STATS_SPENT[0] += time.monotonic() - t0
+    _PIXEL_STATS_CACHE[key] = stats
     return stats
 
 

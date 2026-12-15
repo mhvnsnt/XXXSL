@@ -1134,10 +1134,11 @@
   "Shadowheart Legs": {
    "image": "LegsD",
    "normal": "LegsN",
-   "alpha": "LegsD",
+   "alpha": null,
    "images": [
     "LegsD",
-    "LegsN"
+    "LegsN",
+    "LegsR"
    ],
    "blend_partners": [],
    "diffuse_pick": "LegsD",
@@ -1156,7 +1157,7 @@
   "Shadowheart Mouth Cavity": {
    "image": "HeadD",
    "normal": "HeadN",
-   "alpha": "HeadD",
+   "alpha": null,
    "images": [
     "HeadD",
     "HeadN"
@@ -1174,10 +1175,11 @@
   "Shadowheart Arms": {
    "image": "ArmsD",
    "normal": "ArmsN",
-   "alpha": "ArmsD",
+   "alpha": null,
    "images": [
     "ArmsD",
-    "ArmsN"
+    "ArmsN",
+    "ArmsR"
    ],
    "blend_partners": [],
    "diffuse_pick": "ArmsD",
@@ -1194,10 +1196,11 @@
   "Shadowheart Head": {
    "image": "HeadD",
    "normal": "HeadN",
-   "alpha": "HeadD",
+   "alpha": null,
    "images": [
     "HeadD",
-    "HeadN"
+    "HeadN",
+    "HeadR"
    ],
    "blend_partners": [],
    "diffuse_pick": "HeadD",
@@ -1218,8 +1221,9 @@
   "Shadowheart Body": {
    "image": "BodyD",
    "normal": "BodyN",
-   "alpha": "BodyD",
+   "alpha": null,
    "images": [
+    "BL9_Set01A_Roughness.001",
     "BodyD",
     "BodyN"
    ],
@@ -1244,8 +1248,9 @@
   "Shadowheart Genitals": {
    "image": "GenitalsColor",
    "normal": null,
-   "alpha": "GenitalsColor",
+   "alpha": null,
    "images": [
+    "BodyR",
     "GenitalsColor"
    ],
    "blend_partners": [],
@@ -1497,7 +1502,7 @@
   "Scalp-1.001": {
    "image": "ScalpD.001",
    "normal": null,
-   "alpha": "ScalpD.001",
+   "alpha": null,
    "images": [
     "ScalpD.001"
    ],
@@ -2443,6 +2448,6 @@
    "filepath": "Xi Yue_Rh_<UDIM>.jpg"
   }
  },
- "glb_bytes": 885404512,
+ "glb_bytes": 857974388,
  "preset": "XXXSL locked no-loss glTF export preset"
 }

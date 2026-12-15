@@ -1,0 +1,5079 @@
+{
+ "armatures": {
+  "META-Sojourn": {
+   "bone_count": 393,
+   "bone_parents": {
+    "root": null,
+    "Spine1": "root",
+    "Thigh.L": "Spine1",
+    "Knee.L": "Thigh.L",
+    "Foot.L": "Knee.L",
+    "Toes.L": "Foot.L",
+    "Toe_Pinky1.L": "Toes.L",
+    "Toe_Pinky2.L": "Toe_Pinky1.L",
+    "Toe_PinkyEnd.L": "Toe_Pinky2.L",
+    "Toe.Ring1.L": "Toes.L",
+    "Toe.Ring2.L": "Toe.Ring1.L",
+    "Toe.RingEnd.L": "Toe.Ring2.L",
+    "Toe_Middle1.L": "Toes.L",
+    "Toe_Middle2.L": "Toe_Middle1.L",
+    "Toe_MiddleEnd.L": "Toe_Middle2.L",
+    "Toe_Index1.L": "Toes.L",
+    "Toe_Index2.L": "Toe_Index1.L",
+    "Toe_IndexEnd.L": "Toe_Index2.L",
+    "Toe_Thumb1.L": "Toes.L",
+    "Toe_Thumb2.L": "Toe_Thumb1.L",
+    "Toe_ThumbEnd.L": "Toe_Thumb2.L",
+    "HeelPivot.L": "Foot.L",
+    "bip_knee_shoe_core.L": "Knee.L",
+    "bip_leg_boosters_root.L": "Knee.L",
+    "bip_leg_boosters_01.L": "bip_leg_boosters_root.L",
+    "bip_leg_boosters_02.L": "bip_leg_boosters_01.L",
+    "bip_leg_boosters_03.L": "bip_leg_boosters_02.L",
+    "Leg Boosters Controller.L": "Knee.L",
+    "KneePad.L": "Knee.L",
+    "bip_hip_thighs_inner.L": "Thigh.L",
+    "Thigh.R": "Spine1",
+    "Knee.R": "Thigh.R",
+    "Foot.R": "Knee.R",
+    "Toes.R": "Foot.R",
+    "Toe_Pinky1.R": "Toes.R",
+    "Toe_Pinky2.R": "Toe_Pinky1.R",
+    "Toe_PinkyEnd.R": "Toe_Pinky2.R",
+    "Toe.Ring1.R": "Toes.R",
+    "Toe.Ring2.R": "Toe.Ring1.R",
+    "Toe.RingEnd.R": "Toe.Ring2.R",
+    "Toe_Middle1.R": "Toes.R",
+    "Toe_Middle2.R": "Toe_Middle1.R",
+    "Toe_MiddleEnd.R": "Toe_Middle2.R",
+    "Toe_Index1.R": "Toes.R",
+    "Toe_Index2.R": "Toe_Index1.R",
+    "Toe_IndexEnd.R": "Toe_Index2.R",
+    "Toe_Thumb1.R": "Toes.R",
+    "Toe_Thumb2.R": "Toe_Thumb1.R",
+    "Toe_ThumbEnd.R": "Toe_Thumb2.R",
+    "HeelPivot.R": "Foot.R",
+    "bip_knee_shoe_core.R": "Knee.R",
+    "bip_leg_boosters_root.R": "Knee.R",
+    "bip_leg_boosters_01.R": "bip_leg_boosters_root.R",
+    "bip_leg_boosters_02.R": "bip_leg_boosters_01.R",
+    "bip_leg_boosters_03.R": "bip_leg_boosters_02.R",
+    "Leg Boosters Controller.R": "Knee.R",
+    "KneePad.R": "Knee.R",
+    "bip_hip_thighs_inner.R": "Thigh.R",
+    "Spine2": "Spine1",
+    "Spine3": "Spine2",
+    "Neck": "Spine3",
+    "Head": "Neck",
+    "jawbone_track.x": "Head",
+    "c_teeth_top_master.x": "Head",
+    "c_teeth_top.x": "c_teeth_top_master.x",
+    "c_teeth_top.l": "c_teeth_top_master.x",
+    "c_teeth_top.r": "c_teeth_top_master.x",
+    "c.Lips_offset.x": "Head",
+    "c_jawbone.x": "Head",
+    "jawbone.x": "Head",
+    "c_tong_01.x": "jawbone.x",
+    "c_tong_02.x": "c_tong_01.x",
+    "c_tong_03.x": "c_tong_02.x",
+    "tong_03.x": "c_tong_03.x",
+    "tong_02.x": "c_tong_02.x",
+    "tong_01.x": "c_tong_01.x",
+    "c_chin_01.x": "jawbone.x",
+    "c_chin_02.x": "jawbone.x",
+    "c_teeth_bot_master.x": "jawbone.x",
+    "c_teeth_bot.x": "c_teeth_bot_master.x",
+    "c_teeth_bot.l": "c_teeth_bot_master.x",
+    "c_teeth_bot.r": "c_teeth_bot_master.x",
+    "c.Lips_bot_offset.l": "jawbone.x",
+    "c.Lips_bot.l": "c.Lips_bot_offset.l",
+    "c.Lips_bot_offset.r": "jawbone.x",
+    "c.Lips_bot.r": "c.Lips_bot_offset.r",
+    "c.Lips_bot_offset.x": "jawbone.x",
+    "c.Lips_bot.x": "c.Lips_bot_offset.x",
+    "c.Lips_bot_01_offset.l": "jawbone.x",
+    "c.Lips_bot_01.l": "c.Lips_bot_01_offset.l",
+    "c.Lips_bot_01_offset.r": "jawbone.x",
+    "c.Lips_bot_01.r": "c.Lips_bot_01_offset.r",
+    "jaw.Ret_bone.x": "Head",
+    "c.Lips_top.Retain.x": "jaw.Ret_bone.x",
+    "c.Lips_top.Retain.l": "jaw.Ret_bone.x",
+    "c.Lips_top.Retain.r": "jaw.Ret_bone.x",
+    "c.Lips_top_01.Retain.l": "jaw.Ret_bone.x",
+    "c.Lips_top_01.Retain.r": "jaw.Ret_bone.x",
+    "c.Lips_smile.Retain.l": "jaw.Ret_bone.x",
+    "c.Lips_smile.Retain.r": "jaw.Ret_bone.x",
+    "c.Lips_bot_01.Retain.l": "jaw.Ret_bone.x",
+    "c.Lips_bot_01.Retain.r": "jaw.Ret_bone.x",
+    "c.Lips_bot.Retain.l": "jaw.Ret_bone.x",
+    "c.Lips_bot.Retain.r": "jaw.Ret_bone.x",
+    "c.Lips_bot.Retain.x": "jaw.Ret_bone.x",
+    "c.Lips_top_offset.x": "Head",
+    "c.Lips_top.x": "c.Lips_top_offset.x",
+    "c.Lips_top_offset.l": "Head",
+    "c.Lips_top.l": "c.Lips_top_offset.l",
+    "c.Lips_top_offset.r": "Head",
+    "c.Lips_top.r": "c.Lips_top_offset.r",
+    "c.Lips_smile_offset.l": "Head",
+    "c.Lips_smile.l": "c.Lips_smile_offset.l",
+    "c.Lips_corner_mini.l": "c.Lips_smile.l",
+    "c.Lips_smile_offset.r": "Head",
+    "c.Lips_smile.r": "c.Lips_smile_offset.r",
+    "c.Lips_corner_mini.r": "c.Lips_smile.r",
+    "c.Lips_top_01_offset.l": "Head",
+    "c.Lips_top_01.l": "c.Lips_top_01_offset.l",
+    "c.Lips_top_01_offset.r": "Head",
+    "c.Lips_top_01.r": "c.Lips_top_01_offset.r",
+    "c_skull_02.x": "Head",
+    "c_ear_01.l": "c_skull_02.x",
+    "c_ear_02.l": "c_ear_01.l",
+    "c_ear_01.r": "c_skull_02.x",
+    "c_ear_02.r": "c_ear_01.r",
+    "c_cheek_smile.l": "c_skull_02.x",
+    "c_cheek_smile.r": "c_skull_02.x",
+    "c_cheek_inflate.l": "c_skull_02.x",
+    "c_cheek_inflate.r": "c_skull_02.x",
+    "c_eyebrow_full.r": "c_skull_02.x",
+    "c_eyebrow_03.r": "c_eyebrow_full.r",
+    "c_eyebrow_02.r": "c_eyebrow_full.r",
+    "c_eyebrow_01.r": "c_eyebrow_full.r",
+    "c_eyebrow_01_end.r": "c_eyebrow_full.r",
+    "c_eyebrow_full.l": "c_skull_02.x",
+    "c_eyebrow_03.l": "c_eyebrow_full.l",
+    "c_eyebrow_02.l": "c_eyebrow_full.l",
+    "c_eyebrow_01.l": "c_eyebrow_full.l",
+    "c_eyebrow_01_end.l": "c_eyebrow_full.l",
+    "c_eye.Ref_track.l": "c_skull_02.x",
+    "c_eye.Ref_track.r": "c_skull_02.x",
+    "c_eye_offset.l": "c_skull_02.x",
+    "c_eyelid_base.l": "c_eye_offset.l",
+    "eyelid_top.l": "c_eyelid_base.l",
+    "c_eyelid_top_01.l": "eyelid_top.l",
+    "c_eyelid_top_02.l": "eyelid_top.l",
+    "c_eyelid_top_03.l": "eyelid_top.l",
+    "eyelid_bot.l": "c_eyelid_base.l",
+    "c_eyelid_bot_01.l": "eyelid_bot.l",
+    "c_eyelid_bot_02.l": "eyelid_bot.l",
+    "c_eyelid_bot_03.l": "eyelid_bot.l",
+    "c_eye.l": "c_eye_offset.l",
+    "c_eye.Ref.l": "c_eye_offset.l",
+    "c_eyelid_corner_01.l": "c_eye_offset.l",
+    "c_eyelid_corner_02.l": "c_eye_offset.l",
+    "c_eyelid_top.l": "c_eye_offset.l",
+    "c_eyelid_bot.l": "c_eye_offset.l",
+    "c_eyelid_twk_top.l": "c_eye_offset.l",
+    "c_eyelid_twk_bot.l": "c_eye_offset.l",
+    "c_eye_offset.r": "c_skull_02.x",
+    "c_eyelid_corner_01.r": "c_eye_offset.r",
+    "c_eyelid_corner_02.r": "c_eye_offset.r",
+    "c_eyelid_base.r": "c_eye_offset.r",
+    "eyelid_top.r": "c_eyelid_base.r",
+    "c_eyelid_top_01.r": "eyelid_top.r",
+    "c_eyelid_top_02.r": "eyelid_top.r",
+    "c_eyelid_top_03.r": "eyelid_top.r",
+    "eyelid_bot.r": "c_eyelid_base.r",
+    "c_eyelid_bot_01.r": "eyelid_bot.r",
+    "c_eyelid_bot_02.r": "eyelid_bot.r",
+    "c_eyelid_bot_03.r": "eyelid_bot.r",
+    "c_eye.r": "c_eye_offset.r",
+    "c_eye.Ref.r": "c_eye_offset.r",
+    "c_eyelid_top.r": "c_eye_offset.r",
+    "c_eyelid_bot.r": "c_eye_offset.r",
+    "c_eyelid_twk_top.r": "c_eye_offset.r",
+    "c_eyelid_twk_bot.r": "c_eye_offset.r",
+    "c_nose_03.x": "c_skull_02.x",
+    "c_nose_01.x": "c_skull_02.x",
+    "c_nose_02.x": "c_nose_01.x",
+    "c_nose_end.r": "c_nose_01.x",
+    "c_nose_end.l": "c_nose_01.x",
+    "c_nose_end1.r": "c_nose_01.x",
+    "c_nose_end1.l": "c_nose_01.x",
+    "c_cheek_inner.l": "c_skull_02.x",
+    "c_cheek_inner.r": "c_skull_02.x",
+    "c_nose_wrinkler.r": "c_skull_02.x",
+    "c_nose_wrinkler.l": "c_skull_02.x",
+    "c_squint.l": "c_skull_02.x",
+    "c_squint.r": "c_skull_02.x",
+    "commando_hairband_01.R": "c_skull_02.x",
+    "commando_hairband_02.R": "commando_hairband_01.R",
+    "commando_hairband_01.L": "c_skull_02.x",
+    "commando_hairband_02.L": "commando_hairband_01.L",
+    "c_skull_03.x": "Head",
+    "bip_hair_01": "c_skull_03.x",
+    "bip_hair_05": "bip_hair_01",
+    "bip_hair_10": "bip_hair_01",
+    "bip_hair_02": "bip_hair_01",
+    "bip_hair_03": "bip_hair_01",
+    "bip_hair_04": "bip_hair_03",
+    "bip_hair_08": "bip_hair_01",
+    "bip_hair_09": "bip_hair_08",
+    "bip_hair_06": "bip_hair_01",
+    "bip_hair_07": "bip_hair_06",
+    "bip_hair_11": "bip_hair_01",
+    "hair_side_01.R": "c_skull_03.x",
+    "hair_side_02.R": "hair_side_01.R",
+    "hair_side_03.R": "hair_side_02.R",
+    "hair_side_04.R": "hair_side_03.R",
+    "hair_side_01.L": "c_skull_03.x",
+    "hair_side_02.L": "hair_side_01.L",
+    "hair_side_03.L": "hair_side_02.L",
+    "hair_side_04.L": "hair_side_03.L",
+    "hair_side_05.R": "c_skull_03.x",
+    "hair_side_06.R": "hair_side_05.R",
+    "hair_back_01": "c_skull_03.x",
+    "hair_front_01": "c_skull_03.x",
+    "hat_front": "c_skull_03.x",
+    "formalwear_hair_01": "c_skull_03.x",
+    "formalwear_hair_02": "formalwear_hair_01",
+    "formalwear_hair_03": "formalwear_hair_02",
+    "Sojourn_Glasses": "Head",
+    "cloth_collar_01.R": "Neck",
+    "cloth_collar_01.L": "Neck",
+    "cloth_collar_02.R": "Neck",
+    "cloth_collar_02.L": "Neck",
+    "cloth_collar_03.R": "Neck",
+    "cloth_collar_03.L": "Neck",
+    "cloth_collar_back_01": "Neck",
+    "cloth_collar_back_02": "cloth_collar_back_01",
+    "Shoulder.L": "Spine3",
+    "UpperArm.L": "Shoulder.L",
+    "Forearm.L": "UpperArm.L",
+    "Arm-Weapon.L": "Forearm.L",
+    "Wrist.L": "Forearm.L",
+    "Finger_Index_Carpal.L": "Wrist.L",
+    "Finger_Index1.L": "Finger_Index_Carpal.L",
+    "Finger_Index2.L": "Finger_Index1.L",
+    "Finger_Index3.L": "Finger_Index2.L",
+    "bip_knuckles_index_root.L": "Finger_Index_Carpal.L",
+    "bip_knuckles_index.L": "bip_knuckles_index_root.L",
+    "Finger_Middle_Carpal.L": "Wrist.L",
+    "Finger_Middle1.L": "Finger_Middle_Carpal.L",
+    "Finger_Middle2.L": "Finger_Middle1.L",
+    "Finger_Middle3.L": "Finger_Middle2.L",
+    "bip_knuckles_middle_root.L": "Finger_Middle_Carpal.L",
+    "bip_knuckles_middle.L": "bip_knuckles_middle_root.L",
+    "Finger_Ring_Carpal.L": "Wrist.L",
+    "Finger_Ring1.L": "Finger_Ring_Carpal.L",
+    "Finger_Ring2.L": "Finger_Ring1.L",
+    "Finger_Ring3.L": "Finger_Ring2.L",
+    "bip_knuckles_ring_root.L": "Finger_Ring_Carpal.L",
+    "bip_knuckles_ring.L": "bip_knuckles_ring_root.L",
+    "Finger_Pinky_Carpal.L": "Wrist.L",
+    "Finger_Pinky1.L": "Finger_Pinky_Carpal.L",
+    "Finger_Pinky2.L": "Finger_Pinky1.L",
+    "Finger_Pinky3.L": "Finger_Pinky2.L",
+    "bip_knuckles_pinky_root.L": "Finger_Pinky_Carpal.L",
+    "bip_knuckles_pinky.L": "bip_knuckles_pinky_root.L",
+    "Finger_Thumb1.L": "Wrist.L",
+    "Finger_Thumb2.L": "Finger_Thumb1.L",
+    "Finger_Thumb3.L": "Finger_Thumb2.L",
+    "bip_pinky_hlp.L": "Wrist.L",
+    "bip_thumb.Lower.L": "Wrist.L",
+    "bip_thumb_upper.L": "Wrist.L",
+    "bip_thumb_0_hlp.L": "Wrist.L",
+    "bip_weapon_060": "Forearm.L",
+    "bip_weapon_061": "bip_weapon_060",
+    "bip_weapon_062": "bip_weapon_060",
+    "bip_weapon_063": "bip_weapon_060",
+    "bip_weapon_064": "bip_weapon_063",
+    "bip_weapon_065": "bip_weapon_064",
+    "bip_weapon_067": "bip_weapon_060",
+    "bip_weapon_068": "bip_weapon_067",
+    "bip_weapon_069": "bip_weapon_068",
+    "bip_weapon_070": "bip_weapon_060",
+    "bip_weapon_071": "bip_weapon_070",
+    "bip_weapon_072": "bip_weapon_071",
+    "bip_weapon_074": "bip_weapon_060",
+    "bip_weapon_075": "bip_weapon_074",
+    "bip_weapon_076": "bip_weapon_075",
+    "bip_weapon_077": "bip_weapon_060",
+    "bip_weapon_078": "bip_weapon_077",
+    "bip_weapon_079": "bip_weapon_078",
+    "bip_weapon_080": "bip_weapon_060",
+    "bip_weapon_081": "bip_weapon_080",
+    "bip_weapon_082": "bip_weapon_081",
+    "bip_weapon_083": "bip_weapon_060",
+    "bip_weapon_084": "bip_weapon_060",
+    "bip_weapon_085": "bip_weapon_084",
+    "bip_weapon_086": "bip_weapon_060",
+    "bip_weapon_087": "bip_weapon_060",
+    "bip_weapon_088": "bip_weapon_060",
+    "bip_weapon_089": "bip_weapon_088",
+    "bip_weapon_090": "bip_weapon_060",
+    "bip_weapon_091": "bip_weapon_060",
+    "bip_weapon_092": "bip_weapon_060",
+    "bip.LowerArm_hlp_elbow.L": "UpperArm.L",
+    "Shoulder.R": "Spine3",
+    "UpperArm.R": "Shoulder.R",
+    "Forearm.R": "UpperArm.R",
+    "Wrist.R": "Forearm.R",
+    "Finger_Index_Carpal.R": "Wrist.R",
+    "Finger_Index1.R": "Finger_Index_Carpal.R",
+    "Finger_Index2.R": "Finger_Index1.R",
+    "Finger_Index3.R": "Finger_Index2.R",
+    "bip_knuckles_index_root.R": "Finger_Index_Carpal.R",
+    "bip_knuckles_index.R": "bip_knuckles_index_root.R",
+    "Finger_Middle_Carpal.R": "Wrist.R",
+    "Finger_Middle1.R": "Finger_Middle_Carpal.R",
+    "Finger_Middle2.R": "Finger_Middle1.R",
+    "Finger_Middle3.R": "Finger_Middle2.R",
+    "bip_knuckles_middle_root.R": "Finger_Middle_Carpal.R",
+    "bip_knuckles_middle.R": "bip_knuckles_middle_root.R",
+    "Finger_Ring_Carpal.R": "Wrist.R",
+    "Finger_Ring1.R": "Finger_Ring_Carpal.R",
+    "Finger_Ring2.R": "Finger_Ring1.R",
+    "Finger_Ring3.R": "Finger_Ring2.R",
+    "bip_knuckles_ring_root.R": "Finger_Ring_Carpal.R",
+    "bip_knuckles_ring.R": "bip_knuckles_ring_root.R",
+    "Finger_Pinky_Carpal.R": "Wrist.R",
+    "Finger_Pinky1.R": "Finger_Pinky_Carpal.R",
+    "Finger_Pinky2.R": "Finger_Pinky1.R",
+    "Finger_Pinky3.R": "Finger_Pinky2.R",
+    "bip_knuckles_pinky_root.R": "Finger_Pinky_Carpal.R",
+    "bip_knuckles_pinky.R": "bip_knuckles_pinky_root.R",
+    "Finger_Thumb1.R": "Wrist.R",
+    "Finger_Thumb2.R": "Finger_Thumb1.R",
+    "Finger_Thumb3.R": "Finger_Thumb2.R",
+    "bip_pinky_hlp.R": "Wrist.R",
+    "bip_thumb.Lower.R": "Wrist.R",
+    "bip_thumb_upper.R": "Wrist.R",
+    "bip_thumb_0_hlp.R": "Wrist.R",
+    "bip.LowerArm_hlp_elbow.R": "UpperArm.R",
+    "bip_breasts.R": "Spine3",
+    "breast_nipp.R": "bip_breasts.R",
+    "bip_breasts.L": "Spine3",
+    "breast_nipp.L": "bip_breasts.L",
+    "commando_dogtag_A_01": "Spine3",
+    "commando_dogtag_A_02": "commando_dogtag_A_01",
+    "commando_dogtag_A_03": "commando_dogtag_A_02",
+    "commando_dogtag_B_01": "Spine3",
+    "commando_dogtag_B_02": "commando_dogtag_B_01",
+    "commando_dogtag_B_03": "commando_dogtag_B_02",
+    "cloth_chest.L": "Spine2",
+    "cloth_chest.R": "Spine2",
+    "bip_hips_def": "Spine1",
+    "cloth_back.01.R": "bip_hips_def",
+    "cloth_back.02.R": "cloth_back.01.R",
+    "cloth_back.03.R": "cloth_back.02.R",
+    "cloth_back.01.L": "bip_hips_def",
+    "cloth_back.02.L": "cloth_back.01.L",
+    "cloth_back.03.L": "cloth_back.02.L",
+    "bip_hips.R": "bip_hips_def",
+    "bip_ass.R": "bip_hips_def",
+    "bip_hips.L": "bip_hips_def",
+    "bip_ass.L": "bip_hips_def",
+    "bip_puss.Root": "bip_hips_def",
+    "bip_puss_T": "bip_puss.Root",
+    "bip_puss_B": "bip_puss.Root",
+    "bip_puss.R": "bip_puss.Root",
+    "bip_puss.L": "bip_puss.Root",
+    "bip_anus": "bip_hips_def",
+    "Vag Target": "bip_hips_def",
+    "Vag Target Helper": "Vag Target",
+    "Vag Open Lips": "Vag Target Helper",
+    "Penis": "bip_hips_def",
+    "Penis-1": "Penis",
+    "Penis-2": "Penis-1",
+    "Penis-Skin": "Penis",
+    "Ball_Root": "bip_hips_def",
+    "Ball.1.L": "Ball_Root",
+    "Ball.2.L": "Ball.1.L",
+    "Ball.1.R": "Ball_Root",
+    "Ball.2.R": "Ball.1.R",
+    "Character_Properties": "root",
+    "Properties_IK_FK": "root",
+    "Physics_Properties": "root",
+    "Character_Outfit_Properties": "root",
+    "Character_Outfit_Default": "root",
+    "Character_Outfit_Commando": "root",
+    "Character_Outfit_CaptainChase": "root",
+    "Character_Outfit_Vigilante": "root",
+    "Character_Outfit_FormalWear": "root",
+    "Character_Outfit_Sport": "root",
+    "Ripple_Properties": "root",
+    "Character_Futa_Properties": "root",
+    "c_eye_target.x": null,
+    "c_eye_target.l": "c_eye_target.x",
+    "c_eye_target.r": "c_eye_target.x",
+    "bip_lowerArm.L_joint_root": null
+   },
+   "max_depth": 11
+  },
+  "RIG-Sojourn": {
+   "bone_count": 1441,
+   "bone_parents": {
+    "root": null,
+    "TORSO-Spine1": "root",
+    "FK-Spine1": "TORSO-Spine1",
+    "FK-OS-Spine1": "FK-Spine1",
+    "FK-Spine2": "FK-OS-Spine1",
+    "FK-OS-Spine2": "FK-Spine2",
+    "FK-Spine3": "FK-OS-Spine2",
+    "FK-OS-Spine3": "FK-Spine3",
+    "STR-Spine4": "FK-OS-Spine3",
+    "ROOT-Neck": "FK-OS-Spine3",
+    "Neck": "ROOT-Neck",
+    "STR-Neck": "Neck",
+    "DEF-Neck": "STR-Neck",
+    "STR-TAN-Neck": "STR-Neck",
+    "STR-Neck1": "Neck",
+    "STR-TAN-Neck1": "STR-Neck1",
+    "ROOT-Head": "Neck",
+    "Head": "ROOT-Head",
+    "STR-Head": "Head",
+    "DEF-Head": "STR-Head",
+    "STR-TAN-Head": "STR-Head",
+    "STR-Head1": "Head",
+    "STR-TAN-Head1": "STR-Head1",
+    "cloth_collar_back_01": "Neck",
+    "DEF-cloth_collar_back_01": "cloth_collar_back_01",
+    "cloth_collar_back_02": "cloth_collar_back_01",
+    "DEF-cloth_collar_back_02": "cloth_collar_back_02",
+    "cloth_collar_03.L": "Neck",
+    "DEF-cloth_collar_03.L": "cloth_collar_03.L",
+    "cloth_collar_03.R": "Neck",
+    "DEF-cloth_collar_03.R": "cloth_collar_03.R",
+    "cloth_collar_02.L": "Neck",
+    "DEF-cloth_collar_02.L": "cloth_collar_02.L",
+    "cloth_collar_02.R": "Neck",
+    "DEF-cloth_collar_02.R": "cloth_collar_02.R",
+    "cloth_collar_01.L": "Neck",
+    "DEF-cloth_collar_01.L": "cloth_collar_01.L",
+    "cloth_collar_01.R": "Neck",
+    "DEF-cloth_collar_01.R": "cloth_collar_01.R",
+    "Shoulder.L": "FK-OS-Spine3",
+    "STR-Shoulder.L": "Shoulder.L",
+    "DEF-Shoulder.L": "STR-Shoulder.L",
+    "STR-TAN-Shoulder.L": "STR-Shoulder.L",
+    "STR-Shoulder1.L": "Shoulder.L",
+    "STR-TAN-Shoulder1.L": "STR-Shoulder1.L",
+    "ROOT-UpperArm.L": "Shoulder.L",
+    "UpperArm.L": "ROOT-UpperArm.L",
+    "Forearm.L": "UpperArm.L",
+    "Wrist.L": "Forearm.L",
+    "STR-Wrist1.L": "Wrist.L",
+    "STR-TAN-Wrist1.L": "STR-Wrist1.L",
+    "STR-S-Wrist.L": "Wrist.L",
+    "STR-Wrist.L": "STR-S-Wrist.L",
+    "STR-TAN-Wrist.L": "STR-Wrist.L",
+    "ROOT-Finger_Thumb1.L": "Wrist.L",
+    "Finger_Thumb1.L": "ROOT-Finger_Thumb1.L",
+    "Finger_Thumb2.L": "Finger_Thumb1.L",
+    "Finger_Thumb3.L": "Finger_Thumb2.L",
+    "STR-S-Finger_Thumb3.L": "Finger_Thumb3.L",
+    "STR-Finger_Thumb3.L": "STR-S-Finger_Thumb3.L",
+    "STR-TAN-Finger_Thumb3.L": "STR-Finger_Thumb3.L",
+    "STR-S-Finger_Thumb4.L": "Finger_Thumb3.L",
+    "STR-Finger_Thumb4.L": "STR-S-Finger_Thumb4.L",
+    "SNAP-TIP-IK-Finger_Thumb3.L": "STR-Finger_Thumb4.L",
+    "STR-TAN-Finger_Thumb4.L": "STR-Finger_Thumb4.L",
+    "TIP-Finger_Thumb3.L": "Finger_Thumb2.L",
+    "STR-S-Finger_Thumb2.L": "Finger_Thumb2.L",
+    "STR-Finger_Thumb2.L": "STR-S-Finger_Thumb2.L",
+    "STR-TAN-Finger_Thumb2.L": "STR-Finger_Thumb2.L",
+    "STR-Finger_Thumb1.L": "Finger_Thumb1.L",
+    "DEF-Finger_Thumb1.L": "STR-Finger_Thumb1.L",
+    "DEF-Finger_Thumb2.L": "DEF-Finger_Thumb1.L",
+    "DEF-Finger_Thumb3.L": "DEF-Finger_Thumb2.L",
+    "STR-TAN-Finger_Thumb1.L": "STR-Finger_Thumb1.L",
+    "TIP-IK-Finger_Thumb3.L": "ROOT-Finger_Thumb1.L",
+    "TIP-IK-M-Finger_Thumb3.L": "TIP-IK-Finger_Thumb3.L",
+    "IK2-DT-Finger_Thumb3.L": "TIP-IK-M-Finger_Thumb3.L",
+    "IK2-ROT-Finger_Thumb3.L": "IK2-DT-Finger_Thumb3.L",
+    "IK2-Finger_Thumb3.L": "IK2-ROT-Finger_Thumb3.L",
+    "TIP-IK-STR-TGT-Finger_Thumb3.L": "TIP-IK-Finger_Thumb3.L",
+    "IK-M-Finger_Thumb1.L": "ROOT-Finger_Thumb1.L",
+    "IK-M-Finger_Thumb2.L": "IK-M-Finger_Thumb1.L",
+    "IK-M-Finger_Thumb3.L": "IK-M-Finger_Thumb2.L",
+    "IK-STR-Finger_Thumb1.L": "ROOT-Finger_Thumb1.L",
+    "POLE-Finger_Thumb1.L": "IK-STR-Finger_Thumb1.L",
+    "DSP-POLE-Finger_Thumb1.L": "POLE-Finger_Thumb1.L",
+    "LINE-Finger_Thumb1.L": "POLE-Finger_Thumb1.L",
+    "IK2-Finger_Thumb1.L": "ROOT-Finger_Thumb1.L",
+    "IK2-Finger_Thumb2.L": "IK2-Finger_Thumb1.L",
+    "Finger_Index_Carpal.L": "Wrist.L",
+    "STR-Finger_Index_Carpal.L": "Finger_Index_Carpal.L",
+    "DEF-Finger_Index_Carpal.L": "STR-Finger_Index_Carpal.L",
+    "STR-TAN-Finger_Index_Carpal.L": "STR-Finger_Index_Carpal.L",
+    "STR-Finger_Index_Carpal1.L": "Finger_Index_Carpal.L",
+    "STR-TAN-Finger_Index_Carpal1.L": "STR-Finger_Index_Carpal1.L",
+    "ROOT-Finger_Index1.L": "Finger_Index_Carpal.L",
+    "Finger_Index1.L": "ROOT-Finger_Index1.L",
+    "Finger_Index2.L": "Finger_Index1.L",
+    "Finger_Index3.L": "Finger_Index2.L",
+    "STR-S-Finger_Index3.L": "Finger_Index3.L",
+    "STR-Finger_Index3.L": "STR-S-Finger_Index3.L",
+    "STR-TAN-Finger_Index3.L": "STR-Finger_Index3.L",
+    "STR-S-Finger_Index4.L": "Finger_Index3.L",
+    "STR-Finger_Index4.L": "STR-S-Finger_Index4.L",
+    "SNAP-TIP-IK-Finger_Index3.L": "STR-Finger_Index4.L",
+    "STR-TAN-Finger_Index4.L": "STR-Finger_Index4.L",
+    "TIP-Finger_Index3.L": "Finger_Index2.L",
+    "STR-S-Finger_Index2.L": "Finger_Index2.L",
+    "STR-Finger_Index2.L": "STR-S-Finger_Index2.L",
+    "STR-TAN-Finger_Index2.L": "STR-Finger_Index2.L",
+    "STR-Finger_Index1.L": "Finger_Index1.L",
+    "DEF-Finger_Index1.L": "STR-Finger_Index1.L",
+    "DEF-Finger_Index2.L": "DEF-Finger_Index1.L",
+    "DEF-Finger_Index3.L": "DEF-Finger_Index2.L",
+    "STR-TAN-Finger_Index1.L": "STR-Finger_Index1.L",
+    "TIP-IK-Finger_Index3.L": "ROOT-Finger_Index1.L",
+    "TIP-IK-M-Finger_Index3.L": "TIP-IK-Finger_Index3.L",
+    "IK2-DT-Finger_Index3.L": "TIP-IK-M-Finger_Index3.L",
+    "IK2-ROT-Finger_Index3.L": "IK2-DT-Finger_Index3.L",
+    "IK2-Finger_Index3.L": "IK2-ROT-Finger_Index3.L",
+    "TIP-IK-STR-TGT-Finger_Index3.L": "TIP-IK-Finger_Index3.L",
+    "IK-M-Finger_Index1.L": "ROOT-Finger_Index1.L",
+    "IK-M-Finger_Index2.L": "IK-M-Finger_Index1.L",
+    "IK-M-Finger_Index3.L": "IK-M-Finger_Index2.L",
+    "IK-STR-Finger_Index1.L": "ROOT-Finger_Index1.L",
+    "POLE-Finger_Index1.L": "IK-STR-Finger_Index1.L",
+    "DSP-POLE-Finger_Index1.L": "POLE-Finger_Index1.L",
+    "LINE-Finger_Index1.L": "POLE-Finger_Index1.L",
+    "IK2-Finger_Index1.L": "ROOT-Finger_Index1.L",
+    "IK2-Finger_Index2.L": "IK2-Finger_Index1.L",
+    "FK-Finger_Index_Carpal.L": "Wrist.L",
+    "Finger_Middle_Carpal.L": "Wrist.L",
+    "STR-Finger_Middle_Carpal.L": "Finger_Middle_Carpal.L",
+    "DEF-Finger_Middle_Carpal.L": "STR-Finger_Middle_Carpal.L",
+    "STR-TAN-Finger_Middle_Carpal.L": "STR-Finger_Middle_Carpal.L",
+    "STR-Finger_Middle_Carpal1.L": "Finger_Middle_Carpal.L",
+    "STR-TAN-Finger_Middle_Carpal1.L": "STR-Finger_Middle_Carpal1.L",
+    "ROOT-Finger_Middle1.L": "Finger_Middle_Carpal.L",
+    "Finger_Middle1.L": "ROOT-Finger_Middle1.L",
+    "Finger_Middle2.L": "Finger_Middle1.L",
+    "Finger_Middle3.L": "Finger_Middle2.L",
+    "STR-S-Finger_Middle3.L": "Finger_Middle3.L",
+    "STR-Finger_Middle3.L": "STR-S-Finger_Middle3.L",
+    "STR-TAN-Finger_Middle3.L": "STR-Finger_Middle3.L",
+    "STR-S-Finger_Middle4.L": "Finger_Middle3.L",
+    "STR-Finger_Middle4.L": "STR-S-Finger_Middle4.L",
+    "SNAP-TIP-IK-Finger_Middle3.L": "STR-Finger_Middle4.L",
+    "STR-TAN-Finger_Middle4.L": "STR-Finger_Middle4.L",
+    "TIP-Finger_Middle3.L": "Finger_Middle2.L",
+    "STR-S-Finger_Middle2.L": "Finger_Middle2.L",
+    "STR-Finger_Middle2.L": "STR-S-Finger_Middle2.L",
+    "STR-TAN-Finger_Middle2.L": "STR-Finger_Middle2.L",
+    "STR-Finger_Middle1.L": "Finger_Middle1.L",
+    "DEF-Finger_Middle1.L": "STR-Finger_Middle1.L",
+    "DEF-Finger_Middle2.L": "DEF-Finger_Middle1.L",
+    "DEF-Finger_Middle3.L": "DEF-Finger_Middle2.L",
+    "STR-TAN-Finger_Middle1.L": "STR-Finger_Middle1.L",
+    "TIP-IK-Finger_Middle3.L": "ROOT-Finger_Middle1.L",
+    "TIP-IK-M-Finger_Middle3.L": "TIP-IK-Finger_Middle3.L",
+    "IK2-DT-Finger_Middle3.L": "TIP-IK-M-Finger_Middle3.L",
+    "IK2-ROT-Finger_Middle3.L": "IK2-DT-Finger_Middle3.L",
+    "IK2-Finger_Middle3.L": "IK2-ROT-Finger_Middle3.L",
+    "TIP-IK-STR-TGT-Finger_Middle3.L": "TIP-IK-Finger_Middle3.L",
+    "IK-M-Finger_Middle1.L": "ROOT-Finger_Middle1.L",
+    "IK-M-Finger_Middle2.L": "IK-M-Finger_Middle1.L",
+    "IK-M-Finger_Middle3.L": "IK-M-Finger_Middle2.L",
+    "IK-STR-Finger_Middle1.L": "ROOT-Finger_Middle1.L",
+    "POLE-Finger_Middle1.L": "IK-STR-Finger_Middle1.L",
+    "DSP-POLE-Finger_Middle1.L": "POLE-Finger_Middle1.L",
+    "LINE-Finger_Middle1.L": "POLE-Finger_Middle1.L",
+    "IK2-Finger_Middle1.L": "ROOT-Finger_Middle1.L",
+    "IK2-Finger_Middle2.L": "IK2-Finger_Middle1.L",
+    "FK-Finger_Middle_Carpal.L": "Wrist.L",
+    "Finger_Ring_Carpal.L": "Wrist.L",
+    "STR-Finger_Ring_Carpal.L": "Finger_Ring_Carpal.L",
+    "DEF-Finger_Ring_Carpal.L": "STR-Finger_Ring_Carpal.L",
+    "STR-TAN-Finger_Ring_Carpal.L": "STR-Finger_Ring_Carpal.L",
+    "STR-Finger_Ring_Carpal1.L": "Finger_Ring_Carpal.L",
+    "STR-TAN-Finger_Ring_Carpal1.L": "STR-Finger_Ring_Carpal1.L",
+    "ROOT-Finger_Ring1.L": "Finger_Ring_Carpal.L",
+    "Finger_Ring1.L": "ROOT-Finger_Ring1.L",
+    "Finger_Ring2.L": "Finger_Ring1.L",
+    "Finger_Ring3.L": "Finger_Ring2.L",
+    "STR-S-Finger_Ring3.L": "Finger_Ring3.L",
+    "STR-Finger_Ring3.L": "STR-S-Finger_Ring3.L",
+    "STR-TAN-Finger_Ring3.L": "STR-Finger_Ring3.L",
+    "STR-S-Finger_Ring4.L": "Finger_Ring3.L",
+    "STR-Finger_Ring4.L": "STR-S-Finger_Ring4.L",
+    "SNAP-TIP-IK-Finger_Ring3.L": "STR-Finger_Ring4.L",
+    "STR-TAN-Finger_Ring4.L": "STR-Finger_Ring4.L",
+    "TIP-Finger_Ring3.L": "Finger_Ring2.L",
+    "STR-S-Finger_Ring2.L": "Finger_Ring2.L",
+    "STR-Finger_Ring2.L": "STR-S-Finger_Ring2.L",
+    "STR-TAN-Finger_Ring2.L": "STR-Finger_Ring2.L",
+    "STR-Finger_Ring1.L": "Finger_Ring1.L",
+    "DEF-Finger_Ring1.L": "STR-Finger_Ring1.L",
+    "DEF-Finger_Ring2.L": "DEF-Finger_Ring1.L",
+    "DEF-Finger_Ring3.L": "DEF-Finger_Ring2.L",
+    "STR-TAN-Finger_Ring1.L": "STR-Finger_Ring1.L",
+    "TIP-IK-Finger_Ring3.L": "ROOT-Finger_Ring1.L",
+    "TIP-IK-M-Finger_Ring3.L": "TIP-IK-Finger_Ring3.L",
+    "IK2-DT-Finger_Ring3.L": "TIP-IK-M-Finger_Ring3.L",
+    "IK2-ROT-Finger_Ring3.L": "IK2-DT-Finger_Ring3.L",
+    "IK2-Finger_Ring3.L": "IK2-ROT-Finger_Ring3.L",
+    "TIP-IK-STR-TGT-Finger_Ring3.L": "TIP-IK-Finger_Ring3.L",
+    "IK-M-Finger_Ring1.L": "ROOT-Finger_Ring1.L",
+    "IK-M-Finger_Ring2.L": "IK-M-Finger_Ring1.L",
+    "IK-M-Finger_Ring3.L": "IK-M-Finger_Ring2.L",
+    "IK-STR-Finger_Ring1.L": "ROOT-Finger_Ring1.L",
+    "POLE-Finger_Ring1.L": "IK-STR-Finger_Ring1.L",
+    "DSP-POLE-Finger_Ring1.L": "POLE-Finger_Ring1.L",
+    "LINE-Finger_Ring1.L": "POLE-Finger_Ring1.L",
+    "IK2-Finger_Ring1.L": "ROOT-Finger_Ring1.L",
+    "IK2-Finger_Ring2.L": "IK2-Finger_Ring1.L",
+    "FK-Finger_Ring_Carpal.L": "Wrist.L",
+    "Finger_Pinky_Carpal.L": "Wrist.L",
+    "STR-Finger_Pinky_Carpal.L": "Finger_Pinky_Carpal.L",
+    "DEF-Finger_Pinky_Carpal.L": "STR-Finger_Pinky_Carpal.L",
+    "STR-TAN-Finger_Pinky_Carpal.L": "STR-Finger_Pinky_Carpal.L",
+    "STR-Finger_Pinky_Carpal1.L": "Finger_Pinky_Carpal.L",
+    "STR-TAN-Finger_Pinky_Carpal1.L": "STR-Finger_Pinky_Carpal1.L",
+    "ROOT-Finger_Pinky1.L": "Finger_Pinky_Carpal.L",
+    "Finger_Pinky1.L": "ROOT-Finger_Pinky1.L",
+    "Finger_Pinky2.L": "Finger_Pinky1.L",
+    "Finger_Pinky3.L": "Finger_Pinky2.L",
+    "STR-S-Finger_Pinky3.L": "Finger_Pinky3.L",
+    "STR-Finger_Pinky3.L": "STR-S-Finger_Pinky3.L",
+    "STR-TAN-Finger_Pinky3.L": "STR-Finger_Pinky3.L",
+    "STR-S-Finger_Pinky4.L": "Finger_Pinky3.L",
+    "STR-Finger_Pinky4.L": "STR-S-Finger_Pinky4.L",
+    "SNAP-TIP-IK-Finger_Pinky3.L": "STR-Finger_Pinky4.L",
+    "STR-TAN-Finger_Pinky4.L": "STR-Finger_Pinky4.L",
+    "TIP-Finger_Pinky3.L": "Finger_Pinky2.L",
+    "STR-S-Finger_Pinky2.L": "Finger_Pinky2.L",
+    "STR-Finger_Pinky2.L": "STR-S-Finger_Pinky2.L",
+    "STR-TAN-Finger_Pinky2.L": "STR-Finger_Pinky2.L",
+    "STR-Finger_Pinky1.L": "Finger_Pinky1.L",
+    "DEF-Finger_Pinky1.L": "STR-Finger_Pinky1.L",
+    "DEF-Finger_Pinky2.L": "DEF-Finger_Pinky1.L",
+    "DEF-Finger_Pinky3.L": "DEF-Finger_Pinky2.L",
+    "STR-TAN-Finger_Pinky1.L": "STR-Finger_Pinky1.L",
+    "TIP-IK-Finger_Pinky3.L": "ROOT-Finger_Pinky1.L",
+    "TIP-IK-M-Finger_Pinky3.L": "TIP-IK-Finger_Pinky3.L",
+    "IK2-DT-Finger_Pinky3.L": "TIP-IK-M-Finger_Pinky3.L",
+    "IK2-ROT-Finger_Pinky3.L": "IK2-DT-Finger_Pinky3.L",
+    "IK2-Finger_Pinky3.L": "IK2-ROT-Finger_Pinky3.L",
+    "TIP-IK-STR-TGT-Finger_Pinky3.L": "TIP-IK-Finger_Pinky3.L",
+    "IK-M-Finger_Pinky1.L": "ROOT-Finger_Pinky1.L",
+    "IK-M-Finger_Pinky2.L": "IK-M-Finger_Pinky1.L",
+    "IK-M-Finger_Pinky3.L": "IK-M-Finger_Pinky2.L",
+    "IK-STR-Finger_Pinky1.L": "ROOT-Finger_Pinky1.L",
+    "POLE-Finger_Pinky1.L": "IK-STR-Finger_Pinky1.L",
+    "DSP-POLE-Finger_Pinky1.L": "POLE-Finger_Pinky1.L",
+    "LINE-Finger_Pinky1.L": "POLE-Finger_Pinky1.L",
+    "IK2-Finger_Pinky1.L": "ROOT-Finger_Pinky1.L",
+    "IK2-Finger_Pinky2.L": "IK2-Finger_Pinky1.L",
+    "FK-Finger_Pinky_Carpal.L": "Wrist.L",
+    "STR-H-Forearm_2.L": "Forearm.L",
+    "STR-Forearm_2.L": "STR-H-Forearm_2.L",
+    "STR-TAN-Forearm_2.L": "STR-Forearm_2.L",
+    "STR-H-Forearm_3.L": "Forearm.L",
+    "STR-Forearm_3.L": "STR-H-Forearm_3.L",
+    "STR-TAN-Forearm_3.L": "STR-Forearm_3.L",
+    "STR-S-Forearm_1.L": "Forearm.L",
+    "STR-Forearm_1.L": "STR-S-Forearm_1.L",
+    "STR-TAN-Forearm_1.L": "STR-Forearm_1.L",
+    "Arm-Weapon.L": "Forearm.L",
+    "STR-UpperArm_1.L": "UpperArm.L",
+    "DEF-UpperArm_1.L": "STR-UpperArm_1.L",
+    "DEF-UpperArm_2.L": "DEF-UpperArm_1.L",
+    "DEF-UpperArm_3.L": "DEF-UpperArm_2.L",
+    "DEF-Forearm_1.L": "DEF-UpperArm_3.L",
+    "DEF-Forearm_2.L": "DEF-Forearm_1.L",
+    "DEF-Forearm_3.L": "DEF-Forearm_2.L",
+    "DEF-Wrist.L": "DEF-Forearm_3.L",
+    "STR-TAN-UpperArm_1.L": "STR-UpperArm_1.L",
+    "STR-H-UpperArm_2.L": "UpperArm.L",
+    "STR-UpperArm_2.L": "STR-H-UpperArm_2.L",
+    "STR-TAN-UpperArm_2.L": "STR-UpperArm_2.L",
+    "STR-H-UpperArm_3.L": "UpperArm.L",
+    "STR-UpperArm_3.L": "STR-H-UpperArm_3.L",
+    "STR-TAN-UpperArm_3.L": "STR-UpperArm_3.L",
+    "IK-M-UpperArm.L": "ROOT-UpperArm.L",
+    "IK-M-Forearm.L": "IK-M-UpperArm.L",
+    "IK-STR-UpperArm.L": "ROOT-UpperArm.L",
+    "FK-Shoulder.L": "FK-OS-Spine3",
+    "Shoulder.R": "FK-OS-Spine3",
+    "STR-Shoulder.R": "Shoulder.R",
+    "DEF-Shoulder.R": "STR-Shoulder.R",
+    "STR-TAN-Shoulder.R": "STR-Shoulder.R",
+    "STR-Shoulder1.R": "Shoulder.R",
+    "STR-TAN-Shoulder1.R": "STR-Shoulder1.R",
+    "ROOT-UpperArm.R": "Shoulder.R",
+    "UpperArm.R": "ROOT-UpperArm.R",
+    "Forearm.R": "UpperArm.R",
+    "Wrist.R": "Forearm.R",
+    "STR-Wrist1.R": "Wrist.R",
+    "STR-TAN-Wrist1.R": "STR-Wrist1.R",
+    "STR-S-Wrist.R": "Wrist.R",
+    "STR-Wrist.R": "STR-S-Wrist.R",
+    "STR-TAN-Wrist.R": "STR-Wrist.R",
+    "ROOT-Finger_Thumb1.R": "Wrist.R",
+    "Finger_Thumb1.R": "ROOT-Finger_Thumb1.R",
+    "Finger_Thumb2.R": "Finger_Thumb1.R",
+    "Finger_Thumb3.R": "Finger_Thumb2.R",
+    "STR-S-Finger_Thumb3.R": "Finger_Thumb3.R",
+    "STR-Finger_Thumb3.R": "STR-S-Finger_Thumb3.R",
+    "STR-TAN-Finger_Thumb3.R": "STR-Finger_Thumb3.R",
+    "STR-S-Finger_Thumb4.R": "Finger_Thumb3.R",
+    "STR-Finger_Thumb4.R": "STR-S-Finger_Thumb4.R",
+    "SNAP-TIP-IK-Finger_Thumb3.R": "STR-Finger_Thumb4.R",
+    "STR-TAN-Finger_Thumb4.R": "STR-Finger_Thumb4.R",
+    "TIP-Finger_Thumb3.R": "Finger_Thumb2.R",
+    "STR-S-Finger_Thumb2.R": "Finger_Thumb2.R",
+    "STR-Finger_Thumb2.R": "STR-S-Finger_Thumb2.R",
+    "STR-TAN-Finger_Thumb2.R": "STR-Finger_Thumb2.R",
+    "STR-Finger_Thumb1.R": "Finger_Thumb1.R",
+    "DEF-Finger_Thumb1.R": "STR-Finger_Thumb1.R",
+    "DEF-Finger_Thumb2.R": "DEF-Finger_Thumb1.R",
+    "DEF-Finger_Thumb3.R": "DEF-Finger_Thumb2.R",
+    "STR-TAN-Finger_Thumb1.R": "STR-Finger_Thumb1.R",
+    "TIP-IK-Finger_Thumb3.R": "ROOT-Finger_Thumb1.R",
+    "TIP-IK-M-Finger_Thumb3.R": "TIP-IK-Finger_Thumb3.R",
+    "IK2-DT-Finger_Thumb3.R": "TIP-IK-M-Finger_Thumb3.R",
+    "IK2-ROT-Finger_Thumb3.R": "IK2-DT-Finger_Thumb3.R",
+    "IK2-Finger_Thumb3.R": "IK2-ROT-Finger_Thumb3.R",
+    "TIP-IK-STR-TGT-Finger_Thumb3.R": "TIP-IK-Finger_Thumb3.R",
+    "IK-M-Finger_Thumb1.R": "ROOT-Finger_Thumb1.R",
+    "IK-M-Finger_Thumb2.R": "IK-M-Finger_Thumb1.R",
+    "IK-M-Finger_Thumb3.R": "IK-M-Finger_Thumb2.R",
+    "IK-STR-Finger_Thumb1.R": "ROOT-Finger_Thumb1.R",
+    "POLE-Finger_Thumb1.R": "IK-STR-Finger_Thumb1.R",
+    "DSP-POLE-Finger_Thumb1.R": "POLE-Finger_Thumb1.R",
+    "LINE-Finger_Thumb1.R": "POLE-Finger_Thumb1.R",
+    "IK2-Finger_Thumb1.R": "ROOT-Finger_Thumb1.R",
+    "IK2-Finger_Thumb2.R": "IK2-Finger_Thumb1.R",
+    "Finger_Index_Carpal.R": "Wrist.R",
+    "STR-Finger_Index_Carpal.R": "Finger_Index_Carpal.R",
+    "DEF-Finger_Index_Carpal.R": "STR-Finger_Index_Carpal.R",
+    "STR-TAN-Finger_Index_Carpal.R": "STR-Finger_Index_Carpal.R",
+    "STR-Finger_Index_Carpal1.R": "Finger_Index_Carpal.R",
+    "STR-TAN-Finger_Index_Carpal1.R": "STR-Finger_Index_Carpal1.R",
+    "ROOT-Finger_Index1.R": "Finger_Index_Carpal.R",
+    "Finger_Index1.R": "ROOT-Finger_Index1.R",
+    "Finger_Index2.R": "Finger_Index1.R",
+    "Finger_Index3.R": "Finger_Index2.R",
+    "STR-S-Finger_Index3.R": "Finger_Index3.R",
+    "STR-Finger_Index3.R": "STR-S-Finger_Index3.R",
+    "STR-TAN-Finger_Index3.R": "STR-Finger_Index3.R",
+    "STR-S-Finger_Index4.R": "Finger_Index3.R",
+    "STR-Finger_Index4.R": "STR-S-Finger_Index4.R",
+    "SNAP-TIP-IK-Finger_Index3.R": "STR-Finger_Index4.R",
+    "STR-TAN-Finger_Index4.R": "STR-Finger_Index4.R",
+    "TIP-Finger_Index3.R": "Finger_Index2.R",
+    "STR-S-Finger_Index2.R": "Finger_Index2.R",
+    "STR-Finger_Index2.R": "STR-S-Finger_Index2.R",
+    "STR-TAN-Finger_Index2.R": "STR-Finger_Index2.R",
+    "STR-Finger_Index1.R": "Finger_Index1.R",
+    "DEF-Finger_Index1.R": "STR-Finger_Index1.R",
+    "DEF-Finger_Index2.R": "DEF-Finger_Index1.R",
+    "DEF-Finger_Index3.R": "DEF-Finger_Index2.R",
+    "STR-TAN-Finger_Index1.R": "STR-Finger_Index1.R",
+    "TIP-IK-Finger_Index3.R": "ROOT-Finger_Index1.R",
+    "TIP-IK-M-Finger_Index3.R": "TIP-IK-Finger_Index3.R",
+    "IK2-DT-Finger_Index3.R": "TIP-IK-M-Finger_Index3.R",
+    "IK2-ROT-Finger_Index3.R": "IK2-DT-Finger_Index3.R",
+    "IK2-Finger_Index3.R": "IK2-ROT-Finger_Index3.R",
+    "TIP-IK-STR-TGT-Finger_Index3.R": "TIP-IK-Finger_Index3.R",
+    "IK-M-Finger_Index1.R": "ROOT-Finger_Index1.R",
+    "IK-M-Finger_Index2.R": "IK-M-Finger_Index1.R",
+    "IK-M-Finger_Index3.R": "IK-M-Finger_Index2.R",
+    "IK-STR-Finger_Index1.R": "ROOT-Finger_Index1.R",
+    "POLE-Finger_Index1.R": "IK-STR-Finger_Index1.R",
+    "DSP-POLE-Finger_Index1.R": "POLE-Finger_Index1.R",
+    "LINE-Finger_Index1.R": "POLE-Finger_Index1.R",
+    "IK2-Finger_Index1.R": "ROOT-Finger_Index1.R",
+    "IK2-Finger_Index2.R": "IK2-Finger_Index1.R",
+    "FK-Finger_Index_Carpal.R": "Wrist.R",
+    "Finger_Middle_Carpal.R": "Wrist.R",
+    "STR-Finger_Middle_Carpal.R": "Finger_Middle_Carpal.R",
+    "DEF-Finger_Middle_Carpal.R": "STR-Finger_Middle_Carpal.R",
+    "STR-TAN-Finger_Middle_Carpal.R": "STR-Finger_Middle_Carpal.R",
+    "STR-Finger_Middle_Carpal1.R": "Finger_Middle_Carpal.R",
+    "STR-TAN-Finger_Middle_Carpal1.R": "STR-Finger_Middle_Carpal1.R",
+    "ROOT-Finger_Middle1.R": "Finger_Middle_Carpal.R",
+    "Finger_Middle1.R": "ROOT-Finger_Middle1.R",
+    "Finger_Middle2.R": "Finger_Middle1.R",
+    "Finger_Middle3.R": "Finger_Middle2.R",
+    "STR-S-Finger_Middle3.R": "Finger_Middle3.R",
+    "STR-Finger_Middle3.R": "STR-S-Finger_Middle3.R",
+    "STR-TAN-Finger_Middle3.R": "STR-Finger_Middle3.R",
+    "STR-S-Finger_Middle4.R": "Finger_Middle3.R",
+    "STR-Finger_Middle4.R": "STR-S-Finger_Middle4.R",
+    "SNAP-TIP-IK-Finger_Middle3.R": "STR-Finger_Middle4.R",
+    "STR-TAN-Finger_Middle4.R": "STR-Finger_Middle4.R",
+    "TIP-Finger_Middle3.R": "Finger_Middle2.R",
+    "STR-S-Finger_Middle2.R": "Finger_Middle2.R",
+    "STR-Finger_Middle2.R": "STR-S-Finger_Middle2.R",
+    "STR-TAN-Finger_Middle2.R": "STR-Finger_Middle2.R",
+    "STR-Finger_Middle1.R": "Finger_Middle1.R",
+    "DEF-Finger_Middle1.R": "STR-Finger_Middle1.R",
+    "DEF-Finger_Middle2.R": "DEF-Finger_Middle1.R",
+    "DEF-Finger_Middle3.R": "DEF-Finger_Middle2.R",
+    "STR-TAN-Finger_Middle1.R": "STR-Finger_Middle1.R",
+    "TIP-IK-Finger_Middle3.R": "ROOT-Finger_Middle1.R",
+    "TIP-IK-M-Finger_Middle3.R": "TIP-IK-Finger_Middle3.R",
+    "IK2-DT-Finger_Middle3.R": "TIP-IK-M-Finger_Middle3.R",
+    "IK2-ROT-Finger_Middle3.R": "IK2-DT-Finger_Middle3.R",
+    "IK2-Finger_Middle3.R": "IK2-ROT-Finger_Middle3.R",
+    "TIP-IK-STR-TGT-Finger_Middle3.R": "TIP-IK-Finger_Middle3.R",
+    "IK-M-Finger_Middle1.R": "ROOT-Finger_Middle1.R",
+    "IK-M-Finger_Middle2.R": "IK-M-Finger_Middle1.R",
+    "IK-M-Finger_Middle3.R": "IK-M-Finger_Middle2.R",
+    "IK-STR-Finger_Middle1.R": "ROOT-Finger_Middle1.R",
+    "POLE-Finger_Middle1.R": "IK-STR-Finger_Middle1.R",
+    "DSP-POLE-Finger_Middle1.R": "POLE-Finger_Middle1.R",
+    "LINE-Finger_Middle1.R": "POLE-Finger_Middle1.R",
+    "IK2-Finger_Middle1.R": "ROOT-Finger_Middle1.R",
+    "IK2-Finger_Middle2.R": "IK2-Finger_Middle1.R",
+    "FK-Finger_Middle_Carpal.R": "Wrist.R",
+    "Finger_Ring_Carpal.R": "Wrist.R",
+    "STR-Finger_Ring_Carpal.R": "Finger_Ring_Carpal.R",
+    "DEF-Finger_Ring_Carpal.R": "STR-Finger_Ring_Carpal.R",
+    "STR-TAN-Finger_Ring_Carpal.R": "STR-Finger_Ring_Carpal.R",
+    "STR-Finger_Ring_Carpal1.R": "Finger_Ring_Carpal.R",
+    "STR-TAN-Finger_Ring_Carpal1.R": "STR-Finger_Ring_Carpal1.R",
+    "ROOT-Finger_Ring1.R": "Finger_Ring_Carpal.R",
+    "Finger_Ring1.R": "ROOT-Finger_Ring1.R",
+    "Finger_Ring2.R": "Finger_Ring1.R",
+    "Finger_Ring3.R": "Finger_Ring2.R",
+    "STR-S-Finger_Ring3.R": "Finger_Ring3.R",
+    "STR-Finger_Ring3.R": "STR-S-Finger_Ring3.R",
+    "STR-TAN-Finger_Ring3.R": "STR-Finger_Ring3.R",
+    "STR-S-Finger_Ring4.R": "Finger_Ring3.R",
+    "STR-Finger_Ring4.R": "STR-S-Finger_Ring4.R",
+    "SNAP-TIP-IK-Finger_Ring3.R": "STR-Finger_Ring4.R",
+    "STR-TAN-Finger_Ring4.R": "STR-Finger_Ring4.R",
+    "TIP-Finger_Ring3.R": "Finger_Ring2.R",
+    "STR-S-Finger_Ring2.R": "Finger_Ring2.R",
+    "STR-Finger_Ring2.R": "STR-S-Finger_Ring2.R",
+    "STR-TAN-Finger_Ring2.R": "STR-Finger_Ring2.R",
+    "STR-Finger_Ring1.R": "Finger_Ring1.R",
+    "DEF-Finger_Ring1.R": "STR-Finger_Ring1.R",
+    "DEF-Finger_Ring2.R": "DEF-Finger_Ring1.R",
+    "DEF-Finger_Ring3.R": "DEF-Finger_Ring2.R",
+    "STR-TAN-Finger_Ring1.R": "STR-Finger_Ring1.R",
+    "TIP-IK-Finger_Ring3.R": "ROOT-Finger_Ring1.R",
+    "TIP-IK-M-Finger_Ring3.R": "TIP-IK-Finger_Ring3.R",
+    "IK2-DT-Finger_Ring3.R": "TIP-IK-M-Finger_Ring3.R",
+    "IK2-ROT-Finger_Ring3.R": "IK2-DT-Finger_Ring3.R",
+    "IK2-Finger_Ring3.R": "IK2-ROT-Finger_Ring3.R",
+    "TIP-IK-STR-TGT-Finger_Ring3.R": "TIP-IK-Finger_Ring3.R",
+    "IK-M-Finger_Ring1.R": "ROOT-Finger_Ring1.R",
+    "IK-M-Finger_Ring2.R": "IK-M-Finger_Ring1.R",
+    "IK-M-Finger_Ring3.R": "IK-M-Finger_Ring2.R",
+    "IK-STR-Finger_Ring1.R": "ROOT-Finger_Ring1.R",
+    "POLE-Finger_Ring1.R": "IK-STR-Finger_Ring1.R",
+    "DSP-POLE-Finger_Ring1.R": "POLE-Finger_Ring1.R",
+    "LINE-Finger_Ring1.R": "POLE-Finger_Ring1.R",
+    "IK2-Finger_Ring1.R": "ROOT-Finger_Ring1.R",
+    "IK2-Finger_Ring2.R": "IK2-Finger_Ring1.R",
+    "FK-Finger_Ring_Carpal.R": "Wrist.R",
+    "Finger_Pinky_Carpal.R": "Wrist.R",
+    "STR-Finger_Pinky_Carpal.R": "Finger_Pinky_Carpal.R",
+    "DEF-Finger_Pinky_Carpal.R": "STR-Finger_Pinky_Carpal.R",
+    "STR-TAN-Finger_Pinky_Carpal.R": "STR-Finger_Pinky_Carpal.R",
+    "STR-Finger_Pinky_Carpal1.R": "Finger_Pinky_Carpal.R",
+    "STR-TAN-Finger_Pinky_Carpal1.R": "STR-Finger_Pinky_Carpal1.R",
+    "ROOT-Finger_Pinky1.R": "Finger_Pinky_Carpal.R",
+    "Finger_Pinky1.R": "ROOT-Finger_Pinky1.R",
+    "Finger_Pinky2.R": "Finger_Pinky1.R",
+    "Finger_Pinky3.R": "Finger_Pinky2.R",
+    "STR-S-Finger_Pinky3.R": "Finger_Pinky3.R",
+    "STR-Finger_Pinky3.R": "STR-S-Finger_Pinky3.R",
+    "STR-TAN-Finger_Pinky3.R": "STR-Finger_Pinky3.R",
+    "STR-S-Finger_Pinky4.R": "Finger_Pinky3.R",
+    "STR-Finger_Pinky4.R": "STR-S-Finger_Pinky4.R",
+    "SNAP-TIP-IK-Finger_Pinky3.R": "STR-Finger_Pinky4.R",
+    "STR-TAN-Finger_Pinky4.R": "STR-Finger_Pinky4.R",
+    "TIP-Finger_Pinky3.R": "Finger_Pinky2.R",
+    "STR-S-Finger_Pinky2.R": "Finger_Pinky2.R",
+    "STR-Finger_Pinky2.R": "STR-S-Finger_Pinky2.R",
+    "STR-TAN-Finger_Pinky2.R": "STR-Finger_Pinky2.R",
+    "STR-Finger_Pinky1.R": "Finger_Pinky1.R",
+    "DEF-Finger_Pinky1.R": "STR-Finger_Pinky1.R",
+    "DEF-Finger_Pinky2.R": "DEF-Finger_Pinky1.R",
+    "DEF-Finger_Pinky3.R": "DEF-Finger_Pinky2.R",
+    "STR-TAN-Finger_Pinky1.R": "STR-Finger_Pinky1.R",
+    "TIP-IK-Finger_Pinky3.R": "ROOT-Finger_Pinky1.R",
+    "TIP-IK-M-Finger_Pinky3.R": "TIP-IK-Finger_Pinky3.R",
+    "IK2-DT-Finger_Pinky3.R": "TIP-IK-M-Finger_Pinky3.R",
+    "IK2-ROT-Finger_Pinky3.R": "IK2-DT-Finger_Pinky3.R",
+    "IK2-Finger_Pinky3.R": "IK2-ROT-Finger_Pinky3.R",
+    "TIP-IK-STR-TGT-Finger_Pinky3.R": "TIP-IK-Finger_Pinky3.R",
+    "IK-M-Finger_Pinky1.R": "ROOT-Finger_Pinky1.R",
+    "IK-M-Finger_Pinky2.R": "IK-M-Finger_Pinky1.R",
+    "IK-M-Finger_Pinky3.R": "IK-M-Finger_Pinky2.R",
+    "IK-STR-Finger_Pinky1.R": "ROOT-Finger_Pinky1.R",
+    "POLE-Finger_Pinky1.R": "IK-STR-Finger_Pinky1.R",
+    "DSP-POLE-Finger_Pinky1.R": "POLE-Finger_Pinky1.R",
+    "LINE-Finger_Pinky1.R": "POLE-Finger_Pinky1.R",
+    "IK2-Finger_Pinky1.R": "ROOT-Finger_Pinky1.R",
+    "IK2-Finger_Pinky2.R": "IK2-Finger_Pinky1.R",
+    "FK-Finger_Pinky_Carpal.R": "Wrist.R",
+    "STR-H-Forearm_2.R": "Forearm.R",
+    "STR-Forearm_2.R": "STR-H-Forearm_2.R",
+    "STR-TAN-Forearm_2.R": "STR-Forearm_2.R",
+    "STR-H-Forearm_3.R": "Forearm.R",
+    "STR-Forearm_3.R": "STR-H-Forearm_3.R",
+    "STR-TAN-Forearm_3.R": "STR-Forearm_3.R",
+    "STR-S-Forearm_1.R": "Forearm.R",
+    "STR-Forearm_1.R": "STR-S-Forearm_1.R",
+    "STR-TAN-Forearm_1.R": "STR-Forearm_1.R",
+    "STR-UpperArm_1.R": "UpperArm.R",
+    "DEF-UpperArm_1.R": "STR-UpperArm_1.R",
+    "DEF-UpperArm_2.R": "DEF-UpperArm_1.R",
+    "DEF-UpperArm_3.R": "DEF-UpperArm_2.R",
+    "DEF-Forearm_1.R": "DEF-UpperArm_3.R",
+    "DEF-Forearm_2.R": "DEF-Forearm_1.R",
+    "DEF-Forearm_3.R": "DEF-Forearm_2.R",
+    "DEF-Wrist.R": "DEF-Forearm_3.R",
+    "STR-TAN-UpperArm_1.R": "STR-UpperArm_1.R",
+    "STR-H-UpperArm_2.R": "UpperArm.R",
+    "STR-UpperArm_2.R": "STR-H-UpperArm_2.R",
+    "STR-TAN-UpperArm_2.R": "STR-UpperArm_2.R",
+    "STR-H-UpperArm_3.R": "UpperArm.R",
+    "STR-UpperArm_3.R": "STR-H-UpperArm_3.R",
+    "STR-TAN-UpperArm_3.R": "STR-UpperArm_3.R",
+    "IK-M-UpperArm.R": "ROOT-UpperArm.R",
+    "IK-M-Forearm.R": "IK-M-UpperArm.R",
+    "IK-STR-UpperArm.R": "ROOT-UpperArm.R",
+    "FK-Shoulder.R": "FK-OS-Spine3",
+    "HIP-Spine1": "TORSO-Spine1",
+    "Spine1": "HIP-Spine1",
+    "Spine2": "Spine1",
+    "Spine3": "Spine2",
+    "STR-Spine3": "Spine3",
+    "STR-TAN-Spine3": "Spine3",
+    "STR-TAN-Spine4": "Spine3",
+    "commando_dogtag_B_01": "Spine3",
+    "DEF-commando_dogtag_B_01": "commando_dogtag_B_01",
+    "commando_dogtag_B_02": "commando_dogtag_B_01",
+    "DEF-commando_dogtag_B_02": "commando_dogtag_B_02",
+    "commando_dogtag_B_03": "commando_dogtag_B_02",
+    "DEF-commando_dogtag_B_03": "commando_dogtag_B_03",
+    "commando_dogtag_A_01": "Spine3",
+    "DEF-commando_dogtag_A_01": "commando_dogtag_A_01",
+    "commando_dogtag_A_02": "commando_dogtag_A_01",
+    "DEF-commando_dogtag_A_02": "commando_dogtag_A_02",
+    "commando_dogtag_A_03": "commando_dogtag_A_02",
+    "DEF-commando_dogtag_A_03": "commando_dogtag_A_03",
+    "bip_breasts.R": "Spine3",
+    "DEF-bip_breasts.R": "bip_breasts.R",
+    "breast_nipp.R": "bip_breasts.R",
+    "DEF-breast_nipp.R": "breast_nipp.R",
+    "bip_breasts.L": "Spine3",
+    "DEF-bip_breasts.L": "bip_breasts.L",
+    "breast_nipp.L": "bip_breasts.L",
+    "DEF-breast_nipp.L": "breast_nipp.L",
+    "STR-Spine2": "Spine2",
+    "STR-TAN-Spine2": "Spine2",
+    "STR-Spine1": "Spine1",
+    "DEF-Spine1": "STR-Spine1",
+    "DEF-Spine2": "DEF-Spine1",
+    "DEF-Spine3": "DEF-Spine2",
+    "STR-TAN-Spine1": "Spine1",
+    "ROOT-Thigh.L": "Spine1",
+    "Thigh.L": "ROOT-Thigh.L",
+    "Knee.L": "Thigh.L",
+    "Foot.L": "Knee.L",
+    "Toes.L": "Foot.L",
+    "STR-Toes.L": "Toes.L",
+    "STR-TAN-Toes.L": "STR-Toes.L",
+    "STR-Toes1.L": "Toes.L",
+    "STR-TAN-Toes1.L": "STR-Toes1.L",
+    "Toe_Pinky1.L": "STR-Toes1.L",
+    "DEF-Toe_Pinky1.L": "Toe_Pinky1.L",
+    "Toe_Pinky2.L": "Toe_Pinky1.L",
+    "DEF-Toe_Pinky2.L": "Toe_Pinky2.L",
+    "Toe_PinkyEnd.L": "Toe_Pinky2.L",
+    "DEF-Toe_PinkyEnd.L": "Toe_PinkyEnd.L",
+    "Toe.Ring1.L": "STR-Toes1.L",
+    "DEF-Toe.Ring1.L": "Toe.Ring1.L",
+    "Toe.Ring2.L": "Toe.Ring1.L",
+    "DEF-Toe.Ring2.L": "Toe.Ring2.L",
+    "Toe.RingEnd.L": "Toe.Ring2.L",
+    "DEF-Toe.RingEnd.L": "Toe.RingEnd.L",
+    "Toe_Middle1.L": "STR-Toes1.L",
+    "DEF-Toe_Middle1.L": "Toe_Middle1.L",
+    "Toe_Middle2.L": "Toe_Middle1.L",
+    "DEF-Toe_Middle2.L": "Toe_Middle2.L",
+    "Toe_MiddleEnd.L": "Toe_Middle2.L",
+    "DEF-Toe_MiddleEnd.L": "Toe_MiddleEnd.L",
+    "Toe_Index1.L": "STR-Toes1.L",
+    "DEF-Toe_Index1.L": "Toe_Index1.L",
+    "Toe_Index2.L": "Toe_Index1.L",
+    "DEF-Toe_Index2.L": "Toe_Index2.L",
+    "Toe_IndexEnd.L": "Toe_Index2.L",
+    "DEF-Toe_IndexEnd.L": "Toe_IndexEnd.L",
+    "Toe_Thumb1.L": "STR-Toes1.L",
+    "DEF-Toe_Thumb1.L": "Toe_Thumb1.L",
+    "Toe_Thumb2.L": "Toe_Thumb1.L",
+    "DEF-Toe_Thumb2.L": "Toe_Thumb2.L",
+    "Toe_ThumbEnd.L": "Toe_Thumb2.L",
+    "DEF-Toe_ThumbEnd.L": "Toe_ThumbEnd.L",
+    "STR-S-Foot.L": "Foot.L",
+    "STR-Foot.L": "STR-S-Foot.L",
+    "STR-TAN-Foot.L": "STR-Foot.L",
+    "STR-H-Knee_2.L": "Knee.L",
+    "STR-Knee_2.L": "STR-H-Knee_2.L",
+    "STR-TAN-Knee_2.L": "STR-Knee_2.L",
+    "STR-H-Knee_3.L": "Knee.L",
+    "STR-Knee_3.L": "STR-H-Knee_3.L",
+    "STR-TAN-Knee_3.L": "STR-Knee_3.L",
+    "STR-S-Knee_1.L": "Knee.L",
+    "STR-Knee_1.L": "STR-S-Knee_1.L",
+    "STR-TAN-Knee_1.L": "STR-Knee_1.L",
+    "Leg Boosters Controller.L": "Knee.L",
+    "STR-Thigh_1.L": "Thigh.L",
+    "DEF-Thigh_1.L": "STR-Thigh_1.L",
+    "DEF-Thigh_2.L": "DEF-Thigh_1.L",
+    "DEF-Thigh_3.L": "DEF-Thigh_2.L",
+    "DEF-Knee_1.L": "DEF-Thigh_3.L",
+    "DEF-Knee_2.L": "DEF-Knee_1.L",
+    "DEF-Knee_3.L": "DEF-Knee_2.L",
+    "DEF-Foot.L": "DEF-Knee_3.L",
+    "DEF-Toes.L": "DEF-Foot.L",
+    "SKP-Foot.L": "DEF-Foot.L",
+    "SKH-Foot.L": "SKP-Foot.L",
+    "SKP-Knee_3.L": "DEF-Knee_3.L",
+    "SKH-Knee_3.L": "SKP-Knee_3.L",
+    "SKP-Knee_2.L": "DEF-Knee_2.L",
+    "SKH-Knee_2.L": "SKP-Knee_2.L",
+    "SKP-Knee_1.L": "DEF-Knee_1.L",
+    "SKH-Knee_1.L": "SKP-Knee_1.L",
+    "KneePad.L": "DEF-Knee_1.L",
+    "DEF-KneePad.L": "KneePad.L",
+    "SKP-Thigh_3.L": "DEF-Thigh_3.L",
+    "SKH-Thigh_3.L": "SKP-Thigh_3.L",
+    "SKP-Thigh_2.L": "DEF-Thigh_2.L",
+    "SKH-Thigh_2.L": "SKP-Thigh_2.L",
+    "SKP-Thigh_1.L": "DEF-Thigh_1.L",
+    "SKH-Thigh_1.L": "SKP-Thigh_1.L",
+    "STR-TAN-Thigh_1.L": "STR-Thigh_1.L",
+    "STR-H-Thigh_2.L": "Thigh.L",
+    "STR-Thigh_2.L": "STR-H-Thigh_2.L",
+    "STR-TAN-Thigh_2.L": "STR-Thigh_2.L",
+    "STR-H-Thigh_3.L": "Thigh.L",
+    "STR-Thigh_3.L": "STR-H-Thigh_3.L",
+    "STR-TAN-Thigh_3.L": "STR-Thigh_3.L",
+    "IK-M-Thigh.L": "ROOT-Thigh.L",
+    "IK-M-Knee.L": "IK-M-Thigh.L",
+    "IK-STR-ROLL-Thigh.L": "IK-M-Thigh.L",
+    "IK-STR-Thigh.L": "ROOT-Thigh.L",
+    "ROOT-Thigh.R": "Spine1",
+    "Thigh.R": "ROOT-Thigh.R",
+    "Knee.R": "Thigh.R",
+    "Foot.R": "Knee.R",
+    "Toes.R": "Foot.R",
+    "STR-Toes.R": "Toes.R",
+    "STR-TAN-Toes.R": "STR-Toes.R",
+    "STR-Toes1.R": "Toes.R",
+    "STR-TAN-Toes1.R": "STR-Toes1.R",
+    "Toe_Pinky1.R": "STR-Toes1.R",
+    "DEF-Toe_Pinky1.R": "Toe_Pinky1.R",
+    "Toe_Pinky2.R": "Toe_Pinky1.R",
+    "DEF-Toe_Pinky2.R": "Toe_Pinky2.R",
+    "Toe_PinkyEnd.R": "Toe_Pinky2.R",
+    "DEF-Toe_PinkyEnd.R": "Toe_PinkyEnd.R",
+    "Toe.Ring1.R": "STR-Toes1.R",
+    "DEF-Toe.Ring1.R": "Toe.Ring1.R",
+    "Toe.Ring2.R": "Toe.Ring1.R",
+    "DEF-Toe.Ring2.R": "Toe.Ring2.R",
+    "Toe.RingEnd.R": "Toe.Ring2.R",
+    "DEF-Toe.RingEnd.R": "Toe.RingEnd.R",
+    "Toe_Middle1.R": "STR-Toes1.R",
+    "DEF-Toe_Middle1.R": "Toe_Middle1.R",
+    "Toe_Middle2.R": "Toe_Middle1.R",
+    "DEF-Toe_Middle2.R": "Toe_Middle2.R",
+    "Toe_MiddleEnd.R": "Toe_Middle2.R",
+    "DEF-Toe_MiddleEnd.R": "Toe_MiddleEnd.R",
+    "Toe_Index1.R": "STR-Toes1.R",
+    "DEF-Toe_Index1.R": "Toe_Index1.R",
+    "Toe_Index2.R": "Toe_Index1.R",
+    "DEF-Toe_Index2.R": "Toe_Index2.R",
+    "Toe_IndexEnd.R": "Toe_Index2.R",
+    "DEF-Toe_IndexEnd.R": "Toe_IndexEnd.R",
+    "Toe_Thumb1.R": "STR-Toes1.R",
+    "DEF-Toe_Thumb1.R": "Toe_Thumb1.R",
+    "Toe_Thumb2.R": "Toe_Thumb1.R",
+    "DEF-Toe_Thumb2.R": "Toe_Thumb2.R",
+    "Toe_ThumbEnd.R": "Toe_Thumb2.R",
+    "DEF-Toe_ThumbEnd.R": "Toe_ThumbEnd.R",
+    "STR-S-Foot.R": "Foot.R",
+    "STR-Foot.R": "STR-S-Foot.R",
+    "STR-TAN-Foot.R": "STR-Foot.R",
+    "STR-H-Knee_2.R": "Knee.R",
+    "STR-Knee_2.R": "STR-H-Knee_2.R",
+    "STR-TAN-Knee_2.R": "STR-Knee_2.R",
+    "STR-H-Knee_3.R": "Knee.R",
+    "STR-Knee_3.R": "STR-H-Knee_3.R",
+    "STR-TAN-Knee_3.R": "STR-Knee_3.R",
+    "STR-S-Knee_1.R": "Knee.R",
+    "STR-Knee_1.R": "STR-S-Knee_1.R",
+    "STR-TAN-Knee_1.R": "STR-Knee_1.R",
+    "Leg Boosters Controller.R": "Knee.R",
+    "STR-Thigh_1.R": "Thigh.R",
+    "DEF-Thigh_1.R": "STR-Thigh_1.R",
+    "DEF-Thigh_2.R": "DEF-Thigh_1.R",
+    "DEF-Thigh_3.R": "DEF-Thigh_2.R",
+    "DEF-Knee_1.R": "DEF-Thigh_3.R",
+    "DEF-Knee_2.R": "DEF-Knee_1.R",
+    "DEF-Knee_3.R": "DEF-Knee_2.R",
+    "DEF-Foot.R": "DEF-Knee_3.R",
+    "DEF-Toes.R": "DEF-Foot.R",
+    "SKP-Foot.R": "DEF-Foot.R",
+    "SKH-Foot.R": "SKP-Foot.R",
+    "SKP-Knee_3.R": "DEF-Knee_3.R",
+    "SKH-Knee_3.R": "SKP-Knee_3.R",
+    "SKP-Knee_2.R": "DEF-Knee_2.R",
+    "SKH-Knee_2.R": "SKP-Knee_2.R",
+    "SKP-Knee_1.R": "DEF-Knee_1.R",
+    "SKH-Knee_1.R": "SKP-Knee_1.R",
+    "SKP-Thigh_3.R": "DEF-Thigh_3.R",
+    "SKH-Thigh_3.R": "SKP-Thigh_3.R",
+    "SKP-Thigh_2.R": "DEF-Thigh_2.R",
+    "SKH-Thigh_2.R": "SKP-Thigh_2.R",
+    "SKP-Thigh_1.R": "DEF-Thigh_1.R",
+    "SKH-Thigh_1.R": "SKP-Thigh_1.R",
+    "STR-TAN-Thigh_1.R": "STR-Thigh_1.R",
+    "STR-H-Thigh_2.R": "Thigh.R",
+    "STR-Thigh_2.R": "STR-H-Thigh_2.R",
+    "STR-TAN-Thigh_2.R": "STR-Thigh_2.R",
+    "STR-H-Thigh_3.R": "Thigh.R",
+    "STR-Thigh_3.R": "STR-H-Thigh_3.R",
+    "STR-TAN-Thigh_3.R": "STR-Thigh_3.R",
+    "IK-M-Thigh.R": "ROOT-Thigh.R",
+    "IK-M-Knee.R": "IK-M-Thigh.R",
+    "IK-STR-ROLL-Thigh.R": "IK-M-Thigh.R",
+    "IK-STR-Thigh.R": "ROOT-Thigh.R",
+    "bip_hips_def": "Spine1",
+    "DEF-bip_hips_def": "bip_hips_def",
+    "Vag Target": "bip_hips_def",
+    "Vag Target Helper": "Vag Target",
+    "Vag Open Lips": "Vag Target Helper",
+    "bip_hips.R": "bip_hips_def",
+    "DEF-bip_hips.R": "bip_hips.R",
+    "ROOT-Penis": "bip_hips_def",
+    "Penis": "ROOT-Penis",
+    "Penis-1": "Penis",
+    "Penis-2": "Penis-1",
+    "Penis-STR-3_1": "Penis-2",
+    "Penis-STR-TAN-3_1": "Penis-STR-3_1",
+    "Penis-CTR-DEF-P-2_1": "Penis-2",
+    "Penis-CTR-DEF-2_1": "Penis-CTR-DEF-P-2_1",
+    "Penis-DEF-2_1": "Penis-CTR-DEF-2_1",
+    "Penis-STR-H-2_2": "Penis-2",
+    "Penis-STR-2_2": "Penis-STR-H-2_2",
+    "Penis-STR-TAN-2_2": "Penis-STR-2_2",
+    "Penis-CTR-DEF-P-2_2": "Penis-STR-H-2_2",
+    "Penis-CTR-DEF-2_2": "Penis-CTR-DEF-P-2_2",
+    "Penis-DEF-2_2": "Penis-CTR-DEF-2_2",
+    "Penis-STR-S-2_1": "Penis-2",
+    "Penis-STR-2_1": "Penis-STR-S-2_1",
+    "Penis-STR-TAN-2_1": "Penis-STR-2_1",
+    "Penis-CTR-DEF-P-1_1": "Penis-1",
+    "Penis-CTR-DEF-1_1": "Penis-CTR-DEF-P-1_1",
+    "Penis-DEF-1_1": "Penis-CTR-DEF-1_1",
+    "Penis-STR-H-1_2": "Penis-1",
+    "Penis-STR-1_2": "Penis-STR-H-1_2",
+    "Penis-STR-TAN-1_2": "Penis-STR-1_2",
+    "Penis-CTR-DEF-P-1_2": "Penis-STR-H-1_2",
+    "Penis-CTR-DEF-1_2": "Penis-CTR-DEF-P-1_2",
+    "Penis-DEF-1_2": "Penis-CTR-DEF-1_2",
+    "Penis-STR-S-1_1": "Penis-1",
+    "Penis-STR-1_1": "Penis-STR-S-1_1",
+    "Penis-STR-TAN-1_1": "Penis-STR-1_1",
+    "STR-Penis_1": "Penis",
+    "STR-TAN-Penis_1": "STR-Penis_1",
+    "CTR-DEF-P-Penis_1": "Penis",
+    "CTR-DEF-Penis_1": "CTR-DEF-P-Penis_1",
+    "DEF-Penis_1": "CTR-DEF-Penis_1",
+    "STR-H-Penis_2": "Penis",
+    "STR-Penis_2": "STR-H-Penis_2",
+    "STR-TAN-Penis_2": "STR-Penis_2",
+    "CTR-DEF-P-Penis_2": "STR-H-Penis_2",
+    "CTR-DEF-Penis_2": "CTR-DEF-P-Penis_2",
+    "DEF-Penis_2": "CTR-DEF-Penis_2",
+    "IK-M-Penis": "ROOT-Penis",
+    "Penis-IK-M-1": "IK-M-Penis",
+    "IK-STR-Penis": "ROOT-Penis",
+    "cloth_back.01.L": "bip_hips_def",
+    "DEF-cloth_back.01.L": "cloth_back.01.L",
+    "cloth_back.02.L": "cloth_back.01.L",
+    "DEF-cloth_back.02.L": "cloth_back.02.L",
+    "cloth_back.03.L": "cloth_back.02.L",
+    "DEF-cloth_back.03.L": "cloth_back.03.L",
+    "Ball_Root": "bip_hips_def",
+    "Ball.1.L": "Ball_Root",
+    "DEF-Ball.1.L": "Ball.1.L",
+    "Ball.2.L": "Ball.1.L",
+    "DEF-Ball.2.L": "Ball.2.L",
+    "Ball.1.R": "Ball_Root",
+    "DEF-Ball.1.R": "Ball.1.R",
+    "Ball.2.R": "Ball.1.R",
+    "DEF-Ball.2.R": "Ball.2.R",
+    "bip_ass.R": "bip_hips_def",
+    "DEF-bip_ass.R": "bip_ass.R",
+    "cloth_back.01.R": "bip_hips_def",
+    "DEF-cloth_back.01.R": "cloth_back.01.R",
+    "cloth_back.02.R": "cloth_back.01.R",
+    "DEF-cloth_back.02.R": "cloth_back.02.R",
+    "cloth_back.03.R": "cloth_back.02.R",
+    "DEF-cloth_back.03.R": "cloth_back.03.R",
+    "bip_ass.L": "bip_hips_def",
+    "DEF-bip_ass.L": "bip_ass.L",
+    "bip_hips.L": "bip_hips_def",
+    "DEF-bip_hips.L": "bip_hips.L",
+    "bip_puss.Root": "bip_hips_def",
+    "DEF-bip_puss.Root": "bip_puss.Root",
+    "bip_puss_T": "bip_puss.Root",
+    "DEF-bip_puss_T": "bip_puss_T",
+    "bip_puss_B": "bip_puss.Root",
+    "DEF-bip_puss_B": "bip_puss_B",
+    "bip_puss.R": "bip_puss.Root",
+    "DEF-bip_puss.R": "bip_puss.R",
+    "bip_puss.L": "bip_puss.Root",
+    "DEF-bip_puss.L": "bip_puss.L",
+    "bip_anus": "bip_hips_def",
+    "DEF-bip_anus": "bip_anus",
+    "IK-CTR-Spine1": "HIP-Spine1",
+    "IK-M-Spine1": "IK-CTR-Spine1",
+    "IK-M-Spine2": "IK-M-Spine1",
+    "IK-M-Spine3": "IK-M-Spine2",
+    "CHST-Spine1": "TORSO-Spine1",
+    "IK-CTR-Spine3": "CHST-Spine1",
+    "IK-R-Spine3": "CHST-Spine1",
+    "IK-R-Spine2": "IK-R-Spine3",
+    "IK-R-Spine1": "IK-R-Spine2",
+    "IK-CTR-Spine2": "TORSO-Spine1",
+    "Properties": "root",
+    "Penis-IK-2": "root",
+    "Penis-IK-M-2": "Penis-IK-2",
+    "Penis-IK-STR-TGT-2": "Penis-IK-2",
+    "Character_Properties": "root",
+    "Character_Futa_Properties": "root",
+    "Character_Outfit_Properties": "root",
+    "Character_Outfit_Default": "root",
+    "Character_Outfit_Sport": "root",
+    "Character_Outfit_Commando": "root",
+    "Character_Outfit_CaptainChase": "root",
+    "Character_Outfit_Vigilante": "root",
+    "Character_Outfit_FormalWear": "root",
+    "Physics_Properties": "root",
+    "Ripple_Properties": "root",
+    "Properties_IK_FK": "root",
+    "FK-HNG-Neck": null,
+    "FK-Neck": "FK-HNG-Neck",
+    "FK-HNG-Head": null,
+    "FK-Head": "FK-HNG-Head",
+    "P-Sojourn_Glasses": null,
+    "Sojourn_Glasses": "P-Sojourn_Glasses",
+    "DEF-Sojourn_Glasses": "Sojourn_Glasses",
+    "P-c_teeth_top_master.x": null,
+    "c_teeth_top_master.x": "P-c_teeth_top_master.x",
+    "DEF-c_teeth_top_master.x": "c_teeth_top_master.x",
+    "c_teeth_top.x": "c_teeth_top_master.x",
+    "DEF-c_teeth_top.x": "c_teeth_top.x",
+    "c_teeth_top.l": "c_teeth_top_master.x",
+    "DEF-c_teeth_top.l": "c_teeth_top.l",
+    "c_teeth_top.r": "c_teeth_top_master.x",
+    "DEF-c_teeth_top.r": "c_teeth_top.r",
+    "P-jawbone.x": null,
+    "jawbone.x": "P-jawbone.x",
+    "DEF-jawbone.x": "jawbone.x",
+    "c_tong_01.x": "jawbone.x",
+    "DEF-c_tong_01.x": "c_tong_01.x",
+    "c_tong_02.x": "c_tong_01.x",
+    "DEF-c_tong_02.x": "c_tong_02.x",
+    "c_tong_03.x": "c_tong_02.x",
+    "DEF-c_tong_03.x": "c_tong_03.x",
+    "tong_03.x": "c_tong_03.x",
+    "DEF-tong_03.x": "tong_03.x",
+    "tong_02.x": "c_tong_02.x",
+    "DEF-tong_02.x": "tong_02.x",
+    "tong_01.x": "c_tong_01.x",
+    "DEF-tong_01.x": "tong_01.x",
+    "c_teeth_bot_master.x": "jawbone.x",
+    "DEF-c_teeth_bot_master.x": "c_teeth_bot_master.x",
+    "c_teeth_bot.x": "c_teeth_bot_master.x",
+    "DEF-c_teeth_bot.x": "c_teeth_bot.x",
+    "c_teeth_bot.l": "c_teeth_bot_master.x",
+    "DEF-c_teeth_bot.l": "c_teeth_bot.l",
+    "c_teeth_bot.r": "c_teeth_bot_master.x",
+    "DEF-c_teeth_bot.r": "c_teeth_bot.r",
+    "c.Lips_bot_offset.l": "jawbone.x",
+    "c.Lips_bot.l": "c.Lips_bot_offset.l",
+    "DEF-c.Lips_bot.l": "c.Lips_bot.l",
+    "c_chin_01.x": "jawbone.x",
+    "DEF-c_chin_01.x": "c_chin_01.x",
+    "c_chin_02.x": "jawbone.x",
+    "DEF-c_chin_02.x": "c_chin_02.x",
+    "c.Lips_bot_offset.r": "jawbone.x",
+    "c.Lips_bot.r": "c.Lips_bot_offset.r",
+    "DEF-c.Lips_bot.r": "c.Lips_bot.r",
+    "c.Lips_bot_offset.x": "jawbone.x",
+    "c.Lips_bot.x": "c.Lips_bot_offset.x",
+    "DEF-c.Lips_bot.x": "c.Lips_bot.x",
+    "c.Lips_bot_01_offset.l": "jawbone.x",
+    "c.Lips_bot_01.l": "c.Lips_bot_01_offset.l",
+    "DEF-c.Lips_bot_01.l": "c.Lips_bot_01.l",
+    "c.Lips_bot_01_offset.r": "jawbone.x",
+    "c.Lips_bot_01.r": "c.Lips_bot_01_offset.r",
+    "DEF-c.Lips_bot_01.r": "c.Lips_bot_01.r",
+    "P-c_skull_03.x": null,
+    "c_skull_03.x": "P-c_skull_03.x",
+    "DEF-c_skull_03.x": "c_skull_03.x",
+    "formalwear_hair_01": "c_skull_03.x",
+    "DEF-formalwear_hair_01": "formalwear_hair_01",
+    "formalwear_hair_02": "formalwear_hair_01",
+    "DEF-formalwear_hair_02": "formalwear_hair_02",
+    "formalwear_hair_03": "formalwear_hair_02",
+    "DEF-formalwear_hair_03": "formalwear_hair_03",
+    "hair_side_01.R": "c_skull_03.x",
+    "DEF-hair_side_01.R": "hair_side_01.R",
+    "hair_side_02.R": "hair_side_01.R",
+    "DEF-hair_side_02.R": "hair_side_02.R",
+    "hair_side_03.R": "hair_side_02.R",
+    "DEF-hair_side_03.R": "hair_side_03.R",
+    "hair_side_04.R": "hair_side_03.R",
+    "DEF-hair_side_04.R": "hair_side_04.R",
+    "hair_side_05.R": "c_skull_03.x",
+    "DEF-hair_side_05.R": "hair_side_05.R",
+    "hair_side_06.R": "hair_side_05.R",
+    "DEF-hair_side_06.R": "hair_side_06.R",
+    "hair_side_01.L": "c_skull_03.x",
+    "DEF-hair_side_01.L": "hair_side_01.L",
+    "hair_side_02.L": "hair_side_01.L",
+    "DEF-hair_side_02.L": "hair_side_02.L",
+    "hair_side_03.L": "hair_side_02.L",
+    "DEF-hair_side_03.L": "hair_side_03.L",
+    "hair_side_04.L": "hair_side_03.L",
+    "DEF-hair_side_04.L": "hair_side_04.L",
+    "bip_hair_01": "c_skull_03.x",
+    "DEF-bip_hair_01": "bip_hair_01",
+    "bip_hair_05": "bip_hair_01",
+    "DEF-bip_hair_05": "bip_hair_05",
+    "bip_hair_11": "bip_hair_01",
+    "DEF-bip_hair_11": "bip_hair_11",
+    "bip_hair_06": "bip_hair_01",
+    "DEF-bip_hair_06": "bip_hair_06",
+    "bip_hair_07": "bip_hair_06",
+    "DEF-bip_hair_07": "bip_hair_07",
+    "bip_hair_08": "bip_hair_01",
+    "DEF-bip_hair_08": "bip_hair_08",
+    "bip_hair_09": "bip_hair_08",
+    "DEF-bip_hair_09": "bip_hair_09",
+    "bip_hair_03": "bip_hair_01",
+    "DEF-bip_hair_03": "bip_hair_03",
+    "bip_hair_04": "bip_hair_03",
+    "DEF-bip_hair_04": "bip_hair_04",
+    "bip_hair_02": "bip_hair_01",
+    "DEF-bip_hair_02": "bip_hair_02",
+    "bip_hair_10": "bip_hair_01",
+    "DEF-bip_hair_10": "bip_hair_10",
+    "hair_back_01": "c_skull_03.x",
+    "DEF-hair_back_01": "hair_back_01",
+    "hair_front_01": "c_skull_03.x",
+    "DEF-hair_front_01": "hair_front_01",
+    "hat_front": "c_skull_03.x",
+    "DEF-hat_front": "hat_front",
+    "P-c_skull_02.x": null,
+    "c_skull_02.x": "P-c_skull_02.x",
+    "DEF-c_skull_02.x": "c_skull_02.x",
+    "c_ear_01.l": "c_skull_02.x",
+    "DEF-c_ear_01.l": "c_ear_01.l",
+    "c_ear_02.l": "c_ear_01.l",
+    "DEF-c_ear_02.l": "c_ear_02.l",
+    "c_ear_01.r": "c_skull_02.x",
+    "DEF-c_ear_01.r": "c_ear_01.r",
+    "c_ear_02.r": "c_ear_01.r",
+    "DEF-c_ear_02.r": "c_ear_02.r",
+    "c_cheek_smile.l": "c_skull_02.x",
+    "DEF-c_cheek_smile.l": "c_cheek_smile.l",
+    "c_squint.l": "c_skull_02.x",
+    "commando_hairband_01.R": "c_skull_02.x",
+    "DEF-commando_hairband_01.R": "commando_hairband_01.R",
+    "commando_hairband_02.R": "commando_hairband_01.R",
+    "DEF-commando_hairband_02.R": "commando_hairband_02.R",
+    "c_cheek_smile.r": "c_skull_02.x",
+    "DEF-c_cheek_smile.r": "c_cheek_smile.r",
+    "c_squint.r": "c_skull_02.x",
+    "c_cheek_inflate.l": "c_skull_02.x",
+    "DEF-c_cheek_inflate.l": "c_cheek_inflate.l",
+    "commando_hairband_01.L": "c_skull_02.x",
+    "DEF-commando_hairband_01.L": "commando_hairband_01.L",
+    "commando_hairband_02.L": "commando_hairband_01.L",
+    "DEF-commando_hairband_02.L": "commando_hairband_02.L",
+    "c_cheek_inner.r": "c_skull_02.x",
+    "DEF-c_cheek_inner.r": "c_cheek_inner.r",
+    "c_nose_wrinkler.r": "c_skull_02.x",
+    "c_nose_wrinkler.l": "c_skull_02.x",
+    "c_cheek_inner.l": "c_skull_02.x",
+    "DEF-c_cheek_inner.l": "c_cheek_inner.l",
+    "c_nose_01.x": "c_skull_02.x",
+    "DEF-c_nose_01.x": "c_nose_01.x",
+    "c_nose_02.x": "c_nose_01.x",
+    "DEF-c_nose_02.x": "c_nose_02.x",
+    "c_nose_end.r": "c_nose_01.x",
+    "DEF-c_nose_end.r": "c_nose_end.r",
+    "c_nose_end1.r": "c_nose_01.x",
+    "c_nose_end.l": "c_nose_01.x",
+    "DEF-c_nose_end.l": "c_nose_end.l",
+    "c_nose_end1.l": "c_nose_01.x",
+    "c_nose_03.x": "c_skull_02.x",
+    "DEF-c_nose_03.x": "c_nose_03.x",
+    "c_eye_offset.r": "c_skull_02.x",
+    "DEF-c_eye_offset.r": "c_eye_offset.r",
+    "c_eyelid_base.r": "c_eye_offset.r",
+    "eyelid_top.r": "c_eyelid_base.r",
+    "c_eyelid_top_01.r": "eyelid_top.r",
+    "DEF-c_eyelid_top_01.r": "c_eyelid_top_01.r",
+    "c_eyelid_top_02.r": "eyelid_top.r",
+    "DEF-c_eyelid_top_02.r": "c_eyelid_top_02.r",
+    "c_eyelid_top_03.r": "eyelid_top.r",
+    "DEF-c_eyelid_top_03.r": "c_eyelid_top_03.r",
+    "eyelid_bot.r": "c_eyelid_base.r",
+    "c_eyelid_bot_01.r": "eyelid_bot.r",
+    "DEF-c_eyelid_bot_01.r": "c_eyelid_bot_01.r",
+    "c_eyelid_bot_02.r": "eyelid_bot.r",
+    "DEF-c_eyelid_bot_02.r": "c_eyelid_bot_02.r",
+    "c_eyelid_bot_03.r": "eyelid_bot.r",
+    "DEF-c_eyelid_bot_03.r": "c_eyelid_bot_03.r",
+    "c_eyelid_top.r": "c_eye_offset.r",
+    "c_eyelid_corner_01.r": "c_eye_offset.r",
+    "DEF-c_eyelid_corner_01.r": "c_eyelid_corner_01.r",
+    "c_eyelid_corner_02.r": "c_eye_offset.r",
+    "DEF-c_eyelid_corner_02.r": "c_eyelid_corner_02.r",
+    "c_eye.r": "c_eye_offset.r",
+    "DEF-c_eye.r": "c_eye.r",
+    "c_eyelid_twk_bot.r": "c_eye_offset.r",
+    "DEF-c_eyelid_twk_bot.r": "c_eyelid_twk_bot.r",
+    "c_eyelid_twk_top.r": "c_eye_offset.r",
+    "DEF-c_eyelid_twk_top.r": "c_eyelid_twk_top.r",
+    "c_eye.Ref.r": "c_eye_offset.r",
+    "c_eyelid_bot.r": "c_eye_offset.r",
+    "c_eye_offset.l": "c_skull_02.x",
+    "DEF-c_eye_offset.l": "c_eye_offset.l",
+    "c_eyelid_base.l": "c_eye_offset.l",
+    "eyelid_top.l": "c_eyelid_base.l",
+    "c_eyelid_top_01.l": "eyelid_top.l",
+    "DEF-c_eyelid_top_01.l": "c_eyelid_top_01.l",
+    "c_eyelid_top_02.l": "eyelid_top.l",
+    "DEF-c_eyelid_top_02.l": "c_eyelid_top_02.l",
+    "c_eyelid_top_03.l": "eyelid_top.l",
+    "DEF-c_eyelid_top_03.l": "c_eyelid_top_03.l",
+    "eyelid_bot.l": "c_eyelid_base.l",
+    "c_eyelid_bot_01.l": "eyelid_bot.l",
+    "DEF-c_eyelid_bot_01.l": "c_eyelid_bot_01.l",
+    "c_eyelid_bot_02.l": "eyelid_bot.l",
+    "DEF-c_eyelid_bot_02.l": "c_eyelid_bot_02.l",
+    "c_eyelid_bot_03.l": "eyelid_bot.l",
+    "DEF-c_eyelid_bot_03.l": "c_eyelid_bot_03.l",
+    "c_eyelid_top.l": "c_eye_offset.l",
+    "c_eye.Ref.l": "c_eye_offset.l",
+    "c_eye.l": "c_eye_offset.l",
+    "DEF-c_eye.l": "c_eye.l",
+    "c_eyelid_corner_01.l": "c_eye_offset.l",
+    "DEF-c_eyelid_corner_01.l": "c_eyelid_corner_01.l",
+    "c_eyelid_twk_bot.l": "c_eye_offset.l",
+    "DEF-c_eyelid_twk_bot.l": "c_eyelid_twk_bot.l",
+    "c_eyelid_twk_top.l": "c_eye_offset.l",
+    "DEF-c_eyelid_twk_top.l": "c_eyelid_twk_top.l",
+    "c_eyelid_corner_02.l": "c_eye_offset.l",
+    "DEF-c_eyelid_corner_02.l": "c_eyelid_corner_02.l",
+    "c_eyelid_bot.l": "c_eye_offset.l",
+    "c_eye.Ref_track.r": "c_skull_02.x",
+    "c_eye.Ref_track.l": "c_skull_02.x",
+    "c_cheek_inflate.r": "c_skull_02.x",
+    "DEF-c_cheek_inflate.r": "c_cheek_inflate.r",
+    "c_eyebrow_full.r": "c_skull_02.x",
+    "c_eyebrow_03.r": "c_eyebrow_full.r",
+    "DEF-c_eyebrow_03.r": "c_eyebrow_03.r",
+    "c_eyebrow_02.r": "c_eyebrow_full.r",
+    "DEF-c_eyebrow_02.r": "c_eyebrow_02.r",
+    "c_eyebrow_01.r": "c_eyebrow_full.r",
+    "DEF-c_eyebrow_01.r": "c_eyebrow_01.r",
+    "c_eyebrow_01_end.r": "c_eyebrow_full.r",
+    "DEF-c_eyebrow_01_end.r": "c_eyebrow_01_end.r",
+    "c_eyebrow_full.l": "c_skull_02.x",
+    "c_eyebrow_03.l": "c_eyebrow_full.l",
+    "DEF-c_eyebrow_03.l": "c_eyebrow_03.l",
+    "c_eyebrow_02.l": "c_eyebrow_full.l",
+    "DEF-c_eyebrow_02.l": "c_eyebrow_02.l",
+    "c_eyebrow_01.l": "c_eyebrow_full.l",
+    "DEF-c_eyebrow_01.l": "c_eyebrow_01.l",
+    "c_eyebrow_01_end.l": "c_eyebrow_full.l",
+    "DEF-c_eyebrow_01_end.l": "c_eyebrow_01_end.l",
+    "P-jawbone_track.x": null,
+    "jawbone_track.x": "P-jawbone_track.x",
+    "P-c.Lips_offset.x": null,
+    "c.Lips_offset.x": "P-c.Lips_offset.x",
+    "P-c_jawbone.x": null,
+    "c_jawbone.x": "P-c_jawbone.x",
+    "P-jaw.Ret_bone.x": null,
+    "jaw.Ret_bone.x": "P-jaw.Ret_bone.x",
+    "c.Lips_top.Retain.x": "jaw.Ret_bone.x",
+    "c.Lips_top.Retain.l": "jaw.Ret_bone.x",
+    "c.Lips_top.Retain.r": "jaw.Ret_bone.x",
+    "c.Lips_top_01.Retain.l": "jaw.Ret_bone.x",
+    "c.Lips_top_01.Retain.r": "jaw.Ret_bone.x",
+    "c.Lips_smile.Retain.l": "jaw.Ret_bone.x",
+    "c.Lips_smile.Retain.r": "jaw.Ret_bone.x",
+    "c.Lips_bot_01.Retain.l": "jaw.Ret_bone.x",
+    "c.Lips_bot_01.Retain.r": "jaw.Ret_bone.x",
+    "c.Lips_bot.Retain.l": "jaw.Ret_bone.x",
+    "c.Lips_bot.Retain.r": "jaw.Ret_bone.x",
+    "c.Lips_bot.Retain.x": "jaw.Ret_bone.x",
+    "P-c.Lips_top_offset.x": null,
+    "c.Lips_top_offset.x": "P-c.Lips_top_offset.x",
+    "c.Lips_top.x": "c.Lips_top_offset.x",
+    "DEF-c.Lips_top.x": "c.Lips_top.x",
+    "P-c.Lips_top_offset.l": null,
+    "c.Lips_top_offset.l": "P-c.Lips_top_offset.l",
+    "c.Lips_top.l": "c.Lips_top_offset.l",
+    "DEF-c.Lips_top.l": "c.Lips_top.l",
+    "P-c.Lips_top_offset.r": null,
+    "c.Lips_top_offset.r": "P-c.Lips_top_offset.r",
+    "c.Lips_top.r": "c.Lips_top_offset.r",
+    "DEF-c.Lips_top.r": "c.Lips_top.r",
+    "P-c.Lips_smile_offset.l": null,
+    "c.Lips_smile_offset.l": "P-c.Lips_smile_offset.l",
+    "c.Lips_smile.l": "c.Lips_smile_offset.l",
+    "c.Lips_corner_mini.l": "c.Lips_smile.l",
+    "DEF-c.Lips_corner_mini.l": "c.Lips_corner_mini.l",
+    "P-c.Lips_smile_offset.r": null,
+    "c.Lips_smile_offset.r": "P-c.Lips_smile_offset.r",
+    "c.Lips_smile.r": "c.Lips_smile_offset.r",
+    "c.Lips_corner_mini.r": "c.Lips_smile.r",
+    "DEF-c.Lips_corner_mini.r": "c.Lips_corner_mini.r",
+    "P-c.Lips_top_01_offset.l": null,
+    "c.Lips_top_01_offset.l": "P-c.Lips_top_01_offset.l",
+    "c.Lips_top_01.l": "c.Lips_top_01_offset.l",
+    "DEF-c.Lips_top_01.l": "c.Lips_top_01.l",
+    "P-c.Lips_top_01_offset.r": null,
+    "c.Lips_top_01_offset.r": "P-c.Lips_top_01_offset.r",
+    "c.Lips_top_01.r": "c.Lips_top_01_offset.r",
+    "DEF-c.Lips_top_01.r": "c.Lips_top_01.r",
+    "P-cloth_chest.L": null,
+    "cloth_chest.L": "P-cloth_chest.L",
+    "DEF-cloth_chest.L": "cloth_chest.L",
+    "P-cloth_chest.R": null,
+    "cloth_chest.R": "P-cloth_chest.R",
+    "DEF-cloth_chest.R": "cloth_chest.R",
+    "POLE-P-UpperArm.L": null,
+    "POLE-UpperArm.L": "POLE-P-UpperArm.L",
+    "DSP-POLE-UpperArm.L": "POLE-UpperArm.L",
+    "LINE-UpperArm.L": "POLE-UpperArm.L",
+    "P-IK-Wrist.L": null,
+    "IK-Wrist.L": "P-IK-Wrist.L",
+    "IK-M-Wrist.L": "IK-Wrist.L",
+    "IK-STR-TGT-Wrist.L": "IK-Wrist.L",
+    "FK-HNG-UpperArm.L": null,
+    "FK-UpperArm.L": "FK-HNG-UpperArm.L",
+    "FK-Forearm.L": "FK-UpperArm.L",
+    "FK-Wrist.L": "FK-Forearm.L",
+    "FK-HNG-Finger_Thumb1.L": null,
+    "FK-Finger_Thumb1.L": "FK-HNG-Finger_Thumb1.L",
+    "FK-Finger_Thumb2.L": "FK-Finger_Thumb1.L",
+    "FK-Finger_Thumb3.L": "FK-Finger_Thumb2.L",
+    "P-bip_weapon_060": null,
+    "bip_weapon_060": "P-bip_weapon_060",
+    "DEF-bip_weapon_060": "bip_weapon_060",
+    "bip_weapon_061": "bip_weapon_060",
+    "DEF-bip_weapon_061": "bip_weapon_061",
+    "bip_weapon_092": "bip_weapon_060",
+    "DEF-bip_weapon_092": "bip_weapon_092",
+    "bip_weapon_091": "bip_weapon_060",
+    "DEF-bip_weapon_091": "bip_weapon_091",
+    "bip_weapon_090": "bip_weapon_060",
+    "DEF-bip_weapon_090": "bip_weapon_090",
+    "bip_weapon_088": "bip_weapon_060",
+    "DEF-bip_weapon_088": "bip_weapon_088",
+    "bip_weapon_089": "bip_weapon_088",
+    "DEF-bip_weapon_089": "bip_weapon_089",
+    "bip_weapon_087": "bip_weapon_060",
+    "DEF-bip_weapon_087": "bip_weapon_087",
+    "bip_weapon_086": "bip_weapon_060",
+    "DEF-bip_weapon_086": "bip_weapon_086",
+    "bip_weapon_084": "bip_weapon_060",
+    "DEF-bip_weapon_084": "bip_weapon_084",
+    "bip_weapon_085": "bip_weapon_084",
+    "DEF-bip_weapon_085": "bip_weapon_085",
+    "bip_weapon_083": "bip_weapon_060",
+    "DEF-bip_weapon_083": "bip_weapon_083",
+    "bip_weapon_080": "bip_weapon_060",
+    "DEF-bip_weapon_080": "bip_weapon_080",
+    "bip_weapon_081": "bip_weapon_080",
+    "DEF-bip_weapon_081": "bip_weapon_081",
+    "bip_weapon_082": "bip_weapon_081",
+    "DEF-bip_weapon_082": "bip_weapon_082",
+    "bip_weapon_077": "bip_weapon_060",
+    "DEF-bip_weapon_077": "bip_weapon_077",
+    "bip_weapon_078": "bip_weapon_077",
+    "DEF-bip_weapon_078": "bip_weapon_078",
+    "bip_weapon_079": "bip_weapon_078",
+    "DEF-bip_weapon_079": "bip_weapon_079",
+    "bip_weapon_074": "bip_weapon_060",
+    "DEF-bip_weapon_074": "bip_weapon_074",
+    "bip_weapon_075": "bip_weapon_074",
+    "DEF-bip_weapon_075": "bip_weapon_075",
+    "bip_weapon_076": "bip_weapon_075",
+    "DEF-bip_weapon_076": "bip_weapon_076",
+    "bip_weapon_070": "bip_weapon_060",
+    "DEF-bip_weapon_070": "bip_weapon_070",
+    "bip_weapon_071": "bip_weapon_070",
+    "DEF-bip_weapon_071": "bip_weapon_071",
+    "bip_weapon_072": "bip_weapon_071",
+    "DEF-bip_weapon_072": "bip_weapon_072",
+    "bip_weapon_062": "bip_weapon_060",
+    "DEF-bip_weapon_062": "bip_weapon_062",
+    "bip_weapon_063": "bip_weapon_060",
+    "DEF-bip_weapon_063": "bip_weapon_063",
+    "bip_weapon_064": "bip_weapon_063",
+    "DEF-bip_weapon_064": "bip_weapon_064",
+    "bip_weapon_065": "bip_weapon_064",
+    "DEF-bip_weapon_065": "bip_weapon_065",
+    "bip_weapon_067": "bip_weapon_060",
+    "DEF-bip_weapon_067": "bip_weapon_067",
+    "bip_weapon_068": "bip_weapon_067",
+    "DEF-bip_weapon_068": "bip_weapon_068",
+    "bip_weapon_069": "bip_weapon_068",
+    "DEF-bip_weapon_069": "bip_weapon_069",
+    "FK-HNG-Finger_Index1.L": null,
+    "FK-Finger_Index1.L": "FK-HNG-Finger_Index1.L",
+    "FK-Finger_Index2.L": "FK-Finger_Index1.L",
+    "FK-Finger_Index3.L": "FK-Finger_Index2.L",
+    "P-bip_knuckles_index_root.L": null,
+    "bip_knuckles_index_root.L": "P-bip_knuckles_index_root.L",
+    "DEF-bip_knuckles_index_root.L": "bip_knuckles_index_root.L",
+    "bip_knuckles_index.L": "bip_knuckles_index_root.L",
+    "DEF-bip_knuckles_index.L": "bip_knuckles_index.L",
+    "FK-HNG-Finger_Middle1.L": null,
+    "FK-Finger_Middle1.L": "FK-HNG-Finger_Middle1.L",
+    "FK-Finger_Middle2.L": "FK-Finger_Middle1.L",
+    "FK-Finger_Middle3.L": "FK-Finger_Middle2.L",
+    "P-bip_knuckles_middle_root.L": null,
+    "bip_knuckles_middle_root.L": "P-bip_knuckles_middle_root.L",
+    "DEF-bip_knuckles_middle_root.L": "bip_knuckles_middle_root.L",
+    "bip_knuckles_middle.L": "bip_knuckles_middle_root.L",
+    "DEF-bip_knuckles_middle.L": "bip_knuckles_middle.L",
+    "FK-HNG-Finger_Ring1.L": null,
+    "FK-Finger_Ring1.L": "FK-HNG-Finger_Ring1.L",
+    "FK-Finger_Ring2.L": "FK-Finger_Ring1.L",
+    "FK-Finger_Ring3.L": "FK-Finger_Ring2.L",
+    "P-bip_knuckles_ring_root.L": null,
+    "bip_knuckles_ring_root.L": "P-bip_knuckles_ring_root.L",
+    "DEF-bip_knuckles_ring_root.L": "bip_knuckles_ring_root.L",
+    "bip_knuckles_ring.L": "bip_knuckles_ring_root.L",
+    "DEF-bip_knuckles_ring.L": "bip_knuckles_ring.L",
+    "FK-HNG-Finger_Pinky1.L": null,
+    "FK-Finger_Pinky1.L": "FK-HNG-Finger_Pinky1.L",
+    "FK-Finger_Pinky2.L": "FK-Finger_Pinky1.L",
+    "FK-Finger_Pinky3.L": "FK-Finger_Pinky2.L",
+    "P-bip_knuckles_pinky_root.L": null,
+    "bip_knuckles_pinky_root.L": "P-bip_knuckles_pinky_root.L",
+    "DEF-bip_knuckles_pinky_root.L": "bip_knuckles_pinky_root.L",
+    "bip_knuckles_pinky.L": "bip_knuckles_pinky_root.L",
+    "DEF-bip_knuckles_pinky.L": "bip_knuckles_pinky.L",
+    "P-bip_pinky_hlp.L": null,
+    "bip_pinky_hlp.L": "P-bip_pinky_hlp.L",
+    "DEF-bip_pinky_hlp.L": "bip_pinky_hlp.L",
+    "P-bip_thumb.Lower.L": null,
+    "bip_thumb.Lower.L": "P-bip_thumb.Lower.L",
+    "DEF-bip_thumb.Lower.L": "bip_thumb.Lower.L",
+    "P-bip.LowerArm_hlp_elbow.L": null,
+    "bip.LowerArm_hlp_elbow.L": "P-bip.LowerArm_hlp_elbow.L",
+    "DEF-bip.LowerArm_hlp_elbow.L": "bip.LowerArm_hlp_elbow.L",
+    "P-bip_thumb_0_hlp.L": null,
+    "bip_thumb_0_hlp.L": "P-bip_thumb_0_hlp.L",
+    "DEF-bip_thumb_0_hlp.L": "bip_thumb_0_hlp.L",
+    "P-bip_thumb_upper.L": null,
+    "bip_thumb_upper.L": "P-bip_thumb_upper.L",
+    "DEF-bip_thumb_upper.L": "bip_thumb_upper.L",
+    "POLE-P-UpperArm.R": null,
+    "POLE-UpperArm.R": "POLE-P-UpperArm.R",
+    "DSP-POLE-UpperArm.R": "POLE-UpperArm.R",
+    "LINE-UpperArm.R": "POLE-UpperArm.R",
+    "P-IK-Wrist.R": null,
+    "IK-Wrist.R": "P-IK-Wrist.R",
+    "IK-M-Wrist.R": "IK-Wrist.R",
+    "IK-STR-TGT-Wrist.R": "IK-Wrist.R",
+    "FK-HNG-UpperArm.R": null,
+    "FK-UpperArm.R": "FK-HNG-UpperArm.R",
+    "FK-Forearm.R": "FK-UpperArm.R",
+    "FK-Wrist.R": "FK-Forearm.R",
+    "FK-HNG-Finger_Thumb1.R": null,
+    "FK-Finger_Thumb1.R": "FK-HNG-Finger_Thumb1.R",
+    "FK-Finger_Thumb2.R": "FK-Finger_Thumb1.R",
+    "FK-Finger_Thumb3.R": "FK-Finger_Thumb2.R",
+    "FK-HNG-Finger_Index1.R": null,
+    "FK-Finger_Index1.R": "FK-HNG-Finger_Index1.R",
+    "FK-Finger_Index2.R": "FK-Finger_Index1.R",
+    "FK-Finger_Index3.R": "FK-Finger_Index2.R",
+    "P-bip_knuckles_index_root.R": null,
+    "bip_knuckles_index_root.R": "P-bip_knuckles_index_root.R",
+    "DEF-bip_knuckles_index_root.R": "bip_knuckles_index_root.R",
+    "bip_knuckles_index.R": "bip_knuckles_index_root.R",
+    "DEF-bip_knuckles_index.R": "bip_knuckles_index.R",
+    "FK-HNG-Finger_Middle1.R": null,
+    "FK-Finger_Middle1.R": "FK-HNG-Finger_Middle1.R",
+    "FK-Finger_Middle2.R": "FK-Finger_Middle1.R",
+    "FK-Finger_Middle3.R": "FK-Finger_Middle2.R",
+    "P-bip_knuckles_middle_root.R": null,
+    "bip_knuckles_middle_root.R": "P-bip_knuckles_middle_root.R",
+    "DEF-bip_knuckles_middle_root.R": "bip_knuckles_middle_root.R",
+    "bip_knuckles_middle.R": "bip_knuckles_middle_root.R",
+    "DEF-bip_knuckles_middle.R": "bip_knuckles_middle.R",
+    "FK-HNG-Finger_Ring1.R": null,
+    "FK-Finger_Ring1.R": "FK-HNG-Finger_Ring1.R",
+    "FK-Finger_Ring2.R": "FK-Finger_Ring1.R",
+    "FK-Finger_Ring3.R": "FK-Finger_Ring2.R",
+    "P-bip_knuckles_ring_root.R": null,
+    "bip_knuckles_ring_root.R": "P-bip_knuckles_ring_root.R",
+    "DEF-bip_knuckles_ring_root.R": "bip_knuckles_ring_root.R",
+    "bip_knuckles_ring.R": "bip_knuckles_ring_root.R",
+    "DEF-bip_knuckles_ring.R": "bip_knuckles_ring.R",
+    "FK-HNG-Finger_Pinky1.R": null,
+    "FK-Finger_Pinky1.R": "FK-HNG-Finger_Pinky1.R",
+    "FK-Finger_Pinky2.R": "FK-Finger_Pinky1.R",
+    "FK-Finger_Pinky3.R": "FK-Finger_Pinky2.R",
+    "P-bip_knuckles_pinky_root.R": null,
+    "bip_knuckles_pinky_root.R": "P-bip_knuckles_pinky_root.R",
+    "DEF-bip_knuckles_pinky_root.R": "bip_knuckles_pinky_root.R",
+    "bip_knuckles_pinky.R": "bip_knuckles_pinky_root.R",
+    "DEF-bip_knuckles_pinky.R": "bip_knuckles_pinky.R",
+    "P-bip_pinky_hlp.R": null,
+    "bip_pinky_hlp.R": "P-bip_pinky_hlp.R",
+    "DEF-bip_pinky_hlp.R": "bip_pinky_hlp.R",
+    "P-bip_thumb.Lower.R": null,
+    "bip_thumb.Lower.R": "P-bip_thumb.Lower.R",
+    "DEF-bip_thumb.Lower.R": "bip_thumb.Lower.R",
+    "P-bip.LowerArm_hlp_elbow.R": null,
+    "bip.LowerArm_hlp_elbow.R": "P-bip.LowerArm_hlp_elbow.R",
+    "DEF-bip.LowerArm_hlp_elbow.R": "bip.LowerArm_hlp_elbow.R",
+    "P-bip_thumb_0_hlp.R": null,
+    "bip_thumb_0_hlp.R": "P-bip_thumb_0_hlp.R",
+    "DEF-bip_thumb_0_hlp.R": "bip_thumb_0_hlp.R",
+    "P-bip_thumb_upper.R": null,
+    "bip_thumb_upper.R": "P-bip_thumb_upper.R",
+    "DEF-bip_thumb_upper.R": "bip_thumb_upper.R",
+    "POLE-P-Thigh.L": null,
+    "POLE-Thigh.L": "POLE-P-Thigh.L",
+    "DSP-POLE-Thigh.L": "POLE-Thigh.L",
+    "LINE-Thigh.L": "POLE-Thigh.L",
+    "P-IK-Foot.L": null,
+    "IK-Foot.L": "P-IK-Foot.L",
+    "DSP-IK-Foot.L": "IK-Foot.L",
+    "ROLL-M-Foot.L": "IK-Foot.L",
+    "IK-STR-TGT-Foot.L": "IK-Foot.L",
+    "ROLL-Foot.L": "IK-Foot.L",
+    "IK-RollBackFoot.L": "ROLL-Foot.L",
+    "RIK-Toes.L": "IK-RollBackFoot.L",
+    "IK-M-Toes.L": "RIK-Toes.L",
+    "RIK-Foot.L": "IK-RollBackFoot.L",
+    "IK-M-Foot.L": "RIK-Foot.L",
+    "FK-W-SNAP-Foot.L": "IK-M-Foot.L",
+    "FK-Toes.L": null,
+    "FK-HNG-Thigh.L": null,
+    "FK-Thigh.L": "FK-HNG-Thigh.L",
+    "FK-Knee.L": "FK-Thigh.L",
+    "FK-W-Foot.L": "FK-Knee.L",
+    "FK-Foot.L": "FK-W-Foot.L",
+    "P-bip_leg_boosters_root.L": null,
+    "bip_leg_boosters_root.L": "P-bip_leg_boosters_root.L",
+    "DEF-bip_leg_boosters_root.L": "bip_leg_boosters_root.L",
+    "bip_leg_boosters_01.L": "bip_leg_boosters_root.L",
+    "DEF-bip_leg_boosters_01.L": "bip_leg_boosters_01.L",
+    "bip_leg_boosters_02.L": "bip_leg_boosters_01.L",
+    "DEF-bip_leg_boosters_02.L": "bip_leg_boosters_02.L",
+    "bip_leg_boosters_03.L": "bip_leg_boosters_02.L",
+    "DEF-bip_leg_boosters_03.L": "bip_leg_boosters_03.L",
+    "P-bip_knee_shoe_core.L": null,
+    "bip_knee_shoe_core.L": "P-bip_knee_shoe_core.L",
+    "DEF-bip_knee_shoe_core.L": "bip_knee_shoe_core.L",
+    "P-bip_hip_thighs_inner.L": null,
+    "bip_hip_thighs_inner.L": "P-bip_hip_thighs_inner.L",
+    "DEF-bip_hip_thighs_inner.L": "bip_hip_thighs_inner.L",
+    "POLE-P-Thigh.R": null,
+    "POLE-Thigh.R": "POLE-P-Thigh.R",
+    "DSP-POLE-Thigh.R": "POLE-Thigh.R",
+    "LINE-Thigh.R": "POLE-Thigh.R",
+    "P-IK-Foot.R": null,
+    "IK-Foot.R": "P-IK-Foot.R",
+    "DSP-IK-Foot.R": "IK-Foot.R",
+    "ROLL-M-Foot.R": "IK-Foot.R",
+    "IK-STR-TGT-Foot.R": "IK-Foot.R",
+    "ROLL-Foot.R": "IK-Foot.R",
+    "IK-RollBackFoot.R": "ROLL-Foot.R",
+    "RIK-Toes.R": "IK-RollBackFoot.R",
+    "IK-M-Toes.R": "RIK-Toes.R",
+    "RIK-Foot.R": "IK-RollBackFoot.R",
+    "IK-M-Foot.R": "RIK-Foot.R",
+    "FK-W-SNAP-Foot.R": "IK-M-Foot.R",
+    "FK-Toes.R": null,
+    "FK-HNG-Thigh.R": null,
+    "FK-Thigh.R": "FK-HNG-Thigh.R",
+    "FK-Knee.R": "FK-Thigh.R",
+    "FK-W-Foot.R": "FK-Knee.R",
+    "FK-Foot.R": "FK-W-Foot.R",
+    "P-bip_leg_boosters_root.R": null,
+    "bip_leg_boosters_root.R": "P-bip_leg_boosters_root.R",
+    "DEF-bip_leg_boosters_root.R": "bip_leg_boosters_root.R",
+    "bip_leg_boosters_01.R": "bip_leg_boosters_root.R",
+    "DEF-bip_leg_boosters_01.R": "bip_leg_boosters_01.R",
+    "bip_leg_boosters_02.R": "bip_leg_boosters_01.R",
+    "DEF-bip_leg_boosters_02.R": "bip_leg_boosters_02.R",
+    "bip_leg_boosters_03.R": "bip_leg_boosters_02.R",
+    "DEF-bip_leg_boosters_03.R": "bip_leg_boosters_03.R",
+    "P-bip_knee_shoe_core.R": null,
+    "bip_knee_shoe_core.R": "P-bip_knee_shoe_core.R",
+    "DEF-bip_knee_shoe_core.R": "bip_knee_shoe_core.R",
+    "P-bip_hip_thighs_inner.R": null,
+    "bip_hip_thighs_inner.R": "P-bip_hip_thighs_inner.R",
+    "DEF-bip_hip_thighs_inner.R": "bip_hip_thighs_inner.R",
+    "P-KneePad.R": null,
+    "KneePad.R": "P-KneePad.R",
+    "DEF-KneePad.R": "KneePad.R",
+    "POLE-P-Penis": null,
+    "POLE-Penis": "POLE-P-Penis",
+    "DSP-POLE-Penis": "POLE-Penis",
+    "LINE-Penis": "POLE-Penis",
+    "FK-HNG-Penis": null,
+    "FK-Penis": "FK-HNG-Penis",
+    "Penis-FK-1": "FK-Penis",
+    "Penis-FK-2": "Penis-FK-1",
+    "Penis-P-Skin": null,
+    "Penis-Skin": "Penis-P-Skin",
+    "c_eye_target.x": null,
+    "c_eye_target.l": "c_eye_target.x",
+    "c_eye_target.r": "c_eye_target.x"
+   },
+   "max_depth": 20
+  },
+  "RIG-Sojourn-weapon": {
+   "bone_count": 27,
+   "bone_parents": {
+    "Root": null,
+    "bone_13B5": "Root",
+    "bone_13B6": "Root",
+    "bone_08BA": "Root",
+    "bone_08BB": "Root",
+    "bone_08BC": "Root",
+    "bone_08BD": "Root",
+    "bone_13A5": "Root",
+    "bone_13A6": "Root",
+    "bone_1CD8": "Root",
+    "bone_1CD9": "Root",
+    "bone_1DA0": "Root",
+    "bone_1D9F": "Root",
+    "bone_0955": "Root",
+    "bone_0159": "Root",
+    "bone_0158": "Root",
+    "bone_0AA8": "Root",
+    "bone_0AA6": "Root",
+    "bone_0078": "Root",
+    "bone_13E7": "Root",
+    "bone_0002": "Root",
+    "bone_1D9E": "Root",
+    "bone_1DA1": "Root",
+    "bone_1DA2": "Root",
+    "bone_0A46": "Root",
+    "bone_094B": "Root",
+    "Unload_Gun": "Root"
+   },
+   "max_depth": 1
+  }
+ },
+ "meshes": {
+  "0-Sojourn_OW2_Hair-Noise": {
+   "shape_keys": 1,
+   "verts": 606,
+   "exportable": true
+  },
+  "0-Sojourn_OW2_HairBack": {
+   "shape_keys": 1,
+   "verts": 4183,
+   "exportable": true
+  },
+  "1-Commando_HairBand": {
+   "shape_keys": 0,
+   "verts": 450,
+   "exportable": true
+  },
+  "3-Vigilante_Helmet": {
+   "shape_keys": 1,
+   "verts": 2376,
+   "exportable": true
+  },
+  "5-Infinite_Admiral_Hat": {
+   "shape_keys": 0,
+   "verts": 423,
+   "exportable": true
+  },
+  "Chase_Arms": {
+   "shape_keys": 0,
+   "verts": 1395,
+   "exportable": true
+  },
+  "Chase_Arms_Weapon": {
+   "shape_keys": 0,
+   "verts": 2543,
+   "exportable": true
+  },
+  "Chase_Belt": {
+   "shape_keys": 1,
+   "verts": 367,
+   "exportable": true
+  },
+  "Chase_Biceps": {
+   "shape_keys": 0,
+   "verts": 628,
+   "exportable": true
+  },
+  "Chase_Body": {
+   "shape_keys": 0,
+   "verts": 4263,
+   "exportable": true
+  },
+  "Chase_Body_Open": {
+   "shape_keys": 9,
+   "verts": 3274,
+   "exportable": true
+  },
+  "Chase_Body_Pulled": {
+   "shape_keys": 1,
+   "verts": 2754,
+   "exportable": true
+  },
+  "Chase_Body_Trusters": {
+   "shape_keys": 0,
+   "verts": 622,
+   "exportable": true
+  },
+  "Chase_Hands": {
+   "shape_keys": 0,
+   "verts": 5048,
+   "exportable": true
+  },
+  "Chase_Hands_Knuckles": {
+   "shape_keys": 0,
+   "verts": 272,
+   "exportable": true
+  },
+  "Chase_Jacket": {
+   "shape_keys": 10,
+   "verts": 3813,
+   "exportable": true
+  },
+  "Chase_Kneepad": {
+   "shape_keys": 0,
+   "verts": 540,
+   "exportable": true
+  },
+  "Chase_LegPouch": {
+   "shape_keys": 0,
+   "verts": 278,
+   "exportable": true
+  },
+  "Chase_Legs_Connect": {
+   "shape_keys": 0,
+   "verts": 192,
+   "exportable": true
+  },
+  "Chase_Shoes": {
+   "shape_keys": 0,
+   "verts": 1184,
+   "exportable": true
+  },
+  "Chase_ThighBelt": {
+   "shape_keys": 6,
+   "verts": 270,
+   "exportable": true
+  },
+  "Commando_Arms": {
+   "shape_keys": 0,
+   "verts": 1653,
+   "exportable": true
+  },
+  "Commando_Arms_Weapon": {
+   "shape_keys": 0,
+   "verts": 2552,
+   "exportable": true
+  },
+  "Commando_Belt": {
+   "shape_keys": 1,
+   "verts": 1384,
+   "exportable": true
+  },
+  "Commando_Dogtag": {
+   "shape_keys": 0,
+   "verts": 450,
+   "exportable": true
+  },
+  "Commando_Hands": {
+   "shape_keys": 0,
+   "verts": 6236,
+   "exportable": true
+  },
+  "Commando_Hands_Knuckles": {
+   "shape_keys": 0,
+   "verts": 240,
+   "exportable": true
+  },
+  "Commando_Harness": {
+   "shape_keys": 11,
+   "verts": 2534,
+   "exportable": true
+  },
+  "Commando_Knife": {
+   "shape_keys": 0,
+   "verts": 605,
+   "exportable": true
+  },
+  "Commando_Lower": {
+   "shape_keys": 12,
+   "verts": 3208,
+   "exportable": true
+  },
+  "Commando_Lower_Kneepad": {
+   "shape_keys": 0,
+   "verts": 538,
+   "exportable": true
+  },
+  "Commando_Lower_Pulled": {
+   "shape_keys": 1,
+   "verts": 3208,
+   "exportable": true
+  },
+  "Commando_Lower_Trusters": {
+   "shape_keys": 0,
+   "verts": 562,
+   "exportable": true
+  },
+  "Commando_Shirt": {
+   "shape_keys": 2,
+   "verts": 4292,
+   "exportable": true
+  },
+  "Commando_Shirt_Open": {
+   "shape_keys": 7,
+   "verts": 4292,
+   "exportable": true
+  },
+  "Commando_Shoes": {
+   "shape_keys": 1,
+   "verts": 1012,
+   "exportable": true
+  },
+  "cs_arrow": {
+   "shape_keys": 0,
+   "verts": 8,
+   "exportable": false
+  },
+  "cs_arrow_cross": {
+   "shape_keys": 0,
+   "verts": 44,
+   "exportable": false
+  },
+  "cs_box": {
+   "shape_keys": 0,
+   "verts": 8,
+   "exportable": false
+  },
+  "cs_c_eye": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": false
+  },
+  "cs_c_eye_offset": {
+   "shape_keys": 0,
+   "verts": 40,
+   "exportable": false
+  },
+  "cs_c_eyelid_micro": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": false
+  },
+  "cs_circle_squashed": {
+   "shape_keys": 0,
+   "verts": 32,
+   "exportable": false
+  },
+  "cs_eye_aim": {
+   "shape_keys": 0,
+   "verts": 36,
+   "exportable": false
+  },
+  "cs_jaw_square": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": false
+  },
+  "cs_plane_centered": {
+   "shape_keys": 0,
+   "verts": 4,
+   "exportable": false
+  },
+  "cs_plane_centered_90": {
+   "shape_keys": 0,
+   "verts": 4,
+   "exportable": false
+  },
+  "cs_sphere": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": false
+  },
+  "cs_sphere_dir1": {
+   "shape_keys": 0,
+   "verts": 96,
+   "exportable": false
+  },
+  "cs_torus_03": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": false
+  },
+  "cs_torus_04": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": false
+  },
+  "cs_user_c_lips_smile.l": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": false
+  },
+  "cs_user_c_lips_smile.r": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": false
+  },
+  "cs_user_c_skull_02.x": {
+   "shape_keys": 0,
+   "verts": 17,
+   "exportable": false
+  },
+  "cs_user_c_skull_03.x": {
+   "shape_keys": 0,
+   "verts": 17,
+   "exportable": false
+  },
+  "cs_wire_eyebrow": {
+   "shape_keys": 0,
+   "verts": 18,
+   "exportable": false
+  },
+  "Formalwear_Pants": {
+   "shape_keys": 1,
+   "verts": 2395,
+   "exportable": true
+  },
+  "Formalwear_Pants_Pulled": {
+   "shape_keys": 2,
+   "verts": 2395,
+   "exportable": true
+  },
+  "Formalwear_Pants_Trusters": {
+   "shape_keys": 0,
+   "verts": 582,
+   "exportable": true
+  },
+  "Formalwear_Shoes": {
+   "shape_keys": 0,
+   "verts": 1360,
+   "exportable": true
+  },
+  "Formalwear_UpperBody": {
+   "shape_keys": 9,
+   "verts": 4789,
+   "exportable": true
+  },
+  "Formalwear_UpperBody_Open": {
+   "shape_keys": 9,
+   "verts": 4804,
+   "exportable": true
+  },
+  "OW2_Arms": {
+   "shape_keys": 0,
+   "verts": 1872,
+   "exportable": true
+  },
+  "OW2_Arms_Weapon": {
+   "shape_keys": 0,
+   "verts": 2771,
+   "exportable": true
+  },
+  "OW2_Body": {
+   "shape_keys": 17,
+   "verts": 4276,
+   "exportable": true
+  },
+  "OW2_Body_Open_Lid": {
+   "shape_keys": 1,
+   "verts": 48,
+   "exportable": true
+  },
+  "OW2_Body_Wire": {
+   "shape_keys": 1,
+   "verts": 562,
+   "exportable": true
+  },
+  "OW2_Collar": {
+   "shape_keys": 0,
+   "verts": 690,
+   "exportable": true
+  },
+  "OW2_Collar_Admiral_Collar": {
+   "shape_keys": 0,
+   "verts": 638,
+   "exportable": true
+  },
+  "OW2_Hand": {
+   "shape_keys": 0,
+   "verts": 5716,
+   "exportable": true
+  },
+  "OW2_Hand_Knuckles": {
+   "shape_keys": 0,
+   "verts": 496,
+   "exportable": true
+  },
+  "OW2_LowerLeg": {
+   "shape_keys": 1,
+   "verts": 2230,
+   "exportable": true
+  },
+  "OW2_LowerLeg_Connect": {
+   "shape_keys": 0,
+   "verts": 270,
+   "exportable": true
+  },
+  "OW2_LowerLeg_Kneepad": {
+   "shape_keys": 0,
+   "verts": 494,
+   "exportable": true
+  },
+  "OW2_LowerLeg_Trusters": {
+   "shape_keys": 0,
+   "verts": 636,
+   "exportable": true
+  },
+  "OW2_Shoes": {
+   "shape_keys": 0,
+   "verts": 2060,
+   "exportable": true
+  },
+  "OW2_Shoes_Connect": {
+   "shape_keys": 0,
+   "verts": 468,
+   "exportable": true
+  },
+  "Sojourn_Cozy_Outfit": {
+   "shape_keys": 11,
+   "verts": 7124,
+   "exportable": true
+  },
+  "Sojourn_Eye": {
+   "shape_keys": 2,
+   "verts": 2044,
+   "exportable": true
+  },
+  "Sojourn_Futa-Separate": {
+   "shape_keys": 20,
+   "verts": 1293,
+   "exportable": false
+  },
+  "Sojourn_Glasses_Glass": {
+   "shape_keys": 0,
+   "verts": 632,
+   "exportable": true
+  },
+  "Sojourn_Glasses_Main": {
+   "shape_keys": 0,
+   "verts": 6448,
+   "exportable": true
+  },
+  "Sojourn_Nude_Body": {
+   "shape_keys": 82,
+   "verts": 23194,
+   "exportable": true
+  },
+  "Sojourn_Nude_Bush": {
+   "shape_keys": 9,
+   "verts": 300,
+   "exportable": true
+  },
+  "Sojourn_SportsBra": {
+   "shape_keys": 61,
+   "verts": 1652,
+   "exportable": true
+  },
+  "Sojourn_SportsBra_Open": {
+   "shape_keys": 14,
+   "verts": 1652,
+   "exportable": true
+  },
+  "Sojourn_SportsPanties": {
+   "shape_keys": 4,
+   "verts": 1798,
+   "exportable": true
+  },
+  "Sojourn_SportsPanties_Open": {
+   "shape_keys": 16,
+   "verts": 1798,
+   "exportable": true
+  },
+  "Sojourn_Teeth_Bot": {
+   "shape_keys": 0,
+   "verts": 229,
+   "exportable": true
+  },
+  "Sojourn_Teeth_Top": {
+   "shape_keys": 0,
+   "verts": 243,
+   "exportable": true
+  },
+  "Sojourn_Tongue": {
+   "shape_keys": 0,
+   "verts": 140,
+   "exportable": true
+  },
+  "Sojourn_Weapon_Ammo1_Baked": {
+   "shape_keys": 0,
+   "verts": 4,
+   "exportable": true
+  },
+  "Sojourn_Weapon_Ammo2_Baked": {
+   "shape_keys": 0,
+   "verts": 4,
+   "exportable": true
+  },
+  "Sojourn_Weapon_Decal2_Baked": {
+   "shape_keys": 0,
+   "verts": 8,
+   "exportable": true
+  },
+  "Sojourn_Weapon_Decal_Baked": {
+   "shape_keys": 0,
+   "verts": 338,
+   "exportable": true
+  },
+  "Sojourn_Weapon_Glass_Baked": {
+   "shape_keys": 0,
+   "verts": 229,
+   "exportable": true
+  },
+  "Sojourn_Weapon_Main_Baked": {
+   "shape_keys": 0,
+   "verts": 10661,
+   "exportable": true
+  },
+  "Vigilante_Arms": {
+   "shape_keys": 0,
+   "verts": 1653,
+   "exportable": true
+  },
+  "Vigilante_Arms_Weapon": {
+   "shape_keys": 0,
+   "verts": 2552,
+   "exportable": true
+  },
+  "Vigilante_Belt": {
+   "shape_keys": 1,
+   "verts": 212,
+   "exportable": true
+  },
+  "Vigilante_Biceps": {
+   "shape_keys": 0,
+   "verts": 650,
+   "exportable": true
+  },
+  "Vigilante_Hands": {
+   "shape_keys": 0,
+   "verts": 5400,
+   "exportable": true
+  },
+  "Vigilante_Hands_Knuckles": {
+   "shape_keys": 0,
+   "verts": 496,
+   "exportable": true
+  },
+  "Vigilante_Pants": {
+   "shape_keys": 5,
+   "verts": 3606,
+   "exportable": true
+  },
+  "Vigilante_Pants_Kneepad": {
+   "shape_keys": 0,
+   "verts": 512,
+   "exportable": true
+  },
+  "Vigilante_Pants_Pulled": {
+   "shape_keys": 0,
+   "verts": 4260,
+   "exportable": true
+  },
+  "Vigilante_Pants_Trusters": {
+   "shape_keys": 0,
+   "verts": 753,
+   "exportable": true
+  },
+  "Vigilante_Shoes": {
+   "shape_keys": 0,
+   "verts": 1320,
+   "exportable": true
+  },
+  "Vigilante_Straps": {
+   "shape_keys": 0,
+   "verts": 588,
+   "exportable": true
+  },
+  "Vigilante_UpperBody": {
+   "shape_keys": 9,
+   "verts": 3393,
+   "exportable": true
+  },
+  "Vigilante_UpperBody_Open": {
+   "shape_keys": 11,
+   "verts": 3313,
+   "exportable": true
+  },
+  "WGT-Arrow": {
+   "shape_keys": 0,
+   "verts": 7,
+   "exportable": false
+  },
+  "WGT-Arrow_Head": {
+   "shape_keys": 0,
+   "verts": 5,
+   "exportable": false
+  },
+  "WGT-Circle_Spiked_2": {
+   "shape_keys": 0,
+   "verts": 32,
+   "exportable": false
+  },
+  "WGT-Clavicle": {
+   "shape_keys": 0,
+   "verts": 44,
+   "exportable": false
+  },
+  "WGT-Cogwheel": {
+   "shape_keys": 0,
+   "verts": 36,
+   "exportable": false
+  },
+  "WGT-Cube": {
+   "shape_keys": 0,
+   "verts": 8,
+   "exportable": false
+  },
+  "WGT-Foot": {
+   "shape_keys": 0,
+   "verts": 46,
+   "exportable": false
+  },
+  "WGT-Futa": {
+   "shape_keys": 0,
+   "verts": 78,
+   "exportable": false
+  },
+  "WGT-Hyperbola": {
+   "shape_keys": 0,
+   "verts": 64,
+   "exportable": false
+  },
+  "WGT-ik_fk": {
+   "shape_keys": 0,
+   "verts": 40,
+   "exportable": false
+  },
+  "WGT-Line": {
+   "shape_keys": 0,
+   "verts": 4,
+   "exportable": false
+  },
+  "WGT-Outfit": {
+   "shape_keys": 0,
+   "verts": 100,
+   "exportable": false
+  },
+  "WGT-phy": {
+   "shape_keys": 0,
+   "verts": 43,
+   "exportable": false
+  },
+  "WGT-properties": {
+   "shape_keys": 0,
+   "verts": 56,
+   "exportable": false
+  },
+  "WGT-rig_head": {
+   "shape_keys": 0,
+   "verts": 32,
+   "exportable": false
+  },
+  "WGT-rig_jaw_master": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": false
+  },
+  "WGT-Roll_Flat": {
+   "shape_keys": 0,
+   "verts": 58,
+   "exportable": false
+  },
+  "WGT-Root": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": false
+  },
+  "WGT-Sphere": {
+   "shape_keys": 0,
+   "verts": 96,
+   "exportable": false
+  },
+  "WGT-Sphere_Half": {
+   "shape_keys": 0,
+   "verts": 66,
+   "exportable": false
+  },
+  "WGT-Square": {
+   "shape_keys": 0,
+   "verts": 4,
+   "exportable": false
+  },
+  "WGT-Squares_2": {
+   "shape_keys": 0,
+   "verts": 8,
+   "exportable": false
+  },
+  "WGT-Torso_Master": {
+   "shape_keys": 0,
+   "verts": 32,
+   "exportable": false
+  }
+ },
+ "source_blend": "/home/runner/work/XXXSL/XXXSL/work/sojourn_prepped.blend",
+ "materials": {
+  "Sojourn_OW2_Hair_Customized": {
+   "image": "Sojourn_OW2_Hair_PBR_Diffuse",
+   "normal": "Sojourn_OW2_Hair_PBR_Normal",
+   "alpha": "Sojourn_OW2_Hair_PBR_Alpha",
+   "images": [
+    "Sojourn_OW2_Hair_PBR_Alpha",
+    "Sojourn_OW2_Hair_PBR_Diffuse",
+    "Sojourn_OW2_Hair_PBR_Normal",
+    "Sojourn_OW2_Hair_PBR_Specular"
+   ],
+   "blend_partners": [
+    "Sojourn_OW2_Hair_PBR_Roughness"
+   ],
+   "diffuse_pick": "Sojourn_OW2_Hair_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Sojourn_OW2_Hair_PBR_Alpha",
+    "Sojourn_OW2_Hair_PBR_Diffuse",
+    "Sojourn_OW2_Hair_PBR_Normal",
+    "Sojourn_OW2_Hair_PBR_Roughness",
+    "Sojourn_OW2_Hair_PBR_Specular"
+   ],
+   "faces": 4187
+  },
+  "Sojourn_OW2_Hair_Noise": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 2324
+  },
+  "Sojourn_OW2_Hair_Strand": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 0
+  },
+  "Commando_Headband": {
+   "image": "Commando_Body_PBR_Diffuse",
+   "normal": "Commando_Body_PBR_Normal",
+   "alpha": null,
+   "images": [
+    "Commando_Body_PBR_Diffuse",
+    "Commando_Body_PBR_Normal"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Commando_Body_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Commando_Body_PBR_Diffuse",
+    "Commando_Body_PBR_Emission Strength",
+    "Commando_Body_PBR_Metalness",
+    "Commando_Body_PBR_Normal",
+    "Commando_Body_PBR_Roughness",
+    "Commando_Body_SSS.png"
+   ],
+   "faces": 485
+  },
+  "Commando_Hair_Baked": {
+   "image": "Commando_Hair_PBR_Diffuse",
+   "normal": "Commando_Hair_PBR_Normal",
+   "alpha": "Commando_Hair_PBR_Alpha",
+   "images": [
+    "Commando_Hair_PBR_Alpha",
+    "Commando_Hair_PBR_Diffuse",
+    "Commando_Hair_PBR_Normal"
+   ],
+   "blend_partners": [
+    "Commando_Hair_PBR_Roughness"
+   ],
+   "diffuse_pick": "Commando_Hair_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Commando_Hair_PBR_Alpha",
+    "Commando_Hair_PBR_Diffuse",
+    "Commando_Hair_PBR_Normal",
+    "Commando_Hair_PBR_Roughness"
+   ],
+   "faces": 0
+  },
+  "Vigilante_Body_Baked": {
+   "image": "Vigilante_Body_PBR_Diffuse",
+   "normal": "Vigilante_Body_PBR_Normal",
+   "alpha": null,
+   "images": [
+    "Vigilante_Body_PBR_Diffuse",
+    "Vigilante_Body_PBR_Normal",
+    "Vigilante_Body_PBR_Roughness",
+    "Vigilante_Body_PBR_Specular"
+   ],
+   "blend_partners": [
+    "Vigilante_Body_PBR_Emission Strength",
+    "Vigilante_Body_PBR_SSS"
+   ],
+   "diffuse_pick": "Vigilante_Body_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Vigilante_Body_PBR_Diffuse",
+    "Vigilante_Body_PBR_Emission Strength",
+    "Vigilante_Body_PBR_Metalness",
+    "Vigilante_Body_PBR_Normal",
+    "Vigilante_Body_PBR_Roughness",
+    "Vigilante_Body_PBR_SSS",
+    "Vigilante_Body_PBR_Specular",
+    "fabric.png"
+   ],
+   "faces": 31908
+  },
+  "Vigilante_Decal_Baked": {
+   "image": "Vigilante_Decal_PBR_Diffuse",
+   "normal": "Vigilante_Decal_PBR_Normal",
+   "alpha": "Vigilante_Decal_PBR_Alpha",
+   "images": [
+    "Vigilante_Decal_PBR_Alpha",
+    "Vigilante_Decal_PBR_Diffuse",
+    "Vigilante_Decal_PBR_Normal",
+    "Vigilante_Decal_PBR_Roughness",
+    "Vigilante_Decal_PBR_Specular"
+   ],
+   "blend_partners": [
+    "Vigilante_Decal_PBR_SSS"
+   ],
+   "diffuse_pick": "Vigilante_Decal_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Vigilante_Decal_PBR_Alpha",
+    "Vigilante_Decal_PBR_Diffuse",
+    "Vigilante_Decal_PBR_Metalness",
+    "Vigilante_Decal_PBR_Normal",
+    "Vigilante_Decal_PBR_Roughness",
+    "Vigilante_Decal_PBR_SSS",
+    "Vigilante_Decal_PBR_Specular"
+   ],
+   "faces": 136
+  },
+  "Vigilante_Helmet_Baked": {
+   "image": "Vigilante_Helmet_PBR_Diffuse",
+   "normal": "Vigilante_Helmet_PBR_Normal",
+   "alpha": "Vigilante_Helmet_PBR_Alpha",
+   "images": [
+    "Vigilante_Helmet_PBR_Alpha",
+    "Vigilante_Helmet_PBR_Diffuse",
+    "Vigilante_Helmet_PBR_Normal",
+    "Vigilante_Helmet_PBR_Specular"
+   ],
+   "blend_partners": [
+    "Vigilante_Helmet_PBR_SSS"
+   ],
+   "diffuse_pick": "Vigilante_Helmet_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Vigilante_Helmet_PBR_Alpha",
+    "Vigilante_Helmet_PBR_Diffuse",
+    "Vigilante_Helmet_PBR_Normal",
+    "Vigilante_Helmet_PBR_SSS",
+    "Vigilante_Helmet_PBR_Specular"
+   ],
+   "faces": 330
+  },
+  "Infinite_Admiral_Hair_Baked": {
+   "image": "Infinite_Admiral_Hair_PBR_Diffuse",
+   "normal": "Infinite_Admiral_Hair_PBR_Normal",
+   "alpha": "Infinite_Admiral_Hair_PBR_Alpha",
+   "images": [
+    "Infinite_Admiral_Hair_PBR_Alpha",
+    "Infinite_Admiral_Hair_PBR_Diffuse",
+    "Infinite_Admiral_Hair_PBR_Normal",
+    "Infinite_Admiral_Hair_PBR_Specular"
+   ],
+   "blend_partners": [
+    "Infinite_Admiral_Hair_PBR_Roughness"
+   ],
+   "diffuse_pick": "Infinite_Admiral_Hair_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Infinite_Admiral_Hair_PBR_Alpha",
+    "Infinite_Admiral_Hair_PBR_Diffuse",
+    "Infinite_Admiral_Hair_PBR_Metalness",
+    "Infinite_Admiral_Hair_PBR_Normal",
+    "Infinite_Admiral_Hair_PBR_Roughness",
+    "Infinite_Admiral_Hair_PBR_Specular"
+   ],
+   "faces": 0
+  },
+  "Infinite_Admiral_Body_Baked": {
+   "image": "Infinite_Admiral_Body_PBR_Diffuse",
+   "normal": "Infinite_Admiral_Body_PBR_Normal",
+   "alpha": null,
+   "images": [
+    "Infinite_Admiral_Body_PBR_Diffuse",
+    "Infinite_Admiral_Body_PBR_Normal",
+    "Infinite_Admiral_Body_PBR_Specular"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Infinite_Admiral_Body_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Infinite_Admiral_Body_PBR_Diffuse",
+    "Infinite_Admiral_Body_PBR_Metalness",
+    "Infinite_Admiral_Body_PBR_Normal",
+    "Infinite_Admiral_Body_PBR_Roughness",
+    "Infinite_Admiral_Body_PBR_Specular"
+   ],
+   "faces": 458
+  },
+  "Captain_Chase_Body": {
+   "image": "Captain_Chase_Body_PBR_Diffuse",
+   "normal": "Captain_Chase_Body_PBR_Normal",
+   "alpha": null,
+   "images": [
+    "Captain_Chase_Body_PBR_Diffuse",
+    "Captain_Chase_Body_PBR_Normal"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Captain_Chase_Body_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Captain_Chase_Body_HueShift.png",
+    "Captain_Chase_Body_PBR_Diffuse",
+    "Captain_Chase_Body_PBR_Emission Strength",
+    "Captain_Chase_Body_PBR_Metalness",
+    "Captain_Chase_Body_PBR_Normal",
+    "Captain_Chase_Body_PBR_Roughness",
+    "Captain_Chase_Body_PBR_Specular"
+   ],
+   "faces": 30211
+  },
+  "Captain_Chase_Decal_Baked": {
+   "image": "Captain_Chase_Decal_PBR_Diffuse",
+   "normal": "Captain_Chase_Decal_PBR_Normal",
+   "alpha": "Captain_Chase_Decal_PBR_Alpha",
+   "images": [
+    "Captain_Chase_Decal_PBR_Alpha",
+    "Captain_Chase_Decal_PBR_Diffuse",
+    "Captain_Chase_Decal_PBR_Normal",
+    "Captain_Chase_Decal_PBR_Roughness",
+    "Captain_Chase_Decal_PBR_Specular"
+   ],
+   "blend_partners": [
+    "Captain_Chase_Decal_PBR_SSS"
+   ],
+   "diffuse_pick": "Captain_Chase_Decal_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Captain_Chase_Decal_PBR_Alpha",
+    "Captain_Chase_Decal_PBR_Diffuse",
+    "Captain_Chase_Decal_PBR_Metalness",
+    "Captain_Chase_Decal_PBR_Normal",
+    "Captain_Chase_Decal_PBR_Roughness",
+    "Captain_Chase_Decal_PBR_SSS",
+    "Captain_Chase_Decal_PBR_Specular"
+   ],
+   "faces": 106
+  },
+  "Commando_Body_Arms": {
+   "image": "Commando_Body_PBR_Diffuse",
+   "normal": "Commando_Body_PBR_Normal",
+   "alpha": null,
+   "images": [
+    "Commando_Body_PBR_Diffuse",
+    "Commando_Body_PBR_Normal"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Commando_Body_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Commando_Body_PBR_Diffuse",
+    "Commando_Body_PBR_Emission Strength",
+    "Commando_Body_PBR_Metalness",
+    "Commando_Body_PBR_Normal",
+    "Commando_Body_PBR_Roughness",
+    "Commando_Body_SSS.png"
+   ],
+   "faces": 1875
+  },
+  "Commando_Body": {
+   "image": "Commando_Body_PBR_Diffuse",
+   "normal": "Commando_Body_PBR_Normal",
+   "alpha": null,
+   "images": [
+    "Commando_Body_PBR_Diffuse",
+    "Commando_Body_PBR_Normal"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Commando_Body_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Commando_Body_PBR_Diffuse",
+    "Commando_Body_PBR_Emission Strength",
+    "Commando_Body_PBR_Metalness",
+    "Commando_Body_PBR_Normal",
+    "Commando_Body_PBR_Roughness",
+    "Commando_Body_SSS.png",
+    "fabric.png"
+   ],
+   "faces": 26134
+  },
+  "CommandoShirt1": {
+   "image": null,
+   "normal": "NormalCloth",
+   "alpha": null,
+   "images": [
+    "NormalCloth"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {
+     "NormalCloth": "normal"
+    },
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [
+    "NormalCloth"
+   ],
+   "faces": 7312
+  },
+  "CommandoShirt2": {
+   "image": null,
+   "normal": "NormalCloth",
+   "alpha": null,
+   "images": [
+    "NormalCloth"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {
+     "NormalCloth": "normal"
+    },
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [
+    "NormalCloth"
+   ],
+   "faces": 1280
+  },
+  "Formalwear_Body": {
+   "image": "Formalwear_Body_PBR_Diffuse",
+   "normal": "Formalwear_Body_PBR_Normal",
+   "alpha": null,
+   "images": [
+    "Formalwear_Body_PBR_Diffuse",
+    "Formalwear_Body_PBR_Normal",
+    "Formalwear_Body_PBR_Roughness",
+    "Formalwear_Body_PBR_Specular"
+   ],
+   "blend_partners": [
+    "Formalwear_Body_PBR_Emission Strength"
+   ],
+   "diffuse_pick": "Formalwear_Body_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Formalwear_Body_PBR_Diffuse",
+    "Formalwear_Body_PBR_Emission Strength",
+    "Formalwear_Body_PBR_Metalness",
+    "Formalwear_Body_PBR_Normal",
+    "Formalwear_Body_PBR_Roughness",
+    "Formalwear_Body_PBR_Specular",
+    "fabric.png"
+   ],
+   "faces": 17156
+  },
+  "Sojourn_OW2_Limbs": {
+   "image": "Infinity_Admiral_Skin__PBR_Diffuse",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "Infinity_Admiral_Skin__PBR_Diffuse"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Infinity_Admiral_Skin__PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Infinity_Admiral_Skin__PBR_Diffuse"
+   ],
+   "faces": 10857
+  },
+  "Sojourn_OW2_Body": {
+   "image": "Infinity_Admiral_Skin__PBR_Diffuse",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "Infinity_Admiral_Skin__PBR_Diffuse"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Infinity_Admiral_Skin__PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Infinity_Admiral_Skin__PBR_Diffuse"
+   ],
+   "faces": 14004
+  },
+  "Infinity_Admiral_Skin_Baked": {
+   "image": "Infinity_Admiral_Skin__PBR_Diffuse",
+   "normal": "Infinity_Admiral_Skin__PBR_Normal",
+   "alpha": null,
+   "images": [
+    "Infinity_Admiral_Skin__PBR_Diffuse",
+    "Infinity_Admiral_Skin__PBR_Normal"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Infinity_Admiral_Skin__PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Infinity_Admiral_Skin__PBR_Diffuse",
+    "Infinity_Admiral_Skin__PBR_Emission Strength",
+    "Infinity_Admiral_Skin__PBR_Metalness",
+    "Infinity_Admiral_Skin__PBR_Normal",
+    "Infinity_Admiral_Skin__PBR_Roughness"
+   ],
+   "faces": 636
+  },
+  "Sojourn_Cozy_Outfit": {
+   "image": "Sojourn_Cozy_Diffuse.png",
+   "normal": "Sojourn_Cozy_Normal.png",
+   "alpha": null,
+   "images": [
+    "Sojourn_Cozy_Diffuse.png",
+    "Sojourn_Cozy_Normal.png"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Sojourn_Cozy_Diffuse.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Sojourn_Cozy_Diffuse.png",
+    "Sojourn_Cozy_Normal.png"
+   ],
+   "faces": 6986
+  },
+  "Sojourn_Cozy_Outfit_Hair": {
+   "image": "Sojourn_Cozy_Diffuse.png",
+   "normal": null,
+   "alpha": "Sojourn_Cozy_Diffuse.png",
+   "images": [
+    "Sojourn_Cozy_Diffuse.png"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Sojourn_Cozy_Diffuse.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Sojourn_Cozy_Diffuse.png"
+   ],
+   "faces": 0
+  },
+  "Sojourn_Eye": {
+   "image": "Sojourn_Eye_PBR_Diffuse",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "Sojourn_Eye_PBR_Diffuse",
+    "Sojourn_Eye_PBR_Emission"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Sojourn_Eye_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Sojourn_Eye_PBR_Diffuse",
+    "Sojourn_Eye_PBR_Emission"
+   ],
+   "faces": 1020
+  },
+  "Sojourn_Eye_Shell": {
+   "image": null,
+   "normal": "Sojourn_Eye_PBR_Normal",
+   "alpha": null,
+   "images": [
+    "Sojourn_Eye_PBR_Normal"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {
+     "Sojourn_Eye_PBR_Normal": "normal"
+    },
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [
+    "Sojourn_Eye_PBR_Normal"
+   ],
+   "faces": 900
+  },
+  "Sojourn_Futa": {
+   "image": "Sojourn_Body_Futa_BaseColor.png",
+   "normal": "Sojourn_Body_Futa_Normal.png",
+   "alpha": null,
+   "images": [
+    "Sojourn_Body_Futa_BaseColor.png",
+    "Sojourn_Body_Futa_Normal.png"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Sojourn_Body_Futa_BaseColor.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Sojourn_Body_Futa_BaseColor.png",
+    "Sojourn_Body_Futa_Bump",
+    "Sojourn_Body_Futa_Normal.png"
+   ],
+   "faces": 2590
+  },
+  "Sojourn_Glasses_Glass": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 570
+  },
+  "Sojourn_Glasses_Metal2": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 3840
+  },
+  "Sojourn_Glasses_Metal1": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 422
+  },
+  "Sojourn_Glasses_Dark": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 2136
+  },
+  "Sojourn_Body_Nude": {
+   "image": "Sojourn_Body_Nude_BaseColor.png",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "Sojourn_Body_Nude_BaseColor.png"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Sojourn_Body_Nude_BaseColor.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Sojourn_Body_Detail_BaseColor.png",
+    "Sojourn_Body_Detail_Mask.png",
+    "Sojourn_Body_Detail_Normal.png",
+    "Sojourn_Body_Nude_BaseColor.png",
+    "Sojourn_Body_Nude_Normal.png",
+    "Sojourn_Body_Nude_Roughness.png"
+   ],
+   "faces": 16118
+  },
+  "Sojourn_Head": {
+   "image": "Sojourn_OW2_Body_PBR_Diffuse",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "Sojourn_OW2_Body_PBR_Diffuse"
+   ],
+   "blend_partners": [
+    "Sojourn_OW2_Body_PBR_Emission Strength",
+    "Sojourn_OW2_Body_PBR_Roughness"
+   ],
+   "diffuse_pick": "Sojourn_OW2_Body_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Captain_Chase_Body_PBR_Diffuse",
+    "Captain_Chase_Body_PBR_Emission Strength",
+    "Captain_Chase_Body_PBR_Metalness",
+    "Captain_Chase_Body_PBR_Normal",
+    "Captain_Chase_Body_PBR_Roughness",
+    "Commando_Body_PBR_Diffuse",
+    "Commando_Body_PBR_Emission Strength",
+    "Commando_Body_PBR_Metalness",
+    "Commando_Body_PBR_Normal",
+    "Commando_Body_PBR_Roughness",
+    "Infinity_Admiral_Skin__PBR_Diffuse",
+    "Infinity_Admiral_Skin__PBR_Emission Strength",
+    "Infinity_Admiral_Skin__PBR_Metalness",
+    "Infinity_Admiral_Skin__PBR_Normal",
+    "Infinity_Admiral_Skin__PBR_Roughness",
+    "Sojourn_Lips_Bump",
+    "Sojourn_OW2_Body_PBR_Diffuse",
+    "Sojourn_OW2_Body_PBR_Emission Strength",
+    "Sojourn_OW2_Body_PBR_Metalness",
+    "Sojourn_OW2_Body_PBR_Normal",
+    "Sojourn_OW2_Body_PBR_Roughness"
+   ],
+   "faces": 3789
+  },
+  "Sojourn_Body_FingerNails": {
+   "image": "Sojourn_Body_Nail_Gradient.png",
+   "normal": "Sojourn_Body_FingerNails_Normal.png",
+   "alpha": null,
+   "images": [
+    "Sojourn_Body_FingerNails_Normal.png",
+    "Sojourn_Body_FingerNails_Roughness.png",
+    "Sojourn_Body_Nail_Gradient.png"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Sojourn_Body_Nail_Gradient.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Sojourn_Body_FingerNails_Normal.png",
+    "Sojourn_Body_FingerNails_Roughness.png",
+    "Sojourn_Body_Nail_Gradient.png"
+   ],
+   "faces": 160
+  },
+  "Sojourn_Body_ToeNails": {
+   "image": "Sojourn_Body_Nail_Gradient.png",
+   "normal": "Sojourn_Body_FingerNails_Normal.png",
+   "alpha": null,
+   "images": [
+    "Sojourn_Body_FingerNails_Normal.png",
+    "Sojourn_Body_Nail_Gradient.png",
+    "Sojourn_Body_ToeNails_Roughness.png"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Sojourn_Body_Nail_Gradient.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Sojourn_Body_FingerNails_Normal.png",
+    "Sojourn_Body_Nail_Gradient.png",
+    "Sojourn_Body_ToeNails_Roughness.png"
+   ],
+   "faces": 120
+  },
+  "Sojourn_OW2_Eyebrow_Decal": {
+   "image": "Sojourn_OW2_Decal_PBR_Diffuse",
+   "normal": "Sojourn_OW2_Decal_PBR_Normal",
+   "alpha": "Sojourn_OW2_Decal_PBR_Alpha",
+   "images": [
+    "Sojourn_OW2_Decal_PBR_Alpha",
+    "Sojourn_OW2_Decal_PBR_Diffuse",
+    "Sojourn_OW2_Decal_PBR_Normal",
+    "Sojourn_OW2_Decal_PBR_Roughness",
+    "Sojourn_OW2_Decal_PBR_Specular"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Sojourn_OW2_Decal_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Sojourn_OW2_Decal_PBR_Alpha",
+    "Sojourn_OW2_Decal_PBR_Diffuse",
+    "Sojourn_OW2_Decal_PBR_Normal",
+    "Sojourn_OW2_Decal_PBR_Roughness",
+    "Sojourn_OW2_Decal_PBR_Specular"
+   ],
+   "faces": 52
+  },
+  "Sojourn_OW2_Hair_baked": {
+   "image": "Sojourn_OW2_Hair_PBR_Diffuse",
+   "normal": "Sojourn_OW2_Hair_PBR_Normal",
+   "alpha": "Sojourn_OW2_Hair_PBR_Alpha",
+   "images": [
+    "Sojourn_OW2_Hair_PBR_Alpha",
+    "Sojourn_OW2_Hair_PBR_Diffuse",
+    "Sojourn_OW2_Hair_PBR_Normal",
+    "Sojourn_OW2_Hair_PBR_Roughness",
+    "Sojourn_OW2_Hair_PBR_Specular"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Sojourn_OW2_Hair_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Sojourn_OW2_Hair_PBR_Alpha",
+    "Sojourn_OW2_Hair_PBR_Diffuse",
+    "Sojourn_OW2_Hair_PBR_Normal",
+    "Sojourn_OW2_Hair_PBR_Roughness",
+    "Sojourn_OW2_Hair_PBR_Specular"
+   ],
+   "faces": 158
+  },
+  "Sojourn_Eye_Refraction": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 52
+  },
+  "Sojourn_Eye_Cornea_baked": {
+   "image": "Sojourn_Eye_Cornea_PBR_Diffuse",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "Sojourn_Eye_Cornea_PBR_Diffuse"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Sojourn_Eye_Cornea_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Sojourn_Eye_Cornea_PBR_Diffuse"
+   ],
+   "faces": 16
+  },
+  "Captain_Chase_Eyebrow": {
+   "image": "Captain_Chase_Hair_PBR_Diffuse",
+   "normal": "Captain_Chase_Hair_PBR_Normal",
+   "alpha": "Captain_Chase_Hair_PBR_Alpha",
+   "images": [
+    "Captain_Chase_Hair_PBR_Alpha",
+    "Captain_Chase_Hair_PBR_Diffuse",
+    "Captain_Chase_Hair_PBR_Normal"
+   ],
+   "blend_partners": [
+    "Captain_Chase_Hair_PBR_Roughness"
+   ],
+   "diffuse_pick": "Captain_Chase_Hair_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Captain_Chase_Hair_PBR_Alpha",
+    "Captain_Chase_Hair_PBR_Diffuse",
+    "Captain_Chase_Hair_PBR_Normal",
+    "Captain_Chase_Hair_PBR_Roughness"
+   ],
+   "faces": 98
+  },
+  "Sojourn_Nude_Bush": {
+   "image": "Sojourn_Nude_Bush",
+   "normal": "Sojourn_Nude_Bush",
+   "alpha": null,
+   "images": [
+    "Sojourn_Nude_Bush"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Sojourn_Nude_Bush",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Sojourn_Nude_Bush"
+   ],
+   "faces": 235
+  },
+  "Sojourn_SportsBra": {
+   "image": "Sports_Bra_Text_Greyscale.png",
+   "normal": "NormalCloth",
+   "alpha": null,
+   "images": [
+    "NormalCloth",
+    "Sports_Bra_Text_Greyscale.png"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Sports_Bra_Text_Greyscale.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "NormalCloth",
+    "Sports_Bra_Text_Greyscale.png"
+   ],
+   "faces": 3312
+  },
+  "Sojourn_Panties": {
+   "image": "Sports_Bra_Text_Greyscale.png",
+   "normal": "NormalCloth",
+   "alpha": null,
+   "images": [
+    "NormalCloth",
+    "Sports_Bra_Text_Greyscale.png"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Sports_Bra_Text_Greyscale.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "NormalCloth",
+    "Sports_Bra_Text_Greyscale.png"
+   ],
+   "faces": 3600
+  },
+  "Sojourn Tongue": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 139
+  },
+  "Sojourn_Weapon_Ammo1_Baked": {
+   "image": "Sojourn_Weapon_Ammo1_PBR_Diffuse",
+   "normal": "Sojourn_Weapon_Ammo1_PBR_Normal",
+   "alpha": null,
+   "images": [
+    "Sojourn_Weapon_Ammo1_PBR_Diffuse",
+    "Sojourn_Weapon_Ammo1_PBR_Emission",
+    "Sojourn_Weapon_Ammo1_PBR_Normal",
+    "Sojourn_Weapon_Ammo1_PBR_Roughness",
+    "Sojourn_Weapon_Ammo1_PBR_Specular"
+   ],
+   "blend_partners": [
+    "Sojourn_Weapon_Ammo1_PBR_Emission Strength"
+   ],
+   "diffuse_pick": "Sojourn_Weapon_Ammo1_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Sojourn_Weapon_Ammo1_PBR_Diffuse",
+    "Sojourn_Weapon_Ammo1_PBR_Emission",
+    "Sojourn_Weapon_Ammo1_PBR_Emission Strength",
+    "Sojourn_Weapon_Ammo1_PBR_Metalness",
+    "Sojourn_Weapon_Ammo1_PBR_Normal",
+    "Sojourn_Weapon_Ammo1_PBR_Roughness",
+    "Sojourn_Weapon_Ammo1_PBR_Specular"
+   ],
+   "faces": 2
+  },
+  "Sojourn_Weapon_Ammo2_Baked": {
+   "image": "Sojourn_Weapon_Ammo2_PBR_Diffuse",
+   "normal": "Sojourn_Weapon_Ammo2_PBR_Normal",
+   "alpha": null,
+   "images": [
+    "Sojourn_Weapon_Ammo2_PBR_Diffuse",
+    "Sojourn_Weapon_Ammo2_PBR_Emission",
+    "Sojourn_Weapon_Ammo2_PBR_Normal",
+    "Sojourn_Weapon_Ammo2_PBR_Roughness",
+    "Sojourn_Weapon_Ammo2_PBR_Specular"
+   ],
+   "blend_partners": [
+    "Sojourn_Weapon_Ammo2_PBR_Emission Strength"
+   ],
+   "diffuse_pick": "Sojourn_Weapon_Ammo2_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Sojourn_Weapon_Ammo2_PBR_Diffuse",
+    "Sojourn_Weapon_Ammo2_PBR_Emission",
+    "Sojourn_Weapon_Ammo2_PBR_Emission Strength",
+    "Sojourn_Weapon_Ammo2_PBR_Metalness",
+    "Sojourn_Weapon_Ammo2_PBR_Normal",
+    "Sojourn_Weapon_Ammo2_PBR_Roughness",
+    "Sojourn_Weapon_Ammo2_PBR_Specular"
+   ],
+   "faces": 2
+  },
+  "Sojourn_Weapon_Decal2_Baked": {
+   "image": "Sojourn_Weapon_Decal2_PBR_Diffuse",
+   "normal": "Sojourn_Weapon_Decal2_PBR_Normal",
+   "alpha": null,
+   "images": [
+    "Sojourn_Weapon_Decal2_PBR_Diffuse",
+    "Sojourn_Weapon_Decal2_PBR_Emission",
+    "Sojourn_Weapon_Decal2_PBR_Normal",
+    "Sojourn_Weapon_Decal2_PBR_Roughness",
+    "Sojourn_Weapon_Decal2_PBR_Specular"
+   ],
+   "blend_partners": [
+    "Sojourn_Weapon_Decal2_PBR_Emission Strength"
+   ],
+   "diffuse_pick": "Sojourn_Weapon_Decal2_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Sojourn_Weapon_Decal2_PBR_Diffuse",
+    "Sojourn_Weapon_Decal2_PBR_Emission",
+    "Sojourn_Weapon_Decal2_PBR_Emission Strength",
+    "Sojourn_Weapon_Decal2_PBR_Metalness",
+    "Sojourn_Weapon_Decal2_PBR_Normal",
+    "Sojourn_Weapon_Decal2_PBR_Roughness",
+    "Sojourn_Weapon_Decal2_PBR_Specular"
+   ],
+   "faces": 4
+  },
+  "Sojourn_Weapon_Decal_Baked": {
+   "image": "Sojourn_Weapon_Decal_PBR_Diffuse",
+   "normal": "Sojourn_Weapon_Decal_PBR_Normal",
+   "alpha": null,
+   "images": [
+    "Sojourn_Weapon_Decal_PBR_Diffuse",
+    "Sojourn_Weapon_Decal_PBR_Emission",
+    "Sojourn_Weapon_Decal_PBR_Normal",
+    "Sojourn_Weapon_Decal_PBR_Roughness",
+    "Sojourn_Weapon_Decal_PBR_Specular"
+   ],
+   "blend_partners": [
+    "Sojourn_Weapon_Decal_PBR_Emission Strength"
+   ],
+   "diffuse_pick": "Sojourn_Weapon_Decal_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Sojourn_Weapon_Decal_PBR_Diffuse",
+    "Sojourn_Weapon_Decal_PBR_Emission",
+    "Sojourn_Weapon_Decal_PBR_Emission Strength",
+    "Sojourn_Weapon_Decal_PBR_Metalness",
+    "Sojourn_Weapon_Decal_PBR_Normal",
+    "Sojourn_Weapon_Decal_PBR_Roughness",
+    "Sojourn_Weapon_Decal_PBR_Specular"
+   ],
+   "faces": 192
+  },
+  "Sojourn_Weapon_Glass_Baked": {
+   "image": "Sojourn_Weapon_Glass_PBR_Diffuse",
+   "normal": "Sojourn_Weapon_Glass_PBR_Normal",
+   "alpha": null,
+   "images": [
+    "Sojourn_Weapon_Glass_PBR_Diffuse",
+    "Sojourn_Weapon_Glass_PBR_Emission",
+    "Sojourn_Weapon_Glass_PBR_Normal",
+    "Sojourn_Weapon_Glass_PBR_Roughness",
+    "Sojourn_Weapon_Glass_PBR_Specular"
+   ],
+   "blend_partners": [
+    "Sojourn_Weapon_Glass_PBR_Emission Strength"
+   ],
+   "diffuse_pick": "Sojourn_Weapon_Glass_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Sojourn_Weapon_Glass_PBR_Diffuse",
+    "Sojourn_Weapon_Glass_PBR_Emission",
+    "Sojourn_Weapon_Glass_PBR_Emission Strength",
+    "Sojourn_Weapon_Glass_PBR_Metalness",
+    "Sojourn_Weapon_Glass_PBR_Normal",
+    "Sojourn_Weapon_Glass_PBR_Roughness",
+    "Sojourn_Weapon_Glass_PBR_Specular"
+   ],
+   "faces": 197
+  },
+  "Sojourn_Weapon_Main_Baked": {
+   "image": "Sojourn_Weapon_Main_PBR_Diffuse",
+   "normal": "Sojourn_Weapon_Main_PBR_Normal",
+   "alpha": null,
+   "images": [
+    "Sojourn_Weapon_Main_PBR_Diffuse",
+    "Sojourn_Weapon_Main_PBR_Emission",
+    "Sojourn_Weapon_Main_PBR_Normal",
+    "Sojourn_Weapon_Main_PBR_Roughness",
+    "Sojourn_Weapon_Main_PBR_Specular"
+   ],
+   "blend_partners": [
+    "Sojourn_Weapon_Main_PBR_Emission Strength"
+   ],
+   "diffuse_pick": "Sojourn_Weapon_Main_PBR_Diffuse",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Sojourn_Weapon_Main_PBR_Diffuse",
+    "Sojourn_Weapon_Main_PBR_Emission",
+    "Sojourn_Weapon_Main_PBR_Emission Strength",
+    "Sojourn_Weapon_Main_PBR_Metalness",
+    "Sojourn_Weapon_Main_PBR_Normal",
+    "Sojourn_Weapon_Main_PBR_Roughness",
+    "Sojourn_Weapon_Main_PBR_Specular"
+   ],
+   "faces": 15815
+  }
+ },
+ "blend_partners": [
+  "Captain_Chase_Decal_PBR_SSS",
+  "Captain_Chase_Hair_PBR_Roughness",
+  "Commando_Hair_PBR_Roughness",
+  "Formalwear_Body_PBR_Emission Strength",
+  "Infinite_Admiral_Hair_PBR_Roughness",
+  "Sojourn_OW2_Body_PBR_Emission Strength",
+  "Sojourn_OW2_Body_PBR_Roughness",
+  "Sojourn_OW2_Hair_PBR_Roughness",
+  "Sojourn_Weapon_Ammo1_PBR_Emission Strength",
+  "Sojourn_Weapon_Ammo2_PBR_Emission Strength",
+  "Sojourn_Weapon_Decal2_PBR_Emission Strength",
+  "Sojourn_Weapon_Decal_PBR_Emission Strength",
+  "Sojourn_Weapon_Glass_PBR_Emission Strength",
+  "Sojourn_Weapon_Main_PBR_Emission Strength",
+  "Vigilante_Body_PBR_Emission Strength",
+  "Vigilante_Body_PBR_SSS",
+  "Vigilante_Decal_PBR_SSS",
+  "Vigilante_Helmet_PBR_SSS"
+ ],
+ "images": {
+  "Barista_Body_PBR_Diffuse": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Barista_Body_PBR_Diffuse.png"
+  },
+  "Barista_Body_PBR_Metalness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Barista_Body_PBR_Metalness.png"
+  },
+  "Barista_Body_PBR_Normal": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Barista_Body_PBR_Normal.png"
+  },
+  "Barista_Body_PBR_Roughness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Barista_Body_PBR_Roughness.png"
+  },
+  "Barista_Body_PBR_Specular": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Barista_Body_PBR_Specular.png"
+  },
+  "Barista_Bun_PBR_Alpha": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Barista_Bun_PBR_Alpha.png"
+  },
+  "Barista_Bun_PBR_Ambient Occlusion": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Barista_Bun_PBR_Ambient Occlusion.png"
+  },
+  "Barista_Bun_PBR_Diffuse": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Barista_Bun_PBR_Diffuse.png"
+  },
+  "Barista_Bun_PBR_Metalness": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Barista_Bun_PBR_Metalness.png"
+  },
+  "Barista_Bun_PBR_Normal": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Barista_Bun_PBR_Normal.png"
+  },
+  "Barista_Bun_PBR_Roughness": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Barista_Bun_PBR_Roughness.png"
+  },
+  "Barista_Bun_PBR_Specular": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Barista_Bun_PBR_Specular.png"
+  },
+  "Barista_Decal_PBR_Alpha": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Barista_Decal_PBR_Alpha.png"
+  },
+  "Barista_Decal_PBR_Diffuse": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Barista_Decal_PBR_Diffuse.png"
+  },
+  "Barista_Decal_PBR_Metalness": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Barista_Decal_PBR_Metalness.png"
+  },
+  "Barista_Decal_PBR_Normal": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Barista_Decal_PBR_Normal.png"
+  },
+  "Barista_Decal_PBR_Roughness": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Barista_Decal_PBR_Roughness.png"
+  },
+  "Barista_Decal_PBR_Specular": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Barista_Decal_PBR_Specular.png"
+  },
+  "Barista_Decal_PBR_SSS": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Barista_Decal_PBR_SSS.png"
+  },
+  "Barista_Hair_PBR_Alpha": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Barista_Hair_PBR_Alpha.png"
+  },
+  "Barista_Hair_PBR_Ambient Occlusion": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Barista_Hair_PBR_Ambient Occlusion.png"
+  },
+  "Barista_Hair_PBR_Diffuse": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Barista_Hair_PBR_Diffuse.png"
+  },
+  "Barista_Hair_PBR_Metalness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Barista_Hair_PBR_Metalness.png"
+  },
+  "Barista_Hair_PBR_Normal": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Barista_Hair_PBR_Normal.png"
+  },
+  "Barista_Hair_PBR_Roughness": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Barista_Hair_PBR_Roughness.png"
+  },
+  "Barista_Hair_PBR_Specular": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Barista_Hair_PBR_Specular.png"
+  },
+  "Barista_Skin__PBR_Diffuse": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Barista_Skin__PBR_Diffuse.png"
+  },
+  "Barista_Skin__PBR_Emission Strength": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Barista_Skin__PBR_Emission Strength.png"
+  },
+  "Barista_Skin__PBR_Metalness": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Barista_Skin__PBR_Metalness.png"
+  },
+  "Barista_Skin__PBR_Normal": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Barista_Skin__PBR_Normal.png"
+  },
+  "Barista_Skin__PBR_Roughness": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Barista_Skin__PBR_Roughness.png"
+  },
+  "Captain_Chase_Body_HueShift.png": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Captain_Chase_Body_HueShift.png"
+  },
+  "Captain_Chase_Body_PBR_Diffuse": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Captain_Chase_Body_PBR_Diffuse.png"
+  },
+  "Captain_Chase_Body_PBR_Emission Strength": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Captain_Chase_Body_PBR_Emission Strength.png"
+  },
+  "Captain_Chase_Body_PBR_Metalness": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Captain_Chase_Body_PBR_Metalness.png"
+  },
+  "Captain_Chase_Body_PBR_Normal": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Captain_Chase_Body_PBR_Normal.png"
+  },
+  "Captain_Chase_Body_PBR_Roughness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Captain_Chase_Body_PBR_Roughness.png"
+  },
+  "Captain_Chase_Body_PBR_Specular": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Captain_Chase_Body_PBR_Specular.png"
+  },
+  "Captain_Chase_Decal_PBR_Alpha": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Captain_Chase_Decal_PBR_Alpha.png"
+  },
+  "Captain_Chase_Decal_PBR_Diffuse": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Captain_Chase_Decal_PBR_Diffuse.png"
+  },
+  "Captain_Chase_Decal_PBR_Metalness": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Captain_Chase_Decal_PBR_Metalness.png"
+  },
+  "Captain_Chase_Decal_PBR_Normal": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Captain_Chase_Decal_PBR_Normal.png"
+  },
+  "Captain_Chase_Decal_PBR_Roughness": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Captain_Chase_Decal_PBR_Roughness.png"
+  },
+  "Captain_Chase_Decal_PBR_Specular": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Captain_Chase_Decal_PBR_Specular.png"
+  },
+  "Captain_Chase_Decal_PBR_SSS": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Captain_Chase_Decal_PBR_SSS.png"
+  },
+  "Captain_Chase_Hair_PBR_Alpha": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Captain_Chase_Hair_PBR_Alpha.png"
+  },
+  "Captain_Chase_Hair_PBR_Diffuse": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Captain_Chase_Hair_PBR_Diffuse.png"
+  },
+  "Captain_Chase_Hair_PBR_Normal": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Captain_Chase_Hair_PBR_Normal.png"
+  },
+  "Captain_Chase_Hair_PBR_Roughness": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Captain_Chase_Hair_PBR_Roughness.png"
+  },
+  "Commando_Body_PBR_Diffuse": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Commando_Body_PBR_Diffuse.png"
+  },
+  "Commando_Body_PBR_Emission Strength": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Commando_Body_PBR_Emission Strength.png"
+  },
+  "Commando_Body_PBR_Metalness": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Commando_Body_PBR_Metalness.png"
+  },
+  "Commando_Body_PBR_Normal": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Commando_Body_PBR_Normal.png"
+  },
+  "Commando_Body_PBR_Roughness": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Commando_Body_PBR_Roughness.png"
+  },
+  "Commando_Body_SSS.png": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Commando_Body_SSS.png"
+  },
+  "Commando_Hair_PBR_Alpha": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Commando_Hair_PBR_Alpha.png"
+  },
+  "Commando_Hair_PBR_Diffuse": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Commando_Hair_PBR_Diffuse.png"
+  },
+  "Commando_Hair_PBR_Normal": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Commando_Hair_PBR_Normal.png"
+  },
+  "Commando_Hair_PBR_Roughness": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Commando_Hair_PBR_Roughness.png"
+  },
+  "Cyber_Detective_Hair_PBR_Alpha": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Cyber_Detective_Hair_PBR_Alpha.png"
+  },
+  "Cyber_Detective_Hair_PBR_Diffuse": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Cyber_Detective_Hair_PBR_Diffuse.png"
+  },
+  "Cyber_Detective_Hair_PBR_Metalness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Cyber_Detective_Hair_PBR_Metalness.png"
+  },
+  "Cyber_Detective_Hair_PBR_Normal": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Cyber_Detective_Hair_PBR_Normal.png"
+  },
+  "Cyber_Detective_Hair_PBR_Roughness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Cyber_Detective_Hair_PBR_Roughness.png"
+  },
+  "Cyber_Detective_Hair_PBR_Specular": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Cyber_Detective_Hair_PBR_Specular.png"
+  },
+  "fabric.png": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "fabric.png"
+  },
+  "Formalwear_Body_PBR_Diffuse": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Formalwear_Body_PBR_Diffuse.png"
+  },
+  "Formalwear_Body_PBR_Emission Strength": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Formalwear_Body_PBR_Emission Strength.png"
+  },
+  "Formalwear_Body_PBR_Metalness": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Formalwear_Body_PBR_Metalness.png"
+  },
+  "Formalwear_Body_PBR_Normal": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Formalwear_Body_PBR_Normal.png"
+  },
+  "Formalwear_Body_PBR_Roughness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Formalwear_Body_PBR_Roughness.png"
+  },
+  "Formalwear_Body_PBR_Specular": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Formalwear_Body_PBR_Specular.png"
+  },
+  "Formalwear_Hair_PBR_Alpha": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Formalwear_Hair_PBR_Alpha.png"
+  },
+  "Formalwear_Hair_PBR_Diffuse": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Formalwear_Hair_PBR_Diffuse.png"
+  },
+  "Formalwear_Hair_PBR_Metalness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Formalwear_Hair_PBR_Metalness.png"
+  },
+  "Formalwear_Hair_PBR_Normal": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Formalwear_Hair_PBR_Normal.png"
+  },
+  "Formalwear_Hair_PBR_Roughness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Formalwear_Hair_PBR_Roughness.png"
+  },
+  "Formalwear_Hair_PBR_Specular": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Formalwear_Hair_PBR_Specular.png"
+  },
+  "Infinite_Admiral_Body_PBR_Diffuse": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Infinite_Admiral_Body_PBR_Diffuse.png"
+  },
+  "Infinite_Admiral_Body_PBR_Metalness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Infinite_Admiral_Body_PBR_Metalness.png"
+  },
+  "Infinite_Admiral_Body_PBR_Normal": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Infinite_Admiral_Body_PBR_Normal.png"
+  },
+  "Infinite_Admiral_Body_PBR_Roughness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Infinite_Admiral_Body_PBR_Roughness.png"
+  },
+  "Infinite_Admiral_Body_PBR_Specular": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Infinite_Admiral_Body_PBR_Specular.png"
+  },
+  "Infinite_Admiral_Hair_PBR_Alpha": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Infinite_Admiral_Hair_PBR_Alpha.png"
+  },
+  "Infinite_Admiral_Hair_PBR_Diffuse": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Infinite_Admiral_Hair_PBR_Diffuse.png"
+  },
+  "Infinite_Admiral_Hair_PBR_Metalness": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Infinite_Admiral_Hair_PBR_Metalness.png"
+  },
+  "Infinite_Admiral_Hair_PBR_Normal": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Infinite_Admiral_Hair_PBR_Normal.png"
+  },
+  "Infinite_Admiral_Hair_PBR_Roughness": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Infinite_Admiral_Hair_PBR_Roughness.png"
+  },
+  "Infinite_Admiral_Hair_PBR_Specular": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Infinite_Admiral_Hair_PBR_Specular.png"
+  },
+  "Infinity_Admiral_Skin__PBR_Diffuse": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Infinity_Admiral_Skin__PBR_Diffuse.png"
+  },
+  "Infinity_Admiral_Skin__PBR_Emission Strength": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Infinity_Admiral_Skin__PBR_Emission Strength.png"
+  },
+  "Infinity_Admiral_Skin__PBR_Metalness": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Infinity_Admiral_Skin__PBR_Metalness.png"
+  },
+  "Infinity_Admiral_Skin__PBR_Normal": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Infinity_Admiral_Skin__PBR_Normal.png"
+  },
+  "Infinity_Admiral_Skin__PBR_Roughness": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Infinity_Admiral_Skin__PBR_Roughness.png"
+  },
+  "NormalCloth": {
+   "size": [
+    256,
+    256
+   ],
+   "filepath": "NormalCloth.tif"
+  },
+  "Render Result": {
+   "size": [
+    0,
+    0
+   ],
+   "filepath": ""
+  },
+  "Sojourn_Body_Detail_BaseColor.png": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sojourn_Body_Detail_BaseColor.png"
+  },
+  "Sojourn_Body_Detail_Mask.png": {
+   "size": [
+    8192,
+    8192
+   ],
+   "filepath": "Sojourn_Body_Detail_Mask.png"
+  },
+  "Sojourn_Body_Detail_Normal.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Sojourn_Body_Detail_Normal.png"
+  },
+  "Sojourn_Body_FingerNails_Normal.png": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sojourn_Body_FingerNails_Normal.png"
+  },
+  "Sojourn_Body_FingerNails_Roughness.png": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sojourn_Body_FingerNails_Roughness.png"
+  },
+  "Sojourn_Body_Futa_BaseColor.png": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sojourn_Body_Futa_BaseColor.png"
+  },
+  "Sojourn_Body_Futa_Bump": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sojourn_Body_Futa_Bump.png"
+  },
+  "Sojourn_Body_Futa_Normal.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Body_Futa_Normal.png"
+  },
+  "Sojourn_Body_Nail_Gradient.png": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sojourn_Body_Nail_Gradient.png"
+  },
+  "Sojourn_Body_Nude_BaseColor.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Sojourn_Body_Nude_BaseColor.png"
+  },
+  "Sojourn_Body_Nude_Normal.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Sojourn_Body_Nude_Normal.png"
+  },
+  "Sojourn_Body_Nude_Roughness.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Sojourn_Body_Nude_Roughness.png"
+  },
+  "Sojourn_Body_ToeNails_Roughness.png": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sojourn_Body_ToeNails_Roughness.png"
+  },
+  "Sojourn_Cozy_Diffuse.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Sojourn_Cozy_Diffuse.png"
+  },
+  "Sojourn_Cozy_Normal.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Cozy_Normal.png"
+  },
+  "Sojourn_Eye_Cornea_PBR_Diffuse": {
+   "size": [
+    256,
+    256
+   ],
+   "filepath": "Sojourn_Eye_Cornea_PBR_Diffuse.png"
+  },
+  "Sojourn_Eye_PBR_Diffuse": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Sojourn_Eye_PBR_Diffuse.png"
+  },
+  "Sojourn_Eye_PBR_Emission": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Sojourn_Eye_PBR_Emission.png"
+  },
+  "Sojourn_Eye_PBR_Normal": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sojourn_Eye_PBR_Normal.png"
+  },
+  "Sojourn_Lips_Bump": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sojourn_Lips_Bump.png"
+  },
+  "Sojourn_Nude_Bush": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sojourn_Nude_Bush.png"
+  },
+  "Sojourn_OW2_Body_PBR_Alpha_Shreded.png.001": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Sojourn_OW2_Body_PBR_Alpha_Shreded.png"
+  },
+  "Sojourn_OW2_Body_PBR_Diffuse": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Sojourn_OW2_Body_PBR_Diffuse.png"
+  },
+  "Sojourn_OW2_Body_PBR_Diffuse.001": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Sojourn_OW2_Body_PBR_Diffuse.png"
+  },
+  "Sojourn_OW2_Body_PBR_Emission Strength": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Sojourn_OW2_Body_PBR_Emission Strength.png"
+  },
+  "Sojourn_OW2_Body_PBR_Emission Strength.001": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Sojourn_OW2_Body_PBR_Emission Strength.png"
+  },
+  "Sojourn_OW2_Body_PBR_Metalness": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Sojourn_OW2_Body_PBR_Metalness.png"
+  },
+  "Sojourn_OW2_Body_PBR_Metalness.001": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Sojourn_OW2_Body_PBR_Metalness.png"
+  },
+  "Sojourn_OW2_Body_PBR_Normal": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_OW2_Body_PBR_Normal.png"
+  },
+  "Sojourn_OW2_Body_PBR_Normal.001": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_OW2_Body_PBR_Normal.png"
+  },
+  "Sojourn_OW2_Body_PBR_Roughness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_OW2_Body_PBR_Roughness.png"
+  },
+  "Sojourn_OW2_Body_PBR_Roughness.001": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_OW2_Body_PBR_Roughness.png"
+  },
+  "Sojourn_OW2_Body_PBR_Specular.001": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Sojourn_OW2_Body_PBR_Specular.png"
+  },
+  "Sojourn_OW2_Body_SSS.png": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sojourn_OW2_Body_SSS.png"
+  },
+  "Sojourn_OW2_Decal_PBR_Alpha": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sojourn_OW2_Decal_PBR_Alpha.png"
+  },
+  "Sojourn_OW2_Decal_PBR_Diffuse": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sojourn_OW2_Decal_PBR_Diffuse.png"
+  },
+  "Sojourn_OW2_Decal_PBR_Normal": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sojourn_OW2_Decal_PBR_Normal.png"
+  },
+  "Sojourn_OW2_Decal_PBR_Roughness": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sojourn_OW2_Decal_PBR_Roughness.png"
+  },
+  "Sojourn_OW2_Decal_PBR_Specular": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sojourn_OW2_Decal_PBR_Specular.png"
+  },
+  "Sojourn_OW2_Hair_PBR_Alpha": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sojourn_OW2_Hair_PBR_Alpha.png"
+  },
+  "Sojourn_OW2_Hair_PBR_Diffuse": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sojourn_OW2_Hair_PBR_Diffuse.png"
+  },
+  "Sojourn_OW2_Hair_PBR_Normal": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sojourn_OW2_Hair_PBR_Normal.png"
+  },
+  "Sojourn_OW2_Hair_PBR_Roughness": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sojourn_OW2_Hair_PBR_Roughness.png"
+  },
+  "Sojourn_OW2_Hair_PBR_Specular": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sojourn_OW2_Hair_PBR_Specular.png"
+  },
+  "Sojourn_Weapon_Ammo1_PBR_Diffuse": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Ammo1_PBR_Diffuse.png"
+  },
+  "Sojourn_Weapon_Ammo1_PBR_Emission": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Ammo1_PBR_Emission.png"
+  },
+  "Sojourn_Weapon_Ammo1_PBR_Emission Strength": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Ammo1_PBR_Emission Strength.png"
+  },
+  "Sojourn_Weapon_Ammo1_PBR_Metalness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Ammo1_PBR_Metalness.png"
+  },
+  "Sojourn_Weapon_Ammo1_PBR_Normal": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Ammo1_PBR_Normal.png"
+  },
+  "Sojourn_Weapon_Ammo1_PBR_Roughness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Ammo1_PBR_Roughness.png"
+  },
+  "Sojourn_Weapon_Ammo1_PBR_Specular": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Ammo1_PBR_Specular.png"
+  },
+  "Sojourn_Weapon_Ammo2_PBR_Diffuse": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Ammo2_PBR_Diffuse.png"
+  },
+  "Sojourn_Weapon_Ammo2_PBR_Emission": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Ammo2_PBR_Emission.png"
+  },
+  "Sojourn_Weapon_Ammo2_PBR_Emission Strength": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Ammo2_PBR_Emission Strength.png"
+  },
+  "Sojourn_Weapon_Ammo2_PBR_Metalness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Ammo2_PBR_Metalness.png"
+  },
+  "Sojourn_Weapon_Ammo2_PBR_Normal": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Ammo2_PBR_Normal.png"
+  },
+  "Sojourn_Weapon_Ammo2_PBR_Roughness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Ammo2_PBR_Roughness.png"
+  },
+  "Sojourn_Weapon_Ammo2_PBR_Specular": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Ammo2_PBR_Specular.png"
+  },
+  "Sojourn_Weapon_Decal2_PBR_Diffuse": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Decal2_PBR_Diffuse.png"
+  },
+  "Sojourn_Weapon_Decal2_PBR_Emission": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Decal2_PBR_Emission.png"
+  },
+  "Sojourn_Weapon_Decal2_PBR_Emission Strength": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Decal2_PBR_Emission Strength.png"
+  },
+  "Sojourn_Weapon_Decal2_PBR_Metalness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Decal2_PBR_Metalness.png"
+  },
+  "Sojourn_Weapon_Decal2_PBR_Normal": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Decal2_PBR_Normal.png"
+  },
+  "Sojourn_Weapon_Decal2_PBR_Roughness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Decal2_PBR_Roughness.png"
+  },
+  "Sojourn_Weapon_Decal2_PBR_Specular": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Decal2_PBR_Specular.png"
+  },
+  "Sojourn_Weapon_Decal_PBR_Diffuse": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Decal_PBR_Diffuse.png"
+  },
+  "Sojourn_Weapon_Decal_PBR_Emission": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Decal_PBR_Emission.png"
+  },
+  "Sojourn_Weapon_Decal_PBR_Emission Strength": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Decal_PBR_Emission Strength.png"
+  },
+  "Sojourn_Weapon_Decal_PBR_Metalness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Decal_PBR_Metalness.png"
+  },
+  "Sojourn_Weapon_Decal_PBR_Normal": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Decal_PBR_Normal.png"
+  },
+  "Sojourn_Weapon_Decal_PBR_Roughness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Decal_PBR_Roughness.png"
+  },
+  "Sojourn_Weapon_Decal_PBR_Specular": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Decal_PBR_Specular.png"
+  },
+  "Sojourn_Weapon_Glass_PBR_Diffuse": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Glass_PBR_Diffuse.png"
+  },
+  "Sojourn_Weapon_Glass_PBR_Emission": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Glass_PBR_Emission.png"
+  },
+  "Sojourn_Weapon_Glass_PBR_Emission Strength": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Glass_PBR_Emission Strength.png"
+  },
+  "Sojourn_Weapon_Glass_PBR_Metalness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Glass_PBR_Metalness.png"
+  },
+  "Sojourn_Weapon_Glass_PBR_Normal": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Glass_PBR_Normal.png"
+  },
+  "Sojourn_Weapon_Glass_PBR_Roughness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Glass_PBR_Roughness.png"
+  },
+  "Sojourn_Weapon_Glass_PBR_Specular": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Glass_PBR_Specular.png"
+  },
+  "Sojourn_Weapon_Main_PBR_Diffuse": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Main_PBR_Diffuse.png"
+  },
+  "Sojourn_Weapon_Main_PBR_Emission": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Sojourn_Weapon_Main_PBR_Emission.png"
+  },
+  "Sojourn_Weapon_Main_PBR_Emission Strength": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Main_PBR_Emission Strength.png"
+  },
+  "Sojourn_Weapon_Main_PBR_Metalness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Main_PBR_Metalness.png"
+  },
+  "Sojourn_Weapon_Main_PBR_Normal": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sojourn_Weapon_Main_PBR_Normal.png"
+  },
+  "Sojourn_Weapon_Main_PBR_Roughness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Main_PBR_Roughness.png"
+  },
+  "Sojourn_Weapon_Main_PBR_Specular": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Sojourn_Weapon_Main_PBR_Specular.png"
+  },
+  "Sports_Bra_Text_Greyscale.png": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Sports_Bra_Text_Greyscale.png"
+  },
+  "Vigilante_Body_PBR_Diffuse": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Vigilante_Body_PBR_Diffuse.png"
+  },
+  "Vigilante_Body_PBR_Emission Strength": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Vigilante_Body_PBR_Emission Strength.png"
+  },
+  "Vigilante_Body_PBR_Metalness": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Vigilante_Body_PBR_Metalness.png"
+  },
+  "Vigilante_Body_PBR_Normal": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Vigilante_Body_PBR_Normal.png"
+  },
+  "Vigilante_Body_PBR_Roughness": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Vigilante_Body_PBR_Roughness.png"
+  },
+  "Vigilante_Body_PBR_Specular": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Vigilante_Body_PBR_Specular.png"
+  },
+  "Vigilante_Body_PBR_SSS": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Vigilante_Body_PBR_SSS.png"
+  },
+  "Vigilante_Decal_PBR_Alpha": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Vigilante_Decal_PBR_Alpha.png"
+  },
+  "Vigilante_Decal_PBR_Diffuse": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Vigilante_Decal_PBR_Diffuse.png"
+  },
+  "Vigilante_Decal_PBR_Metalness": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Vigilante_Decal_PBR_Metalness.png"
+  },
+  "Vigilante_Decal_PBR_Normal": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Vigilante_Decal_PBR_Normal.png"
+  },
+  "Vigilante_Decal_PBR_Roughness": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Vigilante_Decal_PBR_Roughness.png"
+  },
+  "Vigilante_Decal_PBR_Specular": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Vigilante_Decal_PBR_Specular.png"
+  },
+  "Vigilante_Decal_PBR_SSS": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Vigilante_Decal_PBR_SSS.png"
+  },
+  "Vigilante_Helmet_PBR_Alpha": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Vigilante_Helmet_PBR_Alpha.png"
+  },
+  "Vigilante_Helmet_PBR_Diffuse": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Vigilante_Helmet_PBR_Diffuse.png"
+  },
+  "Vigilante_Helmet_PBR_Normal": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Vigilante_Helmet_PBR_Normal.png"
+  },
+  "Vigilante_Helmet_PBR_Specular": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Vigilante_Helmet_PBR_Specular.png"
+  },
+  "Vigilante_Helmet_PBR_SSS": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Vigilante_Helmet_PBR_SSS.png"
+  }
+ },
+ "excluded_meshes": [
+  "Sojourn_Futa-Separate",
+  "WGT-Arrow",
+  "WGT-Arrow_Head",
+  "WGT-Circle_Spiked_2",
+  "WGT-Clavicle",
+  "WGT-Cogwheel",
+  "WGT-Cube",
+  "WGT-Foot",
+  "WGT-Futa",
+  "WGT-Hyperbola",
+  "WGT-Line",
+  "WGT-Outfit",
+  "WGT-Roll_Flat",
+  "WGT-Root",
+  "WGT-Sphere",
+  "WGT-Sphere_Half",
+  "WGT-Square",
+  "WGT-Squares_2",
+  "WGT-Torso_Master",
+  "WGT-ik_fk",
+  "WGT-phy",
+  "WGT-properties",
+  "WGT-rig_head",
+  "WGT-rig_jaw_master",
+  "cs_arrow",
+  "cs_arrow_cross",
+  "cs_box",
+  "cs_c_eye",
+  "cs_c_eye_offset",
+  "cs_c_eyelid_micro",
+  "cs_circle_squashed",
+  "cs_eye_aim",
+  "cs_jaw_square",
+  "cs_plane_centered",
+  "cs_plane_centered_90",
+  "cs_sphere",
+  "cs_sphere_dir1",
+  "cs_torus_03",
+  "cs_torus_04",
+  "cs_user_c_lips_smile.l",
+  "cs_user_c_lips_smile.r",
+  "cs_user_c_skull_02.x",
+  "cs_user_c_skull_03.x",
+  "cs_wire_eyebrow"
+ ],
+ "glb_bytes": 217077792,
+ "preset": "XXXSL locked no-loss glTF export preset"
+}

@@ -125,6 +125,41 @@ def norm_mat(name):
     return n.lower()
 
 
+def grey_material_names(materials):
+    """FIX 20: exported materials whose baseColorFactor is
+    flat 0.8 grey (Blender unauthored default; defect gate
+    is_grey, same 0.01 tolerance), NAMED. Solo #6: the
+    export gate passed a GLB the defect gate then failed
+    2/32 grey — this check fails it HERE, before commit."""
+    out = []
+    for m in materials:
+        f = m.get('baseColorFactor') or []
+        if len(f) >= 3 and all(abs(float(c) - 0.8) < 0.01
+                               for c in f[:3]):
+            out.append(m.get('name') or '<unnamed>')
+    return out
+
+
+def duplicate_hair_nodes(g):
+    """FIX 20: duplicate hair variant mesh nodes by stem
+    ('Shadowheart Hair' / 'Shadowheart Hair - Default').
+    Exactly one per stem may export (solo #6 both did)."""
+    import re as _re
+    groups = {}
+    for n in g.get('nodes', []):
+        if 'mesh' not in n:
+            continue
+        name = n.get('name') or ''
+        if 'hair' not in name.lower():
+            continue
+        stem = _re.sub(r'\s*[-_]\s*default\s*$', '', name,
+                       flags=_re.I)
+        stem = _re.sub(r'\.\d{3}$', '', stem).lower()
+        groups.setdefault(stem, []).append(name)
+    return {k: v for k, v in sorted(groups.items())
+            if len(v) > 1}
+
+
 def texture_facts(g, bin_data):
     """Images / textures / per-material texture slots of a GLB."""
     views = g.get('bufferViews', [])
@@ -493,6 +528,21 @@ def gate(path, source=None, do_validator=True, vreport=None):
         'status': 'NOT CHECKED (no source given)',
     }
     result['textures'] = tex_res
+    # FIX 20 defect classes at export time (solo #6): grey
+    # factor + duplicate hair variants fail HERE, named,
+    # before chunk/commit — not at solo proof after landing.
+    grey_names = grey_material_names(tf['materials'])
+    result['grey_materials'] = grey_names
+    if grey_names:
+        result['failures'].append(
+            'GREY FACTOR: %d/%d materials flat 0.8 grey %s'
+            % (len(grey_names), len(tf['materials']), grey_names))
+    dup_hair = duplicate_hair_nodes(g)
+    result['duplicate_hair'] = dup_hair
+    for stem, names in dup_hair.items():
+        result['failures'].append(
+            'DUPLICATE HAIR: %s variants %s export stacked; '
+            'exactly one may render' % (stem, names))
     for ti in tf['bad_textures']:
         result['failures'].append(
             'TEXTURE: texture %d has no valid image source' % ti)

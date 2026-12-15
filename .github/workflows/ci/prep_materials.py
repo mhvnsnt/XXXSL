@@ -321,24 +321,25 @@ def normal_candidate(diffuse_name, image_names):
 
 ROLE_TOKENS = {
     "roughness": {"r", "rh", "rough", "roughness"},
-    "normal": {"n", "nm", "norm", "normal", "normalmap", "nrrc"},  # FIX 59 SF6 NRRC
+    "normal": {"n", "nm", "norm", "normal", "normalmap", "nrrc", "nrm"},  # FIX 59 NRRC, FIX 61 nrm
     "alpha": {"a", "alpha", "opacity", "transparent",
               "transparency", "atos"},  # FIX 59 SF6 ATOS
     "diffuse": {"d", "d2", "albedo", "albd", "basecolor", "base",
-                "diffuse", "color", "colour", "cm"},  # FIX 59 SF6 ALBD
+                "diffuse", "color", "colour", "cm", "dif", "texture"},  # FIX 59 ALBD, FIX 61 dif/texture
     "other": {"gloss", "glossiness", "sss", "height", "bump", "displacement", "metallic",
               "metallicity", "metalness", "specular", "specularity",
               "translucency", "ao", "occlusion", "mask", "m", "g", "glossmap", "b",
               "cmask", "dmask", "dmgmask", "msk", "msk4",  # FIX 59 SF6 masks
               "emission",
               "emissive", "cavity", "thickness", "sheen", "coat",
-              "b"},  # FIX 52: _B bump token
+              "b", "s", "srm", "spc", "micro", "bm", "sm", "tm",
+              "wetmap", "trasparency"},  # FIX 52 _B; FIX 61 DAZ _S specular/SRM/SPC/micro
 }
 # Capital single-letter suffix on a lowercase stem: ArmsR, HeadN,
 # HairD, AccessoriesA (DAZ convention). Lowercase attached letters
 # (headd) stay unclassified — 'head' would false-positive.
 ROLE_SUFFIX = {"R": "roughness", "N": "normal", "D": "diffuse",
-               "A": "alpha", "B": "other"}  # FIX 52: ArmsB bump
+               "A": "alpha", "B": "other", "S": "other"}  # FIX 52 ArmsB; FIX 61 ArmsS specular
 
 
 def classify_map_role(name):
@@ -359,6 +360,13 @@ def classify_map_role(name):
                 return role
         # joined forms: BaseColor, NormalMap, RoughnessMap
         joined = re.sub(r"[^a-z]", "", stem.lower())
+        # FIX 61 joined packed suffixes: GlassesSRM, shoesSPC
+        if joined.endswith(("srm", "spc")):
+            return "other"
+        if joined.endswith("dif"):
+            return "diffuse"
+        if joined.endswith("nrm"):
+            return "normal"
         for role, words in ROLE_TOKENS.items():
             if any(joined.endswith(w) for w in words
                    if len(w) >= 4 or w == "sss"):
@@ -491,13 +499,19 @@ def normal_replace_needed(current, candidate, material_name,
     return bool(cand_stem and not cur_stem)
 
 
-def choose_diffuse_candidate(names, material_name=None):
+def choose_diffuse_candidate(names, material_name=None,
+                             colorspaces=None):
     """Pure: ranked diffuse pick. Known roughness/normal/alpha/
     other maps are NEVER invented into Base Color (run #8:
     Xi Yue_Rh as diffuse). Ranking (run #9): material-stem
     match first (Body->BodyD over GenitalsColor, Head->HeadD
     over Lips), then non-overlay, then diffuse-class over
-    unclassified; original order breaks ties."""
+    unclassified; original order breaks ties. FIX 61:
+    sRGB colorspace beats Non-Color among unknowns --
+    Bayonetta skin trees carry sRGB 'arms texture copia'
+    (chromatic pale) beside Non-Color Arms_Jessie_S specular
+    (neutral grey); name order picked the specular and the
+    frame was grey-noise skin."""
     names = list(names)
     mat_core = _stem_core(material_name) if material_name else ""
     best, best_score = None, None
@@ -509,11 +523,25 @@ def choose_diffuse_candidate(names, material_name=None):
         stem_match = stem_match_core(core, mat_core)
         stem_overlap = bool(mat_core) and bool(core) and (
             core.endswith(mat_core) or mat_core.endswith(core))
+        srgb = bool(colorspaces) and \
+            "srgb" in str(colorspaces.get(name, "")).lower()
         score = (stem_match, stem_overlap, not _is_overlay(name),
-                 role == "diffuse", -idx)
+                 srgb, role == "diffuse", -idx)
         if best_score is None or score > best_score:
             best, best_score = name, score
     return best
+
+
+def _image_colorspaces(names):
+    """FIX 61: {name: colorspace} from live datablocks."""
+    out = {}
+    for n in names:
+        img = bpy.data.images.get(n)
+        cs = getattr(getattr(img, "colorspace_settings", None),
+                     "name", None) if img else None
+        if cs:
+            out[n] = cs
+    return out
 
 
 def choose_normal_candidate(names, material_name=None,
@@ -3329,8 +3357,9 @@ def repair_material(mat, report, used=True, faces=None):
         if _file_cand and _file_cand not in wirable_names and \
                 wirable(_file_cand, entry, "Base Color"):
             wirable_names.append(_file_cand)
-        diffuse_name = choose_diffuse_candidate(wirable_names,
-                                                mat.name)
+        diffuse_name = choose_diffuse_candidate(
+            wirable_names, mat.name,
+            _image_colorspaces(wirable_names))  # FIX 61
         if diffuse_name:
             src = tex_by_name.get(diffuse_name)
             pr = tree.nodes.new("ShaderNodeBsdfPrincipled")
@@ -3492,6 +3521,36 @@ def repair_material(mat, report, used=True, faces=None):
                 % (diffuse_name,
                    classify_map_role(diffuse_name), skipped))
             principleds = [pr]
+        elif len(getattr(mat, "diffuse_color", []) or []) >= 4 \
+                and float(mat.diffuse_color[3]) < 0.99:
+            # FIX 61: authored-transparent shell, no Principled
+            # (DAZ Cornea/EyeMoisture diffuse_color alpha 0.1):
+            # exporter shipped white metallic=1 opaque = white
+            # eyes over textured iris. Add Principled carrying
+            # authored alpha, glossy, non-metal; BLEND.
+            _alpha = float(mat.diffuse_color[3])
+            pr = tree.nodes.new("ShaderNodeBsdfPrincipled")
+            pr.label = "XXXSL prep transparent shell (FIX 61)"
+            pr.inputs["Base Color"].default_value = (
+                1.0, 1.0, 1.0, 1.0)
+            pr.inputs["Alpha"].default_value = _alpha
+            pr.inputs["Roughness"].default_value = 0.05
+            pr.inputs["Metallic"].default_value = 0.0
+            if hasattr(mat, "blend_method"):
+                try:
+                    mat.blend_method = "BLEND"
+                except Exception:  # noqa: BLE001
+                    pass
+            ensure_output_wiring(mat.name, tree, [pr], entry)
+            entry["repairs"].append(
+                "transparent shell: no Principled, authored "
+                "diffuse_color alpha %r -> Principled white "
+                "alpha=%r roughness=0.05 metallic=0 BLEND "
+                "(FIX 61)" % (_alpha, _alpha))
+            print("PREP-EYE61 %s: authored alpha %r shell "
+                  "Principled BLEND (FIX 61)"
+                  % (mat.name, _alpha))
+            principleds = [pr]
         else:
             entry["note"] = (
                 "no Principled and no diffuse-class texture "
@@ -3547,12 +3606,13 @@ def repair_material(mat, report, used=True, faces=None):
                 for tn in walk_tex_nodes(node):
                     tex_by_name.setdefault(tn.image.name, tn)
             pool = list(tex_by_name)
-            candidate = choose_diffuse_candidate(pool, mat.name)
+            candidate = choose_diffuse_candidate(
+                pool, mat.name, _image_colorspaces(pool))
             while candidate and not wirable(candidate, entry,
                                             "Base Color"):
                 pool.remove(candidate)
-                candidate = choose_diffuse_candidate(pool,
-                                                     mat.name)
+                candidate = choose_diffuse_candidate(
+                    pool, mat.name, _image_colorspaces(pool))
             # Run #10: rescue also fires over a linked chain
             # whose pick is overlay/known non-diffuse (opacity
             # pick on stockings/lace/edge) and when a
@@ -3575,12 +3635,13 @@ def repair_material(mat, report, used=True, faces=None):
                 if _file_cand and _file_cand not in pool:
                     pool.append(_file_cand)
                     candidate = choose_diffuse_candidate(
-                        pool, mat.name)
+                        pool, mat.name, _image_colorspaces(pool))
                     while candidate and not wirable(
                             candidate, entry, "Base Color"):
                         pool.remove(candidate)
                         candidate = choose_diffuse_candidate(
-                            pool, mat.name)
+                            pool, mat.name,
+                            _image_colorspaces(pool))
             if not candidate:
                 # Run #11 lash-1: diffuse datablock paired with
                 # the tree's alpha map but no node in this tree.
@@ -4437,6 +4498,32 @@ def apply_pbr_wash(report):
                       % (mat.name, pick,
                          classify_map_role(pick),
                          [round(c, 4) for c in color]))
+            elif not pick and bc.links:
+                # FIX 61: Base Color linked to a non-texture
+                # maker chain (hair-info/ramp) exports WHITE
+                # factor -- Bayonetta GP_Hair Hairs1/2 authored
+                # brown/near-black (diffuse_color + socket
+                # default) shipped white. No texture upstream:
+                # unlink, solid authored color (diffuse_color
+                # when chromatic/dark, else socket default).
+                _def = [float(x) for x in bc.default_value[:3]]
+                if len(dc) >= 3 and not is_flat_grey(dc):
+                    color = tuple(float(x) for x in dc[:3]) + (1.0,)
+                elif not is_flat_grey(_def + [1.0]):
+                    color = tuple(_def) + (1.0,)
+                else:
+                    color = None
+                if color:
+                    for link in list(bc.links):
+                        mat.node_tree.links.remove(link)
+                    bc.default_value = color
+                    solids.append({"material": mat.name,
+                                   "was": "non-tex-chain",
+                                   "color": color})
+                    print("PREP-SOLID61 %s: non-tex Base Color "
+                          "chain -> solid authored %s (FIX 61)"
+                          % (mat.name,
+                             [round(c, 4) for c in color]))
             elif pick:
                 img = bpy.data.images.get(pick)
                 stats = image_pixel_stats(img) if img else None

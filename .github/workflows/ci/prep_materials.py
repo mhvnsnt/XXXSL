@@ -320,16 +320,16 @@ def normal_candidate(diffuse_name, image_names):
 
 
 ROLE_TOKENS = {
-    "roughness": {"r", "rh", "rough", "roughness", "gloss",
-                  "glossiness"},
+    "roughness": {"r", "rh", "rough", "roughness"},
     "normal": {"n", "nm", "norm", "normal", "normalmap"},
     "alpha": {"a", "alpha", "opacity", "transparent",
               "transparency"},
     "diffuse": {"d", "d2", "albedo", "basecolor", "base",
                 "diffuse", "color", "colour", "cm"},
-    "other": {"sss", "height", "bump", "displacement", "metallic",
+    "other": {"gloss", "glossiness", "sss", "height", "bump", "displacement", "metallic",
               "metallicity", "metalness", "specular", "specularity",
-              "translucency", "ao", "occlusion", "mask", "m", "emission",
+              "translucency", "ao", "occlusion", "mask", "m", "g", "glossmap",
+              "emission",
               "emissive", "cavity", "thickness", "sheen", "coat"},
 }
 # Capital single-letter suffix on a lowercase stem: ArmsR, HeadN,
@@ -857,6 +857,62 @@ def outfit_variant_plan(objects):
             "sets": sorted(numbered),
             "delete": sorted(delete),
             "kept_exempt": sorted(kept_exempt)}
+
+
+def trailing_outfit_variant_plan(objects):
+    """Pure (FIX 46): trailing-number wardrobe pack stacked
+    (Widowmaker kept_hidden_materialed: Bottom 1..7, Top
+    1..9, Widow Suit 1..3, Shoes/Stockings/Swimsuit...).
+    Locked preset exports hidden materialed meshes, so every
+    variant renders stacked. Per category keep the visible
+    variant, else default #1 (else lowest); delete other
+    numbered HIDDEN variants working copy. When a pack is
+    present (>=3 multi-variant categories) hidden singleton
+    outfit/accessory/weapon meshes are alternates too and
+    delete. Body/hair/skin/face/eye/teeth/lash/brow exempt.
+    Visible non-keepers keep (maker chose them). Returns
+    {categories, keepers, delete, kept_exempt} or None."""
+    exempt_re = re.compile(
+        r"hair|body|skin|face|eye|teeth|tongue|lash|brow", re.I)
+    outfit_re = re.compile(
+        r"bottom|top|suit|shoe|stocking|swimsuit|lingerie|"
+        r"glove|bracelet|necklace|glasses|dress|skirt|pants|"
+        r"jacket|hat|helmet|weapon|gun|rifle|pistol|outfit|"
+        r"cloth|armor|boot|sock|bra|panty|bikini", re.I)
+    cats = {}
+    for o in objects:
+        m = re.match(r"^(.+?)[ _](\d+)(?:\s*\(.*\))?$",
+                     str(o["name"]))
+        if m and not exempt_re.search(o["name"]):
+            cats.setdefault(m.group(1).strip().lower(),
+                            []).append((int(m.group(2)), o))
+    multi = {k: v for k, v in cats.items() if len(v) >= 2}
+    if len(multi) < 3:
+        return None
+    keepers, delete, kept_exempt = {}, [], []
+    for cat, variants in sorted(multi.items()):
+        visible = [o for n, o in variants
+                   if not o.get("hide_render")]
+        if len(visible) == 1:
+            keeper = visible[0]["name"]
+        else:
+            keeper = sorted(variants)[0][1]["name"]
+        keepers[cat] = keeper
+        for n, o in variants:
+            if o["name"] != keeper and o.get("hide_render"):
+                delete.append(o["name"])
+    for o in objects:
+        name = o["name"]
+        if name in delete or not o.get("hide_render"):
+            continue
+        if exempt_re.search(name):
+            kept_exempt.append(name)
+        elif outfit_re.search(name) and \
+                not re.match(r"^.+?[ _]\d+(?:\s*\(.*\))?$", name):
+            delete.append(name)  # hidden singleton alternate
+    return {"categories": sorted(multi), "keepers": keepers,
+            "delete": sorted(set(delete)),
+            "kept_exempt": sorted(set(kept_exempt))}
 
 
 def remaining_hair_violations(object_names, plan):
@@ -3952,6 +4008,35 @@ def main(argv):
             bpy.data.objects.remove(ob, do_unlink=True)
             print("PREP-OUTFIT44 %r object DELETED from "
                   "working copy (variant set; children "
+                  "reparented %s; source untouched)"
+                  % (name, children))
+    # FIX 46: trailing-number wardrobe pack (Widowmaker
+    # Bottom/Top/Suit numbered hidden variants stack).
+    trail_plan = trailing_outfit_variant_plan(
+        [{"name": ob.name,
+          "hide_render": bool(ob.hide_render)}
+         for ob in bpy.data.objects if ob.type == "MESH"])
+    report["trailing_outfit_variants"] = trail_plan
+    if trail_plan:
+        print("PREP-OUTFIT46 census categories=%s keepers=%s "
+              "delete=%s kept_exempt=%s (FIX 46)"
+              % (trail_plan["categories"], trail_plan["keepers"],
+                 trail_plan["delete"],
+                 trail_plan["kept_exempt"]))
+        for name in trail_plan["delete"]:
+            ob = bpy.data.objects[name]
+            children = [c.name for c in ob.children]
+            for child in list(ob.children):
+                mw = child.matrix_world.copy()
+                child.parent = None
+                child.matrix_world = mw
+            try:
+                ob.data.use_fake_user = True
+            except Exception:  # noqa: BLE001
+                pass
+            bpy.data.objects.remove(ob, do_unlink=True)
+            print("PREP-OUTFIT46 %r object DELETED from "
+                  "working copy (wardrobe variant; children "
                   "reparented %s; source untouched)"
                   % (name, children))
     # FIX 34: proxy/hidden-overlay removal BEFORE census,

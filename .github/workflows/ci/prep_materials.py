@@ -22,6 +22,9 @@
 # Repair doctrine (boss law: never degrade source, never loosen
 # gate): working copy only, source blend never saved, NOTHING is
 # deleted — original chain nodes stay in the tree, disconnected.
+# FIX 20 exception: a duplicate hair variant's non-keeper OBJECT
+# is deleted in the working copy (mesh datablock kept, fake user)
+# because hide+unlink still exported both hairs (solo #6).
 # The exact same image datablock the inventory picks for a slot is
 # re-wired DIRECT into that slot, so the exporter carries the exact
 # texture. Every repair and every clamp is printed + JSON-reported.
@@ -665,6 +668,53 @@ def grey_fix_decision(has_texture, base_color, diffuse_color):
     return ("fail", None)
 
 
+def hair_deletion_plan(objects):
+    """Pure (FIX 20): [{stem, keeper, delete:[names]}] for
+    duplicate hair variant groups. Solo #6 proved hide+unlink
+    does NOT stop the locked preset (no use_selection /
+    use_visible / use_renderable / use_active_collection in
+    export_preset_locked.json -> exporter defaults gather
+    every object), so the non-keeper OBJECT is deleted in
+    the working copy; source blend is never saved."""
+    plan = []
+    for stem, group in duplicate_hair_groups(objects).items():
+        keeper = choose_hair_keeper(group)
+        plan.append({"stem": stem, "keeper": keeper,
+                     "delete": [o["name"] for o in group
+                                if o["name"] != keeper]})
+    return plan
+
+
+def remaining_hair_violations(object_names, plan):
+    """Pure (FIX 20): after deletion exactly the keeper of
+    each duplicate stem may remain. Returns loud strings."""
+    names = list(object_names)
+    out = []
+    for item in plan:
+        left = [n for n in names
+                if hair_variant_stem(n) == item["stem"]]
+        if left != [item["keeper"]]:
+            out.append("%s: hair objects remaining %s, want "
+                       "exactly [%r]" % (item["stem"], left,
+                                         item["keeper"]))
+    return out
+
+
+def grey_sweep_verdict(rows):
+    """Pure (FIX 20): rows = [{name, faces, grey_spots:[str]}]
+    for EVERY material incl. duplicates/unused/no-Principled.
+    A grey spot on a material with faces will export as a
+    flat 0.8 baseColorFactor (solo #6: 2/32) -> fatal, named.
+    Zero-face/unused grey cannot export -> named warning.
+    Returns (fatal_names, warning_names)."""
+    fatal, warning = [], []
+    for r in rows:
+        if not r.get("grey_spots"):
+            continue
+        (fatal if r.get("faces") else warning).append(r["name"])
+    return sorted(set(fatal)), sorted(set(warning))
+
+
 def _node_key(node):
     # bpy returns a fresh Python wrapper per access; the
     # underlying datablock pointer is the stable identity.
@@ -1163,6 +1213,124 @@ def apply_grey_fix(mat, principleds, entry, failures):
                 "no authored diffuse_color; prep FAILS "
                 "loud naming this material (solo #1)")
 
+
+
+def collect_principleds(tree):
+    """Every Principled in a material tree incl. inside node
+    GROUPS (FIX 20). repair_material's top-level list misses
+    group-internal Principleds; the exporter can still read
+    a group shader, so the grey sweep must see them."""
+    out, seen_trees, seen_nodes = [], set(), set()
+    stack = [tree] if tree is not None else []
+    while stack:
+        t = stack.pop()
+        if t is None or _node_key(t) in seen_trees:
+            continue
+        seen_trees.add(_node_key(t))
+        for node in t.nodes:
+            if node.type == "BSDF_PRINCIPLED" and \
+                    _node_key(node) not in seen_nodes:
+                seen_nodes.add(_node_key(node))
+                out.append(node)
+            if node.type == "GROUP" and \
+                    getattr(node, "node_tree", None):
+                stack.append(node.node_tree)
+    return out
+
+
+def material_grey_spots(mat):
+    """FIX 20: every flat-0.8-grey spot that can become an
+    exported baseColorFactor: Principled Base Color defaults
+    (incl. group-internal), and diffuse_color when there is
+    NO Principled at all (exporter fallback factor — the
+    solo #6 survivors: no-Principled/no-diffuse materials
+    early-returned before apply_grey_fix ever ran)."""
+    spots = []
+    tree = getattr(mat, "node_tree", None) \
+        if getattr(mat, "use_nodes", False) else None
+    principleds = collect_principleds(tree)
+    for pr in principleds:
+        bc = pr.inputs.get("Base Color") \
+            if hasattr(pr.inputs, "get") else None
+        if bc is not None and is_flat_grey(list(bc.default_value)):
+            spots.append("Principled %r Base Color flat 0.8 grey"
+                         % getattr(pr, "name", "?"))
+    if not principleds and is_flat_grey(
+            list(getattr(mat, "diffuse_color", []) or [])):
+        spots.append("diffuse_color flat 0.8 grey, no Principled "
+                     "(exporter fallback factor)")
+    return spots
+
+
+def final_grey_sweep(materials, faces, report):
+    """FIX 20 final assert, after ALL repairs, before save:
+    re-apply the grey repair to EVERY material (duplicates,
+    unused, group-internal Principleds, no-node-tree,
+    no-Principled), sync diffuse_color, then assert no
+    flat-0.8 unauthored spot remains on any material with
+    faces. Loud PREP-GREY line per material touched/left.
+    Returns fatal names (prep exit 3)."""
+    rows = []
+    for mat in materials:
+        entry = {"material": mat.name, "repairs": []}
+        tree = getattr(mat, "node_tree", None) \
+            if getattr(mat, "use_nodes", False) else None
+        principleds = collect_principleds(tree)
+        if principleds:
+            apply_grey_fix(mat, principleds, entry,
+                           report.setdefault("grey_failures", []))
+        elif is_flat_grey(list(getattr(mat, "diffuse_color",
+                                      []) or [])):
+            # No Principled: exporter falls back to
+            # diffuse_color as the factor. Tree maps present
+            # (alpha/normal/...) -> white is the neutral
+            # multiplier, no diffuse invented. No maps at
+            # all -> unauthored solid grey, fail loud named.
+            has_maps = bool(tree) and any(
+                walk_tex_nodes(n) for n in tree.nodes)
+            if has_maps:
+                mat.diffuse_color = (1.0, 1.0, 1.0, 1.0)
+                entry["repairs"].append(
+                    "diffuse_color flat 0.8 grey, no Principled "
+                    "-> white neutral factor (tree maps present, "
+                    "no diffuse invented; FIX 20)")
+            else:
+                report.setdefault("grey_failures",
+                                  []).append(mat.name)
+                entry["repairs"].append(
+                    "diffuse_color flat 0.8 grey, no Principled, "
+                    "no maps; prep FAILS loud naming this "
+                    "material (FIX 20)")
+        # Sync diffuse_color with a repaired Principled so no
+        # fallback path can resurrect the 0.8 factor.
+        if principleds and is_flat_grey(
+                list(getattr(mat, "diffuse_color", []) or [])):
+            bc = principleds[0].inputs.get("Base Color")
+            if bc is not None and not is_flat_grey(
+                    list(bc.default_value)):
+                mat.diffuse_color = tuple(bc.default_value)
+                entry["repairs"].append(
+                    "diffuse_color flat 0.8 grey synced to "
+                    "repaired Base Color %s (FIX 20)"
+                    % [round(c, 4) for c in bc.default_value])
+        spots = material_grey_spots(mat)
+        rows.append({"name": mat.name,
+                     "faces": faces.get(mat.name, 0),
+                     "grey_spots": spots})
+        for line in entry["repairs"]:
+            print("PREP-GREY %s: %s" % (mat.name, line))
+        if spots:
+            print("PREP-GREY %s: STILL GREY %s (faces=%d)"
+                  % (mat.name, spots, faces.get(mat.name, 0)))
+    fatal, warning = grey_sweep_verdict(rows)
+    report["grey_sweep"] = {"fatal": fatal, "warning": warning,
+                            "rows": [r for r in rows
+                                     if r["grey_spots"]]}
+    for name in warning:
+        print("PREP-GREY %s: grey remains but zero faces; "
+              "exporter skips it, named not fatal (FIX 20)"
+              % name)
+    return fatal
 
 
 def repair_material(mat, report, used=True, faces=None):
@@ -1849,9 +2017,58 @@ def main(argv):
     out_blend = argv[0]
     report_path = argv[1] if len(argv) > 1 else None
     report = {"materials": [], "census": []}
-    # Census: faces per material + object visibility, so an absent
-    # material (mouth cavity class) is explained, not guessed:
-    # exporter skips materials assigned to zero polygons.
+    # Duplicate hair variants (solo #1/#6, FIX 20): exactly
+    # one may render/export. Keeper by source visibility, tie
+    # to "- Default". Solo #6 proved hide+unlink is NOT
+    # enough: the locked preset carries no use_selection /
+    # use_visible / use_renderable / use_active_collection,
+    # so exporter defaults gather the hidden/unlinked object
+    # anyway (both hairs exported in the 885,408,020 B GLB).
+    # The non-keeper OBJECT is therefore DELETED in the
+    # working copy (mesh datablock kept, fake user; source
+    # blend never saved, source untouched). Children keep
+    # their world transform and are named. Assert: exactly
+    # the keeper remains per duplicate stem, else exit 3.
+    hair_objs = [{"name": ob.name,
+                  "hide_render": bool(ob.hide_render),
+                  "hide_viewport": bool(ob.hide_viewport)}
+                 for ob in bpy.data.objects
+                 if ob.type == "MESH"]
+    report["hair_variants"] = []
+    hair_plan = hair_deletion_plan(hair_objs)
+    for item in hair_plan:
+        for name in item["delete"]:
+            ob = bpy.data.objects[name]
+            children = [c.name for c in ob.children]
+            for child in list(ob.children):
+                mw = child.matrix_world.copy()
+                child.parent = None
+                child.matrix_world = mw
+            try:
+                ob.data.use_fake_user = True
+            except Exception:  # noqa: BLE001
+                pass
+            bpy.data.objects.remove(ob, do_unlink=True)
+            report["hair_variants"].append({
+                "stem": item["stem"], "keeper": item["keeper"],
+                "deleted_object": name,
+                "children_reparented": children})
+            print("PREP-HAIR %s: keeper %r; %r object DELETED "
+                  "from working copy (mesh datablock kept, "
+                  "fake user; children reparented %s; source "
+                  "untouched; FIX 20)"
+                  % (item["stem"], item["keeper"], name,
+                     children))
+    report["hair_failures"] = remaining_hair_violations(
+        [ob.name for ob in bpy.data.objects if ob.type == "MESH"],
+        hair_plan)
+    for msg in report["hair_failures"]:
+        print("PREP-HAIR FAIL: " + msg)
+    # Census AFTER hair deletion: faces per material + object
+    # visibility, so an absent material (mouth cavity class)
+    # is explained, not guessed: exporter skips materials
+    # assigned to zero polygons, and the deleted hair
+    # variant's materials no longer count as used.
     faces = {}
     for ob in bpy.data.objects:
         if ob.type != "MESH":
@@ -1863,41 +2080,6 @@ def main(argv):
                 name = slot_mats[poly.material_index]
                 if name:
                     faces[name] = faces.get(name, 0) + 1
-    # Duplicate hair variants (solo #1): exactly one may
-    # render/export. Keeper by source visibility, tie to
-    # "- Default"; non-keeper hidden + unlinked from
-    # scene collections in the working copy (datablock
-    # kept, fake user; locked preset lacks use_renderable
-    # so hiding alone would still export both).
-    hair_objs = [{"name": ob.name,
-                  "hide_render": bool(ob.hide_render),
-                  "hide_viewport": bool(ob.hide_viewport)}
-                 for ob in bpy.data.objects
-                 if ob.type == "MESH"]
-    report["hair_variants"] = []
-    for stem, group in duplicate_hair_groups(hair_objs).items():
-        keeper = choose_hair_keeper(group)
-        for o in group:
-            if o["name"] == keeper:
-                continue
-            ob = bpy.data.objects[o["name"]]
-            ob.hide_render = True
-            ob.hide_viewport = True
-            try:
-                ob.data.use_fake_user = True
-            except Exception:  # noqa: BLE001
-                pass
-            for coll in list(ob.users_collection):
-                coll.objects.unlink(ob)
-            report["hair_variants"].append({
-                "stem": stem, "keeper": keeper,
-                "hidden_unlinked": o["name"],
-                "source_hide_render": o["hide_render"],
-                "source_hide_viewport": o["hide_viewport"]})
-            print("PREP-HAIR %s: keeper %r; %r hidden + "
-                  "unlinked from scene (working copy only, "
-                  "datablock kept; solo #1)"
-                  % (stem, keeper, o["name"]))
     used_mats = {}
     for ob in bpy.data.objects:
         if ob.type != "MESH":
@@ -1981,6 +2163,10 @@ def main(argv):
     report["basecolor_tiled_incomplete"] = [
         {"material": m, "image": i, "missing_tiles": t}
         for m, i, t in bc_tiled]
+    # FIX 20 final grey sweep + assert (every material incl.
+    # duplicates/unused/group/no-Principled), before save.
+    grey_fatal = final_grey_sweep(list(bpy.data.materials),
+                                  faces, report)
     bpy.ops.wm.save_as_mainfile(filepath=out_blend)
     n_rep = sum(len(m["repairs"]) for m in report["materials"])
     n_clamp = sum(len(m["clamps"]) for m in report["materials"])
@@ -2003,11 +2189,37 @@ def main(argv):
         for name in unreached_fail:
             print("  " + name)
         return 3
-    if report.get("grey_failures"):
+    if report.get("hair_failures"):
+        print("FAIL: duplicate hair variant(s) remain after "
+              "deletion (FIX 20); exactly one hair object per "
+              "stem may export:")
+        for msg in report["hair_failures"]:
+            print("  " + msg)
+        return 3
+    if grey_fatal:
+        print("FAIL: flat 0.8-grey spot(s) remain on material(s) "
+              "with faces after final sweep (FIX 20); they "
+              "would export as grey baseColorFactor:")
+        for name in grey_fatal:
+            print("  " + name)
+        return 3
+    # Grey failures are fatal only where faces exist (the
+    # material would export); zero-face/unused grey is named
+    # warning — exporter skips it, defect gate cannot see it
+    # (FIX 20 verdict alignment, shipped gate unchanged).
+    grey_fail_fatal = sorted({n for n in
+                              report.get("grey_failures", [])
+                              if faces.get(n, 0)})
+    for name in sorted({n for n in
+                        report.get("grey_failures", [])
+                        if not faces.get(n, 0)}):
+        print("PREP-GREY %s: unauthored grey but zero faces; "
+              "named not fatal (FIX 20)" % name)
+    if grey_fail_fatal:
         print("FAIL: flat 0.8-grey material(s) with no "
               "texture and no authored color (solo #1); "
               "identify/wire diffuse or authored factor:")
-        for name in sorted(set(report["grey_failures"])):
+        for name in grey_fail_fatal:
             print("  " + name)
         return 3
     if udim_failures:

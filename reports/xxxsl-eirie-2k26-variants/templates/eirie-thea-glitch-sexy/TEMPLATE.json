@@ -1,0 +1,20 @@
+{
+  "template_id": "eirie_2k26_thea_glitch_sexy_variant",
+  "label": "Eirie - WWE 2K26 Thea Hail set - GLITCH SEXY variant (bra top not fully on)",
+  "looks_like": "Exactly as shown 2026-12-15: brassiere cups sit high, bottom band above the bust apex, lower bust exposed under the top; brief + fishnet tights, wristbands, boots. User verdict: sexy option to wear the bra/top like that, not fully on, save and label as it looks, not as flush as Dani's.",
+  "character": "Eirie (approved look: tpl_body_eirie + tpl_face_nanami, red hair)",
+  "source_parts": "Actual extracted WWE 2K26 Thea Hail brassiere/tights/l_wrist/r_wrist/shoes (33-part set), tight-fit v2",
+  "status": "saved_variant_template_selectable",
+  "paired_variant": "eirie_2k26_thea_flush_fully_on (flush fully-on version, same set)",
+  "files": {
+    "fitted_glb": "eirie_2k26_thea_fitted_glitch_sexy.glb",
+    "fitted_sha256": "5442bdf98e403a4ab93a88175da66e388a66f97d9a3e106716079446da3c9c5a",
+    "body_hide_glb": "eirie_body_hide_glitch_sexy.glb",
+    "body_hide_sha256": "389bd9411eddc5b7d628adee3665b90bbc3e77b4a1a6798a88876557349f63d9",
+    "byte_identical_to": "xxxsl-2k26-tight-fit-v2/godot-proof/models/eirie_2k26_thea_fitted.glb + eirie_body_hide.glb"
+  },
+  "proof_captures": ["../../captures/eirie-glitch-sexy-front.png", "../../captures/eirie-glitch-sexy-torso-close.png", "../../captures/eirie-glitch-sexy-legs-close.png"],
+  "known_defects_kept_by_design": ["bra top not fully on / lower bust exposed (the look itself)"],
+  "known_defects_not_part_of_look": ["fishnet skin patches poking through on thighs in v2 (fixed in flush variant bottoms; glitch template preserved byte-identical as ordered)"],
+  "wiring_notes": "Bind-name remap required in spawn wiring (Godot GLTF empty bind names); grounding law gate applies."
+}

@@ -2254,17 +2254,26 @@ def apply_skin_uv(mat, tree, principleds, entry):
 
 
 
-def color_attr_decision(name, referenced_names):
-    """Pure (FIX 29): a color attribute no material node
-    tree references (ShaderNodeVertexColor layer_name)
-    still exports as glTF COLOR_0, and Godot multiplies
-    COLOR_0 into albedo -- sharp white/pink splotches on
-    skin that no diffuse/UV/PBR fix can change (solo
-    #7-#12 identical through FIX 22-28; integer tile
-    offsets under REPEAT wrapping are no-ops, and the
-    single-layer FIX 26 also changed nothing). Such an
-    attribute is removed in the WORKING COPY only
-    (source never saved). Referenced attributes keep."""
+def color_attr_decision(name, referenced_names,
+                        mesh_has_skin=False):
+    """Pure (FIX 29/30): a color attribute exports as
+    glTF COLOR_0 (and COLOR_1) on EVERY primitive of
+    its mesh, and Godot multiplies COLOR_0 into albedo
+    -- sharp white/pink splotches no diffuse/UV/PBR
+    fix can change (solo #7-#12 identical). FIX 29
+    kept referenced attributes; export #29 proved
+    GenitalsColor IS referenced (genitals material)
+    yet stats mean RGB 0.059 min 0 max 1 and GLB
+    Genesis9.001 carried COLOR_0+COLOR_1 on all skin
+    primitives -- the reference scopes it to one
+    material in Blender, the export does not. So on
+    a mesh carrying any skin material, color
+    attributes are removed in the WORKING COPY only
+    regardless of reference (genitals diffuse texture
+    remains wired; source never saved). Non-skin
+    meshes: unreferenced removed, referenced kept."""
+    if mesh_has_skin:
+        return "remove-working-copy"
     return "keep" if name in (referenced_names or set()) \
         else "remove-working-copy"
 
@@ -2340,7 +2349,10 @@ def mesh_census_and_color_fix(report):
                 stats = color_buffer_stats(buf)
             except Exception as exc:  # noqa: BLE001
                 stats = "stats-failed:%r" % exc
-            decision = color_attr_decision(ca.name, refs)
+            has_skin = any(skin_material(n)
+                           for n in slot_names if n)
+            decision = color_attr_decision(
+                ca.name, refs, mesh_has_skin=has_skin)
             cas.append({"name": ca.name,
                         "domain": getattr(ca, "domain", None),
                         "data_type": getattr(
@@ -2350,12 +2362,14 @@ def mesh_census_and_color_fix(report):
             if decision == "remove-working-copy":
                 ca_name = ca.name
                 mesh.color_attributes.remove(ca)
-                print("PREP-MESH29 %s: color attribute %r "
-                      "unreferenced by any material; "
-                      "REMOVED in working copy (would "
-                      "export COLOR_0 multiplied into "
-                      "albedo by Godot; source untouched)"
-                      % (ob.name, ca_name))
+                print("PREP-MESH30 %s: color attribute %r "
+                      "REMOVED in working copy (skin mesh=%s "
+                      "referenced=%s; exports COLOR_0/COLOR_1 "
+                      "on every primitive, Godot multiplies "
+                      "into albedo; diffuse textures remain; "
+                      "source untouched)"
+                      % (ob.name, ca_name, has_skin,
+                         ca_name in refs))
         row = {"object": ob.name, "mesh": mesh.name,
                "slots": slot_names, "faces_by_slot": faces,
                "hide_render": bool(ob.hide_render),

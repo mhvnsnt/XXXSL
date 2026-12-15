@@ -30,3 +30,19 @@
   locked preset). Then: gate_glb PASS, defect gate add "shadowheart",
   solo proof, character package + roster/stats/attire wiring, registry
   export proof. Nude route must be proven before she counts (league rule).
+
+## Export proof — LANDED 2026-12-14 (run #17, gate PASS)
+- GLB 884,935,224 B, SHA-256
+  `5a19789b888e834e70bbd5d53983c14861a39ef4e121597f1801ae91bc82c7ff`
+- 517 joints (516 source bones), 3,486 morph targets == source
+  shape keys, 23 meshes, Khronos validator 0 errors.
+- Solid-color materials named (no diffuse in source, none invented):
+  bra-1, edge-3, lace-1, panties-1, stockings_garters-2,
+  stockings_nylon-2, strap-1, tear-1.
+- Chunks on main 9c3a69d:
+  `source_chunks/builds/siren_league_game/models/shadowheart.glb.parts/`
+  MANIFEST.json + part000–part044; manifests
+  `builds/siren_league_game/models/manifests/shadowheart.{gate,source}.json`.
+- STILL OWED before in-game count (8/242): solo proof + frame review,
+  attire piece census, stats assignment. Baker BANNED all games
+  2026-12-14 18:31 CST — never re-add.

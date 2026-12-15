@@ -127,6 +127,27 @@
 # output chain left disconnected, loud. Bra/panties/tear
 # still ship no diffuse map: left solid-color, loud — gate
 # decision separate, diffuse never invented.
+#
+# DUPLICATE HEAD / FILE-WIDE STEM CANDIDATES (Shadowheart run
+# #12, 2026-12-14): solid-color census worked (8 named);
+# gate FAIL only shadowheart head diffuse=lips (source headd)
+# + normal=lips (source headn), validator 0 errors. The head
+# duplicate keeps escaping prep: candidate pools were TREE-ONLY
+# (HeadD/HeadN live in the sibling Head material's tree / as
+# datablocks, the duplicate's own tree carries Lips + makeup,
+# so choose_* returned Lips itself and rescue never fired),
+# prep only iterated mesh-slot materials, and the output guard
+# accepted a reached Principled whose pick was overlay Lips.
+# Gate norm_mat also collapses 'Shadowheart Head' /
+# 'Head.001' / case variants to one identity, so EVERY
+# duplicate must carry the stem maps. Fixes: prep iterates
+# ALL materials incl. duplicates/unused (loud duplicate-name
+# census); diffuse/normal rescue falls back to a file-wide
+# stem-matched datablock (HeadD/HeadN) when the current pick
+# is overlay/non-role/missing; output rewires to a stem/
+# non-overlay Principled over an overlay-pick reached one;
+# loud PREP-SLOTS line + entry["slots"] per material proves
+# every duplicate's final picks next run. Gate unchanged.
 import json
 import os
 import re
@@ -463,6 +484,51 @@ def no_diffuse_evidence(tree_names, all_image_names=()):
             "class": "solid/alpha-only, no diffuse map in source"}
 
 
+def file_wide_stem_candidate(names, material_name, role):
+    """Pure (run #12): stem-matched diffuse/normal datablock
+    anywhere in the file — HeadD/HeadN for a duplicate Head
+    material whose own tree carries only Lips + makeup.
+    Attached lowercase forms (headd/headn, unknown class)
+    count by trailing role letter; overlay never qualifies."""
+    want_letter = "d" if role == "diffuse" else "n"
+    best, best_score = None, None
+    for idx, name in enumerate(names):
+        if _is_overlay(name):
+            continue
+        if not name_stem_matches(name, material_name):
+            continue
+        cls = classify_map_role(name)
+        core = _stem_core(name)
+        if cls == role:
+            rank = 2
+        elif cls == "unknown" and core.endswith(want_letter):
+            rank = 1
+        else:
+            continue
+        score = (rank, -idx)
+        if best_score is None or score > best_score:
+            best, best_score = name, score
+    return best
+
+
+def normalized_material_name(name):
+    """Pure: gate norm_mat identity (lowercase, .001 duplicate
+    suffix stripped) — duplicates collapsing to one gate
+    identity must ALL carry the stem maps (run #12)."""
+    n = re.sub(r"\.\d{3}$", "", str(name or "").strip())
+    return n.lower()
+
+
+def duplicate_material_groups(names):
+    """Pure: {normalized: [exact names]} for collisions."""
+    groups = {}
+    for n in names:
+        groups.setdefault(normalized_material_name(n),
+                          []).append(n)
+    return {k: sorted(v) for k, v in sorted(groups.items())
+            if len(v) > 1}
+
+
 def walk_tex_nodes(node):
     out, visited, stack = [], set(), [node]
     while stack:
@@ -597,10 +663,42 @@ def _principled_has_basecolor(pr):
     return bool(inp is not None and inp.links)
 
 
-def repair_material(mat, report):
-    entry = {"material": mat.name, "repairs": [], "clamps": []}
+def slot_report(mat, principleds):
+    """Loud per-material final picks (run #12): every duplicate
+    head material proves its diffuse/normal + output reach."""
+    tree = mat.node_tree
+    reached = output_reached_principleds(tree) if tree else []
+    slots = []
+    for i, pr in enumerate(principleds):
+        base, _t, _h = slot_pick(pr, "Base Color")
+        normal, _t, _h = slot_pick(pr, "Normal")
+        alpha, _t, _h = slot_pick(pr, "Alpha")
+        slots.append({
+            "principled": i,
+            "label": getattr(pr, "label", "") or
+                     getattr(pr, "name", ""),
+            "base_color": base, "normal": normal,
+            "alpha": alpha,
+            "output_reached": any(pr is r for r in reached)})
+    if slots:
+        for s in slots:
+            print("PREP-SLOTS %s: principled[%d] base=%s "
+                  "normal=%s alpha=%s output_reached=%s"
+                  % (mat.name, s["principled"], s["base_color"],
+                     s["normal"], s["alpha"],
+                     s["output_reached"]))
+    else:
+        print("PREP-SLOTS %s: no Principled" % mat.name)
+    return slots
+
+
+def repair_material(mat, report, used=True, faces=None):
+    entry = {"material": mat.name, "repairs": [], "clamps": [],
+             "used_by_mesh_slots": bool(used), "faces": faces,
+             "slots": []}
     if not mat.use_nodes or mat.node_tree is None:
         entry["note"] = "no node tree; left as authored"
+        print("PREP-SLOTS %s: no node tree" % mat.name)
         report["materials"].append(entry)
         return
     tree = mat.node_tree
@@ -631,15 +729,24 @@ def repair_material(mat, report):
                 tex_by_name.setdefault(tn.image.name, tn)
         wirable_names = [n for n in tex_by_name
                          if wirable(n, entry, "Base Color")]
+        # Run #12: duplicate tree may carry only overlay makeup
+        # (Lips); stem diffuse datablock file-wide still wires.
+        _file_cand = file_wide_stem_candidate(
+            [i.name for i in bpy.data.images], mat.name,
+            "diffuse")
+        if _file_cand and _file_cand not in wirable_names and \
+                wirable(_file_cand, entry, "Base Color"):
+            wirable_names.append(_file_cand)
         diffuse_name = choose_diffuse_candidate(wirable_names,
                                                 mat.name)
         outputs = [n for n in tree.nodes
                    if n.type == "OUTPUT_MATERIAL"]
         if diffuse_name and outputs:
-            src = tex_by_name[diffuse_name]
+            src = tex_by_name.get(diffuse_name)
             pr = tree.nodes.new("ShaderNodeBsdfPrincipled")
             pr.label = "XXXSL prep Principled (exporter-readable)"
-            tex = new_tex_node(tree, src.image, src)
+            tex = new_tex_node(
+                tree, bpy.data.images[diffuse_name], src)
             tree.links.new(tex.outputs["Color"],
                            pr.inputs["Base Color"])
             if "Alpha" in tex.outputs:
@@ -664,6 +771,7 @@ def repair_material(mat, report):
                 "NOT invented (run #8 guard)"
                 % {n: classify_map_role(n)
                    for n in wirable_names})
+            entry["slots"] = slot_report(mat, [])
             report["materials"].append(entry)
             for line in entry["repairs"]:
                 print("PREP %s: %s" % (mat.name, line))
@@ -723,6 +831,28 @@ def repair_material(mat, report):
             # stem-matched candidate (headd~head) beats a
             # non-stem pick (Lips) — exact stem equality in
             # fix 8 let both survive.
+            # Run #12 duplicate Head: tree pool returns the
+            # overlay pick itself (Lips) or nothing, while the
+            # stem diffuse (HeadD/headd) sits in the sibling
+            # duplicate's tree / as a datablock. File-wide stem
+            # candidate joins the pool whenever the current
+            # pick is overlay/non-diffuse/missing.
+            if not name or _is_overlay(name) or \
+                    classify_map_role(name) not in (
+                        "diffuse", "unknown") or \
+                    candidate in (None, name):
+                _file_cand = file_wide_stem_candidate(
+                    [i.name for i in bpy.data.images], mat.name,
+                    "diffuse")
+                if _file_cand and _file_cand not in pool:
+                    pool.append(_file_cand)
+                    candidate = choose_diffuse_candidate(
+                        pool, mat.name)
+                    while candidate and not wirable(
+                            candidate, entry, "Base Color"):
+                        pool.remove(candidate)
+                        candidate = choose_diffuse_candidate(
+                            pool, mat.name)
             if not candidate:
                 # Run #11 lash-1: diffuse datablock paired with
                 # the tree's alpha map but no node in this tree.
@@ -794,6 +924,22 @@ def repair_material(mat, report):
                         pool.setdefault(tn.image.name, tn)
                 candidate = choose_normal_candidate(
                     list(pool), mat.name, diffuse)
+                # Run #12: headn may live only in the sibling
+                # duplicate / as datablock; tree pool alone
+                # returned Lips/nothing and replacement died.
+                _cur = ok_name or name
+                if not _cur or _is_overlay(_cur) or \
+                        classify_map_role(_cur) not in (
+                            "normal", "unknown") or \
+                        candidate in (None, _cur):
+                    _file_cand = file_wide_stem_candidate(
+                        [i.name for i in bpy.data.images],
+                        mat.name, "normal")
+                    if _file_cand and _file_cand not in pool:
+                        pool[_file_cand] = None
+                        candidate = choose_normal_candidate(
+                            list(pool), mat.name, diffuse) \
+                            or _file_cand
                 current = ok_name or name
                 if candidate and normal_replace_needed(
                         current, candidate, mat.name, diffuse):
@@ -824,6 +970,11 @@ def repair_material(mat, report):
                         pool.setdefault(tn.image.name, tn)
                 name = choose_normal_candidate(
                     list(pool), mat.name, diffuse)
+                if not name:
+                    # Run #12 file-wide stem normal datablock.
+                    name = file_wide_stem_candidate(
+                        [i.name for i in bpy.data.images],
+                        mat.name, "normal")
                 tex = pool.get(name) if name else None
             if not name or not wirable(name, entry, slot):
                 continue
@@ -864,12 +1015,27 @@ def repair_material(mat, report):
                and n.inputs.get("Surface") is not None]
     if outputs and principleds:
         reached = output_reached_principleds(tree)
-        best = next((p for p in principleds
+
+        def _pick_good(p):
+            pick, _t, _h = slot_pick(p, "Base Color")
+            return bool(pick) and not _is_overlay(pick) and \
+                classify_map_role(pick) in ("diffuse", "unknown")
+
+        # Run #12: prefer stem-matched/non-overlay pick; a
+        # reached Principled carrying overlay Lips must not
+        # shadow a repaired stem-diffuse Principled.
+        best = next((p for p in principleds if _pick_good(p)
+                     and name_stem_matches(
+                         slot_pick(p, "Base Color")[0], mat.name)),
+                    None) or next(
+                    (p for p in principleds if _pick_good(p)),
+                    None) or next(
+                    (p for p in principleds
                      if _principled_has_basecolor(p)),
                     principleds[0])
         if not reached or (best not in reached and
-                           _principled_has_basecolor(best) and
-                           not any(_principled_has_basecolor(p)
+                           _pick_good(best) and
+                           not any(_pick_good(p)
                                    for p in reached)):
             tree.links.new(best.outputs["BSDF"],
                            outputs[0].inputs["Surface"])
@@ -905,6 +1071,7 @@ def repair_material(mat, report):
     except Exception as e:  # noqa: BLE001 - loud, not fatal
         entry["repairs"].append(
             "WARNING census stamp failed: %r" % (e,))
+    entry["slots"] = slot_report(mat, principleds)
     report["materials"].append(entry)
     for line in entry["repairs"] + entry["clamps"]:
         print("PREP %s: %s" % (mat.name, line))
@@ -1278,8 +1445,24 @@ def main(argv):
         list(bpy.data.images), used_image_names(bpy.data.objects),
         unpack_root, bpy.path.abspath)
     report["udim"] = udim_rep
-    for name in sorted(used_mats):
-        repair_material(used_mats[name], report)
+    # Run #12: iterate ALL materials incl. duplicates/unused —
+    # gate norm_mat collapses Head / Head.001 / case variants
+    # to one identity, so a duplicate prep never visited can
+    # be the export material the gate reads (Lips head).
+    all_mats = list(bpy.data.materials)
+    dup_groups = duplicate_material_groups(
+        [m.name for m in all_mats])
+    report["duplicate_material_names"] = dup_groups
+    for norm, exact in dup_groups.items():
+        print("PREP-DUPLICATE %s: %s (one gate identity; "
+              "every duplicate repaired + slot-reported)"
+              % (norm, exact))
+    for mat in sorted(all_mats,
+                      key=lambda m: (m.name not in used_mats,
+                                     m.name)):
+        repair_material(mat, report,
+                        used=mat.name in used_mats,
+                        faces=faces.get(mat.name, 0))
     # Final assert: no packed UDIM may reach the exporter.
     for name in packed_udim_remaining(bpy.data.images):
         msg = "%s: still packed UDIM after prep" % name

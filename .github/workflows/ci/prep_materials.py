@@ -1182,28 +1182,128 @@ def apply_alpha_mask(mat, principleds, entry):
     entry["alpha_mask"] = True
 
 
+def _sock_items(socks):
+    """[(name, socket)] for bpy socket collections AND the
+    plain dicts the unit-test fakes use."""
+    if socks is None:
+        return []
+    if isinstance(socks, dict):
+        return list(socks.items())
+    return [(getattr(s, "name", "?"), s) for s in socks]
+
+
+def _color_default(sock):
+    try:
+        v = list(sock.default_value)
+    except Exception:  # noqa: BLE001 - no color default
+        return None
+    if len(v) >= 3 and all(isinstance(x, (int, float))
+                           for x in v[:3]):
+        return v
+    return None
+
+
+def base_color_chain_sockets(pr):
+    """FIX 21: every color-default socket UPSTREAM of a
+    Principled Base Color that the Khronos exporter can read
+    as baseColorFactor instead of the Principled default:
+    Mix B/Color2 (multiply factor), RGB node output, AO
+    Color, group-node inputs, group-internal chain inputs.
+    Export #20 proof: Bra-1.002/Edge-3.001 Base Color was
+    LINKED (chain, no diffuse texture), prep whitened only
+    the Principled default, exporter read the upstream 0.8
+    and gate failed grey 2/32 with meshes=22/hair fixed.
+    When Base Color is linked the Principled default_value
+    is NOT the factor source. Returns [{label, socket}]."""
+    bc = pr.inputs.get("Base Color") \
+        if hasattr(pr.inputs, "get") else None
+    out, visited = [], set()
+    stack = [link.from_node for link in (bc.links or [])] \
+        if bc is not None else []
+    while stack:
+        nd = stack.pop()
+        if nd is None or _node_key(nd) in visited:
+            continue
+        visited.add(_node_key(nd))
+        if nd.type == "RGB":
+            for name, sock in _sock_items(
+                    getattr(nd, "outputs", None)):
+                if _color_default(sock) is not None:
+                    out.append({"label": "RGB %r output %r"
+                                % (nd.name, name),
+                                "socket": sock})
+        for name, sock in _sock_items(getattr(nd, "inputs",
+                                              None)):
+            if not getattr(sock, "links", None) and \
+                    _color_default(sock) is not None:
+                out.append({"label": "%s %r input %r"
+                            % (nd.type, nd.name, name),
+                            "socket": sock})
+            for link in getattr(sock, "links", None) or []:
+                stack.append(link.from_node)
+        if nd.type == "GROUP" and getattr(nd, "node_tree",
+                                          None):
+            stack.extend(nd.node_tree.nodes)
+    return out
+
+
+def chain_grey_sockets(pr):
+    return [s for s in base_color_chain_sockets(pr)
+            if is_flat_grey(_color_default(s["socket"]))]
+
+
 def apply_grey_fix(mat, principleds, entry, failures):
-    """Flat 0.8-grey Base Color: identify by name, repair
-    per grey_fix_decision, fail loud when unauthored and
-    no authored color exists anywhere on the material."""
+    """Flat 0.8-grey factor, EVERY source (FIX 21):
+    Principled Base Color default, upstream chain color
+    defaults (Mix B/RGB/AO/group — the exporter factor
+    source when Base Color is linked, export #20
+    Bra/Edge), and diffuse_color sync. Repair per
+    grey_fix_decision; fail loud when unauthored and no
+    authored color exists anywhere on the material."""
     for pr in principleds:
         bc = pr.inputs.get("Base Color")
         if bc is None:
             continue
-        # Linked texture still exports default_value as
-        # baseColorFactor multiplier: 0.8 grey beside a
-        # link IS the defect-gate grey factor.
-        has_tex = bool(bc.links) or \
-            slot_pick(pr, "Base Color")[0] is not None
+        chain_grey = chain_grey_sockets(pr)
+        if not is_flat_grey(list(bc.default_value)) and \
+                not chain_grey:
+            continue
+        # A diffuse TEXTURE pick makes white the neutral
+        # multiplier. Any other link (opacity/mix/group
+        # chain, Bra/Edge class) is NOT a diffuse texture:
+        # authored diffuse_color is the solid color, else
+        # white neutral beside the chain maps, no diffuse
+        # invented. Unlinked + unauthored -> fail loud.
+        try:
+            pick = slot_pick(pr, "Base Color")[0]
+        except Exception:  # noqa: BLE001 - chain unreadable
+            pick = None
+        has_tex = bool(pick) and not _is_overlay(pick) and \
+            classify_map_role(pick) in ("diffuse", "unknown")
+        diffuse = list(getattr(mat, "diffuse_color", [])
+                       or [])
         action, color = grey_fix_decision(
-            has_tex, list(bc.default_value),
-            list(getattr(mat, "diffuse_color", []) or []))
+            has_tex, [0.8, 0.8, 0.8, 1.0], diffuse)
+        if action == "fail" and bc.links:
+            action, color = ("white-factor",
+                             (1.0, 1.0, 1.0, 1.0))
         if action in ("white-factor", "diffuse-color"):
             bc.default_value = color
+            for s in chain_grey:
+                s["socket"].default_value = color
+            if is_flat_grey(diffuse):
+                mat.diffuse_color = color
             entry["repairs"].append(
-                "Base Color: flat 0.8 grey (unauthored "
-                "default) -> %s %s (solo #1)"
-                % (action, [round(c, 4) for c in color]))
+                "Base Color factor: flat 0.8 grey (unauthored "
+                "default) -> %s %s; sources set: Principled "
+                "default%s; diffuse_color=%s (solo #1, "
+                "FIX 21)"
+                % (action, [round(c, 4) for c in color],
+                   "".join(" + " + s["label"]
+                           for s in chain_grey),
+                   [round(float(c), 4) for c in
+                    list(getattr(mat, "diffuse_color", [])
+                         or [])[:4]]))
             entry["grey_fix"] = action
         elif action == "fail":
             failures.append(mat.name)
@@ -1255,6 +1355,11 @@ def material_grey_spots(mat):
         if bc is not None and is_flat_grey(list(bc.default_value)):
             spots.append("Principled %r Base Color flat 0.8 grey"
                          % getattr(pr, "name", "?"))
+        # FIX 21: upstream chain factor sources (export #20
+        # Bra/Edge: Principled white, chain 0.8 exported).
+        for s in chain_grey_sockets(pr):
+            spots.append("%s flat 0.8 grey (Base Color chain "
+                         "factor source, FIX 21)" % s["label"])
     if not principleds and is_flat_grey(
             list(getattr(mat, "diffuse_color", []) or [])):
         spots.append("diffuse_color flat 0.8 grey, no Principled "
@@ -1268,8 +1373,15 @@ def final_grey_sweep(materials, faces, report):
     unused, group-internal Principleds, no-node-tree,
     no-Principled), sync diffuse_color, then assert no
     flat-0.8 unauthored spot remains on any material with
-    faces. Loud PREP-GREY line per material touched/left.
+    faces. Loud PREP-GREY line per material touched/left,
+    plus (FIX 21) a start/done line and a values line for
+    every material with faces — export #20's log had ZERO
+    PREP-GREY lines, so sweep-ran was unprovable from the
+    log even though it ran and found the Principled
+    defaults already white (chain source invisible then).
     Returns fatal names (prep exit 3)."""
+    print("PREP-GREY-SWEEP start: %d materials (FIX 21)"
+          % len(materials))
     rows = []
     for mat in materials:
         entry = {"material": mat.name, "repairs": []}
@@ -1319,6 +1431,24 @@ def final_grey_sweep(materials, faces, report):
                      "grey_spots": spots})
         for line in entry["repairs"]:
             print("PREP-GREY %s: %s" % (mat.name, line))
+        if faces.get(mat.name, 0):
+            bc_vals = []
+            for pr in principleds:
+                bc = pr.inputs.get("Base Color") \
+                    if hasattr(pr.inputs, "get") else None
+                if bc is not None:
+                    bc_vals.append(
+                        [round(float(c), 4) for c in
+                         list(bc.default_value)[:4]])
+            print("PREP-GREY %s: faces=%d BaseColor=%s "
+                  "diffuse_color=%s chain_grey=%s spots=%s "
+                  "(FIX 21)"
+                  % (mat.name, faces.get(mat.name, 0), bc_vals,
+                     [round(float(c), 4) for c in
+                      list(getattr(mat, "diffuse_color", [])
+                           or [])[:4]],
+                     [s["label"] for pr in principleds
+                      for s in chain_grey_sockets(pr)], spots))
         if spots:
             print("PREP-GREY %s: STILL GREY %s (faces=%d)"
                   % (mat.name, spots, faces.get(mat.name, 0)))
@@ -1330,6 +1460,8 @@ def final_grey_sweep(materials, faces, report):
         print("PREP-GREY %s: grey remains but zero faces; "
               "exporter skips it, named not fatal (FIX 20)"
               % name)
+    print("PREP-GREY-SWEEP done: fatal=%s warning=%s "
+          "(FIX 21)" % (fatal, warning))
     return fatal
 
 

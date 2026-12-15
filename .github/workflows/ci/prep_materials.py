@@ -749,13 +749,44 @@ def choose_hair_keeper(objects):
         main = "main" in n
         brown = "brown" in n
         cornrows = "cornrows" in n
+        # FIX 53: 'Classic Hair' is the default skin
+        # (Zarya) -- default-class keeper preference.
         is_default = bool(re.search(
-            r"[-_]\s*default\s*$", o["name"], re.I))
+            r"[-_]\s*default\s*$", o["name"], re.I)) or \
+            bool(re.search(r"^classic\b", o["name"], re.I))
         return (tier(o) if tiered else ()) + (visible(o),
                 main and brown and cornrows,
                 main, is_default, brown, cornrows)
     return max(objects,
                key=lambda o: (score(o), o["name"]))["name"]
+
+
+# FIX 53 (Zarya export #56): rig-control shapes named
+# cs_hair_ctrl_mstr/cs_hair/cs_hair_back entered the hair
+# variant group, cs_hair_ctrl_mstr was chosen KEEPER, every
+# real hair (Classic/Champion/Polyanitsa/Totally 80's) was
+# deleted, then the giant plan deleted the control keeper
+# -- bald export. Control shapes are never hair variants:
+# cs_/ctrl/control/_ik/_fk name, zero faces, or no material
+# slot (when caller supplies faces/slots) excludes them;
+# proxy removal (FIX 36) still deletes material-None
+# controls. Missing faces/slots keys = eligible (tests).
+HAIR_CONTROL_RE = re.compile(
+    r"^cs_|control|ctrl|_ik\b|_fk\b|^ik_|^fk_", re.I)
+
+
+def hair_candidate(o):
+    """Pure (FIX 53): real hair variant mesh, not a rig
+    control shape sharing the hair stem."""
+    if not hair_variant_stem(o.get("name")):
+        return False
+    if HAIR_CONTROL_RE.search(o.get("name") or ""):
+        return False
+    if o.get("faces") == 0:
+        return False
+    if "slots" in o and not any(o.get("slots") or []):
+        return False
+    return True
 
 
 def duplicate_hair_groups(objects):
@@ -767,14 +798,15 @@ def duplicate_hair_groups(objects):
     exceed one."""
     groups = {}
     for o in objects:
+        if not hair_candidate(o):  # FIX 53 controls out
+            continue
         stem = hair_variant_stem(o["name"])
         if stem:
             groups.setdefault(stem, []).append(o)
     groups = {k: v for k, v in sorted(groups.items())
               if len(v) > 1}
     total = sum(len(v) for v in groups.values())
-    all_hair = [o for o in objects
-                if hair_variant_stem(o["name"])]
+    all_hair = [o for o in objects if hair_candidate(o)]
     if len(all_hair) > 1 and total < len(all_hair):
         return {"hair": all_hair}
     return groups
@@ -2727,6 +2759,115 @@ def material_slot_info(mat):
             "flat_grey": flat_grey}
 
 
+# FIX 53 (Zarya export #56): 'eyes reflection' shell mesh
+# (416 faces, hash material 4161F7E599CAF15A) has NO
+# texture anywhere and unauthored flat 0.8 grey Principled
+# -- prep grey FAIL exit 3. It is an eye-reflection/cornea
+# overlay shell over the textured eyes (zarya_eye_D), not
+# body: opaque grey would render grey eyes. Authored
+# transparency (Alpha < 0.99 or Alpha linked) = maker
+# intended a see-through glossy shell: base -> white
+# neutral, authored alpha kept, BLEND. Opaque unauthored
+# grey shell = delete OBJECT working copy (FIX 34 tear
+# class, visible); textured eyes remain. Diffuse-textured
+# or authored-color shells untouched; ordinary grey
+# materials still FAIL loud -- no gate loosening.
+REFLECTION_SHELL_RE = re.compile(
+    r"reflection|cornea|eye.?glass|glass.?eye", re.I)
+
+
+def reflection_shell_action(name, has_diffuse, flat_grey,
+                            alpha, alpha_linked=False):
+    """Pure (FIX 53): None keep / 'white-transparent' /
+    'delete-opaque-shell'."""
+    if not REFLECTION_SHELL_RE.search(name or ""):
+        return None
+    if has_diffuse or not flat_grey:
+        return None
+    if alpha_linked or (alpha is not None
+                        and float(alpha) < 0.99):
+        return "white-transparent"
+    return "delete-opaque-shell"
+
+
+def apply_reflection_shells(report):
+    """FIX 53: loud PREP-EYE53 census + action per shell,
+    BEFORE faces census/grey sweep."""
+    report["reflection_shells"] = []
+    for ob in list(bpy.data.objects):
+        if getattr(ob, "type", "") != "MESH":
+            continue
+        if not REFLECTION_SHELL_RE.search(ob.name or ""):
+            continue
+        faces = len(ob.data.polygons)
+        for slot in ob.material_slots:
+            mat = slot.material
+            if mat is None:
+                continue
+            info = material_slot_info(mat)
+            tree = getattr(mat, "node_tree", None) \
+                if getattr(mat, "use_nodes", False) else None
+            principleds = collect_principleds(tree)
+            alpha = alpha_linked = None
+            scalars = {}
+            if principleds:
+                pr = principleds[0]
+                for key in ("Alpha", "Roughness", "Metallic",
+                            "Specular IOR Level"):
+                    inp = pr.inputs.get(key) \
+                        if hasattr(pr.inputs, "get") else None
+                    if inp is not None:
+                        scalars[key] = round(
+                            float(inp.default_value), 4)
+                        if key == "Alpha":
+                            alpha = float(inp.default_value)
+                            alpha_linked = bool(inp.links)
+            action = reflection_shell_action(
+                ob.name, info["has_diffuse"],
+                info["flat_grey"], alpha,
+                bool(alpha_linked))
+            print("PREP-EYE53 %r material=%r faces=%d "
+                  "has_diffuse=%s flat_grey=%s scalars=%s "
+                  "alpha_linked=%s action=%s (FIX 53)"
+                  % (ob.name, mat.name, faces,
+                     info["has_diffuse"], info["flat_grey"],
+                     scalars, alpha_linked, action))
+            report["reflection_shells"].append({
+                "object": ob.name, "material": mat.name,
+                "faces": faces, "scalars": scalars,
+                "alpha_linked": bool(alpha_linked),
+                "action": action})
+            if action == "white-transparent":
+                for pr in principleds:
+                    bc = pr.inputs.get("Base Color")
+                    if bc is not None and not bc.links:
+                        bc.default_value = (1.0, 1.0, 1.0, 1.0)
+                mat.diffuse_color = (1.0, 1.0, 1.0, 1.0)
+                if hasattr(mat, "blend_method"):
+                    try:
+                        mat.blend_method = "BLEND"
+                    except Exception:  # noqa: BLE001
+                        pass
+            elif action == "delete-opaque-shell":
+                children = [c.name for c in ob.children]
+                for child in list(ob.children):
+                    mw = child.matrix_world.copy()
+                    child.parent = None
+                    child.matrix_world = mw
+                try:
+                    ob.data.use_fake_user = True
+                except Exception:  # noqa: BLE001
+                    pass
+                bpy.data.objects.remove(ob, do_unlink=True)
+                print("PREP-EYE53 %r object DELETED from "
+                      "working copy (opaque unauthored-grey "
+                      "reflection shell over textured eyes; "
+                      "children reparented %s; source "
+                      "untouched; FIX 53)"
+                      % (ob.name, children))
+                break
+
+
 def remove_hidden_proxy_meshes(report):
     """FIX 33/34: delete material-None cage/proxy and
     hide_render no-diffuse flat-grey hidden-overlay mesh
@@ -4042,9 +4183,17 @@ def main(argv):
     # the keeper remains per duplicate stem, else exit 3.
     hair_objs = [{"name": ob.name,
                   "hide_render": bool(ob.hide_render),
-                  "hide_viewport": bool(ob.hide_viewport)}
+                  "hide_viewport": bool(ob.hide_viewport),
+                  "faces": len(ob.data.polygons),
+                  "slots": [getattr(sl.material, "name", None)
+                            for sl in ob.material_slots]}
                  for ob in bpy.data.objects
                  if ob.type == "MESH"]
+    # FIX 53 loud: control shapes excluded from hair group.
+    print("PREP-HAIR53 excluded_controls=%s (FIX 53)"
+          % [o["name"] for o in hair_objs
+             if hair_variant_stem(o["name"])
+             and not hair_candidate(o)])
     report["hair_variants"] = []
     hair_plan = hair_deletion_plan(hair_objs)
     for item in hair_plan:
@@ -4186,6 +4335,8 @@ def main(argv):
                   "working copy (%s; children reparented %s; "
                   "source untouched)"
                   % (name, item["why"], children))
+    # FIX 53: eye-reflection shell before census/grey.
+    apply_reflection_shells(report)
     # FIX 34: proxy/hidden-overlay removal BEFORE census,
     # so removed meshes' materials read zero faces.
     remove_hidden_proxy_meshes(report)

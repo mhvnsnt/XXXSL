@@ -153,23 +153,24 @@ def _base_color_pick(principled):
 # that existed in source but was lost in export.
 ROLE_TOKENS = {
     "roughness": {"r", "rh", "rough", "roughness"},
-    "normal": {"n", "nm", "norm", "normal", "normalmap", "nrrc"},  # FIX 59 SF6 NRRC
+    "normal": {"n", "nm", "norm", "normal", "normalmap", "nrrc", "nrm"},  # FIX 59 NRRC, FIX 61 nrm
     "alpha": {"a", "alpha", "opacity", "transparent",
               "transparency", "atos"},  # FIX 59 SF6 ATOS
     "diffuse": {"d", "d2", "albedo", "albd", "basecolor", "base",
-                "diffuse", "color", "colour", "cm"},  # FIX 59 SF6 ALBD
+                "diffuse", "color", "colour", "cm", "dif", "texture"},  # FIX 59 ALBD, FIX 61 dif/texture
     "other": {"gloss", "glossiness", "sss", "height", "bump", "displacement", "metallic",
               "metallicity", "metalness", "specular", "specularity",
               "translucency", "ao", "occlusion", "mask", "cmask", "dmask",
               "dmgmask", "msk", "msk4", "emission",  # FIX 59 SF6 masks
               "emissive", "cavity", "thickness", "sheen", "coat",
-              "b"},  # FIX 52: _B bump token
+              "b", "s", "srm", "spc", "micro", "bm", "sm", "tm",
+              "wetmap", "trasparency"},  # FIX 52 _B; FIX 61 DAZ _S specular/SRM/SPC/micro
 }
 # Capital single-letter suffix on a lowercase stem: ArmsR, HeadN,
 # HairD, AccessoriesA (DAZ convention). Lowercase attached letters
 # (headd) stay unclassified — 'head' would false-positive.
 ROLE_SUFFIX = {"R": "roughness", "N": "normal", "D": "diffuse",
-               "A": "alpha", "B": "other"}  # FIX 52: ArmsB bump
+               "A": "alpha", "B": "other", "S": "other"}  # FIX 52 ArmsB; FIX 61 ArmsS specular
 
 
 def classify_map_role(name):
@@ -189,6 +190,13 @@ def classify_map_role(name):
                 return role
         # joined forms: BaseColor, NormalMap, RoughnessMap
         joined = re.sub(r"[^a-z]", "", stem.lower())
+        # FIX 61 joined packed suffixes: GlassesSRM, shoesSPC
+        if joined.endswith(("srm", "spc")):
+            return "other"
+        if joined.endswith("dif"):
+            return "diffuse"
+        if joined.endswith("nrm"):
+            return "normal"
         for role, words in ROLE_TOKENS.items():
             if any(joined.endswith(w) for w in words
                    if len(w) >= 4 or w == "sss"):

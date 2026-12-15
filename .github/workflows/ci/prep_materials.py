@@ -921,8 +921,8 @@ def trailing_outfit_variant_plan(objects):
             "kept_exempt": sorted(set(kept_exempt))}
 
 
-def giant_variant_plan(objects):
-    """Pure (FIX 48): Widowmaker solo #25 -- giant grey
+def giant_variant_plan(objects, pack_present=None):
+    """Pure (FIX 48/49): Widowmaker solo #25 -- giant grey
     arms/hands (rig control shapes exported at huge scale),
     hidden wardrobe shells floating over the body, futa body
     variant visible. objects: [{name, hide_render, diag}]
@@ -938,6 +938,13 @@ def giant_variant_plan(objects):
       meshes delete too: visible outfit only. Pack-scoped
       so Shadowheart-class hidden-materialed outfit (no
       pack, FIX 33) is untouched.
+    FIX 49: caller passes pack_present from the FIX 46
+    plan computed BEFORE variant deletion. Solo #26:
+    giant plan ran after FIX 46 deleted the variants, so
+    it recomputed pack=False and hidden keepers (Widow
+    Suit 1 white T-shell, Glasses 1, Shoes 1) exported.
+    Helmet-named meshes delete too when a pack is
+    present (Widow Helmet visible over the default).
     Returns {reference_diag, delete:[{name,why,diag}]} or
     None when nothing deletes."""
     diags = [float(o["diag"]) for o in objects
@@ -968,7 +975,9 @@ def giant_variant_plan(objects):
         if m and not exempt_re.search(o["name"]):
             cats.setdefault(m.group(1).strip().lower(),
                             []).append(o["name"])
-    pack = sum(1 for v in cats.values() if len(v) >= 2) >= 3
+    pack = (bool(pack_present) if pack_present is not None
+            else sum(1 for v in cats.values()
+                     if len(v) >= 2) >= 3)
     delete = []
     for o in objects:
         name, diag = o["name"], float(o.get("diag") or 0)
@@ -979,6 +988,8 @@ def giant_variant_plan(objects):
                 body_re.search(name) and diag <= 3.0 * ref):
             why = "giant bbox outlier diag=%.2f ref=%.2f" % (
                 diag, ref)
+        elif pack and re.search(r"helmet", name, re.I):
+            why = "helmet accessory, default only (pack)"
         elif pack and o.get("hide_render") and \
                 outfit_re.search(name) and \
                 not exempt_re.search(name):
@@ -4126,11 +4137,14 @@ def main(argv):
                        for i in range(3)) ** 0.5
         except Exception:  # noqa: BLE001
             return 0.0
+    # FIX 49: pack verdict from FIX 46 plan (pre-deletion);
+    # recomputing here reads pack=False (variants gone).
     giant_plan = giant_variant_plan(
         [{"name": ob.name,
           "hide_render": bool(ob.hide_render),
           "diag": _world_diag(ob)}
-         for ob in bpy.data.objects if ob.type == "MESH"])
+         for ob in bpy.data.objects if ob.type == "MESH"],
+        pack_present=bool(trail_plan))
     report["giant_variants"] = giant_plan
     if giant_plan:
         print("PREP-GIANT48 census reference_diag=%.3f "

@@ -369,6 +369,61 @@ def collect_used_images(objects):
     return used
 
 
+def non_carried_missing_role(name, filepath=""):
+    """Pure (FIX 52): bump/height/displacement maps have NO glTF
+    texture slot (Khronos exporter drops Bump-node chains whole),
+    same documented class as gloss/specular (FIX 46/50) and
+    emission-strength (FIX 42). Zarya export #55: package ships
+    zarya_D_1004/zarya_R_1004 for Arms but maker referenced DAZ
+    Victoria8ArmsB_1004.jpg (capital-B bump suffix) never shipped;
+    relink exit 3 on a map that cannot ship anyway. Returns
+    'bump' for bump-class names, else None. Diffuse/normal/
+    roughness/alpha/unknown missing still FAIL loud."""
+    for cand in (name or "", os.path.basename(filepath or "")):
+        stem = re.sub(r"\.\d+$", "", cand)
+        stem = re.sub(r"\.(png|jpe?g|tga|dds|bmp|webp|tiff?|exr|hdr)$",
+                      "", stem, flags=re.I)
+        stem = re.sub(r"[._]<UDIM>$", "", stem, flags=re.I)
+        stem = re.sub(r"[._]1\d{3}$", "", stem)
+        tokens = [t.lower() for t in re.split(r"[^A-Za-z0-9]+", stem) if t]
+        if tokens and tokens[-1] in ("b", "bump", "height",
+                                     "displacement", "disp"):
+            return "bump"
+        if len(stem) >= 2 and stem[-1] == "B" and stem[-2].islower():
+            return "bump"
+    return None
+
+
+def split_non_carried_missing(report):
+    """Pure (FIX 52): move bump-class used-missing entries to
+    report['non_carried_missing'] ONLY when every using material
+    also has a resolved (relinked/already_ok/packed) image --
+    proof the material itself ships textured and only the
+    non-carried bump is absent. Anything else stays used_missing
+    and fails. Returns moved entries."""
+    resolved_mats = set()
+    for key in ("relinked", "already_ok", "packed"):
+        for e in report.get(key, []):
+            for u in e.get("used_by", []):
+                resolved_mats.add(tuple(u))
+    moved, kept = [], []
+    for e in report.get("used_missing", []):
+        role = non_carried_missing_role(e.get("image"),
+                                        e.get("filepath"))
+        users = [tuple(u) for u in e.get("used_by", [])]
+        if role and users and all(u in resolved_mats for u in users):
+            e = dict(e, non_carried_role=role,
+                     reason="bump-class map, no glTF slot, file "
+                            "not shipped; using material(s) "
+                            "resolved textured (FIX 52)")
+            moved.append(e)
+        else:
+            kept.append(e)
+    report["used_missing"] = kept
+    report.setdefault("non_carried_missing", []).extend(moved)
+    return moved
+
+
 def is_special(img):
     if img.name.lower() in SPECIAL_NAMES:
         return True
@@ -497,6 +552,10 @@ def main(argv):
             print(f"WARNING unused image missing (not shipped, "
                   f"cannot affect export): {img.name}: {img.filepath}")
 
+    for e in split_non_carried_missing(report):
+        print(f"NON-CARRIED-MISSING {e['image']}: {e['filepath']} "
+              f"used by {e['used_by']} -- bump-class, no glTF "
+              f"slot, material resolved textured (FIX 52)")
     bpy.ops.wm.save_as_mainfile(filepath=out_blend)
     print(f"working copy saved: {out_blend}")
     print(f"relinked={len(report['relinked'])} "
@@ -506,7 +565,9 @@ def main(argv):
           f"udim_kept={len(report['udim_kept'])} "
           f"unpacked_now={len(report['unpacked_now'])} "
           f"warnings={len(report['warnings'])} "
-          f"used_missing={len(report['used_missing'])}")
+          f"used_missing={len(report['used_missing'])} "
+          f"non_carried_missing="
+          f"{len(report.get('non_carried_missing', []))}")
     if report_path:
         os.makedirs(os.path.dirname(report_path) or ".", exist_ok=True)
         with open(report_path, "w", encoding="utf-8") as fh:

@@ -328,15 +328,16 @@ ROLE_TOKENS = {
                 "diffuse", "color", "colour", "cm"},
     "other": {"gloss", "glossiness", "sss", "height", "bump", "displacement", "metallic",
               "metallicity", "metalness", "specular", "specularity",
-              "translucency", "ao", "occlusion", "mask", "m", "g", "glossmap",
+              "translucency", "ao", "occlusion", "mask", "m", "g", "glossmap", "b",
               "emission",
-              "emissive", "cavity", "thickness", "sheen", "coat"},
+              "emissive", "cavity", "thickness", "sheen", "coat",
+              "b"},  # FIX 52: _B bump token
 }
 # Capital single-letter suffix on a lowercase stem: ArmsR, HeadN,
 # HairD, AccessoriesA (DAZ convention). Lowercase attached letters
 # (headd) stay unclassified — 'head' would false-positive.
 ROLE_SUFFIX = {"R": "roughness", "N": "normal", "D": "diffuse",
-               "A": "alpha"}
+               "A": "alpha", "B": "other"}  # FIX 52: ArmsB bump
 
 
 def classify_map_role(name):

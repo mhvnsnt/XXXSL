@@ -691,42 +691,68 @@ def is_flat_grey(color):
 
 
 def hair_variant_stem(name):
-    """Pure: stem shared by duplicate hair variants:
-    'Shadowheart Hair' / 'Shadowheart Hair - Default' ->
-    'shadowheart hair'. Non-hair names return None."""
+    """Pure: stem shared by duplicate hair variants: text
+    through the first 'hair' word, so 'Shadowheart Hair' /
+    'Shadowheart Hair - Default' -> 'shadowheart hair' and
+    Master Raven's eight 'T7 Master Raven Hair - ...'
+    variants (Main/Bobbed/Emo/Wavy...) share one stem
+    (FIX 37; suffix-only stemming left each variant its
+    own group and all eight rendered). Non-hair -> None."""
     n = str(name or "").strip()
-    if "hair" not in n.lower():
+    m = re.search(r"^(.*?hair)\b", n, re.I)
+    if not m:
         return None
-    stem = re.sub(r"\s*[-_]\s*default\s*$", "", n, flags=re.I)
-    stem = re.sub(r"\.\d{3}$", "", stem)
-    return stem.lower()
+    return re.sub(r"\s+", " ", m.group(1)).strip().lower()
 
 
 def choose_hair_keeper(objects):
     """Pure: keeper among duplicate hair variants, given
-    dicts {name, hide_render, hide_viewport}. Source
-    visibility first: a variant the maker hid never wins
-    over a visible one. Tie: the '- Default' named
-    variant is the default look. Returns keeper name."""
-    def score(o):
-        visible = not o.get("hide_render") and \
+    dicts {name, hide_render, hide_viewport}. A unique
+    source-visible variant wins outright (maker's chosen
+    look). Else preference (FIX 37): visible, then
+    Main+Brown+Cornrows (Master Raven canon), Main,
+    '- Default', Brown, Cornrows; name breaks ties
+    deterministically. Returns keeper name."""
+    def visible(o):
+        return not o.get("hide_render") and \
             not o.get("hide_viewport")
+    vis = [o for o in objects if visible(o)]
+    if len(vis) == 1:
+        return vis[0]["name"]
+
+    def score(o):
+        n = o["name"].lower()
+        main = "main" in n
+        brown = "brown" in n
+        cornrows = "cornrows" in n
         is_default = bool(re.search(
             r"[-_]\s*default\s*$", o["name"], re.I))
-        return (visible, is_default)
-    return max(objects, key=score)["name"]
+        return (visible(o), main and brown and cornrows,
+                main, is_default, brown, cornrows)
+    return max(objects,
+               key=lambda o: (score(o), o["name"]))["name"]
 
 
 def duplicate_hair_groups(objects):
     """Pure: {stem: [object dicts]} hair variant groups
-    with more than one mesh object."""
+    with more than one mesh object. FIX 37: the defect
+    gate allows exactly ONE hair mesh to render total, so
+    hair-named meshes under differing stems still merge
+    into a single group (stem 'hair') when together they
+    exceed one."""
     groups = {}
     for o in objects:
         stem = hair_variant_stem(o["name"])
         if stem:
             groups.setdefault(stem, []).append(o)
-    return {k: v for k, v in sorted(groups.items())
-            if len(v) > 1}
+    groups = {k: v for k, v in sorted(groups.items())
+              if len(v) > 1}
+    total = sum(len(v) for v in groups.values())
+    all_hair = [o for o in objects
+                if hair_variant_stem(o["name"])]
+    if len(all_hair) > 1 and total < len(all_hair):
+        return {"hair": all_hair}
+    return groups
 
 
 def grey_fix_decision(has_texture, base_color, diffuse_color):
@@ -771,8 +797,12 @@ def remaining_hair_violations(object_names, plan):
     names = list(object_names)
     out = []
     for item in plan:
+        # FIX 37 merged groups: keeper present, every
+        # planned deletion absent (stem match alone misses
+        # differing-stem variants).
         left = [n for n in names
-                if hair_variant_stem(n) == item["stem"]]
+                if n == item["keeper"]
+                or n in item.get("delete", [])]
         if left != [item["keeper"]]:
             out.append("%s: hair objects remaining %s, want "
                        "exactly [%r]" % (item["stem"], left,
@@ -3511,6 +3541,13 @@ def main(argv):
                  if ob.type == "MESH"]
     report["hair_variants"] = []
     hair_plan = hair_deletion_plan(hair_objs)
+    for item in hair_plan:
+        print("PREP-HAIR37 census stem=%r keeper=%r "
+              "variants=%s delete=%s (exactly one hair "
+              "mesh may render; FIX 37)"
+              % (item["stem"], item["keeper"],
+                 [item["keeper"]] + item["delete"],
+                 item["delete"]))
     for item in hair_plan:
         for name in item["delete"]:
             ob = bpy.data.objects[name]

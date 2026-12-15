@@ -23,11 +23,11 @@ on:
         required: true
         type: string
       source_parts:
-        description: "Source .blend chunk set path (e.g. source_chunks/downloads_backup/Shadowheart_model.blend.parts)"
+        description: "Source chunk set path: .blend.parts (blend_name = blend) or .zip.parts (blend_name = blend inside zip)"
         required: true
         type: string
       source_sha256:
-        description: "Expected SHA-256 of reassembled source .blend"
+        description: "Expected SHA-256 of reassembled source file (.blend or .zip)"
         required: true
         type: string
       textures_parts:
@@ -103,45 +103,69 @@ jobs:
           if [ -z "$BLEND_NAME" ]; then
             BLEND_NAME="$(basename "$SOURCE_PARTS" .parts)"
           fi
-          # Zip-packaged source (e.g. Master Raven): source_sha256 is
-          # the ZIP hash; verify zip, unpack, blend inside, textures
-          # ride along for relink.
-          SRCZIP="$(find work/src -name '*.zip' -type f | head -n1)"
-          if [ -n "$SRCZIP" ] && [ ! -f "work/src/$BLEND_NAME" ]; then
-            ACTUAL="$(sha256sum "$SRCZIP" | cut -d' ' -f1)"
-            echo "source zip sha256: $ACTUAL (expected $SOURCE_SHA256)"
-            if [ "$ACTUAL" != "$SOURCE_SHA256" ]; then
-              echo "FAIL: source zip SHA-256 mismatch — refusing"
+          # Branch on the reassembled source extension. Run #18
+          # regression: zip support searched work/src_unpacked even
+          # on the blend path; find on the missing dir + pipefail +
+          # set -e killed the step after a verified reassembly.
+          # Blend branch is exactly the run #17 path.
+          SOURCE_FILE="$(basename "$SOURCE_PARTS" .parts)"
+          case "$SOURCE_FILE" in
+            *.blend)
+              BLEND="$(find work/src -name "$BLEND_NAME" -type f | head -n1)"
+              if [ -z "$BLEND" ]; then
+                echo "FAIL: reassembled blend $BLEND_NAME not found under work/src"
+                find work/src -type f | head -n 50
+                exit 3
+              fi
+              ACTUAL="$(sha256sum "$BLEND" | cut -d' ' -f1)"
+              echo "source sha256: $ACTUAL (expected $SOURCE_SHA256)"
+              if [ "$ACTUAL" != "$SOURCE_SHA256" ]; then
+                echo "FAIL: source SHA-256 mismatch — refusing to export"
+                exit 3
+              fi
+              ;;
+            *.zip)
+              # Zip-packaged source (e.g. Master Raven):
+              # source_sha256 is the ZIP hash; verify zip, unpack,
+              # blend_name is the blend inside, textures ride along
+              # for relink.
+              SRCZIP="$(find work/src -name "$SOURCE_FILE" -type f | head -n1)"
+              if [ -z "$SRCZIP" ]; then
+                echo "FAIL: reassembled source zip $SOURCE_FILE not found under work/src"
+                find work/src -type f | head -n 50
+                exit 3
+              fi
+              ACTUAL="$(sha256sum "$SRCZIP" | cut -d' ' -f1)"
+              echo "source zip sha256: $ACTUAL (expected $SOURCE_SHA256)"
+              if [ "$ACTUAL" != "$SOURCE_SHA256" ]; then
+                echo "FAIL: source zip SHA-256 mismatch — refusing"
+                exit 3
+              fi
+              mkdir -p work/src_unpacked work/textures
+              unzip -q "$SRCZIP" -d work/src_unpacked
+              cp -r work/src_unpacked/. work/textures/
+              echo "SOURCE_ZIP=1" >> "$GITHUB_ENV"
+              BLEND="$(find work/src_unpacked -name "$BLEND_NAME" -type f | head -n1)"
+              if [ -z "$BLEND" ]; then
+                echo "FAIL: blend $BLEND_NAME not found inside source zip $SOURCE_FILE"
+                find work/src_unpacked -type f | head -n 50
+                exit 3
+              fi
+              ;;
+            *)
+              echo "FAIL: unsupported source extension in $SOURCE_FILE (want .blend.parts or .zip.parts)"
               exit 3
-            fi
-            mkdir -p work/src_unpacked work/textures
-            unzip -q "$SRCZIP" -d work/src_unpacked
-            cp -r work/src_unpacked/. work/textures/
-            echo "SOURCE_ZIP=1" >> "$GITHUB_ENV"
-          fi
-          BLEND="$(find work/src work/src_unpacked -name "$BLEND_NAME" -type f 2>/dev/null | head -n1)"
-          if [ -z "$BLEND" ]; then
-            echo "FAIL: reassembled blend $BLEND_NAME not found under work/src"
-            find work/src -type f | head -n 50
-            exit 3
-          fi
+              ;;
+          esac
           echo "BLEND=$BLEND" >> "$GITHUB_ENV"
           echo "BLEND_NAME=$BLEND_NAME" >> "$GITHUB_ENV"
-          if [ -z "$SRCZIP" ]; then
-            ACTUAL="$(sha256sum "$BLEND" | cut -d' ' -f1)"
-            echo "source sha256: $ACTUAL (expected $SOURCE_SHA256)"
-            if [ "$ACTUAL" != "$SOURCE_SHA256" ]; then
-              echo "FAIL: source SHA-256 mismatch — refusing to export"
-              exit 3
-            fi
-          fi
 
       - name: Reassemble + unpack textures (if given)
         if: inputs.textures_parts != ''
         run: |
           set -euo pipefail
           python3 .github/workflows/ci/reassemble.py --out-dir work/src "$TEXTURES_PARTS"
-          ZIP="$(find work/src -name '*.zip' -type f | head -n1)"
+          ZIP="$(find work/src -name "$(basename "$TEXTURES_PARTS" .parts)" -type f | head -n1)"
           if [ -z "$ZIP" ]; then echo "FAIL: textures zip not found"; exit 3; fi
           if [ -n "$TEXTURES_SHA256" ]; then
             ACTUAL="$(sha256sum "$ZIP" | cut -d' ' -f1)"

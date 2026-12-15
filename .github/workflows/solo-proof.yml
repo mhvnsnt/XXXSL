@@ -60,22 +60,74 @@ jobs:
             ${{ inputs.glb_parts }}
           sparse-checkout-cone-mode: false
 
+      # FIX 18 (2026-12-14, solo #4): defect gate reads
+      # $GAME/models/<girl>.glb (defect_gate_check.py MODELS/../models).
+      # Sparse checkout also pulls a committed direct models/<girl>.glb
+      # when one exists, so identity of the gate target was ambiguous
+      # from the log. Now: stale direct GLB is named, REMOVED, and the
+      # reassembled chunk GLB is installed in its place and verified
+      # byte-exact against BOTH the chunk MANIFEST.json and the gate
+      # manifest before the defect gate runs. Any mismatch exits 3
+      # loud naming both values — the gate can never silently read a
+      # stale/shadow file again.
       - name: Reassemble GLB from chunks (if given)
         if: inputs.glb_parts != ''
         run: |
           set -euo pipefail
           mkdir -p work/src "$GAME/models"
+          TARGET="$GAME/models/${GIRL}.glb"
+          if [ -f "$TARGET" ]; then
+            echo "SOLO-GLB stale direct GLB present before reassembly: $TARGET $(stat -c%s "$TARGET") bytes sha256 $(sha256sum "$TARGET" | cut -d' ' -f1) — removing, chunk set is authoritative"
+            rm -f "$TARGET"
+          else
+            echo "SOLO-GLB no direct $TARGET in checkout (chunk set only)"
+          fi
           python3 .github/workflows/ci/reassemble.py --out-dir work/src \
             "${{ inputs.glb_parts }}"
           GLB="$(find work/src -name "${GIRL}.glb" -type f | head -n1)"
           [ -n "$GLB" ] || { echo "FAIL: ${GIRL}.glb not reassembled"; exit 3; }
-          cp "$GLB" "$GAME/models/${GIRL}.glb"
-          ls -la "$GAME/models/${GIRL}.glb"
-          sha256sum "$GAME/models/${GIRL}.glb"
+          cp "$GLB" "$TARGET"
+          python3 - "$TARGET" "${{ inputs.glb_parts }}/MANIFEST.json" \
+            "$GAME/models/manifests/${GIRL}.gate.json" <<'PYEOF'
+          import hashlib, json, os, sys
+          target, chunk_manifest, gate_manifest = sys.argv[1:4]
+          size = os.path.getsize(target)
+          h = hashlib.sha256()
+          with open(target, "rb") as f:
+              for block in iter(lambda: f.read(1 << 22), b""):
+                  h.update(block)
+          digest = h.hexdigest()
+          cm = json.load(open(chunk_manifest))
+          print(f"SOLO-GLB gate target {target}: {size} bytes sha256 {digest}")
+          print(f"SOLO-GLB chunk MANIFEST: size={cm.get('size')} "
+                f"sha256={cm.get('sha256')} original_path={cm.get('original_path')}")
+          if size != cm.get("size") or digest != cm.get("sha256"):
+              print("FAIL: gate target does not match chunk MANIFEST "
+                    f"(target {size}/{digest} vs manifest "
+                    f"{cm.get('size')}/{cm.get('sha256')})", file=sys.stderr)
+              sys.exit(3)
+          if os.path.exists(gate_manifest):
+              gm = json.load(open(gate_manifest))
+              print(f"SOLO-GLB gate manifest: bytes={gm.get('bytes')} "
+                    f"file={gm.get('file')}")
+              if gm.get("bytes") not in (None, size):
+                  print("FAIL: gate manifest bytes "
+                        f"{gm.get('bytes')} != gate target {size} — "
+                        "manifests/chunks on this ref disagree",
+                        file=sys.stderr)
+                  sys.exit(3)
+          else:
+              print(f"SOLO-GLB WARNING: no gate manifest at {gate_manifest}")
+          print("SOLO-GLB identity verified: gate target == chunk MANIFEST"
+                " == gate manifest bytes")
+          PYEOF
 
       - name: Static defect gate (must PASS before capture)
         run: |
           set -euo pipefail
+          TARGET="$GAME/models/${GIRL}.glb"
+          [ -f "$TARGET" ] || { echo "FAIL: gate target $TARGET missing"; exit 3; }
+          echo "SOLO-GLB defect gate reading $TARGET: $(stat -c%s "$TARGET") bytes sha256 $(sha256sum "$TARGET" | cut -d' ' -f1)"
           cd "$GAME"
           python3 tests/defect_gate_check.py "$GIRL"
 

@@ -1886,24 +1886,9 @@
    "verts": 1061,
    "exportable": true
   },
-  "3-Vigilante_Helmet": {
-   "shape_keys": 1,
-   "verts": 2376,
-   "exportable": true
-  },
-  "5-Infinite_Admiral_Hat": {
-   "shape_keys": 0,
-   "verts": 423,
-   "exportable": true
-  },
   "Chase_Arms": {
    "shape_keys": 0,
    "verts": 1395,
-   "exportable": true
-  },
-  "Chase_Arms_Weapon": {
-   "shape_keys": 0,
-   "verts": 2543,
    "exportable": true
   },
   "Chase_Belt": {
@@ -1979,11 +1964,6 @@
   "Commando_Arms": {
    "shape_keys": 0,
    "verts": 1653,
-   "exportable": true
-  },
-  "Commando_Arms_Weapon": {
-   "shape_keys": 0,
-   "verts": 2552,
    "exportable": true
   },
   "Commando_Belt": {
@@ -2186,11 +2166,6 @@
    "verts": 1872,
    "exportable": true
   },
-  "OW2_Arms_Weapon": {
-   "shape_keys": 0,
-   "verts": 2771,
-   "exportable": true
-  },
   "OW2_Body": {
    "shape_keys": 17,
    "verts": 4276,
@@ -2326,44 +2301,9 @@
    "verts": 140,
    "exportable": true
   },
-  "Sojourn_Weapon_Ammo1_Baked": {
-   "shape_keys": 0,
-   "verts": 4,
-   "exportable": true
-  },
-  "Sojourn_Weapon_Ammo2_Baked": {
-   "shape_keys": 0,
-   "verts": 4,
-   "exportable": true
-  },
-  "Sojourn_Weapon_Decal2_Baked": {
-   "shape_keys": 0,
-   "verts": 8,
-   "exportable": true
-  },
-  "Sojourn_Weapon_Decal_Baked": {
-   "shape_keys": 0,
-   "verts": 338,
-   "exportable": true
-  },
-  "Sojourn_Weapon_Glass_Baked": {
-   "shape_keys": 0,
-   "verts": 229,
-   "exportable": true
-  },
-  "Sojourn_Weapon_Main_Baked": {
-   "shape_keys": 0,
-   "verts": 10661,
-   "exportable": true
-  },
   "Vigilante_Arms": {
    "shape_keys": 0,
    "verts": 1653,
-   "exportable": true
-  },
-  "Vigilante_Arms_Weapon": {
-   "shape_keys": 0,
-   "verts": 2552,
    "exportable": true
   },
   "Vigilante_Belt": {
@@ -2599,136 +2539,6 @@
    "tree_images": [],
    "faces": 0
   },
-  "Vigilante_Body_Baked": {
-   "image": "Vigilante_Body_PBR_Diffuse",
-   "normal": "Vigilante_Body_PBR_Normal",
-   "alpha": null,
-   "images": [
-    "Vigilante_Body_PBR_Diffuse",
-    "Vigilante_Body_PBR_Normal",
-    "Vigilante_Body_PBR_Roughness",
-    "Vigilante_Body_PBR_Specular"
-   ],
-   "blend_partners": [
-    "Vigilante_Body_PBR_Emission Strength",
-    "Vigilante_Body_PBR_SSS"
-   ],
-   "diffuse_pick": "Vigilante_Body_PBR_Diffuse",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "Vigilante_Body_PBR_Diffuse",
-    "Vigilante_Body_PBR_Emission Strength",
-    "Vigilante_Body_PBR_Metalness",
-    "Vigilante_Body_PBR_Normal",
-    "Vigilante_Body_PBR_Roughness",
-    "Vigilante_Body_PBR_SSS",
-    "Vigilante_Body_PBR_Specular",
-    "fabric.png"
-   ],
-   "faces": 31908
-  },
-  "Vigilante_Decal_Baked": {
-   "image": "Vigilante_Decal_PBR_Diffuse",
-   "normal": "Vigilante_Decal_PBR_Normal",
-   "alpha": "Vigilante_Decal_PBR_Alpha",
-   "images": [
-    "Vigilante_Decal_PBR_Alpha",
-    "Vigilante_Decal_PBR_Diffuse",
-    "Vigilante_Decal_PBR_Normal",
-    "Vigilante_Decal_PBR_Roughness",
-    "Vigilante_Decal_PBR_Specular"
-   ],
-   "blend_partners": [
-    "Vigilante_Decal_PBR_SSS"
-   ],
-   "diffuse_pick": "Vigilante_Decal_PBR_Diffuse",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "Vigilante_Decal_PBR_Alpha",
-    "Vigilante_Decal_PBR_Diffuse",
-    "Vigilante_Decal_PBR_Metalness",
-    "Vigilante_Decal_PBR_Normal",
-    "Vigilante_Decal_PBR_Roughness",
-    "Vigilante_Decal_PBR_SSS",
-    "Vigilante_Decal_PBR_Specular"
-   ],
-   "faces": 136
-  },
-  "Vigilante_Helmet_Baked": {
-   "image": "Vigilante_Helmet_PBR_Diffuse",
-   "normal": "Vigilante_Helmet_PBR_Normal",
-   "alpha": "Vigilante_Helmet_PBR_Alpha",
-   "images": [
-    "Vigilante_Helmet_PBR_Alpha",
-    "Vigilante_Helmet_PBR_Diffuse",
-    "Vigilante_Helmet_PBR_Normal",
-    "Vigilante_Helmet_PBR_Specular"
-   ],
-   "blend_partners": [
-    "Vigilante_Helmet_PBR_SSS"
-   ],
-   "diffuse_pick": "Vigilante_Helmet_PBR_Diffuse",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "Vigilante_Helmet_PBR_Alpha",
-    "Vigilante_Helmet_PBR_Diffuse",
-    "Vigilante_Helmet_PBR_Normal",
-    "Vigilante_Helmet_PBR_SSS",
-    "Vigilante_Helmet_PBR_Specular"
-   ],
-   "faces": 330
-  },
-  "Infinite_Admiral_Hair_Baked": {
-   "image": "Infinite_Admiral_Hair_PBR_Diffuse",
-   "normal": "Infinite_Admiral_Hair_PBR_Normal",
-   "alpha": "Infinite_Admiral_Hair_PBR_Alpha",
-   "images": [
-    "Infinite_Admiral_Hair_PBR_Alpha",
-    "Infinite_Admiral_Hair_PBR_Diffuse",
-    "Infinite_Admiral_Hair_PBR_Normal",
-    "Infinite_Admiral_Hair_PBR_Specular"
-   ],
-   "blend_partners": [
-    "Infinite_Admiral_Hair_PBR_Roughness"
-   ],
-   "diffuse_pick": "Infinite_Admiral_Hair_PBR_Diffuse",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "Infinite_Admiral_Hair_PBR_Alpha",
-    "Infinite_Admiral_Hair_PBR_Diffuse",
-    "Infinite_Admiral_Hair_PBR_Metalness",
-    "Infinite_Admiral_Hair_PBR_Normal",
-    "Infinite_Admiral_Hair_PBR_Roughness",
-    "Infinite_Admiral_Hair_PBR_Specular"
-   ],
-   "faces": 0
-  },
-  "Infinite_Admiral_Body_Baked": {
-   "image": "Infinite_Admiral_Body_PBR_Diffuse",
-   "normal": "Infinite_Admiral_Body_PBR_Normal",
-   "alpha": null,
-   "images": [
-    "Infinite_Admiral_Body_PBR_Diffuse",
-    "Infinite_Admiral_Body_PBR_Normal",
-    "Infinite_Admiral_Body_PBR_Specular"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "Infinite_Admiral_Body_PBR_Diffuse",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "Infinite_Admiral_Body_PBR_Diffuse",
-    "Infinite_Admiral_Body_PBR_Metalness",
-    "Infinite_Admiral_Body_PBR_Normal",
-    "Infinite_Admiral_Body_PBR_Roughness",
-    "Infinite_Admiral_Body_PBR_Specular"
-   ],
-   "faces": 458
-  },
   "Captain_Chase_Body": {
    "image": "Captain_Chase_Body_PBR_Diffuse",
    "normal": "Captain_Chase_Body_PBR_Normal",
@@ -2750,7 +2560,7 @@
     "Captain_Chase_Body_PBR_Roughness",
     "Captain_Chase_Body_PBR_Specular"
    ],
-   "faces": 30211
+   "faces": 27360
   },
   "Captain_Chase_Decal_Baked": {
    "image": "Captain_Chase_Decal_PBR_Diffuse",
@@ -2823,7 +2633,7 @@
     "Commando_Body_SSS.png",
     "fabric.png"
    ],
-   "faces": 26134
+   "faces": 23303
   },
   "CommandoShirt1": {
    "image": null,
@@ -2908,7 +2718,7 @@
    "tree_images": [
     "Infinity_Admiral_Skin__PBR_Diffuse"
    ],
-   "faces": 10857
+   "faces": 8030
   },
   "Sojourn_OW2_Body": {
    "image": "Infinity_Admiral_Skin__PBR_Diffuse",
@@ -3368,193 +3178,74 @@
    "tree_images": [],
    "faces": 139
   },
-  "Sojourn_Weapon_Ammo1_Baked": {
-   "image": "Sojourn_Weapon_Ammo1_PBR_Diffuse",
-   "normal": "Sojourn_Weapon_Ammo1_PBR_Normal",
+  "Vigilante_Body_Baked": {
+   "image": "Vigilante_Body_PBR_Diffuse",
+   "normal": "Vigilante_Body_PBR_Normal",
    "alpha": null,
    "images": [
-    "Sojourn_Weapon_Ammo1_PBR_Diffuse",
-    "Sojourn_Weapon_Ammo1_PBR_Emission",
-    "Sojourn_Weapon_Ammo1_PBR_Normal",
-    "Sojourn_Weapon_Ammo1_PBR_Roughness",
-    "Sojourn_Weapon_Ammo1_PBR_Specular"
+    "Vigilante_Body_PBR_Diffuse",
+    "Vigilante_Body_PBR_Normal",
+    "Vigilante_Body_PBR_Roughness",
+    "Vigilante_Body_PBR_Specular"
    ],
    "blend_partners": [
-    "Sojourn_Weapon_Ammo1_PBR_Emission Strength"
+    "Vigilante_Body_PBR_Emission Strength",
+    "Vigilante_Body_PBR_SSS"
    ],
-   "diffuse_pick": "Sojourn_Weapon_Ammo1_PBR_Diffuse",
+   "diffuse_pick": "Vigilante_Body_PBR_Diffuse",
    "no_diffuse_source": false,
    "diffuse_evidence": null,
    "tree_images": [
-    "Sojourn_Weapon_Ammo1_PBR_Diffuse",
-    "Sojourn_Weapon_Ammo1_PBR_Emission",
-    "Sojourn_Weapon_Ammo1_PBR_Emission Strength",
-    "Sojourn_Weapon_Ammo1_PBR_Metalness",
-    "Sojourn_Weapon_Ammo1_PBR_Normal",
-    "Sojourn_Weapon_Ammo1_PBR_Roughness",
-    "Sojourn_Weapon_Ammo1_PBR_Specular"
+    "Vigilante_Body_PBR_Diffuse",
+    "Vigilante_Body_PBR_Emission Strength",
+    "Vigilante_Body_PBR_Metalness",
+    "Vigilante_Body_PBR_Normal",
+    "Vigilante_Body_PBR_Roughness",
+    "Vigilante_Body_PBR_SSS",
+    "Vigilante_Body_PBR_Specular",
+    "fabric.png"
    ],
-   "faces": 2
+   "faces": 27077
   },
-  "Sojourn_Weapon_Ammo2_Baked": {
-   "image": "Sojourn_Weapon_Ammo2_PBR_Diffuse",
-   "normal": "Sojourn_Weapon_Ammo2_PBR_Normal",
-   "alpha": null,
+  "Vigilante_Decal_Baked": {
+   "image": "Vigilante_Decal_PBR_Diffuse",
+   "normal": "Vigilante_Decal_PBR_Normal",
+   "alpha": "Vigilante_Decal_PBR_Alpha",
    "images": [
-    "Sojourn_Weapon_Ammo2_PBR_Diffuse",
-    "Sojourn_Weapon_Ammo2_PBR_Emission",
-    "Sojourn_Weapon_Ammo2_PBR_Normal",
-    "Sojourn_Weapon_Ammo2_PBR_Roughness",
-    "Sojourn_Weapon_Ammo2_PBR_Specular"
+    "Vigilante_Decal_PBR_Alpha",
+    "Vigilante_Decal_PBR_Diffuse",
+    "Vigilante_Decal_PBR_Normal",
+    "Vigilante_Decal_PBR_Roughness",
+    "Vigilante_Decal_PBR_Specular"
    ],
    "blend_partners": [
-    "Sojourn_Weapon_Ammo2_PBR_Emission Strength"
+    "Vigilante_Decal_PBR_SSS"
    ],
-   "diffuse_pick": "Sojourn_Weapon_Ammo2_PBR_Diffuse",
+   "diffuse_pick": "Vigilante_Decal_PBR_Diffuse",
    "no_diffuse_source": false,
    "diffuse_evidence": null,
    "tree_images": [
-    "Sojourn_Weapon_Ammo2_PBR_Diffuse",
-    "Sojourn_Weapon_Ammo2_PBR_Emission",
-    "Sojourn_Weapon_Ammo2_PBR_Emission Strength",
-    "Sojourn_Weapon_Ammo2_PBR_Metalness",
-    "Sojourn_Weapon_Ammo2_PBR_Normal",
-    "Sojourn_Weapon_Ammo2_PBR_Roughness",
-    "Sojourn_Weapon_Ammo2_PBR_Specular"
+    "Vigilante_Decal_PBR_Alpha",
+    "Vigilante_Decal_PBR_Diffuse",
+    "Vigilante_Decal_PBR_Metalness",
+    "Vigilante_Decal_PBR_Normal",
+    "Vigilante_Decal_PBR_Roughness",
+    "Vigilante_Decal_PBR_SSS",
+    "Vigilante_Decal_PBR_Specular"
    ],
-   "faces": 2
-  },
-  "Sojourn_Weapon_Decal2_Baked": {
-   "image": "Sojourn_Weapon_Decal2_PBR_Diffuse",
-   "normal": "Sojourn_Weapon_Decal2_PBR_Normal",
-   "alpha": null,
-   "images": [
-    "Sojourn_Weapon_Decal2_PBR_Diffuse",
-    "Sojourn_Weapon_Decal2_PBR_Emission",
-    "Sojourn_Weapon_Decal2_PBR_Normal",
-    "Sojourn_Weapon_Decal2_PBR_Roughness",
-    "Sojourn_Weapon_Decal2_PBR_Specular"
-   ],
-   "blend_partners": [
-    "Sojourn_Weapon_Decal2_PBR_Emission Strength"
-   ],
-   "diffuse_pick": "Sojourn_Weapon_Decal2_PBR_Diffuse",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "Sojourn_Weapon_Decal2_PBR_Diffuse",
-    "Sojourn_Weapon_Decal2_PBR_Emission",
-    "Sojourn_Weapon_Decal2_PBR_Emission Strength",
-    "Sojourn_Weapon_Decal2_PBR_Metalness",
-    "Sojourn_Weapon_Decal2_PBR_Normal",
-    "Sojourn_Weapon_Decal2_PBR_Roughness",
-    "Sojourn_Weapon_Decal2_PBR_Specular"
-   ],
-   "faces": 4
-  },
-  "Sojourn_Weapon_Decal_Baked": {
-   "image": "Sojourn_Weapon_Decal_PBR_Diffuse",
-   "normal": "Sojourn_Weapon_Decal_PBR_Normal",
-   "alpha": null,
-   "images": [
-    "Sojourn_Weapon_Decal_PBR_Diffuse",
-    "Sojourn_Weapon_Decal_PBR_Emission",
-    "Sojourn_Weapon_Decal_PBR_Normal",
-    "Sojourn_Weapon_Decal_PBR_Roughness",
-    "Sojourn_Weapon_Decal_PBR_Specular"
-   ],
-   "blend_partners": [
-    "Sojourn_Weapon_Decal_PBR_Emission Strength"
-   ],
-   "diffuse_pick": "Sojourn_Weapon_Decal_PBR_Diffuse",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "Sojourn_Weapon_Decal_PBR_Diffuse",
-    "Sojourn_Weapon_Decal_PBR_Emission",
-    "Sojourn_Weapon_Decal_PBR_Emission Strength",
-    "Sojourn_Weapon_Decal_PBR_Metalness",
-    "Sojourn_Weapon_Decal_PBR_Normal",
-    "Sojourn_Weapon_Decal_PBR_Roughness",
-    "Sojourn_Weapon_Decal_PBR_Specular"
-   ],
-   "faces": 192
-  },
-  "Sojourn_Weapon_Glass_Baked": {
-   "image": "Sojourn_Weapon_Glass_PBR_Diffuse",
-   "normal": "Sojourn_Weapon_Glass_PBR_Normal",
-   "alpha": null,
-   "images": [
-    "Sojourn_Weapon_Glass_PBR_Diffuse",
-    "Sojourn_Weapon_Glass_PBR_Emission",
-    "Sojourn_Weapon_Glass_PBR_Normal",
-    "Sojourn_Weapon_Glass_PBR_Roughness",
-    "Sojourn_Weapon_Glass_PBR_Specular"
-   ],
-   "blend_partners": [
-    "Sojourn_Weapon_Glass_PBR_Emission Strength"
-   ],
-   "diffuse_pick": "Sojourn_Weapon_Glass_PBR_Diffuse",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "Sojourn_Weapon_Glass_PBR_Diffuse",
-    "Sojourn_Weapon_Glass_PBR_Emission",
-    "Sojourn_Weapon_Glass_PBR_Emission Strength",
-    "Sojourn_Weapon_Glass_PBR_Metalness",
-    "Sojourn_Weapon_Glass_PBR_Normal",
-    "Sojourn_Weapon_Glass_PBR_Roughness",
-    "Sojourn_Weapon_Glass_PBR_Specular"
-   ],
-   "faces": 197
-  },
-  "Sojourn_Weapon_Main_Baked": {
-   "image": "Sojourn_Weapon_Main_PBR_Diffuse",
-   "normal": "Sojourn_Weapon_Main_PBR_Normal",
-   "alpha": null,
-   "images": [
-    "Sojourn_Weapon_Main_PBR_Diffuse",
-    "Sojourn_Weapon_Main_PBR_Emission",
-    "Sojourn_Weapon_Main_PBR_Normal",
-    "Sojourn_Weapon_Main_PBR_Roughness",
-    "Sojourn_Weapon_Main_PBR_Specular"
-   ],
-   "blend_partners": [
-    "Sojourn_Weapon_Main_PBR_Emission Strength"
-   ],
-   "diffuse_pick": "Sojourn_Weapon_Main_PBR_Diffuse",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "Sojourn_Weapon_Main_PBR_Diffuse",
-    "Sojourn_Weapon_Main_PBR_Emission",
-    "Sojourn_Weapon_Main_PBR_Emission Strength",
-    "Sojourn_Weapon_Main_PBR_Metalness",
-    "Sojourn_Weapon_Main_PBR_Normal",
-    "Sojourn_Weapon_Main_PBR_Roughness",
-    "Sojourn_Weapon_Main_PBR_Specular"
-   ],
-   "faces": 15815
+   "faces": 32
   }
  },
  "blend_partners": [
   "Captain_Chase_Decal_PBR_SSS",
   "Captain_Chase_Hair_PBR_Roughness",
   "Formalwear_Body_PBR_Emission Strength",
-  "Infinite_Admiral_Hair_PBR_Roughness",
   "Sojourn_OW2_Body_PBR_Emission Strength",
   "Sojourn_OW2_Body_PBR_Roughness",
   "Sojourn_OW2_Hair_PBR_Roughness",
-  "Sojourn_Weapon_Ammo1_PBR_Emission Strength",
-  "Sojourn_Weapon_Ammo2_PBR_Emission Strength",
-  "Sojourn_Weapon_Decal2_PBR_Emission Strength",
-  "Sojourn_Weapon_Decal_PBR_Emission Strength",
-  "Sojourn_Weapon_Glass_PBR_Emission Strength",
-  "Sojourn_Weapon_Main_PBR_Emission Strength",
   "Vigilante_Body_PBR_Emission Strength",
   "Vigilante_Body_PBR_SSS",
-  "Vigilante_Decal_PBR_SSS",
-  "Vigilante_Helmet_PBR_SSS"
+  "Vigilante_Decal_PBR_SSS"
  ],
  "images": {
   "Barista_Body_PBR_Diffuse": {
@@ -5018,6 +4709,6 @@
   "cs_user_c_skull_03.x",
   "cs_wire_eyebrow"
  ],
- "glb_bytes": 216517696,
+ "glb_bytes": 198750552,
  "preset": "XXXSL locked no-loss glTF export preset"
 }

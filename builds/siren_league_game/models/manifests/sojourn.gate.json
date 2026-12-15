@@ -2,14 +2,14 @@
  "file": "work/out/sojourn.glb",
  "failures": [],
  "warnings": [],
- "bytes": 216517696,
+ "bytes": 198750552,
  "joints": 1861,
  "max_joint_depth": 21,
- "morph_targets": 340,
- "meshes": 89,
+ "morph_targets": 339,
+ "meshes": 77,
  "source": {
   "bones": 1861,
-  "shape_keys": 330,
+  "shape_keys": 329,
   "format": "standard-inventory",
   "excluded_meshes": [
    "Sojourn_Futa-Separate",
@@ -59,32 +59,24 @@
   ]
  },
  "textures": {
-  "images": 90,
-  "textures": 107,
-  "materials": 42,
-  "materials_with_basecolor": 33,
-  "referenced_images": 90,
+  "images": 54,
+  "textures": 71,
+  "materials": 34,
+  "materials_with_basecolor": 25,
+  "referenced_images": 54,
   "stub_images": [],
   "status": "CHECKED",
-  "source_images": 90,
+  "source_images": 53,
   "blend_partners": [
    "captain_chase_decal_pbr_sss",
    "captain_chase_hair_pbr_roughness",
    "formalwear_body_pbr_emission_strength",
-   "infinite_admiral_hair_pbr_roughness",
    "sojourn_ow2_body_pbr_emission_strength",
    "sojourn_ow2_body_pbr_roughness",
    "sojourn_ow2_hair_pbr_roughness",
-   "sojourn_weapon_ammo1_pbr_emission_strength",
-   "sojourn_weapon_ammo2_pbr_emission_strength",
-   "sojourn_weapon_decal2_pbr_emission_strength",
-   "sojourn_weapon_decal_pbr_emission_strength",
-   "sojourn_weapon_glass_pbr_emission_strength",
-   "sojourn_weapon_main_pbr_emission_strength",
    "vigilante_body_pbr_emission_strength",
    "vigilante_body_pbr_sss",
-   "vigilante_decal_pbr_sss",
-   "vigilante_helmet_pbr_sss"
+   "vigilante_decal_pbr_sss"
   ],
   "solid_color_materials": [
    "commandoshirt1",
@@ -105,8 +97,8 @@
  "validator": {
   "ran": true,
   "errors": 0,
-  "warnings": 177,
-  "infos": 134,
+  "warnings": 152,
+  "infos": 135,
   "messages": []
  },
  "verdict": "PASS"

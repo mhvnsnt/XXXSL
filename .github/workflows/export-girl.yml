@@ -103,7 +103,23 @@ jobs:
           if [ -z "$BLEND_NAME" ]; then
             BLEND_NAME="$(basename "$SOURCE_PARTS" .parts)"
           fi
-          BLEND="$(find work/src -name "$BLEND_NAME" -type f | head -n1)"
+          # Zip-packaged source (e.g. Master Raven): source_sha256 is
+          # the ZIP hash; verify zip, unpack, blend inside, textures
+          # ride along for relink.
+          SRCZIP="$(find work/src -name '*.zip' -type f | head -n1)"
+          if [ -n "$SRCZIP" ] && [ ! -f "work/src/$BLEND_NAME" ]; then
+            ACTUAL="$(sha256sum "$SRCZIP" | cut -d' ' -f1)"
+            echo "source zip sha256: $ACTUAL (expected $SOURCE_SHA256)"
+            if [ "$ACTUAL" != "$SOURCE_SHA256" ]; then
+              echo "FAIL: source zip SHA-256 mismatch — refusing"
+              exit 3
+            fi
+            mkdir -p work/src_unpacked work/textures
+            unzip -q "$SRCZIP" -d work/src_unpacked
+            cp -r work/src_unpacked/. work/textures/
+            echo "SOURCE_ZIP=1" >> "$GITHUB_ENV"
+          fi
+          BLEND="$(find work/src work/src_unpacked -name "$BLEND_NAME" -type f 2>/dev/null | head -n1)"
           if [ -z "$BLEND" ]; then
             echo "FAIL: reassembled blend $BLEND_NAME not found under work/src"
             find work/src -type f | head -n 50
@@ -111,11 +127,13 @@ jobs:
           fi
           echo "BLEND=$BLEND" >> "$GITHUB_ENV"
           echo "BLEND_NAME=$BLEND_NAME" >> "$GITHUB_ENV"
-          ACTUAL="$(sha256sum "$BLEND" | cut -d' ' -f1)"
-          echo "source sha256: $ACTUAL (expected $SOURCE_SHA256)"
-          if [ "$ACTUAL" != "$SOURCE_SHA256" ]; then
-            echo "FAIL: source SHA-256 mismatch — refusing to export"
-            exit 3
+          if [ -z "$SRCZIP" ]; then
+            ACTUAL="$(sha256sum "$BLEND" | cut -d' ' -f1)"
+            echo "source sha256: $ACTUAL (expected $SOURCE_SHA256)"
+            if [ "$ACTUAL" != "$SOURCE_SHA256" ]; then
+              echo "FAIL: source SHA-256 mismatch — refusing to export"
+              exit 3
+            fi
           fi
 
       - name: Reassemble + unpack textures (if given)
@@ -228,7 +246,7 @@ jobs:
             echo "FAIL: Blender version mismatch, expected ${BLENDER_VERSION}"; exit 3; }
 
       - name: Relink textures on working copy (if textures given)
-        if: inputs.textures_parts != ''
+        if: inputs.textures_parts != '' || env.SOURCE_ZIP == '1'
         run: |
           set -euo pipefail
           mkdir -p work/logs

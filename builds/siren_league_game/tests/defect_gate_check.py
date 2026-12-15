@@ -98,6 +98,29 @@ def check(girl):
     nodes = [n.get("name") or "" for n in j.get("nodes", [])]
     mesh_nodes = [j["nodes"][i].get("name") or ""
                   for i, n in enumerate(j.get("nodes", [])) if "mesh" in n]
+    # 0. Structure counts, counted the glTF way (FIX 19, solo #5):
+    # meshes = len(meshes array), primitives = sum over meshes,
+    # mesh_nodes = nodes carrying a mesh. NOT scenes/skins/first-mesh
+    # primitives (a "mesh count 2" reading on a 23-mesh export is a
+    # counter bug, never a model verdict). Animations: a base export
+    # legitimately carries 0 — solo capture is rest-pose by design and
+    # idle/moves come from the runtime retarget library, so animation
+    # count is reported, never failed here. Real structure defects
+    # still FAIL: no meshes / no primitives / no mesh nodes, and any
+    # disagreement with the gate manifest's mesh count (counts in==out).
+    meshes = j.get("meshes", [])
+    primitives = sum(len(m.get("primitives", [])) for m in meshes)
+    animations = len(j.get("animations", []))
+    print(f"INFO {girl}: meshes={len(meshes)} primitives={primitives} "
+          f"mesh_nodes={len(mesh_nodes)} animations={animations} "
+          f"(0 animations OK: base export, rest-pose solo, runtime idle)")
+    if not meshes:
+        defects.append("mesh count 0 (meshes array empty — nothing renders)")
+    if meshes and not primitives:
+        defects.append(f"{len(meshes)} meshes but 0 primitives — nothing renders")
+    if meshes and not mesh_nodes:
+        defects.append(f"{len(meshes)} meshes but 0 mesh nodes — "
+                       "no mesh is placed in the scene")
     # 1. Untextured / grey-mannequin shipped file.
     textured = sum(1 for m in mats
                    if (m.get("pbrMetallicRoughness") or {}).get("baseColorTexture"))
@@ -155,6 +178,10 @@ def check(girl):
                 os.path.basename(gate["file"]) != f"{girl}.glb":
             defects.append(f"gate manifest file '{gate.get('file')}' is not the "
                            f"shipped GLB")
+        if gate.get("meshes") is not None and gate["meshes"] != len(meshes):
+            defects.append(f"gate manifest meshes {gate['meshes']} != GLB "
+                           f"meshes {len(meshes)} — counts in!=out or "
+                           "wrong file")
     else:
         defects.append("no gate manifest")
     return defects

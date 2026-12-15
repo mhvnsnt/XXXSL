@@ -55,6 +55,13 @@ def bone_depth(bone):
     return d
 
 inventory = {'armatures': {}, 'meshes': {}, 'source_blend': bpy.data.filepath}
+# FIX 42 (Sojourn SHAPE KEYS SHORT 341<351): inventory counted
+# EVERY mesh object incl. excluded-collection rig controls
+# (cs_*/WGT-*) and maker-excluded variants (Sojourn_Futa-
+# Separate, 20 keys) the exporter never gathers (view layer
+# only). Census exportable = in view layer; excluded meshes
+# NAMED in inventory, gate compares exportable keys only.
+_view_layer_names = {ob.name for ob in bpy.context.view_layer.objects}
 for ob in bpy.data.objects:
     if ob.type == 'ARMATURE':
         bones = {}
@@ -69,7 +76,8 @@ for ob in bpy.data.objects:
         kb = ob.data.shape_keys.key_blocks if ob.data.shape_keys else []
         inventory['meshes'][ob.name] = {
             'shape_keys': max(0, len(kb) - 1),  # exclude Basis
-            'verts': len(ob.data.vertices)}
+            'verts': len(ob.data.vertices),
+            'exportable': ob.name in _view_layer_names}
 
 # Texture inventory (2026-12-05): gate_glb.py verifies every source
 # texture lands in the export. Before this, the inventory recorded no
@@ -312,7 +320,10 @@ def _mat_texture_info(mat):
     # Lilith: spine_sss is the slot's only image and appears nowhere
     # in the export). An image feeding ONLY such slots is the same
     # documented class as a blend partner — named, not counted lost.
-    NON_CARRIED_SLOTS = {'Subsurface Scale'}
+    # FIX 42: Emission Strength texture likewise has no glTF
+    # slot (KHR_materials_emissive_strength is scalar-only);
+    # Sojourn's 8 *_emission_strength maps are this class.
+    NON_CARRIED_SLOTS = {'Subsurface Scale', 'Emission Strength'}
     partners = sorted(
         name for name, slots in slot_images.items()
         if all(s in NON_CARRIED_SLOTS or slot_picks.get(s) != name
@@ -391,7 +402,14 @@ inventory['images'] = {
     for img in bpy.data.images}
 
 total_bones = sum(a['bone_count'] for a in inventory['armatures'].values())
-total_keys = sum(m['shape_keys'] for m in inventory['meshes'].values())
+total_keys = sum(m['shape_keys'] for m in inventory['meshes'].values()
+                 if m.get('exportable', True))
+excluded = sorted(n for n, m in inventory['meshes'].items()
+                  if not m.get('exportable', True))
+inventory['excluded_meshes'] = excluded
+if excluded:
+    print('SOURCE INVENTORY excluded-collection meshes (named, '
+          'not censused): %s' % excluded)
 print('SOURCE INVENTORY: %d bones, %d shape keys, %d meshes, '
       '%d materials, %d images'
       % (total_bones, total_keys, len(inventory['meshes']),

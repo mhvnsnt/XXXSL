@@ -1302,3 +1302,6 @@ Fresh Godot full-body clothed captures for Dani Vega, Eirie, Frieren, Lucia, Man
 
 ## 2026-12-15 Megami+Kimiko landing
 Owner go-ahead processed physics-playground-pwa Megami/Kiriko; decoded meshopt/quantization/webp for Godot; captures+video+report in reports/3d-show-megami-kimiko-2026-12-15/; GLBs chunked binaries-pieces/{megami-source,kimiko-source,kimiko-2k26-thea-fitted}/. NOT clean: Megami outfit/hair textures white, Kimiko 2K attire too small/clipping, eyes white both. Board ~45%/models ~4% unchanged.
+
+## 2026-12-15 Megami/Kimiko defect fix landed
+Megami textures rewired from master source build (yellow top/tan pants/brown gauntlets+boots/goggles, iris visible, grounded); Kimiko Thea 2K refit DAZ landmarks+profile+clearance, inside-verts 0, fishnet intact. Captures+videos+REPORT in reports/3d-show-megami-kimiko-fix-2026-12-15/ main f76f5e87. Remaining: Kimiko boots patchy shin, idle pose clips/lashes detach (bind turntable shown). Board ~45%/models ~4%.

@@ -2008,6 +2008,122 @@ def apply_skin_pbr(mat, tree, principleds, entry):
               % (mat.name, final))
 
 
+
+def choose_skin_uv_layer(layer_names, active_name, image_name):
+    """Pure (FIX 26): single-tile skin map + multi-UDIM active
+    layer + a single-UDIM layer present -> that layer.
+    Export #25: ArmsD clean (white_frac 0), roughness sane,
+    PBR sane, still mottled; mesh active=Base Multi UDIM,
+    Base Single UDIM also present, maker tex Vector unlinked
+    so exporter sampled the multi layer for a single-tile map.
+    UDIM images keep default (None)."""
+    if image_name and "<UDIM>" in image_name:
+        return None
+    if not active_name or "multi" not in active_name.lower():
+        return None
+    for name in layer_names or []:
+        if "single" in name.lower():
+            return name
+    return None
+
+
+def _uv_layer_range(layer):
+    """Bulk min/max of a UV layer (foreach_get, no per-loop
+    Python slicing — FIX 25 hang lesson)."""
+    try:
+        from array import array as _arr
+        n = len(layer.data)
+        buf = _arr("f", [0.0]) * (2 * n)
+        layer.data.foreach_get("uv", buf)
+        us, vs = buf[0::2], buf[1::2]
+        return [round(min(us), 3), round(max(us), 3),
+                round(min(vs), 3), round(max(vs), 3)]
+    except Exception as exc:  # noqa: BLE001 - dump only
+        return "range-failed:%r" % exc
+
+
+def apply_skin_uv(mat, tree, principleds, entry):
+    """FIX 26: dump group inputs + UV ranges; wire explicit
+    UVMap (single-UDIM layer) into prep-wired skin diffuse/
+    normal/roughness tex nodes whose Vector is unlinked.
+    Active UV never changed (other materials need theirs)."""
+    # group instance inputs dump (maker intent evidence)
+    for node in tree.nodes:
+        if getattr(node, "type", "") != "GROUP":
+            continue
+        ins = []
+        for inp in node.inputs:
+            src = None
+            if inp.links:
+                fn = inp.links[0].from_node
+                src = "%s:%s" % (fn.type,
+                                 getattr(fn, "uv_map", "") or
+                                 inp.links[0].from_socket.name)
+            ins.append("%s<-%s" % (inp.name, src))
+        print("PREP-SKIN26 %s: group=%s inputs=%s"
+              % (mat.name, getattr(node, "name", "?"), ins))
+    meshes = []
+    try:
+        for obj in bpy.data.objects:
+            if getattr(obj, "type", "") != "MESH":
+                continue
+            if mat in [getattr(sl, "material", None)
+                       for sl in obj.material_slots]:
+                meshes.append(obj)
+    except Exception:  # noqa: BLE001
+        meshes = []
+    if not meshes:
+        print("PREP-SKIN26 %s: no mesh uses material; "
+              "UV layer unchanged" % mat.name)
+        return
+    mesh = meshes[0].data
+    layers = [l.name for l in mesh.uv_layers]
+    active = (mesh.uv_layers.active.name
+              if mesh.uv_layers.active else None)
+    for layer in mesh.uv_layers:
+        print("PREP-SKIN26 %s: mesh=%s uv_layer=%s "
+              "range_u_v=%s active=%s"
+              % (mat.name, meshes[0].name, layer.name,
+                 _uv_layer_range(layer), active))
+    for pr in principleds:
+        for slot in ("Base Color", "Roughness", "Normal"):
+            inp = pr.inputs.get(slot) \
+                if hasattr(pr.inputs, "get") else None
+            if inp is None or not inp.links:
+                continue
+            for tn in walk_tex_nodes(inp.links[0].from_node):
+                # only prep-wired nodes in THIS tree
+                if not any(tn is n or _node_key(tn) ==
+                           _node_key(n) for n in tree.nodes):
+                    continue
+                vec = tn.inputs.get("Vector") \
+                    if hasattr(tn.inputs, "get") else None
+                img_name = getattr(getattr(tn, "image", None),
+                                   "name", None)
+                chosen = choose_skin_uv_layer(
+                    layers, active, img_name)
+                print("PREP-SKIN26 %s: slot=%s image=%s "
+                      "extension=%s vector_linked=%s "
+                      "active_uv=%s chosen_uv=%s"
+                      % (mat.name, slot, img_name,
+                         getattr(tn, "extension", None),
+                         bool(vec is not None and vec.links),
+                         active, chosen))
+                if chosen and vec is not None and not vec.links:
+                    uv = tree.nodes.new("ShaderNodeUVMap")
+                    uv.uv_map = chosen
+                    uv.label = ("XXXSL prep UVMap %s "
+                                "(skin single-tile, FIX 26)"
+                                % chosen)
+                    tree.links.new(uv.outputs["UV"], vec)
+                    entry["repairs"].append(
+                        "%s: UVMap %r wired (active %r is "
+                        "multi-UDIM, map %s is single-tile; "
+                        "FIX 26)" % (slot, chosen, active,
+                                     img_name))
+
+
+
 def repair_material(mat, report, used=True, faces=None):
     entry = {"material": mat.name, "repairs": [], "clamps": [],
              "used_by_mesh_slots": bool(used), "faces": faces,
@@ -2491,6 +2607,7 @@ def repair_material(mat, report, used=True, faces=None):
                         % pr.inputs["Metallic"].default_value)
                 pr.inputs["Metallic"].default_value = 0.0
     if principleds and skin_material(mat.name):
+        apply_skin_uv(mat, tree, principleds, entry)
         apply_skin_pbr(mat, tree, principleds, entry)
     if principleds:
         ensure_output_wiring(mat.name, tree, principleds, entry)

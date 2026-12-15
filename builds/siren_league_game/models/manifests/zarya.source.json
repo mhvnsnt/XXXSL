@@ -4467,11 +4467,6 @@
    "verts": 92,
    "exportable": true
   },
-  "Head Band": {
-   "shape_keys": 0,
-   "verts": 289,
-   "exportable": true
-  },
   "Mouth": {
    "shape_keys": 0,
    "verts": 2220,
@@ -4479,7 +4474,7 @@
   },
   "Zarya Body": {
    "shape_keys": 96,
-   "verts": 14215,
+   "verts": 13232,
    "exportable": true
   }
  },
@@ -4557,27 +4552,6 @@
    ],
    "faces": 54
   },
-  "Totally 80's Head Band": {
-   "image": "000000009993",
-   "normal": null,
-   "alpha": null,
-   "images": [
-    "000000009993"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "000000009993",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "000000009991",
-    "000000009993",
-    "000000009994",
-    "000000009995",
-    "00000000C511",
-    "00000000C512"
-   ],
-   "faces": 578
-  },
   "Teeth-1": {
    "image": "mouth_D.jpg",
    "normal": null,
@@ -4621,8 +4595,7 @@
    "normal": null,
    "alpha": null,
    "images": [
-    "zarya_D_1001.png",
-    "zarya_R_1001.png"
+    "zarya_D_1001.png"
    ],
    "blend_partners": [],
    "diffuse_pick": "zarya_D_1001.png",
@@ -4640,8 +4613,7 @@
    "normal": null,
    "alpha": null,
    "images": [
-    "zarya_D_1002.png",
-    "zarya_R_1002.jpg"
+    "zarya_D_1002.png"
    ],
    "blend_partners": [],
    "diffuse_pick": "zarya_D_1002.png",
@@ -4659,8 +4631,7 @@
    "normal": null,
    "alpha": null,
    "images": [
-    "zarya_D_1003.png",
-    "zarya_R_1003.jpg"
+    "zarya_D_1003.png"
    ],
    "blend_partners": [],
    "diffuse_pick": "zarya_D_1003.png",
@@ -4677,8 +4648,7 @@
    "normal": null,
    "alpha": null,
    "images": [
-    "zarya_D_1004.png",
-    "zarya_R_1004.jpg"
+    "zarya_D_1004.png"
    ],
    "blend_partners": [],
    "diffuse_pick": "zarya_D_1004.png",
@@ -4697,8 +4667,7 @@
    "normal": null,
    "alpha": null,
    "images": [
-    "zarya_D_1005.png",
-    "zarya_R_1005.jpg"
+    "zarya_D_1005.png"
    ],
    "blend_partners": [],
    "diffuse_pick": "zarya_D_1005.png",
@@ -4709,22 +4678,6 @@
     "zarya_R_1005.jpg"
    ],
    "faces": 718
-  },
-  "Dick": {
-   "image": "zarya_D_1006.png",
-   "normal": null,
-   "alpha": null,
-   "images": [
-    "zarya_D_1006.png"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "zarya_D_1006.png",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "zarya_D_1006.png"
-   ],
-   "faces": 995
   }
  },
  "blend_partners": [
@@ -5146,6 +5099,6 @@
   }
  },
  "excluded_meshes": [],
- "glb_bytes": 90785932,
+ "glb_bytes": 38326368,
  "preset": "XXXSL locked no-loss glTF export preset"
 }

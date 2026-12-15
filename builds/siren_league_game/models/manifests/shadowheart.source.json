@@ -948,9 +948,41 @@
    "shape_keys": 0,
    "verts": 12
   },
+  "Shadowheart BG Camp Outfit - Pants": {
+   "shape_keys": 287,
+   "verts": 834
+  },
+  "Shadowheart BG Camp Outfit - Shirt": {
+   "shape_keys": 282,
+   "verts": 1472
+  },
+  "Shadowheart BG Camp Outfit - Shoes": {
+   "shape_keys": 51,
+   "verts": 2423
+  },
+  "Shadowheart BG Underwear - Bra": {
+   "shape_keys": 195,
+   "verts": 3775
+  },
+  "Shadowheart BG Underwear - Panties": {
+   "shape_keys": 219,
+   "verts": 1861
+  },
   "Shadowheart Body": {
    "shape_keys": 746,
    "verts": 42062
+  },
+  "Shadowheart Extras - Heels": {
+   "shape_keys": 61,
+   "verts": 6042
+  },
+  "Shadowheart Extras - Stockings A": {
+   "shape_keys": 185,
+   "verts": 11584
+  },
+  "Shadowheart Extras - Stockings B": {
+   "shape_keys": 179,
+   "verts": 22844
   },
   "Shadowheart Eyebrows": {
    "shape_keys": 52,
@@ -968,6 +1000,14 @@
    "shape_keys": 0,
    "verts": 37282
   },
+  "Shadowheart Lingerie - Bra": {
+   "shape_keys": 148,
+   "verts": 37938
+  },
+  "Shadowheart Lingerie - Panties": {
+   "shape_keys": 204,
+   "verts": 17134
+  },
   "Shadowheart Mouth": {
    "shape_keys": 6,
    "verts": 5079
@@ -979,6 +1019,78 @@
  },
  "source_blend": "/home/runner/work/XXXSL/XXXSL/work/shadowheart_prepped.blend",
  "materials": {
+  "default-16": {
+   "image": "HUM_F_CLT_Camp_Shar_Pants_ALBEDO",
+   "normal": "HUM_F_CLT_Camp_Shar_Pants_NORM",
+   "alpha": null,
+   "images": [
+    "HUM_F_CLT_Camp_Shar_Pants_ALBEDO",
+    "HUM_F_CLT_Camp_Shar_Pants_NORM"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "HUM_F_CLT_Camp_Shar_Pants_ALBEDO",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "HUM_F_CLT_Camp_Shar_Pants_ALBEDO",
+    "HUM_F_CLT_Camp_Shar_Pants_NORM"
+   ],
+   "faces": 836
+  },
+  "default-14": {
+   "image": "HUM_F_CLT_Camp_Shar_Body_ALBEDO",
+   "normal": "HUM_F_CLT_Camp_Shar_Body_NORM",
+   "alpha": null,
+   "images": [
+    "HUM_F_CLT_Camp_Shar_Body_ALBEDO",
+    "HUM_F_CLT_Camp_Shar_Body_NORM"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "HUM_F_CLT_Camp_Shar_Body_ALBEDO",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "HUM_F_CLT_Camp_Shar_Body_ALBEDO",
+    "HUM_F_CLT_Camp_Shar_Body_NORM"
+   ],
+   "faces": 1600
+  },
+  "default-15": {
+   "image": "HUM_M_ARM_Camp_Footwear_Sandals_B_1_ALBEDO",
+   "normal": "HUM_M_ARM_Camp_Footwear_Sandals_B_1_NORM",
+   "alpha": null,
+   "images": [
+    "HUM_M_ARM_Camp_Footwear_Sandals_B_1_ALBEDO",
+    "HUM_M_ARM_Camp_Footwear_Sandals_B_1_NORM"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "HUM_M_ARM_Camp_Footwear_Sandals_B_1_ALBEDO",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "HUM_M_ARM_Camp_Footwear_Sandals_B_1_ALBEDO",
+    "HUM_M_ARM_Camp_Footwear_Sandals_B_1_NORM"
+   ],
+   "faces": 2778
+  },
+  "default-17": {
+   "image": "HUM_F_ARM_Nightsong_A_Body_A_ALBEDO",
+   "normal": "HUM_F_ARM_Nightsong_A_Body_NORM",
+   "alpha": null,
+   "images": [
+    "HUM_F_ARM_Nightsong_A_Body_A_ALBEDO",
+    "HUM_F_ARM_Nightsong_A_Body_NORM"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "HUM_F_ARM_Nightsong_A_Body_A_ALBEDO",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "HUM_F_ARM_Nightsong_A_Body_A_ALBEDO",
+    "HUM_F_ARM_Nightsong_A_Body_NORM"
+   ],
+   "faces": 5831
+  },
   "Shadowheart Fingernails": {
    "image": "nails_d.jpg",
    "normal": "Toenails_n",
@@ -1001,10 +1113,12 @@
   },
   "Shadowheart Legs": {
    "image": "LegsD",
-   "normal": null,
+   "normal": "LegsN",
    "alpha": null,
    "images": [
-    "LegsD"
+    "LegsD",
+    "LegsN",
+    "LegsR"
    ],
    "blend_partners": [],
    "diffuse_pick": "LegsD",
@@ -1022,10 +1136,11 @@
   },
   "Shadowheart Mouth Cavity": {
    "image": "HeadD",
-   "normal": null,
+   "normal": "HeadN",
    "alpha": null,
    "images": [
-    "HeadD"
+    "HeadD",
+    "HeadN"
    ],
    "blend_partners": [],
    "diffuse_pick": "HeadD",
@@ -1039,10 +1154,12 @@
   },
   "Shadowheart Arms": {
    "image": "ArmsD",
-   "normal": null,
+   "normal": "ArmsN",
    "alpha": null,
    "images": [
-    "ArmsD"
+    "ArmsD",
+    "ArmsN",
+    "ArmsR"
    ],
    "blend_partners": [],
    "diffuse_pick": "ArmsD",
@@ -1058,10 +1175,12 @@
   },
   "Shadowheart Head": {
    "image": "HeadD",
-   "normal": null,
+   "normal": "HeadN",
    "alpha": null,
    "images": [
-    "HeadD"
+    "HeadD",
+    "HeadN",
+    "HeadR"
    ],
    "blend_partners": [],
    "diffuse_pick": "HeadD",
@@ -1081,10 +1200,12 @@
   },
   "Shadowheart Body": {
    "image": "BodyD",
-   "normal": null,
+   "normal": "BodyN",
    "alpha": null,
    "images": [
-    "BodyD"
+    "BodyD",
+    "BodyN",
+    "BodyR"
    ],
    "blend_partners": [],
    "diffuse_pick": "BodyD",
@@ -1139,6 +1260,91 @@
     "Xi Yue_Rh_<UDIM>.jpg"
    ],
    "faces": 9674
+  },
+  "Strap-1": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 5628
+  },
+  "Stockings_Nylon-2.001": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 29898
+  },
+  "Garters-1.001": {
+   "image": "Stockings_Essential_Garters_Base.001",
+   "normal": "Stockings_Essential_Garters_Normal.001",
+   "alpha": null,
+   "images": [
+    "Stockings_Essential_Garters_Base.001",
+    "Stockings_Essential_Garters_Metallic.001",
+    "Stockings_Essential_Garters_Normal.001",
+    "Stockings_Essential_Garters_Roughness.001"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Stockings_Essential_Garters_Base.001",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Stockings_Essential_Garters_Base.001",
+    "Stockings_Essential_Garters_Height.001",
+    "Stockings_Essential_Garters_Metallic.001",
+    "Stockings_Essential_Garters_Normal.001",
+    "Stockings_Essential_Garters_Opacity.001",
+    "Stockings_Essential_Garters_Roughness.001"
+   ],
+   "faces": 1012
+  },
+  "Stockings_Garters-2.001": {
+   "image": null,
+   "normal": "Stockings_Garters_Normal.001",
+   "alpha": null,
+   "images": [
+    "Stockings_Garters_Metallic.001",
+    "Stockings_Garters_Normal.001",
+    "Stockings_Garters_Roughness.001"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {
+     "Stockings_Garters_Height.001": "other",
+     "Stockings_Garters_Metallic.001": "other",
+     "Stockings_Garters_Normal.001": "normal",
+     "Stockings_Garters_Opacity.001": "alpha",
+     "Stockings_Garters_Roughness.001": "roughness"
+    },
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [
+    "Stockings_Garters_Height.001",
+    "Stockings_Garters_Metallic.001",
+    "Stockings_Garters_Normal.001",
+    "Stockings_Garters_Opacity.001",
+    "Stockings_Garters_Roughness.001"
+   ],
+   "faces": 3264
   },
   "Eyebrows_Primary-1.002": {
    "image": "AlbedoVariation01_Light_Thin.002",
@@ -1289,12 +1495,185 @@
    ],
    "faces": 1002
   },
+  "Edge-3.001": {
+   "image": null,
+   "normal": "SU_Lingerie_Bra_Normal.001",
+   "alpha": null,
+   "images": [
+    "SU_Lingerie_Bra_Metallicity.001",
+    "SU_Lingerie_Bra_Normal.001"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {
+     "SU_Lingerie_Bra_Bump.001": "other",
+     "SU_Lingerie_Bra_Metallicity.001": "other",
+     "SU_Lingerie_Bra_Normal.001": "normal",
+     "SU_Lingerie_Bra_Opacity.001": "alpha"
+    },
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [
+    "SU_Lingerie_Bra_Bump.001",
+    "SU_Lingerie_Bra_Metallicity.001",
+    "SU_Lingerie_Bra_Normal.001",
+    "SU_Lingerie_Bra_Opacity.001"
+   ],
+   "faces": 5594
+  },
+  "Bra-1.002": {
+   "image": null,
+   "normal": "SU_Lingerie_Bra_Normal.001",
+   "alpha": null,
+   "images": [
+    "SU_Lingerie_Bra_Metallicity.001",
+    "SU_Lingerie_Bra_Normal.001"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {
+     "SU_Lingerie_Bra_Bump.001": "other",
+     "SU_Lingerie_Bra_Metallicity.001": "other",
+     "SU_Lingerie_Bra_Normal.001": "normal",
+     "SU_Lingerie_Bra_Opacity.001": "alpha"
+    },
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [
+    "SU_Lingerie_Bra_Bump.001",
+    "SU_Lingerie_Bra_Metallicity.001",
+    "SU_Lingerie_Bra_Normal.001",
+    "SU_Lingerie_Bra_Opacity.001"
+   ],
+   "faces": 12414
+  },
+  "Lace-1.001": {
+   "image": null,
+   "normal": "SU_Lingerie_Bra_Normal.001",
+   "alpha": null,
+   "images": [
+    "SU_Lingerie_Bra_Metallicity.001",
+    "SU_Lingerie_Bra_Normal.001"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {
+     "SU_Lingerie_Bra_Bump.001": "other",
+     "SU_Lingerie_Bra_Displacement_Strength.001": "other",
+     "SU_Lingerie_Bra_Metallicity.001": "other",
+     "SU_Lingerie_Bra_Normal.001": "normal",
+     "SU_Lingerie_Bra_Opacity.001": "alpha"
+    },
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [
+    "SU_Lingerie_Bra_Bump.001",
+    "SU_Lingerie_Bra_Displacement_Strength.001",
+    "SU_Lingerie_Bra_Metallicity.001",
+    "SU_Lingerie_Bra_Normal.001",
+    "SU_Lingerie_Bra_Opacity.001"
+   ],
+   "faces": 1536
+  },
+  "Metal_Buckle-1.001": {
+   "image": null,
+   "normal": "SU_Lingerie_Bra_Normal.001",
+   "alpha": "SU_Lingerie_Bra_Opacity.001",
+   "images": [
+    "SU_Lingerie_Bra_Metallicity.001",
+    "SU_Lingerie_Bra_Normal.001",
+    "SU_Lingerie_Bra_Opacity.001"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {
+     "SU_Lingerie_Bra_Bump.001": "other",
+     "SU_Lingerie_Bra_Metallicity.001": "other",
+     "SU_Lingerie_Bra_Normal.001": "normal",
+     "SU_Lingerie_Bra_Opacity.001": "alpha"
+    },
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [
+    "SU_Lingerie_Bra_Bump.001",
+    "SU_Lingerie_Bra_Metallicity.001",
+    "SU_Lingerie_Bra_Normal.001",
+    "SU_Lingerie_Bra_Opacity.001"
+   ],
+   "faces": 17512
+  },
+  "Panties-1.001": {
+   "image": null,
+   "normal": "SU_Lingerie_Panties_Normal.001",
+   "alpha": null,
+   "images": [
+    "SU_Lingerie_Panties_Metallicity.001",
+    "SU_Lingerie_Panties_Normal.001"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {
+     "SU_Lingerie_Panties_Bump.001": "other",
+     "SU_Lingerie_Panties_Metallicity.001": "other",
+     "SU_Lingerie_Panties_Normal.001": "normal",
+     "SU_Lingerie_Panties_Opacity.001": "alpha"
+    },
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [
+    "SU_Lingerie_Panties_Bump.001",
+    "SU_Lingerie_Panties_Metallicity.001",
+    "SU_Lingerie_Panties_Normal.001",
+    "SU_Lingerie_Panties_Opacity.001"
+   ],
+   "faces": 16072
+  },
+  "Bowknot-1.001": {
+   "image": null,
+   "normal": "SU_Lingerie_Panties_Normal.001",
+   "alpha": "SU_Lingerie_Panties_Opacity.001",
+   "images": [
+    "SU_Lingerie_Panties_Metallicity.001",
+    "SU_Lingerie_Panties_Normal.001",
+    "SU_Lingerie_Panties_Opacity.001"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {
+     "SU_Lingerie_Panties_Bump.001": "other",
+     "SU_Lingerie_Panties_Metallicity.001": "other",
+     "SU_Lingerie_Panties_Normal.001": "normal",
+     "SU_Lingerie_Panties_Opacity.001": "alpha"
+    },
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [
+    "SU_Lingerie_Panties_Bump.001",
+    "SU_Lingerie_Panties_Metallicity.001",
+    "SU_Lingerie_Panties_Normal.001",
+    "SU_Lingerie_Panties_Opacity.001"
+   ],
+   "faces": 448
+  },
   "Mouth-1.001": {
    "image": "Genesis9_Mouth_D2_1001.jpg",
-   "normal": null,
+   "normal": "Genesis9_Mouth_NM_1001.jpg",
    "alpha": null,
    "images": [
     "Genesis9_Mouth_D2_1001.jpg",
+    "Genesis9_Mouth_NM_1001.jpg",
     "Genesis9_Mouth_R_1001"
    ],
    "blend_partners": [],
@@ -2048,6 +2427,6 @@
    "filepath": "Xi Yue_Rh_<UDIM>.jpg"
   }
  },
- "glb_bytes": 310159348,
+ "glb_bytes": 808345988,
  "preset": "XXXSL locked no-loss glTF export preset"
 }

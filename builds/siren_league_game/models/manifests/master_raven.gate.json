@@ -1,16 +1,12 @@
 {
- "file": "/home/hatch/workspace/gta6-sports-league-mod/builds/siren_league_game/models/.staging-master_raven.glb",
- "failures": [
-  "TEXTURES MISSING: 21 source image(s) absent from export, e.g. t_ch_ask_bdl_hoodie_pants_d",
-  "TEXTURES UNREFERENCED: 12 source image(s) embedded but used by no material, e.g. t_ch_cmn_har_bobbed001_s",
-  "MATERIAL TEXTURES: 5 source material(s) lost their maps, e.g. mi_ch_ask_bdl_hoodie_pants: material absent from export"
- ],
+ "file": "work/out/master_raven.glb",
+ "failures": [],
  "warnings": [],
- "bytes": 168365012,
+ "bytes": 217244372,
  "joints": 880,
  "max_joint_depth": 15,
  "morph_targets": 4,
- "meshes": 107,
+ "meshes": 55,
  "source": {
   "bones": 880,
   "shape_keys": 4,
@@ -19,63 +15,30 @@
  "textures": {
   "images": 128,
   "textures": 155,
-  "materials": 55,
+  "materials": 54,
   "materials_with_basecolor": 54,
-  "referenced_images": 116,
+  "referenced_images": 128,
   "stub_images": [],
   "status": "CHECKED",
-  "source_images": 107,
-  "missing_images": [
-   "t_ch_ask_bdl_hoodie_pants_d",
-   "t_ch_ask_bdl_hoodie_pants_m",
-   "t_ch_ask_bdl_hoodie_pants_n",
-   "t_ch_ask_bdu_hoodie_jacket_n",
-   "t_ch_cmn_gla_celeb_lens_d",
-   "t_ch_cmn_gla_metal_oval_d",
-   "t_ch_cmn_gla_metal_oval_lens_d",
-   "t_ch_cmn_gla_rimless_d",
-   "t_ch_cmn_gla_round_frame_d",
-   "t_ch_cmn_gla_round_lens_d",
-   "t_ch_cmn_gla_teardrop_frame_d",
-   "t_ch_cmn_gla_teardrop_lens_d",
-   "t_ch_cmn_har_emo_bob_front_d",
-   "t_ch_female_body_wet_n",
-   "t_ch_female_neck_wet_n",
-   "t_ch_frv_bdl_pantsuit_c_d",
-   "t_ch_frv_bdl_special_forces_down_d",
-   "t_ch_frv_bdu_pantsuit_a_d",
-   "t_ch_frv_eyebrow_d",
-   "t_ch_frv_hed_1p_d",
-   "t_ch_transbase_d"
-  ],
-  "unreferenced_images": [
-   "t_ch_cmn_har_bobbed001_s",
-   "t_ch_cmn_har_emo_bob001_s",
-   "t_ch_cmn_har_wavy_pony_1_s",
-   "t_ch_cmn_har_wavy_pony_2_s",
-   "t_ch_eye_s",
-   "t_ch_female_arm_s",
-   "t_ch_female_body_s",
-   "t_ch_female_foot_s",
-   "t_ch_female_hand_s",
-   "t_ch_female_leg_s",
-   "t_ch_female_neck_s",
-   "t_ch_frv_face_s"
-  ],
-  "material_failures": [
-   "mi_ch_ask_bdl_hoodie_pants: material absent from export",
-   "mi_ch_ask_bdu_hoodie_jacket: material absent from export",
-   "mi_ch_ask_skin_hand: material absent from export",
-   "mi_ch_ask_skin_leg: material absent from export",
-   "mi_ch_xia_blow2: diffuse is t_ch_transbase_d_t_ch_frv_eyebrow_d, source carries t_ch_transbase_d"
+  "source_images": 111,
+  "blend_partners": [
+   "t_ch_ask_bdu_hoodie_jacket_m",
+   "t_ch_female_foot_n",
+   "t_ch_frv_har_n1",
+   "t_ch_frv_har_n2",
+   "t_ch_skindot_n"
   ]
  },
+ "grey_materials": [],
+ "skin_color_primitives": [],
+ "material_none_primitives": [],
+ "duplicate_hair": {},
  "validator": {
   "ran": true,
   "errors": 0,
-  "warnings": 135,
-  "infos": 148,
+  "warnings": 134,
+  "infos": 146,
   "messages": []
  },
- "verdict": "FAIL"
+ "verdict": "PASS"
 }

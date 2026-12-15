@@ -2009,6 +2009,52 @@ def apply_skin_pbr(mat, tree, principleds, entry):
 
 
 
+SKIN_DIFFUSE_ONLY_UNLINK = ("Normal", "Coat Normal",
+                            "Roughness", "Metallic")
+
+
+def apply_skin_diffuse_only(mat, tree, principleds, entry):
+    """FIX 31 diagnostic: skin diffuse only.
+
+    Solo #14 rendered the NEW GLB (853,626,124 B, identity
+    verified, COLOR_0 removed) byte-identical mottled, so
+    COLOR_0/UV/alpha/PBR scalars are exonerated. Remaining
+    textured inputs on the prep-wired Principled: Normal
+    and Roughness/Metallic (glTF normalTexture +
+    metallicRoughnessTexture). Unlink them in the working
+    copy only, loud; diffuse/Base Color, Alpha and PBR
+    scalars stay (Roughness scalar sane skin value,
+    Metallic 0). If solo comes back clean, normal/
+    roughness was the cause and gets restored correctly;
+    if still mottled, diffuse sampling itself is named.
+    Source never saved."""
+    for pr in principleds:
+        unlinked = []
+        for slot in SKIN_DIFFUSE_ONLY_UNLINK:
+            inp = pr.inputs.get(slot) \
+                if hasattr(pr.inputs, "get") else None
+            if inp is not None and inp.links:
+                src = inp.links[0].from_node
+                for link in list(inp.links):
+                    tree.links.remove(link)
+                unlinked.append("%s<-%s" % (
+                    slot, getattr(src, "name", "?")))
+        for slot, value in (("Roughness",
+                             SKIN_ROUGHNESS_SCALAR),
+                            ("Metallic", 0.0)):
+            inp = pr.inputs.get(slot) \
+                if hasattr(pr.inputs, "get") else None
+            if inp is not None and not inp.links:
+                inp.default_value = value
+        print("PREP-SKIN31 %s: diffuse-only unlinked=%s "
+              "roughness_scalar=%r metallic=0.0 (FIX 31)"
+              % (mat.name, unlinked, SKIN_ROUGHNESS_SCALAR))
+        entry["repairs"].append(
+            "skin diffuse-only: unlinked %s; diffuse/alpha/"
+            "scalars kept (FIX 31 diagnostic, solo #14 "
+            "identical on new GLB)" % (unlinked or "none",))
+
+
 def find_multi_uv_layer(layer_names):
     """Pure (FIX 28): the multi-UDIM layer, if present."""
     for name in layer_names or []:
@@ -2868,6 +2914,7 @@ def repair_material(mat, report, used=True, faces=None):
     if principleds and skin_material(mat.name):
         apply_skin_uv(mat, tree, principleds, entry)
         apply_skin_pbr(mat, tree, principleds, entry)
+        apply_skin_diffuse_only(mat, tree, principleds, entry)
     if principleds:
         ensure_output_wiring(mat.name, tree, principleds, entry)
         apply_alpha_mask(mat, principleds, entry)

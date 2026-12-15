@@ -327,7 +327,37 @@ jobs:
             "$MODELS/manifests/${GIRL}.gate.json"
           git status --short
           git commit -m "XXXSL export ${GIRL}: gate PASS chunk set + manifests (Actions)"
-          # Sweep/other lanes land on main constantly; rebase once and
-          # retry the push rather than failing the whole export.
-          git pull --rebase origin main || true
-          git push origin HEAD:main
+          # Sweep/other lanes land on main constantly (run #16: gate
+          # PASS, chunked, push rejected non-fast-forward). This is a
+          # depth-1 sparse checkout, so pull --rebase has no merge
+          # base and fails silently. Instead: fetch the new main tip
+          # and cherry-pick our single commit (only chunk/manifest
+          # paths) onto it, retry push up to 5x. Conflict = abort +
+          # loud fail, never force-push, never drop the commit.
+          COMMIT="$(git rev-parse HEAD)"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            REMOTE="$(git rev-parse FETCH_HEAD)"
+            echo "push attempt $attempt: local $COMMIT remote main $REMOTE"
+            if git merge-base --is-ancestor "$REMOTE" HEAD 2>/dev/null; then
+              echo "remote main already ancestor of HEAD"
+            else
+              git checkout -B export-push "$REMOTE"
+              if ! git cherry-pick "$COMMIT"; then
+                git cherry-pick --abort || true
+                echo "FAIL: cherry-pick onto origin/main conflicted — chunk/manifest paths collide with newer main; refusing to force"
+                git status --short || true
+                exit 3
+              fi
+              COMMIT="$(git rev-parse HEAD)"
+              echo "cherry-picked onto origin/main: $COMMIT"
+            fi
+            if git push origin HEAD:main; then
+              echo "pushed chunk set + manifests to main on attempt $attempt"
+              exit 0
+            fi
+            echo "push rejected on attempt $attempt (main moved again?) — retrying"
+            sleep 5
+          done
+          echo "FAIL: push to main rejected after 5 fetch/cherry-pick attempts"
+          exit 3

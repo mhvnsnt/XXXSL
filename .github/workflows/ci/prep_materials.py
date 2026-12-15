@@ -2321,34 +2321,81 @@ PROXY_MESH_RE = re.compile(
 
 
 def proxy_removal_reason(name, hide_render, slot_names,
-                         faces):
-    """Pure (FIX 33, narrowing FIX 32): why a mesh object
-    must not export, or None to keep. Solo #16 skin CLEAN
-    proved the overlay was Shadowheart Body Collision
-    Cage (Genesis9.002, hide_render=True, material None)
-    rendering default-white over the body -- but FIX 32
-    also deleted hide_render MATERIALED outfit meshes,
-    so solo #16 came back nude, outfit gone. Remove ONLY
-    material-None cage/collision/physics/proxy meshes, or
-    hide_render + material-None meshes. Materialed meshes
-    keep even when hide_render=True: outfit variants and
-    the hair keeper (duplicate-hair keeper logic runs
-    before this and already deleted non-keepers)."""
+                         faces, slot_info=None):
+    """Pure (FIX 33, narrowing FIX 32; FIX 34 hidden
+    overlay): why a mesh object must not export, or None
+    to keep. Solo #16 skin CLEAN proved the overlay was
+    Shadowheart Body Collision Cage (Genesis9.002,
+    hide_render=True, material None) rendering
+    default-white over the body -- but FIX 32 also deleted
+    hide_render MATERIALED outfit meshes, so solo #16 came
+    back nude, outfit gone. Remove material-None
+    cage/collision/physics/proxy meshes, or hide_render +
+    material-None meshes. Materialed meshes keep even when
+    hide_render=True: outfit variants and the hair keeper
+    (duplicate-hair keeper logic runs before this and
+    already deleted non-keepers).
+
+    FIX 34 (Master Raven export fail exit 3):
+    MI_CH_ltn_tear is hide_render=True, 528 faces, flat
+    0.8 grey, NO diffuse texture, no authored color -- a
+    hidden tear overlay the maker never renders. Kept by
+    FIX 33, it then failed prep grey loud. A hide_render
+    materialed mesh whose materials ALL have no diffuse
+    texture and are flat grey is that hidden-overlay
+    class: remove working copy. Outfit hide_render WITH a
+    diffuse texture keeps (slot_info proves it); authored
+    non-grey solid keeps; visible grey keeps and still
+    fails grey loud -- never silent."""
     if faces and not any(slot_names or []):
         if hide_render:
             return "hide_render+material-None"
         if PROXY_MESH_RE.search(name or ""):
             return "material-None proxy/cage/physics"
+    if faces and hide_render and slot_info:
+        if all(not s.get("has_diffuse")
+               and s.get("flat_grey") for s in slot_info):
+            return ("hide_render+no-diffuse+flat-grey "
+                    "hidden overlay (FIX 34)")
     return None
 
 
+def material_slot_info(mat):
+    """FIX 34: {name, has_diffuse, flat_grey} for one
+    material, measured on the SOURCE tree before repair.
+    has_diffuse: a diffuse/unknown-class image texture
+    anywhere in the tree/groups (outfit proof). flat_grey:
+    material_grey_spots non-empty or diffuse_color flat
+    0.8 (tear proof: Principled Base Color 0.8, no maps).
+    """
+    tree = getattr(mat, "node_tree", None) \
+        if getattr(mat, "use_nodes", False) else None
+    has_diffuse = False
+    if tree is not None:
+        for node in tree.nodes:
+            for tex in walk_tex_nodes(node):
+                img = getattr(tex, "image", None)
+                if img is not None and classify_map_role(
+                        img.name) in ("diffuse", "unknown"):
+                    has_diffuse = True
+    flat_grey = bool(material_grey_spots(mat)) or \
+        is_flat_grey(list(getattr(mat, "diffuse_color",
+                                  []) or []))
+    return {"name": mat.name, "has_diffuse": has_diffuse,
+            "flat_grey": flat_grey}
+
+
 def remove_hidden_proxy_meshes(report):
-    """FIX 33: delete material-None cage/proxy mesh
+    """FIX 33/34: delete material-None cage/proxy and
+    hide_render no-diffuse flat-grey hidden-overlay mesh
     OBJECTS in the working copy only (datablock kept
     fake user, children reparented, source never saved).
     Materialed hide_render outfit/hair-keeper meshes KEEP
-    (solo #16 outfit loss). Loud PREP-MESH33 census of
-    every removal plus kept hidden-materialed names."""
+    (solo #16 outfit loss). Loud PREP-MESH33/34 census of
+    every removal plus kept hidden-materialed names.
+    Runs BEFORE the faces/used-materials census so a
+    removed overlay's material reads zero faces (named
+    warning), never stale-faces grey fatal."""
     report["proxy_meshes_removed"] = []
     kept = 0
     kept_hidden_materialed = []
@@ -2357,10 +2404,13 @@ def remove_hidden_proxy_meshes(report):
             continue
         slot_names = [getattr(sl.material, "name", None)
                       for sl in ob.material_slots]
+        slot_info = [material_slot_info(sl.material)
+                     for sl in ob.material_slots
+                     if sl.material is not None]
         faces = len(ob.data.polygons)
         reason = proxy_removal_reason(
             ob.name, bool(ob.hide_render), slot_names,
-            faces)
+            faces, slot_info)
         if reason is None:
             kept += 1
             if ob.hide_render and any(slot_names):
@@ -2377,18 +2427,18 @@ def remove_hidden_proxy_meshes(report):
             pass
         row = {"object": ob.name, "mesh": ob.data.name,
                "reason": reason, "faces": faces,
-               "slots": slot_names,
+               "slots": slot_names, "slot_info": slot_info,
                "hide_render": bool(ob.hide_render),
                "hide_viewport": bool(ob.hide_viewport),
                "children_reparented": children}
         bpy.data.objects.remove(ob, do_unlink=True)
         report["proxy_meshes_removed"].append(row)
-        print("PREP-MESH33 %s" % row)
+        print("PREP-MESH34 %s" % row)
     report["kept_hidden_materialed"] = \
         kept_hidden_materialed
-    print("PREP-MESH33 removed=%d kept_mesh_objects=%d "
+    print("PREP-MESH34 removed=%d kept_mesh_objects=%d "
           "kept_hidden_materialed=%s (working copy only, "
-          "source untouched; FIX 33)"
+          "source untouched; FIX 33/34)"
           % (len(report["proxy_meshes_removed"]), kept,
              kept_hidden_materialed))
 
@@ -3365,6 +3415,9 @@ def main(argv):
         hair_plan)
     for msg in report["hair_failures"]:
         print("PREP-HAIR FAIL: " + msg)
+    # FIX 34: proxy/hidden-overlay removal BEFORE census,
+    # so removed meshes' materials read zero faces.
+    remove_hidden_proxy_meshes(report)
     # Census AFTER hair deletion: faces per material + object
     # visibility, so an absent material (mouth cavity class)
     # is explained, not guessed: exporter skips materials
@@ -3394,7 +3447,6 @@ def main(argv):
                     "faces": faces.get(slot.material.name, 0),
                     "hide_render": bool(ob.hide_render),
                     "hide_viewport": bool(ob.hide_viewport)})
-    remove_hidden_proxy_meshes(report)
     mesh_census_and_color_fix(report)
     # UDIM guard first: unpack packed UDIMs exact-bytes so repairs
     # wire exporter-readable images (run #6 crash class).

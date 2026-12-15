@@ -206,6 +206,24 @@ def texture_facts(g, bin_data):
                    pbr.get('metallicRoughnessTexture')),
                'emissive': slot_img(m.get('emissiveTexture')),
                'occlusion': slot_img(m.get('occlusionTexture'))}
+        # FIX 29 dump: texCoord + KHR_texture_transform +
+        # alphaMode per material (solo #12 identical through
+        # UV fixes; prove what the GLB actually carries).
+        def _slot_fact(ref):
+            if not isinstance(ref, dict):
+                return None
+            return {'index': ref.get('index'),
+                    'texCoord': ref.get('texCoord', 0),
+                    'transform': (ref.get('extensions') or {})
+                    .get('KHR_texture_transform')}
+        row['slots'] = {
+            'baseColor': _slot_fact(pbr.get('baseColorTexture')),
+            'normal': _slot_fact(m.get('normalTexture')),
+            'metallicRoughness': _slot_fact(
+                pbr.get('metallicRoughnessTexture'))}
+        row['alphaMode'] = m.get('alphaMode', 'OPAQUE')
+        row['extensions'] = sorted((m.get('extensions')
+                                    or {}).keys())
         for k in ('baseColor', 'normal', 'metallicRoughness',
                   'emissive', 'occlusion'):
             if row[k] is not None:
@@ -257,7 +275,17 @@ def glb_facts(g):
         n = len(((m.get('extras') or {}).get('targetNames') or []))
         morphs[m.get('name', '?')] = n
         total_targets += n
+    prims = []
+    for m in g.get('meshes', []):
+        for pr in m.get('primitives', []):
+            prims.append({
+                'mesh': m.get('name', '?'),
+                'material': pr.get('material'),
+                'attributes': sorted(
+                    (pr.get('attributes') or {}).keys())})
     return {
+        'primitives': prims,
+        'extensions_used': g.get('extensionsUsed', []),
         'joints': len(joints),
         'skins': skins,
         'joint_names': {j: nodes[j].get('name', '') for j in joints},
@@ -517,6 +545,20 @@ def gate(path, source=None, do_validator=True, vreport=None):
     except Exception:
         bin_data = b''
     tf = texture_facts(g, bin_data)
+    # FIX 29: loud GLB dump (materials texCoord/transform/
+    # alphaMode/extensions, primitives COLOR_0/TEXCOORD_n)
+    print('GATE-DUMP29 extensionsUsed=%s'
+          % facts.get('extensions_used'))
+    for r in tf['materials']:
+        print('GATE-DUMP29 material=%r alphaMode=%s '
+              'extensions=%s slots=%s'
+              % (r['name'], r.get('alphaMode'),
+                 r.get('extensions'), r.get('slots')))
+    for pr in facts.get('primitives', []):
+        print('GATE-DUMP29 primitive mesh=%r material=%s '
+              'attributes=%s'
+              % (pr['mesh'], pr['material'],
+                 pr['attributes']))
     tex_res = {
         'images': len(tf['images']),
         'textures': len(tf['textures']),

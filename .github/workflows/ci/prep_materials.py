@@ -148,6 +148,32 @@
 # non-overlay Principled over an overlay-pick reached one;
 # loud PREP-SLOTS line + entry["slots"] per material proves
 # every duplicate's final picks next run. Gate unchanged.
+#
+# ACTIVE-OUTPUT WIRING + SELF-CHECK (Shadowheart run #13,
+# 2026-12-14): REGRESSION — PREP-SLOTS output_reached=False
+# for all 35 Principleds, gate 13 materials textureless,
+# GLB 876->647 MB. Head slots were right (HeadD/HeadN) but
+# no Principled was reachable from the output the exporter
+# reads. Root class: prep wired outputs[0] and counted reach
+# through ANY Material Output, but Blender/Khronos read
+# only the ACTIVE output (is_active_output) — wiring or
+# counting an inactive output (Eevee/Cycles target twin)
+# exports nothing while prep believed it reached. Fixes:
+# reach is measured through the active output only; the
+# guard rewires ONLY when the active Surface reaches an
+# overlay/non-diffuse/no-Base-Color Principled (or none)
+# AND a better replacement Principled exists in the same
+# tree (never disconnects with no replacement, never
+# touches a reached good chain); replacement links to the
+# ACTIVE output Surface, exactly one output stays active
+# (an output already reaching a good Principled is made
+# the active one instead of rewiring); a missing output
+# node is created active. Post-repair self-check: every
+# mesh-used material with faces and a Principled must have
+# output_reached=True or prep exits 3 loud naming them,
+# BEFORE export; unused duplicates, zero-face, and
+# no-Principled solid/alpha-only materials may stay
+# unreached but are named in the report. Gate unchanged.
 import json
 import os
 import re
@@ -631,17 +657,24 @@ def new_tex_node(tree, image, ref_node=None):
     return node
 
 
-def output_reached_principleds(tree):
-    """Principled nodes reachable backward from Material Output
-    Surface (through mix/group chains). Run #10: a repaired
-    Principled the output never reaches exports no diffuse."""
-    reached, visited, stack = [], set(), []
-    for node in tree.nodes:
-        if node.type == "OUTPUT_MATERIAL":
-            surf = node.inputs.get("Surface") \
-                if hasattr(node.inputs, "get") else None
-            if surf is not None:
-                stack += [link.from_node for link in surf.links]
+def material_outputs(tree):
+    return [n for n in tree.nodes
+            if n.type == "OUTPUT_MATERIAL"
+            and n.inputs.get("Surface") is not None]
+
+
+def _is_active_output(node):
+    # Real Blender outputs always carry the flag; duck-typed
+    # test fakes without it count as active (single output).
+    return bool(getattr(node, "is_active_output", True))
+
+
+def _reached_from_output(output):
+    reached, visited = [], set()
+    surf = output.inputs.get("Surface") \
+        if hasattr(output.inputs, "get") else None
+    stack = [link.from_node for link in surf.links] \
+        if surf is not None else []
     while stack:
         nd = stack.pop()
         if nd is None or id(nd) in visited:
@@ -655,6 +688,155 @@ def output_reached_principleds(tree):
             for link in inp.links:
                 stack.append(link.from_node)
     return reached
+
+
+def output_reached_principleds(tree):
+    """Principled nodes reachable backward from the ACTIVE
+    Material Output Surface (through mix/group chains).
+    Run #10: a repaired Principled the output never reaches
+    exports no diffuse. Run #13: reach through an INACTIVE
+    output counts for nothing — Blender/Khronos read only
+    the active output, so counting any output hid a total
+    wiring failure (35/35 unreached, maps dropped)."""
+    reached = []
+    for node in material_outputs(tree):
+        if _is_active_output(node):
+            for pr in _reached_from_output(node):
+                if not any(pr is r for r in reached):
+                    reached.append(pr)
+    return reached
+
+
+def _pick_good(pr):
+    pick, _t, _h = slot_pick(pr, "Base Color")
+    return bool(pick) and not _is_overlay(pick) and \
+        classify_map_role(pick) in ("diffuse", "unknown")
+
+
+def ensure_output_wiring(mat_name, tree, principleds, entry):
+    """Make exactly one Material Output active and reachable
+    to the best Principled, without ever breaking a good
+    authored chain (run #13).
+
+    - Reached good Principled via active output: untouched.
+    - Active Surface reaches only overlay/non-diffuse/
+      no-Base-Color Principled(s), or none, AND a better
+      replacement exists in this tree: link replacement
+      direct to the ACTIVE output Surface.
+    - No replacement (no Principleds, or the reached
+      overlay Principled is the only one): never
+      disconnect; left exactly as authored, loud.
+    - An inactive output already reaching a good
+      Principled is made the single active output instead
+      of rewiring; missing output node is created active.
+    Returns the active output node or None."""
+    if not principleds:
+        return None
+    outputs = material_outputs(tree)
+    if not outputs:
+        out = tree.nodes.new("ShaderNodeOutputMaterial")
+        out.label = "XXXSL prep Material Output (was missing)"
+        outputs = [out]
+        entry["repairs"].append(
+            "Material Output: none in source tree; created "
+            "one (run #13)")
+    # Choose the single active output: prefer one already
+    # reaching a good Principled (active first), then an
+    # active one reaching any Principled, then any active,
+    # then the first. This repairs the inactive-twin trap
+    # without touching authored chains.
+    def _rank(out):
+        reached = _reached_from_output(out)
+        return (0 if any(_pick_good(p) for p in reached)
+                else 1 if reached else 2,
+                0 if _is_active_output(out) else 1)
+    chosen = min(outputs, key=_rank)
+    if not _is_active_output(chosen) or \
+            sum(1 for o in outputs if _is_active_output(o)) != 1:
+        for out in outputs:
+            try:
+                out.is_active_output = out is chosen
+            except Exception:  # noqa: BLE001 - loud below
+                pass
+        entry["repairs"].append(
+            "Material Output: %d output node(s), active set "
+            "to the one reaching %s; exactly one active "
+            "(run #13)"
+            % (len(outputs),
+               "a good Principled"
+               if any(_pick_good(p)
+                      for p in _reached_from_output(chosen))
+               else "the best available chain"))
+    reached = _reached_from_output(chosen)
+    if any(_pick_good(p) for p in reached):
+        return chosen  # reached-good: authored chain untouched
+    # Best replacement: stem-matched good > good > any with
+    # Base Color texture > first (solid-color source).
+    best = next((p for p in principleds if _pick_good(p)
+                 and name_stem_matches(
+                     slot_pick(p, "Base Color")[0], mat_name)),
+                None) or next(
+                (p for p in principleds if _pick_good(p)),
+                None) or next(
+                (p for p in principleds
+                 if _principled_has_basecolor(p)), None)
+    if best is None:
+        # Solid-color source: a reached solid Principled is
+        # exporter-readable as-is; unreached solid still
+        # needs the output or the material exports nothing.
+        if reached:
+            return chosen
+        best = principleds[0]
+    if any(best is p for p in reached):
+        # Reached overlay pick is the only candidate; never
+        # disconnect its chain for itself.
+        entry["repairs"].append(
+            "Material Output: active Surface reaches only "
+            "overlay/non-diffuse Principled and no better "
+            "replacement exists in tree; chain left as "
+            "authored (run #13 guard)")
+        return chosen
+    tree.links.new(best.outputs["BSDF"],
+                   chosen.inputs["Surface"])
+    entry["repairs"].append(
+        "Material Output: active Surface reached %s; wired "
+        "repaired Principled (Base Color %s) direct to "
+        "ACTIVE output, original chain disconnected "
+        "(run #10/#13)"
+        % ("no Principled" if not reached else
+           "only overlay/non-diffuse/no-Base-Color "
+           "Principled(s)",
+           slot_pick(best, "Base Color")[0] or
+           "solid-color, no diffuse map in source"))
+    return chosen
+
+
+def unreached_used_materials(materials):
+    """Pure post-repair self-check (run #13): mesh-used
+    materials with faces and a Principled must have a
+    Principled reachable from the active output, else prep
+    fails loud before export. Unused duplicates, zero-face
+    materials, and no-Principled solid/alpha-only materials
+    may stay unreached but are named. Returns
+    (failures, named) — lists of material names / dicts."""
+    failures, named = [], []
+    for e in materials:
+        slots = e.get("slots") or []
+        if any(s.get("output_reached") for s in slots):
+            continue
+        if not e.get("used_by_mesh_slots"):
+            named.append({"material": e["material"],
+                          "why": "unused material/duplicate"})
+        elif not e.get("faces"):
+            named.append({"material": e["material"],
+                          "why": "zero faces; exporter skips"})
+        elif not slots:
+            named.append({"material": e["material"],
+                          "why": "no Principled; solid/"
+                                 "alpha-only as authored"})
+        else:
+            failures.append(e["material"])
+    return failures, named
 
 
 def _principled_has_basecolor(pr):
@@ -739,9 +921,7 @@ def repair_material(mat, report, used=True, faces=None):
             wirable_names.append(_file_cand)
         diffuse_name = choose_diffuse_candidate(wirable_names,
                                                 mat.name)
-        outputs = [n for n in tree.nodes
-                   if n.type == "OUTPUT_MATERIAL"]
-        if diffuse_name and outputs:
+        if diffuse_name:
             src = tex_by_name.get(diffuse_name)
             pr = tree.nodes.new("ShaderNodeBsdfPrincipled")
             pr.label = "XXXSL prep Principled (exporter-readable)"
@@ -752,8 +932,9 @@ def repair_material(mat, report, used=True, faces=None):
             if "Alpha" in tex.outputs:
                 tree.links.new(tex.outputs["Alpha"],
                                pr.inputs["Alpha"])
-            tree.links.new(pr.outputs["BSDF"],
-                           outputs[0].inputs["Surface"])
+            # Run #13: link via the ACTIVE output (created
+            # if missing), never outputs[0] blind.
+            ensure_output_wiring(mat.name, tree, [pr], entry)
             skipped = [n for n in wirable_names
                        if n != diffuse_name]
             entry["repairs"].append(
@@ -1003,51 +1184,15 @@ def repair_material(mat, report, used=True, faces=None):
                 % (slot,
                    ">".join(chain_types(head)) if head else "paired",
                    name, strength))
-    # Output wiring (run #10): exporter gathers the Principled
-    # reachable from Material Output. If that chain reaches
-    # none (mix/group/transparent output on DAZ clothing /
-    # eyemoisture class), or only one with no Base Color
-    # texture while another repaired Principled carries one,
-    # wire the best Principled direct to output; original
-    # output chain stays in tree, disconnected, loud.
-    outputs = [n for n in tree.nodes
-               if n.type == "OUTPUT_MATERIAL"
-               and n.inputs.get("Surface") is not None]
-    if outputs and principleds:
-        reached = output_reached_principleds(tree)
-
-        def _pick_good(p):
-            pick, _t, _h = slot_pick(p, "Base Color")
-            return bool(pick) and not _is_overlay(pick) and \
-                classify_map_role(pick) in ("diffuse", "unknown")
-
-        # Run #12: prefer stem-matched/non-overlay pick; a
-        # reached Principled carrying overlay Lips must not
-        # shadow a repaired stem-diffuse Principled.
-        best = next((p for p in principleds if _pick_good(p)
-                     and name_stem_matches(
-                         slot_pick(p, "Base Color")[0], mat.name)),
-                    None) or next(
-                    (p for p in principleds if _pick_good(p)),
-                    None) or next(
-                    (p for p in principleds
-                     if _principled_has_basecolor(p)),
-                    principleds[0])
-        if not reached or (best not in reached and
-                           _pick_good(best) and
-                           not any(_pick_good(p)
-                                   for p in reached)):
-            tree.links.new(best.outputs["BSDF"],
-                           outputs[0].inputs["Surface"])
-            entry["repairs"].append(
-                "Material Output: surface chain reached %s; "
-                "wired repaired Principled (Base Color %s) "
-                "direct to output, original chain disconnected "
-                "(run #10)"
-                % ("no Principled" if not reached else
-                   "only Principled(s) without Base Color texture",
-                   "wired" if _principled_has_basecolor(best)
-                   else "solid-color, no diffuse map in source"))
+    # Output wiring (run #10/#13): exporter gathers the
+    # Principled reachable from the ACTIVE Material Output.
+    # Guarded rewire only (see ensure_output_wiring): a
+    # reached good chain is never touched, an overlay/
+    # unreached chain is replaced only when a better
+    # Principled exists in this tree, replacement links to
+    # the active output, exactly one output stays active.
+    if principleds:
+        ensure_output_wiring(mat.name, tree, principleds, entry)
     # Run #11 census stamp: proven no-diffuse-source materials
     # (bra/lingerie/eyebrow class) carry evidence into the
     # inventory so the gate passes solid/alpha-only by design
@@ -1463,6 +1608,21 @@ def main(argv):
         repair_material(mat, report,
                         used=mat.name in used_mats,
                         faces=faces.get(mat.name, 0))
+    # Post-repair self-check (run #13): every mesh-used
+    # material with faces and a Principled must be reachable
+    # from its ACTIVE output or prep fails loud HERE, before
+    # export — never another silent textureless GLB.
+    unreached_fail, unreached_named = \
+        unreached_used_materials(report["materials"])
+    report["unreached_used"] = unreached_fail
+    report["unreached_named"] = unreached_named
+    for item in unreached_named:
+        print("PREP-UNREACHED %s: %s (named, not fatal)"
+              % (item["material"], item["why"]))
+    for name in unreached_fail:
+        print("PREP-UNREACHED %s: mesh-used material, no "
+              "Principled reachable from ACTIVE output "
+              "after repair" % name)
     # Final assert: no packed UDIM may reach the exporter.
     for name in packed_udim_remaining(bpy.data.images):
         msg = "%s: still packed UDIM after prep" % name
@@ -1502,6 +1662,14 @@ def main(argv):
         with open(report_path, "w", encoding="utf-8") as fh:
             json.dump(report, fh, indent=2)
         print("prep report:", report_path)
+    if unreached_fail:
+        print("FAIL: output-reach self-check (run #13); "
+              "mesh-used material(s) with no Principled "
+              "reachable from ACTIVE output — exporter would "
+              "drop their maps:")
+        for name in unreached_fail:
+            print("  " + name)
+        return 3
     if udim_failures:
         print("FAIL: UDIM guard (exporter would crash, run #6):")
         for msg in udim_failures:

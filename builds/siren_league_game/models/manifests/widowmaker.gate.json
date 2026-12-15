@@ -2,14 +2,14 @@
  "file": "work/out/widowmaker.glb",
  "failures": [],
  "warnings": [],
- "bytes": 130488748,
+ "bytes": 80899552,
  "joints": 345,
  "max_joint_depth": 17,
- "morph_targets": 126,
- "meshes": 16,
+ "morph_targets": 25,
+ "meshes": 7,
  "source": {
   "bones": 345,
-  "shape_keys": 126,
+  "shape_keys": 25,
   "format": "standard-inventory",
   "excluded_meshes": [
    "Breath",
@@ -20,7 +20,6 @@
    "Eye_target_up",
    "Fingers",
    "Genitalia",
-   "Hips",
    "Line",
    "Shape_HeadTarget",
    "Shape_Mouth",
@@ -44,33 +43,25 @@
    "cs_neck",
    "cs_poles",
    "cs_root",
-   "cs_spine",
    "cs_viewtarget",
-   "smd_bone_vis.001",
    "tongue"
   ]
  },
  "textures": {
-  "images": 25,
-  "textures": 32,
-  "materials": 22,
-  "materials_with_basecolor": 16,
-  "referenced_images": 25,
+  "images": 15,
+  "textures": 19,
+  "materials": 10,
+  "materials_with_basecolor": 9,
+  "referenced_images": 15,
   "stub_images": [],
   "status": "CHECKED",
-  "source_images": 21,
+  "source_images": 12,
   "blend_partners": [
    "widowmaker_body_s",
-   "widowmaker_body_s_futa",
    "widowmaker_hair_g"
   ],
   "solid_color_materials": [
-   "widowmaker_bikini_cloth",
-   "widowmaker_bikini_strap",
-   "widowmaker_chainlink1",
-   "widowmaker_clothtrim",
-   "widowmaker_lenses",
-   "widowmaker_metal"
+   "widowmaker_lenses"
   ]
  },
  "grey_materials": [],
@@ -80,8 +71,8 @@
  "validator": {
   "ran": true,
   "errors": 0,
-  "warnings": 30,
-  "infos": 16,
+  "warnings": 14,
+  "infos": 8,
   "messages": []
  },
  "verdict": "PASS"

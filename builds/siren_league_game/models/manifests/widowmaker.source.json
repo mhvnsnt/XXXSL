@@ -364,16 +364,6 @@
    "verts": 32,
    "exportable": false
   },
-  "Bottom 1": {
-   "shape_keys": 7,
-   "verts": 1491,
-   "exportable": true
-  },
-  "Bracelets 1": {
-   "shape_keys": 0,
-   "verts": 600,
-   "exportable": true
-  },
   "Breath": {
    "shape_keys": 0,
    "verts": 24,
@@ -454,11 +444,6 @@
    "verts": 224,
    "exportable": false
   },
-  "cs_spine": {
-   "shape_keys": 0,
-   "verts": 32,
-   "exportable": false
-  },
   "cs_viewtarget": {
    "shape_keys": 0,
    "verts": 128,
@@ -499,30 +484,10 @@
    "verts": 5140,
    "exportable": true
   },
-  "Gloves 1": {
-   "shape_keys": 3,
-   "verts": 3058,
-   "exportable": true
-  },
-  "Hips": {
-   "shape_keys": 0,
-   "verts": 32,
-   "exportable": false
-  },
   "Line": {
    "shape_keys": 0,
    "verts": 2,
    "exportable": false
-  },
-  "Lingerie 1": {
-   "shape_keys": 14,
-   "verts": 3199,
-   "exportable": true
-  },
-  "Necklace 1": {
-   "shape_keys": 4,
-   "verts": 673,
-   "exportable": true
   },
   "Shape_HeadTarget": {
    "shape_keys": 0,
@@ -539,30 +504,10 @@
    "verts": 8966,
    "exportable": true
   },
-  "smd_bone_vis.001": {
-   "shape_keys": 0,
-   "verts": 162,
-   "exportable": false
-  },
-  "Stockings 1": {
-   "shape_keys": 6,
-   "verts": 8328,
-   "exportable": true
-  },
-  "Swimsuit 1": {
-   "shape_keys": 16,
-   "verts": 7684,
-   "exportable": true
-  },
   "tongue": {
    "shape_keys": 0,
    "verts": 8,
    "exportable": false
-  },
-  "Top 1": {
-   "shape_keys": 13,
-   "verts": 6756,
-   "exportable": true
   },
   "Torso": {
    "shape_keys": 0,
@@ -613,33 +558,10 @@
    "shape_keys": 20,
    "verts": 14787,
    "exportable": true
-  },
-  "Widowmaker_Body_Futa": {
-   "shape_keys": 38,
-   "verts": 17750,
-   "exportable": true
   }
  },
  "source_blend": "/home/runner/work/XXXSL/XXXSL/work/widowmaker_prepped.blend",
  "materials": {
-  "Widowmaker_trimsthin": {
-   "image": "white_fabric_02_diffuse_2k.jpg",
-   "normal": "white_fabric_02_normal_2k.jpg",
-   "alpha": null,
-   "images": [
-    "white_fabric_02_diffuse_2k.jpg",
-    "white_fabric_02_normal_2k.jpg"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "white_fabric_02_diffuse_2k.jpg",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "white_fabric_02_diffuse_2k.jpg",
-    "white_fabric_02_normal_2k.jpg"
-   ],
-   "faces": 9430
-  },
   "Widowmaker_Lenses": {
    "image": null,
    "normal": null,
@@ -671,98 +593,6 @@
    ],
    "faces": 5040
   },
-  "Widowmaker_BraCups": {
-   "image": "sweetbratrans4",
-   "normal": null,
-   "alpha": null,
-   "images": [
-    "sweetbratrans4"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "sweetbratrans4",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "sweetbratrans4"
-   ],
-   "faces": 266
-  },
-  "Widowmaker_Metal": {
-   "image": null,
-   "normal": null,
-   "alpha": null,
-   "images": [],
-   "blend_partners": [],
-   "diffuse_pick": null,
-   "no_diffuse_source": true,
-   "diffuse_evidence": {
-    "tree_images": {},
-    "class": "solid/alpha-only, no diffuse map in source"
-   },
-   "tree_images": [],
-   "faces": 256
-  },
-  "Widowmaker_Cloth": {
-   "image": "sweetthongtrans4",
-   "normal": null,
-   "alpha": null,
-   "images": [
-    "sweetthongtrans4"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "sweetthongtrans4",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "sweetthongtrans4"
-   ],
-   "faces": 128
-  },
-  "Widowmaker_ClothTrim": {
-   "image": null,
-   "normal": null,
-   "alpha": null,
-   "images": [],
-   "blend_partners": [],
-   "diffuse_pick": null,
-   "no_diffuse_source": true,
-   "diffuse_evidence": {
-    "tree_images": {},
-    "class": "solid/alpha-only, no diffuse map in source"
-   },
-   "tree_images": [],
-   "faces": 2104
-  },
-  "Widowmaker_ChainLink1.001": {
-   "image": null,
-   "normal": null,
-   "alpha": null,
-   "images": [],
-   "blend_partners": [],
-   "diffuse_pick": null,
-   "no_diffuse_source": true,
-   "diffuse_evidence": {
-    "tree_images": {},
-    "class": "solid/alpha-only, no diffuse map in source"
-   },
-   "tree_images": [],
-   "faces": 105
-  },
-  "Widowmaker_Bikini_Cloth": {
-   "image": null,
-   "normal": null,
-   "alpha": null,
-   "images": [],
-   "blend_partners": [],
-   "diffuse_pick": null,
-   "no_diffuse_source": true,
-   "diffuse_evidence": {
-    "tree_images": {},
-    "class": "solid/alpha-only, no diffuse map in source"
-   },
-   "tree_images": [],
-   "faces": 1417
-  },
   "Widowmaker_Shoe": {
    "image": "shoes1_basecolor",
    "normal": "shoes1_normal.jpg",
@@ -784,57 +614,6 @@
     "shoes4_basecolor.jpg"
    ],
    "faces": 8348
-  },
-  "Widowmaker_Socks": {
-   "image": "jk_socks_op11.jpg",
-   "normal": "jk_socks_normal11.jpg",
-   "alpha": null,
-   "images": [
-    "jk_socks_normal11.jpg",
-    "jk_socks_op11.jpg"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "jk_socks_op11.jpg",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "jk_socks_normal11.jpg",
-    "jk_socks_op11.jpg"
-   ],
-   "faces": 8366
-  },
-  "Widowmaker_Bikini_Strap": {
-   "image": null,
-   "normal": null,
-   "alpha": null,
-   "images": [],
-   "blend_partners": [],
-   "diffuse_pick": null,
-   "no_diffuse_source": true,
-   "diffuse_evidence": {
-    "tree_images": {},
-    "class": "solid/alpha-only, no diffuse map in source"
-   },
-   "tree_images": [],
-   "faces": 6512
-  },
-  "Widowmaker_cloth.002": {
-   "image": "white_fabric_02_diffuse_2k.jpg",
-   "normal": "white_fabric_02_normal_2k.jpg",
-   "alpha": null,
-   "images": [
-    "white_fabric_02_diffuse_2k.jpg",
-    "white_fabric_02_normal_2k.jpg"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "white_fabric_02_diffuse_2k.jpg",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "white_fabric_02_diffuse_2k.jpg",
-    "white_fabric_02_normal_2k.jpg"
-   ],
-   "faces": 2362
   },
   "Widowmaker_Eye": {
    "image": "Widowmaker_Eye_Diffuse.jpg",
@@ -932,7 +711,7 @@
    "tree_images": [
     "Widowmaker_body_D.jpg"
    ],
-   "faces": 344
+   "faces": 172
   },
   "Widowmaker_Nails": {
    "image": "Widowmaker_body_D.jpg",
@@ -948,7 +727,7 @@
    "tree_images": [
     "Widowmaker_body_D.jpg"
    ],
-   "faces": 1956
+   "faces": 978
   },
   "Widowmaker_Eyebrows_and_eyelashes": {
    "image": "Widowmaker_body_D.jpg",
@@ -964,59 +743,11 @@
    "tree_images": [
     "Widowmaker_body_D.jpg"
    ],
-   "faces": 300
-  },
-  "Widowmaker_Torso_Futa": {
-   "image": "Widowmaker_body_D_futa.jpg",
-   "normal": "Widowmaker_Body_N_Futa.jpg",
-   "alpha": null,
-   "images": [
-    "Widowmaker_Body_N_Futa.jpg",
-    "Widowmaker_body_D_futa.jpg"
-   ],
-   "blend_partners": [
-    "Widowmaker_Body_S_Futa.jpg"
-   ],
-   "diffuse_pick": "Widowmaker_body_D_futa.jpg",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "Widowmaker_Body_N_Futa.jpg",
-    "Widowmaker_Body_S_Futa.jpg",
-    "Widowmaker_body_D_futa.jpg"
-   ],
-   "faces": 13477
-  },
-  "Widowmaker_Dick": {
-   "image": "Widowmaker_Penis_Albedo",
-   "normal": null,
-   "alpha": null,
-   "images": [
-    "Widowmaker_Penis_Albedo"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "Widowmaker_Penis_Albedo",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "Widowmaker_Penis_Albedo",
-    "Widowmaker_Penis_Balls Veins",
-    "Widowmaker_Penis_Mask1",
-    "Widowmaker_Penis_Mask2",
-    "Widowmaker_Penis_Mask3",
-    "Widowmaker_Penis_SeamMask.png",
-    "Widowmaker_Penis_Shaft Veins Large",
-    "Widowmaker_Penis_Shaft Veins Small",
-    "Widowmaker_Penis_normal_veins_foreskin",
-    "Widowmaker_Penis_normal_veins_v2",
-    "Widowmaker_Penis_specular"
-   ],
-   "faces": 2998
+   "faces": 150
   }
  },
  "blend_partners": [
   "Widowmaker_Body_S.jpg",
-  "Widowmaker_Body_S_Futa.jpg",
   "Widowmaker_Hair_G.jpg"
  ],
  "images": {
@@ -1590,7 +1321,6 @@
   "Eye_target_up",
   "Fingers",
   "Genitalia",
-  "Hips",
   "Line",
   "Shape_HeadTarget",
   "Shape_Mouth",
@@ -1614,11 +1344,9 @@
   "cs_neck",
   "cs_poles",
   "cs_root",
-  "cs_spine",
   "cs_viewtarget",
-  "smd_bone_vis.001",
   "tongue"
  ],
- "glb_bytes": 130488748,
+ "glb_bytes": 80899552,
  "preset": "XXXSL locked no-loss glTF export preset"
 }

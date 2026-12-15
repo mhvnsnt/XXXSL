@@ -4686,6 +4686,261 @@ def apply_futa_slot_faces(report):
                  len(doomed)))
 
 
+def shoe_material(name):
+    """Pure (FIX 62): footwear material slot names."""
+    return bool(re.search(r"shoe|boot|heel|sandal|footwear",
+                          name or "", re.I))
+
+
+def mirror_group_name(name):
+    """Pure (FIX 62): L/R vertex-group (bone) name mirror.
+
+    DAZ Genesis: lFoot/rFoot, lToe/rToe. Also .L/.R, _L/_R,
+    -L/-R suffixes, left/right words, FootL/FootR suffix.
+    No side token -> unchanged (center bones stay)."""
+    n = name or ""
+    low = n.lower()
+    if "left" in low:
+        return n.replace("Left", "Right").replace(
+            "LEFT", "RIGHT").replace("left", "right")
+    if "right" in low:
+        return n.replace("Right", "Left").replace(
+            "RIGHT", "LEFT").replace("right", "left")
+    m = re.search(r"([._\-])([LlRr])$", n)
+    if m:
+        return n[:-1] + ("R" if m.group(2) in "Ll" else "L")
+    if re.match(r"l(?=[A-Z])", n):
+        return "r" + n[1:]
+    if re.match(r"r(?=[A-Z])", n):
+        return "l" + n[1:]
+    if re.match(r"L(?=[A-Z_])", n):
+        return "R" + n[1:]
+    if re.match(r"R(?=[A-Z_])", n):
+        return "L" + n[1:]
+    if re.search(r"(?<=[a-z])L$", n):
+        return n[:-1] + "R"
+    if re.search(r"(?<=[a-z])R$", n):
+        return n[:-1] + "L"
+    return n
+
+
+def single_shoe_mirror_plan(rows, ref):
+    """Pure (FIX 62): Bayonetta solo #36 -- skin clean, ONE
+    gold shoe (left), right foot bare. Census export #66:
+    exactly one visible shoe slot in source (24_shoes
+    3,453 faces on 27_jewelCBack object), no second shoe
+    object/slot, prep deleted only GZM controls -- source
+    truly ships one shoe, no keeper ate the other.
+
+    rows: visible shoe-slot dicts {object, material,
+    slot_index, faces, bounds=[xmin,xmax,zmin,zmax],
+    has_mirror_modifier}. ref: {center_x, height, bottom_z}
+    from visible mesh bound boxes. Mirror ONLY when every
+    shoe row is bottom-of-body, strictly one side of the
+    center plane, no opposite shoe exists, and no mirror
+    modifier already pairs it. Any span/bottom/modifier
+    doubt -> mirror nothing (loud skip reasons); a merged
+    both-shoes slot spans the plane and is never doubled."""
+    height = float(ref.get("height") or 0.0)
+    center = float(ref.get("center_x") or 0.0)
+    bottom = float(ref.get("bottom_z") or 0.0)
+    plane = 0.0 if abs(center) <= 0.02 * height else center
+    plan = {"plane_x": plane, "mirror": [], "skip": []}
+    if not rows or height <= 0:
+        return plan
+    sides = set()
+    eligible = []
+    for row in rows:
+        xmin, xmax, zmin, zmax = row["bounds"]
+        cx = 0.5 * (xmin + xmax)
+        if row.get("has_mirror_modifier"):
+            plan["skip"].append(
+                dict(row, why="mirror modifier already pairs it"))
+            continue
+        if zmax > bottom + 0.35 * height:
+            plan["skip"].append(
+                dict(row, why="shoe slot not at body bottom "
+                              "(zmax=%.3f bottom=%.3f h=%.3f)"
+                              % (zmax, bottom, height)))
+            continue
+        if xmin > plane and cx - plane > 0.03 * height:
+            side = "pos"
+        elif xmax < plane and plane - cx > 0.03 * height:
+            side = "neg"
+        else:
+            plan["skip"].append(
+                dict(row, why="shoe bounds span center plane "
+                              "x=%.3f..%.3f plane=%.3f (both "
+                              "shoes merged or centered)"
+                              % (xmin, xmax, plane)))
+            continue
+        sides.add(side)
+        eligible.append(dict(row, side=side))
+    if plan["skip"]:
+        return plan
+    if len(sides) != 1:
+        plan["skip"] = [dict(r, why="shoe pair already "
+                                    "present both sides")
+                        for r in eligible]
+        return plan
+    plan["mirror"] = eligible
+    return plan
+
+
+def apply_single_shoe_mirror(report):
+    """FIX 62: mirror-copy a lone shoe to the bare foot,
+    working copy only. bmesh duplicate of the shoe faces
+    (UV/color/material layers ride), verts mirrored across
+    the world center plane, winding reversed, shape-key
+    coords mirrored from the originals, vertex weights
+    remapped L<->R group names (mirrored groups created
+    when absent so the exporter skins to the other foot
+    bone). Census + bounds + modifiers logged loud either
+    way; face-count assert, else prep fails loud."""
+    import bmesh
+    from mathutils import Matrix, Vector
+    rows = []
+    ref_min = [None, None, None]
+    ref_max = [None, None, None]
+    for ob in bpy.data.objects:
+        if ob.type != "MESH" or ob.hide_render:
+            continue
+        if not len(ob.data.polygons):
+            continue
+        for corner in ob.bound_box:
+            w = ob.matrix_world @ Vector(corner)
+            for i in range(3):
+                if ref_min[i] is None or w[i] < ref_min[i]:
+                    ref_min[i] = w[i]
+                if ref_max[i] is None or w[i] > ref_max[i]:
+                    ref_max[i] = w[i]
+    if ref_min[0] is None:
+        report["single_shoe_mirror"] = {
+            "plane_x": 0.0, "mirror": [], "skip": []}
+        return
+    ref = {"center_x": 0.5 * (ref_min[0] + ref_max[0]),
+           "height": ref_max[2] - ref_min[2],
+           "bottom_z": ref_min[2]}
+    for ob in bpy.data.objects:
+        if ob.type != "MESH" or ob.hide_render:
+            continue
+        slots = [sl.material.name if sl.material else None
+                 for sl in ob.material_slots]
+        for idx, mat_name in enumerate(slots):
+            if not shoe_material(mat_name):
+                continue
+            verts = set()
+            faces = 0
+            for poly in ob.data.polygons:
+                if poly.material_index == idx:
+                    faces += 1
+                    verts.update(poly.vertices)
+            if not faces:
+                continue
+            ws = [ob.matrix_world @ ob.data.vertices[v].co
+                  for v in verts]
+            rows.append({
+                "object": ob.name, "material": mat_name,
+                "slot_index": idx, "faces": faces,
+                "bounds": [min(w.x for w in ws),
+                           max(w.x for w in ws),
+                           min(w.z for w in ws),
+                           max(w.z for w in ws)],
+                "has_mirror_modifier": any(
+                    m.type == "MIRROR" for m in ob.modifiers),
+                "modifiers": [m.type for m in ob.modifiers],
+                "shape_keys": len(ob.data.shape_keys.key_blocks)
+                if ob.data.shape_keys else 0})
+    plan = single_shoe_mirror_plan(rows, ref)
+    report["single_shoe_mirror"] = plan
+    for row in rows:
+        print("PREP-SHOE62 census %r slot %r faces=%d "
+              "bounds_x=%.3f..%.3f bounds_z=%.3f..%.3f "
+              "modifiers=%s shape_keys=%d (FIX 62)"
+              % (row["object"], row["material"], row["faces"],
+                 row["bounds"][0], row["bounds"][1],
+                 row["bounds"][2], row["bounds"][3],
+                 row["modifiers"], row["shape_keys"]))
+    for item in plan["skip"]:
+        print("PREP-SHOE62 %r slot %r NOT mirrored: %s "
+              "(FIX 62)" % (item["object"], item["material"],
+                            item["why"]))
+    plane = plan["plane_x"]
+    for item in plan["mirror"]:
+        ob = bpy.data.objects[item["object"]]
+        idx = item["slot_index"]
+        group_map = {}
+        for i, grp in enumerate(list(ob.vertex_groups)):
+            mirrored = mirror_group_name(grp.name)
+            if mirrored != grp.name \
+                    and mirrored not in ob.vertex_groups:
+                ob.vertex_groups.new(name=mirrored)
+        for i, grp in enumerate(ob.vertex_groups):
+            mirrored = mirror_group_name(grp.name)
+            group_map[i] = ob.vertex_groups[mirrored].index \
+                if mirrored in ob.vertex_groups else i
+        bm = bmesh.new()
+        bm.from_mesh(ob.data)
+        bm.faces.ensure_lookup_table()
+        bm.verts.ensure_lookup_table()
+        src_faces = [f for f in bm.faces
+                     if f.material_index == idx]
+        src_verts = list({v for f in src_faces for v in f.verts})
+        src_edges = list({e for f in src_faces for e in f.edges})
+        before = len(bm.faces)
+        ret = bmesh.ops.duplicate(
+            bm, geom=src_verts + src_edges + src_faces)
+        geom_map = ret["geom_map"]
+        new_faces = [geom_map[f] for f in src_faces]
+        # local mirror transform: M^-1 * MirrorX(plane) * M
+        mirror_world = Matrix(((-1, 0, 0, 2 * plane),
+                               (0, 1, 0, 0),
+                               (0, 0, 1, 0),
+                               (0, 0, 0, 1)))
+        xform = ob.matrix_world.inverted() \
+            @ mirror_world @ ob.matrix_world
+        shape_layers = list(bm.verts.layers.shape.values())
+        deform = bm.verts.layers.deform.active
+        for orig in src_verts:
+            dup = geom_map[orig]
+            dup.co = xform @ orig.co
+            for layer in shape_layers:
+                dup[layer] = xform @ orig[layer]
+            if deform is not None:
+                weights = {}
+                for gi, w in orig[deform].items():
+                    nk = group_map.get(gi, gi)
+                    weights[nk] = weights.get(nk, 0.0) + w
+                for gi in list(dup[deform].keys()):
+                    del dup[deform][gi]
+                for nk, w in weights.items():
+                    dup[deform][nk] = w
+        bmesh.ops.reverse_faces(bm, faces=new_faces)
+        bm.normal_update()
+        bm.to_mesh(ob.data)
+        bm.free()
+        if getattr(ob.data, "has_custom_normals", False) \
+                and hasattr(ob.data, "free_normals_split"):
+            ob.data.free_normals_split()
+            print("PREP-SHOE62 %r custom split normals "
+                  "cleared (mirrored loops would shade "
+                  "wrong; FIX 62)" % ob.name)
+        ob.data.update()
+        if len(ob.data.polygons) != before + len(src_faces):
+            raise RuntimeError(
+                "PREP-SHOE62 %r face count %d != %d + %d "
+                "after mirror" % (ob.name,
+                                  len(ob.data.polygons),
+                                  before, len(src_faces)))
+        print("PREP-SHOE62 %r slot %r: %d shoe faces "
+              "mirror-copied across plane_x=%.3f to bare "
+              "foot (weights L<->R remapped, shape coords "
+              "mirrored, winding reversed; working copy, "
+              "source untouched; FIX 62)"
+              % (ob.name, item["material"], len(src_faces),
+                 plane))
+
+
 def main(argv):
     out_blend = argv[0]
     report_path = argv[1] if len(argv) > 1 else None
@@ -4893,6 +5148,9 @@ def main(argv):
     # FIX 34: proxy/hidden-overlay removal BEFORE census,
     # so removed meshes' materials read zero faces.
     remove_hidden_proxy_meshes(report)
+    # FIX 62: lone shoe mirror-copy before census, so the
+    # mirrored faces count in census/gate like authored.
+    apply_single_shoe_mirror(report)
     # Census AFTER hair deletion: faces per material + object
     # visibility, so an absent material (mouth cavity class)
     # is explained, not guessed: exporter skips materials

@@ -4443,6 +4443,52 @@ def apply_pbr_wash(report):
                 tint = authored_tint_decision(stats, dc, mat.name)
                 if tint:
                     bc.default_value = tint
+                    # FIX 60: socket default alone is DROPPED by
+                    # Khronos exporter when Base Color is linked
+                    # (Cammy export #63: 19 tints logged, frame
+                    # identical silver, ALBD grayscale). Tint must
+                    # ride a Mix MULTIPLY node tex(A) x tint(B),
+                    # Factor 1 -- exporter emits that as
+                    # baseColorFactor x baseColorTexture.
+                    if bc.links:
+                        _src = bc.links[0].from_socket
+                        _src_node = bc.links[0].from_node
+                        if not (getattr(_src_node, "type", "")
+                                in ("MIX", "MIX_RGB")
+                                and getattr(_src_node,
+                                            "blend_type", "")
+                                == "MULTIPLY"):
+                            _mn = mat.node_tree.nodes.new(
+                                "ShaderNodeMix")
+                            try:
+                                _mn.data_type = "RGBA"
+                            except Exception:
+                                pass
+                            try:
+                                _mn.blend_type = "MULTIPLY"
+                            except Exception:
+                                pass
+                            _mn.label = ("XXXSL authored tint "
+                                         "multiply (FIX 60)")
+                            _fac = _mn.inputs.get("Factor")
+                            if _fac is not None:
+                                _fac.default_value = 1.0
+                            _a = _mn.inputs.get("A")
+                            _b = _mn.inputs.get("B")
+                            if _a is not None and _b is not None:
+                                for _l in list(bc.links):
+                                    mat.node_tree.links.remove(_l)
+                                mat.node_tree.links.new(_src, _a)
+                                _b.default_value = tint
+                                _res = _mn.outputs.get(
+                                    "Result") or _mn.outputs[0]
+                                mat.node_tree.links.new(_res, bc)
+                                print("PREP-TINT60 %s: multiply "
+                                      "mix tex x tint %s "
+                                      "(FIX 60)"
+                                      % (mat.name,
+                                         [round(c, 4)
+                                          for c in tint]))
                     tints.append({"material": mat.name,
                                   "image": pick, "tint": tint,
                                   "stats": stats})

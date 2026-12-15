@@ -642,7 +642,8 @@ def alpha_mask_material(name):
 
 ALPHA_OK_RE = re.compile(
     r"hair|lash|brow|lace|stocking|tear|eyemoisture|"
-    r"transparent|glass|veil|sheer|net|mesh", re.I)
+    r"transparent|glass|lens|glasses|veil|sheer|net|mesh",
+    re.I)
 SKIN_RE = re.compile(
     r"body|head|arms?|legs?|skin|genitals|mouth|scalp|"
     r"hands?|feet|face|neck|torso", re.I)
@@ -666,6 +667,17 @@ def should_wire_diffuse_alpha(name):
     """Pure: diffuse-texture Alpha -> Principled Alpha only
     for alpha-class materials, never skin/opaque."""
     return alpha_ok_material(name)
+
+
+def alpha_no_image_action(name, has_diffuse_tex):
+    """Pure (FIX 35, Master Raven lens): Principled Alpha
+    linked through a chain resolving to no image. Alpha-
+    class (lens/glass/hair...) with a diffuse texture:
+    wire diffuse Alpha direct. Anything else: unlink and
+    keep authored scalar. Never an audit failure alone."""
+    if alpha_ok_material(name) and has_diffuse_tex:
+        return "wire_diffuse_alpha"
+    return "unlink_scalar"
 
 
 def is_flat_grey(color):
@@ -1401,9 +1413,15 @@ def unreached_used_materials(materials):
                     and any(sl.get("alpha_linked")
                             and not sl.get("alpha")
                             for sl in reached):
-                failures.append(
-                    e["material"] + " (reached Principled "
-                    "Alpha linked but resolves to no image)")
+                # FIX 35: repair_alpha_no_image rewires/
+                # unlinks this before export; never fail
+                # the audit solely for imageless alpha.
+                named.append({
+                    "material": e["material"],
+                    "why": "reached Principled Alpha linked "
+                           "but resolves to no image; "
+                           "repaired loud, not fatal "
+                           "(FIX 35)"})
             continue
         if not e.get("used_by_mesh_slots"):
             named.append({"material": e["material"],
@@ -1504,6 +1522,64 @@ def refresh_slot_reports(report, mats_by_name):
                        if n.type == "BSDF_PRINCIPLED"]
         entry["slots"] = slot_report(mat, principleds,
                                      final=True)
+
+
+def repair_alpha_no_image(mat, principleds, entry):
+    """FIX 35 (Master Raven MI_cmn_gla_rimless_lens):
+    Principled Alpha linked through a maker chain that
+    resolves to no image. Alpha-class with direct diffuse
+    texture: wire diffuse Alpha direct (lens/glass BLEND,
+    hair MASK via apply_alpha_mask after). Else unlink,
+    keep authored scalar (diffuse_color alpha, else Alpha
+    default, else 1.0). Loud either way."""
+    tree = mat.node_tree
+    for pr in principleds:
+        inp = pr.inputs.get("Alpha") \
+            if hasattr(pr.inputs, "get") else None
+        if inp is None or not inp.links:
+            continue
+        alpha_img, _t, _h = slot_pick(pr, "Alpha")
+        if alpha_img:
+            continue
+        bc = pr.inputs.get("Base Color")
+        bc_node = bc.links[0].from_node \
+            if bc is not None and bc.links else None
+        has_diffuse = bc_node is not None and \
+            getattr(bc_node, "type", "") == "TEX_IMAGE" and \
+            "Alpha" in bc_node.outputs
+        action = alpha_no_image_action(mat.name, has_diffuse)
+        for link in list(inp.links):
+            tree.links.remove(link)
+        if action == "wire_diffuse_alpha":
+            tree.links.new(bc_node.outputs["Alpha"], inp)
+            if not alpha_mask_material(mat.name) and \
+                    hasattr(mat, "blend_method"):
+                try:
+                    mat.blend_method = "BLEND"
+                except Exception:  # noqa: BLE001
+                    pass
+            entry["repairs"].append(
+                "Alpha: chain resolved to no image; wired "
+                "diffuse %s Alpha direct (alpha-class %s, "
+                "FIX 35)" % (
+                    getattr(getattr(bc_node, "image", None),
+                            "name", "?"),
+                    "MASK" if alpha_mask_material(mat.name)
+                    else "BLEND"))
+        else:
+            authored = None
+            dc = getattr(mat, "diffuse_color", None)
+            if dc is not None and len(dc) >= 4 and \
+                    abs(float(dc[3]) - 1.0) > 1e-6:
+                authored = float(dc[3])
+            elif abs(float(inp.default_value) - 1.0) > 1e-6:
+                authored = float(inp.default_value)
+            inp.default_value = authored \
+                if authored is not None else 1.0
+            entry["repairs"].append(
+                "Alpha: chain resolved to no image; "
+                "unlinked, scalar %r kept (FIX 35)"
+                % inp.default_value)
 
 
 def apply_alpha_mask(mat, principleds, entry):
@@ -3002,6 +3078,7 @@ def repair_material(mat, report, used=True, faces=None):
         apply_skin_uv(mat, tree, principleds, entry)
         apply_skin_pbr(mat, tree, principleds, entry)
     if principleds:
+        repair_alpha_no_image(mat, principleds, entry)
         ensure_output_wiring(mat.name, tree, principleds, entry)
         apply_alpha_mask(mat, principleds, entry)
         apply_grey_fix(mat, principleds, entry,

@@ -700,7 +700,10 @@ def hair_variant_stem(name):
     (FIX 37; suffix-only stemming left each variant its
     own group and all eight rendered). Non-hair -> None."""
     n = str(name or "").strip()
-    m = re.search(r"^(.*?hair)\b", n, re.I)
+    # FIX 43: compound names count too -- Sojourn solo #22
+    # rendered Hair-Noise + HairBack + Commando_HairBand
+    # because \b after 'hair' missed HairBack/HairBand.
+    m = re.search(r"^(.*?hair)", n, re.I)
     if not m:
         return None
     return re.sub(r"\s+", " ", m.group(1)).strip().lower()
@@ -717,8 +720,27 @@ def choose_hair_keeper(objects):
     def visible(o):
         return not o.get("hide_render") and \
             not o.get("hide_viewport")
+    def tier(o):
+        # FIX 43: exact main Hair > HairBack > Noise;
+        # hairband/accessory variants never keeper.
+        n = o["name"].lower()
+        accessory = bool(re.search(
+            r"hairband|hair_band|hair-band|headband|"
+            r"hairpin|hair_clip|hairclip", n))
+        exact = bool(re.search(r"hair\s*$", n)) or \
+            bool(re.search(r"hair\s*[-_]\s*default\s*$", n))
+        hairback = "hairback" in n.replace("_", "") \
+            .replace("-", "").replace(" ", "")
+        noise = "noise" in n
+        return (not accessory, exact, hairback, not noise)
+    # Tier only overrides maker visibility when a noise/
+    # accessory strand mesh is in the group (Sojourn);
+    # ordinary variant sets keep FIX 37 rules.
+    tiered = any(not tier(o)[0] or not tier(o)[3]
+                 for o in objects)
     vis = [o for o in objects if visible(o)]
-    if len(vis) == 1:
+    if len(vis) == 1 and (not tiered or tier(vis[0]) >=
+            max(tier(o) for o in objects)):
         return vis[0]["name"]
 
     def score(o):
@@ -728,7 +750,8 @@ def choose_hair_keeper(objects):
         cornrows = "cornrows" in n
         is_default = bool(re.search(
             r"[-_]\s*default\s*$", o["name"], re.I))
-        return (visible(o), main and brown and cornrows,
+        return (tier(o) if tiered else ()) + (visible(o),
+                main and brown and cornrows,
                 main, is_default, brown, cornrows)
     return max(objects,
                key=lambda o: (score(o), o["name"]))["name"]
@@ -3824,7 +3847,7 @@ def main(argv):
     for item in hair_plan:
         print("PREP-HAIR37 census stem=%r keeper=%r "
               "variants=%s delete=%s (exactly one hair "
-              "mesh may render; FIX 37)"
+              "mesh may render; FIX 37/43 PREP-HAIR43)"
               % (item["stem"], item["keeper"],
                  [item["keeper"]] + item["delete"],
                  item["delete"]))

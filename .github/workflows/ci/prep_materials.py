@@ -588,6 +588,83 @@ def duplicate_material_groups(names):
             if len(v) > 1}
 
 
+ALPHA_MASK_RE = re.compile(r"hair|lash|brow", re.I)
+
+
+def alpha_mask_material(name):
+    """Pure: hair/lash/brow materials must export MASK,
+    never BLEND (defect gate, solo #1)."""
+    return bool(ALPHA_MASK_RE.search(str(name or "")))
+
+
+def is_flat_grey(color):
+    """Pure: Blender unauthored Base Color default 0.8 grey
+    (defect gate is_grey, same 0.01 tolerance)."""
+    try:
+        return color is not None and len(color) >= 3 and \
+            all(abs(float(c) - 0.8) < 0.01 for c in color[:3])
+    except (TypeError, ValueError):
+        return False
+
+
+def hair_variant_stem(name):
+    """Pure: stem shared by duplicate hair variants:
+    'Shadowheart Hair' / 'Shadowheart Hair - Default' ->
+    'shadowheart hair'. Non-hair names return None."""
+    n = str(name or "").strip()
+    if "hair" not in n.lower():
+        return None
+    stem = re.sub(r"\s*[-_]\s*default\s*$", "", n, flags=re.I)
+    stem = re.sub(r"\.\d{3}$", "", stem)
+    return stem.lower()
+
+
+def choose_hair_keeper(objects):
+    """Pure: keeper among duplicate hair variants, given
+    dicts {name, hide_render, hide_viewport}. Source
+    visibility first: a variant the maker hid never wins
+    over a visible one. Tie: the '- Default' named
+    variant is the default look. Returns keeper name."""
+    def score(o):
+        visible = not o.get("hide_render") and \
+            not o.get("hide_viewport")
+        is_default = bool(re.search(
+            r"[-_]\s*default\s*$", o["name"], re.I))
+        return (visible, is_default)
+    return max(objects, key=score)["name"]
+
+
+def duplicate_hair_groups(objects):
+    """Pure: {stem: [object dicts]} hair variant groups
+    with more than one mesh object."""
+    groups = {}
+    for o in objects:
+        stem = hair_variant_stem(o["name"])
+        if stem:
+            groups.setdefault(stem, []).append(o)
+    return {k: v for k, v in sorted(groups.items())
+            if len(v) > 1}
+
+
+def grey_fix_decision(has_texture, base_color, diffuse_color):
+    """Pure: flat-0.8-grey repair. Returns (action, color):
+    textured -> ('white-factor', white) (0.8 is the
+    unauthored default multiplying the map); untextured
+    with authored non-grey diffuse_color ->
+    ('diffuse-color', that color); untextured with no
+    authored color -> ('fail', None) loud, never invent.
+    Non-grey -> (None, None)."""
+    if not is_flat_grey(base_color):
+        return (None, None)
+    if has_texture:
+        return ("white-factor", (1.0, 1.0, 1.0, 1.0))
+    if diffuse_color is not None and \
+            not is_flat_grey(diffuse_color):
+        c = tuple(float(x) for x in diffuse_color[:3])
+        return ("diffuse-color", c + (1.0,))
+    return ("fail", None)
+
+
 def _node_key(node):
     # bpy returns a fresh Python wrapper per access; the
     # underlying datablock pointer is the stable identity.
@@ -1000,6 +1077,94 @@ def refresh_slot_reports(report, mats_by_name):
                                      final=True)
 
 
+def apply_alpha_mask(mat, principleds, entry):
+    """Hair/lash/brow: Math ROUND before Principled Alpha
+    so Khronos exports alphaMode=MASK (cutoff 0.5), never
+    BLEND. Idempotent: an existing ROUND stays."""
+    if not alpha_mask_material(mat.name):
+        return
+    tree = mat.node_tree
+    for pr in principleds:
+        if "Alpha" not in pr.inputs:
+            continue
+        inp = pr.inputs["Alpha"]
+        if not inp.links:
+            # Wire diffuse alpha first if Base Color is a
+            # direct texture with an Alpha output.
+            bc = pr.inputs.get("Base Color")
+            if bc is not None and bc.links and \
+                    bc.links[0].from_node.type == "TEX_IMAGE" and \
+                    "Alpha" in bc.links[0].from_node.outputs:
+                tree.links.new(
+                    bc.links[0].from_node.outputs["Alpha"], inp)
+                entry["repairs"].append(
+                    "Alpha: wired diffuse texture alpha "
+                    "(hair/lash/brow MASK prep, solo #1)")
+            else:
+                entry["repairs"].append(
+                    "Alpha: no alpha source to mask; left "
+                    "as authored (solo #1)")
+                continue
+        src = inp.links[0].from_socket
+        if src.node.type == "MATH" and \
+                getattr(src.node, "operation", "") == "ROUND":
+            continue
+        math_node = tree.nodes.new("ShaderNodeMath")
+        math_node.operation = "ROUND"
+        math_node.label = "XXXSL alpha MASK cutoff 0.5"
+        tree.links.new(src, math_node.inputs[0])
+        tree.links.new(math_node.outputs[0], inp)
+        entry["repairs"].append(
+            "Alpha: Math ROUND inserted before Principled "
+            "Alpha -> glTF alphaMode=MASK cutoff 0.5, "
+            "never BLEND (solo #1)")
+    # Older Blender material settings, where present.
+    if hasattr(mat, "blend_method"):
+        try:
+            mat.blend_method = "CLIP"
+        except Exception:  # noqa: BLE001 - node route is law
+            pass
+    if hasattr(mat, "alpha_threshold"):
+        try:
+            mat.alpha_threshold = 0.5
+        except Exception:  # noqa: BLE001
+            pass
+    entry["alpha_mask"] = True
+
+
+def apply_grey_fix(mat, principleds, entry, failures):
+    """Flat 0.8-grey Base Color: identify by name, repair
+    per grey_fix_decision, fail loud when unauthored and
+    no authored color exists anywhere on the material."""
+    for pr in principleds:
+        bc = pr.inputs.get("Base Color")
+        if bc is None:
+            continue
+        # Linked texture still exports default_value as
+        # baseColorFactor multiplier: 0.8 grey beside a
+        # link IS the defect-gate grey factor.
+        has_tex = bool(bc.links) or \
+            slot_pick(pr, "Base Color")[0] is not None
+        action, color = grey_fix_decision(
+            has_tex, list(bc.default_value),
+            list(getattr(mat, "diffuse_color", []) or []))
+        if action in ("white-factor", "diffuse-color"):
+            bc.default_value = color
+            entry["repairs"].append(
+                "Base Color: flat 0.8 grey (unauthored "
+                "default) -> %s %s (solo #1)"
+                % (action, [round(c, 4) for c in color]))
+            entry["grey_fix"] = action
+        elif action == "fail":
+            failures.append(mat.name)
+            entry["grey_fix"] = "fail-unauthored"
+            entry["repairs"].append(
+                "Base Color: flat 0.8 grey, no texture and "
+                "no authored diffuse_color; prep FAILS "
+                "loud naming this material (solo #1)")
+
+
+
 def repair_material(mat, report, used=True, faces=None):
     entry = {"material": mat.name, "repairs": [], "clamps": [],
              "used_by_mesh_slots": bool(used), "faces": faces,
@@ -1319,6 +1484,9 @@ def repair_material(mat, report, used=True, faces=None):
     # the active output, exactly one output stays active.
     if principleds:
         ensure_output_wiring(mat.name, tree, principleds, entry)
+        apply_alpha_mask(mat, principleds, entry)
+        apply_grey_fix(mat, principleds, entry,
+                       report.setdefault("grey_failures", []))
     # Run #11 census stamp: proven no-diffuse-source materials
     # (bra/lingerie/eyebrow class) carry evidence into the
     # inventory so the gate passes solid/alpha-only by design
@@ -1695,6 +1863,41 @@ def main(argv):
                 name = slot_mats[poly.material_index]
                 if name:
                     faces[name] = faces.get(name, 0) + 1
+    # Duplicate hair variants (solo #1): exactly one may
+    # render/export. Keeper by source visibility, tie to
+    # "- Default"; non-keeper hidden + unlinked from
+    # scene collections in the working copy (datablock
+    # kept, fake user; locked preset lacks use_renderable
+    # so hiding alone would still export both).
+    hair_objs = [{"name": ob.name,
+                  "hide_render": bool(ob.hide_render),
+                  "hide_viewport": bool(ob.hide_viewport)}
+                 for ob in bpy.data.objects
+                 if ob.type == "MESH"]
+    report["hair_variants"] = []
+    for stem, group in duplicate_hair_groups(hair_objs).items():
+        keeper = choose_hair_keeper(group)
+        for o in group:
+            if o["name"] == keeper:
+                continue
+            ob = bpy.data.objects[o["name"]]
+            ob.hide_render = True
+            ob.hide_viewport = True
+            try:
+                ob.data.use_fake_user = True
+            except Exception:  # noqa: BLE001
+                pass
+            for coll in list(ob.users_collection):
+                coll.objects.unlink(ob)
+            report["hair_variants"].append({
+                "stem": stem, "keeper": keeper,
+                "hidden_unlinked": o["name"],
+                "source_hide_render": o["hide_render"],
+                "source_hide_viewport": o["hide_viewport"]})
+            print("PREP-HAIR %s: keeper %r; %r hidden + "
+                  "unlinked from scene (working copy only, "
+                  "datablock kept; solo #1)"
+                  % (stem, keeper, o["name"]))
     used_mats = {}
     for ob in bpy.data.objects:
         if ob.type != "MESH":
@@ -1798,6 +2001,13 @@ def main(argv):
               "reachable from ACTIVE output — exporter would "
               "drop their maps:")
         for name in unreached_fail:
+            print("  " + name)
+        return 3
+    if report.get("grey_failures"):
+        print("FAIL: flat 0.8-grey material(s) with no "
+              "texture and no authored color (solo #1); "
+              "identify/wire diffuse or authored factor:")
+        for name in sorted(set(report["grey_failures"])):
             print("  " + name)
         return 3
     if udim_failures:

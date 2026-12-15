@@ -174,6 +174,23 @@
 # BEFORE export; unused duplicates, zero-face, and
 # no-Principled solid/alpha-only materials may stay
 # unreached but are named in the report. Gate unchanged.
+#
+# NODE IDENTITY + FINAL RECOMPUTE (Shadowheart run #14,
+# 2026-12-14): prep self-check exit 3, 34/34
+# output_reached=False even for Head after "wired direct
+# to ACTIVE output". Root cause ours: bpy hands back a
+# fresh Python wrapper on every node access, so `pr is r`
+# identity between the Principled list captured at repair
+# start and nodes reached via link.from_node is ALWAYS
+# False in real Blender (unit fakes reuse objects, so
+# tests passed). Fixes: node identity by as_pointer()
+# (_same_node/_node_key) everywhere reach/slots/wiring
+# compare nodes; PREP-SLOTS + reach recomputed AFTER all
+# repairs in a final pass (PREP-SLOTS-FINAL) and the
+# self-check reads only that recomputed state; PREP-CHAIN
+# debug for the first 3 materials (active output node,
+# Surface link from_node name/type, reached Principleds).
+# Gate unchanged.
 import json
 import os
 import re
@@ -555,13 +572,30 @@ def duplicate_material_groups(names):
             if len(v) > 1}
 
 
+def _node_key(node):
+    # bpy returns a fresh Python wrapper per access; the
+    # underlying datablock pointer is the stable identity.
+    ptr = getattr(node, "as_pointer", None)
+    if callable(ptr):
+        try:
+            return ("ptr", ptr())
+        except Exception:  # noqa: BLE001 - fall back to id
+            pass
+    return ("id", id(node))
+
+
+def _same_node(a, b):
+    return a is not None and b is not None and \
+        _node_key(a) == _node_key(b)
+
+
 def walk_tex_nodes(node):
     out, visited, stack = [], set(), [node]
     while stack:
         nd = stack.pop()
-        if nd is None or id(nd) in visited:
+        if nd is None or _node_key(nd) in visited:
             continue
-        visited.add(id(nd))
+        visited.add(_node_key(nd))
         if nd.type == "TEX_IMAGE" and nd.image:
             out.append(nd)
         if nd.type == "GROUP" and getattr(nd, "node_tree", None):
@@ -630,9 +664,9 @@ def chain_types(node):
     seen, stack, types = set(), [node], []
     while stack:
         nd = stack.pop()
-        if nd is None or id(nd) in seen:
+        if nd is None or _node_key(nd) in seen:
             continue
-        seen.add(id(nd))
+        seen.add(_node_key(nd))
         types.append(nd.type)
         for inp in nd.inputs:
             for link in inp.links:
@@ -677,9 +711,9 @@ def _reached_from_output(output):
         if surf is not None else []
     while stack:
         nd = stack.pop()
-        if nd is None or id(nd) in visited:
+        if nd is None or _node_key(nd) in visited:
             continue
-        visited.add(id(nd))
+        visited.add(_node_key(nd))
         if nd.type == "BSDF_PRINCIPLED":
             reached.append(nd)
         if nd.type == "GROUP" and getattr(nd, "node_tree", None):
@@ -702,7 +736,7 @@ def output_reached_principleds(tree):
     for node in material_outputs(tree):
         if _is_active_output(node):
             for pr in _reached_from_output(node):
-                if not any(pr is r for r in reached):
+                if not any(_same_node(pr, r) for r in reached):
                     reached.append(pr)
     return reached
 
@@ -755,7 +789,7 @@ def ensure_output_wiring(mat_name, tree, principleds, entry):
             sum(1 for o in outputs if _is_active_output(o)) != 1:
         for out in outputs:
             try:
-                out.is_active_output = out is chosen
+                out.is_active_output = _same_node(out, chosen)
             except Exception:  # noqa: BLE001 - loud below
                 pass
         entry["repairs"].append(
@@ -787,7 +821,7 @@ def ensure_output_wiring(mat_name, tree, principleds, entry):
         if reached:
             return chosen
         best = principleds[0]
-    if any(best is p for p in reached):
+    if any(_same_node(best, p) for p in reached):
         # Reached overlay pick is the only candidate; never
         # disconnect its chain for itself.
         entry["repairs"].append(
@@ -845,9 +879,11 @@ def _principled_has_basecolor(pr):
     return bool(inp is not None and inp.links)
 
 
-def slot_report(mat, principleds):
+def slot_report(mat, principleds, final=False):
     """Loud per-material final picks (run #12): every duplicate
-    head material proves its diffuse/normal + output reach."""
+    head material proves its diffuse/normal + output reach.
+    final=True is the post-all-repairs recompute (run #14)
+    the self-check reads; printed PREP-SLOTS-FINAL."""
     tree = mat.node_tree
     reached = output_reached_principleds(tree) if tree else []
     slots = []
@@ -861,17 +897,63 @@ def slot_report(mat, principleds):
                      getattr(pr, "name", ""),
             "base_color": base, "normal": normal,
             "alpha": alpha,
-            "output_reached": any(pr is r for r in reached)})
+            "output_reached": any(_same_node(pr, r)
+                                  for r in reached)})
     if slots:
         for s in slots:
-            print("PREP-SLOTS %s: principled[%d] base=%s "
+            print("PREP-SLOTS%s %s: principled[%d] base=%s "
                   "normal=%s alpha=%s output_reached=%s"
-                  % (mat.name, s["principled"], s["base_color"],
+                  % ("-FINAL" if final else "",
+                     mat.name, s["principled"], s["base_color"],
                      s["normal"], s["alpha"],
                      s["output_reached"]))
     else:
-        print("PREP-SLOTS %s: no Principled" % mat.name)
+        print("PREP-SLOTS%s %s: no Principled"
+              % ("-FINAL" if final else "", mat.name))
     return slots
+
+
+def chain_debug(mat):
+    """PREP-CHAIN line (run #14): active output node, its
+    Surface link source, and Principleds reached backward
+    from it — proves traversal direction/identity live."""
+    tree = mat.node_tree
+    if not tree:
+        return "PREP-CHAIN %s: no node tree" % mat.name
+    parts = []
+    for out in material_outputs(tree):
+        surf = out.inputs.get("Surface")
+        src = surf.links[0].from_node \
+            if surf is not None and surf.links else None
+        parts.append(
+            "output=%s/%s active=%s surface_from=%s/%s" % (
+                getattr(out, "name", "?"), out.type,
+                _is_active_output(out),
+                getattr(src, "name", None),
+                getattr(src, "type", None)))
+    reached = output_reached_principleds(tree)
+    return "PREP-CHAIN %s: %s reached_principleds=%s" % (
+        mat.name, "; ".join(parts) or "no output node",
+        [getattr(r, "name", "?") for r in reached])
+
+
+def refresh_slot_reports(report, mats_by_name):
+    """Final recompute AFTER all repairs/wiring (run #14):
+    fresh Principled list + reach per material, PREP-CHAIN
+    for the first 3, PREP-SLOTS-FINAL for all. The output-
+    reach self-check must read only this state."""
+    chained = 0
+    for entry in report["materials"]:
+        mat = mats_by_name.get(entry["material"])
+        if mat is None or not getattr(mat, "node_tree", None):
+            continue
+        if chained < 3:
+            print(chain_debug(mat))
+            chained += 1
+        principleds = [n for n in mat.node_tree.nodes
+                       if n.type == "BSDF_PRINCIPLED"]
+        entry["slots"] = slot_report(mat, principleds,
+                                     final=True)
 
 
 def repair_material(mat, report, used=True, faces=None):
@@ -1608,6 +1690,10 @@ def main(argv):
         repair_material(mat, report,
                         used=mat.name in used_mats,
                         faces=faces.get(mat.name, 0))
+    # Final recompute (run #14): slots/reach measured fresh
+    # after ALL repairs/wiring; self-check reads only this.
+    refresh_slot_reports(
+        report, {m.name: m for m in all_mats})
     # Post-repair self-check (run #13): every mesh-used
     # material with faces and a Principled must be reachable
     # from its ACTIVE output or prep fails loud HERE, before

@@ -2010,7 +2010,7 @@ def apply_skin_pbr(mat, tree, principleds, entry):
 
 
 def find_multi_uv_layer(layer_names):
-    """Pure (FIX 27): the multi-UDIM layer, if present."""
+    """Pure (FIX 28): the multi-UDIM layer, if present."""
     for name in layer_names or []:
         if "multi" in name.lower():
             return name
@@ -2018,7 +2018,7 @@ def find_multi_uv_layer(layer_names):
 
 
 def skin_tile_offset(range_u_v):
-    """Pure (FIX 27): UDIM tile origin of an assigned-face
+    """Pure (FIX 28): UDIM tile origin of an assigned-face
     UV range [min_u, max_u, min_v, max_v] in the multi
     layer. DAZ G9: ArmsD/BodyD/HeadD/LegsD are per-tile
     images; the island lives at u in [tile, tile+1]."""
@@ -2027,21 +2027,24 @@ def skin_tile_offset(range_u_v):
             int(math.floor(range_u_v[2])))
 
 
-def skin_uv_layer_name(mat_name):
-    """Pure (FIX 27): copy-layer name, e.g. Shadowheart
-    Arms -> 'XXXSL Arms UV' (Blender 63-char cap)."""
-    words = [w for w in re.split(r"[^A-Za-z0-9]+", mat_name or "")
-             if w]
-    tail = words[-1] if words else "Skin"
-    return ("XXXSL %s UV" % tail)[:63]
-
-
-def offset_uv_buffer(buf, offset):
-    """Pure (FIX 27): flat uv array minus tile offset."""
-    from array import array as _arr
+def skin_mapping_transform(offset):
+    """Pure (FIX 28): Mapping-node (location, scale) that
+    shifts multi-UDIM coords into the tile image's 0-1
+    space: location = -tile, scale = 1 (export #27 log:
+    Arms tile (3,0) span .964x.956, Body (1,0), Head
+    (0,0) -- full-tile islands, NO uv_scale; the .5
+    scale in one browser summary was not in the log).
+    Blender Mapping POINT: out = location + scale * in.
+    The Khronos glTF exporter converts a UVMap + Mapping
+    (Point, Location X/Y, Scale X/Y) chain into
+    KHR_texture_transform (Blender manual, glTF 2.0 UV
+    Mapping); Godot 4's glTF importer supports
+    KHR_texture_transform per-texture. No new UV layers:
+    export #27 crashed at Blender's 8-layer limit
+    (5 source layers + Arms/Body/Genitals copies, Legs
+    copy returned None)."""
     ou, ov = offset
-    return _arr("f", [v - (ou if i % 2 == 0 else ov)
-                      for i, v in enumerate(buf)])
+    return ((-float(ou), -float(ov), 0.0), (1.0, 1.0, 1.0))
 
 
 def _uv_layer_range(layer):
@@ -2100,46 +2103,19 @@ def _assigned_uv_range(obj, mat, layer):
             round(lo_v, 3), round(hi_v, 3)], faces
 
 
-def _make_tile_uv_layer(mesh, src_name, new_name, offset):
-    """Copy src layer minus tile offset into new_name on the
-    working copy. Active + active_render restored exactly
-    (uv_layers.new steals active). Source never saved."""
-    from array import array as _arr
-    active_name = (mesh.uv_layers.active.name
-                   if mesh.uv_layers.active else None)
-    render_name = None
-    for layer in mesh.uv_layers:
-        if getattr(layer, "active_render", False):
-            render_name = layer.name
-    src = mesh.uv_layers[src_name]
-    n = len(src.data)
-    buf = _arr("f", [0.0]) * (2 * n)
-    src.data.foreach_get("uv", buf)
-    if new_name in mesh.uv_layers:
-        mesh.uv_layers.remove(mesh.uv_layers[new_name])
-    new_layer = mesh.uv_layers.new(name=new_name)
-    new_layer.data.foreach_set(
-        "uv", offset_uv_buffer(buf, offset))
-    for i, layer in enumerate(mesh.uv_layers):
-        if layer.name == active_name:
-            mesh.uv_layers.active_index = i
-        layer.active_render = (layer.name == render_name)
-    mesh.update()
-    return new_layer.name
-
-
 def apply_skin_uv(mat, tree, principleds, entry):
-    """FIX 27 (solo #11 mottled identical after FIX 26):
-    ArmsD etc. are DAZ multi-UDIM TILE images \u2014 the
-    island sits in one tile of Base Multi UDIM (u range
-    whole mesh .007-4.958), NOT in Base Single UDIM
-    (all-body 0-1, wrong islands, FIX 26) and NOT at
-    multi coords unshifted (samples past the tile image).
-    Per skin material: assigned-face range in the multi
-    layer -> tile offset -> copy layer 'XXXSL <part> UV'
-    = multi - offset -> UVMap node that layer on prep-
-    wired diffuse/normal/roughness tex nodes. Active UV
-    and other materials untouched; source never saved."""
+    """FIX 28 (export #27 crashed): FIX 27's tile copy
+    layers hit Blender's 8-UV-layer limit (5 source +
+    Arms/Body/Genitals copies; Legs copy returned None,
+    crash on .name, no prepped file saved). Same tile
+    math, no new layers: per skin material, assigned-
+    face range in Base Multi UDIM -> tile offset ->
+    UVMap(Base Multi UDIM) -> Mapping(location=-tile,
+    scale=1, Point) -> prep-wired diffuse/normal/
+    roughness tex nodes. Khronos exporter turns UVMap +
+    Mapping into KHR_texture_transform; Godot 4 glTF
+    import supports it. Active UV and other materials
+    untouched; source never saved."""
     for node in tree.nodes:
         if getattr(node, "type", "") != "GROUP":
             continue
@@ -2152,7 +2128,7 @@ def apply_skin_uv(mat, tree, principleds, entry):
                                  getattr(fn, "uv_map", "") or
                                  inp.links[0].from_socket.name)
             ins.append("%s<-%s" % (inp.name, src))
-        print("PREP-SKIN27 %s: group=%s inputs=%s"
+        print("PREP-SKIN28 %s: group=%s inputs=%s"
               % (mat.name, getattr(node, "name", "?"), ins))
     meshes = []
     try:
@@ -2165,10 +2141,10 @@ def apply_skin_uv(mat, tree, principleds, entry):
     except Exception:  # noqa: BLE001
         meshes = []
     if not meshes:
-        print("PREP-SKIN27 %s: no mesh uses material; "
+        print("PREP-SKIN28 %s: no mesh uses material; "
               "UV unchanged" % mat.name)
         return
-    chosen = None
+    chosen = None  # (multi_layer_name, tile_offset)
     for obj in meshes:
         mesh = obj.data
         layers = [l.name for l in mesh.uv_layers]
@@ -2176,43 +2152,49 @@ def apply_skin_uv(mat, tree, principleds, entry):
                   if mesh.uv_layers.active else None)
         multi = find_multi_uv_layer(layers)
         for layer in mesh.uv_layers:
-            print("PREP-SKIN27 %s: mesh=%s uv_layer=%s "
+            print("PREP-SKIN28 %s: mesh=%s uv_layer=%s "
                   "range_u_v=%s active=%s"
                   % (mat.name, obj.name, layer.name,
                      _uv_layer_range(layer), active))
         if not multi:
-            print("PREP-SKIN27 %s: mesh=%s no multi-UDIM "
+            print("PREP-SKIN28 %s: mesh=%s no multi-UDIM "
                   "layer in %s; UV unchanged"
                   % (mat.name, obj.name, layers))
             continue
         rng, faces = _assigned_uv_range(
             obj, mat, mesh.uv_layers[multi])
         if not rng:
-            print("PREP-SKIN27 %s: mesh=%s no assigned "
+            print("PREP-SKIN28 %s: mesh=%s no assigned "
                   "faces; UV unchanged" % (mat.name, obj.name))
             continue
         offset = skin_tile_offset(rng)
         span = (round(rng[1] - rng[0], 3),
                 round(rng[3] - rng[2], 3))
-        if offset == (0, 0):
-            layer_name = multi
-        else:
-            layer_name = _make_tile_uv_layer(
-                mesh, multi, skin_uv_layer_name(mat.name),
-                offset)
-        print("PREP-SKIN27 %s: mesh=%s assigned_faces=%d "
+        loc, scale = skin_mapping_transform(offset)
+        print("PREP-SKIN28 %s: mesh=%s assigned_faces=%d "
               "multi_range_u_v=%s tile_offset=%s span=%s "
-              "chosen_uv=%s active=%s"
+              "chosen_uv=%s mapping_location=%s "
+              "mapping_scale=%s uv_layer_count=%d "
+              "active=%s"
               % (mat.name, obj.name, faces, rng, offset,
-                 span, layer_name, active))
+                 span, multi, loc, scale,
+                 len(mesh.uv_layers), active))
         if span[0] > 1.001 or span[1] > 1.001:
             entry["repairs"].append(
                 "WARNING skin UV assigned range spans "
                 "more than one tile: range=%s span=%s "
-                "offset=%s (FIX 27)" % (rng, span, offset))
-        chosen = layer_name
+                "offset=%s (FIX 28)" % (rng, span, offset))
+        if chosen is not None and chosen != (multi, offset):
+            entry["repairs"].append(
+                "WARNING skin UV tile differs across "
+                "meshes: %s vs %s; first wins (FIX 28)"
+                % (chosen, (multi, offset)))
+        elif chosen is None:
+            chosen = (multi, offset)
     if not chosen:
         return
+    multi_name, tile_offset = chosen
+    map_loc, map_scale = skin_mapping_transform(tile_offset)
     for pr in principleds:
         for slot in ("Base Color", "Roughness", "Normal"):
             inp = pr.inputs.get(slot) \
@@ -2228,25 +2210,47 @@ def apply_skin_uv(mat, tree, principleds, entry):
                 img_name = getattr(getattr(tn, "image", None),
                                    "name", None)
                 use = None if (img_name and
-                               "<UDIM>" in img_name) else chosen
-                print("PREP-SKIN27 %s: slot=%s image=%s "
+                               "<UDIM>" in img_name)                     else multi_name
+                print("PREP-SKIN28 %s: slot=%s image=%s "
                       "extension=%s vector_linked=%s "
-                      "chosen_uv=%s"
+                      "chosen_uv=%s tile_offset=%s "
+                      "mapping_location=%s mapping_scale=%s"
                       % (mat.name, slot, img_name,
                          getattr(tn, "extension", None),
                          bool(vec is not None and vec.links),
-                         use))
+                         use, tile_offset, map_loc,
+                         map_scale))
                 if use and vec is not None and not vec.links:
                     uv = tree.nodes.new("ShaderNodeUVMap")
                     uv.uv_map = use
                     uv.label = ("XXXSL prep UVMap %s "
-                                "(skin UDIM tile, FIX 27)"
+                                "(skin UDIM tile, FIX 28)"
                                 % use)
-                    tree.links.new(uv.outputs["UV"], vec)
+                    src_out = uv.outputs["UV"]
+                    if tile_offset != (0, 0):
+                        mp = tree.nodes.new(
+                            "ShaderNodeMapping")
+                        mp.vector_type = "POINT"
+                        mp.label = ("XXXSL prep Mapping "
+                                    "tile %s (FIX 28)"
+                                    % (tile_offset,))
+                        mp.inputs["Location"].default_value \
+                            = map_loc
+                        mp.inputs["Rotation"].default_value \
+                            = (0.0, 0.0, 0.0)
+                        mp.inputs["Scale"].default_value \
+                            = map_scale
+                        tree.links.new(src_out,
+                                       mp.inputs["Vector"])
+                        src_out = mp.outputs["Vector"]
+                    tree.links.new(src_out, vec)
                     entry["repairs"].append(
-                        "%s: UVMap %r wired (multi-UDIM "
-                        "tile image %s shifted to 0-1; "
-                        "FIX 27)" % (slot, use, img_name))
+                        "%s: UVMap %r + Mapping "
+                        "location=%s scale=%s wired "
+                        "(KHR_texture_transform tile "
+                        "shift, image %s; FIX 28)"
+                        % (slot, use, map_loc, map_scale,
+                           img_name))
 
 
 def repair_material(mat, report, used=True, faces=None):

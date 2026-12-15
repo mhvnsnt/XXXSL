@@ -4734,12 +4734,24 @@ def single_shoe_mirror_plan(rows, ref):
 
     rows: visible shoe-slot dicts {object, material,
     slot_index, faces, bounds=[xmin,xmax,zmin,zmax],
-    has_mirror_modifier}. ref: {center_x, height, bottom_z}
-    from visible mesh bound boxes. Mirror ONLY when every
-    shoe row is bottom-of-body, strictly one side of the
-    center plane, no opposite shoe exists, and no mirror
-    modifier already pairs it. Any span/bottom/modifier
-    doubt -> mirror nothing (loud skip reasons); a merged
+    has_mirror_modifier, mirror_modifiers=[{name,
+    show_render, use_axis, plane_x,
+    use_mirror_vertex_groups}]}. ref: {center_x, height,
+    bottom_z} from visible mesh bound boxes. Mirror ONLY
+    when every shoe row is bottom-of-body, strictly one
+    side of the center plane, and no opposite shoe exists.
+    FIX 63 (export #67): Bayonetta shoe object DOES carry
+    a MIRROR modifier (bounds x=0.150..0.292, one side)
+    yet solo #36 shows ONE shoe -- modifier presence does
+    NOT prove pairing (disabled in render, wrong axis, or
+    origin at the shoe mirroring in place). So: a mirror
+    modifier that is render-enabled, X-axis, plane at the
+    body center, and vertex-group-mirroring is APPLIED in
+    prep (realized geometry, exporter cannot drop it);
+    any other mirror modifier is REMOVED (working copy)
+    and the shoe is bmesh-mirrored across center. Mirror
+    modifier with no detail dict -> loud skip (unknown).
+    Any span/bottom doubt -> mirror nothing; a merged
     both-shoes slot spans the plane and is never doubled."""
     height = float(ref.get("height") or 0.0)
     center = float(ref.get("center_x") or 0.0)
@@ -4753,10 +4765,6 @@ def single_shoe_mirror_plan(rows, ref):
     for row in rows:
         xmin, xmax, zmin, zmax = row["bounds"]
         cx = 0.5 * (xmin + xmax)
-        if row.get("has_mirror_modifier"):
-            plan["skip"].append(
-                dict(row, why="mirror modifier already pairs it"))
-            continue
         if zmax > bottom + 0.35 * height:
             plan["skip"].append(
                 dict(row, why="shoe slot not at body bottom "
@@ -4775,7 +4783,39 @@ def single_shoe_mirror_plan(rows, ref):
                               % (xmin, xmax, plane)))
             continue
         sides.add(side)
-        eligible.append(dict(row, side=side))
+        # FIX 63: classify mirror modifiers, never trust
+        # mere presence (export #67 / solo #36 one shoe).
+        mods = row.get("mirror_modifiers")
+        if row.get("has_mirror_modifier") and mods is None:
+            plan["skip"].append(
+                dict(row, why="mirror modifier present but "
+                              "no detail census (unknown "
+                              "pairing; FIX 63)"))
+            continue
+        effective = []
+        ineffective = []
+        for mod in mods or []:
+            axis = mod.get("use_axis") or [False, False, False]
+            mplane = mod.get("plane_x")
+            if mod.get("show_render") and axis[0] \
+                    and mplane is not None \
+                    and abs(float(mplane) - plane) \
+                    <= 0.02 * height \
+                    and mod.get("use_mirror_vertex_groups",
+                                True):
+                effective.append(mod["name"])
+            else:
+                ineffective.append(mod["name"])
+        if effective:
+            eligible.append(dict(
+                row, side=side, action="apply_modifier",
+                apply_modifiers=effective,
+                remove_modifiers=ineffective))
+        else:
+            eligible.append(dict(
+                row, side=side, action="bmesh",
+                apply_modifiers=[],
+                remove_modifiers=ineffective))
     if plan["skip"]:
         return plan
     if len(sides) != 1:
@@ -4848,6 +4888,30 @@ def apply_single_shoe_mirror(report):
                            max(w.z for w in ws)],
                 "has_mirror_modifier": any(
                     m.type == "MIRROR" for m in ob.modifiers),
+                # FIX 63 detail census: presence != pairing
+                "mirror_modifiers": [{
+                    "name": m.name,
+                    "show_render": bool(m.show_render),
+                    "show_viewport": bool(m.show_viewport),
+                    "use_axis": [bool(a) for a in m.use_axis],
+                    "use_bisect_axis": [bool(a) for a in
+                                        m.use_bisect_axis],
+                    "use_clip": bool(m.use_clip),
+                    "use_mirror_merge": bool(
+                        m.use_mirror_merge),
+                    "use_mirror_vertex_groups": bool(
+                        m.use_mirror_vertex_groups),
+                    "mirror_object": m.mirror_object.name
+                    if m.mirror_object else None,
+                    "plane_x": float(
+                        (m.mirror_object.matrix_world
+                         .translation.x)
+                        if m.mirror_object else
+                        ob.matrix_world.translation.x),
+                } for m in ob.modifiers
+                    if m.type == "MIRROR"],
+                "origin_x": float(
+                    ob.matrix_world.translation.x),
                 "modifiers": [m.type for m in ob.modifiers],
                 "shape_keys": len(ob.data.shape_keys.key_blocks)
                 if ob.data.shape_keys else 0})
@@ -4861,6 +4925,10 @@ def apply_single_shoe_mirror(report):
                  row["bounds"][0], row["bounds"][1],
                  row["bounds"][2], row["bounds"][3],
                  row["modifiers"], row["shape_keys"]))
+        print("PREP-SHOE63 %r origin_x=%.3f "
+              "mirror_modifiers=%s (FIX 63)"
+              % (row["object"], row["origin_x"],
+                 row["mirror_modifiers"]))
     for item in plan["skip"]:
         print("PREP-SHOE62 %r slot %r NOT mirrored: %s "
               "(FIX 62)" % (item["object"], item["material"],
@@ -4869,6 +4937,61 @@ def apply_single_shoe_mirror(report):
     for item in plan["mirror"]:
         ob = bpy.data.objects[item["object"]]
         idx = item["slot_index"]
+        # FIX 63: ineffective mirror modifiers (disabled /
+        # wrong axis / plane at the shoe) removed first so
+        # the exporter cannot double in place or drop the
+        # pair; effective ones applied (realized) below.
+        for mod_name in item.get("remove_modifiers") or []:
+            mod = ob.modifiers.get(mod_name)
+            if mod is not None:
+                ob.modifiers.remove(mod)
+                print("PREP-SHOE63 %r mirror modifier %r "
+                      "REMOVED working copy (not pairing "
+                      "across center; FIX 63)"
+                      % (ob.name, mod_name))
+        if item.get("action") == "apply_modifier":
+            before_faces = sum(
+                1 for p in ob.data.polygons
+                if p.material_index == idx)
+            applied = True
+            for mod_name in item["apply_modifiers"]:
+                bpy.context.view_layer.objects.active = ob
+                ob.select_set(True)
+                try:
+                    bpy.ops.object.modifier_apply(
+                        modifier=mod_name)
+                except Exception as exc:
+                    applied = False
+                    print("PREP-SHOE63 %r modifier_apply %r "
+                          "FAILED %s; falling back to "
+                          "remove + bmesh mirror (FIX 63)"
+                          % (ob.name, mod_name, exc))
+                    mod = ob.modifiers.get(mod_name)
+                    if mod is not None:
+                        ob.modifiers.remove(mod)
+                ob.select_set(False)
+            after_faces = sum(
+                1 for p in ob.data.polygons
+                if p.material_index == idx)
+            if applied and after_faces == 2 * before_faces:
+                print("PREP-SHOE63 %r slot %r: mirror "
+                      "modifier APPLIED, shoe faces %d -> "
+                      "%d (pair realized in geometry; "
+                      "FIX 63)"
+                      % (ob.name, item["material"],
+                         before_faces, after_faces))
+                continue
+            print("PREP-SHOE63 %r slot %r: modifier apply "
+                  "did not pair (%d -> %d faces); bmesh "
+                  "mirror fallback (FIX 63)"
+                  % (ob.name, item["material"],
+                     before_faces, after_faces))
+            if after_faces != before_faces:
+                raise RuntimeError(
+                    "PREP-SHOE63 %r shoe faces %d != %d "
+                    "after failed modifier apply; refusing "
+                    "to guess" % (ob.name, after_faces,
+                                  before_faces))
         group_map = {}
         for i, grp in enumerate(list(ob.vertex_groups)):
             mirrored = mirror_group_name(grp.name)

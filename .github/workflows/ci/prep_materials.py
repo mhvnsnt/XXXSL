@@ -232,6 +232,21 @@ CLAMP_01 = {
     "Iridescence Roughness",
 }
 # Slots repaired by direct TEX_IMAGE wiring when a pick exists.
+# FIX 23 (solo #8, mottled skin identical after alpha fix):
+# alpha was not the visual cause. Remaining suspects are the
+# diffuse chain itself: (a) maker group mixes diffuse with a
+# second layer by alpha/mask factor and prep wired diffuse
+# alone (RGB in masked areas is white/invalid -> white
+# patches), (b) UVMap node inside the maker group was lost
+# when prep created its Principled in the outer tree (new tex
+# node copied a Vector socket from another tree / none ->
+# exporter default UV), (c) fix22 roughness wired the first
+# roughness-class map in the pool, stem-unmatched. Fix: UVMap
+# preservation across group trees, maker-mix replication for
+# skin diffuse, stem-matched roughness only, loud PREP-SKIN
+# dump (diffuse identity/size/colorspace, UV source, normal/
+# roughness picks, metallic/specular/roughness, mesh UV +
+# color attributes) so the next log proves the chain.
 DIRECT_SLOTS = ("Base Color", "Alpha", "Roughness", "Metallic",
                 "Emission Color")
 NORMAL_SLOTS = ("Normal", "Coat Normal")
@@ -845,6 +860,148 @@ def chain_types(node):
     return types
 
 
+def uv_map_name_from_socket(sock):
+    """Pure-ish: UV layer name if socket comes from a UVMap
+    node, else None. Duck-typed for tests."""
+    nd = getattr(sock, "node", None)
+    if nd is not None and getattr(nd, "type", "") == "UVMAP":
+        return getattr(nd, "uv_map", None) or None
+    return None
+
+
+def ref_uv_map_name(tree, ref_node):
+    """UV layer the maker tex node sampled, traced across
+    group trees (FIX 23). Direct UVMAP link in its own tree;
+    or GROUP_INPUT vector -> group instance in the outer tree
+    -> that instance input's UVMAP. None = default UV."""
+    if ref_node is None:
+        return None
+    vec = ref_node.inputs.get("Vector") \
+        if hasattr(ref_node.inputs, "get") else None
+    if vec is None or not vec.links:
+        return None
+    sock = vec.links[0].from_socket
+    name = uv_map_name_from_socket(sock)
+    if name:
+        return name
+    src = vec.links[0].from_node
+    if getattr(src, "type", "") != "GROUP_INPUT":
+        return None
+    # Which group-input socket feeds Vector? The link's
+    # from_socket name on GROUP_INPUT is the input name.
+    in_name = getattr(sock, "name", None)
+    ref_tree = getattr(ref_node, "id_data", None)
+    for nd in getattr(tree, "nodes", []):
+        if getattr(nd, "type", "") != "GROUP":
+            continue
+        if ref_tree is not None and \
+                getattr(nd, "node_tree", None) is not ref_tree:
+            continue
+        inp = nd.inputs.get(in_name) \
+            if hasattr(nd.inputs, "get") else None
+        if inp is not None and inp.links:
+            return uv_map_name_from_socket(
+                inp.links[0].from_socket)
+    return None
+
+
+def stem_matched_roughness(names, material_name,
+                            diffuse_name=None):
+    """Pure (FIX 23): roughness map only when its stem
+    matches the material/diffuse stem (ArmsR for ArmsD).
+    Fix 22 wired sorted(pool)[0] — any roughness in the
+    tree (makeup/lips class) could land on skin."""
+    cores = {_stem_core(material_name),
+             _stem_core(diffuse_name)}
+    cores.discard("")
+    for n in sorted(names):
+        if classify_map_role(n) != "roughness":
+            continue
+        if any(stem_match_core(_stem_core(n), c)
+               for c in cores):
+            return n
+    return None
+
+
+def _mix_color_inputs(node):
+    """[(slot_name, input)] color inputs of a Mix node."""
+    out = []
+    for cand in ("A", "B", "Color1", "Color2"):
+        inp = node.inputs.get(cand) \
+            if hasattr(node.inputs, "get") else None
+        if inp is not None:
+            out.append((cand, inp))
+    return out
+
+
+def find_maker_mix(tree, diffuse_name):
+    """Maker Mix node (incl. group trees) where one color
+    input resolves to the diffuse texture and the factor is
+    linked (alpha/mask) — the layer prep dropped when it
+    wired diffuse alone (FIX 23). Returns dict or None:
+    {node, diffuse_slot, other_slot, other_image,
+     other_color, factor_image, factor_is_diffuse_alpha}"""
+    seen, stack = set(), list(getattr(tree, "nodes", []))
+    while stack:
+        nd = stack.pop()
+        if nd is None or _node_key(nd) in seen:
+            continue
+        seen.add(_node_key(nd))
+        if getattr(nd, "type", "") == "GROUP" and \
+                getattr(nd, "node_tree", None):
+            stack.extend(nd.node_tree.nodes)
+        if getattr(nd, "type", "") not in ("MIX", "MIX_RGB"):
+            continue
+        fac = None
+        for cand in ("Factor", "Fac"):
+            inp = nd.inputs.get(cand) \
+                if hasattr(nd.inputs, "get") else None
+            if inp is not None:
+                fac = inp
+                break
+        if fac is None or not fac.links:
+            continue
+        slots = _mix_color_inputs(nd)
+        if len(slots) < 2:
+            continue
+        resolved = {}
+        for slot, inp in slots:
+            if inp.links:
+                nm, _tn = pick_from_node(
+                    inp.links[0].from_node,
+                    inp.links[0].from_socket.name)
+                resolved[slot] = nm
+            else:
+                resolved[slot] = None
+        if diffuse_name not in resolved.values():
+            continue
+        dslot = [k for k, v in resolved.items()
+                 if v == diffuse_name][0]
+        oslot = [k for k, _i in slots if k != dslot][0]
+        oinp = dict(slots)[oslot]
+        fsrc = fac.links[0].from_node
+        fimg, _ft = pick_from_node(
+            fsrc, fac.links[0].from_socket.name)
+        return {
+            "node": nd, "diffuse_slot": dslot,
+            "other_slot": oslot,
+            "other_image": resolved.get(oslot),
+            "other_color": (list(oinp.default_value)
+                            if not oinp.links and hasattr(
+                                oinp, "default_value")
+                            else None),
+            "factor_image": fimg,
+            "factor_is_diffuse_alpha": bool(
+                getattr(fsrc, "type", "") == "TEX_IMAGE"
+                and getattr(getattr(fsrc, "image", None),
+                            "name", None) == diffuse_name
+                and fac.links[0].from_socket.name == "Alpha"),
+            "blend_type": getattr(nd, "blend_type", "MIX"),
+        }
+    return None
+
+
+
 def new_tex_node(tree, image, ref_node=None):
     node = tree.nodes.new("ShaderNodeTexImage")
     node.image = image
@@ -857,8 +1014,27 @@ def new_tex_node(tree, image, ref_node=None):
                 pass
         vec = ref_node.inputs.get("Vector")
         if vec is not None and vec.links:
-            tree.links.new(vec.links[0].from_socket,
-                           node.inputs["Vector"])
+            # FIX 23: only copy the Vector link when the
+            # source node lives in THIS tree. A socket from
+            # a maker group tree is not exporter-readable
+            # here; recreate the maker's UVMap instead, or
+            # the exporter falls back to the default UV and
+            # skin samples the wrong islands (mottled).
+            src_node = vec.links[0].from_node
+            if any(src_node is n or _node_key(src_node) ==
+                   _node_key(n) for n in tree.nodes):
+                tree.links.new(vec.links[0].from_socket,
+                               node.inputs["Vector"])
+            else:
+                uv_name = ref_uv_map_name(tree, ref_node)
+                if uv_name:
+                    uv = tree.nodes.new("ShaderNodeUVMap")
+                    uv.uv_map = uv_name
+                    uv.label = ("XXXSL prep UVMap %s "
+                                "(maker group, FIX 23)"
+                                % uv_name)
+                    tree.links.new(uv.outputs["UV"],
+                                   node.inputs["Vector"])
     return node
 
 
@@ -1493,6 +1669,82 @@ def final_grey_sweep(materials, faces, report):
     return fatal
 
 
+
+def skin_dump(mat, tree, entry):
+    """FIX 23 loud dump for skin materials: diffuse identity,
+    UV source, picks, factors, mesh UV/color attributes."""
+    if not skin_material(mat.name):
+        return
+    lines = []
+    tex_nodes = {}
+    for node in tree.nodes:
+        for tn in walk_tex_nodes(node):
+            tex_nodes.setdefault(tn.image.name, tn)
+    for name in sorted(tex_nodes):
+        if classify_map_role(name) not in (
+                "diffuse", "unknown", "normal", "roughness"):
+            continue
+        tn = tex_nodes[name]
+        img = tn.image
+        size = list(getattr(img, "size", []) or [])
+        cs = getattr(getattr(img, "colorspace_settings", None),
+                     "name", None)
+        uv = ref_uv_map_name(tree, tn)
+        vec = tn.inputs.get("Vector") \
+            if hasattr(tn.inputs, "get") else None
+        vec_src = None
+        if vec is not None and vec.links:
+            vec_src = "%s:%s" % (
+                vec.links[0].from_node.type,
+                vec.links[0].from_socket.name)
+        lines.append(
+            "image=%s role=%s size=%s colorspace=%s "
+            "filepath=%s uv_map=%s vector_src=%s"
+            % (name, classify_map_role(name), size, cs,
+               getattr(img, "filepath", None), uv, vec_src))
+    for pr in collect_principleds(tree):
+        vals = {}
+        for slot in ("Metallic", "Roughness", "Alpha",
+                     "Specular IOR Level"):
+            inp = pr.inputs.get(slot) \
+                if hasattr(pr.inputs, "get") else None
+            if inp is not None:
+                vals[slot] = ("linked" if inp.links else
+                              round(float(inp.default_value), 4)
+                              if isinstance(
+                                  inp.default_value,
+                                  (int, float)) else
+                              str(inp.default_value))
+        lines.append("principled %s" % vals)
+    try:
+        for obj in bpy.data.objects:
+            if getattr(obj, "type", "") != "MESH":
+                continue
+            mats = [getattr(sl, "material", None)
+                    for sl in obj.material_slots]
+            if mat not in mats:
+                continue
+            mesh = obj.data
+            uvs = [(l.name, bool(getattr(l, "active_render",
+                                         False)))
+                   for l in mesh.uv_layers]
+            cols = [(a.name, getattr(a, "domain", None),
+                     getattr(a, "data_type", None))
+                    for a in getattr(mesh, "color_attributes",
+                                     [])]
+            lines.append(
+                "mesh=%s uv_layers=%s active_uv=%s "
+                "color_attributes=%s"
+                % (obj.name, uvs,
+                   mesh.uv_layers.active.name
+                   if mesh.uv_layers.active else None, cols))
+    except Exception as exc:  # dump never blocks prep
+        lines.append("mesh dump failed: %r" % exc)
+    entry["skin_dump"] = lines
+    for line in lines:
+        print("PREP-SKIN %s: %s (FIX 23)" % (mat.name, line))
+
+
 def repair_material(mat, report, used=True, faces=None):
     entry = {"material": mat.name, "repairs": [], "clamps": [],
              "used_by_mesh_slots": bool(used), "faces": faces,
@@ -1503,6 +1755,7 @@ def repair_material(mat, report, used=True, faces=None):
         report["materials"].append(entry)
         return
     tree = mat.node_tree
+    skin_dump(mat, tree, entry)
     principleds = [n for n in tree.nodes
                    if n.type == "BSDF_PRINCIPLED"]
     # Census every slot image (for paired-normal / diffuse rescue).
@@ -1559,6 +1812,83 @@ def repair_material(mat, report, used=True, faces=None):
                     "maker data, solo #7 mottled skin FIX 22)")
                 if "Alpha" in pr.inputs:
                     pr.inputs["Alpha"].default_value = 1.0
+            # FIX 23: replicate the maker Mix layer when
+            # skin diffuse was mixed with a second layer by
+            # alpha/mask factor. Wiring diffuse alone shows
+            # white/invalid RGB from masked areas.
+            if skin_material(mat.name):
+                _mix = find_maker_mix(tree, diffuse_name)
+                if _mix:
+                    _mn = tree.nodes.new("ShaderNodeMix")
+                    try:
+                        _mn.data_type = "RGBA"
+                    except Exception:
+                        pass
+                    try:
+                        _mn.blend_type = _mix["blend_type"]
+                    except Exception:
+                        pass
+                    _mn.label = ("XXXSL prep maker mix "
+                                 "replica (FIX 23)")
+                    # Blender 4+ Mix RGBA sockets: A/B color,
+                    # Factor float. Diffuse keeps its slot.
+                    _d_in = _mn.inputs.get("A") if \
+                        _mix["diffuse_slot"] in ("A", "Color1") \
+                        else _mn.inputs.get("B")
+                    _o_in = _mn.inputs.get("B") if \
+                        _d_in is _mn.inputs.get("A") \
+                        else _mn.inputs.get("A")
+                    tree.links.new(tex.outputs["Color"], _d_in)
+                    if _mix["other_image"] and wirable(
+                            _mix["other_image"], entry,
+                            "Base Color"):
+                        _ot = new_tex_node(
+                            tree,
+                            bpy.data.images[
+                                _mix["other_image"]],
+                            tex_by_name.get(
+                                _mix["other_image"]))
+                        tree.links.new(_ot.outputs["Color"],
+                                       _o_in)
+                    elif _mix["other_color"]:
+                        _o_in.default_value = \
+                            _mix["other_color"]
+                    _fac = _mn.inputs.get("Factor")
+                    if _mix["factor_is_diffuse_alpha"]:
+                        tree.links.new(tex.outputs["Alpha"],
+                                       _fac)
+                    elif _mix["factor_image"] and wirable(
+                            _mix["factor_image"], entry,
+                            "Base Color"):
+                        _ft = new_tex_node(
+                            tree,
+                            bpy.data.images[
+                                _mix["factor_image"]],
+                            tex_by_name.get(
+                                _mix["factor_image"]))
+                        tree.links.new(_ft.outputs["Color"],
+                                       _fac)
+                    _res = _mn.outputs.get("Result") or \
+                        _mn.outputs[0]
+                    tree.links.new(_res,
+                                   pr.inputs["Base Color"])
+                    entry["repairs"].append(
+                        "Base Color: maker mix replicated "
+                        "(diffuse %s slot %s, other %s, "
+                        "factor %s, blend %s; FIX 23)"
+                        % (diffuse_name,
+                           _mix["diffuse_slot"],
+                           _mix["other_image"]
+                           or _mix["other_color"],
+                           "diffuse Alpha" if _mix[
+                               "factor_is_diffuse_alpha"]
+                           else _mix["factor_image"],
+                           _mix["blend_type"]))
+                else:
+                    entry["repairs"].append(
+                        "Base Color: no maker mix over skin "
+                        "diffuse %s found in tree/groups "
+                        "(FIX 23 dump)" % diffuse_name)
             # Carry paired normal/roughness from maker tree;
             # skin metallic forced 0 (metallicity maps make
             # white specular blotches on skin).
@@ -1582,18 +1912,32 @@ def repair_material(mat, report, used=True, faces=None):
                 entry["repairs"].append(
                     "Normal: paired %s wired on added "
                     "Principled (FIX 22)" % _nrm)
-            _rgh = [n for n in _pool
-                    if classify_map_role(n) == "roughness"]
-            if _rgh and wirable(sorted(_rgh)[0], entry,
-                                "Roughness"):
+            _rgh_name = stem_matched_roughness(
+                _pool, mat.name, diffuse_name)
+            if _rgh_name and wirable(_rgh_name, entry,
+                                     "Roughness"):
                 _rt = new_tex_node(
-                    tree, bpy.data.images[sorted(_rgh)[0]],
-                    tex_by_name.get(sorted(_rgh)[0]))
+                    tree, bpy.data.images[_rgh_name],
+                    tex_by_name.get(_rgh_name))
+                try:
+                    _rt.image.colorspace_settings.name = \
+                        "Non-Color"
+                except Exception:
+                    pass
                 tree.links.new(_rt.outputs["Color"],
                                pr.inputs["Roughness"])
                 entry["repairs"].append(
-                    "Roughness: paired %s wired on added "
-                    "Principled (FIX 22)" % sorted(_rgh)[0])
+                    "Roughness: stem-matched %s wired on "
+                    "added Principled (FIX 23)" % _rgh_name)
+            elif any(classify_map_role(n) == "roughness"
+                     for n in _pool):
+                entry["repairs"].append(
+                    "Roughness: roughness maps in tree %s "
+                    "are stem-unmatched; NOT wired on skin "
+                    "(FIX 23)"
+                    % [n for n in _pool
+                       if classify_map_role(n)
+                       == "roughness"])
             if skin_material(mat.name) and \
                     "Metallic" in pr.inputs:
                 pr.inputs["Metallic"].default_value = 0.0

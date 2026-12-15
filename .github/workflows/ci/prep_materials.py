@@ -191,6 +191,22 @@
 # debug for the first 3 materials (active output node,
 # Surface link from_node name/type, reached Principleds).
 # Gate unchanged.
+#
+# EXTRA PRINCIPLEDS + GROUP-ONLY REACH (Shadowheart run
+# #15, 2026-12-14): 30/35 reached, Head correct; prep
+# failed on Fingernails principled[1], Genitals
+# principled[0], MouthCavity principled[1][2] unreached.
+# Extra unreached Principled duplicates in a material that
+# HAS a reached Principled are named non-fatal — exporter
+# reads the reached one. Genitals class: reach counted a
+# GROUP-internal Principled as reached-good, so wiring
+# returned early while the top-level Principled stayed
+# unreached; wiring now requires a TOP-LEVEL reached good
+# Principled, else wires the best top-level Principled
+# direct to the active output. Audit fails only when a
+# mesh-used material has NO reached Principled, or its
+# reached Principled Alpha input is linked but resolves
+# to no image (broken alpha wiring). Gate unchanged.
 import json
 import os
 import re
@@ -779,8 +795,12 @@ def ensure_output_wiring(mat_name, tree, principleds, entry):
     # active one reaching any Principled, then any active,
     # then the first. This repairs the inactive-twin trap
     # without touching authored chains.
+    def _top(reached):
+        return [p for p in reached if any(
+            _same_node(p, q) for q in principleds)]
+
     def _rank(out):
-        reached = _reached_from_output(out)
+        reached = _top(_reached_from_output(out))
         return (0 if any(_pick_good(p) for p in reached)
                 else 1 if reached else 2,
                 0 if _is_active_output(out) else 1)
@@ -798,10 +818,12 @@ def ensure_output_wiring(mat_name, tree, principleds, entry):
             "(run #13)"
             % (len(outputs),
                "a good Principled"
-               if any(_pick_good(p)
-                      for p in _reached_from_output(chosen))
+               if any(_pick_good(p) for p in
+                      _top(_reached_from_output(chosen)))
                else "the best available chain"))
-    reached = _reached_from_output(chosen)
+    # Run #15: group-internal reach is not exporter reach;
+    # only a TOP-LEVEL reached good Principled is untouched.
+    reached = _top(_reached_from_output(chosen))
     if any(_pick_good(p) for p in reached):
         return chosen  # reached-good: authored chain untouched
     # Best replacement: stem-matched good > good > any with
@@ -846,17 +868,36 @@ def ensure_output_wiring(mat_name, tree, principleds, entry):
 
 
 def unreached_used_materials(materials):
-    """Pure post-repair self-check (run #13): mesh-used
-    materials with faces and a Principled must have a
-    Principled reachable from the active output, else prep
-    fails loud before export. Unused duplicates, zero-face
-    materials, and no-Principled solid/alpha-only materials
-    may stay unreached but are named. Returns
-    (failures, named) — lists of material names / dicts."""
+    """Pure post-repair self-check (runs #13/#15): fail only
+    when a mesh-used material with faces has NO Principled
+    reachable from the active output, or its reached
+    Principled Alpha input is linked but resolves to no
+    image (broken alpha wiring). Extra unreached Principled
+    duplicates beside a reached one, unused duplicates,
+    zero-face, and no-Principled solid/alpha-only materials
+    are named non-fatal. Returns (failures, named)."""
     failures, named = [], []
     for e in materials:
         slots = e.get("slots") or []
-        if any(s.get("output_reached") for s in slots):
+        reached = [sl for sl in slots
+                   if sl.get("output_reached")]
+        if reached:
+            for sl in slots:
+                if not sl.get("output_reached"):
+                    named.append({
+                        "material": e["material"],
+                        "why": "extra unreached Principled"
+                               "[%s] duplicate beside a "
+                               "reached one; exporter reads "
+                               "the reached one (run #15)"
+                               % sl.get("principled", "?")})
+            if e.get("used_by_mesh_slots") and e.get("faces") \
+                    and any(sl.get("alpha_linked")
+                            and not sl.get("alpha")
+                            for sl in reached):
+                failures.append(
+                    e["material"] + " (reached Principled "
+                    "Alpha linked but resolves to no image)")
             continue
         if not e.get("used_by_mesh_slots"):
             named.append({"material": e["material"],
@@ -871,7 +912,6 @@ def unreached_used_materials(materials):
         else:
             failures.append(e["material"])
     return failures, named
-
 
 def _principled_has_basecolor(pr):
     inp = pr.inputs.get("Base Color") \
@@ -891,12 +931,16 @@ def slot_report(mat, principleds, final=False):
         base, _t, _h = slot_pick(pr, "Base Color")
         normal, _t, _h = slot_pick(pr, "Normal")
         alpha, _t, _h = slot_pick(pr, "Alpha")
+        _ainp = pr.inputs.get("Alpha") \
+            if hasattr(pr.inputs, "get") else None
         slots.append({
             "principled": i,
             "label": getattr(pr, "label", "") or
                      getattr(pr, "name", ""),
             "base_color": base, "normal": normal,
             "alpha": alpha,
+            "alpha_linked": bool(_ainp is not None
+                                 and _ainp.links),
             "output_reached": any(_same_node(pr, r)
                                   for r in reached)})
     if slots:

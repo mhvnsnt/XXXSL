@@ -152,14 +152,13 @@ def _base_color_pick(principled):
 # eyebrow: no diffuse map ships) while still failing a diffuse
 # that existed in source but was lost in export.
 ROLE_TOKENS = {
-    "roughness": {"r", "rh", "rough", "roughness", "gloss",
-                  "glossiness"},
+    "roughness": {"r", "rh", "rough", "roughness"},
     "normal": {"n", "nm", "norm", "normal", "normalmap"},
     "alpha": {"a", "alpha", "opacity", "transparent",
               "transparency"},
     "diffuse": {"d", "d2", "albedo", "basecolor", "base",
                 "diffuse", "color", "colour", "cm"},
-    "other": {"sss", "height", "bump", "displacement", "metallic",
+    "other": {"gloss", "glossiness", "sss", "height", "bump", "displacement", "metallic",
               "metallicity", "metalness", "specular", "specularity",
               "translucency", "ao", "occlusion", "mask", "emission",
               "emissive", "cavity", "thickness", "sheen", "coat"},
@@ -323,11 +322,25 @@ def _mat_texture_info(mat):
     # FIX 42: Emission Strength texture likewise has no glTF
     # slot (KHR_materials_emissive_strength is scalar-only);
     # Sojourn's 8 *_emission_strength maps are this class.
-    NON_CARRIED_SLOTS = {'Subsurface Scale', 'Emission Strength'}
+    NON_CARRIED_SLOTS = {'Subsurface Scale', 'Emission Strength',
+        # FIX 46: gloss/specular-strength class -- Principled
+        # specular/coat/sheen/subsurface weight inputs have no
+        # texture slot in this exporter (KHR_materials_specular
+        # carries specularColor/Texture only via glTF Settings
+        # group); Widowmaker_Hair_G gloss map fed such a slot
+        # and gate demanded it as TEXTURES MISSING.
+        'Specular IOR Level', 'Specular Tint', 'Coat Weight',
+        'Coat Roughness', 'Sheen Weight', 'Sheen Roughness',
+        'Subsurface Weight', 'Transmission Weight'}
     partners = sorted(
         name for name, slots in slot_images.items()
         if all(s in NON_CARRIED_SLOTS or slot_picks.get(s) != name
-               for s in slots))
+               for s in slots)
+        # FIX 46: gloss map (_G/gloss) is inverted roughness
+        # with no direct glTF slot; named partner unless it is
+        # the diffuse/normal pick itself.
+        or (re.search(r'(?i)(^|[_\- ])(g|gloss|glossiness|glossmap)(\.|_|$)', name)
+            and name not in (pick, slot_picks.get('Normal'))))
     info['blend_partners'] = partners
     info['images'] = sorted(set(slot_images) - set(partners))
     info['image'] = pick

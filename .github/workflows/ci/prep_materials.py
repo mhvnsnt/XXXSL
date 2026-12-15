@@ -815,6 +815,50 @@ def hair_deletion_plan(objects):
     return plan
 
 
+def outfit_variant_plan(objects):
+    """Pure (FIX 44): numbered outfit sets stacked (Sojourn
+    solo #23: helmet + weapon + bulky variant outfits over
+    default). Mesh names carry a set prefix '0-...',
+    '1-Commando_...', '3-Vigilante_...',
+    '5-Infinite_Admiral_...'. When >=2 numbered sets and
+    a 0/default set exist, keep set 0 only; delete other
+    numbered outfit/weapon/helmet meshes in the working
+    copy. Hair (keeper logic owns it) and body/skin/face/
+    eye/teeth meshes are exempt untouched. Unnumbered
+    weapon meshes delete too when a variant pack is
+    present (weapon on the floor, solo #23). Returns
+    {keeper_set, sets, delete:[names], kept_exempt:[names]}
+    or None when no numbered variant pack."""
+    numbered = {}
+    for o in objects:
+        m = re.match(r"^(\d+)\s*[-_]", str(o["name"]))
+        if m:
+            numbered.setdefault(int(m.group(1)),
+                                []).append(o["name"])
+    if len(numbered) < 2 or 0 not in numbered:
+        return None
+    exempt_re = re.compile(
+        r"hair|body|skin|face|eye|teeth|tongue|lash|brow",
+        re.I)
+    weapon_re = re.compile(r"weapon|gun|rifle|pistol", re.I)
+    delete, kept_exempt = [], []
+    for o in objects:
+        name = o["name"]
+        m = re.match(r"^(\d+)\s*[-_]", name)
+        if exempt_re.search(name):
+            if m and int(m.group(1)) != 0:
+                kept_exempt.append(name)
+            continue
+        if m and int(m.group(1)) != 0:
+            delete.append(name)
+        elif not m and weapon_re.search(name):
+            delete.append(name)
+    return {"keeper_set": 0,
+            "sets": sorted(numbered),
+            "delete": sorted(delete),
+            "kept_exempt": sorted(kept_exempt)}
+
+
 def remaining_hair_violations(object_names, plan):
     """Pure (FIX 20): after deletion exactly the keeper of
     each duplicate stem may remain. Returns loud strings."""
@@ -3879,6 +3923,37 @@ def main(argv):
         hair_plan)
     for msg in report["hair_failures"]:
         print("PREP-HAIR FAIL: " + msg)
+    # FIX 44: numbered outfit variant sets stacked
+    # (Sojourn solo #23 helmet/weapon/bulky outfits):
+    # keep 0/default set only, delete other numbered
+    # outfit/weapon/helmet meshes working copy; hair
+    # keeper + body exempt. Loud census.
+    outfit_plan = outfit_variant_plan(
+        [{"name": ob.name} for ob in bpy.data.objects
+         if ob.type == "MESH"])
+    report["outfit_variants"] = outfit_plan
+    if outfit_plan:
+        print("PREP-OUTFIT44 census keeper_set=%r sets=%s "
+              "delete=%s kept_exempt=%s (FIX 44)"
+              % (outfit_plan["keeper_set"],
+                 outfit_plan["sets"], outfit_plan["delete"],
+                 outfit_plan["kept_exempt"]))
+        for name in outfit_plan["delete"]:
+            ob = bpy.data.objects[name]
+            children = [c.name for c in ob.children]
+            for child in list(ob.children):
+                mw = child.matrix_world.copy()
+                child.parent = None
+                child.matrix_world = mw
+            try:
+                ob.data.use_fake_user = True
+            except Exception:  # noqa: BLE001
+                pass
+            bpy.data.objects.remove(ob, do_unlink=True)
+            print("PREP-OUTFIT44 %r object DELETED from "
+                  "working copy (variant set; children "
+                  "reparented %s; source untouched)"
+                  % (name, children))
     # FIX 34: proxy/hidden-overlay removal BEFORE census,
     # so removed meshes' materials read zero faces.
     remove_hidden_proxy_meshes(report)

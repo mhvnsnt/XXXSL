@@ -247,6 +247,20 @@ CLAMP_01 = {
 # dump (diffuse identity/size/colorspace, UV source, normal/
 # roughness picks, metallic/specular/roughness, mesh UV +
 # color attributes) so the next log proves the chain.
+# FIX 24 (solo #9, mottled skin identical again): PREP-SKIN
+# proved diffuse identity correct (ArmsD/BodyD/HeadD/LegsD
+# sRGB 4096, stem N/R correct, maker mix A=skinD
+# B=Wet_Skin_G9_BaseColor fac=0.1). Remaining suspects are
+# PBR specular response (roughness map low/gloss-inverted,
+# specular/coat authored high, normal strength) and the
+# diffuse pixels themselves (white areas / TL02_body overlay
+# lost). Fix: pixel stats dump (mean/min/max/white-fraction
+# for diffuse/roughness/unknown incl. TL02 + Wet_Skin),
+# final Principled dump, and skin PBR correction to maker
+# intent: metallic 0, specular capped 0.5, coat 0, roughness
+# floor 0.55 scalar / gloss-mean roughness map unlinked to
+# 0.6 scalar named, normal strength capped 1. Diffuse
+# preserved exactly. No loosening, source never saved.
 DIRECT_SLOTS = ("Base Color", "Alpha", "Roughness", "Metallic",
                 "Emission Color")
 NORMAL_SLOTS = ("Normal", "Coat Normal")
@@ -921,6 +935,103 @@ def stem_matched_roughness(names, material_name,
                for c in cores):
             return n
     return None
+
+
+SKIN_ROUGHNESS_FLOOR = 0.55
+SKIN_ROUGHNESS_SCALAR = 0.6
+SKIN_GLOSS_MEAN_MAX = 0.30
+SKIN_SPECULAR_MAX = 0.5
+
+
+def pixel_stats_from_samples(samples):
+    """Pure (FIX 24): stats over RGBA sample tuples.
+    white_frac = fraction near-white (diffuse white-area /
+    gloss suspect proof); mean/min/max per channel."""
+    rows = [tuple(float(c) for c in s[:4]) for s in samples
+            if s is not None and len(s) >= 4]
+    if not rows:
+        return None
+    n = len(rows)
+    out = {"samples": n}
+    for i, ch in enumerate("rgba"):
+        vals = [r[i] for r in rows]
+        out[ch + "_mean"] = round(sum(vals) / n, 4)
+        out[ch + "_min"] = round(min(vals), 4)
+        out[ch + "_max"] = round(max(vals), 4)
+    out["white_frac"] = round(
+        sum(1 for r in rows
+            if r[0] > 0.9 and r[1] > 0.9 and r[2] > 0.9) / n, 4)
+    out["dark_frac"] = round(
+        sum(1 for r in rows
+            if r[0] < 0.1 and r[1] < 0.1 and r[2] < 0.1) / n, 4)
+    return out
+
+
+_PIXEL_STATS_CACHE = {}
+
+
+def image_pixel_stats(img, max_samples=4096):
+    """Sampled pixel stats for a bpy image (FIX 24), cached
+    by name (TL02/Wet_Skin repeat across skin materials).
+    Never scales/mutates the image. None when unreadable
+    (UDIM size 0 / no pixels) — named by caller."""
+    name = getattr(img, "name", None)
+    if name in _PIXEL_STATS_CACHE:
+        return _PIXEL_STATS_CACHE[name]
+    stats = None
+    try:
+        size = list(getattr(img, "size", []) or [])
+        pixels = getattr(img, "pixels", None)
+        if len(size) >= 2 and size[0] and size[1] \
+                and pixels is not None:
+            total = int(size[0]) * int(size[1])
+            step = max(1, total // max_samples)
+            samples = []
+            for idx in range(0, total, step):
+                base = idx * 4
+                px = pixels[base:base + 4]
+                if px is not None and len(px) >= 4:
+                    samples.append(px)
+            stats = pixel_stats_from_samples(samples)
+    except Exception:  # dump/decision aid, never blocks prep
+        stats = None
+    if name is not None:
+        _PIXEL_STATS_CACHE[name] = stats
+    return stats
+
+
+def skin_pbr_decisions(vals):
+    """Pure (FIX 24): skin PBR corrections from Principled
+    values {metallic, specular, coat, roughness_linked,
+    roughness_scalar, roughness_mean, normal_strength}.
+    Returns [(action, value)] — only real changes.
+    Roughness: unlinked scalar below skin floor -> floor;
+    linked map whose sampled mean is gloss-low (<0.30, an
+    inverted/gloss map wired as roughness makes mirror
+    white patches) -> unlink to sane skin scalar, named.
+    Linked map with sane mean is maker intent, preserved."""
+    out = []
+    if vals.get("metallic"):
+        out.append(("metallic", 0.0))
+    spec = vals.get("specular")
+    if spec is not None and spec > SKIN_SPECULAR_MAX:
+        out.append(("specular", SKIN_SPECULAR_MAX))
+    if vals.get("coat"):
+        out.append(("coat", 0.0))
+    if vals.get("roughness_linked"):
+        mean = vals.get("roughness_mean")
+        if mean is not None and mean < SKIN_GLOSS_MEAN_MAX:
+            out.append(("roughness_unlink_scalar",
+                        SKIN_ROUGHNESS_SCALAR))
+    else:
+        scalar = vals.get("roughness_scalar")
+        if scalar is not None \
+                and scalar < SKIN_ROUGHNESS_FLOOR:
+            out.append(("roughness", SKIN_ROUGHNESS_FLOOR))
+    strength = vals.get("normal_strength")
+    if strength is not None and strength > 1.0:
+        out.append(("normal_strength", 1.0))
+    return out
 
 
 def _mix_color_inputs(node):
@@ -1702,10 +1813,19 @@ def skin_dump(mat, tree, entry):
             "filepath=%s uv_map=%s vector_src=%s"
             % (name, classify_map_role(name), size, cs,
                getattr(img, "filepath", None), uv, vec_src))
+        # FIX 24: pixel stats prove diffuse white areas /
+        # gloss-low roughness / TL02+Wet_Skin content.
+        if classify_map_role(name) in (
+                "diffuse", "roughness", "unknown"):
+            lines.append(
+                "stats image=%s role=%s %s"
+                % (name, classify_map_role(name),
+                   image_pixel_stats(img)))
     for pr in collect_principleds(tree):
         vals = {}
         for slot in ("Metallic", "Roughness", "Alpha",
-                     "Specular IOR Level"):
+                     "Specular IOR Level", "Coat Weight",
+                     "Subsurface Weight", "IOR"):
             inp = pr.inputs.get(slot) \
                 if hasattr(pr.inputs, "get") else None
             if inp is not None:
@@ -1742,7 +1862,86 @@ def skin_dump(mat, tree, entry):
         lines.append("mesh dump failed: %r" % exc)
     entry["skin_dump"] = lines
     for line in lines:
-        print("PREP-SKIN %s: %s (FIX 23)" % (mat.name, line))
+        print("PREP-SKIN %s: %s (FIX 24)" % (mat.name, line))
+
+
+def apply_skin_pbr(mat, tree, principleds, entry):
+    """FIX 24: skin PBR correction + final Principled dump.
+    Runs on added and authored top-level Principleds alike;
+    diffuse/base color never touched."""
+    for pr in principleds:
+        def _scalar(slot):
+            inp = pr.inputs.get(slot) \
+                if hasattr(pr.inputs, "get") else None
+            if inp is None or inp.links:
+                return None
+            val = getattr(inp, "default_value", None)
+            return float(val) if isinstance(
+                val, (int, float)) else None
+        rgh_inp = pr.inputs.get("Roughness") \
+            if hasattr(pr.inputs, "get") else None
+        rgh_linked = bool(rgh_inp is not None
+                          and rgh_inp.links)
+        rgh_name, rgh_mean = None, None
+        if rgh_linked:
+            rgh_name, _t, _h = slot_pick(pr, "Roughness")
+            if rgh_name and bpy is not None:
+                img = bpy.data.images.get(rgh_name)
+                stats = image_pixel_stats(img) \
+                    if img is not None else None
+                if stats:
+                    rgh_mean = stats.get("r_mean")
+        nrm_strength, nrm_node = None, None
+        nrm_inp = pr.inputs.get("Normal") \
+            if hasattr(pr.inputs, "get") else None
+        if nrm_inp is not None and nrm_inp.links:
+            src = nrm_inp.links[0].from_node
+            if getattr(src, "type", "") == "NORMAL_MAP":
+                nrm_node = src
+                s_inp = src.inputs.get("Strength") \
+                    if hasattr(src.inputs, "get") else None
+                if s_inp is not None and not s_inp.links:
+                    nrm_strength = float(s_inp.default_value)
+        vals = {
+            "metallic": _scalar("Metallic"),
+            "specular": _scalar("Specular IOR Level"),
+            "coat": _scalar("Coat Weight"),
+            "roughness_linked": rgh_linked,
+            "roughness_scalar": _scalar("Roughness"),
+            "roughness_mean": rgh_mean,
+            "normal_strength": nrm_strength,
+        }
+        print("PREP-SKIN24 %s: principled-before %s "
+              "roughness_image=%s" % (mat.name, vals, rgh_name))
+        for action, value in skin_pbr_decisions(vals):
+            if action == "metallic":
+                pr.inputs["Metallic"].default_value = value
+            elif action == "specular":
+                pr.inputs["Specular IOR Level"] \
+                    .default_value = value
+            elif action == "coat":
+                pr.inputs["Coat Weight"].default_value = value
+            elif action == "roughness":
+                pr.inputs["Roughness"].default_value = value
+            elif action == "roughness_unlink_scalar":
+                for link in list(rgh_inp.links):
+                    tree.links.remove(link)
+                rgh_inp.default_value = value
+            elif action == "normal_strength" \
+                    and nrm_node is not None:
+                nrm_node.inputs["Strength"] \
+                    .default_value = value
+            entry["repairs"].append(
+                "skin PBR %s -> %r (FIX 24; before %s, "
+                "roughness_image=%s)"
+                % (action, value, vals, rgh_name))
+        final = {slot: _scalar(slot) for slot in (
+            "Metallic", "Roughness", "Alpha",
+            "Specular IOR Level", "Coat Weight")}
+        final["roughness_linked"] = bool(
+            rgh_inp is not None and rgh_inp.links)
+        print("PREP-SKIN24 %s: principled-final %s"
+              % (mat.name, final))
 
 
 def repair_material(mat, report, used=True, faces=None):
@@ -2227,6 +2426,8 @@ def repair_material(mat, report, used=True, faces=None):
                         "Metallic: skin %r -> 0.0 (FIX 22)"
                         % pr.inputs["Metallic"].default_value)
                 pr.inputs["Metallic"].default_value = 0.0
+    if principleds and skin_material(mat.name):
+        apply_skin_pbr(mat, tree, principleds, entry)
     if principleds:
         ensure_output_wiring(mat.name, tree, principleds, entry)
         apply_alpha_mask(mat, principleds, entry)

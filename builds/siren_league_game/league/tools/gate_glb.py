@@ -192,6 +192,27 @@ def skin_color_primitives(primitives, materials):
     return out
 
 
+def skin_pbr_textures(materials):
+    """FIX 31: skin materials still carrying normal /
+    metallicRoughness textures. Solo #14 on the new
+    COLOR_0-free GLB was byte-identical mottled, so the
+    diagnostic export is skin diffuse-only; fail HERE,
+    named, if normal/roughness textures survive prep."""
+    out = []
+    for m in materials or []:
+        name = m.get('name') or ''
+        if not SKIN_MAT_RE.search(name) or \
+                ALPHA_OK_MAT_RE.search(name):
+            continue
+        slots = m.get('slots') or {}
+        bad = [k for k in ('normal', 'metallicRoughness')
+               if slots.get(k) is not None
+               or m.get(k) is not None]
+        if bad:
+            out.append('%s %s' % (name, bad))
+    return out
+
+
 def texture_facts(g, bin_data):
     """Images / textures / per-material texture slots of a GLB."""
     views = g.get('bufferViews', [])
@@ -619,6 +640,13 @@ def gate(path, source=None, do_validator=True, vreport=None):
             'SKIN COLOR_0: %d skin primitives carry vertex '
             'color Godot multiplies into albedo %s'
             % (len(skin_cols), skin_cols[:8]))
+    skin_pbr = skin_pbr_textures(tf['materials'])
+    result['skin_pbr_textures'] = skin_pbr
+    if skin_pbr:
+        result['failures'].append(
+            'SKIN PBR TEXTURE: skin diffuse-only diagnostic '
+            '(FIX 31) but normal/metallicRoughness textures '
+            'survive on %s' % (skin_pbr[:8],))
     dup_hair = duplicate_hair_nodes(g)
     result['duplicate_hair'] = dup_hair
     for stem, names in dup_hair.items():

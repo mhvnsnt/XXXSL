@@ -2394,6 +2394,12 @@ def referenced_color_layers():
 
 PROXY_MESH_RE = re.compile(
     r"cage|collision|physics|proxy", re.I)
+# FIX 36 (Master Raven gate FAIL): 48 material-None
+# primitives were cs_* rig control shapes (cs_arrow...,
+# cs_circle_ik, cs_ctrl_ik..., cs_fk) -- ARP/custom-shape
+# controls, visible to exporter, render default-white.
+CONTROL_MESH_RE = re.compile(
+    r"^cs_|control|ctrl|_ik\b|_fk\b|^ik_|^fk_", re.I)
 
 
 def proxy_removal_reason(name, hide_render, slot_names,
@@ -2424,6 +2430,9 @@ def proxy_removal_reason(name, hide_render, slot_names,
     non-grey solid keeps; visible grey keeps and still
     fails grey loud -- never silent."""
     if faces and not any(slot_names or []):
+        if CONTROL_MESH_RE.search(name or ""):
+            return ("material-None rig control shape "
+                    "(FIX 36)")
         if hide_render:
             return "hide_render+material-None"
         if PROXY_MESH_RE.search(name or ""):
@@ -2519,6 +2528,24 @@ def remove_hidden_proxy_meshes(report):
              kept_hidden_materialed))
 
 
+def skin_generic_color_attrs(attr_rows, mesh_has_skin):
+    """Pure (FIX 36, Master Raven SKIN COLOR_0): census
+    removed PSKVTXCOL_0/custom_normal from Head.001
+    (MI_CH_frv_skin_face) yet PREP-SKIN later showed a
+    remaining generic attribute ('Col', CORNER,
+    BYTE_COLOR) and gate found COLOR_0+COLOR_1 on the
+    skin_face primitive. mesh.color_attributes does not
+    list every color attribute; mesh.attributes does.
+    On a skin mesh every FLOAT_COLOR/BYTE_COLOR generic
+    attribute exports COLOR_n: remove all, working copy.
+    Non-skin meshes keep (referenced-keep rule stands)."""
+    if not mesh_has_skin:
+        return []
+    return [r["name"] for r in (attr_rows or [])
+            if r.get("data_type") in
+            ("FLOAT_COLOR", "BYTE_COLOR")]
+
+
 def mesh_census_and_color_fix(report):
     """FIX 29: dump every mesh object (slots, faces per
     slot, hide flags, UV layers, color attributes with
@@ -2579,6 +2606,26 @@ def mesh_census_and_color_fix(report):
                       "source untouched)"
                       % (ob.name, ca_name, has_skin,
                          ca_name in refs))
+        # FIX 36: generic color attributes (Col class)
+        # not listed in color_attributes still export
+        # COLOR_n on skin primitives.
+        has_skin_mesh = any(skin_material(n)
+                            for n in slot_names if n)
+        attr_rows = [{"name": a.name,
+                      "data_type": getattr(
+                          a, "data_type", None)}
+                     for a in getattr(mesh, "attributes",
+                                      [])]
+        for aname in skin_generic_color_attrs(
+                attr_rows, has_skin_mesh):
+            attr = mesh.attributes.get(aname)
+            if attr is not None:
+                mesh.attributes.remove(attr)
+                print("PREP-MESH36 %s: generic color "
+                      "attribute %r REMOVED in working "
+                      "copy (skin mesh, exports COLOR_n; "
+                      "source untouched)"
+                      % (ob.name, aname))
         row = {"object": ob.name, "mesh": mesh.name,
                "slots": slot_names, "faces_by_slot": faces,
                "hide_render": bool(ob.hide_render),

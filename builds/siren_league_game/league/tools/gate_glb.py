@@ -286,6 +286,20 @@ def texture_facts(g, bin_data):
             'normal': _slot_fact(m.get('normalTexture')),
             'metallicRoughness': _slot_fact(
                 pbr.get('metallicRoughnessTexture'))}
+        # FIX 60: factors in dump -- Cammy tints logged in prep
+        # but never reached GLB; prove baseColorFactor etc.
+        row['metallicFactor'] = pbr.get('metallicFactor', 1)
+        row['roughnessFactor'] = pbr.get('roughnessFactor', 1)
+        _ext = m.get('extensions') or {}
+        row['specularFactor'] = (_ext.get(
+            'KHR_materials_specular') or {}).get(
+                'specularFactor')
+        row['clearcoatFactor'] = (_ext.get(
+            'KHR_materials_clearcoat') or {}).get(
+                'clearcoatFactor')
+        row['sheenColorFactor'] = (_ext.get(
+            'KHR_materials_sheen') or {}).get(
+                'sheenColorFactor')
         row['alphaMode'] = m.get('alphaMode', 'OPAQUE')
         row['extensions'] = sorted((m.get('extensions')
                                     or {}).keys())
@@ -639,9 +653,18 @@ def gate(path, source=None, do_validator=True, vreport=None):
           % facts.get('extensions_used'))
     for r in tf['materials']:
         print('GATE-DUMP29 material=%r alphaMode=%s '
-              'extensions=%s slots=%s'
+              'extensions=%s slots=%s baseColorFactor=%s '
+              'metallicFactor=%s roughnessFactor=%s '
+              'specularFactor=%s clearcoatFactor=%s '
+              'sheenColorFactor=%s'
               % (r['name'], r.get('alphaMode'),
-                 r.get('extensions'), r.get('slots')))
+                 r.get('extensions'), r.get('slots'),
+                 r.get('baseColorFactor'),
+                 r.get('metallicFactor'),
+                 r.get('roughnessFactor'),
+                 r.get('specularFactor'),
+                 r.get('clearcoatFactor'),
+                 r.get('sheenColorFactor')))
     for pr in facts.get('primitives', []):
         print('GATE-DUMP29 primitive mesh=%r material=%s '
               'attributes=%s'

@@ -1306,3 +1306,7 @@ Owner go-ahead processed physics-playground-pwa Megami/Kiriko; decoded meshopt/q
 ## 2026-12-15 Megami/Kimiko defect fix landed
 Megami textures rewired from master source build (yellow top/tan pants/brown gauntlets+boots/goggles, iris visible, grounded); Kimiko Thea 2K refit DAZ landmarks+profile+clearance, inside-verts 0, fishnet intact. Captures+videos+REPORT in reports/3d-show-megami-kimiko-fix-2026-12-15/ main f76f5e87. Remaining: Kimiko boots patchy shin, idle pose clips/lashes detach (bind turntable shown). Board ~45%/models ~4%.
 - 2026-12-15 casting fullbody fix: textured own-pack clothes (white=attire exports had no embedded textures), Eirie Alexa refit, Mei eyes fixed, identity audit: Dani Vega = Lucia Sk1p same model (byte-identical body/textures), distinct Lucia hobossy captured. Report reports/3d-show-casting-fullbody-2026-12-15/REPORT.md
+
+
+## 2026-12-15 physics playground cast renders
+56 captures (48 pwa Tier4 + Pantera/Mariposa + Quaternius six), 53 readable, Kasumi/Spooki/Poppy failed named in report. Sheets+individuals+REPORT in reports/3d-show-physics-playground-2026-12-15/. Kiriko/Kiriko_full byte-identical in source. Silvertongue parts only, no body. Board ~45%/~4% unchanged.

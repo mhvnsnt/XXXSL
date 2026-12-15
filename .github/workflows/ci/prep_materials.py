@@ -2356,6 +2356,72 @@ def referenced_color_layers():
     return refs
 
 
+PROXY_MESH_RE = re.compile(
+    r"cage|collision|physics|proxy", re.I)
+
+
+def proxy_removal_reason(name, hide_render, slot_names,
+                         faces):
+    """Pure (FIX 32): why a mesh object must not export,
+    or None to keep. Solo #15 diffuse-only still mottled
+    and ArmsD stats are all-skin (no white), so the white
+    patches are an overlay mesh: Shadowheart Body
+    Collision Cage (Genesis9.002, hide_render=True, no
+    material) exports anyway (locked preset has no
+    use_renderable) and Godot renders it default-white
+    z-fighting over the body. Physics proxies likewise
+    material-None. Visible materialed meshes keep."""
+    if hide_render:
+        return "hide_render=True"
+    if faces and not any(slot_names or []) and \
+            PROXY_MESH_RE.search(name or ""):
+        return "material-None proxy/cage/physics"
+    return None
+
+
+def remove_hidden_proxy_meshes(report):
+    """FIX 32: delete hide_render / material-None proxy
+    mesh OBJECTS in the working copy only (datablock
+    kept fake user, children reparented, source never
+    saved). Loud PREP-MESH32 census of every removal
+    plus kept count."""
+    report["proxy_meshes_removed"] = []
+    kept = 0
+    for ob in list(bpy.data.objects):
+        if getattr(ob, "type", "") != "MESH":
+            continue
+        slot_names = [getattr(sl.material, "name", None)
+                      for sl in ob.material_slots]
+        faces = len(ob.data.polygons)
+        reason = proxy_removal_reason(
+            ob.name, bool(ob.hide_render), slot_names,
+            faces)
+        if reason is None:
+            kept += 1
+            continue
+        children = [c.name for c in ob.children]
+        for child in list(ob.children):
+            mw = child.matrix_world.copy()
+            child.parent = None
+            child.matrix_world = mw
+        try:
+            ob.data.use_fake_user = True
+        except Exception:  # noqa: BLE001
+            pass
+        row = {"object": ob.name, "mesh": ob.data.name,
+               "reason": reason, "faces": faces,
+               "slots": slot_names,
+               "hide_render": bool(ob.hide_render),
+               "hide_viewport": bool(ob.hide_viewport),
+               "children_reparented": children}
+        bpy.data.objects.remove(ob, do_unlink=True)
+        report["proxy_meshes_removed"].append(row)
+        print("PREP-MESH32 %s" % row)
+    print("PREP-MESH32 removed=%d kept_mesh_objects=%d "
+          "(working copy only, source untouched; FIX 32)"
+          % (len(report["proxy_meshes_removed"]), kept))
+
+
 def mesh_census_and_color_fix(report):
     """FIX 29: dump every mesh object (slots, faces per
     slot, hide flags, UV layers, color attributes with
@@ -3358,6 +3424,7 @@ def main(argv):
                     "faces": faces.get(slot.material.name, 0),
                     "hide_render": bool(ob.hide_render),
                     "hide_viewport": bool(ob.hide_viewport)})
+    remove_hidden_proxy_meshes(report)
     mesh_census_and_color_fix(report)
     # UDIM guard first: unpack packed UDIMs exact-bytes so repairs
     # wire exporter-readable images (run #6 crash class).

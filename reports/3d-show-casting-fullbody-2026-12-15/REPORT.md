@@ -30,3 +30,31 @@ Fresh Godot in-engine captures (720x1080, front, head to feet, grounded), script
 - Frieren dress/boots white, hair/face correct, grounded.
 
 Board unchanged: XXXSL overall ~45%, models in game ~4%.
+
+## Fix pass 2026-12-15 (textured clothes, identity audit)
+White/grey clothes explained: house attire GLB exports carried NO embedded
+textures (images=0), so Godot rendered flat base colour. Fixed by re-export /
+texture injection from each girl's OWN pack (no hand-tooled clothes), original
+textures first; recolor/retexture-ready for the show later. Fixed GLBs in
+fixed-attires/ (dani 28 imgs, frieren 10, mei 31, lucia_sk1p 27, mandy 49,
+lucia_hobossy 38). Eirie: Alexa bloating root cause was fit script setting
+every tpl_* morph to 1.0; refit at authored weights (tpl_body_eirie +
+tpl_face_nanami), actual 2K Alexa parts; proven Thea flush GLB also staged.
+Mei eyes: Godot renames Eye.L->Eye_L so hide list missed untextured overlay
+eyes; fixed. Lucia Sk1p speckle: DAZ bump maps attached as normalTexture;
+stripped in lucia_sk1p_body_fixed.glb. Mandy small-in-frame: blend-shape AABB
+extremes, framing capped; pale eyes body-side cornea/iris, still visible.
+
+IDENTITY: owner right. Dani Vega IS Lucia (Sk1p): body vertex buffer
+byte-identical, same 119 morphs, Face-C/Torso-C/Legs-C/Arms-C/Eye-1 textures
+byte-identical; Dani source pack contains Lucia_gta6.blend renamed. No
+distinct Dani in hand; true Dani needs a new pull. Sheet now shows Dani
+labelled (=Lucia Sk1p base) and distinct Lucia (hobossy, Ashley_Williams
+base, own-pack tank/shorts/sneakers textured). Other identities verified by
+mesh/material/source: Eirie CreatorPilot+Alexa, Frieren Frieren 240116,
+Mandy Ashley_Williams v4, Mei Genesis8Female parka set.
+
+Remaining defects by eye: Eirie skirt still wide, shoes not covering feet;
+Lucia hobossy hair over face, feet float slightly in frame; Mandy top white,
+one pink sandal, eyes pale; Frieren dress plain white authored (gold trim/
+boots textured). Board unchanged ~45% / models ~4%.

@@ -600,6 +600,34 @@ def alpha_mask_material(name):
     return bool(ALPHA_MASK_RE.search(str(name or "")))
 
 
+ALPHA_OK_RE = re.compile(
+    r"hair|lash|brow|lace|stocking|tear|eyemoisture|"
+    r"transparent|glass|veil|sheer|net|mesh", re.I)
+SKIN_RE = re.compile(
+    r"body|head|arms?|legs?|skin|genitals|mouth|scalp|"
+    r"hands?|feet|face|neck|torso", re.I)
+
+
+def alpha_ok_material(name):
+    """Pure (FIX 22, solo #7): materials that may legitimately
+    export alpha. Skin/body/head/arm materials may NOT: their
+    diffuse texture alpha channel is maker data (mask/rough),
+    not opacity. Wiring it to Principled Alpha exported skin
+    as BLEND and solo frames showed mottled white patches."""
+    return bool(ALPHA_OK_RE.search(str(name or "")))
+
+
+def skin_material(name):
+    return bool(SKIN_RE.search(str(name or ""))) and \
+        not alpha_ok_material(name)
+
+
+def should_wire_diffuse_alpha(name):
+    """Pure: diffuse-texture Alpha -> Principled Alpha only
+    for alpha-class materials, never skin/opaque."""
+    return alpha_ok_material(name)
+
+
 def is_flat_grey(color):
     """Pure: Blender unauthored Base Color default 0.8 grey
     (defect gate is_grey, same 0.01 tolerance)."""
@@ -1520,9 +1548,55 @@ def repair_material(mat, report, used=True, faces=None):
                 tree, bpy.data.images[diffuse_name], src)
             tree.links.new(tex.outputs["Color"],
                            pr.inputs["Base Color"])
-            if "Alpha" in tex.outputs:
+            if "Alpha" in tex.outputs and \
+                    should_wire_diffuse_alpha(mat.name):
                 tree.links.new(tex.outputs["Alpha"],
                                pr.inputs["Alpha"])
+            elif "Alpha" in tex.outputs:
+                entry["repairs"].append(
+                    "Alpha: diffuse texture alpha NOT wired "
+                    "(opaque/skin material; alpha channel is "
+                    "maker data, solo #7 mottled skin FIX 22)")
+                if "Alpha" in pr.inputs:
+                    pr.inputs["Alpha"].default_value = 1.0
+            # Carry paired normal/roughness from maker tree;
+            # skin metallic forced 0 (metallicity maps make
+            # white specular blotches on skin).
+            _pool = list(tex_by_name)
+            _nrm = choose_normal_candidate(
+                _pool, mat.name, diffuse_name)
+            if _nrm and wirable(_nrm, entry, "Normal"):
+                _nt = new_tex_node(tree, bpy.data.images[_nrm],
+                                   tex_by_name.get(_nrm))
+                try:
+                    _nt.image.colorspace_settings.name = \
+                        "Non-Color"
+                except Exception:
+                    pass
+                _nm = tree.nodes.new("ShaderNodeNormalMap")
+                _nm.label = "XXXSL prep normal wire"
+                tree.links.new(_nt.outputs["Color"],
+                               _nm.inputs["Color"])
+                tree.links.new(_nm.outputs["Normal"],
+                               pr.inputs["Normal"])
+                entry["repairs"].append(
+                    "Normal: paired %s wired on added "
+                    "Principled (FIX 22)" % _nrm)
+            _rgh = [n for n in _pool
+                    if classify_map_role(n) == "roughness"]
+            if _rgh and wirable(sorted(_rgh)[0], entry,
+                                "Roughness"):
+                _rt = new_tex_node(
+                    tree, bpy.data.images[sorted(_rgh)[0]],
+                    tex_by_name.get(sorted(_rgh)[0]))
+                tree.links.new(_rt.outputs["Color"],
+                               pr.inputs["Roughness"])
+                entry["repairs"].append(
+                    "Roughness: paired %s wired on added "
+                    "Principled (FIX 22)" % sorted(_rgh)[0])
+            if skin_material(mat.name) and \
+                    "Metallic" in pr.inputs:
+                pr.inputs["Metallic"].default_value = 0.0
             # Run #13: link via the ACTIVE output (created
             # if missing), never outputs[0] blind.
             ensure_output_wiring(mat.name, tree, [pr], entry)
@@ -1653,7 +1727,8 @@ def repair_material(mat, report, used=True, faces=None):
                                pr.inputs["Base Color"])
                 if "Alpha" in node.outputs and \
                         "Alpha" in pr.inputs and \
-                        not pr.inputs["Alpha"].links:
+                        not pr.inputs["Alpha"].links and \
+                        should_wire_diffuse_alpha(mat.name):
                     tree.links.new(node.outputs["Alpha"],
                                    pr.inputs["Alpha"])
                 entry["repairs"].append(
@@ -1782,6 +1857,32 @@ def repair_material(mat, report, used=True, faces=None):
     # unreached chain is replaced only when a better
     # Principled exists in this tree, replacement links to
     # the active output, exactly one output stays active.
+    if principleds and not alpha_ok_material(mat.name):
+        for pr in principleds:
+            _ai = pr.inputs.get("Alpha")
+            if _ai is not None and _ai.links:
+                _src = _ai.links[0].from_node
+                _bc, _bt, _bh = slot_pick(pr, "Base Color")
+                _same = getattr(_src, "type", "") == \
+                    "TEX_IMAGE" and getattr(
+                        getattr(_src, "image", None),
+                        "name", None) == _bc
+                if _same or skin_material(mat.name):
+                    for _l in list(_ai.links):
+                        tree.links.remove(_l)
+                    _ai.default_value = 1.0
+                    entry["repairs"].append(
+                        "Alpha: unlinked diffuse-alpha on "
+                        "opaque/skin material, set 1.0 "
+                        "(solo #7 FIX 22)")
+            if skin_material(mat.name) and \
+                    "Metallic" in pr.inputs and \
+                    not pr.inputs["Metallic"].links:
+                if pr.inputs["Metallic"].default_value:
+                    entry["repairs"].append(
+                        "Metallic: skin %r -> 0.0 (FIX 22)"
+                        % pr.inputs["Metallic"].default_value)
+                pr.inputs["Metallic"].default_value = 0.0
     if principleds:
         ensure_output_wiring(mat.name, tree, principleds, entry)
         apply_alpha_mask(mat, principleds, entry)

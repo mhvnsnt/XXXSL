@@ -1,0 +1,57 @@
+{
+ "example_pieces": "Actual extracted WWE 2K26 Thea Hail set (smallest top/bottom example): brassiere + tights brief/fishnet, wristbands, boots. Cup size does not matter; fit correctness does.",
+ "fit_method": "2K method: separate slot meshes, weights transferred onto each girl's own skeleton, surface snap at 4mm authored clearance, body-hide under opaque tight slots for default base fit.",
+ "per_body_default_base": {
+  "dani": {
+   "brassiere_median_clearance_mm": 4.2,
+   "inside_verts": 0,
+   "label": "Dani - DEFAULT BASE FIT (correct flush)",
+   "tights_median_clearance_mm": 4.0
+  },
+  "eirie": {
+   "brassiere_median_clearance_mm": 4.3,
+   "inside_verts": 3,
+   "label": "Eirie - DEFAULT BASE FIT (correct flush)",
+   "tights_median_clearance_mm": 4.0
+  },
+  "lilith": {
+   "brassiere_median_clearance_mm": 4.3,
+   "inside_verts": 0,
+   "label": "Lilith - DEFAULT BASE FIT (correct flush)",
+   "tights_median_clearance_mm": 4.1
+  }
+ },
+ "rule": "Every clothing piece has a DEFAULT BASE FIT: fitted correctly flush on that model's own body shape at first selection, labeled as default. Wear variants are separate selectable labeled wears of the same piece; a variant look is never passed off as the default, and the default is never lost.",
+ "selection": "Creator: piece tile -> FIT menu lists DEFAULT BASE FIT first, then wear variants, each labeled; preview worn on model; recipe saves piece+variant per slot per girl.",
+ "system": "XXXSL fit variants",
+ "variants": [
+  {
+   "description": "Correct flush fit on her own body shape, as first chosen. Body-hide on (2K method).",
+   "flush": true,
+   "id": "default_base",
+   "label": "DEFAULT BASE FIT",
+   "transform": "identity"
+  },
+  {
+   "description": "Bra top worn slipped/asymmetric, not fully on, saved and labeled exactly as it looks (Eirie observed look). Body-hide skin shown where piece slipped (original body stays off; it clips garment).",
+   "flush": false,
+   "id": "sexy_glitch",
+   "label": "SEXY GLITCH WEAR",
+   "transform": "brassiere drop 35mm, forward 20mm, tilt by x, xz scale 1.03; brief drop 10mm"
+  },
+  {
+   "description": "Same pieces worn loose/saggy off the body. Body-hide skin shown where piece slipped (original body stays off; it clips garment).",
+   "flush": false,
+   "id": "loose",
+   "label": "LOOSE WEAR",
+   "transform": "brassiere+tights xz scale 1.06, drop 20mm"
+  },
+  {
+   "description": "Top and waistband pulled down, stockings stay on legs. Body-hide skin shown where piece slipped (original body stays off; it clips garment).",
+   "flush": false,
+   "id": "pulled",
+   "label": "PULLED WEAR",
+   "transform": "brassiere drop 60mm forward 15mm; tights waistband gradient drop up to 70mm above y=0.85"
+  }
+ ]
+}

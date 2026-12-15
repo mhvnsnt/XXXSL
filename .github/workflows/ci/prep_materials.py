@@ -710,6 +710,13 @@ def hair_variant_stem(name):
     return re.sub(r"\s+", " ", m.group(1)).strip().lower()
 
 
+def is_classic_hair(name):
+    """Pure (FIX 54): exact 'Classic Hair' default skin
+    (optional Blender .001 dup suffix, stray spaces)."""
+    return bool(re.match(r"^classic\s+hair(?:\.\d+)?$",
+                         str(name or "").strip(), re.I))
+
+
 def choose_hair_keeper(objects):
     """Pure: keeper among duplicate hair variants, given
     dicts {name, hide_render, hide_viewport}. A unique
@@ -734,6 +741,19 @@ def choose_hair_keeper(objects):
             .replace("-", "").replace(" ", "")
         noise = "noise" in n
         return (not accessory, exact, hairback, not noise)
+    # FIX 54: exact 'Classic Hair' is THE default skin and
+    # wins outright -- Zarya export #57 kept the unique
+    # source-visible "Totally 80's Hair " over hidden
+    # Classic (FIX 53 score preference never reached: the
+    # unique-visible shortcut fired first). Narrow exact
+    # name only: '- Default' keeps FIX 37 visibility rules
+    # (Shadowheart), 'Mercy Hair Classic 1' unaffected.
+    classic = [o for o in objects
+               if is_classic_hair(o["name"])]
+    if classic:
+        return max(classic,
+                   key=lambda o: (visible(o),
+                                  o["name"]))["name"]
     # Tier only overrides maker visibility when a noise/
     # accessory strand mesh is in the group (Sojourn);
     # ordinary variant sets keep FIX 37 rules.
@@ -2792,12 +2812,25 @@ def reflection_shell_action(name, has_diffuse, flat_grey,
 
 def apply_reflection_shells(report):
     """FIX 53: loud PREP-EYE53 census + action per shell,
-    BEFORE faces census/grey sweep."""
+    BEFORE faces census/grey sweep. FIX 54: capture the
+    object name/pointer BEFORE any deletion -- export #57
+    crashed ReferenceError printing ob_name AFTER
+    objects.remove(ob) (removed StructRNA), so no prepped
+    blend was saved. Deleted pointers are skipped if the
+    snapshot iteration ever revisits them."""
     report["reflection_shells"] = []
+    deleted_pointers = set()
     for ob in list(bpy.data.objects):
+        try:
+            pointer = ob.as_pointer()
+        except Exception:  # noqa: BLE001
+            continue
+        if pointer in deleted_pointers:
+            continue
         if getattr(ob, "type", "") != "MESH":
             continue
-        if not REFLECTION_SHELL_RE.search(ob.name or ""):
+        ob_name = ob.name  # captured pre-deletion (FIX 54)
+        if not REFLECTION_SHELL_RE.search(ob_name or ""):
             continue
         faces = len(ob.data.polygons)
         for slot in ob.material_slots:
@@ -2823,17 +2856,17 @@ def apply_reflection_shells(report):
                             alpha = float(inp.default_value)
                             alpha_linked = bool(inp.links)
             action = reflection_shell_action(
-                ob.name, info["has_diffuse"],
+                ob_name, info["has_diffuse"],
                 info["flat_grey"], alpha,
                 bool(alpha_linked))
             print("PREP-EYE53 %r material=%r faces=%d "
                   "has_diffuse=%s flat_grey=%s scalars=%s "
                   "alpha_linked=%s action=%s (FIX 53)"
-                  % (ob.name, mat.name, faces,
+                  % (ob_name, mat.name, faces,
                      info["has_diffuse"], info["flat_grey"],
                      scalars, alpha_linked, action))
             report["reflection_shells"].append({
-                "object": ob.name, "material": mat.name,
+                "object": ob_name, "material": mat.name,
                 "faces": faces, "scalars": scalars,
                 "alpha_linked": bool(alpha_linked),
                 "action": action})
@@ -2858,13 +2891,14 @@ def apply_reflection_shells(report):
                     ob.data.use_fake_user = True
                 except Exception:  # noqa: BLE001
                     pass
+                deleted_pointers.add(pointer)
                 bpy.data.objects.remove(ob, do_unlink=True)
                 print("PREP-EYE53 %r object DELETED from "
                       "working copy (opaque unauthored-grey "
                       "reflection shell over textured eyes; "
                       "children reparented %s; source "
                       "untouched; FIX 53)"
-                      % (ob.name, children))
+                      % (ob_name, children))
                 break
 
 
@@ -4524,4 +4558,16 @@ def main(argv):
 
 
 if __name__ == "__main__" and bpy is not None:
-    sys.exit(main(sys.argv[sys.argv.index("--") + 1:]))
+    # FIX 54: Blender swallows --python tracebacks (exit 0,
+    # step green, no prepped blend -- export #57). Crash =
+    # loud exit 3 at the prep step itself.
+    try:
+        sys.exit(main(sys.argv[sys.argv.index("--") + 1:]))
+    except SystemExit:
+        raise
+    except Exception:  # noqa: BLE001
+        import traceback
+        traceback.print_exc()
+        print("FAIL: prep crashed (FIX 54) -- no prepped "
+              "blend saved")
+        sys.exit(3)

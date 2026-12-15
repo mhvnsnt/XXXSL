@@ -157,6 +157,21 @@ def check(girl):
     if len(rendering_hairs) > 1:
         defects.append(f"{len(rendering_hairs)} hair meshes render "
                        f"{rendering_hairs} — exactly one may render")
+    # 2b. Skin/body/head/arm alpha must be OPAQUE, never BLEND
+    # (solo #7: diffuse alpha data wired as opacity -> mottled
+    # white skin). Named.
+    for m in mats:
+        if m.get("alphaMode") == "BLEND" and re.search(
+                r"body|head|arms?|legs?|skin|genitals|mouth|"
+                r"scalp|hands?|feet|face|neck|torso",
+                m.get("name") or "", re.I) and not re.search(
+                r"hair|lash|brow|lace|stocking|tear|"
+                r"eyemoisture|transparent|glass|veil|sheer",
+                m.get("name") or "", re.I):
+            defects.append(
+                f"skin material '{m.get('name')}' "
+                f"alphaMode=BLEND (mottled skin, solo #7)")
+
     # 3. Hair/lash alpha must be MASK, never BLEND (sorting see-through).
     for m in mats:
         if m.get("alphaMode") == "BLEND" and re.search(

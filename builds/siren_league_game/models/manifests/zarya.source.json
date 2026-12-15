@@ -1,0 +1,5151 @@
+{
+ "armatures": {
+  "Zarya": {
+   "bone_count": 2269,
+   "bone_parents": {
+    "look_mstr": null,
+    "look": "look_mstr",
+    "look_L": "look",
+    "eye_ctrl_L": "look_L",
+    "pupil_ctrl_L": "eye_ctrl_L",
+    "iris_ctrl_L": "eye_ctrl_L",
+    "look_R": "look",
+    "eye_ctrl_R": "look_R",
+    "pupil_ctrl_R": "eye_ctrl_R",
+    "iris_ctrl_R": "eye_ctrl_R",
+    "hat_free": null,
+    "eyeglasses_free": null,
+    "accessory_mstr": null,
+    "accessory": "accessory_mstr",
+    "master": null,
+    "master_pivot_point": "master",
+    "master_pivot": "master_pivot_point",
+    "neck_base_hinge": "master_pivot",
+    "neck_3_ik_ctrl": "neck_base_hinge",
+    "neck_2_ik_ctrl": "neck_base_hinge",
+    "neck_fk_ctrl": "neck_base_hinge",
+    "neck_1_ik_ctrl": "neck_base_hinge",
+    "neck_ik_ctrl": "neck_base_hinge",
+    "neck_pivot_point": "neck_base_hinge",
+    "neck_pivot": "neck_pivot_point",
+    "neck_1_ik": "neck_base_hinge",
+    "neck_2_ik": "neck_1_ik",
+    "neck_3_ik": "neck_2_ik",
+    "neck_2_inv_ik": "neck_base_hinge",
+    "neck_3_inv_ik": "neck_base_hinge",
+    "snap_neck_fk_pivot": "neck_base_hinge",
+    "neck_1_fk": "neck_base_hinge",
+    "neck_2_toon_mstr": "neck_1_fk",
+    "neck_2_toon": "neck_2_toon_mstr",
+    "neck_2_fk": "neck_1_fk",
+    "neck_3_toon_mstr": "neck_2_fk",
+    "neck_3_toon": "neck_3_toon_mstr",
+    "neck_3_fk": "neck_2_fk",
+    "neck_4_toon_mstr": "neck_3_fk",
+    "neck_4_toon": "neck_4_toon_mstr",
+    "head_fk_mstr": "neck_4_toon",
+    "head_fk": "head_fk_mstr",
+    "head_stretch": "head_fk",
+    "neck_1_def": "neck_base_hinge",
+    "neck_2_def": "neck_1_def",
+    "neck_3_def": "neck_2_def",
+    "snap_head_ik": "neck_base_hinge",
+    "head_ik_ctrl_mstr": "neck_base_hinge",
+    "head_ik_ctrl": "head_ik_ctrl_mstr",
+    "head_ik_ctrl_mstr_hinge": "master_pivot",
+    "knee_pole_str_L": "master_pivot",
+    "knee_str_L": "knee_pole_str_L",
+    "knee_pole_str_R": "master_pivot",
+    "knee_str_R": "knee_pole_str_R",
+    "floor_L": "master_pivot",
+    "floor_R": "master_pivot",
+    "master_body": "master_pivot",
+    "master_body_pivot_point": "master_body",
+    "master_body_pivot": "master_body_pivot_point",
+    "thigh_hinge_L": "master_body_pivot",
+    "thigh_fk_L": "thigh_hinge_L",
+    "thigh_def_mstr_L": "thigh_fk_L",
+    "knee_toon_loc_L": "thigh_def_mstr_L",
+    "thigh_toon_mstr_L": "thigh_def_mstr_L",
+    "thigh_toon_L": "thigh_toon_mstr_L",
+    "thigh_twist_bezier_in_mstr_L": "thigh_toon_L",
+    "thigh_twist_bezier_in_L": "thigh_twist_bezier_in_mstr_L",
+    "thigh_twist_bbone_in_L": "thigh_twist_bezier_in_L",
+    "thigh_twist_def_L": "thigh_twist_bbone_in_L",
+    "thigh_twist_bbone_out_L": "thigh_twist_def_L",
+    "thigh_twist_bezier_out_mstr_L": "thigh_twist_def_L",
+    "thigh_twist_bezier_out_L": "thigh_twist_bezier_out_mstr_L",
+    "thigh_twist_curved_L": "thigh_twist_def_L",
+    "thigh_def_bezier_out_mstr_L": "thigh_toon_L",
+    "thigh_def_bezier_out_L": "thigh_def_bezier_out_mstr_L",
+    "thigh_twist_bbone_out_rot_L": "thigh_toon_mstr_L",
+    "knee_toon_L": "thigh_def_mstr_L",
+    "knee_fix_L": "knee_toon_L",
+    "shin_fix_L": "knee_toon_L",
+    "shin_fk_L": "thigh_fk_L",
+    "foot_toon_L": "shin_fk_L",
+    "shin_twist_bezier_out_mstr_L": "foot_toon_L",
+    "foot_scale_L": "shin_fk_L",
+    "foot_fk_L": "foot_scale_L",
+    "toes_spread_L": "foot_fk_L",
+    "toe_lit_1_L": "foot_fk_L",
+    "toe_lit_ctrl_shp_at_L": "toe_lit_1_L",
+    "toe_lit_1_def_L": "toe_lit_1_L",
+    "toe_lit_fix_up_1_L": "toe_lit_1_def_L",
+    "toe_lit_fix_low_1_L": "toe_lit_1_def_L",
+    "toe_lit_2_rot_L": "toe_lit_1_L",
+    "toe_big_1_L": "foot_fk_L",
+    "toe_big_ctrl_shp_at_L": "toe_big_1_L",
+    "toe_big_1_def_L": "toe_big_1_L",
+    "toe_big_fix_up_1_L": "toe_big_1_def_L",
+    "toe_big_fix_low_1_L": "toe_big_1_def_L",
+    "toe_big_2_rot_L": "toe_big_1_L",
+    "toe_fourth_1_L": "foot_fk_L",
+    "toe_fourth_ctrl_shp_at_L": "toe_fourth_1_L",
+    "toe_fourth_1_def_L": "toe_fourth_1_L",
+    "toe_fourth_fix_up_1_L": "toe_fourth_1_def_L",
+    "toe_fourth_fix_low_1_L": "toe_fourth_1_def_L",
+    "toe_fourth_2_rot_L": "toe_fourth_1_L",
+    "toe_mid_1_L": "foot_fk_L",
+    "toe_mid_ctrl_shp_at_L": "toe_mid_1_L",
+    "toe_mid_1_def_L": "toe_mid_1_L",
+    "toe_mid_fix_up_1_L": "toe_mid_1_def_L",
+    "toe_mid_fix_low_1_L": "toe_mid_1_def_L",
+    "toe_mid_2_rot_L": "toe_mid_1_L",
+    "toe_fix_up_1_L": "foot_fk_L",
+    "toe_lit_str_1_L": "foot_fk_L",
+    "toe_fourth_str_1_L": "foot_fk_L",
+    "toe_mid_str_1_L": "foot_fk_L",
+    "toe_big_str_1_L": "foot_fk_L",
+    "toe_ind_1_L": "foot_fk_L",
+    "toe_ind_ctrl_shp_at_L": "toe_ind_1_L",
+    "toe_ind_1_def_L": "toe_ind_1_L",
+    "toe_ind_fix_up_1_L": "toe_ind_1_def_L",
+    "toe_ind_fix_low_1_L": "toe_ind_1_def_L",
+    "toe_ind_2_rot_L": "toe_ind_1_L",
+    "toe_ind_str_1_L": "foot_fk_L",
+    "toe_1_fk_L": "foot_fk_L",
+    "toe_2_fk_L": "toe_1_fk_L",
+    "toes_ctrl_shp_at_L": "toe_2_fk_L",
+    "snap_toes_ctrl_fk_L": "toe_2_fk_L",
+    "snap_toes_ctrl_mid_fk_L": "toe_1_fk_L",
+    "toe_1_def_L": "foot_fk_L",
+    "toe_2_def_L": "toe_1_def_L",
+    "shin_rot_L": "foot_fk_L",
+    "toe_fix_low_1_L": "foot_fk_L",
+    "snap_sole_ctrl_fk_L": "foot_fk_L",
+    "toe_lit_ctrl_mstr_L": "foot_fk_L",
+    "toe_lit_2_L": "toe_lit_ctrl_mstr_L",
+    "toe_lit_3_L": "toe_lit_2_L",
+    "toe_lit_shp_at_L": "toe_lit_3_L",
+    "toe_lit_3_def_mstr_L": "toe_lit_3_L",
+    "toe_lit_3_def_L": "toe_lit_3_def_mstr_L",
+    "toe_lit_2_def_mstr_L": "toe_lit_2_L",
+    "toe_lit_2_def_L": "toe_lit_2_def_mstr_L",
+    "toe_lit_fix_up_2_L": "toe_lit_2_def_L",
+    "toe_lit_fix_low_2_L": "toe_lit_2_def_L",
+    "toe_lit_ctrl_L": "toe_lit_ctrl_mstr_L",
+    "toe_big_ctrl_mstr_L": "foot_fk_L",
+    "toe_big_2_L": "toe_big_ctrl_mstr_L",
+    "toe_big_3_L": "toe_big_2_L",
+    "toe_big_shp_at_L": "toe_big_3_L",
+    "toe_big_3_def_mstr_L": "toe_big_3_L",
+    "toe_big_3_def_L": "toe_big_3_def_mstr_L",
+    "toe_big_2_def_mstr_L": "toe_big_2_L",
+    "toe_big_2_def_L": "toe_big_2_def_mstr_L",
+    "toe_big_fix_up_2_L": "toe_big_2_def_L",
+    "toe_big_fix_low_2_L": "toe_big_2_def_L",
+    "toe_big_ctrl_L": "toe_big_ctrl_mstr_L",
+    "toe_fourth_ctrl_mstr_L": "foot_fk_L",
+    "toe_fourth_2_L": "toe_fourth_ctrl_mstr_L",
+    "toe_fourth_3_L": "toe_fourth_2_L",
+    "toe_fourth_4_L": "toe_fourth_3_L",
+    "toe_fourth_shp_at_L": "toe_fourth_4_L",
+    "toe_fourth_4_def_mstr_L": "toe_fourth_4_L",
+    "toe_fourth_4_def_L": "toe_fourth_4_def_mstr_L",
+    "toe_fourth_3_def_mstr_L": "toe_fourth_3_L",
+    "toe_fourth_3_def_L": "toe_fourth_3_def_mstr_L",
+    "toe_fourth_fix_up_3_L": "toe_fourth_3_def_L",
+    "toe_fourth_fix_low_3_L": "toe_fourth_3_def_L",
+    "toe_fourth_2_def_mstr_L": "toe_fourth_2_L",
+    "toe_fourth_2_def_L": "toe_fourth_2_def_mstr_L",
+    "toe_fourth_fix_up_2_L": "toe_fourth_2_def_L",
+    "toe_fourth_fix_low_2_L": "toe_fourth_2_def_L",
+    "toe_fourth_ctrl_L": "toe_fourth_ctrl_mstr_L",
+    "toe_mid_ctrl_mstr_L": "foot_fk_L",
+    "toe_mid_2_L": "toe_mid_ctrl_mstr_L",
+    "toe_mid_3_L": "toe_mid_2_L",
+    "toe_mid_4_L": "toe_mid_3_L",
+    "toe_mid_shp_at_L": "toe_mid_4_L",
+    "toe_mid_4_def_mstr_L": "toe_mid_4_L",
+    "toe_mid_4_def_L": "toe_mid_4_def_mstr_L",
+    "toe_mid_3_def_mstr_L": "toe_mid_3_L",
+    "toe_mid_3_def_L": "toe_mid_3_def_mstr_L",
+    "toe_mid_fix_up_3_L": "toe_mid_3_def_L",
+    "toe_mid_fix_low_3_L": "toe_mid_3_def_L",
+    "toe_mid_2_def_mstr_L": "toe_mid_2_L",
+    "toe_mid_2_def_L": "toe_mid_2_def_mstr_L",
+    "toe_mid_fix_up_2_L": "toe_mid_2_def_L",
+    "toe_mid_fix_low_2_L": "toe_mid_2_def_L",
+    "toe_mid_ctrl_L": "toe_mid_ctrl_mstr_L",
+    "toe_ind_ctrl_mstr_L": "foot_fk_L",
+    "toe_ind_2_L": "toe_ind_ctrl_mstr_L",
+    "toe_ind_3_L": "toe_ind_2_L",
+    "toe_ind_4_L": "toe_ind_3_L",
+    "toe_ind_shp_at_L": "toe_ind_4_L",
+    "toe_ind_4_def_mstr_L": "toe_ind_4_L",
+    "toe_ind_4_def_L": "toe_ind_4_def_mstr_L",
+    "toe_ind_3_def_mstr_L": "toe_ind_3_L",
+    "toe_ind_3_def_L": "toe_ind_3_def_mstr_L",
+    "toe_ind_fix_up_3_L": "toe_ind_3_def_L",
+    "toe_ind_fix_low_3_L": "toe_ind_3_def_L",
+    "toe_ind_2_def_mstr_L": "toe_ind_2_L",
+    "toe_ind_2_def_L": "toe_ind_2_def_mstr_L",
+    "toe_ind_fix_up_2_L": "toe_ind_2_def_L",
+    "toe_ind_fix_low_2_L": "toe_ind_2_def_L",
+    "toe_ind_ctrl_L": "toe_ind_ctrl_mstr_L",
+    "foot_def_L": "foot_scale_L",
+    "shin_mstr_L": "shin_fk_L",
+    "shin_def_mstr_L": "shin_mstr_L",
+    "shin_toon_2_mstr_L": "shin_def_mstr_L",
+    "shin_toon_2_L": "shin_toon_2_mstr_L",
+    "shin_toon_mstr_L": "shin_def_mstr_L",
+    "shin_def_bezier_in_mstr_L": "shin_toon_mstr_L",
+    "shin_def_bezier_in_L": "shin_def_bezier_in_mstr_L",
+    "shin_def_bbone_in_L": "shin_toon_mstr_L",
+    "shin_def_L": "shin_def_bbone_in_L",
+    "shin_def_bbone_out_L": "shin_def_L",
+    "shin_def_curved_L": "shin_toon_mstr_L",
+    "shin_def_no_twist_bbone_in_L": "shin_toon_mstr_L",
+    "shin_def_no_twist_L": "shin_def_no_twist_bbone_in_L",
+    "shin_def_no_twist_bbone_out_L": "shin_def_no_twist_L",
+    "shin_toon_def_L": "shin_toon_mstr_L",
+    "shin_toon_L": "shin_toon_def_L",
+    "shin_def_bezier_out_mstr_L": "shin_toon_L",
+    "shin_def_bezier_out_L": "shin_def_bezier_out_mstr_L",
+    "shin_def_bezier_out_rot_L": "shin_def_bezier_out_L",
+    "shin_twist_bezier_in_mstr_L": "shin_toon_L",
+    "shin_twist_bezier_in_L": "shin_twist_bezier_in_mstr_L",
+    "shin_twist_bbone_in_L": "shin_twist_bezier_in_L",
+    "shin_twist_def_L": "shin_twist_bbone_in_L",
+    "shin_twist_bbone_out_L": "shin_twist_def_L",
+    "shin_no_twist_bezier_in_mstr_L": "shin_toon_L",
+    "shin_no_twist_bezier_in_L": "shin_no_twist_bezier_in_mstr_L",
+    "shin_no_twist_bbone_in_L": "shin_no_twist_bezier_in_L",
+    "shin_no_twist_def_L": "shin_no_twist_bbone_in_L",
+    "shin_twist_L": "shin_toon_def_L",
+    "shin_twist_bezier_out_L": "shin_twist_L",
+    "foot_drv_L": "shin_fk_L",
+    "snap_knee_fk_L": "thigh_fk_L",
+    "hip_rot_L": "thigh_fk_L",
+    "thigh_ik_L": "thigh_hinge_L",
+    "shin_ik_L": "thigh_ik_L",
+    "thigh_hinge_R": "master_body_pivot",
+    "thigh_fk_R": "thigh_hinge_R",
+    "thigh_def_mstr_R": "thigh_fk_R",
+    "knee_toon_loc_R": "thigh_def_mstr_R",
+    "thigh_toon_mstr_R": "thigh_def_mstr_R",
+    "thigh_toon_R": "thigh_toon_mstr_R",
+    "thigh_twist_bezier_in_mstr_R": "thigh_toon_R",
+    "thigh_twist_bezier_in_R": "thigh_twist_bezier_in_mstr_R",
+    "thigh_twist_bbone_in_R": "thigh_twist_bezier_in_R",
+    "thigh_twist_def_R": "thigh_twist_bbone_in_R",
+    "thigh_twist_bbone_out_R": "thigh_twist_def_R",
+    "thigh_twist_bezier_out_mstr_R": "thigh_twist_def_R",
+    "thigh_twist_bezier_out_R": "thigh_twist_bezier_out_mstr_R",
+    "thigh_twist_curved_R": "thigh_twist_def_R",
+    "thigh_def_bezier_out_mstr_R": "thigh_toon_R",
+    "thigh_def_bezier_out_R": "thigh_def_bezier_out_mstr_R",
+    "thigh_twist_bbone_out_rot_R": "thigh_toon_mstr_R",
+    "knee_toon_R": "thigh_def_mstr_R",
+    "knee_fix_R": "knee_toon_R",
+    "shin_fix_R": "knee_toon_R",
+    "shin_fk_R": "thigh_fk_R",
+    "foot_toon_R": "shin_fk_R",
+    "shin_twist_bezier_out_mstr_R": "foot_toon_R",
+    "foot_scale_R": "shin_fk_R",
+    "foot_fk_R": "foot_scale_R",
+    "shin_rot_R": "foot_fk_R",
+    "toes_spread_R": "foot_fk_R",
+    "toe_lit_1_R": "foot_fk_R",
+    "toe_lit_ctrl_shp_at_R": "toe_lit_1_R",
+    "toe_lit_1_def_R": "toe_lit_1_R",
+    "toe_lit_fix_up_1_R": "toe_lit_1_def_R",
+    "toe_lit_fix_low_1_R": "toe_lit_1_def_R",
+    "toe_lit_2_rot_R": "toe_lit_1_R",
+    "toe_big_1_R": "foot_fk_R",
+    "toe_big_ctrl_shp_at_R": "toe_big_1_R",
+    "toe_big_1_def_R": "toe_big_1_R",
+    "toe_big_fix_up_1_R": "toe_big_1_def_R",
+    "toe_big_fix_low_1_R": "toe_big_1_def_R",
+    "toe_big_2_rot_R": "toe_big_1_R",
+    "toe_fourth_1_R": "foot_fk_R",
+    "toe_fourth_ctrl_shp_at_R": "toe_fourth_1_R",
+    "toe_fourth_1_def_R": "toe_fourth_1_R",
+    "toe_fourth_fix_up_1_R": "toe_fourth_1_def_R",
+    "toe_fourth_fix_low_1_R": "toe_fourth_1_def_R",
+    "toe_fourth_2_rot_R": "toe_fourth_1_R",
+    "toe_mid_1_R": "foot_fk_R",
+    "toe_mid_ctrl_shp_at_R": "toe_mid_1_R",
+    "toe_mid_1_def_R": "toe_mid_1_R",
+    "toe_mid_fix_up_1_R": "toe_mid_1_def_R",
+    "toe_mid_fix_low_1_R": "toe_mid_1_def_R",
+    "toe_mid_2_rot_R": "toe_mid_1_R",
+    "toe_fix_up_1_R": "foot_fk_R",
+    "toe_lit_str_1_R": "foot_fk_R",
+    "toe_fourth_str_1_R": "foot_fk_R",
+    "toe_mid_str_1_R": "foot_fk_R",
+    "toe_big_str_1_R": "foot_fk_R",
+    "toe_ind_1_R": "foot_fk_R",
+    "toe_ind_ctrl_shp_at_R": "toe_ind_1_R",
+    "toe_ind_1_def_R": "toe_ind_1_R",
+    "toe_ind_fix_up_1_R": "toe_ind_1_def_R",
+    "toe_ind_fix_low_1_R": "toe_ind_1_def_R",
+    "toe_ind_2_rot_R": "toe_ind_1_R",
+    "toe_ind_str_1_R": "foot_fk_R",
+    "toe_1_fk_R": "foot_fk_R",
+    "toe_2_fk_R": "toe_1_fk_R",
+    "toes_ctrl_shp_at_R": "toe_2_fk_R",
+    "snap_toes_ctrl_fk_R": "toe_2_fk_R",
+    "snap_toes_ctrl_mid_fk_R": "toe_1_fk_R",
+    "toe_1_def_R": "foot_fk_R",
+    "toe_2_def_R": "toe_1_def_R",
+    "toe_fix_low_1_R": "foot_fk_R",
+    "snap_sole_ctrl_fk_R": "foot_fk_R",
+    "toe_big_ctrl_mstr_R": "foot_fk_R",
+    "toe_big_2_R": "toe_big_ctrl_mstr_R",
+    "toe_big_3_R": "toe_big_2_R",
+    "toe_big_shp_at_R": "toe_big_3_R",
+    "toe_big_3_def_mstr_R": "toe_big_3_R",
+    "toe_big_3_def_R": "toe_big_3_def_mstr_R",
+    "toe_big_2_def_mstr_R": "toe_big_2_R",
+    "toe_big_2_def_R": "toe_big_2_def_mstr_R",
+    "toe_big_fix_up_2_R": "toe_big_2_def_R",
+    "toe_big_fix_low_2_R": "toe_big_2_def_R",
+    "toe_big_ctrl_R": "toe_big_ctrl_mstr_R",
+    "toe_lit_ctrl_mstr_R": "foot_fk_R",
+    "toe_lit_2_R": "toe_lit_ctrl_mstr_R",
+    "toe_lit_3_R": "toe_lit_2_R",
+    "toe_lit_shp_at_R": "toe_lit_3_R",
+    "toe_lit_3_def_mstr_R": "toe_lit_3_R",
+    "toe_lit_3_def_R": "toe_lit_3_def_mstr_R",
+    "toe_lit_2_def_mstr_R": "toe_lit_2_R",
+    "toe_lit_2_def_R": "toe_lit_2_def_mstr_R",
+    "toe_lit_fix_up_2_R": "toe_lit_2_def_R",
+    "toe_lit_fix_low_2_R": "toe_lit_2_def_R",
+    "toe_lit_ctrl_R": "toe_lit_ctrl_mstr_R",
+    "toe_fourth_ctrl_mstr_R": "foot_fk_R",
+    "toe_fourth_2_R": "toe_fourth_ctrl_mstr_R",
+    "toe_fourth_3_R": "toe_fourth_2_R",
+    "toe_fourth_4_R": "toe_fourth_3_R",
+    "toe_fourth_shp_at_R": "toe_fourth_4_R",
+    "toe_fourth_4_def_mstr_R": "toe_fourth_4_R",
+    "toe_fourth_4_def_R": "toe_fourth_4_def_mstr_R",
+    "toe_fourth_3_def_mstr_R": "toe_fourth_3_R",
+    "toe_fourth_3_def_R": "toe_fourth_3_def_mstr_R",
+    "toe_fourth_fix_up_3_R": "toe_fourth_3_def_R",
+    "toe_fourth_fix_low_3_R": "toe_fourth_3_def_R",
+    "toe_fourth_2_def_mstr_R": "toe_fourth_2_R",
+    "toe_fourth_2_def_R": "toe_fourth_2_def_mstr_R",
+    "toe_fourth_fix_up_2_R": "toe_fourth_2_def_R",
+    "toe_fourth_fix_low_2_R": "toe_fourth_2_def_R",
+    "toe_fourth_ctrl_R": "toe_fourth_ctrl_mstr_R",
+    "toe_mid_ctrl_mstr_R": "foot_fk_R",
+    "toe_mid_2_R": "toe_mid_ctrl_mstr_R",
+    "toe_mid_3_R": "toe_mid_2_R",
+    "toe_mid_4_R": "toe_mid_3_R",
+    "toe_mid_shp_at_R": "toe_mid_4_R",
+    "toe_mid_4_def_mstr_R": "toe_mid_4_R",
+    "toe_mid_4_def_R": "toe_mid_4_def_mstr_R",
+    "toe_mid_3_def_mstr_R": "toe_mid_3_R",
+    "toe_mid_3_def_R": "toe_mid_3_def_mstr_R",
+    "toe_mid_fix_up_3_R": "toe_mid_3_def_R",
+    "toe_mid_fix_low_3_R": "toe_mid_3_def_R",
+    "toe_mid_2_def_mstr_R": "toe_mid_2_R",
+    "toe_mid_2_def_R": "toe_mid_2_def_mstr_R",
+    "toe_mid_fix_up_2_R": "toe_mid_2_def_R",
+    "toe_mid_fix_low_2_R": "toe_mid_2_def_R",
+    "toe_mid_ctrl_R": "toe_mid_ctrl_mstr_R",
+    "toe_ind_ctrl_mstr_R": "foot_fk_R",
+    "toe_ind_2_R": "toe_ind_ctrl_mstr_R",
+    "toe_ind_3_R": "toe_ind_2_R",
+    "toe_ind_4_R": "toe_ind_3_R",
+    "toe_ind_shp_at_R": "toe_ind_4_R",
+    "toe_ind_4_def_mstr_R": "toe_ind_4_R",
+    "toe_ind_4_def_R": "toe_ind_4_def_mstr_R",
+    "toe_ind_3_def_mstr_R": "toe_ind_3_R",
+    "toe_ind_3_def_R": "toe_ind_3_def_mstr_R",
+    "toe_ind_fix_up_3_R": "toe_ind_3_def_R",
+    "toe_ind_fix_low_3_R": "toe_ind_3_def_R",
+    "toe_ind_2_def_mstr_R": "toe_ind_2_R",
+    "toe_ind_2_def_R": "toe_ind_2_def_mstr_R",
+    "toe_ind_fix_up_2_R": "toe_ind_2_def_R",
+    "toe_ind_fix_low_2_R": "toe_ind_2_def_R",
+    "toe_ind_ctrl_R": "toe_ind_ctrl_mstr_R",
+    "foot_def_R": "foot_scale_R",
+    "shin_mstr_R": "shin_fk_R",
+    "shin_def_mstr_R": "shin_mstr_R",
+    "shin_toon_2_mstr_R": "shin_def_mstr_R",
+    "shin_toon_2_R": "shin_toon_2_mstr_R",
+    "shin_toon_mstr_R": "shin_def_mstr_R",
+    "shin_def_bezier_in_mstr_R": "shin_toon_mstr_R",
+    "shin_def_bezier_in_R": "shin_def_bezier_in_mstr_R",
+    "shin_def_bbone_in_R": "shin_toon_mstr_R",
+    "shin_def_R": "shin_def_bbone_in_R",
+    "shin_def_bbone_out_R": "shin_def_R",
+    "shin_def_curved_R": "shin_toon_mstr_R",
+    "shin_def_no_twist_bbone_in_R": "shin_toon_mstr_R",
+    "shin_def_no_twist_R": "shin_def_no_twist_bbone_in_R",
+    "shin_def_no_twist_bbone_out_R": "shin_def_no_twist_R",
+    "shin_toon_def_R": "shin_toon_mstr_R",
+    "shin_toon_R": "shin_toon_def_R",
+    "shin_def_bezier_out_mstr_R": "shin_toon_R",
+    "shin_def_bezier_out_R": "shin_def_bezier_out_mstr_R",
+    "shin_def_bezier_out_rot_R": "shin_def_bezier_out_R",
+    "shin_twist_bezier_in_mstr_R": "shin_toon_R",
+    "shin_twist_bezier_in_R": "shin_twist_bezier_in_mstr_R",
+    "shin_twist_bbone_in_R": "shin_twist_bezier_in_R",
+    "shin_twist_def_R": "shin_twist_bbone_in_R",
+    "shin_twist_bbone_out_R": "shin_twist_def_R",
+    "shin_no_twist_bezier_in_mstr_R": "shin_toon_R",
+    "shin_no_twist_bezier_in_R": "shin_no_twist_bezier_in_mstr_R",
+    "shin_no_twist_bbone_in_R": "shin_no_twist_bezier_in_R",
+    "shin_no_twist_def_R": "shin_no_twist_bbone_in_R",
+    "shin_twist_R": "shin_toon_def_R",
+    "shin_twist_bezier_out_R": "shin_twist_R",
+    "foot_drv_R": "shin_fk_R",
+    "snap_knee_fk_R": "thigh_fk_R",
+    "hip_rot_R": "thigh_fk_R",
+    "thigh_ik_R": "thigh_hinge_R",
+    "shin_ik_R": "thigh_ik_R",
+    "arm_hinge_L": "master_body_pivot",
+    "arm_fk_L": "arm_hinge_L",
+    "arm_def_mstr_L": "arm_fk_L",
+    "arm_toon_mstr_L": "arm_def_mstr_L",
+    "arm_toon_L": "arm_toon_mstr_L",
+    "arm_def_bezier_out_mstr_L": "arm_toon_L",
+    "arm_def_bezier_out_L": "arm_def_bezier_out_mstr_L",
+    "arm_twist_bezier_in_mstr_L": "arm_toon_L",
+    "arm_twist_bezier_in_L": "arm_twist_bezier_in_mstr_L",
+    "arm_twist_bbone_in_L": "arm_twist_bezier_in_L",
+    "arm_twist_def_L": "arm_twist_bbone_in_L",
+    "arm_twist_bbone_out_L": "arm_twist_def_L",
+    "arm_twist_bezier_out_mstr_L": "arm_twist_def_L",
+    "arm_twist_bezier_out_L": "arm_twist_bezier_out_mstr_L",
+    "arm_twist_curved_L": "arm_twist_def_L",
+    "arm_twist_bbone_out_rot_L": "arm_toon_mstr_L",
+    "elbow_toon_loc_L": "arm_def_mstr_L",
+    "elbow_toon_L": "arm_def_mstr_L",
+    "elbow_fix_L": "elbow_toon_L",
+    "arm_fix_L": "elbow_toon_L",
+    "forearm_fk_L": "arm_fk_L",
+    "hand_fk_L": "forearm_fk_L",
+    "hand_close_L": "hand_fk_L",
+    "palm_bend_fk_ctrl_L": "hand_fk_L",
+    "palm_bend_fk_L": "palm_bend_fk_ctrl_L",
+    "fing_lit_ctrl_loc_L": "hand_fk_L",
+    "fing_lit_ctrl_mstr_L": "fing_lit_ctrl_loc_L",
+    "fing_lit_2_L": "fing_lit_ctrl_mstr_L",
+    "fing_lit_3_L": "fing_lit_2_L",
+    "fing_lit_4_L": "fing_lit_3_L",
+    "fing_lit_shp_at_L": "fing_lit_4_L",
+    "fing_lit_4_def_mstr_L": "fing_lit_4_L",
+    "fing_lit_4_def_L": "fing_lit_4_def_mstr_L",
+    "fing_lit_3_def_mstr_L": "fing_lit_3_L",
+    "fing_lit_3_def_L": "fing_lit_3_def_mstr_L",
+    "fing_lit_fix_low_3_L": "fing_lit_3_def_L",
+    "fing_lit_fix_up_3_L": "fing_lit_3_def_L",
+    "fing_lit_2_def_mstr_L": "fing_lit_2_L",
+    "fing_lit_2_def_L": "fing_lit_2_def_mstr_L",
+    "fing_lit_fix_low_2_L": "fing_lit_2_def_L",
+    "fing_lit_fix_up_2_L": "fing_lit_2_def_L",
+    "fing_lit_ctrl_L": "fing_lit_ctrl_mstr_L",
+    "fing_ring_ctrl_loc_L": "hand_fk_L",
+    "fing_ring_ctrl_mstr_L": "fing_ring_ctrl_loc_L",
+    "fing_ring_ctrl_L": "fing_ring_ctrl_mstr_L",
+    "fing_ring_2_L": "fing_ring_ctrl_mstr_L",
+    "fing_ring_3_L": "fing_ring_2_L",
+    "fing_ring_4_L": "fing_ring_3_L",
+    "fing_ring_shp_at_L": "fing_ring_4_L",
+    "fing_ring_4_def_mstr_L": "fing_ring_4_L",
+    "fing_ring_4_def_L": "fing_ring_4_def_mstr_L",
+    "fing_ring_3_def_mstr_L": "fing_ring_3_L",
+    "fing_ring_3_def_L": "fing_ring_3_def_mstr_L",
+    "fing_ring_fix_low_3_L": "fing_ring_3_def_L",
+    "fing_ring_fix_up_3_L": "fing_ring_3_def_L",
+    "fing_ring_3_rot_L": "fing_ring_2_L",
+    "fing_ring_4_rot_L": "fing_ring_3_rot_L",
+    "fing_ring_2_def_mstr_L": "fing_ring_2_L",
+    "fing_ring_2_def_L": "fing_ring_2_def_mstr_L",
+    "fing_ring_fix_low_2_L": "fing_ring_2_def_L",
+    "fing_ring_fix_up_2_L": "fing_ring_2_def_L",
+    "fing_ind_ctrl_loc_L": "hand_fk_L",
+    "fing_ind_ctrl_mstr_L": "fing_ind_ctrl_loc_L",
+    "fing_ind_ctrl_L": "fing_ind_ctrl_mstr_L",
+    "fing_ind_2_L": "fing_ind_ctrl_mstr_L",
+    "fing_ind_3_L": "fing_ind_2_L",
+    "fing_ind_4_L": "fing_ind_3_L",
+    "fing_ind_shp_at_L": "fing_ind_4_L",
+    "fing_ind_4_def_mstr_L": "fing_ind_4_L",
+    "fing_ind_4_def_L": "fing_ind_4_def_mstr_L",
+    "fing_ind_3_def_mstr_L": "fing_ind_3_L",
+    "fing_ind_3_def_L": "fing_ind_3_def_mstr_L",
+    "fing_ind_fix_low_3_L": "fing_ind_3_def_L",
+    "fing_ind_fix_up_3_L": "fing_ind_3_def_L",
+    "fing_ind_2_def_mstr_L": "fing_ind_2_L",
+    "fing_ind_2_def_L": "fing_ind_2_def_mstr_L",
+    "fing_ind_fix_low_2_L": "fing_ind_2_def_L",
+    "fing_ind_fix_up_2_L": "fing_ind_2_def_L",
+    "fing_mid_ctrl_loc_L": "hand_fk_L",
+    "fing_mid_ctrl_mstr_L": "fing_mid_ctrl_loc_L",
+    "fing_mid_ctrl_L": "fing_mid_ctrl_mstr_L",
+    "fing_mid_2_L": "fing_mid_ctrl_mstr_L",
+    "fing_mid_3_L": "fing_mid_2_L",
+    "fing_mid_4_L": "fing_mid_3_L",
+    "fing_mid_shp_at_L": "fing_mid_4_L",
+    "fing_mid_4_def_mstr_L": "fing_mid_4_L",
+    "fing_mid_4_def_L": "fing_mid_4_def_mstr_L",
+    "fing_mid_3_def_mstr_L": "fing_mid_3_L",
+    "fing_mid_3_def_L": "fing_mid_3_def_mstr_L",
+    "fing_mid_fix_low_3_L": "fing_mid_3_def_L",
+    "fing_mid_fix_up_3_L": "fing_mid_3_def_L",
+    "fing_mid_2_def_mstr_L": "fing_mid_2_L",
+    "fing_mid_2_def_L": "fing_mid_2_def_mstr_L",
+    "fing_mid_fix_low_2_L": "fing_mid_2_def_L",
+    "fing_mid_fix_up_2_L": "fing_mid_2_def_L",
+    "fing_thumb_ik_mstr_L": "hand_fk_L",
+    "fing_mid_ik_mstr_L": "hand_fk_L",
+    "fing_ring_ik_mstr_L": "hand_fk_L",
+    "fing_lit_ik_mstr_L": "hand_fk_L",
+    "fing_ind_ik_mstr_L": "hand_fk_L",
+    "hand_toon_L": "forearm_fk_L",
+    "forearm_twist_bezier_out_mstr_L": "hand_toon_L",
+    "hand_mstr_L": "forearm_fk_L",
+    "hand_def_mstr_L": "hand_mstr_L",
+    "hand_def_L": "hand_def_mstr_L",
+    "fing_spread_L": "hand_def_L",
+    "hand_accessory_L": "hand_def_L",
+    "forearm_rot_L": "hand_def_L",
+    "fing_ind_1_L": "hand_def_L",
+    "fing_ind_2_rot_L": "fing_ind_1_L",
+    "fing_ind_ctrl_shp_at_L": "fing_ind_1_L",
+    "fing_ind_1_def_L": "fing_ind_1_L",
+    "fing_ind_fix_up_1_L": "fing_ind_1_def_L",
+    "fing_ind_fix_low_1_L": "fing_ind_1_def_L",
+    "fing_ring_1_L": "hand_def_L",
+    "fing_ring_ctrl_shp_at_L": "fing_ring_1_L",
+    "fing_ring_1_def_L": "fing_ring_1_L",
+    "fing_ring_fix_up_1_L": "fing_ring_1_def_L",
+    "fing_ring_fix_low_1_L": "fing_ring_1_def_L",
+    "fing_ring_2_rot_L": "fing_ring_1_L",
+    "fing_lit_1_L": "hand_def_L",
+    "fing_lit_ctrl_shp_at_L": "fing_lit_1_L",
+    "fing_lit_1_def_L": "fing_lit_1_L",
+    "fing_lit_fix_up_1_L": "fing_lit_1_def_L",
+    "fing_lit_fix_low_1_L": "fing_lit_1_def_L",
+    "fing_lit_2_rot_L": "fing_lit_1_L",
+    "fing_mid_1_L": "hand_def_L",
+    "fing_mid_ctrl_shp_at_L": "fing_mid_1_L",
+    "fing_mid_1_def_L": "fing_mid_1_L",
+    "fing_mid_fix_up_1_L": "fing_mid_1_def_L",
+    "fing_mid_fix_low_1_L": "fing_mid_1_def_L",
+    "fing_mid_2_rot_L": "fing_mid_1_L",
+    "fing_thumb_1_L": "hand_def_L",
+    "fing_thumb_ctrl_mstr_L": "fing_thumb_1_L",
+    "fing_thumb_ctrl_L": "fing_thumb_ctrl_mstr_L",
+    "fing_thumb_2_L": "fing_thumb_ctrl_mstr_L",
+    "fing_thumb_3_L": "fing_thumb_2_L",
+    "fing_thumb_shp_at_L": "fing_thumb_3_L",
+    "fing_thumb_3_def_mstr_L": "fing_thumb_3_L",
+    "fing_thumb_3_def_L": "fing_thumb_3_def_mstr_L",
+    "fing_thumb_2_def_mstr_L": "fing_thumb_2_L",
+    "fing_thumb_2_def_L": "fing_thumb_2_def_mstr_L",
+    "fing_thumb_fix_low_2_L": "fing_thumb_2_def_L",
+    "fing_thumb_fix_up_2_L": "fing_thumb_2_def_L",
+    "fing_thumb_1_ik_L": "fing_thumb_1_L",
+    "fing_thumb_2_rot_L": "fing_thumb_1_ik_L",
+    "fing_thumb_ctrl_shp_at_L": "fing_thumb_1_ik_L",
+    "fing_thumb_1_def_L": "fing_thumb_1_ik_L",
+    "fing_thumb_fix_up_1_L": "fing_thumb_1_def_L",
+    "fing_thumb_fix_low_1_L": "fing_thumb_1_def_L",
+    "fing_lit_ctrl_bend_loc_L": "hand_def_L",
+    "fing_ring_ctrl_bend_loc_L": "hand_def_L",
+    "fing_ind_ctrl_bend_loc_L": "hand_def_L",
+    "fing_mid_ctrl_bend_loc_L": "hand_def_L",
+    "forearm_mstr_L": "forearm_fk_L",
+    "forearm_def_mstr_L": "forearm_mstr_L",
+    "forearm_toon_2_mstr_L": "forearm_def_mstr_L",
+    "forearm_toon_2_L": "forearm_toon_2_mstr_L",
+    "forearm_toon_mstr_L": "forearm_def_mstr_L",
+    "forearm_toon_def_L": "forearm_toon_mstr_L",
+    "forearm_twist_L": "forearm_toon_def_L",
+    "forearm_twist_bezier_out_L": "forearm_twist_L",
+    "forearm_toon_L": "forearm_toon_def_L",
+    "forearm_def_bezier_out_mstr_L": "forearm_toon_L",
+    "forearm_def_bezier_out_L": "forearm_def_bezier_out_mstr_L",
+    "forearm_def_bezier_out_rot_L": "forearm_def_bezier_out_L",
+    "forearm_twist_bezier_in_mstr_L": "forearm_toon_L",
+    "forearm_twist_bezier_in_L": "forearm_twist_bezier_in_mstr_L",
+    "forearm_twist_bbone_in_L": "forearm_twist_bezier_in_L",
+    "forearm_twist_def_L": "forearm_twist_bbone_in_L",
+    "wrist_fix_up_L": "forearm_twist_def_L",
+    "wrist_fix_low_L": "forearm_twist_def_L",
+    "hand_twist_drv_L": "forearm_twist_def_L",
+    "forearm_twist_bbone_out_L": "forearm_twist_def_L",
+    "forearm_no_twist_bezier_in_mstr_L": "forearm_toon_L",
+    "forearm_no_twist_bezier_in_L": "forearm_no_twist_bezier_in_mstr_L",
+    "forearm_no_twist_bbone_in_L": "forearm_no_twist_bezier_in_L",
+    "forearm_no_twist_def_L": "forearm_no_twist_bbone_in_L",
+    "forearm_def_bbone_in_L": "forearm_toon_def_L",
+    "forearm_def_L": "forearm_def_bbone_in_L",
+    "forearm_def_bbone_out_L": "forearm_def_L",
+    "forearm_def_bezier_in_mstr_L": "forearm_toon_def_L",
+    "forearm_def_bezier_in_L": "forearm_def_bezier_in_mstr_L",
+    "forearm_def_curved_L": "forearm_toon_def_L",
+    "forearm_def_no_twist_bbone_in_L": "forearm_toon_def_L",
+    "forearm_def_no_twist_L": "forearm_def_no_twist_bbone_in_L",
+    "forearm_def_bbone_out_no_twist_L": "forearm_def_no_twist_L",
+    "hand_drv_L": "forearm_toon_mstr_L",
+    "snap_elbow_pole_fk_L": "arm_fk_L",
+    "arm_ik_L": "arm_hinge_L",
+    "forearm_ik_L": "arm_ik_L",
+    "arm_hinge_R": "master_body_pivot",
+    "arm_fk_R": "arm_hinge_R",
+    "arm_def_mstr_R": "arm_fk_R",
+    "arm_toon_mstr_R": "arm_def_mstr_R",
+    "arm_toon_R": "arm_toon_mstr_R",
+    "arm_def_bezier_out_mstr_R": "arm_toon_R",
+    "arm_def_bezier_out_R": "arm_def_bezier_out_mstr_R",
+    "arm_twist_bezier_in_mstr_R": "arm_toon_R",
+    "arm_twist_bezier_in_R": "arm_twist_bezier_in_mstr_R",
+    "arm_twist_bbone_in_R": "arm_twist_bezier_in_R",
+    "arm_twist_def_R": "arm_twist_bbone_in_R",
+    "arm_twist_bbone_out_R": "arm_twist_def_R",
+    "arm_twist_bezier_out_mstr_R": "arm_twist_def_R",
+    "arm_twist_bezier_out_R": "arm_twist_bezier_out_mstr_R",
+    "arm_twist_curved_R": "arm_twist_def_R",
+    "arm_twist_bbone_out_rot_R": "arm_toon_mstr_R",
+    "elbow_toon_loc_R": "arm_def_mstr_R",
+    "elbow_toon_R": "arm_def_mstr_R",
+    "elbow_fix_R": "elbow_toon_R",
+    "arm_fix_R": "elbow_toon_R",
+    "forearm_fk_R": "arm_fk_R",
+    "hand_fk_R": "forearm_fk_R",
+    "hand_close_R": "hand_fk_R",
+    "palm_bend_fk_ctrl_R": "hand_fk_R",
+    "palm_bend_fk_R": "palm_bend_fk_ctrl_R",
+    "fing_lit_ctrl_loc_R": "hand_fk_R",
+    "fing_lit_ctrl_mstr_R": "fing_lit_ctrl_loc_R",
+    "fing_lit_2_R": "fing_lit_ctrl_mstr_R",
+    "fing_lit_3_R": "fing_lit_2_R",
+    "fing_lit_4_R": "fing_lit_3_R",
+    "fing_lit_shp_at_R": "fing_lit_4_R",
+    "fing_lit_4_def_mstr_R": "fing_lit_4_R",
+    "fing_lit_4_def_R": "fing_lit_4_def_mstr_R",
+    "fing_lit_3_def_mstr_R": "fing_lit_3_R",
+    "fing_lit_3_def_R": "fing_lit_3_def_mstr_R",
+    "fing_lit_fix_low_3_R": "fing_lit_3_def_R",
+    "fing_lit_fix_up_3_R": "fing_lit_3_def_R",
+    "fing_lit_2_def_mstr_R": "fing_lit_2_R",
+    "fing_lit_2_def_R": "fing_lit_2_def_mstr_R",
+    "fing_lit_fix_low_2_R": "fing_lit_2_def_R",
+    "fing_lit_fix_up_2_R": "fing_lit_2_def_R",
+    "fing_lit_ctrl_R": "fing_lit_ctrl_mstr_R",
+    "fing_ring_ctrl_loc_R": "hand_fk_R",
+    "fing_ring_ctrl_mstr_R": "fing_ring_ctrl_loc_R",
+    "fing_ring_ctrl_R": "fing_ring_ctrl_mstr_R",
+    "fing_ring_2_R": "fing_ring_ctrl_mstr_R",
+    "fing_ring_3_R": "fing_ring_2_R",
+    "fing_ring_4_R": "fing_ring_3_R",
+    "fing_ring_shp_at_R": "fing_ring_4_R",
+    "fing_ring_4_def_mstr_R": "fing_ring_4_R",
+    "fing_ring_4_def_R": "fing_ring_4_def_mstr_R",
+    "fing_ring_3_def_mstr_R": "fing_ring_3_R",
+    "fing_ring_3_def_R": "fing_ring_3_def_mstr_R",
+    "fing_ring_fix_low_3_R": "fing_ring_3_def_R",
+    "fing_ring_fix_up_3_R": "fing_ring_3_def_R",
+    "fing_ring_3_rot_R": "fing_ring_2_R",
+    "fing_ring_4_rot_R": "fing_ring_3_rot_R",
+    "fing_ring_2_def_mstr_R": "fing_ring_2_R",
+    "fing_ring_2_def_R": "fing_ring_2_def_mstr_R",
+    "fing_ring_fix_low_2_R": "fing_ring_2_def_R",
+    "fing_ring_fix_up_2_R": "fing_ring_2_def_R",
+    "fing_ind_ctrl_loc_R": "hand_fk_R",
+    "fing_ind_ctrl_mstr_R": "fing_ind_ctrl_loc_R",
+    "fing_ind_ctrl_R": "fing_ind_ctrl_mstr_R",
+    "fing_ind_2_R": "fing_ind_ctrl_mstr_R",
+    "fing_ind_3_R": "fing_ind_2_R",
+    "fing_ind_4_R": "fing_ind_3_R",
+    "fing_ind_shp_at_R": "fing_ind_4_R",
+    "fing_ind_4_def_mstr_R": "fing_ind_4_R",
+    "fing_ind_4_def_R": "fing_ind_4_def_mstr_R",
+    "fing_ind_3_def_mstr_R": "fing_ind_3_R",
+    "fing_ind_3_def_R": "fing_ind_3_def_mstr_R",
+    "fing_ind_fix_low_3_R": "fing_ind_3_def_R",
+    "fing_ind_fix_up_3_R": "fing_ind_3_def_R",
+    "fing_ind_2_def_mstr_R": "fing_ind_2_R",
+    "fing_ind_2_def_R": "fing_ind_2_def_mstr_R",
+    "fing_ind_fix_low_2_R": "fing_ind_2_def_R",
+    "fing_ind_fix_up_2_R": "fing_ind_2_def_R",
+    "fing_mid_ctrl_loc_R": "hand_fk_R",
+    "fing_mid_ctrl_mstr_R": "fing_mid_ctrl_loc_R",
+    "fing_mid_ctrl_R": "fing_mid_ctrl_mstr_R",
+    "fing_mid_2_R": "fing_mid_ctrl_mstr_R",
+    "fing_mid_3_R": "fing_mid_2_R",
+    "fing_mid_4_R": "fing_mid_3_R",
+    "fing_mid_shp_at_R": "fing_mid_4_R",
+    "fing_mid_4_def_mstr_R": "fing_mid_4_R",
+    "fing_mid_4_def_R": "fing_mid_4_def_mstr_R",
+    "fing_mid_3_def_mstr_R": "fing_mid_3_R",
+    "fing_mid_3_def_R": "fing_mid_3_def_mstr_R",
+    "fing_mid_fix_low_3_R": "fing_mid_3_def_R",
+    "fing_mid_fix_up_3_R": "fing_mid_3_def_R",
+    "fing_mid_2_def_mstr_R": "fing_mid_2_R",
+    "fing_mid_2_def_R": "fing_mid_2_def_mstr_R",
+    "fing_mid_fix_low_2_R": "fing_mid_2_def_R",
+    "fing_mid_fix_up_2_R": "fing_mid_2_def_R",
+    "fing_thumb_ik_mstr_R": "hand_fk_R",
+    "fing_mid_ik_mstr_R": "hand_fk_R",
+    "fing_ring_ik_mstr_R": "hand_fk_R",
+    "fing_lit_ik_mstr_R": "hand_fk_R",
+    "fing_ind_ik_mstr_R": "hand_fk_R",
+    "hand_toon_R": "forearm_fk_R",
+    "forearm_twist_bezier_out_mstr_R": "hand_toon_R",
+    "hand_mstr_R": "forearm_fk_R",
+    "hand_def_mstr_R": "hand_mstr_R",
+    "hand_def_R": "hand_def_mstr_R",
+    "fing_spread_R": "hand_def_R",
+    "hand_accessory_R": "hand_def_R",
+    "forearm_rot_R": "hand_def_R",
+    "fing_ind_1_R": "hand_def_R",
+    "fing_ind_2_rot_R": "fing_ind_1_R",
+    "fing_ind_ctrl_shp_at_R": "fing_ind_1_R",
+    "fing_ind_1_def_R": "fing_ind_1_R",
+    "fing_ind_fix_up_1_R": "fing_ind_1_def_R",
+    "fing_ind_fix_low_1_R": "fing_ind_1_def_R",
+    "fing_ring_1_R": "hand_def_R",
+    "fing_ring_ctrl_shp_at_R": "fing_ring_1_R",
+    "fing_ring_1_def_R": "fing_ring_1_R",
+    "fing_ring_fix_up_1_R": "fing_ring_1_def_R",
+    "fing_ring_fix_low_1_R": "fing_ring_1_def_R",
+    "fing_ring_2_rot_R": "fing_ring_1_R",
+    "fing_lit_1_R": "hand_def_R",
+    "fing_lit_ctrl_shp_at_R": "fing_lit_1_R",
+    "fing_lit_1_def_R": "fing_lit_1_R",
+    "fing_lit_fix_up_1_R": "fing_lit_1_def_R",
+    "fing_lit_fix_low_1_R": "fing_lit_1_def_R",
+    "fing_lit_2_rot_R": "fing_lit_1_R",
+    "fing_mid_1_R": "hand_def_R",
+    "fing_mid_ctrl_shp_at_R": "fing_mid_1_R",
+    "fing_mid_1_def_R": "fing_mid_1_R",
+    "fing_mid_fix_up_1_R": "fing_mid_1_def_R",
+    "fing_mid_fix_low_1_R": "fing_mid_1_def_R",
+    "fing_mid_2_rot_R": "fing_mid_1_R",
+    "fing_thumb_1_R": "hand_def_R",
+    "fing_thumb_ctrl_mstr_R": "fing_thumb_1_R",
+    "fing_thumb_ctrl_R": "fing_thumb_ctrl_mstr_R",
+    "fing_thumb_2_R": "fing_thumb_ctrl_mstr_R",
+    "fing_thumb_3_R": "fing_thumb_2_R",
+    "fing_thumb_shp_at_R": "fing_thumb_3_R",
+    "fing_thumb_3_def_mstr_R": "fing_thumb_3_R",
+    "fing_thumb_3_def_R": "fing_thumb_3_def_mstr_R",
+    "fing_thumb_2_def_mstr_R": "fing_thumb_2_R",
+    "fing_thumb_2_def_R": "fing_thumb_2_def_mstr_R",
+    "fing_thumb_fix_low_2_R": "fing_thumb_2_def_R",
+    "fing_thumb_fix_up_2_R": "fing_thumb_2_def_R",
+    "fing_thumb_1_ik_R": "fing_thumb_1_R",
+    "fing_thumb_2_rot_R": "fing_thumb_1_ik_R",
+    "fing_thumb_ctrl_shp_at_R": "fing_thumb_1_ik_R",
+    "fing_thumb_1_def_R": "fing_thumb_1_ik_R",
+    "fing_thumb_fix_up_1_R": "fing_thumb_1_def_R",
+    "fing_thumb_fix_low_1_R": "fing_thumb_1_def_R",
+    "fing_lit_ctrl_bend_loc_R": "hand_def_R",
+    "fing_ring_ctrl_bend_loc_R": "hand_def_R",
+    "fing_ind_ctrl_bend_loc_R": "hand_def_R",
+    "fing_mid_ctrl_bend_loc_R": "hand_def_R",
+    "forearm_mstr_R": "forearm_fk_R",
+    "forearm_def_mstr_R": "forearm_mstr_R",
+    "forearm_toon_2_mstr_R": "forearm_def_mstr_R",
+    "forearm_toon_2_R": "forearm_toon_2_mstr_R",
+    "forearm_toon_mstr_R": "forearm_def_mstr_R",
+    "forearm_toon_def_R": "forearm_toon_mstr_R",
+    "forearm_twist_R": "forearm_toon_def_R",
+    "forearm_twist_bezier_out_R": "forearm_twist_R",
+    "forearm_toon_R": "forearm_toon_def_R",
+    "forearm_def_bezier_out_mstr_R": "forearm_toon_R",
+    "forearm_def_bezier_out_R": "forearm_def_bezier_out_mstr_R",
+    "forearm_def_bezier_out_rot_R": "forearm_def_bezier_out_R",
+    "forearm_twist_bezier_in_mstr_R": "forearm_toon_R",
+    "forearm_twist_bezier_in_R": "forearm_twist_bezier_in_mstr_R",
+    "forearm_twist_bbone_in_R": "forearm_twist_bezier_in_R",
+    "forearm_twist_def_R": "forearm_twist_bbone_in_R",
+    "wrist_fix_up_R": "forearm_twist_def_R",
+    "wrist_fix_low_R": "forearm_twist_def_R",
+    "hand_twist_drv_R": "forearm_twist_def_R",
+    "forearm_twist_bbone_out_R": "forearm_twist_def_R",
+    "forearm_no_twist_bezier_in_mstr_R": "forearm_toon_R",
+    "forearm_no_twist_bezier_in_R": "forearm_no_twist_bezier_in_mstr_R",
+    "forearm_no_twist_bbone_in_R": "forearm_no_twist_bezier_in_R",
+    "forearm_no_twist_def_R": "forearm_no_twist_bbone_in_R",
+    "forearm_def_bbone_in_R": "forearm_toon_def_R",
+    "forearm_def_R": "forearm_def_bbone_in_R",
+    "forearm_def_bbone_out_R": "forearm_def_R",
+    "forearm_def_bezier_in_mstr_R": "forearm_toon_def_R",
+    "forearm_def_bezier_in_R": "forearm_def_bezier_in_mstr_R",
+    "forearm_def_curved_R": "forearm_toon_def_R",
+    "forearm_def_no_twist_bbone_in_R": "forearm_toon_def_R",
+    "forearm_def_no_twist_R": "forearm_def_no_twist_bbone_in_R",
+    "forearm_def_bbone_out_no_twist_R": "forearm_def_no_twist_R",
+    "hand_drv_R": "forearm_toon_mstr_R",
+    "snap_elbow_pole_fk_R": "arm_fk_R",
+    "arm_ik_R": "arm_hinge_R",
+    "forearm_ik_R": "arm_ik_R",
+    "hand_ik_hinge_R": "master_body_pivot",
+    "hand_ik_ctrl_R": "hand_ik_hinge_R",
+    "hand_ik_pivot_point_R": "hand_ik_ctrl_R",
+    "hand_ik_pivot_R": "hand_ik_pivot_point_R",
+    "fing_thumb_ik_mstr_2_R": "hand_ik_pivot_R",
+    "fing_mid_ik_mstr_2_R": "hand_ik_pivot_R",
+    "fing_ring_ik_mstr_2_R": "hand_ik_pivot_R",
+    "fing_lit_ik_mstr_2_R": "hand_ik_pivot_R",
+    "fing_ind_ik_mstr_2_R": "hand_ik_pivot_R",
+    "palm_bend_mstr_R": "hand_ik_pivot_R",
+    "palm_bend_ik_R": "palm_bend_mstr_R",
+    "palm_bend_ik_ctrl_R": "hand_ik_pivot_R",
+    "elbow_pole_hinge_L": "master_body_pivot",
+    "elbow_pole_L": "elbow_pole_hinge_L",
+    "elbow_pole_hinge_R": "master_body_pivot",
+    "elbow_pole_R": "elbow_pole_hinge_R",
+    "hand_ik_hinge_L": "master_body_pivot",
+    "hand_ik_ctrl_L": "hand_ik_hinge_L",
+    "hand_ik_pivot_point_L": "hand_ik_ctrl_L",
+    "hand_ik_pivot_L": "hand_ik_pivot_point_L",
+    "fing_thumb_ik_mstr_2_L": "hand_ik_pivot_L",
+    "fing_mid_ik_mstr_2_L": "hand_ik_pivot_L",
+    "fing_ring_ik_mstr_2_L": "hand_ik_pivot_L",
+    "fing_lit_ik_mstr_2_L": "hand_ik_pivot_L",
+    "fing_ind_ik_mstr_2_L": "hand_ik_pivot_L",
+    "palm_bend_mstr_L": "hand_ik_pivot_L",
+    "palm_bend_ik_L": "palm_bend_mstr_L",
+    "palm_bend_ik_ctrl_L": "hand_ik_pivot_L",
+    "master_torso": "master_body_pivot",
+    "master_torso_pivot_point": "master_torso",
+    "master_torso_pivot": "master_torso_pivot_point",
+    "wrist_str_R": "master_torso_pivot",
+    "fing_lit_str_1_R": "wrist_str_R",
+    "fing_ring_str_1_R": "wrist_str_R",
+    "fing_ind_str_1_R": "wrist_str_R",
+    "fing_mid_str_1_R": "wrist_str_R",
+    "fing_thumb_str_1_R": "wrist_str_R",
+    "fing_thumb_str_2_R": "wrist_str_R",
+    "fing_thumb_str_3_R": "wrist_str_R",
+    "fing_thumb_str_4_R": "wrist_str_R",
+    "hand_str_R": "wrist_str_R",
+    "fing_lit_str_2_R": "hand_str_R",
+    "fing_lit_str_3_R": "hand_str_R",
+    "fing_lit_str_4_R": "hand_str_R",
+    "fing_lit_str_5_R": "hand_str_R",
+    "fing_ring_str_2_R": "hand_str_R",
+    "fing_ring_str_3_R": "hand_str_R",
+    "fing_ring_str_4_R": "hand_str_R",
+    "fing_ring_str_5_R": "hand_str_R",
+    "fing_ind_str_2_R": "hand_str_R",
+    "fing_ind_str_3_R": "hand_str_R",
+    "fing_ind_str_4_R": "hand_str_R",
+    "fing_ind_str_5_R": "hand_str_R",
+    "fing_mid_str_2_R": "hand_str_R",
+    "fing_mid_str_3_R": "hand_str_R",
+    "fing_mid_str_4_R": "hand_str_R",
+    "fing_mid_str_5_R": "hand_str_R",
+    "wrist_str_L": "master_torso_pivot",
+    "fing_lit_str_1_L": "wrist_str_L",
+    "fing_ring_str_1_L": "wrist_str_L",
+    "fing_ind_str_1_L": "wrist_str_L",
+    "fing_mid_str_1_L": "wrist_str_L",
+    "fing_thumb_str_1_L": "wrist_str_L",
+    "fing_thumb_str_2_L": "wrist_str_L",
+    "fing_thumb_str_3_L": "wrist_str_L",
+    "fing_thumb_str_4_L": "wrist_str_L",
+    "hand_str_L": "wrist_str_L",
+    "fing_lit_str_2_L": "hand_str_L",
+    "fing_lit_str_3_L": "hand_str_L",
+    "fing_lit_str_4_L": "hand_str_L",
+    "fing_lit_str_5_L": "hand_str_L",
+    "fing_ring_str_2_L": "hand_str_L",
+    "fing_ring_str_3_L": "hand_str_L",
+    "fing_ring_str_4_L": "hand_str_L",
+    "fing_ring_str_5_L": "hand_str_L",
+    "fing_ind_str_2_L": "hand_str_L",
+    "fing_ind_str_3_L": "hand_str_L",
+    "fing_ind_str_4_L": "hand_str_L",
+    "fing_ind_str_5_L": "hand_str_L",
+    "fing_mid_str_2_L": "hand_str_L",
+    "fing_mid_str_3_L": "hand_str_L",
+    "fing_mid_str_4_L": "hand_str_L",
+    "fing_mid_str_5_L": "hand_str_L",
+    "elbow_pole_str_L": "master_torso_pivot",
+    "elbow_str_L": "elbow_pole_str_L",
+    "elbow_pole_str_R": "master_torso_pivot",
+    "elbow_str_R": "elbow_pole_str_R",
+    "knee_line_L": "master_torso_pivot",
+    "knee_line_R": "master_torso_pivot",
+    "spine_2_ik_ctrl": "master_torso_pivot",
+    "pelvis_ctrl": "master_torso_pivot",
+    "pelvis_ik": "pelvis_ctrl",
+    "spine_1_ik_ctrl": "pelvis_ik",
+    "pelvis_toon": "pelvis_ik",
+    "vagina_mstr": "pelvis_ctrl",
+    "clit_hood_def": "vagina_mstr",
+    "clit_def": "vagina_mstr",
+    "vagina_perineum_def": "vagina_mstr",
+    "labia_def.L": "vagina_mstr",
+    "labia_def.R": "vagina_mstr",
+    "vagina_open": "vagina_mstr",
+    "anus_mstr": "pelvis_ctrl",
+    "anus_open": "anus_mstr",
+    "Penis": "pelvis_ctrl",
+    "Penis.001": "Penis",
+    "Penis.002": "Penis.001",
+    "Penis.003": "Penis.002",
+    "Penis.004": "Penis.003",
+    "testicles_mstr": "pelvis_ctrl",
+    "testicle_L": "testicles_mstr",
+    "testicle_R": "testicles_mstr",
+    "look_torso": "master_torso_pivot",
+    "torso_fk_ctrl": "master_torso_pivot",
+    "torso_ik_ctrl": "master_torso_pivot",
+    "spine_3_ik_ctrl": "torso_ik_ctrl",
+    "spine_4_ik_ctrl": "torso_ik_ctrl",
+    "spine_ctrl_4_str": "master_torso_pivot",
+    "neck_ctrl_4_str": "spine_ctrl_4_str",
+    "head_str": "neck_ctrl_4_str",
+    "look_str_loc": "neck_ctrl_4_str",
+    "neck_ctrl_3_str": "spine_ctrl_4_str",
+    "neck_ctrl_2_str": "spine_ctrl_4_str",
+    "shoulder_str_R": "spine_ctrl_4_str",
+    "shoulder_str_L": "spine_ctrl_4_str",
+    "clavi_str_R": "spine_ctrl_4_str",
+    "clavi_str_L": "spine_ctrl_4_str",
+    "torso_ctrl_inv_str": "spine_ctrl_4_str",
+    "spine_ctrl_3_str": "master_torso_pivot",
+    "spine_ctrl_2_str": "master_torso_pivot",
+    "torso_ctrl_str": "spine_ctrl_2_str",
+    "spine_ctrl_1_str": "master_torso_pivot",
+    "pelvis": "master_torso_pivot",
+    "spine_1_toon_mstr": "pelvis",
+    "spine_1_toon": "spine_1_toon_mstr",
+    "pelvis_def_bbone": "master_torso_pivot",
+    "pelvis_def": "pelvis_def_bbone",
+    "pelvis_str_L": "pelvis_def",
+    "pelvis_str_R": "pelvis_def",
+    "pelvis_def_L": "pelvis_def",
+    "buttock_def_L": "pelvis_def_L",
+    "hip_fix_L": "pelvis_def_L",
+    "thigh_fix_L": "pelvis_def_L",
+    "pelvis_def_R": "pelvis_def",
+    "buttock_def_R": "pelvis_def_R",
+    "hip_fix_R": "pelvis_def_R",
+    "thigh_fix_R": "pelvis_def_R",
+    "leg_scale_R": "pelvis_def",
+    "knee_pole_limit_R": "leg_scale_R",
+    "thigh_mstr_R": "leg_scale_R",
+    "buttock_ctrl_R": "leg_scale_R",
+    "pelvis_toon_R": "leg_scale_R",
+    "thigh_drv_R": "leg_scale_R",
+    "thigh_def_bbone_in_R": "thigh_drv_R",
+    "thigh_def_R": "thigh_def_bbone_in_R",
+    "thigh_def_bbone_out_R": "thigh_def_R",
+    "thigh_twist_R": "thigh_drv_R",
+    "thigh_def_bezier_in_R": "thigh_twist_R",
+    "leg_scale_L": "pelvis_def",
+    "knee_pole_limit_L": "leg_scale_L",
+    "thigh_mstr_L": "leg_scale_L",
+    "buttock_ctrl_L": "leg_scale_L",
+    "pelvis_toon_L": "leg_scale_L",
+    "thigh_drv_L": "leg_scale_L",
+    "thigh_def_bbone_in_L": "thigh_drv_L",
+    "thigh_def_L": "thigh_def_bbone_in_L",
+    "thigh_def_bbone_out_L": "thigh_def_L",
+    "thigh_twist_L": "thigh_drv_L",
+    "thigh_def_bezier_in_L": "thigh_twist_L",
+    "spine_1_def_bbone": "master_torso_pivot",
+    "spine_1_def": "spine_1_def_bbone",
+    "spine_2_def": "spine_1_def",
+    "spine_3_collar": "spine_2_def",
+    "arm_scale_R": "spine_3_collar",
+    "elbow_line_R": "arm_scale_R",
+    "elbow_pole_torso_R": "arm_scale_R",
+    "clavi_def_R": "arm_scale_R",
+    "back_fix_R": "clavi_def_R",
+    "chest_fix_R": "clavi_def_R",
+    "hand_ik_mstr_R": "arm_scale_R",
+    "hand_ik_shoulder_R": "hand_ik_mstr_R",
+    "arm_mstr_R": "arm_scale_R",
+    "shoulder_R": "arm_scale_R",
+    "clavi_R": "shoulder_R",
+    "clavi_toon_R": "clavi_R",
+    "shoulder_shp_at_R": "clavi_R",
+    "shoulder_rot_R": "shoulder_R",
+    "arm_drv_R": "arm_scale_R",
+    "arm_def_bbone_in_R": "arm_drv_R",
+    "arm_def_R": "arm_def_bbone_in_R",
+    "arm_def_bbone_out_R": "arm_def_R",
+    "arm_twist_R": "arm_drv_R",
+    "arm_def_bezier_in_R": "arm_drv_R",
+    "arm_scale_L": "spine_3_collar",
+    "elbow_line_L": "arm_scale_L",
+    "elbow_pole_torso_L": "arm_scale_L",
+    "clavi_def_L": "arm_scale_L",
+    "back_fix_L": "clavi_def_L",
+    "chest_fix_L": "clavi_def_L",
+    "hand_ik_mstr_L": "arm_scale_L",
+    "hand_ik_shoulder_L": "hand_ik_mstr_L",
+    "arm_mstr_L": "arm_scale_L",
+    "shoulder_L": "arm_scale_L",
+    "clavi_L": "shoulder_L",
+    "clavi_toon_L": "clavi_L",
+    "shoulder_shp_at_L": "clavi_L",
+    "shoulder_rot_L": "shoulder_L",
+    "arm_drv_L": "arm_scale_L",
+    "arm_def_bbone_in_L": "arm_drv_L",
+    "arm_def_L": "arm_def_bbone_in_L",
+    "arm_def_bbone_out_L": "arm_def_L",
+    "arm_twist_L": "arm_drv_L",
+    "arm_def_bezier_in_L": "arm_drv_L",
+    "head_scale": "spine_3_collar",
+    "neck_base_ctrl": "head_scale",
+    "spine_3_def": "spine_2_def",
+    "head_def_mstr": "spine_3_def",
+    "look_head": "head_def_mstr",
+    "head_toon": "head_def_mstr",
+    "head_toon_mstr": "head_def_mstr",
+    "face_toon_mid": "head_toon_mstr",
+    "face_toon_up": "head_toon_mstr",
+    "face_toon_low": "head_toon_mstr",
+    "face_mstr_str": "head_def_mstr",
+    "head_mid_ctrl": "head_def_mstr",
+    "head_def_2": "head_mid_ctrl",
+    "face_mstr_str_2": "head_def_2",
+    "cheek_1_rot_R": "face_mstr_str_2",
+    "cheek_2_rot_R": "face_mstr_str_2",
+    "cheek_1_rot_L": "face_mstr_str_2",
+    "cheek_2_rot_L": "face_mstr_str_2",
+    "cheek_1_def_R": "face_mstr_str_2",
+    "cheek_2_def_R": "cheek_1_def_R",
+    "cheek_3_def_R": "cheek_2_def_R",
+    "cheek_4_def_R": "cheek_3_def_R",
+    "cheek_1_def_L": "face_mstr_str_2",
+    "cheek_2_def_L": "cheek_1_def_L",
+    "cheek_3_def_L": "cheek_2_def_L",
+    "cheek_4_def_L": "cheek_3_def_L",
+    "nose_ctrl": "face_mstr_str_2",
+    "nostril_def_L": "nose_ctrl",
+    "nostril_def_R": "nose_ctrl",
+    "nostril_ctrl_L": "nose_ctrl",
+    "nostril_ctrl_R": "nose_ctrl",
+    "cheek_ctrl_L": "face_mstr_str_2",
+    "cheek_ctrl_R": "face_mstr_str_2",
+    "nose_frown_ctrl_L": "face_mstr_str_2",
+    "nose_frown_ctrl_R": "face_mstr_str_2",
+    "mouth_str_loc_1": "face_mstr_str_2",
+    "cheek_ctrl_1_mstr_R": "face_mstr_str_2",
+    "cheek_ctrl_1_R": "cheek_ctrl_1_mstr_R",
+    "cheek_ctrl_1_mstr_L": "face_mstr_str_2",
+    "cheek_ctrl_1_L": "cheek_ctrl_1_mstr_L",
+    "cheek_ctrl_2_mstr_R": "face_mstr_str_2",
+    "cheek_ctrl_2_R": "cheek_ctrl_2_mstr_R",
+    "cheek_ctrl_2_mstr_L": "face_mstr_str_2",
+    "cheek_ctrl_2_L": "cheek_ctrl_2_mstr_L",
+    "cheek_ctrl_3_mstr_R": "face_mstr_str_2",
+    "cheek_ctrl_3_R": "cheek_ctrl_3_mstr_R",
+    "cheek_ctrl_3_mstr_L": "face_mstr_str_2",
+    "cheek_ctrl_3_L": "cheek_ctrl_3_mstr_L",
+    "cheek_ctrl_2_str_R": "face_mstr_str_2",
+    "cheek_ctrl_2_str_L": "face_mstr_str_2",
+    "cheek_ctrl_3_str_R": "face_mstr_str_2",
+    "cheek_ctrl_3_str_L": "face_mstr_str_2",
+    "cheek_mstr_1_R": "face_mstr_str_2",
+    "cheek2_ctrl_1_mstr_R": "cheek_mstr_1_R",
+    "cheek2_ctrl_1_R": "cheek2_ctrl_1_mstr_R",
+    "cheek_mstr_1_L": "face_mstr_str_2",
+    "cheek2_ctrl_1_mstr_L": "cheek_mstr_1_L",
+    "cheek2_ctrl_1_L": "cheek2_ctrl_1_mstr_L",
+    "cheek_mstr_2_R": "face_mstr_str_2",
+    "cheek2_ctrl_2_mstr_R": "cheek_mstr_2_R",
+    "cheek2_ctrl_2_R": "cheek2_ctrl_2_mstr_R",
+    "cheek_mstr_2_L": "face_mstr_str_2",
+    "cheek2_ctrl_2_mstr_L": "cheek_mstr_2_L",
+    "cheek2_ctrl_2_L": "cheek2_ctrl_2_mstr_L",
+    "cheek2_1_rot_R": "face_mstr_str_2",
+    "cheek2_2_rot_R": "face_mstr_str_2",
+    "cheek2_1_rot_L": "face_mstr_str_2",
+    "cheek2_2_rot_L": "face_mstr_str_2",
+    "cheek2_1_def_R": "face_mstr_str_2",
+    "cheek2_2_def_R": "cheek2_1_def_R",
+    "cheek2_3_def_R": "cheek2_2_def_R",
+    "cheek2_4_def_R": "cheek2_3_def_R",
+    "cheek2_1_def_L": "face_mstr_str_2",
+    "cheek2_2_def_L": "cheek2_1_def_L",
+    "cheek2_3_def_L": "cheek2_2_def_L",
+    "cheek2_4_def_L": "cheek2_3_def_L",
+    "cheek_mstr_3_R": "face_mstr_str_2",
+    "cheek2_ctrl_3_mstr_R": "cheek_mstr_3_R",
+    "cheek2_ctrl_3_R": "cheek2_ctrl_3_mstr_R",
+    "cheek_mstr_3_L": "face_mstr_str_2",
+    "cheek2_ctrl_3_mstr_L": "cheek_mstr_3_L",
+    "cheek2_ctrl_3_L": "cheek2_ctrl_3_mstr_L",
+    "lip_up3_ctrl_mstr_mid": "face_mstr_str_2",
+    "lip_up3_ctrl_mid": "lip_up3_ctrl_mstr_mid",
+    "lip_up3_ctrl_1_mstr_R": "face_mstr_str_2",
+    "lip_up3_ctrl_1_R": "lip_up3_ctrl_1_mstr_R",
+    "lip_up3_ctrl_1_mstr_L": "face_mstr_str_2",
+    "lip_up3_ctrl_1_L": "lip_up3_ctrl_1_mstr_L",
+    "cheek_ctrl_drv_L": "face_mstr_str_2",
+    "cheek_ctrl_drv_R": "face_mstr_str_2",
+    "nose_low_str": "face_mstr_str_2",
+    "nose_mstr": "face_mstr_str_2",
+    "nose_bridge_2_ctrl": "nose_mstr",
+    "ear_L": "head_def_2",
+    "ear_up_L": "ear_L",
+    "ear_low_L": "ear_L",
+    "ear_R": "head_def_2",
+    "ear_up_R": "ear_R",
+    "ear_low_R": "ear_R",
+    "head_top_ctrl": "head_mid_ctrl",
+    "head_def_3": "head_top_ctrl",
+    "eyeglasses_head": "head_def_3",
+    "eyeglasses_mstr": "eyeglasses_head",
+    "hat_head": "head_def_3",
+    "hat_mstr": "hat_head",
+    "face_mstr_str_3": "head_def_3",
+    "lev2_3_def_R": "face_mstr_str_3",
+    "lev2_2_def_R": "lev2_3_def_R",
+    "lev2_1_def_R": "lev2_2_def_R",
+    "lev2_3_def_L": "face_mstr_str_3",
+    "lev2_2_def_L": "lev2_3_def_L",
+    "lev2_1_def_L": "lev2_2_def_L",
+    "lev2_4_def_R": "face_mstr_str_3",
+    "lev2_4_def_L": "face_mstr_str_3",
+    "lev1_3_def_R": "face_mstr_str_3",
+    "lev1_2_def_R": "lev1_3_def_R",
+    "lev1_1_def_R": "lev1_2_def_R",
+    "lev1_3_def_L": "face_mstr_str_3",
+    "lev1_2_def_L": "lev1_3_def_L",
+    "lev1_1_def_L": "lev1_2_def_L",
+    "nose_frown_3_def_R": "face_mstr_str_3",
+    "nose_frown_2_def_R": "nose_frown_3_def_R",
+    "nose_frown_1_def_R": "nose_frown_2_def_R",
+    "nose_frown_3_def_L": "face_mstr_str_3",
+    "nose_frown_2_def_L": "nose_frown_3_def_L",
+    "nose_frown_1_def_L": "nose_frown_2_def_L",
+    "nose_bridge_2_rot": "face_mstr_str_3",
+    "nose_bridge_1_rot": "face_mstr_str_3",
+    "nose_bridge_1_ctrl": "face_mstr_str_3",
+    "brow_mstr_str_L": "face_mstr_str_3",
+    "toon_brow_L": "brow_mstr_str_L",
+    "brow_ctrl_L": "brow_mstr_str_L",
+    "brow_up_4_def_L": "brow_mstr_str_L",
+    "brow_up_4_bbone_out_L": "brow_up_4_def_L",
+    "brow_low_4_def_L": "brow_mstr_str_L",
+    "brow_low_4_bbone_out_L": "brow_low_4_def_L",
+    "brow_up_3_def_L": "brow_mstr_str_L",
+    "brow_up_3_bbone_out_L": "brow_up_3_def_L",
+    "brow_low_3_def_L": "brow_mstr_str_L",
+    "brow_low_3_bbone_out_L": "brow_low_3_def_L",
+    "brow_up_2_def_L": "brow_mstr_str_L",
+    "brow_up_2_bbone_out_L": "brow_up_2_def_L",
+    "brow_low_2_def_L": "brow_mstr_str_L",
+    "brow_low_2_bbone_out_L": "brow_low_2_def_L",
+    "brow_up_1_def_L": "brow_mstr_str_L",
+    "brow_up_1_bbone_out_L": "brow_up_1_def_L",
+    "brow_low_1_def_L": "brow_mstr_str_L",
+    "brow_low_1_bbone_out_L": "brow_low_1_def_L",
+    "brow_3_bbone_in_L": "brow_mstr_str_L",
+    "brow_3_def_L": "brow_3_bbone_in_L",
+    "brow_3_bbone_out_L": "brow_3_def_L",
+    "brow_3_rot_L": "brow_mstr_str_L",
+    "brow_3_bezier_in_mstr_L": "brow_3_rot_L",
+    "brow_3_bezier_in_L": "brow_3_bezier_in_mstr_L",
+    "brow_2_rot_L": "brow_mstr_str_L",
+    "brow_1_rot_L": "brow_mstr_str_L",
+    "brow_ctrl_3_mstr_L": "brow_mstr_str_L",
+    "brow_ctrl_3_L": "brow_ctrl_3_mstr_L",
+    "brow_up_3_bezier_out_L": "brow_ctrl_3_L",
+    "brow_low_3_bezier_out_L": "brow_ctrl_3_L",
+    "brow_3_bezier_out_mstr_L": "brow_ctrl_3_L",
+    "brow_3_bezier_out_L": "brow_3_bezier_out_mstr_L",
+    "brow_2_bezier_in_mstr_L": "brow_ctrl_3_L",
+    "brow_2_bezier_in_L": "brow_2_bezier_in_mstr_L",
+    "brow_2_bbone_in_L": "brow_2_bezier_in_L",
+    "brow_2_def_L": "brow_2_bbone_in_L",
+    "brow_2_bbone_out_L": "brow_2_def_L",
+    "brow_ctrl_2_mstr_L": "brow_mstr_str_L",
+    "brow_ctrl_2_L": "brow_ctrl_2_mstr_L",
+    "brow_up_2_bezier_out_L": "brow_ctrl_2_L",
+    "brow_low_2_bezier_out_L": "brow_ctrl_2_L",
+    "brow_2_bezier_out_mstr_L": "brow_ctrl_2_L",
+    "brow_2_bezier_out_L": "brow_2_bezier_out_mstr_L",
+    "brow_1_bezier_in_mstr_L": "brow_ctrl_2_L",
+    "brow_1_bezier_in_L": "brow_1_bezier_in_mstr_L",
+    "brow_1_bbone_in_L": "brow_1_bezier_in_L",
+    "brow_1_def_L": "brow_1_bbone_in_L",
+    "brow_1_bbone_out_L": "brow_1_def_L",
+    "brow_ctrl_1_mstr_L": "brow_mstr_str_L",
+    "brow_ctrl_1_L": "brow_ctrl_1_mstr_L",
+    "brow_up_1_bezier_out_L": "brow_ctrl_1_L",
+    "brow_low_1_bezier_out_L": "brow_ctrl_1_L",
+    "brow_ctrl_4_mstr_L": "brow_mstr_str_L",
+    "brow_ctrl_4_L": "brow_ctrl_4_mstr_L",
+    "brow_up_4_bezier_out_L": "brow_ctrl_4_L",
+    "brow_low_4_bezier_out_L": "brow_ctrl_4_L",
+    "brow_mstr_vert_roll_L": "brow_mstr_str_L",
+    "brow_mstr_str_R": "face_mstr_str_3",
+    "brow_3_rot_R": "brow_mstr_str_R",
+    "brow_3_bezier_in_mstr_R": "brow_3_rot_R",
+    "brow_3_bezier_in_R": "brow_3_bezier_in_mstr_R",
+    "brow_2_rot_R": "brow_mstr_str_R",
+    "brow_1_rot_R": "brow_mstr_str_R",
+    "toon_brow_R": "brow_mstr_str_R",
+    "brow_ctrl_R": "brow_mstr_str_R",
+    "brow_up_4_def_R": "brow_mstr_str_R",
+    "brow_up_4_bbone_out_R": "brow_up_4_def_R",
+    "brow_low_4_def_R": "brow_mstr_str_R",
+    "brow_low_4_bbone_out_R": "brow_low_4_def_R",
+    "brow_up_3_def_R": "brow_mstr_str_R",
+    "brow_up_3_bbone_out_R": "brow_up_3_def_R",
+    "brow_low_3_def_R": "brow_mstr_str_R",
+    "brow_low_3_bbone_out_R": "brow_low_3_def_R",
+    "brow_up_2_def_R": "brow_mstr_str_R",
+    "brow_up_2_bbone_out_R": "brow_up_2_def_R",
+    "brow_low_2_def_R": "brow_mstr_str_R",
+    "brow_low_2_bbone_out_R": "brow_low_2_def_R",
+    "brow_up_1_def_R": "brow_mstr_str_R",
+    "brow_up_1_bbone_out_R": "brow_up_1_def_R",
+    "brow_low_1_def_R": "brow_mstr_str_R",
+    "brow_low_1_bbone_out_R": "brow_low_1_def_R",
+    "brow_3_bbone_in_R": "brow_mstr_str_R",
+    "brow_3_def_R": "brow_3_bbone_in_R",
+    "brow_3_bbone_out_R": "brow_3_def_R",
+    "brow_ctrl_3_mstr_R": "brow_mstr_str_R",
+    "brow_ctrl_3_R": "brow_ctrl_3_mstr_R",
+    "brow_3_bezier_out_mstr_R": "brow_ctrl_3_R",
+    "brow_3_bezier_out_R": "brow_3_bezier_out_mstr_R",
+    "brow_2_bezier_in_mstr_R": "brow_ctrl_3_R",
+    "brow_2_bezier_in_R": "brow_2_bezier_in_mstr_R",
+    "brow_2_bbone_in_R": "brow_2_bezier_in_R",
+    "brow_2_def_R": "brow_2_bbone_in_R",
+    "brow_2_bbone_out_R": "brow_2_def_R",
+    "brow_up_3_bezier_out_R": "brow_ctrl_3_R",
+    "brow_low_3_bezier_out_R": "brow_ctrl_3_R",
+    "brow_ctrl_2_mstr_R": "brow_mstr_str_R",
+    "brow_ctrl_2_R": "brow_ctrl_2_mstr_R",
+    "brow_up_2_bezier_out_R": "brow_ctrl_2_R",
+    "brow_low_2_bezier_out_R": "brow_ctrl_2_R",
+    "brow_2_bezier_out_mstr_R": "brow_ctrl_2_R",
+    "brow_2_bezier_out_R": "brow_2_bezier_out_mstr_R",
+    "brow_1_bezier_in_mstr_R": "brow_ctrl_2_R",
+    "brow_1_bezier_in_R": "brow_1_bezier_in_mstr_R",
+    "brow_1_bbone_in_R": "brow_1_bezier_in_R",
+    "brow_1_def_R": "brow_1_bbone_in_R",
+    "brow_1_bbone_out_R": "brow_1_def_R",
+    "brow_ctrl_1_mstr_R": "brow_mstr_str_R",
+    "brow_ctrl_1_R": "brow_ctrl_1_mstr_R",
+    "brow_up_1_bezier_out_R": "brow_ctrl_1_R",
+    "brow_low_1_bezier_out_R": "brow_ctrl_1_R",
+    "brow_ctrl_4_mstr_R": "brow_mstr_str_R",
+    "brow_ctrl_4_R": "brow_ctrl_4_mstr_R",
+    "brow_up_4_bezier_out_R": "brow_ctrl_4_R",
+    "brow_low_4_bezier_out_R": "brow_ctrl_4_R",
+    "brow_mstr_vert_roll_R": "brow_mstr_str_R",
+    "nose_frown_str_R": "face_mstr_str_3",
+    "nose_frown_str_L": "face_mstr_str_3",
+    "cheek2_lev_1_str_R": "face_mstr_str_3",
+    "cheek2_lev_1_str_L": "face_mstr_str_3",
+    "cheek2_lev_2_str_R": "face_mstr_str_3",
+    "cheek2_lev_2_str_L": "face_mstr_str_3",
+    "lev2_str_L": "face_mstr_str_3",
+    "lev2_str_R": "face_mstr_str_3",
+    "eye_mstr_str_L": "face_mstr_str_3",
+    "eye_def_L": "eye_mstr_str_L",
+    "toon_eye_up_L": "eye_mstr_str_L",
+    "toon_eye_out_L": "eye_mstr_str_L",
+    "toon_eye_in_L": "eye_mstr_str_L",
+    "toon_eye_low_L": "eye_mstr_str_L",
+    "lattice_eye_L": "eye_mstr_str_L",
+    "eyelid_low_ctrl_L": "eye_mstr_str_L",
+    "eyelid_up_ctrl_L": "eye_mstr_str_L",
+    "eyelid_up_ctrl_2_mstr_L": "eye_mstr_str_L",
+    "eyelid_up_ctrl_2_L": "eyelid_up_ctrl_2_mstr_L",
+    "eyelid_up_2_bezier_out_mstr_L": "eyelid_up_ctrl_2_L",
+    "eyelid_up_2_bezier_out_L": "eyelid_up_2_bezier_out_mstr_L",
+    "eyelid_up_3_bezier_in_mstr_L": "eyelid_up_ctrl_2_L",
+    "eyelid_up_3_bezier_in_L": "eyelid_up_3_bezier_in_mstr_L",
+    "eyelid_up_3_bbone_in_L": "eyelid_up_3_bezier_in_L",
+    "eyelid_up_3_def_L": "eyelid_up_3_bbone_in_L",
+    "eyelid_up_3_bbone_out_L": "eyelid_up_3_def_L",
+    "eyelid_up_vert_def_2_bezier_out_L": "eyelid_up_ctrl_2_L",
+    "eyelid_up_ctrl_1_mstr_L": "eye_mstr_str_L",
+    "eyelid_up_ctrl_1_L": "eyelid_up_ctrl_1_mstr_L",
+    "eyelid_up_vert_def_1_bezier_out_L": "eyelid_up_ctrl_1_L",
+    "eyelid_up_2_bezier_in_mstr_L": "eyelid_up_ctrl_1_L",
+    "eyelid_up_2_bezier_in_L": "eyelid_up_2_bezier_in_mstr_L",
+    "eyelid_up_2_bbone_in_L": "eyelid_up_2_bezier_in_L",
+    "eyelid_up_2_def_L": "eyelid_up_2_bbone_in_L",
+    "eyelid_up_2_bbone_out_L": "eyelid_up_2_def_L",
+    "eyelid_up_1_bezier_out_mstr_L": "eyelid_up_ctrl_1_L",
+    "eyelid_up_1_bezier_out_L": "eyelid_up_1_bezier_out_mstr_L",
+    "eyelid_up_ctrl_3_mstr_L": "eye_mstr_str_L",
+    "eyelid_up_ctrl_3_L": "eyelid_up_ctrl_3_mstr_L",
+    "eyelid_up_vert_def_3_bezier_out_L": "eyelid_up_ctrl_3_L",
+    "eyelid_up_3_bezier_out_mstr_L": "eyelid_up_ctrl_3_L",
+    "eyelid_up_3_bezier_out_L": "eyelid_up_3_bezier_out_mstr_L",
+    "eyelid_up_4_bezier_in_mstr_L": "eyelid_up_ctrl_3_L",
+    "eyelid_up_4_bezier_in_L": "eyelid_up_4_bezier_in_mstr_L",
+    "eyelid_up_4_bbone_in_L": "eyelid_up_4_bezier_in_L",
+    "eyelid_up_4_def_L": "eyelid_up_4_bbone_in_L",
+    "eyelid_up_4_L_bbone_out_L": "eyelid_up_4_def_L",
+    "eyelid_low_ctrl_2_mstr_L": "eye_mstr_str_L",
+    "eyelid_low_ctrl_2_L": "eyelid_low_ctrl_2_mstr_L",
+    "eyelid_low_vert_def_2_bezier_out_L": "eyelid_low_ctrl_2_L",
+    "eyelid_low_2_bezier_out_mstr_L": "eyelid_low_ctrl_2_L",
+    "eyelid_low_2_bezier_out_L": "eyelid_low_2_bezier_out_mstr_L",
+    "eyelid_low_3_bezier_in_mstr_L": "eyelid_low_ctrl_2_L",
+    "eyelid_low_3_bezier_in_L": "eyelid_low_3_bezier_in_mstr_L",
+    "eyelid_low_3_bbone_in_L": "eyelid_low_3_bezier_in_L",
+    "eyelid_low_3_def_L": "eyelid_low_3_bbone_in_L",
+    "eyelid_low_3_bbone_out_L": "eyelid_low_3_def_L",
+    "eyelid_low_ctrl_1_mstr_L": "eye_mstr_str_L",
+    "eyelid_low_ctrl_1_L": "eyelid_low_ctrl_1_mstr_L",
+    "eyelid_low_vert_def_1_bezier_out_L": "eyelid_low_ctrl_1_L",
+    "eyelid_low_1_bezier_out_mstr_L": "eyelid_low_ctrl_1_L",
+    "eyelid_low_1_bezier_out_L": "eyelid_low_1_bezier_out_mstr_L",
+    "eyelid_low_2_bezier_in_mstr_L": "eyelid_low_ctrl_1_L",
+    "eyelid_low_2_bezier_in_L": "eyelid_low_2_bezier_in_mstr_L",
+    "eyelid_low_2_bbone_in_L": "eyelid_low_2_bezier_in_L",
+    "eyelid_low_2_def_L": "eyelid_low_2_bbone_in_L",
+    "eyelid_low_2_bbone_out_L": "eyelid_low_2_def_L",
+    "eyelid_low_ctrl_3_mstr_L": "eye_mstr_str_L",
+    "eyelid_low_ctrl_3_L": "eyelid_low_ctrl_3_mstr_L",
+    "eyelid_low_vert_def_3_bezier_out_L": "eyelid_low_ctrl_3_L",
+    "eyelid_low_3_bezier_out_mstr_L": "eyelid_low_ctrl_3_L",
+    "eyelid_low_3_bezier_out_L": "eyelid_low_3_bezier_out_mstr_L",
+    "eyelid_low_4_bezier_in_mstr_L": "eyelid_low_ctrl_3_L",
+    "eyelid_low_4_bezier_in_L": "eyelid_low_4_bezier_in_mstr_L",
+    "eyelid_low_4_bbone_in_L": "eyelid_low_4_bezier_in_L",
+    "eyelid_low_4_def_L": "eyelid_low_4_bbone_in_L",
+    "eyelid_low_4_L_bbone_out_L": "eyelid_low_4_def_L",
+    "eyelid_low_1_rot_L": "eye_mstr_str_L",
+    "eyelid_low_1_L_bezier_in_mstr_L": "eyelid_low_1_rot_L",
+    "eyelid_low_1_L_bezier_in_L": "eyelid_low_1_L_bezier_in_mstr_L",
+    "eyelid_low_2_rot_L": "eye_mstr_str_L",
+    "eyelid_low_3_rot_L": "eye_mstr_str_L",
+    "eyelid_low_4_rot_L": "eye_mstr_str_L",
+    "eyelid_up_1_rot_L": "eye_mstr_str_L",
+    "eyelid_up_1_L_bezier_in_mstr_L": "eyelid_up_1_rot_L",
+    "eyelid_up_1_L_bezier_in_L": "eyelid_up_1_L_bezier_in_mstr_L",
+    "eyelid_up_2_rot_L": "eye_mstr_str_L",
+    "eyelid_up_3_rot_L": "eye_mstr_str_L",
+    "eyelid_up_4_rot_L": "eye_mstr_str_L",
+    "eyelid_up_1_L_bbone_in_L": "eye_mstr_str_L",
+    "eyelid_up_1_def_L": "eyelid_up_1_L_bbone_in_L",
+    "eyelid_up_1_bbone_out_L": "eyelid_up_1_def_L",
+    "eyelid_low_1_L_bbone_in_L": "eye_mstr_str_L",
+    "eyelid_low_1_def_L": "eyelid_low_1_L_bbone_in_L",
+    "eyelid_low_1_bbone_out_L": "eyelid_low_1_def_L",
+    "eyelid_up_vert_def_2_L": "eye_mstr_str_L",
+    "eyelid_up_vert_def_2_bbone_out_L": "eyelid_up_vert_def_2_L",
+    "eyelid_up_vert_def_3_L": "eye_mstr_str_L",
+    "eyelid_up_vert_def_3_bbone_out_L": "eyelid_up_vert_def_3_L",
+    "eyelid_up_vert_def_1_L": "eye_mstr_str_L",
+    "eyelid_up_vert_def_1_bbone_out_L": "eyelid_up_vert_def_1_L",
+    "eyelid_in_vert_def_L": "eye_mstr_str_L",
+    "eyelid_in_vert_def_bbone_out_L": "eyelid_in_vert_def_L",
+    "eyelid_out_vert_def_L": "eye_mstr_str_L",
+    "eyelid_out_vert_def_bbone_out_L": "eyelid_out_vert_def_L",
+    "eyelid_low_vert_def_3_L": "eye_mstr_str_L",
+    "eyelid_low_vert_def_3_bbone_out_L": "eyelid_low_vert_def_3_L",
+    "eyelid_low_vert_def_2_L": "eye_mstr_str_L",
+    "eyelid_low_vert_def_2_bbone_out_L": "eyelid_low_vert_def_2_L",
+    "eyelid_low_vert_def_1_L": "eye_mstr_str_L",
+    "eyelid_low_vert_def_1_bbone_out_L": "eyelid_low_vert_def_1_L",
+    "eyelid_ctrl_in_mstr_L": "eye_mstr_str_L",
+    "eyelid_ctrl_in_L": "eyelid_ctrl_in_mstr_L",
+    "eyelid_in_vert_def_bezier_out_L": "eyelid_ctrl_in_L",
+    "eyelid_ctrl_out_mstr_L": "eye_mstr_str_L",
+    "eyelid_ctrl_out_L": "eyelid_ctrl_out_mstr_L",
+    "eyelid_out_vert_def_bezier_out_L": "eyelid_ctrl_out_L",
+    "eye_mstr_vert_roll_L": "eye_mstr_str_L",
+    "lattice_eye_mstr_L": "eye_mstr_str_L",
+    "eye_mstr_str_R": "face_mstr_str_3",
+    "eye_def_R": "eye_mstr_str_R",
+    "toon_eye_up_R": "eye_mstr_str_R",
+    "toon_eye_out_R": "eye_mstr_str_R",
+    "toon_eye_in_R": "eye_mstr_str_R",
+    "toon_eye_low_R": "eye_mstr_str_R",
+    "lattice_eye_R": "eye_mstr_str_R",
+    "eyelid_low_ctrl_R": "eye_mstr_str_R",
+    "eyelid_up_ctrl_R": "eye_mstr_str_R",
+    "eyelid_up_ctrl_2_mstr_R": "eye_mstr_str_R",
+    "eyelid_up_ctrl_2_R": "eyelid_up_ctrl_2_mstr_R",
+    "eyelid_up_2_bezier_out_mstr_R": "eyelid_up_ctrl_2_R",
+    "eyelid_up_2_bezier_out_R": "eyelid_up_2_bezier_out_mstr_R",
+    "eyelid_up_3_bezier_in_mstr_R": "eyelid_up_ctrl_2_R",
+    "eyelid_up_3_bezier_in_R": "eyelid_up_3_bezier_in_mstr_R",
+    "eyelid_up_3_bbone_in_R": "eyelid_up_3_bezier_in_R",
+    "eyelid_up_3_def_R": "eyelid_up_3_bbone_in_R",
+    "eyelid_up_3_bbone_out_R": "eyelid_up_3_def_R",
+    "eyelid_up_vert_def_2_bezier_out_R": "eyelid_up_ctrl_2_R",
+    "eyelid_up_ctrl_1_mstr_R": "eye_mstr_str_R",
+    "eyelid_up_ctrl_1_R": "eyelid_up_ctrl_1_mstr_R",
+    "eyelid_up_vert_def_1_bezier_out_R": "eyelid_up_ctrl_1_R",
+    "eyelid_up_2_bezier_in_mstr_R": "eyelid_up_ctrl_1_R",
+    "eyelid_up_2_bezier_in_R": "eyelid_up_2_bezier_in_mstr_R",
+    "eyelid_up_2_bbone_in_R": "eyelid_up_2_bezier_in_R",
+    "eyelid_up_2_def_R": "eyelid_up_2_bbone_in_R",
+    "eyelid_up_2_bbone_out_R": "eyelid_up_2_def_R",
+    "eyelid_up_1_bezier_out_mstr_R": "eyelid_up_ctrl_1_R",
+    "eyelid_up_1_bezier_out_R": "eyelid_up_1_bezier_out_mstr_R",
+    "eyelid_up_ctrl_3_mstr_R": "eye_mstr_str_R",
+    "eyelid_up_ctrl_3_R": "eyelid_up_ctrl_3_mstr_R",
+    "eyelid_up_vert_def_3_bezier_out_R": "eyelid_up_ctrl_3_R",
+    "eyelid_up_3_bezier_out_mstr_R": "eyelid_up_ctrl_3_R",
+    "eyelid_up_3_bezier_out_R": "eyelid_up_3_bezier_out_mstr_R",
+    "eyelid_up_4_bezier_in_mstr_R": "eyelid_up_ctrl_3_R",
+    "eyelid_up_4_bezier_in_R": "eyelid_up_4_bezier_in_mstr_R",
+    "eyelid_up_4_bbone_in_R": "eyelid_up_4_bezier_in_R",
+    "eyelid_up_4_def_R": "eyelid_up_4_bbone_in_R",
+    "eyelid_up_4_L_bbone_out_R": "eyelid_up_4_def_R",
+    "eyelid_low_ctrl_2_mstr_R": "eye_mstr_str_R",
+    "eyelid_low_ctrl_2_R": "eyelid_low_ctrl_2_mstr_R",
+    "eyelid_low_vert_def_2_bezier_out_R": "eyelid_low_ctrl_2_R",
+    "eyelid_low_2_bezier_out_mstr_R": "eyelid_low_ctrl_2_R",
+    "eyelid_low_2_bezier_out_R": "eyelid_low_2_bezier_out_mstr_R",
+    "eyelid_low_3_bezier_in_mstr_R": "eyelid_low_ctrl_2_R",
+    "eyelid_low_3_bezier_in_R": "eyelid_low_3_bezier_in_mstr_R",
+    "eyelid_low_3_bbone_in_R": "eyelid_low_3_bezier_in_R",
+    "eyelid_low_3_def_R": "eyelid_low_3_bbone_in_R",
+    "eyelid_low_3_bbone_out_R": "eyelid_low_3_def_R",
+    "eyelid_low_ctrl_1_mstr_R": "eye_mstr_str_R",
+    "eyelid_low_ctrl_1_R": "eyelid_low_ctrl_1_mstr_R",
+    "eyelid_low_vert_def_1_bezier_out_R": "eyelid_low_ctrl_1_R",
+    "eyelid_low_1_bezier_out_mstr_R": "eyelid_low_ctrl_1_R",
+    "eyelid_low_1_bezier_out_R": "eyelid_low_1_bezier_out_mstr_R",
+    "eyelid_low_2_bezier_in_mstr_R": "eyelid_low_ctrl_1_R",
+    "eyelid_low_2_bezier_in_R": "eyelid_low_2_bezier_in_mstr_R",
+    "eyelid_low_2_bbone_in_R": "eyelid_low_2_bezier_in_R",
+    "eyelid_low_2_def_R": "eyelid_low_2_bbone_in_R",
+    "eyelid_low_2_bbone_out_R": "eyelid_low_2_def_R",
+    "eyelid_low_ctrl_3_mstr_R": "eye_mstr_str_R",
+    "eyelid_low_ctrl_3_R": "eyelid_low_ctrl_3_mstr_R",
+    "eyelid_low_vert_def_3_bezier_out_R": "eyelid_low_ctrl_3_R",
+    "eyelid_low_3_bezier_out_mstr_R": "eyelid_low_ctrl_3_R",
+    "eyelid_low_3_bezier_out_R": "eyelid_low_3_bezier_out_mstr_R",
+    "eyelid_low_4_bezier_in_mstr_R": "eyelid_low_ctrl_3_R",
+    "eyelid_low_4_bezier_in_R": "eyelid_low_4_bezier_in_mstr_R",
+    "eyelid_low_4_bbone_in_R": "eyelid_low_4_bezier_in_R",
+    "eyelid_low_4_def_R": "eyelid_low_4_bbone_in_R",
+    "eyelid_low_4_L_bbone_out_R": "eyelid_low_4_def_R",
+    "eyelid_low_1_rot_R": "eye_mstr_str_R",
+    "eyelid_low_1_L_bezier_in_mstr_R": "eyelid_low_1_rot_R",
+    "eyelid_low_1_L_bezier_in_R": "eyelid_low_1_L_bezier_in_mstr_R",
+    "eyelid_low_2_rot_R": "eye_mstr_str_R",
+    "eyelid_low_3_rot_R": "eye_mstr_str_R",
+    "eyelid_low_4_rot_R": "eye_mstr_str_R",
+    "eyelid_up_1_rot_R": "eye_mstr_str_R",
+    "eyelid_up_1_L_bezier_in_mstr_R": "eyelid_up_1_rot_R",
+    "eyelid_up_1_L_bezier_in_R": "eyelid_up_1_L_bezier_in_mstr_R",
+    "eyelid_up_2_rot_R": "eye_mstr_str_R",
+    "eyelid_up_3_rot_R": "eye_mstr_str_R",
+    "eyelid_up_4_rot_R": "eye_mstr_str_R",
+    "eyelid_up_1_L_bbone_in_R": "eye_mstr_str_R",
+    "eyelid_up_1_def_R": "eyelid_up_1_L_bbone_in_R",
+    "eyelid_up_1_bbone_out_R": "eyelid_up_1_def_R",
+    "eyelid_low_1_L_bbone_in_R": "eye_mstr_str_R",
+    "eyelid_low_1_def_R": "eyelid_low_1_L_bbone_in_R",
+    "eyelid_low_1_bbone_out_R": "eyelid_low_1_def_R",
+    "eyelid_up_vert_def_2_R": "eye_mstr_str_R",
+    "eyelid_up_vert_def_2_bbone_out_R": "eyelid_up_vert_def_2_R",
+    "eyelid_up_vert_def_3_R": "eye_mstr_str_R",
+    "eyelid_up_vert_def_3_bbone_out_R": "eyelid_up_vert_def_3_R",
+    "eyelid_up_vert_def_1_R": "eye_mstr_str_R",
+    "eyelid_up_vert_def_1_bbone_out_R": "eyelid_up_vert_def_1_R",
+    "eyelid_in_vert_def_R": "eye_mstr_str_R",
+    "eyelid_in_vert_def_bbone_out_R": "eyelid_in_vert_def_R",
+    "eyelid_out_vert_def_R": "eye_mstr_str_R",
+    "eyelid_out_vert_def_bbone_out_R": "eyelid_out_vert_def_R",
+    "eyelid_low_vert_def_3_R": "eye_mstr_str_R",
+    "eyelid_low_vert_def_3_bbone_out_R": "eyelid_low_vert_def_3_R",
+    "eyelid_low_vert_def_2_R": "eye_mstr_str_R",
+    "eyelid_low_vert_def_2_bbone_out_R": "eyelid_low_vert_def_2_R",
+    "eyelid_low_vert_def_1_R": "eye_mstr_str_R",
+    "eyelid_low_vert_def_1_bbone_out_R": "eyelid_low_vert_def_1_R",
+    "eyelid_ctrl_in_mstr_R": "eye_mstr_str_R",
+    "eyelid_ctrl_in_R": "eyelid_ctrl_in_mstr_R",
+    "eyelid_in_vert_def_bezier_out_R": "eyelid_ctrl_in_R",
+    "eyelid_ctrl_out_mstr_R": "eye_mstr_str_R",
+    "eyelid_ctrl_out_R": "eyelid_ctrl_out_mstr_R",
+    "eyelid_out_vert_def_bezier_out_R": "eyelid_ctrl_out_R",
+    "eye_mstr_vert_roll_R": "eye_mstr_str_R",
+    "lattice_eye_mstr_R": "eye_mstr_str_R",
+    "frown_ctrl_mstr": "face_mstr_str_3",
+    "frown_ctrl": "frown_ctrl_mstr",
+    "nose_up_str": "face_mstr_str_3",
+    "totally_01": "head_top_ctrl",
+    "totally_02": "totally_01",
+    "totally_03": "totally_02",
+    "totally_04": "totally_03",
+    "totally_05": "totally_04",
+    "champ_04": "head_top_ctrl",
+    "champ_05": "champ_04",
+    "champ_06": "champ_05",
+    "poly_01": "head_top_ctrl",
+    "poly_02": "poly_01",
+    "poly_03": "head_top_ctrl",
+    "poly_04": "poly_03",
+    "class_01": "head_top_ctrl",
+    "class_02": "class_01",
+    "class_03": "head_top_ctrl",
+    "class_04": "class_03",
+    "class_04.001": "class_04",
+    "head_mid_curve": "head_mid_ctrl",
+    "head_mid_stretch": "head_mid_curve",
+    "head_low_stretch": "head_mid_curve",
+    "nose_bridge_1_def": "head_def_mstr",
+    "nose_bridge_2_def": "nose_bridge_1_def",
+    "head_def_1": "head_def_mstr",
+    "face_mstr_str_1": "head_def_1",
+    "lip_up_mstr_mid": "face_mstr_str_1",
+    "lip_up2_ctrl_mstr_mid": "lip_up_mstr_mid",
+    "lip_up2_ctrl_mid": "lip_up2_ctrl_mstr_mid",
+    "cheek_3_rot_R": "face_mstr_str_1",
+    "cheek_3_rot_L": "face_mstr_str_1",
+    "uvula_1": "face_mstr_str_1",
+    "uvula_2": "uvula_1",
+    "lev3_3_def_R": "face_mstr_str_1",
+    "lev3_2_def_R": "lev3_3_def_R",
+    "lev3_1_def_R": "lev3_2_def_R",
+    "oris_up4_2_def_R": "lev3_1_def_R",
+    "oris_up4_1_def_R": "oris_up4_2_def_R",
+    "lev3_3_def_L": "face_mstr_str_1",
+    "lev3_2_def_L": "lev3_3_def_L",
+    "lev3_1_def_L": "lev3_2_def_L",
+    "oris_up4_2_def_L": "lev3_1_def_L",
+    "oris_up4_1_def_L": "oris_up4_2_def_L",
+    "lattice_mouth": "face_mstr_str_1",
+    "mouth_str_ctrl": "face_mstr_str_1",
+    "mouth_str": "face_mstr_str_1",
+    "lip_up_2_rot_R": "mouth_str",
+    "lip_up_3_rot_R": "mouth_str",
+    "lip_up_4_rot_R": "mouth_str",
+    "lip_up_2_rot_L": "mouth_str",
+    "lip_up_3_rot_L": "mouth_str",
+    "lip_up_4_rot_L": "mouth_str",
+    "lip_up2_2_rot_R": "mouth_str",
+    "lip_up2_3_rot_R": "mouth_str",
+    "lip_up2_4_rot_R": "mouth_str",
+    "lip_up2_2_rot_L": "mouth_str",
+    "lip_up2_3_rot_L": "mouth_str",
+    "lip_up2_4_rot_L": "mouth_str",
+    "lip_up3_2_rot_R": "mouth_str",
+    "lip_up3_3_rot_R": "mouth_str",
+    "lip_up3_4_rot_R": "mouth_str",
+    "lip_up3_2_rot_L": "mouth_str",
+    "lip_up3_3_rot_L": "mouth_str",
+    "lip_up3_4_rot_L": "mouth_str",
+    "lip_up_1_rot_R": "mouth_str",
+    "lip_up_1_bbone_rot_L": "lip_up_1_rot_R",
+    "lip_up_1_rot_L": "mouth_str",
+    "lip_up_1_bbone_rot_R": "lip_up_1_rot_L",
+    "lip_up2_1_bbone_R": "mouth_str",
+    "lip_up2_1_def_R": "lip_up2_1_bbone_R",
+    "lip_up2_2_def_R": "lip_up2_1_def_R",
+    "lip_up2_3_def_R": "lip_up2_2_def_R",
+    "lip_up2_4_def_R": "lip_up2_3_def_R",
+    "lip_up2_1_bbone_L": "mouth_str",
+    "lip_up2_1_def_L": "lip_up2_1_bbone_L",
+    "lip_up2_2_def_L": "lip_up2_1_def_L",
+    "lip_up2_3_def_L": "lip_up2_2_def_L",
+    "lip_up2_4_def_L": "lip_up2_3_def_L",
+    "lip_up3_1_bbone_R": "mouth_str",
+    "lip_up3_1_def_R": "lip_up3_1_bbone_R",
+    "lip_up3_2_def_R": "lip_up3_1_def_R",
+    "lip_up3_3_def_R": "lip_up3_2_def_R",
+    "lip_up3_4_def_R": "lip_up3_3_def_R",
+    "lip_up3_1_bbone_L": "mouth_str",
+    "lip_up3_1_def_L": "lip_up3_1_bbone_L",
+    "lip_up3_2_def_L": "lip_up3_1_def_L",
+    "lip_up3_3_def_L": "lip_up3_2_def_L",
+    "lip_up3_4_def_L": "lip_up3_3_def_L",
+    "lip_up2_1_rot_R": "mouth_str",
+    "lip_up2_1_bbone_rot_L": "lip_up2_1_rot_R",
+    "lip_up2_1_rot_L": "mouth_str",
+    "lip_up2_1_bbone_rot_R": "lip_up2_1_rot_L",
+    "lip_up3_1_rot_R": "mouth_str",
+    "lip_up3_1_bbone_rot_L": "lip_up3_1_rot_R",
+    "lip_up3_1_rot_L": "mouth_str",
+    "lip_up3_1_bbone_rot_R": "lip_up3_1_rot_L",
+    "oris_up1_2_def_L": "mouth_str",
+    "oris_up1_1_def_L": "oris_up1_2_def_L",
+    "oris_up1_2_def_R": "mouth_str",
+    "oris_up1_1_def_R": "oris_up1_2_def_R",
+    "oris_up2_2_def_L": "mouth_str",
+    "oris_up2_1_def_L": "oris_up2_2_def_L",
+    "oris_up2_2_def_R": "mouth_str",
+    "oris_up2_1_def_R": "oris_up2_2_def_R",
+    "oris_up3_2_def_L": "mouth_str",
+    "oris_up3_1_def_L": "oris_up3_2_def_L",
+    "oris_up3_2_def_R": "mouth_str",
+    "oris_up3_1_def_R": "oris_up3_2_def_R",
+    "oris_up_2_def_mid": "mouth_str",
+    "oris_up_1_def_mid": "oris_up_2_def_mid",
+    "mouth_ctrl": "mouth_str",
+    "mouth_up_ctrl": "mouth_ctrl",
+    "mouth_low_ctrl": "mouth_ctrl",
+    "maxi": "mouth_str",
+    "mouth_frown_ctrl_L": "maxi",
+    "mouth_frown_ctrl_R": "maxi",
+    "oris_low_3_def_mid": "maxi",
+    "oris_low_2_def_mid": "oris_low_3_def_mid",
+    "oris_low_1_def_mid": "oris_low_2_def_mid",
+    "tongue_mstr": "maxi",
+    "tongue_rot_1": "tongue_mstr",
+    "tongue_1_def": "tongue_mstr",
+    "tongue_2_def": "tongue_1_def",
+    "tongue_3_def": "tongue_2_def",
+    "tongue_4": "tongue_3_def",
+    "tongue_1_fk": "tongue_mstr",
+    "tongue_rot_2": "tongue_1_fk",
+    "tongue_2_fk": "tongue_1_fk",
+    "tongue_3_ik": "tongue_2_fk",
+    "tongue_rot_3": "tongue_2_fk",
+    "tongue_rot_4": "tongue_rot_3",
+    "tongue_2_ik": "tongue_2_fk",
+    "tongue_1_ik": "tongue_1_fk",
+    "tongue_1_str": "tongue_mstr",
+    "tongue_2_str": "tongue_mstr",
+    "tongue_3_str": "tongue_mstr",
+    "teeth_low": "maxi",
+    "teeth_low_ctrl_mid": "teeth_low",
+    "teeth_low_rot_1_L": "teeth_low",
+    "teeth_low_rot_1_R": "teeth_low",
+    "teeth_low_bbone_L": "teeth_low",
+    "teeth_low_1_def_L": "teeth_low_bbone_L",
+    "teeth_low_2_def_L": "teeth_low_1_def_L",
+    "teeth_low_bbone_R": "teeth_low",
+    "teeth_low_1_def_R": "teeth_low_bbone_R",
+    "teeth_low_2_def_R": "teeth_low_1_def_R",
+    "teeth_low_ctrl_mid_L": "teeth_low",
+    "teeth_low_ctrl_mid_R": "teeth_low",
+    "teeth_low_rot_2_L": "teeth_low",
+    "teeth_low_rot_2_R": "teeth_low",
+    "teeth_low_ctrl_mid_loc_L": "teeth_low",
+    "teeth_low_ctrl_mid_loc_R": "teeth_low",
+    "teeth_low_L": "teeth_low",
+    "teeth_low_ctrl_L": "teeth_low_L",
+    "teeth_low_ctrl_str_L": "teeth_low",
+    "teeth_low_R": "teeth_low",
+    "teeth_low_ctrl_R": "teeth_low_R",
+    "teeth_low_ctrl_str_R": "teeth_low",
+    "teeth_low_ctrl_mid_str": "teeth_low",
+    "teeth_low_ctrl_mid_str_L": "teeth_low",
+    "teeth_low_ctrl_mid_str_R": "teeth_low",
+    "chin_ctrl": "maxi",
+    "chin_ctrl_1_mstr_L": "chin_ctrl",
+    "chin_ctrl_1_L": "chin_ctrl_1_mstr_L",
+    "chin_ctrl_mstr_mid": "chin_ctrl",
+    "chin_ctrl_mid": "chin_ctrl_mstr_mid",
+    "chin_ctrl_1_mstr_R": "chin_ctrl",
+    "chin_ctrl_1_R": "chin_ctrl_1_mstr_R",
+    "lip_low_mstr_1_R": "maxi",
+    "lip_low2_ctrl_1_mstr_R": "lip_low_mstr_1_R",
+    "lip_low2_ctrl_1_R": "lip_low2_ctrl_1_mstr_R",
+    "lip_low3_ctrl_1_mstr_R": "lip_low_mstr_1_R",
+    "lip_low3_ctrl_1_R": "lip_low3_ctrl_1_mstr_R",
+    "lip_low_mstr_1_L": "maxi",
+    "lip_low2_ctrl_1_mstr_L": "lip_low_mstr_1_L",
+    "lip_low2_ctrl_1_L": "lip_low2_ctrl_1_mstr_L",
+    "lip_low3_ctrl_1_mstr_L": "lip_low_mstr_1_L",
+    "lip_low3_ctrl_1_L": "lip_low3_ctrl_1_mstr_L",
+    "oris_low1_3_def_L": "maxi",
+    "oris_low1_2_def_L": "oris_low1_3_def_L",
+    "oris_low1_1_def_L": "oris_low1_2_def_L",
+    "lip_low_mstr_mid": "maxi",
+    "lip_low2_ctrl_mstr_mid": "lip_low_mstr_mid",
+    "lip_low2_ctrl_mid": "lip_low2_ctrl_mstr_mid",
+    "lip_low3_ctrl_mstr_mid": "lip_low_mstr_mid",
+    "lip_low3_ctrl_mid": "lip_low3_ctrl_mstr_mid",
+    "lip_low_mstr_2_R": "maxi",
+    "lip_low2_ctrl_2_mstr_R": "lip_low_mstr_2_R",
+    "lip_low2_ctrl_2_R": "lip_low2_ctrl_2_mstr_R",
+    "lip_low3_ctrl_2_mstr_R": "lip_low_mstr_2_R",
+    "lip_low3_ctrl_2_R": "lip_low3_ctrl_2_mstr_R",
+    "lip_low_mstr_2_L": "maxi",
+    "lip_low2_ctrl_2_mstr_L": "lip_low_mstr_2_L",
+    "lip_low2_ctrl_2_L": "lip_low2_ctrl_2_mstr_L",
+    "lip_low3_ctrl_2_mstr_L": "lip_low_mstr_2_L",
+    "lip_low3_ctrl_2_L": "lip_low3_ctrl_2_mstr_L",
+    "oris_low2_3_def_L": "maxi",
+    "oris_low2_2_def_L": "oris_low2_3_def_L",
+    "oris_low2_1_def_L": "oris_low2_2_def_L",
+    "lip_low_mstr_3_R": "maxi",
+    "lip_low2_ctrl_3_mstr_R": "lip_low_mstr_3_R",
+    "lip_low2_ctrl_3_R": "lip_low2_ctrl_3_mstr_R",
+    "lip_low3_ctrl_3_mstr_R": "lip_low_mstr_3_R",
+    "lip_low3_ctrl_3_R": "lip_low3_ctrl_3_mstr_R",
+    "lip_low_mstr_3_L": "maxi",
+    "lip_low2_ctrl_3_mstr_L": "lip_low_mstr_3_L",
+    "lip_low2_ctrl_3_L": "lip_low2_ctrl_3_mstr_L",
+    "lip_low3_ctrl_3_mstr_L": "lip_low_mstr_3_L",
+    "lip_low3_ctrl_3_L": "lip_low3_ctrl_3_mstr_L",
+    "lip_low_4_rot_R": "maxi",
+    "lip_low_3_rot_R": "maxi",
+    "lip_low_2_rot_R": "maxi",
+    "lip_low_1_rot_R": "maxi",
+    "lip_low_1_bbone_rot_L": "lip_low_1_rot_R",
+    "lip_low_4_rot_L": "maxi",
+    "lip_low_3_rot_L": "maxi",
+    "lip_low_2_rot_L": "maxi",
+    "lip_low_1_rot_L": "maxi",
+    "lip_low_1_bbone_rot_R": "lip_low_1_rot_L",
+    "lip_low2_4_rot_R": "maxi",
+    "lip_low2_3_rot_R": "maxi",
+    "lip_low2_2_rot_R": "maxi",
+    "lip_low2_1_rot_R": "maxi",
+    "lip_low2_1_bbone_rot_L": "lip_low2_1_rot_R",
+    "lip_low2_4_rot_L": "maxi",
+    "lip_low2_3_rot_L": "maxi",
+    "lip_low2_2_rot_L": "maxi",
+    "lip_low2_1_rot_L": "maxi",
+    "lip_low2_1_bbone_rot_R": "lip_low2_1_rot_L",
+    "lip_low2_1_bbone_R": "maxi",
+    "lip_low2_1_def_R": "lip_low2_1_bbone_R",
+    "lip_low2_2_def_R": "lip_low2_1_def_R",
+    "lip_low2_3_def_R": "lip_low2_2_def_R",
+    "lip_low2_4_def_R": "lip_low2_3_def_R",
+    "lip_low2_1_bbone_L": "maxi",
+    "lip_low2_1_def_L": "lip_low2_1_bbone_L",
+    "lip_low2_2_def_L": "lip_low2_1_def_L",
+    "lip_low2_3_def_L": "lip_low2_2_def_L",
+    "lip_low2_4_def_L": "lip_low2_3_def_L",
+    "lip_low3_4_rot_R": "maxi",
+    "lip_low3_3_rot_R": "maxi",
+    "lip_low3_2_rot_R": "maxi",
+    "lip_low3_1_rot_R": "maxi",
+    "lip_low3_1_bbone_rot_L": "lip_low3_1_rot_R",
+    "lip_low3_4_rot_L": "maxi",
+    "lip_low3_3_rot_L": "maxi",
+    "lip_low3_2_rot_L": "maxi",
+    "lip_low3_1_rot_L": "maxi",
+    "lip_low3_1_bbone_rot_R": "lip_low3_1_rot_L",
+    "lip_low3_1_bbone_R": "maxi",
+    "lip_low3_1_def_R": "lip_low3_1_bbone_R",
+    "lip_low3_2_def_R": "lip_low3_1_def_R",
+    "lip_low3_3_def_R": "lip_low3_2_def_R",
+    "lip_low3_4_def_R": "lip_low3_3_def_R",
+    "lip_low3_1_bbone_L": "maxi",
+    "lip_low3_1_def_L": "lip_low3_1_bbone_L",
+    "lip_low3_2_def_L": "lip_low3_1_def_L",
+    "lip_low3_3_def_L": "lip_low3_2_def_L",
+    "lip_low3_4_def_L": "lip_low3_3_def_L",
+    "oris_low3_3_def_L": "maxi",
+    "oris_low3_2_def_L": "oris_low3_3_def_L",
+    "oris_low3_1_def_L": "oris_low3_2_def_L",
+    "oris_low3_3_def_R": "maxi",
+    "oris_low3_2_def_R": "oris_low3_3_def_R",
+    "oris_low3_1_def_R": "oris_low3_2_def_R",
+    "oris_low2_3_def_R": "maxi",
+    "oris_low2_2_def_R": "oris_low2_3_def_R",
+    "oris_low2_1_def_R": "oris_low2_2_def_R",
+    "oris_low1_3_def_R": "maxi",
+    "oris_low1_2_def_R": "oris_low1_3_def_R",
+    "oris_low1_1_def_R": "oris_low1_2_def_R",
+    "cheek_4_rot_R": "maxi",
+    "cheek_4_rot_L": "maxi",
+    "mouth_mstr_low": "maxi",
+    "lip_low_loc": "mouth_mstr_low",
+    "lip_low2_ctrl": "lip_low_loc",
+    "lip_low3_ctrl": "lip_low_loc",
+    "lip_low_ctrl_collision": "mouth_mstr_low",
+    "lip_low_ctrl": "lip_low_ctrl_collision",
+    "lip_low_ctrl_mstr_mid": "mouth_mstr_low",
+    "lip_low_ctrl_mid": "lip_low_ctrl_mstr_mid",
+    "lip_low_1_bezier_in_mstr_L": "lip_low_ctrl_mid",
+    "lip_low_1_bezier_in_L": "lip_low_1_bezier_in_mstr_L",
+    "lip_low_1_bbone_in_L": "lip_low_1_bezier_in_L",
+    "lip_low_1_def_L": "lip_low_1_bbone_in_L",
+    "lip_low_1_bbone_out_L": "lip_low_1_def_L",
+    "lip_low_1_bezier_in_mstr_R": "lip_low_ctrl_mid",
+    "lip_low_1_bezier_in_R": "lip_low_1_bezier_in_mstr_R",
+    "lip_low_1_bbone_in_R": "lip_low_1_bezier_in_R",
+    "lip_low_1_def_R": "lip_low_1_bbone_in_R",
+    "lip_low_1_bbone_out_R": "lip_low_1_def_R",
+    "lip_low_ctrl_1_mstr_L": "mouth_mstr_low",
+    "lip_low_ctrl_1_L": "lip_low_ctrl_1_mstr_L",
+    "lip_low_2_bezier_in_mstr_L": "lip_low_ctrl_1_L",
+    "lip_low_2_bezier_in_L": "lip_low_2_bezier_in_mstr_L",
+    "lip_low_2_bbone_in_L": "lip_low_2_bezier_in_L",
+    "lip_low_2_def_L": "lip_low_2_bbone_in_L",
+    "lip_low_2_bbone_out_L": "lip_low_2_def_L",
+    "lip_low_1_bezier_out_mstr_L": "lip_low_ctrl_1_L",
+    "lip_low_1_bezier_out_L": "lip_low_1_bezier_out_mstr_L",
+    "lip_low_ctrl_1_mstr_R": "mouth_mstr_low",
+    "lip_low_ctrl_1_R": "lip_low_ctrl_1_mstr_R",
+    "lip_low_2_bezier_in_mstr_R": "lip_low_ctrl_1_R",
+    "lip_low_2_bezier_in_R": "lip_low_2_bezier_in_mstr_R",
+    "lip_low_2_bbone_in_R": "lip_low_2_bezier_in_R",
+    "lip_low_2_def_R": "lip_low_2_bbone_in_R",
+    "lip_low_2_bbone_out_R": "lip_low_2_def_R",
+    "lip_low_1_bezier_out_mstr_R": "lip_low_ctrl_1_R",
+    "lip_low_1_bezier_out_R": "lip_low_1_bezier_out_mstr_R",
+    "lip_low_ctrl_2_mstr_L": "mouth_mstr_low",
+    "lip_low_ctrl_2_L": "lip_low_ctrl_2_mstr_L",
+    "lip_low_3_bezier_in_mstr_L": "lip_low_ctrl_2_L",
+    "lip_low_3_bezier_in_L": "lip_low_3_bezier_in_mstr_L",
+    "lip_low_3_bbone_in_L": "lip_low_3_bezier_in_L",
+    "lip_low_3_def_L": "lip_low_3_bbone_in_L",
+    "lip_low_3_bbone_out_L": "lip_low_3_def_L",
+    "lip_low_2_bezier_out_mstr_L": "lip_low_ctrl_2_L",
+    "lip_low_2_bezier_out_L": "lip_low_2_bezier_out_mstr_L",
+    "lip_low_ctrl_2_mstr_R": "mouth_mstr_low",
+    "lip_low_ctrl_2_R": "lip_low_ctrl_2_mstr_R",
+    "lip_low_3_bezier_in_mstr_R": "lip_low_ctrl_2_R",
+    "lip_low_3_bezier_in_R": "lip_low_3_bezier_in_mstr_R",
+    "lip_low_3_bbone_in_R": "lip_low_3_bezier_in_R",
+    "lip_low_3_def_R": "lip_low_3_bbone_in_R",
+    "lip_low_3_bbone_out_R": "lip_low_3_def_R",
+    "lip_low_2_bezier_out_mstr_R": "lip_low_ctrl_2_R",
+    "lip_low_2_bezier_out_R": "lip_low_2_bezier_out_mstr_R",
+    "lip_low_ctrl_3_mstr_L": "mouth_mstr_low",
+    "lip_low_ctrl_3_L": "lip_low_ctrl_3_mstr_L",
+    "lip_low_4_bezier_in_mstr_L": "lip_low_ctrl_3_L",
+    "lip_low_4_bezier_in_L": "lip_low_4_bezier_in_mstr_L",
+    "lip_low_4_bbone_in_L": "lip_low_4_bezier_in_L",
+    "lip_low_4_def_L": "lip_low_4_bbone_in_L",
+    "lip_low_4_bbone_out_L": "lip_low_4_def_L",
+    "lip_low_3_bezier_out_mstr_L": "lip_low_ctrl_3_L",
+    "lip_low_3_bezier_out_L": "lip_low_3_bezier_out_mstr_L",
+    "lip_low_ctrl_3_mstr_R": "mouth_mstr_low",
+    "lip_low_ctrl_3_R": "lip_low_ctrl_3_mstr_R",
+    "lip_low_4_bezier_in_mstr_R": "lip_low_ctrl_3_R",
+    "lip_low_4_bezier_in_R": "lip_low_4_bezier_in_mstr_R",
+    "lip_low_4_bbone_in_R": "lip_low_4_bezier_in_R",
+    "lip_low_4_def_R": "lip_low_4_bbone_in_R",
+    "lip_low_4_bbone_out_R": "lip_low_4_def_R",
+    "lip_low_3_bezier_out_mstr_R": "lip_low_ctrl_3_R",
+    "lip_low_3_bezier_out_R": "lip_low_3_bezier_out_mstr_R",
+    "mouth_corners_mstr_str_2": "mouth_mstr_low",
+    "mouth_corner_maxi_loc_L": "mouth_mstr_low",
+    "mouth_corner_maxi_loc_R": "mouth_mstr_low",
+    "chin_3_rot_R": "maxi",
+    "chin_2_rot_R": "maxi",
+    "chin_1_rot_R": "maxi",
+    "chin_1_bbone_rot_L": "chin_1_rot_R",
+    "chin_3_rot_L": "maxi",
+    "chin_2_rot_L": "maxi",
+    "chin_1_rot_L": "maxi",
+    "chin_1_bbone_rot_R": "chin_1_rot_L",
+    "chin_1_bbone_R": "maxi",
+    "chin_1_def_R": "chin_1_bbone_R",
+    "chin_2_def_R": "chin_1_def_R",
+    "chin_3_def_R": "chin_2_def_R",
+    "jaw_1_def_R": "chin_3_def_R",
+    "jaw_2_def_R": "jaw_1_def_R",
+    "chin_1_bbone_L": "maxi",
+    "chin_1_def_L": "chin_1_bbone_L",
+    "chin_2_def_L": "chin_1_def_L",
+    "chin_3_def_L": "chin_2_def_L",
+    "jaw_1_def_L": "chin_3_def_L",
+    "jaw_2_def_L": "jaw_1_def_L",
+    "mouth_mstr_low_copy_transforms": "maxi",
+    "mouth_mstr_low_copy_transforms_positive": "mouth_mstr_low_copy_transforms",
+    "mouth_mstr_low_rot": "maxi",
+    "mouth_mstr_low_copy_transforms_final": "maxi",
+    "mouth_mstr_maxi_loc": "maxi",
+    "chin_ctrl_3_mstr_R": "maxi",
+    "chin_ctrl_3_R": "chin_ctrl_3_mstr_R",
+    "chin_ctrl_2_mstr_L": "maxi",
+    "chin_ctrl_2_L": "chin_ctrl_2_mstr_L",
+    "chin_ctrl_3_mstr_L": "maxi",
+    "chin_ctrl_3_L": "chin_ctrl_3_mstr_L",
+    "chin_ctrl_2_mstr_R": "maxi",
+    "chin_ctrl_2_R": "chin_ctrl_2_mstr_R",
+    "cheek_ctrl_5_mstr_R": "maxi",
+    "cheek_ctrl_5_R": "cheek_ctrl_5_mstr_R",
+    "cheek_ctrl_5_mstr_L": "maxi",
+    "cheek_ctrl_5_L": "cheek_ctrl_5_mstr_L",
+    "cheek2_4_rot_R": "maxi",
+    "cheek2_4_rot_L": "maxi",
+    "jaw_2_rot_R": "maxi",
+    "jaw_1_rot_R": "maxi",
+    "jaw_2_rot_L": "maxi",
+    "jaw_1_rot_L": "maxi",
+    "lip_up_mstr_4_L": "maxi",
+    "lip_up2_ctrl_4_mstr_L": "lip_up_mstr_4_L",
+    "lip_up2_ctrl_4_L": "lip_up2_ctrl_4_mstr_L",
+    "lip_up3_ctrl_4_mstr_L": "lip_up_mstr_4_L",
+    "lip_up3_ctrl_4_L": "lip_up3_ctrl_4_mstr_L",
+    "cheek2_ctrl_4_mstr_L": "lip_up_mstr_4_L",
+    "cheek2_ctrl_4_L": "cheek2_ctrl_4_mstr_L",
+    "lip_up_mstr_4_R": "maxi",
+    "lip_up2_ctrl_4_mstr_R": "lip_up_mstr_4_R",
+    "lip_up2_ctrl_4_R": "lip_up2_ctrl_4_mstr_R",
+    "lip_up3_ctrl_4_mstr_R": "lip_up_mstr_4_R",
+    "lip_up3_ctrl_4_R": "lip_up3_ctrl_4_mstr_R",
+    "cheek2_ctrl_4_mstr_R": "lip_up_mstr_4_R",
+    "cheek2_ctrl_4_R": "cheek2_ctrl_4_mstr_R",
+    "teeth_up": "mouth_str",
+    "teeth_up_L": "teeth_up",
+    "teeth_up_ctrl_L": "teeth_up_L",
+    "teeth_up_ctrl_str_L": "teeth_up",
+    "teeth_up_R": "teeth_up",
+    "teeth_up_ctrl_R": "teeth_up_R",
+    "teeth_up_ctrl_str_R": "teeth_up",
+    "teeth_up_ctrl_mid": "teeth_up",
+    "teeth_up_bbone_L": "teeth_up",
+    "teeth_up_1_def_L": "teeth_up_bbone_L",
+    "teeth_up_2_def_L": "teeth_up_1_def_L",
+    "teeth_up_bbone_R": "teeth_up",
+    "teeth_up_1_def_R": "teeth_up_bbone_R",
+    "teeth_up_2_def_R": "teeth_up_1_def_R",
+    "teeth_up_rot_1_L": "teeth_up",
+    "teeth_up_rot_2_L": "teeth_up",
+    "teeth_up_rot_1_R": "teeth_up",
+    "teeth_up_rot_2_R": "teeth_up",
+    "teeth_up_ctrl_mid_L": "teeth_up",
+    "teeth_up_ctrl_mid_R": "teeth_up",
+    "teeth_up_ctrl_mid_loc_L": "teeth_up",
+    "teeth_up_ctrl_mid_loc_R": "teeth_up",
+    "teeth_up_ctrl_mid_str": "teeth_up",
+    "teeth_up_ctrl_mid_str_L": "teeth_up",
+    "teeth_up_ctrl_mid_str_R": "teeth_up",
+    "mouth_mstr_pivot_point": "mouth_str",
+    "mouth_mstr_pivot": "mouth_mstr_pivot_point",
+    "mouth_mstr": "mouth_str",
+    "mouth_mstr_up": "mouth_mstr",
+    "lip_up_ctrl_collision": "mouth_mstr_up",
+    "lip_up_ctrl": "lip_up_ctrl_collision",
+    "lip_up_loc": "mouth_mstr_up",
+    "lip_up2_ctrl": "lip_up_loc",
+    "lip_up3_ctrl": "lip_up_loc",
+    "lip_up_ctrl_mstr_mid": "mouth_mstr_up",
+    "lip_up_ctrl_mid": "lip_up_ctrl_mstr_mid",
+    "lip_up_1_bezier_in_mstr_L": "lip_up_ctrl_mid",
+    "lip_up_1_bezier_in_L": "lip_up_1_bezier_in_mstr_L",
+    "lip_up_1_bbone_in_L": "lip_up_1_bezier_in_L",
+    "lip_up_1_def_L": "lip_up_1_bbone_in_L",
+    "lip_up_1_bbone_out_L": "lip_up_1_def_L",
+    "lip_up_1_bezier_in_mstr_R": "lip_up_ctrl_mid",
+    "lip_up_1_bezier_in_R": "lip_up_1_bezier_in_mstr_R",
+    "lip_up_1_bbone_in_R": "lip_up_1_bezier_in_R",
+    "lip_up_1_def_R": "lip_up_1_bbone_in_R",
+    "lip_up_1_bbone_out_R": "lip_up_1_def_R",
+    "lip_up_ctrl_1_mstr_L": "mouth_mstr_up",
+    "lip_up_ctrl_1_L": "lip_up_ctrl_1_mstr_L",
+    "lip_up_1_bezier_out_mstr_L": "lip_up_ctrl_1_L",
+    "lip_up_1_bezier_out_L": "lip_up_1_bezier_out_mstr_L",
+    "lip_up_2_bezier_in_mstr_L": "lip_up_ctrl_1_L",
+    "lip_up_2_bezier_in_L": "lip_up_2_bezier_in_mstr_L",
+    "lip_up_2_bbone_in_L": "lip_up_2_bezier_in_L",
+    "lip_up_2_def_L": "lip_up_2_bbone_in_L",
+    "lip_up_2_bbone_out_L": "lip_up_2_def_L",
+    "lip_up_ctrl_1_mstr_R": "mouth_mstr_up",
+    "lip_up_ctrl_1_R": "lip_up_ctrl_1_mstr_R",
+    "lip_up_1_bezier_out_mstr_R": "lip_up_ctrl_1_R",
+    "lip_up_1_bezier_out_R": "lip_up_1_bezier_out_mstr_R",
+    "lip_up_2_bezier_in_mstr_R": "lip_up_ctrl_1_R",
+    "lip_up_2_bezier_in_R": "lip_up_2_bezier_in_mstr_R",
+    "lip_up_2_bbone_in_R": "lip_up_2_bezier_in_R",
+    "lip_up_2_def_R": "lip_up_2_bbone_in_R",
+    "lip_up_2_bbone_out_R": "lip_up_2_def_R",
+    "lip_up_ctrl_2_mstr_L": "mouth_mstr_up",
+    "lip_up_ctrl_2_L": "lip_up_ctrl_2_mstr_L",
+    "lip_up_2_bezier_out_mstr_L": "lip_up_ctrl_2_L",
+    "lip_up_2_bezier_out_L": "lip_up_2_bezier_out_mstr_L",
+    "lip_up_3_bezier_in_mstr_L": "lip_up_ctrl_2_L",
+    "lip_up_3_bezier_in_L": "lip_up_3_bezier_in_mstr_L",
+    "lip_up_3_bbone_in_L": "lip_up_3_bezier_in_L",
+    "lip_up_3_def_L": "lip_up_3_bbone_in_L",
+    "lip_up_3_bbone_out_L": "lip_up_3_def_L",
+    "lip_up_ctrl_2_mstr_R": "mouth_mstr_up",
+    "lip_up_ctrl_2_R": "lip_up_ctrl_2_mstr_R",
+    "lip_up_2_bezier_out_mstr_R": "lip_up_ctrl_2_R",
+    "lip_up_2_bezier_out_R": "lip_up_2_bezier_out_mstr_R",
+    "lip_up_3_bezier_in_mstr_R": "lip_up_ctrl_2_R",
+    "lip_up_3_bezier_in_R": "lip_up_3_bezier_in_mstr_R",
+    "lip_up_3_bbone_in_R": "lip_up_3_bezier_in_R",
+    "lip_up_3_def_R": "lip_up_3_bbone_in_R",
+    "lip_up_3_bbone_out_R": "lip_up_3_def_R",
+    "lip_up_ctrl_3_mstr_L": "mouth_mstr_up",
+    "lip_up_ctrl_3_L": "lip_up_ctrl_3_mstr_L",
+    "lip_up_4_bezier_in_mstr_L": "lip_up_ctrl_3_L",
+    "lip_up_4_bezier_in_L": "lip_up_4_bezier_in_mstr_L",
+    "lip_up_4_bbone_in_L": "lip_up_4_bezier_in_L",
+    "lip_up_4_def_L": "lip_up_4_bbone_in_L",
+    "lip_up_4_bbone_out_L": "lip_up_4_def_L",
+    "lip_up_3_bezier_out_mstr_L": "lip_up_ctrl_3_L",
+    "lip_up_3_bezier_out_L": "lip_up_3_bezier_out_mstr_L",
+    "lip_up_ctrl_3_mstr_R": "mouth_mstr_up",
+    "lip_up_ctrl_3_R": "lip_up_ctrl_3_mstr_R",
+    "lip_up_4_bezier_in_mstr_R": "lip_up_ctrl_3_R",
+    "lip_up_4_bezier_in_R": "lip_up_4_bezier_in_mstr_R",
+    "lip_up_4_bbone_in_R": "lip_up_4_bezier_in_R",
+    "lip_up_4_def_R": "lip_up_4_bbone_in_R",
+    "lip_up_4_bbone_out_R": "lip_up_4_def_R",
+    "lip_up_3_bezier_out_mstr_R": "lip_up_ctrl_3_R",
+    "lip_up_3_bezier_out_R": "lip_up_3_bezier_out_mstr_R",
+    "mouth_corners_mstr_str_1": "mouth_mstr_up",
+    "mouth_corner_copy_maxi_L": "mouth_mstr_up",
+    "mouth_corner_copy_maxi_R": "mouth_mstr_up",
+    "mouth_corner_loc_L": "mouth_mstr_up",
+    "mouth_corner_L": "mouth_corner_loc_L",
+    "mouth_corner_shp_at_L": "mouth_corner_L",
+    "mouth_corner_distance_drv_L": "mouth_corner_loc_L",
+    "lip_up_ctrl_4_loc_L": "mouth_corner_loc_L",
+    "lip_up_mstr_4_str_L": "lip_up_ctrl_4_loc_L",
+    "lip_up_ctrl_4_mstr_L": "mouth_corner_loc_L",
+    "lip_up_ctrl_4_L": "lip_up_ctrl_4_mstr_L",
+    "mouth_corner_drv_L": "mouth_corner_loc_L",
+    "mouth_corner_loc_R": "mouth_mstr_up",
+    "mouth_corner_R": "mouth_corner_loc_R",
+    "mouth_corner_shp_at_R": "mouth_corner_R",
+    "mouth_corner_distance_drv_R": "mouth_corner_loc_R",
+    "lip_up_ctrl_4_loc_R": "mouth_corner_loc_R",
+    "lip_up_mstr_4_str_R": "lip_up_ctrl_4_loc_R",
+    "lip_up_ctrl_4_mstr_R": "mouth_corner_loc_R",
+    "lip_up_ctrl_4_R": "lip_up_ctrl_4_mstr_R",
+    "mouth_corner_drv_R": "mouth_corner_loc_R",
+    "mouth_mstr_low_loc": "mouth_mstr",
+    "mouth_mstr_low_orient": "mouth_mstr",
+    "mouth_mstr_low_orient_rot": "mouth_mstr_low_orient",
+    "mouth_mstr_low_final": "mouth_mstr_low_orient_rot",
+    "mouth_mstr_loc": "mouth_str",
+    "mouth_mstr_ctrl_loc": "mouth_mstr_loc",
+    "mouth_mstr_ctrl": "mouth_mstr_loc",
+    "mouth_mstr_ik": "mouth_mstr_loc",
+    "mouth_mstr_ik_loc": "mouth_mstr_ik",
+    "mouth_mstr_ctrl_ik_loc": "mouth_mstr_loc",
+    "mouth_mstr_copy_maxi": "mouth_str",
+    "mouth_corners_mstr_L": "mouth_str",
+    "maxi_drv": "mouth_str",
+    "mouth_corners_mstr_R": "mouth_str",
+    "teeth_up_str": "face_mstr_str_1",
+    "teeth_low_str": "face_mstr_str_1",
+    "tongue_str": "face_mstr_str_1",
+    "maxi_str_mstr": "face_mstr_str_1",
+    "maxi_str_2": "face_mstr_str_1",
+    "maxi_str_1": "face_mstr_str_1",
+    "jaw_str_R": "face_mstr_str_1",
+    "jaw_str_L": "face_mstr_str_1",
+    "lip_up_mstr_1_R": "face_mstr_str_1",
+    "lip_up2_ctrl_1_mstr_R": "lip_up_mstr_1_R",
+    "lip_up2_ctrl_1_R": "lip_up2_ctrl_1_mstr_R",
+    "lip_up_mstr_1_L": "face_mstr_str_1",
+    "lip_up2_ctrl_1_mstr_L": "lip_up_mstr_1_L",
+    "lip_up2_ctrl_1_L": "lip_up2_ctrl_1_mstr_L",
+    "lip_up_mstr_2_R": "face_mstr_str_1",
+    "lip_up2_ctrl_2_mstr_R": "lip_up_mstr_2_R",
+    "lip_up2_ctrl_2_R": "lip_up2_ctrl_2_mstr_R",
+    "lip_up3_ctrl_2_mstr_R": "lip_up_mstr_2_R",
+    "lip_up3_ctrl_2_R": "lip_up3_ctrl_2_mstr_R",
+    "lip_up_mstr_2_L": "face_mstr_str_1",
+    "lip_up2_ctrl_2_mstr_L": "lip_up_mstr_2_L",
+    "lip_up2_ctrl_2_L": "lip_up2_ctrl_2_mstr_L",
+    "lip_up3_ctrl_2_mstr_L": "lip_up_mstr_2_L",
+    "lip_up3_ctrl_2_L": "lip_up3_ctrl_2_mstr_L",
+    "lip_up_mstr_3_R": "face_mstr_str_1",
+    "lip_up2_ctrl_3_mstr_R": "lip_up_mstr_3_R",
+    "lip_up2_ctrl_3_R": "lip_up2_ctrl_3_mstr_R",
+    "lip_up3_ctrl_3_mstr_R": "lip_up_mstr_3_R",
+    "lip_up3_ctrl_3_R": "lip_up3_ctrl_3_mstr_R",
+    "lip_up_mstr_3_L": "face_mstr_str_1",
+    "lip_up2_ctrl_3_mstr_L": "lip_up_mstr_3_L",
+    "lip_up2_ctrl_3_L": "lip_up2_ctrl_3_mstr_L",
+    "lip_up3_ctrl_3_mstr_L": "lip_up_mstr_3_L",
+    "lip_up3_ctrl_3_L": "lip_up3_ctrl_3_mstr_L",
+    "cheek_mstr_4_R": "face_mstr_str_1",
+    "cheek_ctrl_4_mstr_R": "cheek_mstr_4_R",
+    "cheek_ctrl_4_R": "cheek_ctrl_4_mstr_R",
+    "cheek_mstr_4_L": "face_mstr_str_1",
+    "cheek_ctrl_4_mstr_L": "cheek_mstr_4_L",
+    "cheek_ctrl_4_L": "cheek_ctrl_4_mstr_L",
+    "lev3_str_L": "face_mstr_str_1",
+    "lev3_str_R": "face_mstr_str_1",
+    "cheek2_3_rot_R": "face_mstr_str_1",
+    "cheek2_3_rot_L": "face_mstr_str_1",
+    "mouth_mstr_str": "face_mstr_str_1",
+    "mouth_corner_str_L": "mouth_mstr_str",
+    "mouth_corner_str_R": "mouth_mstr_str",
+    "mouth_mstr_low_str": "mouth_mstr_str",
+    "mouth_mstr_up_str": "mouth_mstr_str",
+    "mouth_ctrl_str": "face_mstr_str_1",
+    "mouth_str_loc_2": "face_mstr_str_1",
+    "head_mid_2_str": "head_def_mstr",
+    "head_mid_1_str": "head_def_mstr",
+    "brest_1_def.L": "spine_3_def",
+    "brest_2_def.L": "brest_1_def.L",
+    "brest_3_def.L": "brest_2_def.L",
+    "brest_1_def.R": "spine_3_def",
+    "brest_2_def.R": "brest_1_def.R",
+    "brest_3_def.R": "brest_2_def.R",
+    "breast_1_ctrl.L": "spine_3_def",
+    "breast_2_ctrl.L": "breast_1_ctrl.L",
+    "breast_3_ctrl.L": "breast_2_ctrl.L",
+    "breast_1_ctrl.R": "spine_3_def",
+    "breast_2_ctrl.R": "breast_1_ctrl.R",
+    "breast_3_ctrl.R": "breast_2_ctrl.R",
+    "spine_2_inv": "master_torso_pivot",
+    "snap_spine_2_fk_inv": "spine_2_inv",
+    "spine_1_inv": "spine_2_inv",
+    "snap_spine_1_fk_inv": "spine_1_inv",
+    "pelvis_inv": "spine_1_inv",
+    "snap_pelvis_ctrl_inv": "pelvis_inv",
+    "spine_3_inv_ctrl": "master_torso_pivot",
+    "spine_3_inv": "spine_3_inv_ctrl",
+    "torso_inv_ctrl": "master_torso_pivot",
+    "pelvis_str": "master_torso_pivot",
+    "pelvis_ctrl_str": "pelvis_str",
+    "spine_1_ik": "master_torso_pivot",
+    "spine_2_ik": "spine_1_ik",
+    "spine_3_ik": "spine_2_ik",
+    "spine_2_inv_ik": "master_torso_pivot",
+    "spine_3_inv_ik": "master_torso_pivot",
+    "lattice_body": "master_torso_pivot",
+    "belly_ctrl": "lattice_body",
+    "butt_ctrl": "lattice_body",
+    "spine_1_mstr": "master_torso_pivot",
+    "spine_1_fk": "spine_1_mstr",
+    "snap_spine_1_inv_fk": "spine_1_fk",
+    "spine_2_toon_mstr": "spine_1_fk",
+    "spine_2_toon": "spine_2_toon_mstr",
+    "spine_2_fk": "spine_1_fk",
+    "snap_spine_2_inv_fk": "spine_2_fk",
+    "spine_3_toon_mstr": "spine_2_fk",
+    "spine_3_toon": "spine_3_toon_mstr",
+    "spine_3_fk": "spine_2_fk",
+    "snap_torso_ctrl_inv_loc": "spine_3_fk",
+    "spine_4_toon_mstr": "spine_3_fk",
+    "spine_4_toon": "spine_4_toon_mstr",
+    "breath": "spine_3_fk",
+    "snap_torso_fk_ctrl": "spine_3_fk",
+    "master_body_str": "master_torso",
+    "look_body": "master_body_pivot",
+    "sole_ctrl_L": "master_body_pivot",
+    "sole_pivot_point_L": "sole_ctrl_L",
+    "sole_pivot_L": "sole_pivot_point_L",
+    "sole_L": "sole_pivot_L",
+    "foot_str_L": "sole_L",
+    "toe_big_str_2_L": "foot_str_L",
+    "toe_mid_str_2_L": "foot_str_L",
+    "toe_fourth_str_2_L": "foot_str_L",
+    "toe_lit_str_2_L": "foot_str_L",
+    "toe_ind_str_2_L": "foot_str_L",
+    "ankle_str_L": "sole_L",
+    "foot_roll_mstr_L": "sole_L",
+    "foot_roll_L": "foot_roll_mstr_L",
+    "foot_ik_L": "foot_roll_L",
+    "toe_mstr_ik_L": "foot_ik_L",
+    "toe_1_ik_L": "foot_ik_L",
+    "toe_2_ik_L": "toe_1_ik_L",
+    "foot_ik_ctrl_L": "foot_roll_mstr_L",
+    "toe_str_1_L": "sole_L",
+    "toe_big_str_3_L": "toe_str_1_L",
+    "toe_mid_str_3_L": "toe_str_1_L",
+    "toe_mid_str_4_L": "toe_str_1_L",
+    "toe_fourth_str_3_L": "toe_str_1_L",
+    "toe_fourth_str_4_L": "toe_str_1_L",
+    "toe_lit_str_3_L": "toe_str_1_L",
+    "toe_ind_str_3_L": "toe_str_1_L",
+    "toe_ind_str_4_L": "toe_str_1_L",
+    "toe_roll_1_L": "sole_L",
+    "toe_roll_2_L": "sole_L",
+    "toes_ik_ctrl_L": "toe_roll_2_L",
+    "toe_lit_ik_L": "toes_ik_ctrl_L",
+    "toe_fourth_ik_L": "toes_ik_ctrl_L",
+    "toe_mid_ik_L": "toes_ik_ctrl_L",
+    "toe_big_ik_L": "toes_ik_ctrl_L",
+    "toe_ind_ik_L": "toes_ik_ctrl_L",
+    "toes_ik_ctrl_mid_L": "toe_roll_2_L",
+    "toe_str_2_L": "sole_L",
+    "toe_lit_str_4_L": "toe_str_2_L",
+    "toe_fourth_str_5_L": "toe_str_2_L",
+    "toe_mid_str_5_L": "toe_str_2_L",
+    "toe_big_str_4_L": "toe_str_2_L",
+    "toe_ind_str_5_L": "toe_str_2_L",
+    "knee_pole_mstr_L": "sole_L",
+    "knee_pole_L": "knee_pole_mstr_L",
+    "foot_roll_ctrl_L": "sole_pivot_L",
+    "sole_ctrl_R": "master_body_pivot",
+    "sole_pivot_point_R": "sole_ctrl_R",
+    "sole_pivot_R": "sole_pivot_point_R",
+    "sole_R": "sole_pivot_R",
+    "foot_str_R": "sole_R",
+    "toe_big_str_2_R": "foot_str_R",
+    "toe_mid_str_2_R": "foot_str_R",
+    "toe_fourth_str_2_R": "foot_str_R",
+    "toe_lit_str_2_R": "foot_str_R",
+    "toe_ind_str_2_R": "foot_str_R",
+    "ankle_str_R": "sole_R",
+    "foot_roll_mstr_R": "sole_R",
+    "foot_roll_R": "foot_roll_mstr_R",
+    "foot_ik_R": "foot_roll_R",
+    "toe_mstr_ik_R": "foot_ik_R",
+    "toe_1_ik_R": "foot_ik_R",
+    "toe_2_ik_R": "toe_1_ik_R",
+    "foot_ik_ctrl_R": "foot_roll_mstr_R",
+    "toe_str_1_R": "sole_R",
+    "toe_big_str_3_R": "toe_str_1_R",
+    "toe_mid_str_3_R": "toe_str_1_R",
+    "toe_mid_str_4_R": "toe_str_1_R",
+    "toe_fourth_str_3_R": "toe_str_1_R",
+    "toe_fourth_str_4_R": "toe_str_1_R",
+    "toe_lit_str_3_R": "toe_str_1_R",
+    "toe_ind_str_3_R": "toe_str_1_R",
+    "toe_ind_str_4_R": "toe_str_1_R",
+    "toe_roll_1_R": "sole_R",
+    "toe_roll_2_R": "sole_R",
+    "toes_ik_ctrl_R": "toe_roll_2_R",
+    "toe_lit_ik_R": "toes_ik_ctrl_R",
+    "toe_big_ik_R": "toes_ik_ctrl_R",
+    "toe_fourth_ik_R": "toes_ik_ctrl_R",
+    "toe_mid_ik_R": "toes_ik_ctrl_R",
+    "toe_ind_ik_R": "toes_ik_ctrl_R",
+    "toes_ik_ctrl_mid_R": "toe_roll_2_R",
+    "toe_str_2_R": "sole_R",
+    "toe_lit_str_4_R": "toe_str_2_R",
+    "toe_big_str_4_R": "toe_str_2_R",
+    "toe_fourth_str_5_R": "toe_str_2_R",
+    "toe_mid_str_5_R": "toe_str_2_R",
+    "toe_ind_str_5_R": "toe_str_2_R",
+    "knee_pole_mstr_R": "sole_R",
+    "knee_pole_R": "knee_pole_mstr_R",
+    "foot_roll_ctrl_R": "sole_pivot_R",
+    "fing_thumb_hinge_L": "master_pivot",
+    "fing_thumb_ik_L": "fing_thumb_hinge_L",
+    "fing_thumb_hinge_R": "master_pivot",
+    "fing_thumb_ik_R": "fing_thumb_hinge_R",
+    "fing_ind_hinge_L": "master_pivot",
+    "fing_ind_ik_L": "fing_ind_hinge_L",
+    "fing_ind_hinge_R": "master_pivot",
+    "fing_ind_ik_R": "fing_ind_hinge_R",
+    "fing_mid_hinge_L": "master_pivot",
+    "fing_mid_ik_L": "fing_mid_hinge_L",
+    "fing_mid_hinge_R": "master_pivot",
+    "fing_mid_ik_R": "fing_mid_hinge_R",
+    "fing_ring_hinge_L": "master_pivot",
+    "fing_ring_ik_L": "fing_ring_hinge_L",
+    "fing_ring_hinge_R": "master_pivot",
+    "fing_ring_ik_R": "fing_ring_hinge_R",
+    "fing_lit_hinge_L": "master_pivot",
+    "fing_lit_ik_L": "fing_lit_hinge_L",
+    "fing_lit_hinge_R": "master_pivot",
+    "fing_lit_ik_R": "fing_lit_hinge_R",
+    "properties": "master",
+    "properties_head": "properties",
+    "flex_neck_length": "properties_head",
+    "flex_neck_width": "properties_head",
+    "properties_torso": "properties",
+    "flex_chest_width": "properties_torso",
+    "flex_waist_width": "properties_torso",
+    "flex_pelvis_width": "properties_torso",
+    "flex_ribs_width": "properties_torso",
+    "properties_arm_L": "properties",
+    "flex_arm_width_L": "properties_arm_L",
+    "flex_forearm_width_L": "properties_arm_L",
+    "flex_arm_length_L": "properties_arm_L",
+    "flex_forearm_length_L": "properties_arm_L",
+    "flex_hand_scale_L": "properties_arm_L",
+    "properties_arm_R": "properties",
+    "flex_arm_width_R": "properties_arm_R",
+    "flex_forearm_width_R": "properties_arm_R",
+    "flex_arm_length_R": "properties_arm_R",
+    "flex_forearm_length_R": "properties_arm_R",
+    "flex_hand_scale_R": "properties_arm_R",
+    "properties_leg_R": "properties",
+    "flex_thigh_width_R": "properties_leg_R",
+    "flex_thigh_length_R": "properties_leg_R",
+    "flex_shin_length_R": "properties_leg_R",
+    "flex_shin_width_R": "properties_leg_R",
+    "flex_foot_scale_R": "properties_leg_R",
+    "properties_leg_L": "properties",
+    "flex_thigh_width_L": "properties_leg_L",
+    "flex_thigh_length_L": "properties_leg_L",
+    "flex_shin_length_L": "properties_leg_L",
+    "flex_shin_width_L": "properties_leg_L",
+    "flex_foot_scale_L": "properties_leg_L"
+   },
+   "max_depth": 25
+  }
+ },
+ "meshes": {
+  "Classic Hair": {
+   "shape_keys": 0,
+   "verts": 1108,
+   "exportable": true
+  },
+  "cs_accessory": {
+   "shape_keys": 0,
+   "verts": 8,
+   "exportable": true
+  },
+  "cs_ankle_str_L": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_arm_fk_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_arm_fk_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_arm_ik_L": {
+   "shape_keys": 0,
+   "verts": 44,
+   "exportable": true
+  },
+  "cs_arm_ik_R": {
+   "shape_keys": 0,
+   "verts": 44,
+   "exportable": true
+  },
+  "cs_arm_scale_L": {
+   "shape_keys": 0,
+   "verts": 8,
+   "exportable": true
+  },
+  "cs_arm_scale_R": {
+   "shape_keys": 0,
+   "verts": 8,
+   "exportable": true
+  },
+  "cs_arm_toon_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_arm_toon_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_belly_ctrl": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_breath": {
+   "shape_keys": 0,
+   "verts": 30,
+   "exportable": true
+  },
+  "cs_brow_ctrl_1_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_brow_ctrl_1_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_brow_ctrl_2_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_brow_ctrl_2_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_brow_ctrl_3_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_brow_ctrl_3_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_brow_ctrl_4_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_brow_ctrl_4_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_brow_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 26,
+   "exportable": true
+  },
+  "cs_brow_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 26,
+   "exportable": true
+  },
+  "cs_butt_ctrl": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_buttock_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_calf_fk_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_calf_fk_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_calf_ik_L": {
+   "shape_keys": 0,
+   "verts": 44,
+   "exportable": true
+  },
+  "cs_calf_ik_R": {
+   "shape_keys": 0,
+   "verts": 44,
+   "exportable": true
+  },
+  "cs_calf_toon_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_calf_toon_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_cheek_ctrl_1_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_cheek_ctrl_1_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_cheek_ctrl_2_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_cheek_ctrl_2_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_cheek_ctrl_2_str_L": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_cheek_ctrl_3_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_cheek_ctrl_3_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_cheek_ctrl_4_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_cheek_ctrl_4_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_cheek_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 28,
+   "exportable": true
+  },
+  "cs_cheek_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 28,
+   "exportable": true
+  },
+  "cs_chest_ik_ctrl": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_chin_ctrl": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_chin_ctrl_1_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_chin_ctrl_1_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_chin_ctrl_2_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_chin_ctrl_2_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_chin_ctrl_3_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_chin_ctrl_3_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_chin_ctrl_mid": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_clavi_str_L": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_clavi_toon_L": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_clavi_toon_R": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_clit": {
+   "shape_keys": 0,
+   "verts": 34,
+   "exportable": true
+  },
+  "cs_clithood": {
+   "shape_keys": 0,
+   "verts": 34,
+   "exportable": true
+  },
+  "cs_cuff_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_ear_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_ear_low_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_ear_low_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_ear_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_ear_up_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_ear_up_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_elbow_line_L": {
+   "shape_keys": 0,
+   "verts": 2,
+   "exportable": true
+  },
+  "cs_elbow_line_R": {
+   "shape_keys": 0,
+   "verts": 2,
+   "exportable": true
+  },
+  "cs_elbow_pole_str_L": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_elbow_toon_L": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_elbow_toon_R": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_eye_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 36,
+   "exportable": true
+  },
+  "cs_eye_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 36,
+   "exportable": true
+  },
+  "cs_eyeglasses_free": {
+   "shape_keys": 0,
+   "verts": 36,
+   "exportable": true
+  },
+  "cs_eyeglasses_mstr": {
+   "shape_keys": 0,
+   "verts": 36,
+   "exportable": true
+  },
+  "cs_eyelid_ctrl_in_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_eyelid_ctrl_in_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_eyelid_ctrl_out_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_eyelid_ctrl_out_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_eyelid_low_ctrl_1_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_eyelid_low_ctrl_1_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_eyelid_low_ctrl_2_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_eyelid_low_ctrl_2_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_eyelid_low_ctrl_3_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_eyelid_low_ctrl_3_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_eyelid_low_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 28,
+   "exportable": true
+  },
+  "cs_eyelid_up_ctrl_1_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_eyelid_up_ctrl_1_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_eyelid_up_ctrl_2_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_eyelid_up_ctrl_2_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_eyelid_up_ctrl_3_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_eyelid_up_ctrl_3_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_eyelid_up_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 28,
+   "exportable": true
+  },
+  "cs_eyelid_up_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 28,
+   "exportable": true
+  },
+  "cs_face_mstr_str": {
+   "shape_keys": 0,
+   "verts": 44,
+   "exportable": true
+  },
+  "cs_face_toon_low": {
+   "shape_keys": 0,
+   "verts": 18,
+   "exportable": true
+  },
+  "cs_face_toon_mid": {
+   "shape_keys": 0,
+   "verts": 9,
+   "exportable": true
+  },
+  "cs_face_toon_up": {
+   "shape_keys": 0,
+   "verts": 9,
+   "exportable": true
+  },
+  "cs_fing_ind_2_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_ind_2_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_ind_3_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_ind_3_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_ind_4_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_ind_4_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_ind_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_ind_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_ind_str_4_L": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_fing_ind_str_5_L": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_fing_lit_2_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_lit_2_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_lit_3_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_lit_3_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_lit_4_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_lit_4_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_lit_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_lit_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_mid_2_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_mid_2_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_mid_3_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_mid_3_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_mid_4_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_mid_4_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_mid_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_mid_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_ring_2_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_ring_2_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_ring_3_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_ring_3_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_ring_4_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_ring_4_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_ring_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_ring_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_spread_L": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_fing_spread_R": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_fing_thumb_1_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_thumb_1_L.001": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_thumb_1_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_thumb_1_R.001": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_thumb_2_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_thumb_2_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_thumb_3_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_thumb_3_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_thumb_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_thumb_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_fing_thumb_ik_L": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_fing_thumb_str_3_L": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_floor_L": {
+   "shape_keys": 0,
+   "verts": 154,
+   "exportable": true
+  },
+  "cs_floor_R": {
+   "shape_keys": 0,
+   "verts": 154,
+   "exportable": true
+  },
+  "cs_foot_fk_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_foot_fk_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_foot_ik_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 26,
+   "exportable": true
+  },
+  "cs_foot_ik_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 26,
+   "exportable": true
+  },
+  "cs_foot_roll_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 27,
+   "exportable": true
+  },
+  "cs_foot_roll_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 27,
+   "exportable": true
+  },
+  "cs_foot_str_L": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_foot_toon_L": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_foot_toon_R": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_forearm_fk_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_forearm_fk_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_forearm_ik_L": {
+   "shape_keys": 0,
+   "verts": 44,
+   "exportable": true
+  },
+  "cs_forearm_ik_R": {
+   "shape_keys": 0,
+   "verts": 44,
+   "exportable": true
+  },
+  "cs_forearm_toon_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_forearm_toon_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_frown_ctrl": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_frown_ctrl_mstr": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_hand_accessory_L": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_hand_close_L": {
+   "shape_keys": 0,
+   "verts": 30,
+   "exportable": true
+  },
+  "cs_hand_close_R": {
+   "shape_keys": 0,
+   "verts": 30,
+   "exportable": true
+  },
+  "cs_hand_fk_L": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_hand_fk_R": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_hand_ik_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_hand_ik_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_hand_ik_pivot_point_L": {
+   "shape_keys": 0,
+   "verts": 36,
+   "exportable": true
+  },
+  "cs_hand_ik_pivot_point_R": {
+   "shape_keys": 0,
+   "verts": 36,
+   "exportable": true
+  },
+  "cs_hand_str_L": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_hand_toon_L": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_hand_toon_R": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_hat_free": {
+   "shape_keys": 0,
+   "verts": 36,
+   "exportable": true
+  },
+  "cs_hat_mstr": {
+   "shape_keys": 0,
+   "verts": 36,
+   "exportable": true
+  },
+  "cs_head_fk": {
+   "shape_keys": 0,
+   "verts": 30,
+   "exportable": true
+  },
+  "cs_head_ik_ctrl": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_head_mid_1_str": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_head_mid_2_str": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_head_mid_ctrl": {
+   "shape_keys": 0,
+   "verts": 9,
+   "exportable": true
+  },
+  "cs_head_str": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_head_toon": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_head_top_ctrl": {
+   "shape_keys": 0,
+   "verts": 9,
+   "exportable": true
+  },
+  "cs_iris_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_iris_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_knee_line_L": {
+   "shape_keys": 0,
+   "verts": 2,
+   "exportable": true
+  },
+  "cs_knee_line_R": {
+   "shape_keys": 0,
+   "verts": 2,
+   "exportable": true
+  },
+  "cs_knee_pole_str_L": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_knee_toon_L": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_knee_toon_R": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_labia_L": {
+   "shape_keys": 0,
+   "verts": 34,
+   "exportable": true
+  },
+  "cs_labia_R": {
+   "shape_keys": 0,
+   "verts": 34,
+   "exportable": true
+  },
+  "cs_lattice_brow_L": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_lattice_brow_R": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_lattice_eye_L": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_lattice_eye_R": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_leg_scale_L": {
+   "shape_keys": 0,
+   "verts": 8,
+   "exportable": true
+  },
+  "cs_leg_scale_R": {
+   "shape_keys": 0,
+   "verts": 8,
+   "exportable": true
+  },
+  "cs_lip_low2_ctrl": {
+   "shape_keys": 0,
+   "verts": 9,
+   "exportable": true
+  },
+  "cs_lip_low2_ctrl_1_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_low2_ctrl_1_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_low2_ctrl_2_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_low2_ctrl_2_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_low2_ctrl_3_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_low2_ctrl_3_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_low2_ctrl_mid": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_low3_ctrl": {
+   "shape_keys": 0,
+   "verts": 9,
+   "exportable": true
+  },
+  "cs_lip_low3_ctrl_1_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_low3_ctrl_1_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_low3_ctrl_2_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_low3_ctrl_2_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_low3_ctrl_3_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_low3_ctrl_3_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_low3_ctrl_mid": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_low_ctrl": {
+   "shape_keys": 0,
+   "verts": 9,
+   "exportable": true
+  },
+  "cs_lip_low_ctrl_1_L": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_lip_low_ctrl_1_R": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_lip_low_ctrl_2_L": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_lip_low_ctrl_2_R": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_lip_low_ctrl_3_L": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_lip_low_ctrl_3_R": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_lip_low_ctrl_collision": {
+   "shape_keys": 0,
+   "verts": 9,
+   "exportable": true
+  },
+  "cs_lip_low_ctrl_mid": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_lip_up2_ctrl": {
+   "shape_keys": 0,
+   "verts": 9,
+   "exportable": true
+  },
+  "cs_lip_up2_ctrl_1_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_up2_ctrl_1_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_up2_ctrl_2_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_up2_ctrl_2_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_up2_ctrl_3_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_up2_ctrl_3_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_up2_ctrl_4_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_up2_ctrl_4_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_up2_ctrl_mid": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_up3_ctrl": {
+   "shape_keys": 0,
+   "verts": 9,
+   "exportable": true
+  },
+  "cs_lip_up3_ctrl_1_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_up3_ctrl_1_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_up3_ctrl_2_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_up3_ctrl_2_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_up3_ctrl_3_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_up3_ctrl_3_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_up3_ctrl_4_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_up3_ctrl_4_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_up3_ctrl_mid": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_lip_up_ctrl": {
+   "shape_keys": 0,
+   "verts": 9,
+   "exportable": true
+  },
+  "cs_lip_up_ctrl_1_L": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_lip_up_ctrl_1_R": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_lip_up_ctrl_2_L": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_lip_up_ctrl_2_R": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_lip_up_ctrl_3_L": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_lip_up_ctrl_3_R": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_lip_up_ctrl_4_L": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_lip_up_ctrl_4_R": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_lip_up_ctrl_collision": {
+   "shape_keys": 0,
+   "verts": 9,
+   "exportable": true
+  },
+  "cs_lip_up_ctrl_mid": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_look": {
+   "shape_keys": 0,
+   "verts": 16,
+   "exportable": true
+  },
+  "cs_look_L": {
+   "shape_keys": 0,
+   "verts": 16,
+   "exportable": true
+  },
+  "cs_look_str": {
+   "shape_keys": 0,
+   "verts": 16,
+   "exportable": true
+  },
+  "cs_master": {
+   "shape_keys": 0,
+   "verts": 96,
+   "exportable": true
+  },
+  "cs_master_body": {
+   "shape_keys": 0,
+   "verts": 56,
+   "exportable": true
+  },
+  "cs_master_body_pivot_point": {
+   "shape_keys": 0,
+   "verts": 36,
+   "exportable": true
+  },
+  "cs_master_torso": {
+   "shape_keys": 0,
+   "verts": 56,
+   "exportable": true
+  },
+  "cs_master_torso_pivot_point": {
+   "shape_keys": 0,
+   "verts": 36,
+   "exportable": true
+  },
+  "cs_maxi": {
+   "shape_keys": 0,
+   "verts": 56,
+   "exportable": true
+  },
+  "cs_mouth_corner_L": {
+   "shape_keys": 0,
+   "verts": 28,
+   "exportable": true
+  },
+  "cs_mouth_corner_R": {
+   "shape_keys": 0,
+   "verts": 28,
+   "exportable": true
+  },
+  "cs_mouth_corner_str_R": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_mouth_ctrl": {
+   "shape_keys": 0,
+   "verts": 14,
+   "exportable": true
+  },
+  "cs_mouth_low_ctrl": {
+   "shape_keys": 0,
+   "verts": 28,
+   "exportable": true
+  },
+  "cs_mouth_low_rot": {
+   "shape_keys": 0,
+   "verts": 10,
+   "exportable": true
+  },
+  "cs_mouth_low_str": {
+   "shape_keys": 0,
+   "verts": 11,
+   "exportable": true
+  },
+  "cs_mouth_mstr_ctrl": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_mouth_mstr_str": {
+   "shape_keys": 0,
+   "verts": 44,
+   "exportable": true
+  },
+  "cs_mouth_str": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_mouth_str_ctrl": {
+   "shape_keys": 0,
+   "verts": 18,
+   "exportable": true
+  },
+  "cs_mouth_up_ctrl": {
+   "shape_keys": 0,
+   "verts": 28,
+   "exportable": true
+  },
+  "cs_mouth_up_rot": {
+   "shape_keys": 0,
+   "verts": 10,
+   "exportable": true
+  },
+  "cs_mouth_up_str": {
+   "shape_keys": 0,
+   "verts": 11,
+   "exportable": true
+  },
+  "cs_neck_1_fk": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_neck_1_ik_ctrl": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_neck_2_fk": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_neck_2_ik_ctrl": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_neck_2_toon": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_neck_3_fk": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_neck_3_ik_ctrl": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_neck_3_toon": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_neck_4_toon": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_neck_ctrl_4_str": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_neck_fk_ctrl": {
+   "shape_keys": 0,
+   "verts": 72,
+   "exportable": true
+  },
+  "cs_neck_ik_ctrl": {
+   "shape_keys": 0,
+   "verts": 72,
+   "exportable": true
+  },
+  "cs_neck_pivot_point": {
+   "shape_keys": 0,
+   "verts": 36,
+   "exportable": true
+  },
+  "cs_nose_bridge_1_ctrl": {
+   "shape_keys": 0,
+   "verts": 9,
+   "exportable": true
+  },
+  "cs_nose_bridge_2_ctrl": {
+   "shape_keys": 0,
+   "verts": 9,
+   "exportable": true
+  },
+  "cs_nose_ctrl": {
+   "shape_keys": 0,
+   "verts": 9,
+   "exportable": true
+  },
+  "cs_nose_frown_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_nose_frown_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_nostril_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_nostril_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_palm_bend_fk_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 26,
+   "exportable": true
+  },
+  "cs_palm_bend_fk_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 26,
+   "exportable": true
+  },
+  "cs_palm_bend_ik_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 26,
+   "exportable": true
+  },
+  "cs_palm_bend_ik_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 26,
+   "exportable": true
+  },
+  "cs_pelvis_ctrl": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_pelvis_ctrl_str": {
+   "shape_keys": 0,
+   "verts": 36,
+   "exportable": true
+  },
+  "cs_pelvis_inv": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_pelvis_str": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_pelvis_toon": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_pelvis_toon_L": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_pelvis_toon_R": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_penis": {
+   "shape_keys": 0,
+   "verts": 64,
+   "exportable": true
+  },
+  "cs_peripneum": {
+   "shape_keys": 0,
+   "verts": 34,
+   "exportable": true
+  },
+  "cs_properties": {
+   "shape_keys": 0,
+   "verts": 56,
+   "exportable": true
+  },
+  "cs_properties_arm_L": {
+   "shape_keys": 0,
+   "verts": 27,
+   "exportable": true
+  },
+  "cs_properties_arm_R": {
+   "shape_keys": 0,
+   "verts": 27,
+   "exportable": true
+  },
+  "cs_properties_head": {
+   "shape_keys": 0,
+   "verts": 12,
+   "exportable": true
+  },
+  "cs_properties_leg_L": {
+   "shape_keys": 0,
+   "verts": 22,
+   "exportable": true
+  },
+  "cs_properties_leg_R": {
+   "shape_keys": 0,
+   "verts": 22,
+   "exportable": true
+  },
+  "cs_properties_torso": {
+   "shape_keys": 0,
+   "verts": 16,
+   "exportable": true
+  },
+  "cs_pupil_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_pupil_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_shoulder_L": {
+   "shape_keys": 0,
+   "verts": 26,
+   "exportable": true
+  },
+  "cs_shoulder_R": {
+   "shape_keys": 0,
+   "verts": 26,
+   "exportable": true
+  },
+  "cs_shoulder_rot_L": {
+   "shape_keys": 0,
+   "verts": 26,
+   "exportable": true
+  },
+  "cs_shoulder_rot_R": {
+   "shape_keys": 0,
+   "verts": 26,
+   "exportable": true
+  },
+  "cs_shoulder_str_L": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_sleeve_up_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_sole_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 28,
+   "exportable": true
+  },
+  "cs_sole_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 28,
+   "exportable": true
+  },
+  "cs_sole_pivot_point_L": {
+   "shape_keys": 0,
+   "verts": 36,
+   "exportable": true
+  },
+  "cs_sole_pivot_point_R": {
+   "shape_keys": 0,
+   "verts": 36,
+   "exportable": true
+  },
+  "cs_spine_1_fk": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_spine_1_ik": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_spine_1_inv": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_spine_1_toon": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_spine_2_fk": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_spine_2_ik_ctrl": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_spine_2_inv": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_spine_2_toon": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_spine_3_fk": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_spine_3_ik_ctrl": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_spine_3_inv": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_spine_3_inv_ctrl": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_spine_3_toon": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_spine_4_ik_ctrl": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_spine_4_toon": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_spine_ctrl_2_str": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_str_1": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_teeth_low": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_teeth_low_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_teeth_low_ctrl_mid": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_teeth_low_ctrl_mid_L": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_teeth_low_ctrl_mid_R": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_teeth_low_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_teeth_up": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_teeth_up_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_teeth_up_ctrl_mid": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_teeth_up_ctrl_mid_L": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_teeth_up_ctrl_mid_R": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_teeth_up_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_teeth_up_str": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_thigh_fk_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_thigh_fk_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_thigh_ik_L": {
+   "shape_keys": 0,
+   "verts": 44,
+   "exportable": true
+  },
+  "cs_thigh_ik_R": {
+   "shape_keys": 0,
+   "verts": 44,
+   "exportable": true
+  },
+  "cs_thigh_rot_L": {
+   "shape_keys": 0,
+   "verts": 26,
+   "exportable": true
+  },
+  "cs_thigh_rot_R": {
+   "shape_keys": 0,
+   "verts": 26,
+   "exportable": true
+  },
+  "cs_thigh_toon_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_thigh_toon_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_timer_adjust": {
+   "shape_keys": 0,
+   "verts": 27,
+   "exportable": true
+  },
+  "cs_toe_1_fk_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toe_1_fk_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toe_2_fk_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toe_2_fk_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toe_big_2_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toe_big_3_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toe_big_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toe_big_ik_L": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_toe_big_str_2_L": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_toe_fourth_2_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toe_fourth_3_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toe_fourth_4_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toe_fourth_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toe_fourth_ik_L": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_toe_fourth_str_3_L": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_toe_ind_2_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toe_ind_3_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toe_ind_4_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toe_ind_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toe_ind_ik_L": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_toe_ind_str_3_L": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_toe_lit_2_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toe_lit_3_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toe_lit_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toe_lit_ik_L": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_toe_mid_2_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toe_mid_3_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toe_mid_4_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toe_mid_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toe_mid_ik_L": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_toe_roll_1_L": {
+   "shape_keys": 0,
+   "verts": 27,
+   "exportable": true
+  },
+  "cs_toe_roll_1_R": {
+   "shape_keys": 0,
+   "verts": 27,
+   "exportable": true
+  },
+  "cs_toe_roll_2_L": {
+   "shape_keys": 0,
+   "verts": 27,
+   "exportable": true
+  },
+  "cs_toe_roll_2_R": {
+   "shape_keys": 0,
+   "verts": 27,
+   "exportable": true
+  },
+  "cs_toe_str_1_L": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_toe_str_2_L": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_toes_ik_ctrl_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toes_ik_ctrl_mid_L": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toes_ik_ctrl_mid_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_toes_ik_ctrl_R": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_tongue_1_fk": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_tongue_1_ik": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_tongue_2_fk": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": true
+  },
+  "cs_tongue_2_ik": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_tongue_3_ik": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_tongue_mstr": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": true
+  },
+  "cs_tongue_str": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "cs_toon_eye_in_L": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_toon_eye_in_R": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_toon_eye_low_L": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_toon_eye_low_R": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_toon_eye_out_L": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_toon_eye_out_R": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_toon_eye_up_L": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_toon_eye_up_R": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": true
+  },
+  "cs_torso_ctrl_inv_str": {
+   "shape_keys": 0,
+   "verts": 36,
+   "exportable": true
+  },
+  "cs_torso_ctrl_str": {
+   "shape_keys": 0,
+   "verts": 36,
+   "exportable": true
+  },
+  "cs_torso_fk_ctrl": {
+   "shape_keys": 0,
+   "verts": 72,
+   "exportable": true
+  },
+  "cs_torso_ik_ctrl": {
+   "shape_keys": 0,
+   "verts": 72,
+   "exportable": true
+  },
+  "cs_torso_inv_ctrl": {
+   "shape_keys": 0,
+   "verts": 72,
+   "exportable": true
+  },
+  "cs_torso_pivot_point": {
+   "shape_keys": 0,
+   "verts": 32,
+   "exportable": true
+  },
+  "cs_uvula": {
+   "shape_keys": 0,
+   "verts": 8,
+   "exportable": true
+  },
+  "cs_vagina_open": {
+   "shape_keys": 0,
+   "verts": 64,
+   "exportable": true
+  },
+  "cs_watch": {
+   "shape_keys": 0,
+   "verts": 72,
+   "exportable": true
+  },
+  "cs_watch_mstr": {
+   "shape_keys": 0,
+   "verts": 34,
+   "exportable": true
+  },
+  "cs_wrist_str_L": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": true
+  },
+  "eyebrows": {
+   "shape_keys": 0,
+   "verts": 246,
+   "exportable": true
+  },
+  "eyes": {
+   "shape_keys": 0,
+   "verts": 194,
+   "exportable": true
+  },
+  "eyes shadow": {
+   "shape_keys": 0,
+   "verts": 92,
+   "exportable": true
+  },
+  "Head Band": {
+   "shape_keys": 0,
+   "verts": 289,
+   "exportable": true
+  },
+  "Mouth": {
+   "shape_keys": 0,
+   "verts": 2220,
+   "exportable": true
+  },
+  "Zarya Body": {
+   "shape_keys": 96,
+   "verts": 14215,
+   "exportable": true
+  }
+ },
+ "source_blend": "/home/runner/work/XXXSL/XXXSL/work/zarya_prepped.blend",
+ "materials": {
+  "hair": {
+   "image": "zarya_hair_D.tif",
+   "normal": "zarya_hair_N.tif",
+   "alpha": "zarya_hair_D.tif",
+   "images": [
+    "zarya_hair_D.tif",
+    "zarya_hair_N.tif",
+    "zarya_hair_R.tif"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "zarya_hair_D.tif",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "zarya_hair_AO.tif",
+    "zarya_hair_D.tif",
+    "zarya_hair_N.tif",
+    "zarya_hair_R.tif",
+    "zarya_hair_tangent.tif"
+   ],
+   "faces": 1135
+  },
+  "eyelashes.001": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 201
+  },
+  "C53B2DDF66D26FD1": {
+   "image": "zarya_eye_D.tif",
+   "normal": "zarya_eye_N.tif",
+   "alpha": null,
+   "images": [
+    "zarya_eye_D.tif",
+    "zarya_eye_N.tif"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "zarya_eye_D.tif",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "zarya_eye_D.tif",
+    "zarya_eye_N.tif"
+   ],
+   "faces": 352
+  },
+  "8CC71FE6CCA402D4": {
+   "image": "0000000027EB",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "0000000027EB"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "0000000027EB",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "0000000027EB",
+    "0000000027EC"
+   ],
+   "faces": 54
+  },
+  "Totally 80's Head Band": {
+   "image": "000000009993",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "000000009993"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "000000009993",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "000000009991",
+    "000000009993",
+    "000000009994",
+    "000000009995",
+    "00000000C511",
+    "00000000C512"
+   ],
+   "faces": 578
+  },
+  "Teeth-1": {
+   "image": "mouth_D.jpg",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "mouth_D.jpg"
+   ],
+   "blend_partners": [
+    "mouth_B.jpg"
+   ],
+   "diffuse_pick": "mouth_D.jpg",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "mouth_B.jpg",
+    "mouth_D.jpg"
+   ],
+   "faces": 1080
+  },
+  "Mouth-1": {
+   "image": "mouth_D.jpg",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "mouth_D.jpg"
+   ],
+   "blend_partners": [
+    "mouth_B.jpg"
+   ],
+   "diffuse_pick": "mouth_D.jpg",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "mouth_B.jpg",
+    "mouth_D.jpg"
+   ],
+   "faces": 944
+  },
+  "Face": {
+   "image": "zarya_D_1001.png",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "zarya_D_1001.png",
+    "zarya_R_1001.png"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "zarya_D_1001.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "old_zarya_D_02_1001.png",
+    "zarya_D_1001.png",
+    "zarya_R_1001.png"
+   ],
+   "faces": 1770
+  },
+  "Torso": {
+   "image": "zarya_D_1002.png",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "zarya_D_1002.png",
+    "zarya_R_1002.jpg"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "zarya_D_1002.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "tattoos_A.tif",
+    "zarya_D_1002.png",
+    "zarya_R_1002.jpg"
+   ],
+   "faces": 2626
+  },
+  "Legs": {
+   "image": "zarya_D_1003.png",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "zarya_D_1003.png",
+    "zarya_R_1003.jpg"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "zarya_D_1003.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "zarya_D_1003.png",
+    "zarya_R_1003.jpg"
+   ],
+   "faces": 3782
+  },
+  "Arms": {
+   "image": "zarya_D_1004.png",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "zarya_D_1004.png",
+    "zarya_R_1004.jpg"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "zarya_D_1004.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Victoria8ArmsB_1004.jpg",
+    "tattoos_A.tif",
+    "zarya_D_1004.png",
+    "zarya_R_1004.jpg"
+   ],
+   "faces": 4446
+  },
+  "Genitalia": {
+   "image": "zarya_D_1005.png",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "zarya_D_1005.png",
+    "zarya_R_1005.jpg"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "zarya_D_1005.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "zarya_D_1005.png",
+    "zarya_R_1005.jpg"
+   ],
+   "faces": 718
+  },
+  "Dick": {
+   "image": "zarya_D_1006.png",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "zarya_D_1006.png"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "zarya_D_1006.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "zarya_D_1006.png"
+   ],
+   "faces": 995
+  }
+ },
+ "blend_partners": [
+  "mouth_B.jpg"
+ ],
+ "images": {
+  "000000000460": {
+   "size": [
+    8,
+    8
+   ],
+   "filepath": "000000000460.tif"
+  },
+  "000000000460.001": {
+   "size": [
+    8,
+    8
+   ],
+   "filepath": "000000000460.tif"
+  },
+  "0000000027EB": {
+   "size": [
+    32,
+    32
+   ],
+   "filepath": "0000000027EB.tif"
+  },
+  "0000000027EC": {
+   "size": [
+    32,
+    32
+   ],
+   "filepath": "0000000027EC.tif"
+  },
+  "00000000833E": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "00000000833E.tif"
+  },
+  "000000008340": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "000000008340.tif"
+  },
+  "000000008341": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "000000008341.tif"
+  },
+  "000000008342": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "000000008342.tif"
+  },
+  "000000008343": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "000000008343.tif"
+  },
+  "000000008344": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "000000008344.tif"
+  },
+  "000000008345": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "000000008345.tif"
+  },
+  "000000008346": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "000000008346.tif"
+  },
+  "000000008347": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "000000008347.tif"
+  },
+  "000000009991": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "000000009991.tif"
+  },
+  "000000009993": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "000000009993.tif"
+  },
+  "000000009994": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "000000009994.tif"
+  },
+  "000000009995": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "000000009995.tif"
+  },
+  "000000009996": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "000000009996.tif"
+  },
+  "000000009997": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "000000009997.tif"
+  },
+  "000000009998": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "000000009998.tif"
+  },
+  "000000009999": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "000000009999.tif"
+  },
+  "00000000999A": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "00000000999A.tif"
+  },
+  "00000000C511": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "00000000C511.tif"
+  },
+  "00000000C512": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "00000000C512.tif"
+  },
+  "00000002EB0E": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "00000002EB0E.tif"
+  },
+  "00000002EB10": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "00000002EB10.tif"
+  },
+  "00000002EB11": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "00000002EB11.tif"
+  },
+  "00000002EB12": {
+   "size": [
+    256,
+    256
+   ],
+   "filepath": "00000002EB12.tif"
+  },
+  "00000002EB13": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "00000002EB13.tif"
+  },
+  "00000002EB14": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "00000002EB14.tif"
+  },
+  "00000002EB15": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "00000002EB15.tif"
+  },
+  "00000002EB16": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "00000002EB16.tif"
+  },
+  "00000002EB17": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "00000002EB17.tif"
+  },
+  "00000002F37D": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "00000002F37D.tif"
+  },
+  "leotard": {
+   "size": [
+    0,
+    0
+   ],
+   "filepath": "leotard.png"
+  },
+  "mouth_B.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "mouth_B.jpg"
+  },
+  "mouth_D.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "mouth_D.jpg"
+  },
+  "old_zarya_D_02_1001.png": {
+   "size": [
+    563,
+    416
+   ],
+   "filepath": "old_zarya_D_02_1001.png"
+  },
+  "Render Result": {
+   "size": [
+    0,
+    0
+   ],
+   "filepath": ""
+  },
+  "tattoos_A.tif": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "tattoos_A.tif"
+  },
+  "Victoria8ArmsB_1004.jpg": {
+   "size": [
+    0,
+    0
+   ],
+   "filepath": "Victoria8ArmsB_1004.jpg"
+  },
+  "zarya_D_1001.png": {
+   "size": [
+    1126,
+    832
+   ],
+   "filepath": "zarya_D_1001.png"
+  },
+  "zarya_D_1002.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "zarya_D_1002.png"
+  },
+  "zarya_D_1003.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "zarya_D_1003.png"
+  },
+  "zarya_D_1004.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "zarya_D_1004.png"
+  },
+  "zarya_D_1005.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "zarya_D_1005.png"
+  },
+  "zarya_D_1006.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "zarya_D_1006.png"
+  },
+  "zarya_eye_D.tif": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "zarya_eye_D.tif"
+  },
+  "zarya_eye_N.tif": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "zarya_eye_N.tif"
+  },
+  "zarya_hair_AO.tif": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "zarya_hair_AO.tif"
+  },
+  "zarya_hair_D.tif": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "zarya_hair_D.tif"
+  },
+  "zarya_hair_N.tif": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "zarya_hair_N.tif"
+  },
+  "zarya_hair_R.tif": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "zarya_hair_R.tif"
+  },
+  "zarya_hair_tangent.tif": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "zarya_hair_tangent.tif"
+  },
+  "zarya_R_1001.png": {
+   "size": [
+    1126,
+    832
+   ],
+   "filepath": "zarya_R_1001.png"
+  },
+  "zarya_R_1002.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "zarya_R_1002.jpg"
+  },
+  "zarya_R_1003.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "zarya_R_1003.jpg"
+  },
+  "zarya_R_1004.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "zarya_R_1004.jpg"
+  },
+  "zarya_R_1005.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "zarya_R_1005.jpg"
+  }
+ },
+ "excluded_meshes": [],
+ "glb_bytes": 90785932,
+ "preset": "XXXSL locked no-loss glTF export preset"
+}

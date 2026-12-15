@@ -2009,50 +2009,10 @@ def apply_skin_pbr(mat, tree, principleds, entry):
 
 
 
-SKIN_DIFFUSE_ONLY_UNLINK = ("Normal", "Coat Normal",
-                            "Roughness", "Metallic")
-
-
-def apply_skin_diffuse_only(mat, tree, principleds, entry):
-    """FIX 31 diagnostic: skin diffuse only.
-
-    Solo #14 rendered the NEW GLB (853,626,124 B, identity
-    verified, COLOR_0 removed) byte-identical mottled, so
-    COLOR_0/UV/alpha/PBR scalars are exonerated. Remaining
-    textured inputs on the prep-wired Principled: Normal
-    and Roughness/Metallic (glTF normalTexture +
-    metallicRoughnessTexture). Unlink them in the working
-    copy only, loud; diffuse/Base Color, Alpha and PBR
-    scalars stay (Roughness scalar sane skin value,
-    Metallic 0). If solo comes back clean, normal/
-    roughness was the cause and gets restored correctly;
-    if still mottled, diffuse sampling itself is named.
-    Source never saved."""
-    for pr in principleds:
-        unlinked = []
-        for slot in SKIN_DIFFUSE_ONLY_UNLINK:
-            inp = pr.inputs.get(slot) \
-                if hasattr(pr.inputs, "get") else None
-            if inp is not None and inp.links:
-                src = inp.links[0].from_node
-                for link in list(inp.links):
-                    tree.links.remove(link)
-                unlinked.append("%s<-%s" % (
-                    slot, getattr(src, "name", "?")))
-        for slot, value in (("Roughness",
-                             SKIN_ROUGHNESS_SCALAR),
-                            ("Metallic", 0.0)):
-            inp = pr.inputs.get(slot) \
-                if hasattr(pr.inputs, "get") else None
-            if inp is not None and not inp.links:
-                inp.default_value = value
-        print("PREP-SKIN31 %s: diffuse-only unlinked=%s "
-              "roughness_scalar=%r metallic=0.0 (FIX 31)"
-              % (mat.name, unlinked, SKIN_ROUGHNESS_SCALAR))
-        entry["repairs"].append(
-            "skin diffuse-only: unlinked %s; diffuse/alpha/"
-            "scalars kept (FIX 31 diagnostic, solo #14 "
-            "identical on new GLB)" % (unlinked or "none",))
+# FIX 33: skin normal/roughness RESTORED. Solo #16 skin
+# clean proved cage overlay was cause, not PBR textures;
+# FIX 31 diffuse-only diagnostic removed, FIX 24 PBR caps
+# (apply_skin_pbr) stay.
 
 
 def find_multi_uv_layer(layer_names):
@@ -2362,31 +2322,36 @@ PROXY_MESH_RE = re.compile(
 
 def proxy_removal_reason(name, hide_render, slot_names,
                          faces):
-    """Pure (FIX 32): why a mesh object must not export,
-    or None to keep. Solo #15 diffuse-only still mottled
-    and ArmsD stats are all-skin (no white), so the white
-    patches are an overlay mesh: Shadowheart Body
-    Collision Cage (Genesis9.002, hide_render=True, no
-    material) exports anyway (locked preset has no
-    use_renderable) and Godot renders it default-white
-    z-fighting over the body. Physics proxies likewise
-    material-None. Visible materialed meshes keep."""
-    if hide_render:
-        return "hide_render=True"
-    if faces and not any(slot_names or []) and \
-            PROXY_MESH_RE.search(name or ""):
-        return "material-None proxy/cage/physics"
+    """Pure (FIX 33, narrowing FIX 32): why a mesh object
+    must not export, or None to keep. Solo #16 skin CLEAN
+    proved the overlay was Shadowheart Body Collision
+    Cage (Genesis9.002, hide_render=True, material None)
+    rendering default-white over the body -- but FIX 32
+    also deleted hide_render MATERIALED outfit meshes,
+    so solo #16 came back nude, outfit gone. Remove ONLY
+    material-None cage/collision/physics/proxy meshes, or
+    hide_render + material-None meshes. Materialed meshes
+    keep even when hide_render=True: outfit variants and
+    the hair keeper (duplicate-hair keeper logic runs
+    before this and already deleted non-keepers)."""
+    if faces and not any(slot_names or []):
+        if hide_render:
+            return "hide_render+material-None"
+        if PROXY_MESH_RE.search(name or ""):
+            return "material-None proxy/cage/physics"
     return None
 
 
 def remove_hidden_proxy_meshes(report):
-    """FIX 32: delete hide_render / material-None proxy
-    mesh OBJECTS in the working copy only (datablock
-    kept fake user, children reparented, source never
-    saved). Loud PREP-MESH32 census of every removal
-    plus kept count."""
+    """FIX 33: delete material-None cage/proxy mesh
+    OBJECTS in the working copy only (datablock kept
+    fake user, children reparented, source never saved).
+    Materialed hide_render outfit/hair-keeper meshes KEEP
+    (solo #16 outfit loss). Loud PREP-MESH33 census of
+    every removal plus kept hidden-materialed names."""
     report["proxy_meshes_removed"] = []
     kept = 0
+    kept_hidden_materialed = []
     for ob in list(bpy.data.objects):
         if getattr(ob, "type", "") != "MESH":
             continue
@@ -2398,6 +2363,8 @@ def remove_hidden_proxy_meshes(report):
             faces)
         if reason is None:
             kept += 1
+            if ob.hide_render and any(slot_names):
+                kept_hidden_materialed.append(ob.name)
             continue
         children = [c.name for c in ob.children]
         for child in list(ob.children):
@@ -2416,10 +2383,14 @@ def remove_hidden_proxy_meshes(report):
                "children_reparented": children}
         bpy.data.objects.remove(ob, do_unlink=True)
         report["proxy_meshes_removed"].append(row)
-        print("PREP-MESH32 %s" % row)
-    print("PREP-MESH32 removed=%d kept_mesh_objects=%d "
-          "(working copy only, source untouched; FIX 32)"
-          % (len(report["proxy_meshes_removed"]), kept))
+        print("PREP-MESH33 %s" % row)
+    report["kept_hidden_materialed"] = \
+        kept_hidden_materialed
+    print("PREP-MESH33 removed=%d kept_mesh_objects=%d "
+          "kept_hidden_materialed=%s (working copy only, "
+          "source untouched; FIX 33)"
+          % (len(report["proxy_meshes_removed"]), kept,
+             kept_hidden_materialed))
 
 
 def mesh_census_and_color_fix(report):
@@ -2980,7 +2951,6 @@ def repair_material(mat, report, used=True, faces=None):
     if principleds and skin_material(mat.name):
         apply_skin_uv(mat, tree, principleds, entry)
         apply_skin_pbr(mat, tree, principleds, entry)
-        apply_skin_diffuse_only(mat, tree, principleds, entry)
     if principleds:
         ensure_output_wiring(mat.name, tree, principleds, entry)
         apply_alpha_mask(mat, principleds, entry)

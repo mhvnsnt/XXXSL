@@ -321,14 +321,15 @@ def normal_candidate(diffuse_name, image_names):
 
 ROLE_TOKENS = {
     "roughness": {"r", "rh", "rough", "roughness"},
-    "normal": {"n", "nm", "norm", "normal", "normalmap"},
+    "normal": {"n", "nm", "norm", "normal", "normalmap", "nrrc"},  # FIX 59 SF6 NRRC
     "alpha": {"a", "alpha", "opacity", "transparent",
-              "transparency"},
-    "diffuse": {"d", "d2", "albedo", "basecolor", "base",
-                "diffuse", "color", "colour", "cm"},
+              "transparency", "atos"},  # FIX 59 SF6 ATOS
+    "diffuse": {"d", "d2", "albedo", "albd", "basecolor", "base",
+                "diffuse", "color", "colour", "cm"},  # FIX 59 SF6 ALBD
     "other": {"gloss", "glossiness", "sss", "height", "bump", "displacement", "metallic",
               "metallicity", "metalness", "specular", "specularity",
               "translucency", "ao", "occlusion", "mask", "m", "g", "glossmap", "b",
+              "cmask", "dmask", "dmgmask", "msk", "msk4",  # FIX 59 SF6 masks
               "emission",
               "emissive", "cavity", "thickness", "sheen", "coat",
               "b"},  # FIX 52: _B bump token
@@ -347,6 +348,7 @@ def classify_map_role(name):
     stem = re.sub(r"\.\d+$", "", name or "")  # .001 duplicate
     stem = re.sub(r"\.(png|jpe?g|tga|dds|bmp|webp|tiff?|exr|hdr)$",
                   "", stem, flags=re.I)
+    stem = re.sub(r"\.texout$", "", stem, flags=re.I)  # FIX 59
     stem = re.sub(r"[._]<UDIM>$", "", stem, flags=re.I)
     stem = re.sub(r"[._]1\d{3}$", "", stem)
     tokens = [t for t in re.split(r"[^A-Za-z0-9]+", stem) if t]
@@ -4299,6 +4301,164 @@ def apply_metallic_cap(report):
           % len(unlinked))
 
 
+def pbr_wash_decisions(mat_name, vals):
+    """Pure FIX 59: Cammy solo #32 silver washed outfit/hair
+    with Metallic already capped 0.2 (FIX 38/39) -- remaining
+    wash is specular/coat/sheen extensions (gate dump:
+    KHR_materials_specular+ior on every cloth/hair material,
+    sheen on beret/tights/thong) plus low scalar roughness.
+    Non-metal-named: Specular IOR Level cap 0.5, Coat Weight
+    0, Sheen Weight 0, unlinked Roughness floor 0.55. Linked
+    inputs are unlinked by caller when decision fires (maker
+    chain values have no glTF-faithful carry here)."""
+    if METAL_NAME_RE.search(mat_name or ""):
+        return {}
+    out = {}
+    if vals.get("specular") is None or vals["specular"] > 0.5:
+        out["Specular IOR Level"] = 0.5
+    if vals.get("coat"):
+        out["Coat Weight"] = 0.0
+    if vals.get("sheen"):
+        out["Sheen Weight"] = 0.0
+    if not vals.get("roughness_linked") and \
+            (vals.get("roughness_scalar") or 0) < 0.55:
+        out["Roughness"] = 0.55
+    return out
+
+
+def authored_tint_decision(stats, diffuse_color, mat_name):
+    """Pure FIX 59: SF6 ALBD detail maps can be near-neutral
+    while authored diffuse_color carries the outfit/hair tint
+    (Cammy jacket diffuse_color blue, hair blonde; prep
+    whitened the factor and frame came out silver-grey).
+    Tint only when sampled diffuse is neutral (channel-mean
+    spread <= 0.04) AND diffuse_color is chromatic (spread
+    >= 0.08) or near-black over a bright map. Colored maps
+    and skin keep white factor -- never double-tint."""
+    if not stats or "r_mean" not in stats:
+        return None
+    if SKIN_RE.search(mat_name or ""):
+        return None
+    means = [stats["r_mean"], stats["g_mean"], stats["b_mean"]]
+    if max(means) - min(means) > 0.04:
+        return None
+    dc = [float(x) for x in (diffuse_color or [])[:3]]
+    if len(dc) < 3 or is_flat_grey(dc + [1.0]):
+        return None
+    if max(dc) - min(dc) >= 0.08 or \
+            (max(dc) < 0.05 and sum(means) / 3.0 > 0.35):
+        return tuple(dc) + (1.0,)
+    return None
+
+
+def apply_pbr_wash(report):
+    """FIX 59: specular/coat/sheen/roughness wash caps,
+    packed-mask roughness unlink, mask-as-diffuse solid
+    fallback, neutral-map authored tint. Loud PREP-PBR59 /
+    PREP-SOLID59 / PREP-TINT59 per material."""
+    washed, solids, tints = [], [], []
+    for mat in bpy.data.materials:
+        if not mat.use_nodes or mat.node_tree is None:
+            continue
+        for nd in mat.node_tree.nodes:
+            if nd.type != "BSDF_PRINCIPLED":
+                continue
+            def _val(name):
+                inp = nd.inputs.get(name)
+                if inp is None:
+                    return None, None
+                return inp, (None if inp.links
+                             else float(inp.default_value))
+            rough_inp, rough_val = _val("Roughness")
+            vals = {"roughness_linked": bool(
+                        rough_inp and rough_inp.links),
+                    "roughness_scalar": rough_val}
+            for key, sock_name in (
+                    ("specular", "Specular IOR Level"),
+                    ("coat", "Coat Weight"),
+                    ("sheen", "Sheen Weight")):
+                _inp, vals[key] = _val(sock_name)
+                if _inp is not None and _inp.links:
+                    vals[key] = 1.0  # linked maker chain: cap it
+            for sock_name, value in pbr_wash_decisions(
+                    mat.name, vals).items():
+                inp = nd.inputs.get(sock_name)
+                if inp is None:
+                    continue
+                src = _upstream_images(inp)
+                for link in list(inp.links):
+                    mat.node_tree.links.remove(link)
+                inp.default_value = value
+                washed.append({"material": mat.name,
+                               "input": sock_name, "to": value,
+                               "from_images": src})
+                print("PREP-PBR59 %s: %s -> %r (from %s; "
+                      "FIX 59)" % (mat.name, sock_name, value,
+                                   src or "scalar"))
+            # Packed/mask map wired as Roughness (NRRC/CMASK/
+            # MSK/ATOS channels are not roughness): unlink to
+            # matte scalar; proper roughness maps keep.
+            if rough_inp is not None and rough_inp.links:
+                rimgs = _upstream_images(rough_inp)
+                if rimgs and all(classify_map_role(n) in
+                                 ("normal", "other", "alpha")
+                                 for n in rimgs):
+                    for link in list(rough_inp.links):
+                        mat.node_tree.links.remove(link)
+                    rough_inp.default_value = 0.65
+                    washed.append({"material": mat.name,
+                                   "input": "Roughness",
+                                   "to": 0.65,
+                                   "from_images": rimgs})
+                    print("PREP-PBR59 %s: Roughness unlinked "
+                          "from packed/mask %s -> 0.65 (FIX 59)"
+                          % (mat.name, rimgs))
+            bc = nd.inputs.get("Base Color")
+            if bc is None:
+                continue
+            pick = slot_pick(nd, "Base Color")[0]
+            dc = list(getattr(mat, "diffuse_color", []) or [])
+            if pick and classify_map_role(pick) not in (
+                    "diffuse", "unknown"):
+                # Mask/normal/alpha map rescued or chained as
+                # diffuse (Cammy Beret NRRC, Bikini MSK, Badge
+                # CMASK): no diffuse in tree for this slot --
+                # solid authored color, never a mask picture.
+                color = tuple(float(x) for x in dc[:3]) + (1.0,) \
+                    if len(dc) >= 3 and not is_flat_grey(dc) \
+                    else (1.0, 1.0, 1.0, 1.0)
+                for link in list(bc.links):
+                    mat.node_tree.links.remove(link)
+                bc.default_value = color
+                solids.append({"material": mat.name,
+                               "was": pick, "color": color})
+                print("PREP-SOLID59 %s: base was %s (%s), "
+                      "solid authored %s (FIX 59)"
+                      % (mat.name, pick,
+                         classify_map_role(pick),
+                         [round(c, 4) for c in color]))
+            elif pick:
+                img = bpy.data.images.get(pick)
+                stats = image_pixel_stats(img) if img else None
+                tint = authored_tint_decision(stats, dc, mat.name)
+                if tint:
+                    bc.default_value = tint
+                    tints.append({"material": mat.name,
+                                  "image": pick, "tint": tint,
+                                  "stats": stats})
+                    print("PREP-TINT59 %s: neutral diffuse %s "
+                          "means=%s, authored tint %s (FIX 59)"
+                          % (mat.name, pick,
+                             [stats[k] for k in
+                              ("r_mean", "g_mean", "b_mean")],
+                             [round(c, 4) for c in tint]))
+    report["pbr_wash"] = washed
+    report["solid_fallback"] = solids
+    report["authored_tints"] = tints
+    print("PREP-PBR59 washed=%d solids=%d tints=%d (FIX 59)"
+          % (len(washed), len(solids), len(tints)))
+
+
 def apply_emission_wire(report):
     """FIX 42 (Sojourn TEXTURES MISSING eye emission): an
     emission COLOR map feeding Principled through a maker
@@ -4657,6 +4817,7 @@ def main(argv):
                         used=mat.name in used_mats,
                         faces=faces.get(mat.name, 0))
     apply_metallic_cap(report)
+    apply_pbr_wash(report)
     apply_emission_wire(report)
     # Final recompute (run #14): slots/reach measured fresh
     # after ALL repairs/wiring; self-check reads only this.

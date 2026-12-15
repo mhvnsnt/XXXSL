@@ -896,7 +896,13 @@ def trailing_outfit_variant_plan(objects):
         if len(visible) == 1:
             keeper = visible[0]["name"]
         else:
-            keeper = sorted(variants)[0][1]["name"]
+            # FIX 47: variants are (number, dict); duplicate
+            # numbers (Bottom 6 / Bottom 6 (Strapon)) tied and
+            # sorted() compared dicts -> TypeError export #48.
+            # Key on (number, name) only, never the dict.
+            keeper = sorted(
+                variants,
+                key=lambda v: (v[0], v[1]["name"]))[0][1]["name"]
         keepers[cat] = keeper
         for n, o in variants:
             if o["name"] != keeper and o.get("hide_render"):

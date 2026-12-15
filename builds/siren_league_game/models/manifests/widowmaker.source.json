@@ -479,11 +479,6 @@
    "verts": 64,
    "exportable": false
   },
-  "Glasses 1": {
-   "shape_keys": 0,
-   "verts": 5140,
-   "exportable": true
-  },
   "Line": {
    "shape_keys": 0,
    "verts": 2,
@@ -498,11 +493,6 @@
    "shape_keys": 0,
    "verts": 64,
    "exportable": false
-  },
-  "Shoes 1": {
-   "shape_keys": 0,
-   "verts": 8966,
-   "exportable": true
   },
   "tongue": {
    "shape_keys": 0,
@@ -544,16 +534,6 @@
    "verts": 1385,
    "exportable": true
   },
-  "Widow Helmet": {
-   "shape_keys": 0,
-   "verts": 1319,
-   "exportable": true
-  },
-  "Widow Suit 1": {
-   "shape_keys": 5,
-   "verts": 2611,
-   "exportable": true
-  },
   "Widowmaker_Body": {
    "shape_keys": 20,
    "verts": 14787,
@@ -562,59 +542,6 @@
  },
  "source_blend": "/home/runner/work/XXXSL/XXXSL/work/widowmaker_prepped.blend",
  "materials": {
-  "Widowmaker_Lenses": {
-   "image": null,
-   "normal": null,
-   "alpha": null,
-   "images": [],
-   "blend_partners": [],
-   "diffuse_pick": null,
-   "no_diffuse_source": true,
-   "diffuse_evidence": {
-    "tree_images": {},
-    "class": "solid/alpha-only, no diffuse map in source"
-   },
-   "tree_images": [],
-   "faces": 2
-  },
-  "Widowmaker_Frames": {
-   "image": "smsglasses01.jpg",
-   "normal": null,
-   "alpha": null,
-   "images": [
-    "smsglasses01.jpg"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "smsglasses01.jpg",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "smsglasses01.jpg"
-   ],
-   "faces": 5040
-  },
-  "Widowmaker_Shoe": {
-   "image": "shoes1_basecolor",
-   "normal": "shoes1_normal.jpg",
-   "alpha": null,
-   "images": [
-    "shoes1_basecolor",
-    "shoes1_normal.jpg",
-    "shoes1_roughness.jpg"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "shoes1_basecolor",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "shoes1_basecolor",
-    "shoes1_height.jpg",
-    "shoes1_normal.jpg",
-    "shoes1_roughness.jpg",
-    "shoes4_basecolor.jpg"
-   ],
-   "faces": 8348
-  },
   "Widowmaker_Eye": {
    "image": "Widowmaker_Eye_Diffuse.jpg",
    "normal": "BOD-default-eye-N.png.001",
@@ -674,7 +601,7 @@
     "Widowmaker_E1.jpg",
     "Widowmaker_N.jpg"
    ],
-   "faces": 4063
+   "faces": 112
   },
   "Widowmaker_Torso": {
    "image": "Widowmaker_body_D.jpg",
@@ -1347,6 +1274,6 @@
   "cs_viewtarget",
   "tongue"
  ],
- "glb_bytes": 80899552,
+ "glb_bytes": 73012688,
  "preset": "XXXSL locked no-loss glTF export preset"
 }

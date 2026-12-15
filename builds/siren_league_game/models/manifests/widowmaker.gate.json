@@ -2,14 +2,14 @@
  "file": "work/out/widowmaker.glb",
  "failures": [],
  "warnings": [],
- "bytes": 80899552,
+ "bytes": 73012688,
  "joints": 345,
  "max_joint_depth": 17,
- "morph_targets": 25,
- "meshes": 7,
+ "morph_targets": 20,
+ "meshes": 3,
  "source": {
   "bones": 345,
-  "shape_keys": 25,
+  "shape_keys": 20,
   "format": "standard-inventory",
   "excluded_meshes": [
    "Breath",
@@ -48,20 +48,17 @@
   ]
  },
  "textures": {
-  "images": 15,
-  "textures": 19,
-  "materials": 10,
-  "materials_with_basecolor": 9,
-  "referenced_images": 15,
+  "images": 11,
+  "textures": 15,
+  "materials": 7,
+  "materials_with_basecolor": 7,
+  "referenced_images": 11,
   "stub_images": [],
   "status": "CHECKED",
-  "source_images": 12,
+  "source_images": 8,
   "blend_partners": [
    "widowmaker_body_s",
    "widowmaker_hair_g"
-  ],
-  "solid_color_materials": [
-   "widowmaker_lenses"
   ]
  },
  "grey_materials": [],
@@ -71,8 +68,8 @@
  "validator": {
   "ran": true,
   "errors": 0,
-  "warnings": 14,
-  "infos": 8,
+  "warnings": 7,
+  "infos": 4,
   "messages": []
  },
  "verdict": "PASS"

@@ -183,21 +183,63 @@ jobs:
               unzip -q "$ARCHIVE" -d work/textures
               ;;
             *.rar)
-              if ! command -v 7z > /dev/null 2>&1 && \
-                 ! command -v unrar > /dev/null 2>&1; then
-                sudo apt-get update -qq
-                sudo apt-get install -y -qq 7zip || \
-                  sudo apt-get install -y -qq p7zip-full p7zip-rar || \
-                  sudo apt-get install -y -qq unrar
+              # FIX 45: run 49568687673 (Widowmaker) segfaulted in
+              # the runner's preinstalled 7-Zip 16.02 (p7zip, 2016)
+              # extracting Widowmaker_textures.rar — exit 139, and
+              # FIX 40 skipped installing anything because that old
+              # 7z existed. Modern ladder now, old 7z LAST:
+              # bsdtar/libarchive -> unrar -> 7zz (new 7zip) -> 7z.
+              # Missing modern tools install individually (one
+              # unavailable package never blocks the rest); each
+              # tool attempts into a FRESH work/textures and only
+              # exit 0 + >0 files counts, so a crash/partial from
+              # one tool falls through to the next, never passes.
+              if ! command -v bsdtar > /dev/null 2>&1 || \
+                 ! command -v unrar > /dev/null 2>&1 || \
+                 ! command -v 7zz > /dev/null 2>&1; then
+                sudo apt-get update -qq || \
+                  echo "textures rar: apt-get update failed, trying installs anyway"
+                command -v bsdtar > /dev/null 2>&1 || \
+                  sudo apt-get install -y -qq libarchive-tools || \
+                  echo "textures rar: libarchive-tools install failed"
+                command -v unrar > /dev/null 2>&1 || \
+                  sudo apt-get install -y -qq unrar || \
+                  echo "textures rar: unrar install failed"
+                command -v 7zz > /dev/null 2>&1 || \
+                  sudo apt-get install -y -qq 7zip || \
+                  echo "textures rar: 7zip install failed"
               fi
-              if command -v 7z > /dev/null 2>&1; then
-                echo "textures rar extractor: 7z $(7z | head -n2 | tail -n1)"
-                7z x -y "$ARCHIVE" "-o$PWD/work/textures"
-              elif command -v unrar > /dev/null 2>&1; then
-                echo "textures rar extractor: unrar"
-                unrar x -o+ "$ARCHIVE" work/textures/
-              else
-                echo "FAIL: no rar extractor available (7z/unrar install failed) for $ARCHIVE_NAME"
+              RAR_OK=0
+              RAR_TRIED=""
+              for TOOL in bsdtar unrar 7zz 7z; do
+                command -v "$TOOL" > /dev/null 2>&1 || continue
+                case "$TOOL" in
+                  bsdtar) VER="$(bsdtar --version 2>&1 | head -n1 || true)" ;;
+                  unrar)  VER="$(unrar 2>&1 | head -n2 | tail -n1 || true)" ;;
+                  7zz)    VER="$(7zz 2>&1 | head -n2 | tail -n1 || true)" ;;
+                  7z)     VER="$(7z 2>&1 | head -n2 | tail -n1 || true)" ;;
+                esac
+                echo "textures rar extractor trying: $TOOL ($VER)"
+                RAR_TRIED="$RAR_TRIED $TOOL"
+                rm -rf work/textures
+                mkdir -p work/textures
+                RC=0
+                case "$TOOL" in
+                  bsdtar) bsdtar -xf "$ARCHIVE" -C work/textures || RC=$? ;;
+                  unrar)  unrar x -y -o+ "$ARCHIVE" work/textures/ || RC=$? ;;
+                  7zz)    7zz x -y "$ARCHIVE" "-o$PWD/work/textures" || RC=$? ;;
+                  7z)     7z x -y "$ARCHIVE" "-o$PWD/work/textures" || RC=$? ;;
+                esac
+                N="$(find work/textures -type f | wc -l)"
+                if [ "$RC" -eq 0 ] && [ "$N" -gt 0 ]; then
+                  echo "textures rar extractor: $TOOL ($VER) extracted $N files"
+                  RAR_OK=1
+                  break
+                fi
+                echo "textures rar extractor FAILED: $TOOL exit=$RC files=$N — trying next"
+              done
+              if [ "$RAR_OK" -ne 1 ]; then
+                echo "FAIL: no rar extractor succeeded for $ARCHIVE_NAME (tried:$RAR_TRIED)"
                 exit 3
               fi
               ;;

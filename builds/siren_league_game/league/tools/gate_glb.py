@@ -108,6 +108,25 @@ def norm_img(name):
     return n
 
 
+def alpha_merged_image_names(diffuse, alpha):
+    """Exact normalized names of an alpha-merged baseColor
+    image for recorded diffuse+alpha constituents.
+
+    Khronos names it '<diffuse>_<alpha>' (Shadowheart).
+    Cammy export #61: diffuse file is double-extension
+    'esf009_000_02_hair_albd.texout.png'; exporter strips
+    only '.png' from the diffuse constituent before joining,
+    so merged name normalizes to
+    '<diffuse>_texout_<alpha>' while source census strips
+    '.texout' as extension. Accept ONLY those two exact
+    spellings of the recorded pair — wrong diffuse or wrong
+    alpha still FAILs (no prefix/speculative matching)."""
+    if not diffuse or not alpha:
+        return set()
+    return {diffuse + '_' + alpha,
+            diffuse + '_texout_' + alpha}
+
+
 def norm_mat(name):
     """Normalize a material name: pipelines prefix materials with
     'GLB_' - sometimes twice ('GLB_GLB_...' in the shipped fleet);
@@ -717,6 +736,13 @@ def gate(path, source=None, do_validator=True, vreport=None):
                 for want in sorted(tex['images']):
                     if merged.startswith(want + '_'):
                         rest = merged[len(want) + 1:]
+                        # FIX 58: double-extension diffuse
+                        # ('..._albd.texout.png', Cammy #61)
+                        # keeps '_texout' infix in merged name;
+                        # constituent after it must still be an
+                        # exact recorded source image.
+                        if rest.startswith('texout_'):
+                            rest = rest[len('texout_'):]
                         if rest in tex['images']:
                             glb_by_norm.setdefault(want, idx)
                             glb_by_norm.setdefault(rest, idx)
@@ -811,13 +837,17 @@ def gate(path, source=None, do_validator=True, vreport=None):
                             want.get('diffuse_pick')
                             or want['image']) \
                             and not (want.get('alpha') and
-                                     img_name(row['baseColor']) ==
-                                     (want.get('diffuse_pick')
-                                      or want['image']) + '_' +
-                                     want['alpha']):
-                        # '<diffuse>_<alpha>' is the exporter's
-                        # alpha-merged baseColor image: RGB exact
-                        # diffuse, A exact alpha — present, not lost.
+                                     img_name(row['baseColor']) in
+                                     alpha_merged_image_names(
+                                         want.get('diffuse_pick')
+                                         or want['image'],
+                                         want['alpha'])):
+                        # '<diffuse>_<alpha>' (or FIX 58
+                        # '<diffuse>_texout_<alpha>' for
+                        # double-extension diffuse files) is
+                        # the exporter's alpha-merged baseColor
+                        # image: RGB exact diffuse, A exact
+                        # alpha — present, not lost.
                         mat_bad.append(
                             '%s: diffuse is %s, source carries %s'
                             % (mname, img_name(row['baseColor']),

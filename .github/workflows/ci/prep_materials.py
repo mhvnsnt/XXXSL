@@ -2577,6 +2577,65 @@ def skin_generic_color_attrs(attr_rows, mesh_has_skin):
             ("FLOAT_COLOR", "BYTE_COLOR")]
 
 
+def remove_color_attribute_safe(mesh, ca, ob_name=""):
+    """FIX 41 (Sojourn export #41 crash): Blender raises
+    RuntimeError 'Attribute is required and cannot be
+    removed' for some color attributes (active/render or
+    otherwise required), killing prep before any export.
+    Deactivate first (active_color/render_color moved to
+    another attribute or None), then remove. If Blender
+    still refuses, neutralize every value to white
+    (1,1,1,1) in the working copy so the exported
+    COLOR_n multiplies albedo by 1 -- a visual no-op --
+    and report loud. Never crash. Returns outcome:
+    'removed' or 'neutralized-white'."""
+    from array import array as _arr
+    name = getattr(ca, "name", "?")
+    cas = getattr(mesh, "color_attributes", None)
+    if cas is not None:
+        others = [c for c in list(cas)
+                  if getattr(c, "name", None) != name]
+        for prop in ("active_color", "render_color"):
+            try:
+                cur = getattr(cas, prop, None)
+                if cur is not None and \
+                        getattr(cur, "name", None) == name:
+                    setattr(cas, prop,
+                            others[0] if others else None)
+            except Exception:  # noqa: BLE001
+                pass
+    try:
+        if cas is not None and ca in list(cas):
+            cas.remove(ca)
+        else:
+            mesh.attributes.remove(ca)
+        return "removed"
+    except Exception as exc:  # noqa: BLE001
+        print("PREP-MESH41 %s: color attribute %r cannot "
+              "be removed (%r); neutralizing to white in "
+              "working copy (COLOR_n x1.0 no-op; source "
+              "untouched)" % (ob_name, name, exc))
+    try:
+        n = len(ca.data)
+        buf = _arr("f", [1.0]) * (4 * n)
+        for field in ("color", "color_srgb"):
+            try:
+                ca.data.foreach_set(field, buf)
+                break
+            except Exception:  # noqa: BLE001
+                continue
+        try:
+            mesh.update()
+        except Exception:  # noqa: BLE001
+            pass
+    except Exception as exc:  # noqa: BLE001
+        print("PREP-MESH41 %s: color attribute %r "
+              "neutralize failed too (%r); left as "
+              "authored, gate/solo decide"
+              % (ob_name, name, exc))
+    return "neutralized-white"
+
+
 def mesh_census_and_color_fix(report):
     """FIX 29: dump every mesh object (slots, faces per
     slot, hide flags, UV layers, color attributes with
@@ -2628,15 +2687,17 @@ def mesh_census_and_color_fix(report):
                         "decision": decision})
             if decision == "remove-working-copy":
                 ca_name = ca.name
-                mesh.color_attributes.remove(ca)
+                outcome = remove_color_attribute_safe(
+                    mesh, ca, ob.name)
+                cas[-1]["outcome"] = outcome
                 print("PREP-MESH30 %s: color attribute %r "
-                      "REMOVED in working copy (skin mesh=%s "
+                      "%s in working copy (skin mesh=%s "
                       "referenced=%s; exports COLOR_0/COLOR_1 "
                       "on every primitive, Godot multiplies "
                       "into albedo; diffuse textures remain; "
                       "source untouched)"
-                      % (ob.name, ca_name, has_skin,
-                         ca_name in refs))
+                      % (ob.name, ca_name, outcome.upper(),
+                         has_skin, ca_name in refs))
         # FIX 36: generic color attributes (Col class)
         # not listed in color_attributes still export
         # COLOR_n on skin primitives.
@@ -2651,12 +2712,13 @@ def mesh_census_and_color_fix(report):
                 attr_rows, has_skin_mesh):
             attr = mesh.attributes.get(aname)
             if attr is not None:
-                mesh.attributes.remove(attr)
+                outcome = remove_color_attribute_safe(
+                    mesh, attr, ob.name)
                 print("PREP-MESH36 %s: generic color "
-                      "attribute %r REMOVED in working "
+                      "attribute %r %s in working "
                       "copy (skin mesh, exports COLOR_n; "
                       "source untouched)"
-                      % (ob.name, aname))
+                      % (ob.name, aname, outcome.upper()))
         row = {"object": ob.name, "mesh": mesh.name,
                "slots": slot_names, "faces_by_slot": faces,
                "hide_render": bool(ob.hide_render),

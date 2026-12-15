@@ -1,0 +1,1528 @@
+{
+ "armatures": {
+  "Mercy Gun Skeleton": {
+   "bone_count": 9,
+   "bone_parents": {
+    "Root": null,
+    "bone_008B": "Root",
+    "bone_0098": "Root",
+    "bone_00A0": "Root",
+    "bone_009F": "Root",
+    "bone_008D": "Root",
+    "bone_008C": "Root",
+    "bone_0089": "Root",
+    "bone_008A": "Root"
+   },
+   "max_depth": 1
+  },
+  "Mercy Staff Skeleton": {
+   "bone_count": 11,
+   "bone_parents": {
+    "Root": null,
+    "bone_006E": "Root",
+    "bone_006F": "bone_006E",
+    "bone_0069": "Root",
+    "bone_008B": "Root",
+    "bone_0119": "Root",
+    "bone_00C5": "bone_0119",
+    "bone_0158": "bone_0119",
+    "bone_0159": "bone_0119",
+    "bone_009F": "Root",
+    "bone_00A0": "Root"
+   },
+   "max_depth": 2
+  },
+  "Mercy_Rig": {
+   "bone_count": 378,
+   "bone_parents": {
+    "Root": null,
+    "Viewtarget": "Root",
+    "Viewtarget.L": "Viewtarget",
+    "Viewtarget.R": "Viewtarget",
+    "ElbowIK.L": "Root",
+    "ElbowIK.R": "Root",
+    "HandIK.L": "Root",
+    "Hand_OpenClose.L": "HandIK.L",
+    "HandIK.R": "Root",
+    "Hand_OpenClose.R": "HandIK.R",
+    "Torso": "Root",
+    "DEF-spine": "Torso",
+    "abdomenLower": "DEF-spine",
+    "abdomenUpper": "abdomenLower",
+    "chestLower": "abdomenUpper",
+    "chestUpper": "chestLower",
+    "Shoulder.L": "chestUpper",
+    "ArmIK1.L": "Shoulder.L",
+    "lShldrBend": "ArmIK1.L",
+    "lShldrTwist": "ArmIK1.L",
+    "Elbow.L": "ArmIK1.L",
+    "ArmIK2.L": "Elbow.L",
+    "lForearmBend": "ArmIK2.L",
+    "lForearmTwist": "ArmIK2.L",
+    "lHand": "ArmIK2.L",
+    "Thumb1.L": "lHand",
+    "Thumb2.L": "Thumb1.L",
+    "Thumb3.L": "Thumb2.L",
+    "Carpal1.L": "lHand",
+    "Index1.L": "Carpal1.L",
+    "Index2.L": "Index1.L",
+    "Index3.L": "Index2.L",
+    "Carpal2.L": "lHand",
+    "Mid1.L": "Carpal2.L",
+    "Mid2.L": "Mid1.L",
+    "Mid3.L": "Mid2.L",
+    "Carpal3.L": "lHand",
+    "Ring1.L": "Carpal3.L",
+    "Ring2.L": "Ring1.L",
+    "Ring3.L": "Ring2.L",
+    "Carpal4.L": "lHand",
+    "Pinky1.L": "Carpal4.L",
+    "Pinky2.L": "Pinky1.L",
+    "Pinky3.L": "Pinky2.L",
+    "Elbow_control.L": "Elbow.L",
+    "ArmIK1.L.001": "ArmIK1.L",
+    "Shoulder.R": "chestUpper",
+    "ArmIK1.R": "Shoulder.R",
+    "rShldrBend": "ArmIK1.R",
+    "rShldrTwist": "ArmIK1.R",
+    "Elbow.R": "ArmIK1.R",
+    "ArmIK2.R": "Elbow.R",
+    "rForearmBend": "ArmIK2.R",
+    "rForearmTwist": "ArmIK2.R",
+    "rHand": "ArmIK2.R",
+    "Thumb1.R": "rHand",
+    "Thumb2.R": "Thumb1.R",
+    "Thumb3.R": "Thumb2.R",
+    "Carpal1.R": "rHand",
+    "Index1.R": "Carpal1.R",
+    "Index2.R": "Index1.R",
+    "Index3.R": "Index2.R",
+    "Carpal2.R": "rHand",
+    "Mid1.R": "Carpal2.R",
+    "Mid2.R": "Mid1.R",
+    "Mid3.R": "Mid2.R",
+    "Carpal3.R": "rHand",
+    "Ring1.R": "Carpal3.R",
+    "Ring2.R": "Ring1.R",
+    "Ring3.R": "Ring2.R",
+    "Carpal4.R": "rHand",
+    "Pinky1.R": "Carpal4.R",
+    "Pinky2.R": "Pinky1.R",
+    "Pinky3.R": "Pinky2.R",
+    "Elbow_control.R": "Elbow.R",
+    "ArmIK1.R.001": "ArmIK1.R",
+    "neckLower": "chestUpper",
+    "neckUpper": "neckLower",
+    "head": "neckUpper",
+    "upperTeeth": "head",
+    "maxi": "head",
+    "lowerTeeth": "maxi",
+    "tongue01": "maxi",
+    "lowerFaceRig": "maxi",
+    "NasolabialLower.L": "lowerFaceRig",
+    "NasolabialLower.R": "lowerFaceRig",
+    "LipLowerOuter.L": "lowerFaceRig",
+    "LipLowerInner.L": "lowerFaceRig",
+    "LipLowerMiddle": "lowerFaceRig",
+    "LipLowerInner.R": "lowerFaceRig",
+    "LipLowerOuter.R": "lowerFaceRig",
+    "Chin": "lowerFaceRig",
+    "mouth_corner_low.R": "lowerFaceRig",
+    "mouth_corner_low.L": "lowerFaceRig",
+    "MCH-tongue.001": "maxi",
+    "tongue04": "MCH-tongue.001",
+    "MCH-tongue.002": "maxi",
+    "tongue03": "MCH-tongue.002",
+    "tongue_control": "maxi",
+    "tongue_5": "tongue_control",
+    "tongue044": "tongue_5",
+    "tongue033": "tongue044",
+    "tongue022": "tongue033",
+    "tongue011": "tongue022",
+    "MCH-tongue.003": "maxi",
+    "tongue02": "MCH-tongue.003",
+    "mouth_low_ctrl": "maxi",
+    "upperFaceRig": "head",
+    "JawClench.L": "upperFaceRig",
+    "JawClench.R": "upperFaceRig",
+    "JawClench.L.001": "upperFaceRig",
+    "JawClench.R.001": "upperFaceRig",
+    "JawClench.L.002": "upperFaceRig",
+    "JawClench.R.002": "upperFaceRig",
+    "JawClench.R.003": "upperFaceRig",
+    "JawClench.L.003": "upperFaceRig",
+    "NasolabialMouthCorner.R": "upperFaceRig",
+    "CheekLower.R": "upperFaceRig",
+    "CheekLower.L": "upperFaceRig",
+    "NasolabialMouthCorner.L": "upperFaceRig",
+    "LipCorner.R": "upperFaceRig",
+    "LipCorner.L": "upperFaceRig",
+    "mouth_corner.R": "upperFaceRig",
+    "mouth_corner.L": "upperFaceRig",
+    "BrowInner.R": "upperFaceRig",
+    "BrowMid.R": "upperFaceRig",
+    "BrowOuter.R": "upperFaceRig",
+    "BrowInner.L": "upperFaceRig",
+    "BrowMid.L": "upperFaceRig",
+    "BrowOuter.L": "upperFaceRig",
+    "CenterBrow": "upperFaceRig",
+    "EyelidInner.L": "upperFaceRig",
+    "EyelidUpperInner.L": "upperFaceRig",
+    "EyelidUpper.L": "upperFaceRig",
+    "EyelidUpperOuter.L": "upperFaceRig",
+    "EyelidOuter.L": "upperFaceRig",
+    "EyelidLowerOuter.L": "upperFaceRig",
+    "EyelidLower.L": "upperFaceRig",
+    "EyelidLowerInner.L": "upperFaceRig",
+    "EyelidInner.R": "upperFaceRig",
+    "EyelidUpperInner.R": "upperFaceRig",
+    "EyelidUpper.R": "upperFaceRig",
+    "EyelidUpperOuter.R": "upperFaceRig",
+    "EyelidOuter.R": "upperFaceRig",
+    "EyelidLowerOuter.R": "upperFaceRig",
+    "EyelidLower.R": "upperFaceRig",
+    "EyelidLowerInner.R": "upperFaceRig",
+    "SquintInner.L": "upperFaceRig",
+    "SquintInner.R": "upperFaceRig",
+    "CheekUpper.L": "upperFaceRig",
+    "CheekUpper.R": "upperFaceRig",
+    "Nose": "upperFaceRig",
+    "Nostril.L": "upperFaceRig",
+    "Nostril.R": "upperFaceRig",
+    "LipNasolabialCrease.L": "upperFaceRig",
+    "LipNasolabialCrease.R": "upperFaceRig",
+    "NasolabialUpper.L": "upperFaceRig",
+    "NasolabialUpper.R": "upperFaceRig",
+    "LipUpperMiddle": "upperFaceRig",
+    "LipUpperOuter.L": "upperFaceRig",
+    "LipUpperInner.L": "upperFaceRig",
+    "LipUpperInner.R": "upperFaceRig",
+    "LipUpperOuter.R": "upperFaceRig",
+    "mouth_corner_copy_maxi.R": "upperFaceRig",
+    "mouth_corner_copy_maxi.L": "upperFaceRig",
+    "EyelidInner.L.001": "upperFaceRig",
+    "EyelidInner.R.001": "upperFaceRig",
+    "EyelidUpperInner.L.001": "upperFaceRig",
+    "EyelidUpperInner.R.001": "upperFaceRig",
+    "EyelidUpper.L.001": "upperFaceRig",
+    "EyelidUpper.R.001": "upperFaceRig",
+    "EyelidUpperOuter.L.001": "upperFaceRig",
+    "EyelidUpperOuter.R.001": "upperFaceRig",
+    "EyelidOuter.L.001": "upperFaceRig",
+    "EyelidOuter.R.001": "upperFaceRig",
+    "EyelidLowerOuter.L.001": "upperFaceRig",
+    "EyelidLowerOuter.R.001": "upperFaceRig",
+    "EyelidLower.L.001": "upperFaceRig",
+    "EyelidLower.R.001": "upperFaceRig",
+    "EyelidLowerInner.L.001": "upperFaceRig",
+    "EyelidLowerInner.R.001": "upperFaceRig",
+    "Eye.L.001": "upperFaceRig",
+    "Eye.R.001": "upperFaceRig",
+    "BrowOuter.R.001": "upperFaceRig",
+    "BrowOuter.L.001": "upperFaceRig",
+    "mouth_up_ctrl": "upperFaceRig",
+    "Mercy_Classic_Hair_1": "upperFaceRig",
+    "Mercy_Classic_Hair_2": "Mercy_Classic_Hair_1",
+    "Mercy_Classic_Hair_3": "Mercy_Classic_Hair_2",
+    "MercyZieglerHair1": "upperFaceRig",
+    "MercyZieglerHair2": "upperFaceRig",
+    "MercyZieglerHair11": "upperFaceRig",
+    "MercyZieglerHair12": "MercyZieglerHair11",
+    "MercyZieglerHair13": "MercyZieglerHair12",
+    "MercyZieglerHair14": "MercyZieglerHair13",
+    "MercyZieglerHair3": "upperFaceRig",
+    "MercyZieglerHair4": "MercyZieglerHair3",
+    "MercyZieglerHair5": "MercyZieglerHair4",
+    "MercyZieglerHair6": "MercyZieglerHair5",
+    "MercyZieglerHair7": "upperFaceRig",
+    "MercyZieglerHair8": "MercyZieglerHair7",
+    "MercyZieglerHair9": "MercyZieglerHair8",
+    "MercyZieglerHair10": "MercyZieglerHair9",
+    "Mercy_Classic_Hair_16": "upperFaceRig",
+    "Mercy_Classic_Hair_17": "Mercy_Classic_Hair_16",
+    "Mercy_Classic_Hair_18": "Mercy_Classic_Hair_17",
+    "Mercy_Classic_Hair_19": "Mercy_Classic_Hair_18",
+    "Mercy_Classic_Hair_4": "upperFaceRig",
+    "Mercy_Classic_Hair_5": "Mercy_Classic_Hair_4",
+    "Mercy_Classic_Hair_6": "upperFaceRig",
+    "Mercy_Classic_Hair_7": "Mercy_Classic_Hair_6",
+    "Mercy_Classic_Hair_8": "upperFaceRig",
+    "Mercy_Classic_Hair_9": "Mercy_Classic_Hair_8",
+    "Mercy_Classic_Hair_10": "Mercy_Classic_Hair_9",
+    "Mercy_Classic_Hair_11": "Mercy_Classic_Hair_10",
+    "Mercy_Classic_Hair_12": "upperFaceRig",
+    "Mercy_Classic_Hair_13": "Mercy_Classic_Hair_12",
+    "Mercy_Classic_Hair_14": "Mercy_Classic_Hair_13",
+    "Mercy_Classic_Hair_15": "Mercy_Classic_Hair_14",
+    "Eye.L": "head",
+    "Eye.R": "head",
+    "Ear.L": "head",
+    "Ear.R": "head",
+    "mouth_ctrl": "head",
+    "NeckControl": "chestUpper",
+    "Breast.R": "chestLower",
+    "Breast.L": "chestLower",
+    "ThighBend.L.001": "DEF-spine",
+    "lThighBend": "ThighBend.L.001",
+    "lThighTwist": "ThighBend.L.001",
+    "Knee.L": "ThighBend.L.001",
+    "ShinIK.L": "Knee.L",
+    "lShin": "ShinIK.L",
+    "lShinForArmor1": "lShin",
+    "Knee_control.L": "Knee.L",
+    "ThighBend.L.002": "ThighBend.L.001",
+    "Butt.L": "DEF-spine",
+    "ThighBend.R.001": "DEF-spine",
+    "rThighBend": "ThighBend.R.001",
+    "rThighTwist": "ThighBend.R.001",
+    "Knee.R": "ThighBend.R.001",
+    "ShinIK.R": "Knee.R",
+    "rShin": "ShinIK.R",
+    "rShinForArmor1": "rShin",
+    "Knee_control.R": "Knee.R",
+    "ThighBend.R.002": "ThighBend.R.001",
+    "Butt.R": "DEF-spine",
+    "pelvis": "DEF-spine",
+    "Vagina_bone_1": "DEF-spine",
+    "Vagina_open": "Vagina_bone_1",
+    "Vagina_bone_2": "DEF-spine",
+    "Anus_control": "DEF-spine",
+    "Anus_Open": "Anus_control",
+    "Penis_Base_Pel": "DEF-spine",
+    "Shaft 1": "Penis_Base_Pel",
+    "Shaft 2": "Shaft 1",
+    "Shaft 3": "Shaft 2",
+    "Shaft 4": "Shaft 3",
+    "Shaft 5": "Shaft 4",
+    "Foreskin": "Shaft 5",
+    "Rod": "Shaft 1",
+    "Balls": "Penis_Base_Pel",
+    "Balls 2": "Balls",
+    "Mercy_PenisIK1": "Penis_Base_Pel",
+    "MCH-spine.001": "Torso",
+    "MCH-spine": "MCH-spine.001",
+    "tweak_spine": "MCH-spine",
+    "Strapon_Bone_1": "tweak_spine",
+    "Strapon_Bone_2": "Strapon_Bone_1",
+    "Strapon_Bone_3": "Strapon_Bone_2",
+    "Strapon_Bone_4": "Strapon_Bone_3",
+    "Strapon_Bone_5": "Strapon_Bone_4",
+    "Strapon_Ball_L": "Strapon_Bone_1",
+    "Strapon_Ball_R": "Strapon_Bone_1",
+    "tweak_spine.001": "MCH-spine",
+    "MCH-spine.002": "Torso",
+    "MCH-spine.003": "MCH-spine.002",
+    "MCH-spine.004": "MCH-spine.003",
+    "tweak_spine.004": "MCH-spine.004",
+    "Stethoscope5": "tweak_spine.004",
+    "Stethoscope1": "tweak_spine.004",
+    "Stethoscope2": "Stethoscope1",
+    "Stethoscope4": "Stethoscope2",
+    "Stethoscope3": "Stethoscope2",
+    "MercyWing.L": "tweak_spine.004",
+    "bone_011E": "MercyWing.L",
+    "bone_011F": "bone_011E",
+    "bone_03C3": "bone_011E",
+    "bone_03C5": "bone_03C3",
+    "bone_03C7": "bone_03C5",
+    "bone_0124": "MercyWing.L",
+    "bone_0126": "bone_0124",
+    "bone_03C9": "bone_0124",
+    "bone_03CB": "bone_03C9",
+    "bone_03CD": "bone_03CB",
+    "bone_015A": "MercyWing.L",
+    "bone_015C": "bone_015A",
+    "bone_03CF": "bone_015A",
+    "bone_03D1": "bone_03CF",
+    "bone_03D4": "bone_03D1",
+    "bone_015E": "MercyWing.L",
+    "bone_0160": "bone_015E",
+    "bone_03D5": "bone_015E",
+    "bone_03D7": "bone_03D5",
+    "bone_03D9": "bone_03D7",
+    "bone_0162": "MercyWing.L",
+    "bone_0164": "bone_0162",
+    "bone_03DB": "bone_0162",
+    "bone_03DD": "bone_03DB",
+    "bone_03DF": "bone_03DD",
+    "MercyWing.R": "tweak_spine.004",
+    "bone_0120": "MercyWing.R",
+    "bone_0121": "bone_0120",
+    "bone_03C4": "bone_0120",
+    "bone_03C6": "bone_03C4",
+    "bone_03C8": "bone_03C6",
+    "bone_0125": "MercyWing.R",
+    "bone_0127": "bone_0125",
+    "bone_03CA": "bone_0125",
+    "bone_03CC": "bone_03CA",
+    "bone_03CE": "bone_03CC",
+    "bone_015B": "MercyWing.R",
+    "bone_015D": "bone_015B",
+    "bone_03D0": "bone_015B",
+    "bone_03D2": "bone_03D0",
+    "bone_03D3": "bone_03D2",
+    "bone_015F": "MercyWing.R",
+    "bone_0161": "bone_015F",
+    "bone_03D6": "bone_015F",
+    "bone_03D8": "bone_03D6",
+    "bone_03DA": "bone_03D8",
+    "bone_0163": "MercyWing.R",
+    "bone_0165": "bone_0163",
+    "bone_03DC": "bone_0163",
+    "bone_03DE": "bone_03DC",
+    "bone_03E0": "bone_03DE",
+    "tweak_spine.003": "MCH-spine.003",
+    "MCH-pivot": "MCH-spine.002",
+    "tweak_spine.002": "MCH-pivot",
+    "Chest": "Torso",
+    "Breath_control": "Chest",
+    "Hips": "Torso",
+    "Head_control": "Root",
+    "KneeIK.L": "Root",
+    "KneeIK.R": "Root",
+    "FootIK.L": "Root",
+    "ToeIK.L": "FootIK.L",
+    "lFoot": "ToeIK.L",
+    "lMetatarsals": "lFoot",
+    "SmallToe4.L": "ToeIK.L",
+    "SmallToe4_2.L": "SmallToe4.L",
+    "SmallToe3.L": "ToeIK.L",
+    "SmallToe3_2.L": "SmallToe3.L",
+    "SmallToe2.L": "ToeIK.L",
+    "SmallToe2_2.L": "SmallToe2.L",
+    "SmallToe1.L": "ToeIK.L",
+    "SmallToe1_2.L": "SmallToe1.L",
+    "BigToe.L": "ToeIK.L",
+    "BigToe_2.L": "BigToe.L",
+    "lToe": "ToeIK.L",
+    "FootIK.R": "Root",
+    "ToeIK.R": "FootIK.R",
+    "SmallToe4.R": "ToeIK.R",
+    "SmallToe4_2.R": "SmallToe4.R",
+    "SmallToe3.R": "ToeIK.R",
+    "SmallToe3_2.R": "SmallToe3.R",
+    "SmallToe2.R": "ToeIK.R",
+    "SmallToe2_2.R": "SmallToe2.R",
+    "SmallToe1.R": "ToeIK.R",
+    "SmallToe1_2.R": "SmallToe1.R",
+    "BigToe.R": "ToeIK.R",
+    "BigToe_2.R": "BigToe.R",
+    "rFoot": "ToeIK.R",
+    "rMetatarsals": "rFoot",
+    "rToe": "ToeIK.R",
+    "Blink": null,
+    "Mercy_PenisIK2": null,
+    "Mercy_PenisIK3": null
+   },
+   "max_depth": 16
+  }
+ },
+ "meshes": {
+  "boobs": {
+   "shape_keys": 0,
+   "verts": 32,
+   "exportable": false
+  },
+  "Breath": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": false
+  },
+  "Chest": {
+   "shape_keys": 0,
+   "verts": 32,
+   "exportable": false
+  },
+  "cs_eye.l": {
+   "shape_keys": 0,
+   "verts": 128,
+   "exportable": false
+  },
+  "cs_fing_spread_L": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": false
+  },
+  "cs_fing_spread_R": {
+   "shape_keys": 0,
+   "verts": 24,
+   "exportable": false
+  },
+  "cs_footcontroller": {
+   "shape_keys": 0,
+   "verts": 64,
+   "exportable": false
+  },
+  "cs_footroll": {
+   "shape_keys": 0,
+   "verts": 52,
+   "exportable": false
+  },
+  "cs_hand": {
+   "shape_keys": 0,
+   "verts": 32,
+   "exportable": false
+  },
+  "cs_head": {
+   "shape_keys": 0,
+   "verts": 42,
+   "exportable": false
+  },
+  "cs_mouth_corner_L": {
+   "shape_keys": 0,
+   "verts": 28,
+   "exportable": false
+  },
+  "cs_mouth_corner_R": {
+   "shape_keys": 0,
+   "verts": 28,
+   "exportable": false
+  },
+  "cs_mouth_low_ctrl": {
+   "shape_keys": 0,
+   "verts": 28,
+   "exportable": false
+  },
+  "cs_mouth_up_ctrl": {
+   "shape_keys": 0,
+   "verts": 28,
+   "exportable": false
+  },
+  "cs_neck": {
+   "shape_keys": 0,
+   "verts": 42,
+   "exportable": false
+  },
+  "cs_poles": {
+   "shape_keys": 0,
+   "verts": 70,
+   "exportable": false
+  },
+  "cs_root": {
+   "shape_keys": 0,
+   "verts": 224,
+   "exportable": false
+  },
+  "cs_viewtarget": {
+   "shape_keys": 0,
+   "verts": 128,
+   "exportable": false
+  },
+  "Cube": {
+   "shape_keys": 0,
+   "verts": 8,
+   "exportable": false
+  },
+  "Eye_target": {
+   "shape_keys": 0,
+   "verts": 8,
+   "exportable": false
+  },
+  "Eye_target_low": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": false
+  },
+  "Eye_target_up": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": false
+  },
+  "Fingers": {
+   "shape_keys": 0,
+   "verts": 32,
+   "exportable": false
+  },
+  "Genitalia": {
+   "shape_keys": 0,
+   "verts": 64,
+   "exportable": false
+  },
+  "Line": {
+   "shape_keys": 0,
+   "verts": 2,
+   "exportable": false
+  },
+  "Mercy Eyes": {
+   "shape_keys": 0,
+   "verts": 226,
+   "exportable": true
+  },
+  "Mercy Hair Classic 1": {
+   "shape_keys": 0,
+   "verts": 2066,
+   "exportable": true
+  },
+  "Mercy Staff": {
+   "shape_keys": 0,
+   "verts": 6584,
+   "exportable": true
+  },
+  "Mercy Wing 1": {
+   "shape_keys": 0,
+   "verts": 2839,
+   "exportable": true
+  },
+  "Mercy_Body": {
+   "shape_keys": 21,
+   "verts": 14687,
+   "exportable": true
+  },
+  "Shape_HeadTarget": {
+   "shape_keys": 0,
+   "verts": 48,
+   "exportable": false
+  },
+  "Shape_Mouth": {
+   "shape_keys": 0,
+   "verts": 64,
+   "exportable": false
+  },
+  "tongue": {
+   "shape_keys": 0,
+   "verts": 8,
+   "exportable": false
+  },
+  "Torso": {
+   "shape_keys": 0,
+   "verts": 8,
+   "exportable": false
+  },
+  "WDGT_Blink": {
+   "shape_keys": 0,
+   "verts": 32,
+   "exportable": false
+  },
+  "WGT-rig_brow.T.L.001": {
+   "shape_keys": 0,
+   "verts": 8,
+   "exportable": false
+  },
+  "WGT-rig_jaw.L.001": {
+   "shape_keys": 0,
+   "verts": 8,
+   "exportable": false
+  },
+  "WGT-rig_teeth.B": {
+   "shape_keys": 0,
+   "verts": 26,
+   "exportable": false
+  },
+  "WGT-rig_tongue_master": {
+   "shape_keys": 0,
+   "verts": 20,
+   "exportable": false
+  }
+ },
+ "source_blend": "/home/runner/work/XXXSL/XXXSL/work/mercy_prepped.blend",
+ "materials": {
+  "Mercy_Eyes": {
+   "image": "Mercy_Eye_D.jpg",
+   "normal": "BOD-default-eye-N.png.001",
+   "alpha": null,
+   "images": [
+    "BOD-default-eye-N.png.001",
+    "Mercy_Eye_D.jpg"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Mercy_Eye_D.jpg",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "BOD-default-eye-E.tga.001",
+    "BOD-default-eye-GLS.png.001",
+    "BOD-default-eye-N.png.001",
+    "Mercy_Eye_D.jpg"
+   ],
+   "faces": 224
+  },
+  "Mercy_Default": {
+   "image": "Mercy_Classic_D.jpg",
+   "normal": "Mercy_Classic_N.jpg",
+   "alpha": null,
+   "images": [
+    "Mercy_Classic_D.jpg",
+    "Mercy_Classic_N.jpg"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Mercy_Classic_D.jpg",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Mercy_Classic_D.jpg",
+    "Mercy_Classic_E.jpg",
+    "Mercy_Classic_M.jpg",
+    "Mercy_Classic_N.jpg"
+   ],
+   "faces": 3069
+  },
+  "Mercy_Default_Hair": {
+   "image": "Mercy_Hair_D.jpg",
+   "normal": "Mercy_Hair_N.jpg",
+   "alpha": "Mercy_Hair_D.jpg",
+   "images": [
+    "Mercy_Hair_D.jpg",
+    "Mercy_Hair_N.jpg"
+   ],
+   "blend_partners": [
+    "Mercy_Hair_S.jpg"
+   ],
+   "diffuse_pick": "Mercy_Hair_D.jpg",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Mercy_Hair_D.jpg",
+    "Mercy_Hair_N.jpg",
+    "Mercy_Hair_S.jpg"
+   ],
+   "faces": 2083
+  },
+  "MercyStaff": {
+   "image": "Mercy_Staff_D.jpg",
+   "normal": "Mercy_Staff_N.jpg",
+   "alpha": null,
+   "images": [
+    "Mercy_Staff_D.jpg",
+    "Mercy_Staff_N.jpg"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Mercy_Staff_D.jpg",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Mercy_Staff_D.jpg",
+    "Mercy_Staff_E.jpg",
+    "Mercy_Staff_M.jpg",
+    "Mercy_Staff_N.jpg"
+   ],
+   "faces": 7045
+  },
+  "Mercy_Lenses.001": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 38
+  },
+  "MercyStaffLogo": {
+   "image": "Mercy_Staff_Logo4.jpg",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "Mercy_Staff_Logo4.jpg"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Mercy_Staff_Logo4.jpg",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Mercy_Staff_Logo3.jpg",
+    "Mercy_Staff_Logo4.jpg"
+   ],
+   "faces": 137
+  },
+  "MercyStaffLogo2": {
+   "image": "Mercy_Staff_Logo2.jpg",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "Mercy_Staff_Logo2.jpg"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Mercy_Staff_Logo2.jpg",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Mercy_Staff_Logo1.jpg",
+    "Mercy_Staff_Logo2.jpg"
+   ],
+   "faces": 1
+  },
+  "Mercy_Torso": {
+   "image": "Mercy_Body_D.jpg",
+   "normal": "Mercy_Body_N.jpg",
+   "alpha": null,
+   "images": [
+    "Mercy_Body_D.jpg",
+    "Mercy_Body_N.jpg"
+   ],
+   "blend_partners": [
+    "Mercy_Body_S.jpg"
+   ],
+   "diffuse_pick": "Mercy_Body_D.jpg",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Mercy_Body_D.jpg",
+    "Mercy_Body_N.jpg",
+    "Mercy_Body_S.jpg"
+   ],
+   "faces": 13452
+  },
+  "Mercy_Teeth": {
+   "image": "Mercy_Body_D.jpg",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "Mercy_Body_D.jpg"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Mercy_Body_D.jpg",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Mercy_Body_D.jpg"
+   ],
+   "faces": 172
+  },
+  "Mercy_Nails": {
+   "image": "Mercy_Body_D.jpg",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "Mercy_Body_D.jpg"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Mercy_Body_D.jpg",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Mercy_Body_D.jpg"
+   ],
+   "faces": 978
+  },
+  "Mercy_Eyebrows_and_eyelashes": {
+   "image": "Mercy_Body_D.jpg",
+   "normal": null,
+   "alpha": "Mercy_Body_D.jpg",
+   "images": [
+    "Mercy_Body_D.jpg"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Mercy_Body_D.jpg",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Mercy_Body_D.jpg"
+   ],
+   "faces": 80
+  }
+ },
+ "blend_partners": [
+  "Mercy_Body_S.jpg",
+  "Mercy_Hair_S.jpg"
+ ],
+ "images": {
+  "08_hmtop.001": {
+   "size": [
+    3500,
+    3500
+   ],
+   "filepath": "08_hmtop.jpg"
+  },
+  "aywgoldl.000": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "aywgoldl.jpg"
+  },
+  "beige_fabric_05_normal.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "beige_fabric_05_normal.jpg"
+  },
+  "blue_fabric_11_height.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "blue_fabric_11_height.jpg"
+  },
+  "blue_fabric_11_normal.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "blue_fabric_11_normal.jpg"
+  },
+  "BOD-default-eye-E.tga.001": {
+   "size": [
+    736,
+    358
+   ],
+   "filepath": "BOD-default-eye-E.tga"
+  },
+  "BOD-default-eye-GLS.png.001": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "BOD-default-eye-GLS.png"
+  },
+  "BOD-default-eye-N.png.001": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "BOD-default-eye-N.png"
+  },
+  "dd_normal.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "dd_normal.jpg"
+  },
+  "Fabric Leather 548_4K_Displacement.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Fabric Leather 548_4K_Displacement.jpg"
+  },
+  "Fabric Leather 548_4K_Roughness.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Fabric Leather 548_4K_Roughness.jpg"
+  },
+  "g3flg_swim_bmp.jpg": {
+   "size": [
+    3000,
+    3000
+   ],
+   "filepath": "g3flg_swim_bmp.jpg"
+  },
+  "g3flg_swim_nml.jpg": {
+   "size": [
+    3000,
+    3000
+   ],
+   "filepath": "g3flg_swim_nml.jpg"
+  },
+  "g3flg_swim_tex1": {
+   "size": [
+    3000,
+    3000
+   ],
+   "filepath": "g3flg_swim_tex1.jpg"
+  },
+  "g3flg_swim_tex2.jpg": {
+   "size": [
+    3000,
+    3000
+   ],
+   "filepath": "g3flg_swim_tex2.jpg"
+  },
+  "jk_socks_normal11.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "jk_socks_normal11.jpg"
+  },
+  "jk_socks_op11.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "jk_socks_op11.jpg"
+  },
+  "leather_pouch_2k_H.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "leather_pouch_2k_H.jpg"
+  },
+  "leather_pouch_2k_N.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "leather_pouch_2k_N.jpg"
+  },
+  "leather_pouch_2k_T.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "leather_pouch_2k_T.jpg"
+  },
+  "Lifeguard1.jpg": {
+   "size": [
+    3000,
+    3000
+   ],
+   "filepath": "Lifeguard1.jpg"
+  },
+  "llf-cutie-braceletpink": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "llf-cutie-braceletpink.jpg"
+  },
+  "Mercy_Body_D.jpg": {
+   "size": [
+    8192,
+    8192
+   ],
+   "filepath": "Mercy_D.jpg"
+  },
+  "Mercy_Body_D_Futa.jpg": {
+   "size": [
+    8192,
+    8192
+   ],
+   "filepath": "Mercy_Body_D_Futa.jpg"
+  },
+  "Mercy_Body_N.jpg": {
+   "size": [
+    8192,
+    8192
+   ],
+   "filepath": "Dva_Body_N.jpg"
+  },
+  "Mercy_Body_N_Futa.jpg": {
+   "size": [
+    8192,
+    8192
+   ],
+   "filepath": "Mercy_Body_N_Futa.jpg"
+  },
+  "Mercy_Body_S.jpg": {
+   "size": [
+    8192,
+    8192
+   ],
+   "filepath": "Dva_Body_S.jpg"
+  },
+  "Mercy_Body_S_Futa.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Mercy_Body_S_Futa.jpg"
+  },
+  "Mercy_Classic_D.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Mercy_Classic_D.jpg"
+  },
+  "Mercy_Classic_E.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Mercy_Classic_E.jpg"
+  },
+  "Mercy_Classic_M.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Mercy_Classic_M.jpg"
+  },
+  "Mercy_Classic_N.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Mercy_Classic_N.jpg"
+  },
+  "Mercy_Eye_D.jpg": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Mercy_Eye_D.jpg"
+  },
+  "Mercy_Gun_D.jpg": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Mercy_Gun_D.jpg"
+  },
+  "Mercy_Gun_E.jpg": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Mercy_Gun_E.jpg"
+  },
+  "Mercy_Gun_M.jpg": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Mercy_Gun_M.jpg"
+  },
+  "Mercy_Gun_N.jpg": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Mercy_Gun_N.jpg"
+  },
+  "Mercy_Hair_D.jpg": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Mercy_Hair_D.jpg"
+  },
+  "Mercy_Hair_N.jpg": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Mercy_Hair_N.jpg"
+  },
+  "Mercy_Hair_S.jpg": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Mercy_Hair_S.jpg"
+  },
+  "Mercy_Penis_Albedo": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Mercy_Penis_albedo.jpg"
+  },
+  "Mercy_Penis_Mask1": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Mercy_Penis_mask.jpg"
+  },
+  "Mercy_Penis_Mask2": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Mercy_Penis_mask_2.jpg"
+  },
+  "Mercy_Penis_Mask3": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Mercy_Penis_mask_6.jpg"
+  },
+  "Mercy_Penis_normal_veins_foreskin": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Mercy_Penis_normal_veins_foreskin.jpg"
+  },
+  "Mercy_Penis_normal_veins_v2": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Mercy_Penis_normal_veins_v2.png"
+  },
+  "Mercy_Penis_SeamMask.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Mercy_Penis_SeamMask.png"
+  },
+  "Mercy_Penis_Shaft Veins Large": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Mercy_Penis_Shaft Veins Large.jpg"
+  },
+  "Mercy_Penis_Shaft Veins Small": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Mercy_Penis_Shaft Veins Small.jpg"
+  },
+  "Mercy_Penis_Specular": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Mercy_Penis_specular.jpg"
+  },
+  "Mercy_Penis_Veins_Balls": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Mercy_Penis_Balls Veins.jpg"
+  },
+  "Mercy_Staff_D.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Mercy_Staff_D.jpg"
+  },
+  "Mercy_Staff_E.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Mercy_Staff_E.jpg"
+  },
+  "Mercy_Staff_Logo1.jpg": {
+   "size": [
+    256,
+    512
+   ],
+   "filepath": "Mercy_Staff_Logo1.jpg"
+  },
+  "Mercy_Staff_Logo2.jpg": {
+   "size": [
+    256,
+    512
+   ],
+   "filepath": "Mercy_Staff_Logo2.jpg"
+  },
+  "Mercy_Staff_Logo3.jpg": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Mercy_Staff_Logo3.jpg"
+  },
+  "Mercy_Staff_Logo4.jpg": {
+   "size": [
+    256,
+    256
+   ],
+   "filepath": "Mercy_Staff_Logo4.jpg"
+  },
+  "Mercy_Staff_M.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Mercy_Staff_M.jpg"
+  },
+  "Mercy_Staff_N.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Mercy_Staff_N.jpg"
+  },
+  "Mercy_Ziegler_D.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Mercy_Ziegler_D.jpg"
+  },
+  "Mercy_Ziegler_D2.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Mercy_Ziegler_D2.jpg"
+  },
+  "Mercy_Ziegler_Hair_D.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Mercy_Ziegler_Hair_D.jpg"
+  },
+  "Mercy_Ziegler_Hair_N.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Mercy_Ziegler_Hair_N.jpg"
+  },
+  "Mercy_Ziegler_Hair_S.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Mercy_Ziegler_Hair_S.jpg"
+  },
+  "Mercy_Ziegler_Logo_D.jpg": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Mercy_Ziegler_Logo_D.jpg"
+  },
+  "Mercy_Ziegler_M.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Mercy_Ziegler_M.jpg"
+  },
+  "Mercy_Ziegler_N.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Mercy_Ziegler_N.jpg"
+  },
+  "Mercy_Ziegler_Wings.jpg": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Mercy_Ziegler_Wings.jpg"
+  },
+  "MTT_IO NWIII C0": {
+   "size": [
+    2000,
+    2000
+   ],
+   "filepath": "MTT_IO NWIII C0.jpg"
+  },
+  "MTT_IO NWIII C02-6": {
+   "size": [
+    2000,
+    2000
+   ],
+   "filepath": "MTT_IO NWIII C02-6.jpg"
+  },
+  "MTT_IO NWIII C53": {
+   "size": [
+    1250,
+    1250
+   ],
+   "filepath": "MTT_IO NWIII C53.jpg"
+  },
+  "p3d_charming_witch_g8_cloth.jpg": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "p3d_charming_witch_g8_cloth.jpg"
+  },
+  "p3d_charming_witch_g8_underwear_tr.001": {
+   "size": [
+    4000,
+    4000
+   ],
+   "filepath": "p3d_charming_witch_g8_underwear_tr.jpg"
+  },
+  "p3dhotworkbran.jpg": {
+   "size": [
+    2000,
+    750
+   ],
+   "filepath": "p3dhotworkbran.jpg"
+  },
+  "p3dhotworkbratr.001": {
+   "size": [
+    2000,
+    750
+   ],
+   "filepath": "p3dhotworkbratr.jpg"
+  },
+  "p3dhotworkshirtb.jpg": {
+   "size": [
+    2000,
+    2000
+   ],
+   "filepath": "p3dhotworkshirtb.jpg"
+  },
+  "p3dhotworkshirtn.png": {
+   "size": [
+    4000,
+    4000
+   ],
+   "filepath": "p3dhotworkshirtn.png"
+  },
+  "p3dhotworkshirttr": {
+   "size": [
+    2000,
+    2000
+   ],
+   "filepath": "p3dhotworkshirttr.jpg"
+  },
+  "p3dhotworkshirttx": {
+   "size": [
+    2000,
+    2000
+   ],
+   "filepath": "p3dhotworkshirttx.jpg"
+  },
+  "Render Result": {
+   "size": [
+    0,
+    0
+   ],
+   "filepath": ""
+  },
+  "shoes1_basecolor": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "shoes1_basecolor.jpg"
+  },
+  "shoes1_height.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "shoes1_height.jpg"
+  },
+  "shoes1_normal.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "shoes1_normal.jpg"
+  },
+  "shoes1_roughness.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "shoes1_roughness.jpg"
+  },
+  "shoes4_basecolor.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "shoes4_basecolor.jpg"
+  },
+  "smsglasses01.jpg": {
+   "size": [
+    4000,
+    4000
+   ],
+   "filepath": "smsglasses01.jpg"
+  },
+  "socouture01.001": {
+   "size": [
+    3000,
+    3000
+   ],
+   "filepath": "socouture01.jpg"
+  },
+  "sweetbratrans4": {
+   "size": [
+    3000,
+    3000
+   ],
+   "filepath": "sweetbratrans4.jpg"
+  },
+  "sweetthongtrans4": {
+   "size": [
+    3000,
+    3000
+   ],
+   "filepath": "sweetthongtrans4.jpg"
+  },
+  "tornshirt04_tr01.001": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "tornshirt04_tr01.jpg"
+  },
+  "v7s_highheels6.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "v7s_highheels6.jpg"
+  },
+  "v7s_highheelsnr.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "v7s_highheelsnr.jpg"
+  },
+  "white_fabric_02_diffuse_2k.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "white_fabric_02_diffuse_2k.jpg"
+  },
+  "white_fabric_02_normal_2k.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "white_fabric_02_normal_2k.jpg"
+  },
+  "wings_glow_ill.jpg": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "wings_glow_ill.jpg"
+  }
+ },
+ "excluded_meshes": [
+  "Breath",
+  "Chest",
+  "Cube",
+  "Eye_target",
+  "Eye_target_low",
+  "Eye_target_up",
+  "Fingers",
+  "Genitalia",
+  "Line",
+  "Shape_HeadTarget",
+  "Shape_Mouth",
+  "Torso",
+  "WDGT_Blink",
+  "WGT-rig_brow.T.L.001",
+  "WGT-rig_jaw.L.001",
+  "WGT-rig_teeth.B",
+  "WGT-rig_tongue_master",
+  "boobs",
+  "cs_eye.l",
+  "cs_fing_spread_L",
+  "cs_fing_spread_R",
+  "cs_footcontroller",
+  "cs_footroll",
+  "cs_hand",
+  "cs_head",
+  "cs_mouth_corner_L",
+  "cs_mouth_corner_R",
+  "cs_mouth_low_ctrl",
+  "cs_mouth_up_ctrl",
+  "cs_neck",
+  "cs_poles",
+  "cs_root",
+  "cs_viewtarget",
+  "tongue"
+ ],
+ "glb_bytes": 87148480,
+ "preset": "XXXSL locked no-loss glTF export preset"
+}

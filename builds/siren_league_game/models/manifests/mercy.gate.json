@@ -1,0 +1,80 @@
+{
+ "file": "work/out/mercy.glb",
+ "failures": [],
+ "warnings": [],
+ "bytes": 87148480,
+ "joints": 398,
+ "max_joint_depth": 17,
+ "morph_targets": 21,
+ "meshes": 5,
+ "source": {
+  "bones": 398,
+  "shape_keys": 21,
+  "format": "standard-inventory",
+  "excluded_meshes": [
+   "Breath",
+   "Chest",
+   "Cube",
+   "Eye_target",
+   "Eye_target_low",
+   "Eye_target_up",
+   "Fingers",
+   "Genitalia",
+   "Line",
+   "Shape_HeadTarget",
+   "Shape_Mouth",
+   "Torso",
+   "WDGT_Blink",
+   "WGT-rig_brow.T.L.001",
+   "WGT-rig_jaw.L.001",
+   "WGT-rig_teeth.B",
+   "WGT-rig_tongue_master",
+   "boobs",
+   "cs_eye.l",
+   "cs_fing_spread_L",
+   "cs_fing_spread_R",
+   "cs_footcontroller",
+   "cs_footroll",
+   "cs_hand",
+   "cs_head",
+   "cs_mouth_corner_L",
+   "cs_mouth_corner_R",
+   "cs_mouth_low_ctrl",
+   "cs_mouth_up_ctrl",
+   "cs_neck",
+   "cs_poles",
+   "cs_root",
+   "cs_viewtarget",
+   "tongue"
+  ]
+ },
+ "textures": {
+  "images": 15,
+  "textures": 20,
+  "materials": 11,
+  "materials_with_basecolor": 10,
+  "referenced_images": 15,
+  "stub_images": [],
+  "status": "CHECKED",
+  "source_images": 12,
+  "blend_partners": [
+   "dva_body_s",
+   "mercy_hair_s"
+  ],
+  "solid_color_materials": [
+   "mercy_lenses"
+  ]
+ },
+ "grey_materials": [],
+ "skin_color_primitives": [],
+ "material_none_primitives": [],
+ "duplicate_hair": {},
+ "validator": {
+  "ran": true,
+  "errors": 0,
+  "warnings": 11,
+  "infos": 8,
+  "messages": []
+ },
+ "verdict": "PASS"
+}

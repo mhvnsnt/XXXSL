@@ -161,13 +161,14 @@ ROLE_TOKENS = {
     "other": {"gloss", "glossiness", "sss", "height", "bump", "displacement", "metallic",
               "metallicity", "metalness", "specular", "specularity",
               "translucency", "ao", "occlusion", "mask", "emission",
-              "emissive", "cavity", "thickness", "sheen", "coat"},
+              "emissive", "cavity", "thickness", "sheen", "coat",
+              "b"},  # FIX 52: _B bump token
 }
 # Capital single-letter suffix on a lowercase stem: ArmsR, HeadN,
 # HairD, AccessoriesA (DAZ convention). Lowercase attached letters
 # (headd) stay unclassified — 'head' would false-positive.
 ROLE_SUFFIX = {"R": "roughness", "N": "normal", "D": "diffuse",
-               "A": "alpha"}
+               "A": "alpha", "B": "other"}  # FIX 52: ArmsB bump
 
 
 def classify_map_role(name):
@@ -339,7 +340,8 @@ def _mat_texture_info(mat):
         # FIX 46/50: gloss/specular map (_G/_S/gloss/specular) is inverted roughness/specular
         # with no direct glTF slot; named partner unless it is
         # the diffuse/normal pick itself.
-        or (re.search(r'(?i)(^|[_\- ])(g|gloss|glossiness|glossmap|s|spec|specular)(\.|_|$)', name)
+        or (re.search(r'(?i)(^|[_\- ])(g|gloss|glossiness|glossmap|s|spec|specular|b|bump|height)(\.|_|$)', name)
+            or re.search(r'[a-z]B(_|\.|$)', name)  # FIX 52 ArmsB bump
             and name not in (pick, slot_picks.get('Normal'))))
     info['blend_partners'] = partners
     info['images'] = sorted(set(slot_images) - set(partners))

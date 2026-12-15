@@ -3718,10 +3718,8 @@
     ],
     "gear": []
    }
-  }
- },
- "removed_girls": {
-  "baker": {
+  },
+  "shadowheart": {
    "sets": [
     {
      "id": "nude",
@@ -3729,146 +3727,19 @@
     },
     {
      "id": "default",
-     "label": "Baker outfit"
+     "label": "Default outfit"
     }
    ],
-   "pieces": [
-    {
-     "node": "day-of-the-dead-baker.body",
-     "label": "Body",
-     "system": "body",
-     "default_on": true
-    },
-    {
-     "node": "day-of-the-dead-baker.face",
-     "label": "Face",
-     "system": "body",
-     "default_on": true
-    },
-    {
-     "node": "day-of-the-dead-baker.hair",
-     "label": "Hair",
-     "system": "accessory",
-     "default_on": true,
-     "group": "hair",
-     "style": "default"
-    },
-    {
-     "node": "day-of-the-dead-baker.crown",
-     "label": "Crown",
-     "system": "accessory",
-     "default_on": true
-    },
-    {
-     "node": "day-of-the-dead-baker.blouse",
-     "label": "Blouse",
-     "system": "attire",
-     "default_on": false,
-     "set": "default"
-    },
-    {
-     "node": "day-of-the-dead-baker.sash",
-     "label": "Sash",
-     "system": "attire",
-     "default_on": false,
-     "set": "default"
-    },
-    {
-     "node": "day-of-the-dead-baker.skirt",
-     "label": "Skirt",
-     "system": "attire",
-     "default_on": false,
-     "set": "default"
-    },
-    {
-     "node": "day-of-the-dead-baker.apron",
-     "label": "Apron",
-     "system": "attire",
-     "default_on": false,
-     "set": "default"
-    },
-    {
-     "node": "day-of-the-dead-baker.shoes",
-     "label": "Shoes",
-     "system": "gear",
-     "default_on": true
-    },
-    {
-     "node": "day-of-the-dead-baker.prop",
-     "label": "Prop",
-     "system": "accessory",
-     "default_on": true
-    },
-    {
-     "node": "gear.cleat_left",
-     "label": "Football cleat L (league gear)",
-     "system": "gear",
-     "default_on": false,
-     "external": "cleat_left"
-    },
-    {
-     "node": "gear.cleat_right",
-     "label": "Football cleat R (league gear)",
-     "system": "gear",
-     "default_on": false,
-     "external": "cleat_right"
-    },
-    {
-     "node": "gear.glove_left",
-     "label": "Receiver glove L (league gear)",
-     "system": "gear",
-     "default_on": false,
-     "external": "glove_left"
-    },
-    {
-     "node": "gear.glove_right",
-     "label": "Receiver glove R (league gear)",
-     "system": "gear",
-     "default_on": false,
-     "external": "glove_right"
-    },
-    {
-     "node": "gear.helmet",
-     "label": "Football helmet (league gear)",
-     "system": "gear",
-     "default_on": false,
-     "external": "helmet"
-    },
-    {
-     "node": "gear.mouthguard",
-     "label": "Mouthguard (league gear)",
-     "system": "gear",
-     "default_on": false,
-     "external": "mouthguard"
-    },
-    {
-     "node": "gear.shoulder_pads",
-     "label": "Shoulder pads (league gear)",
-     "system": "gear",
-     "default_on": false,
-     "external": "shoulder_pads"
-    },
-    {
-     "node": "gear.wrist_playbook",
-     "label": "QB wrist playbook (league gear)",
-     "system": "gear",
-     "default_on": false,
-     "external": "wrist_playbook"
-    }
-   ],
-   "default_set": "nude",
+   "pieces": [],
+   "default_set": "default",
    "missing": {
     "attire": [
-     "Bikini set",
-     "Team sports kit (planned layer - UNIFORMS_FULL.md)"
+     "Piece node census owed from solo proof - node names not invented"
     ],
-    "accessory": [
-     "Glasses",
-     "Jewelry"
-    ],
+    "accessory": [],
     "gear": []
-   },
-   "_removed": "REMOVED-LOW-QUALITY by boss order 2026-12-14 12:26 CST: too low poly, not good enough for the game. Source files kept (add-only); do NOT re-add. Replacement: Shadowheart (prep, not yet gate-passed)."
+   }
   }
- }
+ },
+ "removed_girls": {}
 }

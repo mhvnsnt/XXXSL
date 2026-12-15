@@ -3532,8 +3532,48 @@ def metallic_cap(mat_name, value):
     return min(value, 0.2)
 
 
+def metal_unlink_plan(mat_name, metallic_linked,
+                      metallic_images, roughness_linked,
+                      roughness_images):
+    """Pure FIX 39: solo #20 identical silver — Metallic is
+    LINKED from the Tekken _M mask map, so FIX 38's scalar
+    cap skipped it. Non-metal-named materials: unlink linked
+    Metallic, scalar 0.2 (skin 0.0); unlink linked Roughness
+    only when fed by the same _M image, scalar 0.6."""
+    if METAL_NAME_RE.search(mat_name or ""):
+        return {"metallic": None, "roughness": None}
+    plan = {"metallic": None, "roughness": None}
+    if metallic_linked:
+        plan["metallic"] = 0.0 if re.search(
+            r"skin", mat_name or "", re.I) else 0.2
+    m_imgs = {n for n in (metallic_images or [])
+              if classify_map_role(n) == "other"
+              and re.search(r"_m(?=[._]|$)", n, re.I)}
+    if roughness_linked and m_imgs and \
+            m_imgs & set(roughness_images or []):
+        plan["roughness"] = 0.6
+    return plan
+
+
+def _upstream_images(inp, seen=None):
+    names = []
+    seen = seen if seen is not None else set()
+    for link in getattr(inp, "links", []) or []:
+        node = link.from_node
+        if id(node) in seen:
+            continue
+        seen.add(id(node))
+        if node.type == "TEX_IMAGE" and \
+                getattr(node, "image", None) is not None:
+            names.append(node.image.name)
+        for sub in getattr(node, "inputs", []) or []:
+            names.extend(_upstream_images(sub, seen))
+    return names
+
+
 def apply_metallic_cap(report):
     capped = []
+    unlinked = []
     for mat in bpy.data.materials:
         if not mat.use_nodes or mat.node_tree is None:
             continue
@@ -3541,7 +3581,30 @@ def apply_metallic_cap(report):
             if nd.type != "BSDF_PRINCIPLED":
                 continue
             inp = nd.inputs.get("Metallic")
-            if inp is None or inp.links:
+            if inp is None:
+                continue
+            rough = nd.inputs.get("Roughness")
+            plan = metal_unlink_plan(
+                mat.name, bool(inp.links),
+                _upstream_images(inp),
+                bool(rough.links) if rough else False,
+                _upstream_images(rough) if rough else [])
+            for key, sock in (("metallic", inp),
+                              ("roughness", rough)):
+                if plan[key] is None or sock is None:
+                    continue
+                src = _upstream_images(sock)
+                for link in list(sock.links):
+                    mat.node_tree.links.remove(link)
+                sock.default_value = plan[key]
+                unlinked.append({"material": mat.name,
+                                 "input": key,
+                                 "from_images": src,
+                                 "to": plan[key]})
+                print("PREP-METAL39 %s: %s unlinked from %s "
+                      "-> scalar %r (FIX 39)"
+                      % (mat.name, key, src, plan[key]))
+            if inp.links:
                 continue
             new = metallic_cap(mat.name, inp.default_value)
             if new != inp.default_value:
@@ -3553,7 +3616,10 @@ def apply_metallic_cap(report):
                                     inp.default_value, new))
                 inp.default_value = new
     report["metallic_capped"] = capped
+    report["metallic_unlinked"] = unlinked
     print("PREP-METAL38 capped=%d (FIX 38)" % len(capped))
+    print("PREP-METAL39 unlinked=%d (FIX 39)"
+          % len(unlinked))
 
 
 def main(argv):

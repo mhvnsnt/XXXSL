@@ -153,14 +153,15 @@ def _base_color_pick(principled):
 # that existed in source but was lost in export.
 ROLE_TOKENS = {
     "roughness": {"r", "rh", "rough", "roughness"},
-    "normal": {"n", "nm", "norm", "normal", "normalmap"},
+    "normal": {"n", "nm", "norm", "normal", "normalmap", "nrrc"},  # FIX 59 SF6 NRRC
     "alpha": {"a", "alpha", "opacity", "transparent",
-              "transparency"},
-    "diffuse": {"d", "d2", "albedo", "basecolor", "base",
-                "diffuse", "color", "colour", "cm"},
+              "transparency", "atos"},  # FIX 59 SF6 ATOS
+    "diffuse": {"d", "d2", "albedo", "albd", "basecolor", "base",
+                "diffuse", "color", "colour", "cm"},  # FIX 59 SF6 ALBD
     "other": {"gloss", "glossiness", "sss", "height", "bump", "displacement", "metallic",
               "metallicity", "metalness", "specular", "specularity",
-              "translucency", "ao", "occlusion", "mask", "emission",
+              "translucency", "ao", "occlusion", "mask", "cmask", "dmask",
+              "dmgmask", "msk", "msk4", "emission",  # FIX 59 SF6 masks
               "emissive", "cavity", "thickness", "sheen", "coat",
               "b"},  # FIX 52: _B bump token
 }
@@ -177,6 +178,7 @@ def classify_map_role(name):
     (eligible diffuse candidate; known non-diffuse never is)."""
     stem = re.sub(r"\.(png|jpe?g|tga|dds|bmp|webp|tiff?|exr|hdr)$",
                   "", name or "", flags=re.I)
+    stem = re.sub(r"\.texout$", "", stem, flags=re.I)  # FIX 59
     stem = re.sub(r"[._]<UDIM>$", "", stem, flags=re.I)
     stem = re.sub(r"[._]1\d{3}$", "", stem)
     tokens = [t for t in re.split(r"[^A-Za-z0-9]+", stem) if t]

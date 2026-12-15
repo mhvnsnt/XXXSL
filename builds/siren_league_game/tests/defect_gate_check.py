@@ -127,12 +127,14 @@ def check(girl):
     def is_grey(m):
         f = (m.get("pbrMetallicRoughness") or {}).get("baseColorFactor")
         return bool(f) and all(abs(c - 0.8) < 0.01 for c in f[:3])
-    grey = sum(1 for m in mats if is_grey(m))
+    grey_names = [m.get("name") or "<unnamed>" for m in mats if is_grey(m)]
+    grey = len(grey_names)
     if mats and textured == 0:
         defects.append(f"NO base-color textures on any of {len(mats)} materials "
                        f"({len(images)} images) — grey/flat render")
     if grey:
-        defects.append(f"{grey}/{len(mats)} materials flat 0.8 grey factor")
+        defects.append(f"{grey}/{len(mats)} materials flat 0.8 grey factor "
+                       f"{grey_names}")
     # 2. Artifact + duplicate-variant nodes: handled ONLY if named in
     #    BOTH render-path hide lists (fight/locker + solo capture),
     #    verified by exact normalized name. Uncovered = FAIL.

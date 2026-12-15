@@ -4,7 +4,7 @@
 #
 # Chain, no fallbacks anywhere: sparse checkout (repo is huge; only
 # the tools + this girl's chunk sets) -> reassemble source chunks with
-# hash verification -> optional textures zip unpack + relink on a
+# hash verification -> optional textures zip/rar unpack + relink on a
 # working copy -> official Khronos exporter via the locked preset
 # (league/tools/export_girl_standard.py) -> gate_glb.py (Khronos
 # validator + source-match counts in==out) -> chunk GLB 20 MB parts +
@@ -31,12 +31,12 @@ on:
         required: true
         type: string
       textures_parts:
-        description: "Optional textures .zip chunk set path (blank = none)"
+        description: "Optional textures .zip or .rar chunk set path (blank = none)"
         required: false
         type: string
         default: ""
       textures_sha256:
-        description: "Expected SHA-256 of reassembled textures .zip"
+        description: "Expected SHA-256 of reassembled textures .zip/.rar"
         required: false
         type: string
         default: ""
@@ -165,16 +165,53 @@ jobs:
         run: |
           set -euo pipefail
           python3 .github/workflows/ci/reassemble.py --out-dir work/src "$TEXTURES_PARTS"
-          ZIP="$(find work/src -name "$(basename "$TEXTURES_PARTS" .parts)" -type f | head -n1)"
-          if [ -z "$ZIP" ]; then echo "FAIL: textures zip not found"; exit 3; fi
+          ARCHIVE_NAME="$(basename "$TEXTURES_PARTS" .parts)"
+          ARCHIVE="$(find work/src -name "$ARCHIVE_NAME" -type f | head -n1)"
+          if [ -z "$ARCHIVE" ]; then echo "FAIL: textures archive $ARCHIVE_NAME not found"; exit 3; fi
           if [ -n "$TEXTURES_SHA256" ]; then
-            ACTUAL="$(sha256sum "$ZIP" | cut -d' ' -f1)"
+            ACTUAL="$(sha256sum "$ARCHIVE" | cut -d' ' -f1)"
             echo "textures sha256: $ACTUAL (expected $TEXTURES_SHA256)"
             [ "$ACTUAL" = "$TEXTURES_SHA256" ] || { echo "FAIL: textures SHA mismatch"; exit 3; }
           fi
           mkdir -p work/textures
-          unzip -q "$ZIP" -d work/textures
-          echo "textures unpacked: $(find work/textures -type f | wc -l) files"
+          # FIX 40: Widowmaker/Mercy textures ship .rar, which
+          # unzip cannot read. Detect by extension (case-folded);
+          # zip path unchanged, rar installs an extractor if the
+          # runner lacks one, anything else fails loud by name.
+          case "$(printf '%s' "$ARCHIVE_NAME" | tr '[:upper:]' '[:lower:]')" in
+            *.zip)
+              unzip -q "$ARCHIVE" -d work/textures
+              ;;
+            *.rar)
+              if ! command -v 7z > /dev/null 2>&1 && \
+                 ! command -v unrar > /dev/null 2>&1; then
+                sudo apt-get update -qq
+                sudo apt-get install -y -qq 7zip || \
+                  sudo apt-get install -y -qq p7zip-full p7zip-rar || \
+                  sudo apt-get install -y -qq unrar
+              fi
+              if command -v 7z > /dev/null 2>&1; then
+                echo "textures rar extractor: 7z $(7z | head -n2 | tail -n1)"
+                7z x -y "$ARCHIVE" "-o$PWD/work/textures"
+              elif command -v unrar > /dev/null 2>&1; then
+                echo "textures rar extractor: unrar"
+                unrar x -o+ "$ARCHIVE" work/textures/
+              else
+                echo "FAIL: no rar extractor available (7z/unrar install failed) for $ARCHIVE_NAME"
+                exit 3
+              fi
+              ;;
+            *)
+              echo "FAIL: unsupported textures extension in $ARCHIVE_NAME (want .zip.parts or .rar.parts)"
+              exit 3
+              ;;
+          esac
+          COUNT="$(find work/textures -type f | wc -l)"
+          echo "textures unpacked: $COUNT files"
+          if [ "$COUNT" -eq 0 ]; then
+            echo "FAIL: textures archive $ARCHIVE_NAME unpacked zero files"
+            exit 3
+          fi
           du -sh work/textures
 
       # Cache the TARBALL, not the install dir, and save it explicitly

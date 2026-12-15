@@ -921,6 +921,78 @@ def trailing_outfit_variant_plan(objects):
             "kept_exempt": sorted(set(kept_exempt))}
 
 
+def giant_variant_plan(objects):
+    """Pure (FIX 48): Widowmaker solo #25 -- giant grey
+    arms/hands (rig control shapes exported at huge scale),
+    hidden wardrobe shells floating over the body, futa body
+    variant visible. objects: [{name, hide_render, diag}]
+    diag = world bbox diagonal. Reference scale = median
+    diag of body/skin-named meshes, else median of all.
+    Delete working copy, loud census:
+    - diag > 3x reference and not the reference body itself
+      (giant outlier; ordinary outfit/body/hair diag ~ body)
+    - futa/strapon-named variant meshes, any visibility
+      (variant body, never the default girl)
+    - when a trailing wardrobe pack is present (>=3
+      multi-variant categories, FIX 46), hidden outfit
+      meshes delete too: visible outfit only. Pack-scoped
+      so Shadowheart-class hidden-materialed outfit (no
+      pack, FIX 33) is untouched.
+    Returns {reference_diag, delete:[{name,why,diag}]} or
+    None when nothing deletes."""
+    diags = [float(o["diag"]) for o in objects
+             if o.get("diag")]
+    if not diags:
+        return None
+    body_re = re.compile(r"body|skin", re.I)
+    ref_pool = [float(o["diag"]) for o in objects
+                if o.get("diag") and body_re.search(o["name"])
+                and not re.search(r"futa|strapon", o["name"],
+                                  re.I)]
+    pool = sorted(ref_pool or diags)
+    ref = pool[len(pool) // 2]
+    if ref <= 0:
+        return None
+    outfit_re = re.compile(
+        r"bottom|top|suit|shoe|stocking|swimsuit|lingerie|"
+        r"glove|bracelet|necklace|glasses|dress|skirt|pants|"
+        r"jacket|hat|helmet|weapon|gun|rifle|pistol|outfit|"
+        r"cloth|armor|boot|sock|bra|panty|bikini", re.I)
+    exempt_re = re.compile(
+        r"hair|body|skin|face|eye|teeth|tongue|lash|brow",
+        re.I)
+    cats = {}
+    for o in objects:
+        m = re.match(r"^(.+?)[ _](\d+)(?:\s*\(.*\))?$",
+                     str(o["name"]))
+        if m and not exempt_re.search(o["name"]):
+            cats.setdefault(m.group(1).strip().lower(),
+                            []).append(o["name"])
+    pack = sum(1 for v in cats.values() if len(v) >= 2) >= 3
+    delete = []
+    for o in objects:
+        name, diag = o["name"], float(o.get("diag") or 0)
+        why = None
+        if re.search(r"futa|strapon", name, re.I):
+            why = "futa/strapon variant"
+        elif diag > 3.0 * ref and not (
+                body_re.search(name) and diag <= 3.0 * ref):
+            why = "giant bbox outlier diag=%.2f ref=%.2f" % (
+                diag, ref)
+        elif pack and o.get("hide_render") and \
+                outfit_re.search(name) and \
+                not exempt_re.search(name):
+            why = "hidden outfit, visible outfit only (pack)"
+        if why:
+            delete.append({"name": name, "why": why,
+                           "diag": diag})
+    if not delete:
+        return None
+    return {"reference_diag": ref, "pack": pack,
+            "delete": sorted(delete,
+                             key=lambda d: d["name"])}
+
+
 def remaining_hair_violations(object_names, plan):
     """Pure (FIX 20): after deletion exactly the keeper of
     each duplicate stem may remain. Returns loud strings."""
@@ -4045,6 +4117,47 @@ def main(argv):
                   "working copy (wardrobe variant; children "
                   "reparented %s; source untouched)"
                   % (name, children))
+    # FIX 48: giant control-shape arms/hands + futa variant
+    # + hidden wardrobe shells (Widowmaker solo #25).
+    def _world_diag(ob):
+        try:
+            d = ob.dimensions  # world scale applied
+            return sum(float(d[i]) ** 2
+                       for i in range(3)) ** 0.5
+        except Exception:  # noqa: BLE001
+            return 0.0
+    giant_plan = giant_variant_plan(
+        [{"name": ob.name,
+          "hide_render": bool(ob.hide_render),
+          "diag": _world_diag(ob)}
+         for ob in bpy.data.objects if ob.type == "MESH"])
+    report["giant_variants"] = giant_plan
+    if giant_plan:
+        print("PREP-GIANT48 census reference_diag=%.3f "
+              "pack=%s delete=%s (FIX 48)"
+              % (giant_plan["reference_diag"],
+                 giant_plan["pack"],
+                 [(d["name"], d["why"])
+                  for d in giant_plan["delete"]]))
+        for item in giant_plan["delete"]:
+            name = item["name"]
+            if name not in bpy.data.objects:
+                continue
+            ob = bpy.data.objects[name]
+            children = [c.name for c in ob.children]
+            for child in list(ob.children):
+                mw = child.matrix_world.copy()
+                child.parent = None
+                child.matrix_world = mw
+            try:
+                ob.data.use_fake_user = True
+            except Exception:  # noqa: BLE001
+                pass
+            bpy.data.objects.remove(ob, do_unlink=True)
+            print("PREP-GIANT48 %r object DELETED from "
+                  "working copy (%s; children reparented %s; "
+                  "source untouched)"
+                  % (name, item["why"], children))
     # FIX 34: proxy/hidden-overlay removal BEFORE census,
     # so removed meshes' materials read zero faces.
     remove_hidden_proxy_meshes(report)

@@ -1295,3 +1295,7 @@ Marq's words (1:59 PM CST, Dec 14, relayed to every chat), verbatim:
 - Clips ship as small animations-only files in `builds/siren_league_game/models/master_anims/`, played on each girl's original model, so her bones, morphs, shape keys and own animations stay untouched and 236 girls fit under GitHub's size limit.
 - To the agent that replaced `models/laura_matsuda.glb` today (commit 111337e): the new file is a different rig from the one the game used. Her master clips match the earlier file (blob 5e36cbd). Say here if the new file is meant to stay and I'll rebake her.
 - Percent toward 100: shared-skeleton animation on the roster 10/236 = 4%. Gap: 226 girls (starting from the owned models in Muse's ledger once it lands).
+
+
+## 2026-12-15 casting full-body captures
+Fresh Godot full-body clothed captures for Dani Vega, Eirie, Frieren, Lucia, Mandy, Mei in reports/3d-show-casting-fullbody-2026-12-15/. Frieren face picture provenance: candidate-pack source image, not in-engine (owner correct). Defects: attire exports untextured (white clothes), Eirie 2K Alexa attire bloated. Board unchanged ~45% / models ~4%.

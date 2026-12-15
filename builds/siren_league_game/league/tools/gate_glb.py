@@ -160,6 +160,38 @@ def duplicate_hair_nodes(g):
             if len(v) > 1}
 
 
+SKIN_MAT_RE = re.compile(
+    r"body|head|arms?|legs?|skin|genitals|mouth|scalp|"
+    r"hands?|feet|face|neck|torso", re.I)
+ALPHA_OK_MAT_RE = re.compile(
+    r"hair|lash|brow|lace|stocking|tear|eyemoisture|"
+    r"transparent|glass|veil|sheer|net|mesh", re.I)
+
+
+def skin_color_primitives(primitives, materials):
+    """FIX 30: primitives with a skin material carrying
+    COLOR_0/COLOR_1. Export #29: GenitalsColor (mean
+    RGB 0.059) exported COLOR_0+COLOR_1 on every
+    Genesis9.001 skin primitive; Godot multiplies
+    COLOR_0 into albedo = mottled skin (solo #7-#12).
+    Fail HERE, named, before chunk/commit."""
+    out = []
+    for pr in primitives or []:
+        idx = pr.get('material')
+        if idx is None or idx >= len(materials or []):
+            continue
+        name = materials[idx].get('name') or ''
+        if not SKIN_MAT_RE.search(name) or \
+                ALPHA_OK_MAT_RE.search(name):
+            continue
+        cols = [a for a in pr.get('attributes', [])
+                if a.startswith('COLOR_')]
+        if cols:
+            out.append('%s/%s %s' % (pr.get('mesh'),
+                                     name, cols))
+    return out
+
+
 def texture_facts(g, bin_data):
     """Images / textures / per-material texture slots of a GLB."""
     views = g.get('bufferViews', [])
@@ -579,6 +611,14 @@ def gate(path, source=None, do_validator=True, vreport=None):
         result['failures'].append(
             'GREY FACTOR: %d/%d materials flat 0.8 grey %s'
             % (len(grey_names), len(tf['materials']), grey_names))
+    skin_cols = skin_color_primitives(
+        facts.get('primitives', []), tf['materials'])
+    result['skin_color_primitives'] = skin_cols
+    if skin_cols:
+        result['failures'].append(
+            'SKIN COLOR_0: %d skin primitives carry vertex '
+            'color Godot multiplies into albedo %s'
+            % (len(skin_cols), skin_cols[:8]))
     dup_hair = duplicate_hair_nodes(g)
     result['duplicate_hair'] = dup_hair
     for stem, names in dup_hair.items():

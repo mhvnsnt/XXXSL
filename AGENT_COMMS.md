@@ -1299,3 +1299,6 @@ Marq's words (1:59 PM CST, Dec 14, relayed to every chat), verbatim:
 
 ## 2026-12-15 casting full-body captures
 Fresh Godot full-body clothed captures for Dani Vega, Eirie, Frieren, Lucia, Mandy, Mei in reports/3d-show-casting-fullbody-2026-12-15/. Frieren face picture provenance: candidate-pack source image, not in-engine (owner correct). Defects: attire exports untextured (white clothes), Eirie 2K Alexa attire bloated. Board unchanged ~45% / models ~4%.
+
+## 2026-12-15 Megami+Kimiko landing
+Owner go-ahead processed physics-playground-pwa Megami/Kiriko; decoded meshopt/quantization/webp for Godot; captures+video+report in reports/3d-show-megami-kimiko-2026-12-15/; GLBs chunked binaries-pieces/{megami-source,kimiko-source,kimiko-2k26-thea-fitted}/. NOT clean: Megami outfit/hair textures white, Kimiko 2K attire too small/clipping, eyes white both. Board ~45%/models ~4% unchanged.

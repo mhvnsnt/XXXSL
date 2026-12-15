@@ -1881,19 +1881,9 @@
   }
  },
  "meshes": {
-  "0-Sojourn_OW2_Hair-Noise": {
+  "0-Sojourn_OW2_Hair": {
    "shape_keys": 1,
-   "verts": 606,
-   "exportable": true
-  },
-  "0-Sojourn_OW2_HairBack": {
-   "shape_keys": 1,
-   "verts": 4183,
-   "exportable": true
-  },
-  "1-Commando_HairBand": {
-   "shape_keys": 0,
-   "verts": 450,
+   "verts": 1061,
    "exportable": true
   },
   "3-Vigilante_Helmet": {
@@ -2577,7 +2567,7 @@
     "Sojourn_OW2_Hair_PBR_Roughness",
     "Sojourn_OW2_Hair_PBR_Specular"
    ],
-   "faces": 4187
+   "faces": 994
   },
   "Sojourn_OW2_Hair_Noise": {
    "image": null,
@@ -2592,7 +2582,7 @@
     "class": "solid/alpha-only, no diffuse map in source"
    },
    "tree_images": [],
-   "faces": 2324
+   "faces": 0
   },
   "Sojourn_OW2_Hair_Strand": {
    "image": null,
@@ -2607,51 +2597,6 @@
     "class": "solid/alpha-only, no diffuse map in source"
    },
    "tree_images": [],
-   "faces": 0
-  },
-  "Commando_Headband": {
-   "image": "Commando_Body_PBR_Diffuse",
-   "normal": "Commando_Body_PBR_Normal",
-   "alpha": null,
-   "images": [
-    "Commando_Body_PBR_Diffuse",
-    "Commando_Body_PBR_Normal"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "Commando_Body_PBR_Diffuse",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "Commando_Body_PBR_Diffuse",
-    "Commando_Body_PBR_Emission Strength",
-    "Commando_Body_PBR_Metalness",
-    "Commando_Body_PBR_Normal",
-    "Commando_Body_PBR_Roughness",
-    "Commando_Body_SSS.png"
-   ],
-   "faces": 485
-  },
-  "Commando_Hair_Baked": {
-   "image": "Commando_Hair_PBR_Diffuse",
-   "normal": "Commando_Hair_PBR_Normal",
-   "alpha": "Commando_Hair_PBR_Alpha",
-   "images": [
-    "Commando_Hair_PBR_Alpha",
-    "Commando_Hair_PBR_Diffuse",
-    "Commando_Hair_PBR_Normal"
-   ],
-   "blend_partners": [
-    "Commando_Hair_PBR_Roughness"
-   ],
-   "diffuse_pick": "Commando_Hair_PBR_Diffuse",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "Commando_Hair_PBR_Alpha",
-    "Commando_Hair_PBR_Diffuse",
-    "Commando_Hair_PBR_Normal",
-    "Commando_Hair_PBR_Roughness"
-   ],
    "faces": 0
   },
   "Vigilante_Body_Baked": {
@@ -3595,7 +3540,6 @@
  "blend_partners": [
   "Captain_Chase_Decal_PBR_SSS",
   "Captain_Chase_Hair_PBR_Roughness",
-  "Commando_Hair_PBR_Roughness",
   "Formalwear_Body_PBR_Emission Strength",
   "Infinite_Admiral_Hair_PBR_Roughness",
   "Sojourn_OW2_Body_PBR_Emission Strength",
@@ -5074,6 +5018,6 @@
   "cs_user_c_skull_03.x",
   "cs_wire_eyebrow"
  ],
- "glb_bytes": 217077792,
+ "glb_bytes": 216517696,
  "preset": "XXXSL locked no-loss glTF export preset"
 }

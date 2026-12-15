@@ -2009,27 +2009,44 @@ def apply_skin_pbr(mat, tree, principleds, entry):
 
 
 
-def choose_skin_uv_layer(layer_names, active_name, image_name):
-    """Pure (FIX 26): single-tile skin map + multi-UDIM active
-    layer + a single-UDIM layer present -> that layer.
-    Export #25: ArmsD clean (white_frac 0), roughness sane,
-    PBR sane, still mottled; mesh active=Base Multi UDIM,
-    Base Single UDIM also present, maker tex Vector unlinked
-    so exporter sampled the multi layer for a single-tile map.
-    UDIM images keep default (None)."""
-    if image_name and "<UDIM>" in image_name:
-        return None
-    if not active_name or "multi" not in active_name.lower():
-        return None
+def find_multi_uv_layer(layer_names):
+    """Pure (FIX 27): the multi-UDIM layer, if present."""
     for name in layer_names or []:
-        if "single" in name.lower():
+        if "multi" in name.lower():
             return name
     return None
 
 
+def skin_tile_offset(range_u_v):
+    """Pure (FIX 27): UDIM tile origin of an assigned-face
+    UV range [min_u, max_u, min_v, max_v] in the multi
+    layer. DAZ G9: ArmsD/BodyD/HeadD/LegsD are per-tile
+    images; the island lives at u in [tile, tile+1]."""
+    import math
+    return (int(math.floor(range_u_v[0])),
+            int(math.floor(range_u_v[2])))
+
+
+def skin_uv_layer_name(mat_name):
+    """Pure (FIX 27): copy-layer name, e.g. Shadowheart
+    Arms -> 'XXXSL Arms UV' (Blender 63-char cap)."""
+    words = [w for w in re.split(r"[^A-Za-z0-9]+", mat_name or "")
+             if w]
+    tail = words[-1] if words else "Skin"
+    return ("XXXSL %s UV" % tail)[:63]
+
+
+def offset_uv_buffer(buf, offset):
+    """Pure (FIX 27): flat uv array minus tile offset."""
+    from array import array as _arr
+    ou, ov = offset
+    return _arr("f", [v - (ou if i % 2 == 0 else ov)
+                      for i, v in enumerate(buf)])
+
+
 def _uv_layer_range(layer):
     """Bulk min/max of a UV layer (foreach_get, no per-loop
-    Python slicing — FIX 25 hang lesson)."""
+    Python slicing \u2014 FIX 25 hang lesson)."""
     try:
         from array import array as _arr
         n = len(layer.data)
@@ -2042,12 +2059,87 @@ def _uv_layer_range(layer):
         return "range-failed:%r" % exc
 
 
+def _assigned_uv_range(obj, mat, layer):
+    """UV range + face count of faces assigned to mat only
+    (bulk foreach_get; polygon loop in Python is bounded
+    by face count, no pixel/UV slicing per loop)."""
+    from array import array as _arr
+    mesh = obj.data
+    slots = {i for i, sl in enumerate(obj.material_slots)
+             if getattr(sl, "material", None) is mat or
+             getattr(getattr(sl, "material", None), "name",
+                     None) == mat.name}
+    if not slots:
+        return None, 0
+    np_ = len(mesh.polygons)
+    mi = _arr("i", [0]) * np_
+    ls = _arr("i", [0]) * np_
+    lt = _arr("i", [0]) * np_
+    mesh.polygons.foreach_get("material_index", mi)
+    mesh.polygons.foreach_get("loop_start", ls)
+    mesh.polygons.foreach_get("loop_total", lt)
+    n = len(layer.data)
+    buf = _arr("f", [0.0]) * (2 * n)
+    layer.data.foreach_get("uv", buf)
+    lo_u = lo_v = 1e9
+    hi_u = hi_v = -1e9
+    faces = 0
+    for pi in range(np_):
+        if mi[pi] not in slots:
+            continue
+        faces += 1
+        for li in range(ls[pi], ls[pi] + lt[pi]):
+            u, v = buf[2 * li], buf[2 * li + 1]
+            lo_u = min(lo_u, u)
+            hi_u = max(hi_u, u)
+            lo_v = min(lo_v, v)
+            hi_v = max(hi_v, v)
+    if not faces:
+        return None, 0
+    return [round(lo_u, 3), round(hi_u, 3),
+            round(lo_v, 3), round(hi_v, 3)], faces
+
+
+def _make_tile_uv_layer(mesh, src_name, new_name, offset):
+    """Copy src layer minus tile offset into new_name on the
+    working copy. Active + active_render restored exactly
+    (uv_layers.new steals active). Source never saved."""
+    from array import array as _arr
+    active_name = (mesh.uv_layers.active.name
+                   if mesh.uv_layers.active else None)
+    render_name = None
+    for layer in mesh.uv_layers:
+        if getattr(layer, "active_render", False):
+            render_name = layer.name
+    src = mesh.uv_layers[src_name]
+    n = len(src.data)
+    buf = _arr("f", [0.0]) * (2 * n)
+    src.data.foreach_get("uv", buf)
+    if new_name in mesh.uv_layers:
+        mesh.uv_layers.remove(mesh.uv_layers[new_name])
+    new_layer = mesh.uv_layers.new(name=new_name)
+    new_layer.data.foreach_set(
+        "uv", offset_uv_buffer(buf, offset))
+    for i, layer in enumerate(mesh.uv_layers):
+        if layer.name == active_name:
+            mesh.uv_layers.active_index = i
+        layer.active_render = (layer.name == render_name)
+    mesh.update()
+    return new_layer.name
+
+
 def apply_skin_uv(mat, tree, principleds, entry):
-    """FIX 26: dump group inputs + UV ranges; wire explicit
-    UVMap (single-UDIM layer) into prep-wired skin diffuse/
-    normal/roughness tex nodes whose Vector is unlinked.
-    Active UV never changed (other materials need theirs)."""
-    # group instance inputs dump (maker intent evidence)
+    """FIX 27 (solo #11 mottled identical after FIX 26):
+    ArmsD etc. are DAZ multi-UDIM TILE images \u2014 the
+    island sits in one tile of Base Multi UDIM (u range
+    whole mesh .007-4.958), NOT in Base Single UDIM
+    (all-body 0-1, wrong islands, FIX 26) and NOT at
+    multi coords unshifted (samples past the tile image).
+    Per skin material: assigned-face range in the multi
+    layer -> tile offset -> copy layer 'XXXSL <part> UV'
+    = multi - offset -> UVMap node that layer on prep-
+    wired diffuse/normal/roughness tex nodes. Active UV
+    and other materials untouched; source never saved."""
     for node in tree.nodes:
         if getattr(node, "type", "") != "GROUP":
             continue
@@ -2060,7 +2152,7 @@ def apply_skin_uv(mat, tree, principleds, entry):
                                  getattr(fn, "uv_map", "") or
                                  inp.links[0].from_socket.name)
             ins.append("%s<-%s" % (inp.name, src))
-        print("PREP-SKIN26 %s: group=%s inputs=%s"
+        print("PREP-SKIN27 %s: group=%s inputs=%s"
               % (mat.name, getattr(node, "name", "?"), ins))
     meshes = []
     try:
@@ -2073,18 +2165,54 @@ def apply_skin_uv(mat, tree, principleds, entry):
     except Exception:  # noqa: BLE001
         meshes = []
     if not meshes:
-        print("PREP-SKIN26 %s: no mesh uses material; "
-              "UV layer unchanged" % mat.name)
+        print("PREP-SKIN27 %s: no mesh uses material; "
+              "UV unchanged" % mat.name)
         return
-    mesh = meshes[0].data
-    layers = [l.name for l in mesh.uv_layers]
-    active = (mesh.uv_layers.active.name
-              if mesh.uv_layers.active else None)
-    for layer in mesh.uv_layers:
-        print("PREP-SKIN26 %s: mesh=%s uv_layer=%s "
-              "range_u_v=%s active=%s"
-              % (mat.name, meshes[0].name, layer.name,
-                 _uv_layer_range(layer), active))
+    chosen = None
+    for obj in meshes:
+        mesh = obj.data
+        layers = [l.name for l in mesh.uv_layers]
+        active = (mesh.uv_layers.active.name
+                  if mesh.uv_layers.active else None)
+        multi = find_multi_uv_layer(layers)
+        for layer in mesh.uv_layers:
+            print("PREP-SKIN27 %s: mesh=%s uv_layer=%s "
+                  "range_u_v=%s active=%s"
+                  % (mat.name, obj.name, layer.name,
+                     _uv_layer_range(layer), active))
+        if not multi:
+            print("PREP-SKIN27 %s: mesh=%s no multi-UDIM "
+                  "layer in %s; UV unchanged"
+                  % (mat.name, obj.name, layers))
+            continue
+        rng, faces = _assigned_uv_range(
+            obj, mat, mesh.uv_layers[multi])
+        if not rng:
+            print("PREP-SKIN27 %s: mesh=%s no assigned "
+                  "faces; UV unchanged" % (mat.name, obj.name))
+            continue
+        offset = skin_tile_offset(rng)
+        span = (round(rng[1] - rng[0], 3),
+                round(rng[3] - rng[2], 3))
+        if offset == (0, 0):
+            layer_name = multi
+        else:
+            layer_name = _make_tile_uv_layer(
+                mesh, multi, skin_uv_layer_name(mat.name),
+                offset)
+        print("PREP-SKIN27 %s: mesh=%s assigned_faces=%d "
+              "multi_range_u_v=%s tile_offset=%s span=%s "
+              "chosen_uv=%s active=%s"
+              % (mat.name, obj.name, faces, rng, offset,
+                 span, layer_name, active))
+        if span[0] > 1.001 or span[1] > 1.001:
+            entry["repairs"].append(
+                "WARNING skin UV assigned range spans "
+                "more than one tile: range=%s span=%s "
+                "offset=%s (FIX 27)" % (rng, span, offset))
+        chosen = layer_name
+    if not chosen:
+        return
     for pr in principleds:
         for slot in ("Base Color", "Roughness", "Normal"):
             inp = pr.inputs.get(slot) \
@@ -2092,7 +2220,6 @@ def apply_skin_uv(mat, tree, principleds, entry):
             if inp is None or not inp.links:
                 continue
             for tn in walk_tex_nodes(inp.links[0].from_node):
-                # only prep-wired nodes in THIS tree
                 if not any(tn is n or _node_key(tn) ==
                            _node_key(n) for n in tree.nodes):
                     continue
@@ -2100,28 +2227,26 @@ def apply_skin_uv(mat, tree, principleds, entry):
                     if hasattr(tn.inputs, "get") else None
                 img_name = getattr(getattr(tn, "image", None),
                                    "name", None)
-                chosen = choose_skin_uv_layer(
-                    layers, active, img_name)
-                print("PREP-SKIN26 %s: slot=%s image=%s "
+                use = None if (img_name and
+                               "<UDIM>" in img_name) else chosen
+                print("PREP-SKIN27 %s: slot=%s image=%s "
                       "extension=%s vector_linked=%s "
-                      "active_uv=%s chosen_uv=%s"
+                      "chosen_uv=%s"
                       % (mat.name, slot, img_name,
                          getattr(tn, "extension", None),
                          bool(vec is not None and vec.links),
-                         active, chosen))
-                if chosen and vec is not None and not vec.links:
+                         use))
+                if use and vec is not None and not vec.links:
                     uv = tree.nodes.new("ShaderNodeUVMap")
-                    uv.uv_map = chosen
+                    uv.uv_map = use
                     uv.label = ("XXXSL prep UVMap %s "
-                                "(skin single-tile, FIX 26)"
-                                % chosen)
+                                "(skin UDIM tile, FIX 27)"
+                                % use)
                     tree.links.new(uv.outputs["UV"], vec)
                     entry["repairs"].append(
-                        "%s: UVMap %r wired (active %r is "
-                        "multi-UDIM, map %s is single-tile; "
-                        "FIX 26)" % (slot, chosen, active,
-                                     img_name))
-
+                        "%s: UVMap %r wired (multi-UDIM "
+                        "tile image %s shifted to 0-1; "
+                        "FIX 27)" % (slot, use, img_name))
 
 
 def repair_material(mat, report, used=True, faces=None):

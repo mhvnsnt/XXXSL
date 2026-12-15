@@ -3941,6 +3941,50 @@ def existing_tile_files(filepath, abspath):
     return out
 
 
+def claimed_udim_tiles(img, images, used_names):
+    """Pure (FIX 55): [(tile, image_name)] sibling tiles of a
+    UDIM image claimed by OTHER used image datablocks.
+
+    Zarya export #58: Face diffuse datablock filepath was
+    zarya_D_<UDIM>.png (tiles 1001-1006 on disk) while Torso/
+    Legs/Arms/Genitalia/Dick slots each carried their own
+    single-tile datablock zarya_D_1002..1006.png. Kept TILED,
+    the Khronos UDIM split hijacked the WHOLE body mesh:
+    primitives came out Face.1001..1006 only and the five
+    slot materials vanished (gate MATERIAL TEXTURES fail).
+    Separate used datablocks per tile = maker per-slot setup,
+    so the UDIM image must de-UDIM to its base tile; integer
+    UV offsets wrap (REPEAT) and each slot keeps its map.
+    Unused sibling datablocks claim nothing."""
+    raw = getattr(img, "filepath", "") or ""
+    placeholder = placeholder_path(raw)
+    base_name = os.path.basename(placeholder)
+    if "<UDIM>" not in base_name:
+        # Datablock name may carry the tile (zarya_D_1001.png)
+        # while filepath is the placeholder, or vice versa.
+        placeholder = placeholder_path(getattr(img, "name", ""))
+        base_name = os.path.basename(placeholder)
+    if "<UDIM>" not in base_name:
+        return []
+    m = TILE_RE.search(os.path.basename(
+        getattr(img, "name", "") or ""))
+    base_tile = int(m.group(1)) if m else 1001
+    rx = re.compile("^" + re.escape(base_name).replace(
+        re.escape("<UDIM>"), r"(1\d{3})") + "$", re.I)
+    claimed = []
+    for other in images:
+        if other is img or other.name not in used_names:
+            continue
+        for cand in (other.name,
+                     os.path.basename(
+                         getattr(other, "filepath", "") or "")):
+            hit = rx.match(cand or "")
+            if hit and int(hit.group(1)) != base_tile:
+                claimed.append((int(hit.group(1)), other.name))
+                break
+    return sorted(set(claimed))
+
+
 def tile_completeness(declared, existing):
     """Pure: (complete, missing, single_existing_path_or_None).
     Kept TILED only if every declared tile exists; exactly one
@@ -3956,7 +4000,7 @@ def ensure_udim_exportable(images, used_names, unpack_root, abspath):
     de-UDIM single-1001, verify used tile files exist.
     Returns (report_dict, failures)."""
     rep = {"unpacked": [], "de_udim": [], "kept": [],
-           "warnings": []}
+           "slot_claimed": [], "warnings": []}
     failures = []
     for img in images:
         if not is_udim(img):
@@ -3969,7 +4013,29 @@ def ensure_udim_exportable(images, used_names, unpack_root, abspath):
                  "tiles": [p for _, p in tiles]})
             print("PREP-UDIM UNPACKED %s: %d tile(s) exact bytes"
                   % (img.name, len(tiles)))
-        if tiles and len(tiles) == 1 and tiles[0][0] == 1001:
+        claimed = claimed_udim_tiles(img, images, used_names)
+        base_m = TILE_RE.search(os.path.basename(img.name))
+        base_tile = int(base_m.group(1)) if base_m else 1001
+        base_path = dict(tiles).get(base_tile)
+        if base_path is None and img.filepath:
+            cand = placeholder_path(abspath(img.filepath)) \
+                .replace("<UDIM>", str(base_tile))
+            if os.path.exists(cand):
+                base_path = cand
+        if claimed and base_path:
+            # FIX 55: sibling tiles are other slots' own maps;
+            # TILED would let the exporter UDIM-split hijack
+            # every material slot on the mesh (Zarya #58).
+            final, source = base_path, "FILE"
+            rep["de_udim"].append(img.name)
+            rep["slot_claimed"].append(
+                {"image": img.name, "base_tile": base_tile,
+                 "claimed": claimed})
+            print("PREP-UDIM55 %s: de-UDIM to base tile %s; "
+                  "sibling tiles claimed by other used images "
+                  "%s (per-slot setup, FIX 55)"
+                  % (img.name, base_path, claimed))
+        elif tiles and len(tiles) == 1 and tiles[0][0] == 1001:
             final, source = tiles[0][1], "FILE"
             rep["de_udim"].append(img.name)
         elif tiles:

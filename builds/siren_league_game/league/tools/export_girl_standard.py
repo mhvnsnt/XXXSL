@@ -336,10 +336,10 @@ def _mat_texture_info(mat):
         name for name, slots in slot_images.items()
         if all(s in NON_CARRIED_SLOTS or slot_picks.get(s) != name
                for s in slots)
-        # FIX 46: gloss map (_G/gloss) is inverted roughness
+        # FIX 46/50: gloss/specular map (_G/_S/gloss/specular) is inverted roughness/specular
         # with no direct glTF slot; named partner unless it is
         # the diffuse/normal pick itself.
-        or (re.search(r'(?i)(^|[_\- ])(g|gloss|glossiness|glossmap)(\.|_|$)', name)
+        or (re.search(r'(?i)(^|[_\- ])(g|gloss|glossiness|glossmap|s|spec|specular)(\.|_|$)', name)
             and name not in (pick, slot_picks.get('Normal'))))
     info['blend_partners'] = partners
     info['images'] = sorted(set(slot_images) - set(partners))

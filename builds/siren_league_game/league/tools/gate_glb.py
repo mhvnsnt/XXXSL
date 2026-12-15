@@ -372,13 +372,25 @@ def source_reference(path):
             bp.update(a.get('bone_parents', {}))
         ref['bone_parents'] = bp
         if 'materials' in m:  # texture inventory (2026-12-05 extension)
+            # FIX 50: maker datablock name != file name (Mercy
+            # Mercy_Body_D.jpg datablock -> Mercy_D.jpg file,
+            # Mercy_Body_N -> Dva_Body_N). GLB image names come
+            # from the file; translate census names through the
+            # inventory filepath alias, exact recorded pair only.
+            _alias = {}
+            for _n, _v in (m.get('images') or {}).items():
+                _fp = (_v or {}).get('filepath') or ''
+                if _fp and norm_img(_fp) != norm_img(_n):
+                    _alias[norm_img(_n)] = norm_img(_fp)
+            def _tr(x):
+                return _alias.get(x, x) if x else x
             mats, imgs = {}, set()
             for name, v in m['materials'].items():
-                entry = {'image': norm_img(v['image']) if v.get('image')
+                entry = {'image': _tr(norm_img(v['image'])) if v.get('image')
                          else None,
-                         'normal': norm_img(v['normal']) if v.get('normal')
+                         'normal': _tr(norm_img(v['normal'])) if v.get('normal')
                          else None,
-                         'alpha': norm_img(v['alpha']) if v.get('alpha')
+                         'alpha': _tr(norm_img(v['alpha'])) if v.get('alpha')
                          else None,
                          'faces': v.get('faces'),
                          # Run #11 census: diffuse_pick is the
@@ -386,7 +398,7 @@ def source_reference(path):
                          # no_diffuse_source + evidence prove the
                          # tree ships no diffuse map at all
                          # (solid/alpha-only by design).
-                         'diffuse_pick': norm_img(v['diffuse_pick'])
+                         'diffuse_pick': _tr(norm_img(v['diffuse_pick']))
                          if v.get('diffuse_pick') else None,
                          'no_diffuse_source': bool(
                              v.get('no_diffuse_source')),
@@ -403,7 +415,7 @@ def source_reference(path):
                     # still censuses it through its own entry).
                     continue
                 for f in v.get('images') or []:
-                    imgs.add(norm_img(f))
+                    imgs.add(_tr(norm_img(f)))
                 if entry['image']:
                     imgs.add(entry['image'])
                 if entry['normal']:
@@ -414,7 +426,7 @@ def source_reference(path):
             # NAMED in the report, not counted as losses — unless one
             # is also a recorded diffuse/normal pick, which is never
             # excused.
-            partners = {norm_img(p)
+            partners = {_tr(norm_img(p))
                         for p in m.get('blend_partners') or []}
             picks = {e[k] for e in mats.values()
                      for k in ('image', 'normal') if e[k]}

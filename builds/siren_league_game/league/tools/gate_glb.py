@@ -350,12 +350,20 @@ def source_reference(path):
     with open(path) as f:
         m = json.load(f)
     ref = {'bones': None, 'shape_keys': None, 'bone_parents': None,
-           'armature_parents': None, 'format': None, 'tex': None}
+           'armature_parents': None, 'format': None, 'tex': None,
+           'excluded_meshes': []}
     if 'armatures' in m:  # export_girl_standard.py inventory
         ref['format'] = 'standard-inventory'
         ref['bones'] = sum(a['bone_count'] for a in m['armatures'].values())
-        ref['shape_keys'] = sum(x['shape_keys']
-                                for x in m.get('meshes', {}).values())
+        # FIX 42: excluded-collection meshes (rig controls,
+        # maker-excluded variants) are named in the inventory
+        # and never gathered by the exporter; census only
+        # exportable keys. Old inventories lack the flag and
+        # count everything (unchanged strictness).
+        ref['shape_keys'] = sum(
+            x['shape_keys'] for x in m.get('meshes', {}).values()
+            if x.get('exportable', True))
+        ref['excluded_meshes'] = m.get('excluded_meshes') or []
         ref['armature_parents'] = {
             name: a.get('bone_parents', {})
             for name, a in m['armatures'].items()}
@@ -561,6 +569,9 @@ def gate(path, source=None, do_validator=True, vreport=None):
         ref = source_reference(source)
         result['source'] = {k: ref[k] for k in ('bones', 'shape_keys',
                                                 'format')}
+        if ref.get('excluded_meshes'):
+            result['source']['excluded_meshes'] = \
+                ref['excluded_meshes']
         if ref['bones'] is not None and facts['joints'] < ref['bones']:
             result['failures'].append(
                 'BONES SHORT: %d joints < %d source bones'

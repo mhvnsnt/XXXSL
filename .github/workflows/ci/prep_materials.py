@@ -329,7 +329,7 @@ ROLE_TOKENS = {
                 "diffuse", "color", "colour", "cm"},
     "other": {"sss", "height", "bump", "displacement", "metallic",
               "metallicity", "metalness", "specular", "specularity",
-              "translucency", "ao", "occlusion", "mask", "emission",
+              "translucency", "ao", "occlusion", "mask", "m", "emission",
               "emissive", "cavity", "thickness", "sheen", "coat"},
 }
 # Capital single-letter suffix on a lowercase stem: ArmsR, HeadN,
@@ -343,8 +343,9 @@ def classify_map_role(name):
     """Pure: map role from image name. 'Xi Yue_Rh_<UDIM>.jpg' ->
     roughness; 'ArmsD.jpg' -> diffuse; unknown names -> 'unknown'
     (eligible diffuse candidate; known non-diffuse never is)."""
+    stem = re.sub(r"\.\d+$", "", name or "")  # .001 duplicate
     stem = re.sub(r"\.(png|jpe?g|tga|dds|bmp|webp|tiff?|exr|hdr)$",
-                  "", name or "", flags=re.I)
+                  "", stem, flags=re.I)
     stem = re.sub(r"[._]<UDIM>$", "", stem, flags=re.I)
     stem = re.sub(r"[._]1\d{3}$", "", stem)
     tokens = [t for t in re.split(r"[^A-Za-z0-9]+", stem) if t]
@@ -3518,6 +3519,43 @@ def ensure_udim_exportable(images, used_names, unpack_root, abspath):
     return rep, failures
 
 
+METAL_NAME_RE = re.compile(
+    r"metal|chrome|gold|silver|steel", re.I)
+
+
+def metallic_cap(mat_name, value):
+    """Pure FIX 38: Tekken-style materials ship Metallic
+    0.7-1.0 on cloth/hair -> washed silver in Godot.
+    Cap 0.2 unless material name says real metal."""
+    if METAL_NAME_RE.search(mat_name or ""):
+        return value
+    return min(value, 0.2)
+
+
+def apply_metallic_cap(report):
+    capped = []
+    for mat in bpy.data.materials:
+        if not mat.use_nodes or mat.node_tree is None:
+            continue
+        for nd in mat.node_tree.nodes:
+            if nd.type != "BSDF_PRINCIPLED":
+                continue
+            inp = nd.inputs.get("Metallic")
+            if inp is None or inp.links:
+                continue
+            new = metallic_cap(mat.name, inp.default_value)
+            if new != inp.default_value:
+                capped.append({"material": mat.name,
+                               "from": inp.default_value,
+                               "to": new})
+                print("PREP-METAL38 %s: Metallic %r -> %r "
+                      "(FIX 38)" % (mat.name,
+                                    inp.default_value, new))
+                inp.default_value = new
+    report["metallic_capped"] = capped
+    print("PREP-METAL38 capped=%d (FIX 38)" % len(capped))
+
+
 def main(argv):
     out_blend = argv[0]
     report_path = argv[1] if len(argv) > 1 else None
@@ -3635,6 +3673,7 @@ def main(argv):
         repair_material(mat, report,
                         used=mat.name in used_mats,
                         faces=faces.get(mat.name, 0))
+    apply_metallic_cap(report)
     # Final recompute (run #14): slots/reach measured fresh
     # after ALL repairs/wiring; self-check reads only this.
     refresh_slot_reports(

@@ -213,6 +213,15 @@ def skin_pbr_textures(materials):
     return out
 
 
+def material_none_primitives(primitives):
+    """FIX 32: primitives with no material. Collision
+    cage / physics proxies export material-None and
+    Godot renders them default-white over the body
+    (solo #7-#15 mottled skin). Fail HERE, named."""
+    return [pr.get('mesh') for pr in primitives or []
+            if pr.get('material') is None]
+
+
 def texture_facts(g, bin_data):
     """Images / textures / per-material texture slots of a GLB."""
     views = g.get('bufferViews', [])
@@ -647,6 +656,15 @@ def gate(path, source=None, do_validator=True, vreport=None):
             'SKIN PBR TEXTURE: skin diffuse-only diagnostic '
             '(FIX 31) but normal/metallicRoughness textures '
             'survive on %s' % (skin_pbr[:8],))
+    mat_none = material_none_primitives(
+        facts.get('primitives', []))
+    result['material_none_primitives'] = mat_none
+    if mat_none:
+        result['failures'].append(
+            'MATERIAL NONE: %d primitives export with no '
+            'material (cage/proxy overlay renders '
+            'default-white) %s'
+            % (len(mat_none), mat_none[:8]))
     dup_hair = duplicate_hair_nodes(g)
     result['duplicate_hair'] = dup_hair
     for stem, names in dup_hair.items():

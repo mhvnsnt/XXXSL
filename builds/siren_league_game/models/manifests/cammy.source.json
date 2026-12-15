@@ -2170,9 +2170,7 @@
     "esf009_001_01_clotha_albd.texout.png",
     "esf009_001_01_clotha_roughness.png"
    ],
-   "blend_partners": [
-    "esf009_001_01_clotha_n.png"
-   ],
+   "blend_partners": [],
    "diffuse_pick": "esf009_001_01_clotha_albd.texout.png",
    "no_diffuse_source": false,
    "diffuse_evidence": null,
@@ -2269,10 +2267,7 @@
     "esf009_001_01_clotha_albd.texout.png",
     "esf009_001_01_clotha_roughness.png"
    ],
-   "blend_partners": [
-    "esf009_001_01_clotha_dmask.texout.png",
-    "esf009_001_01_clotha_n.png"
-   ],
+   "blend_partners": [],
    "diffuse_pick": "esf009_001_01_clotha_albd.texout.png",
    "no_diffuse_source": false,
    "diffuse_evidence": null,
@@ -2372,7 +2367,9 @@
    "images": [
     "esf009_002_01_clotha_albd.texout.png"
    ],
-   "blend_partners": [],
+   "blend_partners": [
+    "esf009_002_01_ClothA_1_CMASK.png"
+   ],
    "diffuse_pick": "esf009_002_01_clotha_albd.texout.png",
    "no_diffuse_source": false,
    "diffuse_evidence": null,
@@ -2536,8 +2533,7 @@
  "blend_partners": [
   "esf009_000_02_Hair_ATOS_NoesisAO.png",
   "esf009_001_01_clotha_1_cmask.texout.png",
-  "esf009_001_01_clotha_dmask.texout.png",
-  "esf009_001_01_clotha_n.png",
+  "esf009_002_01_ClothA_1_CMASK.png",
   "eye emissive.png"
  ],
  "images": {
@@ -3134,6 +3130,6 @@
   "WGT-rig_upper_arm_tweak.R",
   "WGT-rig_upper_arm_tweak.R.001"
  ],
- "glb_bytes": 277641532,
+ "glb_bytes": 277642956,
  "preset": "XXXSL locked no-loss glTF export preset"
 }

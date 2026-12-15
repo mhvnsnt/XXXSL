@@ -16,9 +16,9 @@ import json, mmap, os, re, struct, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 MODELS = os.path.join(HERE, "..", "models")
 # Baker removed by boss order 2026-12-14 (low poly) — gate covers the
-# 7 remaining in-game girls until Shadowheart gate-passes into the slot.
+# Shadowheart gate-PASS export landed 2026-12-14 run #17; solo proof owed.
 GIRLS = ["esau", "hsien_ko", "laura_matsuda",
-         "lilith", "selene", "mileena", "marisa"]
+         "lilith", "selene", "mileena", "marisa", "shadowheart"]
 ARTIFACTS = {"plane"}
 DUP_BODIES = [("lilith_body_fem", "lilith_body_futa"),
               ("0.body.female", "0.body.futa"),

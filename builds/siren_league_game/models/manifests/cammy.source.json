@@ -957,11 +957,6 @@
    "verts": 11497,
    "exportable": true
   },
-  "Jacket Pin": {
-   "shape_keys": 0,
-   "verts": 122,
-   "exportable": true
-  },
   "L Bangs": {
    "shape_keys": 0,
    "verts": 765,
@@ -1784,16 +1779,21 @@
    "faces": 82
   },
   "Beret Trim": {
-   "image": "esf009_002_01_clotha_nrrc.texout.png",
+   "image": null,
    "normal": "esf009_002_01_clotha_nrrc.texout.png",
    "alpha": null,
    "images": [
     "esf009_002_01_clotha_nrrc.texout.png"
    ],
    "blend_partners": [],
-   "diffuse_pick": "esf009_002_01_clotha_nrrc.texout.png",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {
+     "esf009_002_01_clotha_nrrc.texout.png": "normal"
+    },
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
    "tree_images": [
     "esf009_002_01_clotha_nrrc.texout.png"
    ],
@@ -1819,16 +1819,12 @@
   },
   "Boots": {
    "image": "esf009_002_01_clotha_albd.texout.png",
-   "normal": "leather_02_norm.png",
+   "normal": null,
    "alpha": null,
    "images": [
-    "esf009_002_01_clotha_albd.texout.png",
-    "esf009_002_01_clotha_nrrc.texout.png",
-    "leather_02_norm.png"
+    "esf009_002_01_clotha_albd.texout.png"
    ],
-   "blend_partners": [
-    "esf009_002_01_ClothA_1_CMASK.png"
-   ],
+   "blend_partners": [],
    "diffuse_pick": "esf009_002_01_clotha_albd.texout.png",
    "no_diffuse_source": false,
    "diffuse_evidence": null,
@@ -2107,7 +2103,7 @@
   },
   "Cloth_Straps": {
    "image": "esf009_002_01_clotha_albd.texout.png",
-   "normal": null,
+   "normal": "esf009_002_01_clotha_nrrc.texout.png",
    "alpha": null,
    "images": [
     "esf009_002_01_clotha_albd.texout.png",
@@ -2146,12 +2142,12 @@
   },
   "esf_Cloth_Necklace": {
    "image": "esf009_001_01_clotha_albd.texout.png",
-   "normal": "esf009_001_01_clotha_1_cmask.texout.png",
+   "normal": "metal_generic_bare_01_300_n.png",
    "alpha": null,
    "images": [
-    "esf009_001_01_clotha_1_cmask.texout.png",
     "esf009_001_01_clotha_albd.texout.png",
-    "esf009_001_01_clotha_roughness.png"
+    "esf009_001_01_clotha_roughness.png",
+    "metal_generic_bare_01_300_n.png"
    ],
    "blend_partners": [],
    "diffuse_pick": "esf009_001_01_clotha_albd.texout.png",
@@ -2175,7 +2171,7 @@
     "esf009_001_01_clotha_roughness.png"
    ],
    "blend_partners": [
-    "esf009_001_01_clotha_1_cmask.texout.png"
+    "esf009_001_01_clotha_n.png"
    ],
    "diffuse_pick": "esf009_001_01_clotha_albd.texout.png",
    "no_diffuse_source": false,
@@ -2193,17 +2189,26 @@
    "faces": 4688
   },
   "esf_Cloth_BootsParts": {
-   "image": "esf009_001_01_clotha_1_cmask.texout.png",
+   "image": null,
    "normal": "esf009_001_01_clotha_n.png",
    "alpha": null,
    "images": [
-    "esf009_001_01_clotha_1_cmask.texout.png",
     "esf009_001_01_clotha_n.png"
    ],
-   "blend_partners": [],
-   "diffuse_pick": "esf009_001_01_clotha_1_cmask.texout.png",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
+   "blend_partners": [
+    "esf009_001_01_clotha_1_cmask.texout.png"
+   ],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {
+     "esf009_001_01_clotha_1_cmask.texout.png": "other",
+     "esf009_001_01_clotha_dmask.texout.png": "other",
+     "esf009_001_01_clotha_dmgmask.texout.png": "other",
+     "esf009_001_01_clotha_n.png": "normal"
+    },
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
    "tree_images": [
     "esf009_001_01_clotha_1_cmask.texout.png",
     "esf009_001_01_clotha_dmask.texout.png",
@@ -2221,9 +2226,7 @@
     "esf009_001_01_clotha_n.png",
     "esf009_001_01_clotha_roughness.png"
    ],
-   "blend_partners": [
-    "esf009_001_01_clotha_dmask.texout.png"
-   ],
+   "blend_partners": [],
    "diffuse_pick": "esf009_001_01_clotha_albd.texout.png",
    "no_diffuse_source": false,
    "diffuse_evidence": null,
@@ -2267,7 +2270,8 @@
     "esf009_001_01_clotha_roughness.png"
    ],
    "blend_partners": [
-    "esf009_001_01_clotha_dmask.texout.png"
+    "esf009_001_01_clotha_dmask.texout.png",
+    "esf009_001_01_clotha_n.png"
    ],
    "diffuse_pick": "esf009_001_01_clotha_albd.texout.png",
    "no_diffuse_source": false,
@@ -2284,16 +2288,16 @@
    "faces": 6474
   },
   "esf_Cloth_GauntletGlove Cloth": {
-   "image": "CDM_PlainWeaveB001_MSK4.png",
+   "image": "esf009_001_01_clotha_albd.texout.png",
    "normal": "esf009_001_01_clotha_n.png",
    "alpha": null,
    "images": [
-    "CDM_PlainWeaveB001_MSK4.png",
+    "esf009_001_01_clotha_albd.texout.png",
     "esf009_001_01_clotha_n.png",
     "esf009_001_01_clotha_roughness.png"
    ],
    "blend_partners": [],
-   "diffuse_pick": "CDM_PlainWeaveB001_MSK4.png",
+   "diffuse_pick": "esf009_001_01_clotha_albd.texout.png",
    "no_diffuse_source": false,
    "diffuse_evidence": null,
    "tree_images": [
@@ -2363,12 +2367,10 @@
   },
   "Gauntlets": {
    "image": "esf009_002_01_clotha_albd.texout.png",
-   "normal": "leather_02_norm.png",
+   "normal": null,
    "alpha": null,
    "images": [
-    "esf009_002_01_clotha_albd.texout.png",
-    "esf009_002_01_clotha_nrrc.texout.png",
-    "leather_02_norm.png"
+    "esf009_002_01_clotha_albd.texout.png"
    ],
    "blend_partners": [],
    "diffuse_pick": "esf009_002_01_clotha_albd.texout.png",
@@ -2409,37 +2411,15 @@
    ],
    "faces": 11499
   },
-  "esf_Cloth_Badge": {
-   "image": "esf009_001_01_clotha_1_cmask.texout.png",
-   "normal": "esf009_001_01_clotha_n.png",
-   "alpha": null,
-   "images": [
-    "esf009_001_01_clotha_1_cmask.texout.png",
-    "esf009_001_01_clotha_n.png"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "esf009_001_01_clotha_1_cmask.texout.png",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "esf009_001_01_clotha_1_cmask.texout.png",
-    "esf009_001_01_clotha_dmask.texout.png",
-    "esf009_001_01_clotha_dmgmask.texout.png",
-    "esf009_001_01_clotha_n.png"
-   ],
-   "faces": 160
-  },
   "Cloth_Leotard": {
    "image": "esf009_002_01_clotha_albd.texout.png",
-   "normal": null,
+   "normal": "esf009_002_01_clotha_nrrc.texout.png",
    "alpha": null,
    "images": [
     "esf009_002_01_clotha_albd.texout.png",
     "esf009_002_01_clotha_nrrc.texout.png"
    ],
-   "blend_partners": [
-    "esf009_002_01_ClothA_1_CMASK.png"
-   ],
+   "blend_partners": [],
    "diffuse_pick": "esf009_002_01_clotha_albd.texout.png",
    "no_diffuse_source": false,
    "diffuse_evidence": null,
@@ -2453,14 +2433,14 @@
    "faces": 3745
   },
   "Bikini (Tacticool)": {
-   "image": "CDM_PlainWeaveB001_MSK4.png",
-   "normal": "CDM_PlainWeaveB001_MSK4.png",
+   "image": "camo texture.jpg",
+   "normal": null,
    "alpha": null,
    "images": [
-    "CDM_PlainWeaveB001_MSK4.png"
+    "camo texture.jpg"
    ],
    "blend_partners": [],
-   "diffuse_pick": "CDM_PlainWeaveB001_MSK4.png",
+   "diffuse_pick": "camo texture.jpg",
    "no_diffuse_source": false,
    "diffuse_evidence": null,
    "tree_images": [
@@ -2470,16 +2450,19 @@
    "faces": 1858
   },
   "Bikini Trim": {
-   "image": "CDM_PlainWeaveB001_MSK4.png",
-   "normal": "CDM_PlainWeaveB001_MSK4.png",
+   "image": null,
+   "normal": null,
    "alpha": null,
-   "images": [
-    "CDM_PlainWeaveB001_MSK4.png"
-   ],
+   "images": [],
    "blend_partners": [],
-   "diffuse_pick": "CDM_PlainWeaveB001_MSK4.png",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {
+     "CDM_PlainWeaveB001_MSK4.png": "other"
+    },
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
    "tree_images": [
     "CDM_PlainWeaveB001_MSK4.png"
    ],
@@ -2487,7 +2470,7 @@
   },
   "Cloth_Pouch": {
    "image": "esf009_002_01_clotha_albd.texout.png",
-   "normal": null,
+   "normal": "esf009_002_01_clotha_nrrc.texout.png",
    "alpha": null,
    "images": [
     "esf009_002_01_clotha_albd.texout.png",
@@ -2531,16 +2514,19 @@
    "faces": 11764
   },
   "Thong": {
-   "image": "CDM_PlainWeaveB001_MSK4.png",
-   "normal": "CDM_PlainWeaveB001_MSK4.png",
+   "image": null,
+   "normal": null,
    "alpha": null,
-   "images": [
-    "CDM_PlainWeaveB001_MSK4.png"
-   ],
+   "images": [],
    "blend_partners": [],
-   "diffuse_pick": "CDM_PlainWeaveB001_MSK4.png",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {
+     "CDM_PlainWeaveB001_MSK4.png": "other"
+    },
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
    "tree_images": [
     "CDM_PlainWeaveB001_MSK4.png"
    ],
@@ -2551,7 +2537,7 @@
   "esf009_000_02_Hair_ATOS_NoesisAO.png",
   "esf009_001_01_clotha_1_cmask.texout.png",
   "esf009_001_01_clotha_dmask.texout.png",
-  "esf009_002_01_ClothA_1_CMASK.png",
+  "esf009_001_01_clotha_n.png",
   "eye emissive.png"
  ],
  "images": {
@@ -3148,6 +3134,6 @@
   "WGT-rig_upper_arm_tweak.R",
   "WGT-rig_upper_arm_tweak.R.001"
  ],
- "glb_bytes": 295526472,
+ "glb_bytes": 277641532,
  "preset": "XXXSL locked no-loss glTF export preset"
 }

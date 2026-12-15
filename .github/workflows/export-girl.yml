@@ -4,7 +4,8 @@
 #
 # Chain, no fallbacks anywhere: sparse checkout (repo is huge; only
 # the tools + this girl's chunk sets) -> reassemble source chunks with
-# hash verification -> optional textures zip/rar unpack + relink on a
+# hash verification -> source zip/rar unpack (FIX 57) -> optional
+# textures zip/rar unpack + relink on a
 # working copy -> official Khronos exporter via the locked preset
 # (league/tools/export_girl_standard.py) -> gate_glb.py (Khronos
 # validator + source-match counts in==out) -> chunk GLB 20 MB parts +
@@ -23,11 +24,11 @@ on:
         required: true
         type: string
       source_parts:
-        description: "Source chunk set path: .blend.parts (blend_name = blend) or .zip.parts (blend_name = blend inside zip)"
+        description: "Source chunk set path: .blend.parts, or .zip.parts/.rar.parts (blend inside archive)"
         required: true
         type: string
       source_sha256:
-        description: "Expected SHA-256 of reassembled source file (.blend or .zip)"
+        description: "Expected SHA-256 of reassembled source file (.blend, .zip or .rar)"
         required: true
         type: string
       textures_parts:
@@ -41,7 +42,7 @@ on:
         type: string
         default: ""
       blend_name:
-        description: "Reassembled blend filename (blank = derive from source_parts)"
+        description: "Blend filename (blank = derive from source_parts, or discover the single blend inside a source archive)"
         required: false
         type: string
         default: ""
@@ -109,7 +110,8 @@ jobs:
           # set -e killed the step after a verified reassembly.
           # Blend branch is exactly the run #17 path.
           SOURCE_FILE="$(basename "$SOURCE_PARTS" .parts)"
-          case "$SOURCE_FILE" in
+          SOURCE_LOWER="$(printf '%s' "$SOURCE_FILE" | tr '[:upper:]' '[:lower:]')"
+          case "$SOURCE_LOWER" in
             *.blend)
               BLEND="$(find work/src -name "$BLEND_NAME" -type f | head -n1)"
               if [ -z "$BLEND" ]; then
@@ -124,36 +126,71 @@ jobs:
                 exit 3
               fi
               ;;
-            *.zip)
-              # Zip-packaged source (e.g. Master Raven):
-              # source_sha256 is the ZIP hash; verify zip, unpack,
-              # blend_name is the blend inside, textures ride along
-              # for relink.
-              SRCZIP="$(find work/src -name "$SOURCE_FILE" -type f | head -n1)"
-              if [ -z "$SRCZIP" ]; then
-                echo "FAIL: reassembled source zip $SOURCE_FILE not found under work/src"
+            *.zip|*.rar)
+              # Archive-packaged source (Master Raven zip; FIX 57
+              # Bayonetta/Karlach/Menat/Thrud rar):
+              # source_sha256 is the ARCHIVE hash; verify archive,
+              # unpack (rar via the FIX 45 ladder in
+              # ci/extract_rar.sh, shared with textures), blend
+              # discovered inside, textures ride along for relink.
+              SRCARCH="$(find work/src -name "$SOURCE_FILE" -type f | head -n1)"
+              if [ -z "$SRCARCH" ]; then
+                echo "FAIL: reassembled source archive $SOURCE_FILE not found under work/src"
                 find work/src -type f | head -n 50
                 exit 3
               fi
-              ACTUAL="$(sha256sum "$SRCZIP" | cut -d' ' -f1)"
-              echo "source zip sha256: $ACTUAL (expected $SOURCE_SHA256)"
+              ACTUAL="$(sha256sum "$SRCARCH" | cut -d' ' -f1)"
+              echo "source archive sha256: $ACTUAL (expected $SOURCE_SHA256)"
               if [ "$ACTUAL" != "$SOURCE_SHA256" ]; then
-                echo "FAIL: source zip SHA-256 mismatch — refusing"
+                echo "FAIL: source archive SHA-256 mismatch — refusing"
                 exit 3
               fi
               mkdir -p work/src_unpacked work/textures
-              unzip -q "$SRCZIP" -d work/src_unpacked
+              case "$SOURCE_LOWER" in
+                *.zip) unzip -q "$SRCARCH" -d work/src_unpacked ;;
+                *.rar) bash .github/workflows/ci/extract_rar.sh \
+                         "$SRCARCH" work/src_unpacked source ;;
+              esac
               cp -r work/src_unpacked/. work/textures/
+              echo "SOURCE_ARCHIVE=1" >> "$GITHUB_ENV"
               echo "SOURCE_ZIP=1" >> "$GITHUB_ENV"
-              BLEND="$(find work/src_unpacked -name "$BLEND_NAME" -type f | head -n1)"
+              # FIX57-BLEND-DISCOVERY-BEGIN
+              # blend_name exact wins. Blank/derived-non-blend or
+              # a name not inside the archive falls back to
+              # discovery: exactly one .blend inside = use it
+              # loud; zero or several = fail loud listing every
+              # candidate with size, so the re-trigger names the
+              # exact blend_name from this log (maker packs ship
+              # variants; never guess between several).
+              BLEND=""
+              case "$BLEND_NAME" in
+                *.blend)
+                  BLEND="$(find work/src_unpacked -name "$BLEND_NAME" -type f | head -n1)"
+                  ;;
+              esac
               if [ -z "$BLEND" ]; then
-                echo "FAIL: blend $BLEND_NAME not found inside source zip $SOURCE_FILE"
-                find work/src_unpacked -type f | head -n 50
-                exit 3
+                mapfile -t BLEND_CANDIDATES < <(find work/src_unpacked \
+                  -iname '*.blend' -type f | sort)
+                if [ "${#BLEND_CANDIDATES[@]}" -eq 1 ]; then
+                  BLEND="${BLEND_CANDIDATES[0]}"
+                  echo "FIX57 blend discovery: blend_name '$BLEND_NAME' not inside $SOURCE_FILE; single blend inside is '$(basename "$BLEND")' — using it"
+                  BLEND_NAME="$(basename "$BLEND")"
+                elif [ "${#BLEND_CANDIDATES[@]}" -eq 0 ]; then
+                  echo "FAIL: no .blend inside source archive $SOURCE_FILE"
+                  find work/src_unpacked -type f | head -n 50
+                  exit 3
+                else
+                  echo "FAIL: blend_name '$BLEND_NAME' not inside $SOURCE_FILE and ${#BLEND_CANDIDATES[@]} blends inside — re-trigger with exact blend_name, one of:"
+                  for c in "${BLEND_CANDIDATES[@]}"; do
+                    echo "  $(basename "$c") ($(stat -c%s "$c") bytes) $c"
+                  done
+                  exit 3
+                fi
               fi
+              # FIX57-BLEND-DISCOVERY-END
               ;;
             *)
-              echo "FAIL: unsupported source extension in $SOURCE_FILE (want .blend.parts or .zip.parts)"
+              echo "FAIL: unsupported source extension in $SOURCE_FILE (want .blend.parts, .zip.parts or .rar.parts)"
               exit 3
               ;;
           esac
@@ -183,65 +220,10 @@ jobs:
               unzip -q "$ARCHIVE" -d work/textures
               ;;
             *.rar)
-              # FIX 45: run 49568687673 (Widowmaker) segfaulted in
-              # the runner's preinstalled 7-Zip 16.02 (p7zip, 2016)
-              # extracting Widowmaker_textures.rar — exit 139, and
-              # FIX 40 skipped installing anything because that old
-              # 7z existed. Modern ladder now, old 7z LAST:
-              # bsdtar/libarchive -> unrar -> 7zz (new 7zip) -> 7z.
-              # Missing modern tools install individually (one
-              # unavailable package never blocks the rest); each
-              # tool attempts into a FRESH work/textures and only
-              # exit 0 + >0 files counts, so a crash/partial from
-              # one tool falls through to the next, never passes.
-              if ! command -v bsdtar > /dev/null 2>&1 || \
-                 ! command -v unrar > /dev/null 2>&1 || \
-                 ! command -v 7zz > /dev/null 2>&1; then
-                sudo apt-get update -qq || \
-                  echo "textures rar: apt-get update failed, trying installs anyway"
-                command -v bsdtar > /dev/null 2>&1 || \
-                  sudo apt-get install -y -qq libarchive-tools || \
-                  echo "textures rar: libarchive-tools install failed"
-                command -v unrar > /dev/null 2>&1 || \
-                  sudo apt-get install -y -qq unrar || \
-                  echo "textures rar: unrar install failed"
-                command -v 7zz > /dev/null 2>&1 || \
-                  sudo apt-get install -y -qq 7zip || \
-                  echo "textures rar: 7zip install failed"
-              fi
-              RAR_OK=0
-              RAR_TRIED=""
-              for TOOL in bsdtar unrar 7zz 7z; do
-                command -v "$TOOL" > /dev/null 2>&1 || continue
-                case "$TOOL" in
-                  bsdtar) VER="$(bsdtar --version 2>&1 | head -n1 || true)" ;;
-                  unrar)  VER="$(unrar 2>&1 | head -n2 | tail -n1 || true)" ;;
-                  7zz)    VER="$(7zz 2>&1 | head -n2 | tail -n1 || true)" ;;
-                  7z)     VER="$(7z 2>&1 | head -n2 | tail -n1 || true)" ;;
-                esac
-                echo "textures rar extractor trying: $TOOL ($VER)"
-                RAR_TRIED="$RAR_TRIED $TOOL"
-                rm -rf work/textures
-                mkdir -p work/textures
-                RC=0
-                case "$TOOL" in
-                  bsdtar) bsdtar -xf "$ARCHIVE" -C work/textures || RC=$? ;;
-                  unrar)  unrar x -y -o+ "$ARCHIVE" work/textures/ || RC=$? ;;
-                  7zz)    7zz x -y "$ARCHIVE" "-o$PWD/work/textures" || RC=$? ;;
-                  7z)     7z x -y "$ARCHIVE" "-o$PWD/work/textures" || RC=$? ;;
-                esac
-                N="$(find work/textures -type f | wc -l)"
-                if [ "$RC" -eq 0 ] && [ "$N" -gt 0 ]; then
-                  echo "textures rar extractor: $TOOL ($VER) extracted $N files"
-                  RAR_OK=1
-                  break
-                fi
-                echo "textures rar extractor FAILED: $TOOL exit=$RC files=$N — trying next"
-              done
-              if [ "$RAR_OK" -ne 1 ]; then
-                echo "FAIL: no rar extractor succeeded for $ARCHIVE_NAME (tried:$RAR_TRIED)"
-                exit 3
-              fi
+              # FIX 45 ladder, factored to ci/extract_rar.sh in
+              # FIX 57 so source .rar reuses it exactly.
+              bash .github/workflows/ci/extract_rar.sh \
+                "$ARCHIVE" work/textures textures
               ;;
             *)
               echo "FAIL: unsupported textures extension in $ARCHIVE_NAME (want .zip.parts or .rar.parts)"
@@ -349,7 +331,7 @@ jobs:
             echo "FAIL: Blender version mismatch, expected ${BLENDER_VERSION}"; exit 3; }
 
       - name: Relink textures on working copy (if textures given)
-        if: inputs.textures_parts != '' || env.SOURCE_ZIP == '1'
+        if: inputs.textures_parts != '' || env.SOURCE_ARCHIVE == '1'
         run: |
           set -euo pipefail
           mkdir -p work/logs

@@ -2559,6 +2559,42 @@ def remove_hidden_proxy_meshes(report):
              kept_hidden_materialed))
 
 
+RESERVED_ATTR_NAMES = {"position", "normal", "material_index",
+                       ".edge_verts", ".corner_vert",
+                       ".corner_edge", ".face_offset"}
+
+
+def is_color_attribute(name, data_type):
+    """Pure FIX 42 (Sojourn export #42): Blender lists the
+    built-in 'position' FLOAT_VECTOR in mesh.color_attributes;
+    prep tried to remove/white-neutralize it on 67 meshes
+    (PREP-MESH41 spam, geometry attribute). Only true
+    FLOAT_COLOR/BYTE_COLOR, never reserved names, are color
+    attributes prep may touch."""
+    return data_type in ("FLOAT_COLOR", "BYTE_COLOR") and \
+        (name or "").lower() not in RESERVED_ATTR_NAMES
+
+
+def emission_image_pick(names):
+    """Pure FIX 42: emission COLOR map (wireable to Principled
+    Emission Color -> glTF emissiveTexture), never the
+    emission-STRENGTH mask (no glTF texture slot; census
+    non-carried in export_girl_standard)."""
+    cands = [n for n in (names or [])
+             if re.search(r"emission|emissive", n or "", re.I)
+             and not re.search(r"strength", n or "", re.I)]
+    return sorted(cands)[0] if cands else None
+
+
+def needs_uv_layer(uv_layer_names, slot_has_texture):
+    """Pure FIX 42 (Sojourn validator 4 errors): mesh with a
+    textured material slot but NO UV layer exports primitives
+    without TEXCOORD_0 -> Khronos 'baseColorTexture needs
+    TEXCOORD_0'. Working copy gains a zero UVMap (single-texel
+    sample, loud); authored UVs never touched."""
+    return not uv_layer_names and bool(slot_has_texture)
+
+
 def skin_generic_color_attrs(attr_rows, mesh_has_skin):
     """Pure (FIX 36, Master Raven SKIN COLOR_0): census
     removed PSKVTXCOL_0/custom_normal from Head.001
@@ -2573,8 +2609,8 @@ def skin_generic_color_attrs(attr_rows, mesh_has_skin):
     if not mesh_has_skin:
         return []
     return [r["name"] for r in (attr_rows or [])
-            if r.get("data_type") in
-            ("FLOAT_COLOR", "BYTE_COLOR")]
+            if is_color_attribute(r.get("name"),
+                                  r.get("data_type"))]
 
 
 def remove_color_attribute_safe(mesh, ca, ob_name=""):
@@ -2667,6 +2703,14 @@ def mesh_census_and_color_fix(report):
             faces = {"faces-failed": repr(exc)}
         cas = []
         for ca in list(mesh.color_attributes):
+            if not is_color_attribute(
+                    ca.name, getattr(ca, "data_type", None)):
+                cas.append({"name": ca.name,
+                            "domain": getattr(ca, "domain", None),
+                            "data_type": getattr(
+                                ca, "data_type", None),
+                            "decision": "keep-non-color-attribute"})
+                continue
             stats = None
             try:
                 n = len(ca.data)
@@ -2719,6 +2763,29 @@ def mesh_census_and_color_fix(report):
                       "copy (skin mesh, exports COLOR_n; "
                       "source untouched)"
                       % (ob.name, aname, outcome.upper()))
+        # FIX 42: UV-less mesh + textured slot -> zero UVMap
+        # working copy (validator TEXCOORD_0), loud.
+        slot_tex = False
+        for sl in ob.material_slots:
+            mat = getattr(sl, "material", None)
+            tree = getattr(mat, "node_tree", None) if mat else None
+            if tree is not None and any(
+                    n.type == "TEX_IMAGE" and
+                    getattr(n, "image", None) is not None
+                    for n in tree.nodes):
+                slot_tex = True
+                break
+        if needs_uv_layer([l.name for l in mesh.uv_layers],
+                          slot_tex):
+            try:
+                mesh.uv_layers.new(name="UVMap")
+                print("PREP-UV42 %s: no UV layer but textured "
+                      "slot %s; zero UVMap added working copy "
+                      "(TEXCOORD_0 validator; source untouched)"
+                      % (ob.name, slot_names))
+            except Exception as exc:  # noqa: BLE001
+                print("PREP-UV42 %s: UVMap add failed %r; "
+                      "gate/validator decide" % (ob.name, exc))
         row = {"object": ob.name, "mesh": mesh.name,
                "slots": slot_names, "faces_by_slot": faces,
                "hide_render": bool(ob.hide_render),
@@ -3684,6 +3751,53 @@ def apply_metallic_cap(report):
           % len(unlinked))
 
 
+def apply_emission_wire(report):
+    """FIX 42 (Sojourn TEXTURES MISSING eye emission): an
+    emission COLOR map feeding Principled through a maker
+    chain the exporter cannot resolve is dropped. Wire the
+    exact source image direct to Emission Color on every
+    Principled whose Emission Color is not already a direct
+    tex node. Emission-strength masks are NOT wired (no glTF
+    slot; census non-carried). Loud per material."""
+    wired = []
+    for mat in bpy.data.materials:
+        if not mat.use_nodes or mat.node_tree is None:
+            continue
+        tree = mat.node_tree
+        tex_nodes = [n for n in tree.nodes
+                     if n.type == "TEX_IMAGE" and
+                     getattr(n, "image", None) is not None]
+        pick = emission_image_pick(
+            [n.image.name for n in tex_nodes])
+        if not pick:
+            continue
+        ref = next(n for n in tex_nodes
+                   if n.image.name == pick)
+        for nd in tree.nodes:
+            if nd.type != "BSDF_PRINCIPLED":
+                continue
+            inp = nd.inputs.get("Emission Color") or \
+                nd.inputs.get("Emission")
+            if inp is None:
+                continue
+            if inp.links and inp.links[0].from_node.type == \
+                    "TEX_IMAGE":
+                continue
+            for link in list(inp.links):
+                tree.links.remove(link)
+            node = new_tex_node(tree, ref.image, ref)
+            tree.links.new(node.outputs["Color"], inp)
+            strength = nd.inputs.get("Emission Strength")
+            if strength is not None and not strength.links and \
+                    float(strength.default_value) == 0.0:
+                strength.default_value = 1.0
+            wired.append({"material": mat.name, "image": pick})
+            print("PREP-EMISSION42 %s: %s wired direct to "
+                  "Emission Color (FIX 42)" % (mat.name, pick))
+    report["emission_wired"] = wired
+    print("PREP-EMISSION42 wired=%d (FIX 42)" % len(wired))
+
+
 def main(argv):
     out_blend = argv[0]
     report_path = argv[1] if len(argv) > 1 else None
@@ -3802,6 +3916,7 @@ def main(argv):
                         used=mat.name in used_mats,
                         faces=faces.get(mat.name, 0))
     apply_metallic_cap(report)
+    apply_emission_wire(report)
     # Final recompute (run #14): slots/reach measured fresh
     # after ALL repairs/wiring; self-check reads only this.
     refresh_slot_reports(

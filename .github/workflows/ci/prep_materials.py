@@ -647,7 +647,7 @@ ALPHA_OK_RE = re.compile(
     r"transparent|glass|lens|glasses|veil|sheer|net|mesh",
     re.I)
 SKIN_RE = re.compile(
-    r"body|head|arms?|legs?|skin|genitals|mouth|scalp|"
+    r"body|head|arms?|legs?|skin|genitals?|genitalia|mouth|scalp|"
     r"hands?|feet|face|neck|torso", re.I)
 
 
@@ -868,6 +868,69 @@ def hair_deletion_plan(objects):
     return plan
 
 
+FUTA_SLOT_RE = re.compile(
+    r"futa|strapon|\bdick\b|\bpenis\b", re.I)
+
+
+def futa_slot_plan(objects):
+    """Pure (FIX 56): Zarya solo #30 futa visible -- 'Dick'
+    is not a separate mesh, it is a 995-face material SLOT
+    on 'Zarya Body' (slots Face/Torso/Legs/Arms/Genitalia/
+    Dick), so FIX 48 mesh-name deletion never saw it.
+    Plan: delete faces of futa/dick/penis/strapon slots in
+    the working copy, only when other slots keep faces
+    (never gut a whole body; a whole futa mesh is FIX 48).
+    Female Genitalia slot is the default girl, kept.
+    objects: [{name, slots:[mat|None], faces_by_slot:{}}]
+    -> [{object, slot_index, material, faces}]"""
+    out = []
+    for o in objects:
+        slots = o.get("slots") or []
+        faces = o.get("faces_by_slot") or {}
+        total = sum(faces.get(m, 0) for m in slots if m)
+        for idx, mat in enumerate(slots):
+            if not mat or not FUTA_SLOT_RE.search(mat):
+                continue
+            n = faces.get(mat, 0)
+            if n and total > n:
+                out.append({"object": o["name"],
+                            "slot_index": idx,
+                            "material": mat, "faces": n})
+    return out
+
+
+def deleted_variant_accessory_plan(objects, hair_plan):
+    """Pure (FIX 56): Zarya solo #30 dark band across the
+    pink Classic Hair -- 'Head Band' mesh (hide_render,
+    kept FIX 33) whose material is "Totally 80's Head
+    Band": an accessory of the DELETED Totally 80's hair
+    variant. Hidden accessories named/materialed with a
+    deleted variant's prefix (variant name minus trailing
+    'Hair') delete working copy; keeper-variant and
+    ordinary hidden outfit (Shadowheart, FIX 33) keep.
+    objects: [{name, hide_render, slots:[mat|None]}]"""
+    prefixes = []
+    for item in hair_plan or []:
+        for name in item.get("delete", []):
+            pre = re.sub(r"\s*hair\s*$", "", str(name),
+                         flags=re.I).strip()
+            if pre:
+                prefixes.append(pre.lower())
+    out = []
+    for o in objects:
+        if not o.get("hide_render"):
+            continue
+        names = [str(o["name"]).lower()] + [
+            str(m).lower() for m in (o.get("slots") or [])
+            if m]
+        hit = [pre for pre in prefixes
+               if any(n.startswith(pre) for n in names)]
+        if hit:
+            out.append({"name": o["name"],
+                        "deleted_variant_prefix": hit[0]})
+    return out
+
+
 def outfit_variant_plan(objects):
     """Pure (FIX 44): numbered outfit sets stacked (Sojourn
     solo #23: helmet + weapon + bulky variant outfits over
@@ -1014,7 +1077,7 @@ def giant_variant_plan(objects, pack_present=None):
     body_re = re.compile(r"body|skin", re.I)
     ref_pool = [float(o["diag"]) for o in objects
                 if o.get("diag") and body_re.search(o["name"])
-                and not re.search(r"futa|strapon", o["name"],
+                and not re.search(r"futa|strapon|\bdick\b|\bpenis\b", o["name"],
                                   re.I)]
     pool = sorted(ref_pool or diags)
     ref = pool[len(pool) // 2]
@@ -1045,7 +1108,7 @@ def giant_variant_plan(objects, pack_present=None):
     for o in objects:
         name, diag = o["name"], float(o.get("diag") or 0)
         why = None
-        if re.search(r"futa|strapon", name, re.I):
+        if re.search(r"futa|strapon|\bdick\b|\bpenis\b", name, re.I):
             why = "futa/strapon variant"
         elif weapon_re.search(name) and \
                 not exempt_re.search(name):
@@ -1273,6 +1336,8 @@ SKIN_ROUGHNESS_FLOOR = 0.55
 SKIN_ROUGHNESS_SCALAR = 0.6
 SKIN_GLOSS_MEAN_MAX = 0.30
 SKIN_SPECULAR_MAX = 0.5
+SKIN_WET_ROUGHNESS = 0.7
+SKIN_WET_SPECULAR_MAX = 0.25
 
 
 def pixel_stats_from_samples(samples):
@@ -1398,21 +1463,31 @@ def skin_pbr_decisions(vals):
     out = []
     if vals.get("metallic"):
         out.append(("metallic", 0.0))
+    # FIX 56: maker wet-drop group (Zarya Group.001 'Drop
+    # size'/'Drop Bump strength', solo #30 wet shiny skin):
+    # the roughness map is a water-drop map, matte it out.
+    wet = bool(vals.get("wet_drop"))
+    spec_max = (SKIN_WET_SPECULAR_MAX if wet
+                else SKIN_SPECULAR_MAX)
     spec = vals.get("specular")
-    if spec is not None and spec > SKIN_SPECULAR_MAX:
-        out.append(("specular", SKIN_SPECULAR_MAX))
+    if spec is not None and spec > spec_max:
+        out.append(("specular", spec_max))
     if vals.get("coat"):
         out.append(("coat", 0.0))
     if vals.get("roughness_linked"):
         mean = vals.get("roughness_mean")
-        if mean is not None and mean < SKIN_GLOSS_MEAN_MAX:
+        if wet:
+            out.append(("roughness_unlink_scalar",
+                        SKIN_WET_ROUGHNESS))
+        elif mean is not None and mean < SKIN_GLOSS_MEAN_MAX:
             out.append(("roughness_unlink_scalar",
                         SKIN_ROUGHNESS_SCALAR))
     else:
         scalar = vals.get("roughness_scalar")
-        if scalar is not None \
-                and scalar < SKIN_ROUGHNESS_FLOOR:
-            out.append(("roughness", SKIN_ROUGHNESS_FLOOR))
+        floor = (SKIN_WET_ROUGHNESS if wet
+                 else SKIN_ROUGHNESS_FLOOR)
+        if scalar is not None and scalar < floor:
+            out.append(("roughness", floor))
     strength = vals.get("normal_strength")
     if strength is not None and strength > 1.0:
         out.append(("normal_strength", 1.0))
@@ -2351,7 +2426,13 @@ def apply_skin_pbr(mat, tree, principleds, entry):
                     if hasattr(src.inputs, "get") else None
                 if s_inp is not None and not s_inp.links:
                     nrm_strength = float(s_inp.default_value)
+        wet_drop = any(
+            getattr(nd, "type", "") == "GROUP"
+            and any("drop" in str(inp.name).lower()
+                    for inp in nd.inputs)
+            for nd in tree.nodes) if tree else False
         vals = {
+            "wet_drop": wet_drop,
             "metallic": _scalar("Metallic"),
             "specular": _scalar("Specular IOR Level"),
             "coat": _scalar("Coat Weight"),
@@ -4265,6 +4346,53 @@ def apply_emission_wire(report):
     print("PREP-EMISSION42 wired=%d (FIX 42)" % len(wired))
 
 
+
+def apply_futa_slot_faces(report):
+    """FIX 56: delete futa/dick slot faces working copy
+    (Zarya Body 'Dick' 995 faces), then pop the empty slot
+    so gate census never demands its texture. Shape keys
+    ride bmesh layers; morph count unchanged. Source
+    untouched (working copy only, never saved over)."""
+    import bmesh
+    objs = []
+    for ob in bpy.data.objects:
+        if ob.type != "MESH":
+            continue
+        slots = [sl.material.name if sl.material else None
+                 for sl in ob.material_slots]
+        faces = {}
+        for poly in ob.data.polygons:
+            if poly.material_index < len(slots):
+                m = slots[poly.material_index]
+                if m:
+                    faces[m] = faces.get(m, 0) + 1
+        objs.append({"name": ob.name, "slots": slots,
+                     "faces_by_slot": faces})
+    plan = futa_slot_plan(objs)
+    report["futa_slot_faces"] = plan
+    for item in plan:
+        ob = bpy.data.objects[item["object"]]
+        idx = item["slot_index"]
+        bm = bmesh.new()
+        bm.from_mesh(ob.data)
+        bm.faces.ensure_lookup_table()
+        doomed = [f for f in bm.faces
+                  if f.material_index == idx]
+        bmesh.ops.delete(bm, geom=doomed, context="FACES")
+        bm.to_mesh(ob.data)
+        bm.free()
+        # pop empty slot; shift higher indices first
+        for poly in ob.data.polygons:
+            if poly.material_index > idx:
+                poly.material_index -= 1
+        ob.data.materials.pop(index=idx)
+        print("PREP-FUTA56 %r slot %r: %d faces DELETED "
+              "working copy, slot popped (futa variant, "
+              "never default; source untouched; FIX 56)"
+              % (item["object"], item["material"],
+                 len(doomed)))
+
+
 def main(argv):
     out_blend = argv[0]
     report_path = argv[1] if len(argv) > 1 else None
@@ -4331,6 +4459,36 @@ def main(argv):
         hair_plan)
     for msg in report["hair_failures"]:
         print("PREP-HAIR FAIL: " + msg)
+    # FIX 56: accessories of deleted hair variants
+    # (Totally 80's Head Band over Classic Hair).
+    acc_plan = deleted_variant_accessory_plan(
+        [{"name": ob.name,
+          "hide_render": bool(ob.hide_render),
+          "slots": [getattr(sl.material, "name", None)
+                    for sl in ob.material_slots]}
+         for ob in bpy.data.objects if ob.type == "MESH"],
+        hair_plan)
+    report["deleted_variant_accessories"] = acc_plan
+    for item in acc_plan:
+        name = item["name"]
+        if name not in bpy.data.objects:
+            continue
+        ob = bpy.data.objects[name]
+        children = [c.name for c in ob.children]
+        for child in list(ob.children):
+            mw = child.matrix_world.copy()
+            child.parent = None
+            child.matrix_world = mw
+        try:
+            ob.data.use_fake_user = True
+        except Exception:  # noqa: BLE001
+            pass
+        bpy.data.objects.remove(ob, do_unlink=True)
+        print("PREP-HAIR56 %r object DELETED working copy "
+              "(accessory of deleted variant %r; children "
+              "reparented %s; source untouched; FIX 56)"
+              % (name, item["deleted_variant_prefix"],
+                 children))
     # FIX 44: numbered outfit variant sets stacked
     # (Sojourn solo #23 helmet/weapon/bulky outfits):
     # keep 0/default set only, delete other numbered
@@ -4435,6 +4593,8 @@ def main(argv):
                   "working copy (%s; children reparented %s; "
                   "source untouched)"
                   % (name, item["why"], children))
+    # FIX 56: futa slot faces before census/grey.
+    apply_futa_slot_faces(report)
     # FIX 53: eye-reflection shell before census/grey.
     apply_reflection_shells(report)
     # FIX 34: proxy/hidden-overlay removal BEFORE census,

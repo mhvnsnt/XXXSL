@@ -2253,6 +2253,122 @@ def apply_skin_uv(mat, tree, principleds, entry):
                            img_name))
 
 
+
+def color_attr_decision(name, referenced_names):
+    """Pure (FIX 29): a color attribute no material node
+    tree references (ShaderNodeVertexColor layer_name)
+    still exports as glTF COLOR_0, and Godot multiplies
+    COLOR_0 into albedo -- sharp white/pink splotches on
+    skin that no diffuse/UV/PBR fix can change (solo
+    #7-#12 identical through FIX 22-28; integer tile
+    offsets under REPEAT wrapping are no-ops, and the
+    single-layer FIX 26 also changed nothing). Such an
+    attribute is removed in the WORKING COPY only
+    (source never saved). Referenced attributes keep."""
+    return "keep" if name in (referenced_names or set()) \
+        else "remove-working-copy"
+
+
+def color_buffer_stats(buf, channels=4):
+    """Pure (FIX 29): min/max/mean per channel of a flat
+    color buffer, for the PREP-MESH29 census."""
+    if not buf:
+        return None
+    out = []
+    for c in range(channels):
+        vals = buf[c::channels]
+        out.append([round(min(vals), 3), round(max(vals), 3),
+                    round(sum(vals) / len(vals), 3)])
+    return out
+
+
+def referenced_color_layers():
+    """Layer names referenced by any material node tree
+    (incl. group trees) via Vertex Color nodes."""
+    refs = set()
+    trees = []
+    for mat in bpy.data.materials:
+        if getattr(mat, "node_tree", None):
+            trees.append(mat.node_tree)
+    for grp in bpy.data.node_groups:
+        trees.append(grp)
+    for tree in trees:
+        for node in tree.nodes:
+            if getattr(node, "type", "") == "VERTEX_COLOR":
+                ln = getattr(node, "layer_name", "")
+                if ln:
+                    refs.add(ln)
+    return refs
+
+
+def mesh_census_and_color_fix(report):
+    """FIX 29: dump every mesh object (slots, faces per
+    slot, hide flags, UV layers, color attributes with
+    stats/active/render) and remove unreferenced color
+    attributes in the working copy. Shell groups
+    (Breastacular/GoldenPalace) are shader groups inside
+    skin materials, not meshes (export #27 prep log) --
+    this census proves the mesh list from the log."""
+    from array import array as _arr
+    refs = referenced_color_layers()
+    print("PREP-MESH29 referenced_color_layers=%s"
+          % sorted(refs))
+    report["mesh_census"] = []
+    for ob in bpy.data.objects:
+        if getattr(ob, "type", "") != "MESH":
+            continue
+        mesh = ob.data
+        slot_names = [getattr(sl.material, "name", None)
+                      for sl in ob.material_slots]
+        faces = {}
+        try:
+            mi = _arr("i", [0]) * len(mesh.polygons)
+            mesh.polygons.foreach_get("material_index", mi)
+            for i in mi:
+                nm = slot_names[i] if i < len(slot_names) \
+                    else None
+                faces[nm] = faces.get(nm, 0) + 1
+        except Exception as exc:  # noqa: BLE001
+            faces = {"faces-failed": repr(exc)}
+        cas = []
+        for ca in list(mesh.color_attributes):
+            stats = None
+            try:
+                n = len(ca.data)
+                buf = _arr("f", [0.0]) * (4 * n)
+                ca.data.foreach_get("color", buf)
+                stats = color_buffer_stats(buf)
+            except Exception as exc:  # noqa: BLE001
+                stats = "stats-failed:%r" % exc
+            decision = color_attr_decision(ca.name, refs)
+            cas.append({"name": ca.name,
+                        "domain": getattr(ca, "domain", None),
+                        "data_type": getattr(
+                            ca, "data_type", None),
+                        "stats_rgba_min_max_mean": stats,
+                        "decision": decision})
+            if decision == "remove-working-copy":
+                ca_name = ca.name
+                mesh.color_attributes.remove(ca)
+                print("PREP-MESH29 %s: color attribute %r "
+                      "unreferenced by any material; "
+                      "REMOVED in working copy (would "
+                      "export COLOR_0 multiplied into "
+                      "albedo by Godot; source untouched)"
+                      % (ob.name, ca_name))
+        row = {"object": ob.name, "mesh": mesh.name,
+               "slots": slot_names, "faces_by_slot": faces,
+               "hide_render": bool(ob.hide_render),
+               "hide_viewport": bool(ob.hide_viewport),
+               "uv_layers": [l.name for l in mesh.uv_layers],
+               "active_uv": (mesh.uv_layers.active.name
+                             if mesh.uv_layers.active
+                             else None),
+               "color_attributes": cas}
+        report["mesh_census"].append(row)
+        print("PREP-MESH29 %s" % row)
+
+
 def repair_material(mat, report, used=True, faces=None):
     entry = {"material": mat.name, "repairs": [], "clamps": [],
              "used_by_mesh_slots": bool(used), "faces": faces,
@@ -3181,6 +3297,7 @@ def main(argv):
                     "faces": faces.get(slot.material.name, 0),
                     "hide_render": bool(ob.hide_render),
                     "hide_viewport": bool(ob.hide_viewport)})
+    mesh_census_and_color_fix(report)
     # UDIM guard first: unpack packed UDIMs exact-bytes so repairs
     # wire exporter-readable images (run #6 crash class).
     unpack_root = os.path.join(

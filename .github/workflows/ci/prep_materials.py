@@ -945,6 +945,13 @@ def giant_variant_plan(objects, pack_present=None):
     Suit 1 white T-shell, Glasses 1, Shoes 1) exported.
     Helmet-named meshes delete too when a pack is
     present (Widow Helmet visible over the default).
+    FIX 51: weapon/staff-named meshes delete generally,
+    any visibility, pack or not (Mercy solo #28: white
+    'Mercy Staff' on the floor, hide_render materialed,
+    kept_hidden_materialed; 'Mercy Gun' only died as a
+    FIX 46 hidden singleton). A weapon is never part of
+    the default girl. Body/hair/skin/face exempt names
+    keep. Wings keep (not a weapon name).
     Returns {reference_diag, delete:[{name,why,diag}]} or
     None when nothing deletes."""
     diags = [float(o["diag"]) for o in objects
@@ -968,6 +975,9 @@ def giant_variant_plan(objects, pack_present=None):
     exempt_re = re.compile(
         r"hair|body|skin|face|eye|teeth|tongue|lash|brow",
         re.I)
+    weapon_re = re.compile(
+        r"weapon|gun|rifle|pistol|staff|wand|sword|katana|"
+        r"spear|dagger|\baxe\b|\bmace\b|\bhammer\b", re.I)
     cats = {}
     for o in objects:
         m = re.match(r"^(.+?)[ _](\d+)(?:\s*\(.*\))?$",
@@ -984,6 +994,9 @@ def giant_variant_plan(objects, pack_present=None):
         why = None
         if re.search(r"futa|strapon", name, re.I):
             why = "futa/strapon variant"
+        elif weapon_re.search(name) and \
+                not exempt_re.search(name):
+            why = "weapon/staff, never default (FIX 51)"
         elif diag > 3.0 * ref and not (
                 body_re.search(name) and diag <= 3.0 * ref):
             why = "giant bbox outlier diag=%.2f ref=%.2f" % (

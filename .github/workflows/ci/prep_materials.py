@@ -1214,6 +1214,68 @@ def giant_variant_plan(objects, pack_present=None):
                              key=lambda d: d["name"])}
 
 
+def unskinned_origin_plan(objects):
+    """Pure (FIX 66): Karlach solo #40 -- Greataxe object
+    deleted (FIX 65) but an ornate plate stayed on the
+    floor between her feet. It was not the axe: gate dump
+    shows only 3 materialed primitives without JOINTS --
+    Karlach Horns-1 (on her head, geometry placed) and
+    Minthara Left/Right Shoulder-3. The shoulder pads have
+    no armature modifier and their geometry sits at the
+    origin, so both export unskinned at the floor,
+    overlapping into one symmetrical plate. objects:
+    [{name, hide_render, faces, skinned, bounds}] bounds =
+    world (minx,maxx,miny,maxy,minz,maxz) or None; skinned
+    = armature modifier present (what makes JOINTS in the
+    GLB). Delete working copy: materialed, unskinned,
+    whole bounds in the bottom quarter of the girl's
+    height, sitting on the floor, centered on x=0 -- a
+    prop/alternate piece the maker left at the origin,
+    never part of the default girl. Placed unskinned
+    pieces keep: horns/lashes/glasses (bounds high),
+    footwear/anklets (floor names exempt). Reference
+    height = top of skinned meshes, else top of all.
+    Returns {reference_height, delete:[{name,why,bounds}],
+    kept_unskinned:[names]} or None when no reference."""
+    tops = [float(o["bounds"][5]) for o in objects
+            if o.get("bounds") and o.get("skinned")]
+    if not tops:
+        tops = [float(o["bounds"][5]) for o in objects
+                if o.get("bounds")]
+    if not tops:
+        return None
+    ref = max(tops)
+    if ref <= 0:
+        return None
+    floor_exempt_re = re.compile(
+        r"shoe|boot|sandal|sock|stocking|footwear|anklet|"
+        r"toe|heel|sneaker", re.I)
+    delete, kept = [], []
+    for o in objects:
+        if o.get("skinned") or not o.get("bounds") or \
+                not o.get("faces"):
+            continue
+        minx, maxx, miny, maxy, minz, maxz = \
+            [float(v) for v in o["bounds"]]
+        center_x = (minx + maxx) / 2.0
+        if maxz <= 0.25 * ref and minz >= -0.05 * ref and \
+                abs(center_x) <= 0.10 * ref and \
+                not floor_exempt_re.search(o["name"]):
+            delete.append({
+                "name": o["name"],
+                "why": "unskinned at origin/floor "
+                       "maxz=%.3f ref=%.3f (FIX 66)"
+                       % (maxz, ref),
+                "bounds": [minx, maxx, miny, maxy,
+                           minz, maxz]})
+        else:
+            kept.append(o["name"])
+    return {"reference_height": ref,
+            "delete": sorted(delete,
+                             key=lambda d: d["name"]),
+            "kept_unskinned": sorted(kept)}
+
+
 def remaining_hair_violations(object_names, plan):
     """Pure (FIX 20): after deletion exactly the keeper of
     each duplicate stem may remain. Returns loud strings."""
@@ -5316,6 +5378,59 @@ def main(argv):
             print("PREP-GIANT48 %r object DELETED from "
                   "working copy (%s; children reparented %s; "
                   "source untouched)"
+                  % (name, item["why"], children))
+    # FIX 66: unskinned origin/floor plate (Karlach solo
+    # #40 Minthara shoulder pads, no armature modifier,
+    # geometry at origin -> plate between feet).
+    def _world_bounds(ob):
+        try:
+            mw = ob.matrix_world
+            pts = [[sum(mw[r][c] * corner[c]
+                         for c in range(3)) + mw[r][3]
+                    for r in range(3)]
+                   for corner in ob.bound_box]
+            return [min(p[0] for p in pts),
+                    max(p[0] for p in pts),
+                    min(p[1] for p in pts),
+                    max(p[1] for p in pts),
+                    min(p[2] for p in pts),
+                    max(p[2] for p in pts)]
+        except Exception:  # noqa: BLE001
+            return None
+    origin_plan = unskinned_origin_plan(
+        [{"name": ob.name,
+          "hide_render": bool(ob.hide_render),
+          "faces": len(ob.data.polygons),
+          "skinned": any(m.type == "ARMATURE"
+                         for m in ob.modifiers),
+          "bounds": _world_bounds(ob)}
+         for ob in bpy.data.objects if ob.type == "MESH"])
+    report["unskinned_origin"] = origin_plan
+    if origin_plan:
+        print("PREP-ORIGIN66 census reference_height=%.3f "
+              "delete=%s kept_unskinned=%s (FIX 66)"
+              % (origin_plan["reference_height"],
+                 [(d["name"], d["why"])
+                  for d in origin_plan["delete"]],
+                 origin_plan["kept_unskinned"]))
+        for item in origin_plan["delete"]:
+            name = item["name"]
+            if name not in bpy.data.objects:
+                continue
+            ob = bpy.data.objects[name]
+            children = [c.name for c in ob.children]
+            for child in list(ob.children):
+                mw = child.matrix_world.copy()
+                child.parent = None
+                child.matrix_world = mw
+            try:
+                ob.data.use_fake_user = True
+            except Exception:  # noqa: BLE001
+                pass
+            bpy.data.objects.remove(ob, do_unlink=True)
+            print("PREP-ORIGIN66 %r object DELETED from "
+                  "working copy (%s; children reparented "
+                  "%s; source untouched)"
                   % (name, item["why"], children))
     # FIX 56: futa slot faces before census/grey.
     apply_futa_slot_faces(report)

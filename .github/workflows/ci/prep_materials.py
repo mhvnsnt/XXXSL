@@ -342,13 +342,28 @@ ROLE_SUFFIX = {"R": "roughness", "N": "normal", "D": "diffuse",
                "A": "alpha", "B": "other", "S": "other"}  # FIX 52 ArmsB; FIX 61 ArmsS specular
 
 
+def _strip_ext_tokens(name):
+    """Pure (FIX 71): Blender datablock names carry the source
+    extension as a token -- 'TorsoB_jpg' (from TorsoB.jpg.png),
+    'HeadD_png'. Strip trailing _jpg/_png/... tokens so the
+    real role suffix (TorsoB bump) classifies; without this
+    TorsoB_jpg read 'unknown' and beat Thrud's skin diffuse."""
+    stem = name or ""
+    while True:
+        new = re.sub(
+            r"[._ ](png|jpe?g|tga|dds|bmp|webp|tiff?|exr|hdr)$",
+            "", stem, flags=re.I)
+        if new == stem:
+            return stem
+        stem = new
+
+
 def classify_map_role(name):
     """Pure: map role from image name. 'Xi Yue_Rh_<UDIM>.jpg' ->
     roughness; 'ArmsD.jpg' -> diffuse; unknown names -> 'unknown'
     (eligible diffuse candidate; known non-diffuse never is)."""
     stem = re.sub(r"\.\d+$", "", name or "")  # .001 duplicate
-    stem = re.sub(r"\.(png|jpe?g|tga|dds|bmp|webp|tiff?|exr|hdr)$",
-                  "", stem, flags=re.I)
+    stem = _strip_ext_tokens(stem)
     stem = re.sub(r"\.texout$", "", stem, flags=re.I)  # FIX 59
     stem = re.sub(r"[._]<UDIM>$", "", stem, flags=re.I)
     stem = re.sub(r"[._]1\d{3}$", "", stem)
@@ -362,6 +377,11 @@ def classify_map_role(name):
         joined = re.sub(r"[^a-z]", "", stem.lower())
         # FIX 61 joined packed suffixes: GlassesSRM, shoesSPC
         if joined.endswith(("srm", "spc")):
+            return "other"
+        # FIX 71: SSS buried mid-name (GensMapSSS_Default_P_1009
+        # read 'unknown' and was rescued into Base Color over
+        # Thrud's tattoo skin diffuse). SSS maps are never base.
+        if re.search(r"sss(?![a-z])", stem.lower()):
             return "other"
         if joined.endswith("dif"):
             return "diffuse"
@@ -401,8 +421,7 @@ def _stem_core(name):
     """Pure: normalized core of a material/image name with role
     suffixes stripped. BodyD->body, GenitalsColor->genitals,
     Shadowheart Body->body, bra-1->bra, Head.001->head."""
-    stem = re.sub(r"\.(png|jpe?g|tga|dds|bmp|webp|tiff?|exr|hdr)$",
-                  "", name or "", flags=re.I)
+    stem = _strip_ext_tokens(name or "")  # FIX 71 TorsoB_jpg
     stem = re.sub(r"[._]<UDIM>$", "", stem, flags=re.I)
     stem = re.sub(r"[._]1\d{3}$", "", stem)
     stem = re.sub(r"\.\d+$", "", stem)          # Head.001
@@ -432,8 +451,22 @@ def _is_overlay(name):
     tokens = {t.lower() for t in
               re.split(r"[^A-Za-z0-9]+", name or "") if t}
     joined = re.sub(r"[^a-z]", "", (name or "").lower())
-    return bool(tokens & OVERLAY_TOKENS) or any(
-        w in joined for w in OVERLAY_TOKENS if len(w) >= 5)
+    hits = (tokens & OVERLAY_TOKENS) | {
+        w for w in OVERLAY_TOKENS
+        if len(w) >= 5 and w in joined}
+    if not hits:
+        return False
+    # FIX 71: a tattoo DIFFUSE map (ThrudTorsoTattoo_D,
+    # ThrudArmsTattoos_D -- sRGB skin means .61/.45/.37) is
+    # the full base diffuse with tattoos painted in, not a
+    # decal layer. Calling it overlay let the rescue replace
+    # it with grayscale TorsoB_jpg / GensMapSSS and Thrud's
+    # torso rendered grey. Tattoo-only hit + diffuse role
+    # is base; any other overlay token still counts.
+    if hits <= {"tattoo"} and \
+            classify_map_role(name) == "diffuse":
+        return False
+    return True
 
 
 def stem_match_core(core, mat_core):

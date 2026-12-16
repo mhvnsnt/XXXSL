@@ -1,0 +1,28 @@
+{
+ "file": "Essi_restored.glb",
+ "bytes": 160694272,
+ "sha256": "4d3c4b79e7e92772cf88eec17a004fb8968a03aed5be51dc4e2a3eccbe1858cf",
+ "parts": [
+  "essi-restored-part000",
+  "essi-restored-part001",
+  "essi-restored-part002",
+  "essi-restored-part003",
+  "essi-restored-part004",
+  "essi-restored-part005",
+  "essi-restored-part006",
+  "essi-restored-part007",
+  "essi-restored-part008",
+  "essi-restored-part009",
+  "essi-restored-part010"
+ ],
+ "chunk_bytes": 16000000,
+ "reassemble": "cat essi-restored-part000 essi-restored-part001 essi-restored-part002 essi-restored-part003 essi-restored-part004 essi-restored-part005 essi-restored-part006 essi-restored-part007 essi-restored-part008 essi-restored-part009 essi-restored-part010 > Essi_restored.glb",
+ "source_blend": "Essi_1.0.blend",
+ "source": "mhvnsnt/physics-playground-pwa release model-intake-20261108",
+ "source_blend_sha256": "bc2cb1bd587692ae8250fb97fb199f1f04185f8d09023ca23c1f1afd7b8095a4",
+ "morph_entries": 260,
+ "unique_morphs": 111,
+ "served_morph_entries": 253,
+ "served_unique_morphs": 106,
+ "exporter": "Blender 5.3.1 glTF, export_apply=False, muted shape keys unmuted+zeroed"
+}

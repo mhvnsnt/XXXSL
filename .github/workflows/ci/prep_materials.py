@@ -3508,6 +3508,71 @@ def remove_hidden_proxy_meshes(report):
              kept_hidden_materialed))
 
 
+def shape_key_rename_plan(names):
+    """Pure FIX 73 (Malevola export #82, 668<670): Eye L/R
+    each carry 14 keys, GLB carries 13 (old manifest same).
+    Khronos exporter skips the first key block AND any later
+    key literally named 'Basis'; inventory counts len-1, so
+    a non-first Basis morph vanishes silently. Rename plan:
+    every 'Basis' after index 0 -> 'Basis_morph73' (unique
+    suffix if taken). Data untouched, working copy only."""
+    plan = {}
+    taken = set(names)
+    for i, name in enumerate(names):
+        if i and name == "Basis":
+            new = "Basis_morph73"
+            n = 1
+            while new in taken:
+                n += 1
+                new = "Basis_morph73_%d" % n
+            plan[i] = new
+            taken.add(new)
+    return plan
+
+
+def apply_shape_key_census(report):
+    """FIX 73: loud per-object shape-key census + Basis
+    rename + unmute in working copy. Zero-delta keys named
+    (small meshes) -- exporter sparse-omit can drop empty
+    morphs; exporter now forces sparse off (FIX 73)."""
+    rows = []
+    for ob in bpy.data.objects:
+        if getattr(ob, "type", "") != "MESH":
+            continue
+        sk = getattr(ob.data, "shape_keys", None)
+        if not sk or not sk.key_blocks:
+            continue
+        blocks = list(sk.key_blocks)
+        names = [kb.name for kb in blocks]
+        plan = shape_key_rename_plan(names)
+        for i, new in plan.items():
+            print("PREP-KEYS73 %r key[%d] %r -> %r (non-first "
+                  "Basis morph exporter would skip; FIX 73)"
+                  % (ob.name, i, names[i], new))
+            blocks[i].name = new
+            names[i] = new
+        muted = [kb.name for kb in blocks if kb.mute]
+        for kb in blocks:
+            kb.mute = False
+        zero = []
+        verts = len(ob.data.vertices)
+        if verts and verts * len(blocks) <= 2000000:
+            ref = blocks[0].data
+            for kb in blocks[1:]:
+                if all(abs(kb.data[j].co[k] - ref[j].co[k]) < 1e-9
+                       for j in range(verts) for k in range(3)):
+                    zero.append(kb.name)
+        row = {"object": ob.name, "mesh": ob.data.name,
+               "keys": names, "muted": muted,
+               "zero_delta": zero,
+               "reference": getattr(
+                   getattr(sk, "reference_key", None),
+                   "name", None)}
+        rows.append(row)
+        print("PREP-KEYS73 %s" % row)
+    report["shape_keys73"] = rows
+
+
 RESERVED_ATTR_NAMES = {"position", "normal", "material_index",
                        ".edge_verts", ".corner_vert",
                        ".corner_edge", ".face_offset"}
@@ -5999,6 +6064,8 @@ def main(argv):
     # duplicates/unused/group/no-Principled), before save.
     grey_fatal = final_grey_sweep(list(bpy.data.materials),
                                   faces, report)
+    # FIX 73: shape-key census/Basis rename/unmute before save.
+    apply_shape_key_census(report)
     bpy.ops.wm.save_as_mainfile(filepath=out_blend)
     n_rep = sum(len(m["repairs"]) for m in report["materials"])
     n_clamp = sum(len(m["clamps"]) for m in report["materials"])

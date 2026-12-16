@@ -363,6 +363,33 @@ jobs:
             2>&1 | tee work/logs/prep.log
           echo "BLEND=$PREP" >> "$GITHUB_ENV"
 
+      # FIX80-SWAP-BEGIN
+      # Export #90 (Tifa): runner lost/OOM in export step.
+      # 84G disk avail on runner vs 16G RAM: add 24G swap
+      # so a big-girl export degrades to slow, not dead.
+      # Skipped loud if disk avail is short; never fatal
+      # to the chain by itself (prep pruning is primary).
+      - name: Add swap headroom for big exports (FIX 80)
+        run: |
+          set -uo pipefail
+          free -h; df -h /
+          AVAIL_KB="$(df -Pk / | awk 'NR==2 {print $4}')"
+          if [ "${AVAIL_KB:-0}" -lt 41943040 ]; then
+            echo "FIX80 swap skipped: only ${AVAIL_KB}KB avail on /"
+            exit 0
+          fi
+          if sudo fallocate -l 24G /swapfile80 && \
+             sudo chmod 600 /swapfile80 && \
+             sudo mkswap /swapfile80 && \
+             sudo swapon /swapfile80; then
+            echo "FIX80 swap on: 24G /swapfile80"
+          else
+            echo "FIX80 swap setup failed; continuing without swap"
+            sudo rm -f /swapfile80 || true
+          fi
+          free -h
+      # FIX80-SWAP-END
+
       - name: Export with locked Khronos preset (no fallbacks)
         run: |
           set -euo pipefail

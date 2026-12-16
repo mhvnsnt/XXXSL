@@ -3474,6 +3474,89 @@ def transparent_only_tree(node_types):
         types <= {"OUTPUT_MATERIAL", "BSDF_TRANSPARENT"}
 
 
+# FIX 80 (Tifa export #90): runner lost/OOM in export
+# step (915 bones, 1091 keys, 164 meshes, 109 materials,
+# 226 images; died extracting body after DashBikini_Bra).
+# Census (export #88 prep.log): visible real meshes are
+# body/hair/eyes/brows/lashes/tear only -- NO outfit is
+# visible. All 50 outfit meshes (368,731 faces, 16
+# families: Bikini/Casual/Christmas/Extras/FF Default/
+# Pink Dress/Lingerie/Pajamas/Pasties/Sport/Strip/
+# Swimsuit) are hide_render=True, and the locked preset
+# has no use_renderable, so the exporter gathers every
+# hidden wardrobe family + its materials/images. Plus
+# 107 visible zero-face GZM/cs rig controls. Prune the
+# working copy to the league default (bikini, FIX 70
+# precedent) + delete zero-face controls; source blend
+# never saved. Gate unchanged: inventory is taken from
+# the prepped blend, counts in==out still enforced.
+def hidden_wardrobe_plan(objects):
+    """Pure (FIX 80): hidden wardrobe-family pack with no
+    visible outfit -> keep bikini family only, delete
+    other hidden families. objects: [{name, hide_render,
+    faces, slots}]. Family = prefix before ' - '.
+    Trigger needs >=4 hidden families, a bikini family,
+    and NO visible outfit mesh (visible materialed
+    non-exempt mesh in a ' - ' family or outfit-named):
+    Shadowheart single hidden outfit (<4) and Karlach
+    visible stack untouched. Body/hair/eye/lash/brow/
+    tear/teeth/tongue/skin/face exempt either side."""
+    exempt_re = re.compile(
+        r"hair|body|skin|face|eye|teeth|tongue|lash|brow|"
+        r"tear", re.I)
+    outfit_re = re.compile(
+        r"dress|skirt|top|bra|panty|teddy|bikini|bottom|"
+        r"suit|lingerie|swimsuit|outfit|cloth|armor|jacket|"
+        r"pants|stocking|glove|boot|shoe|sweater|shirt|"
+        r"shorts|hat|glasses|heel|sandal|sneaker", re.I)
+    fams = {}
+    visible_outfit = []
+    for o in objects or []:
+        name = str(o.get("name") or "")
+        if exempt_re.search(name):
+            continue
+        if not o.get("faces"):
+            continue
+        if not any(o.get("slots") or []):
+            continue
+        fam = name.split(" - ")[0].strip() \
+            if " - " in name else None
+        if o.get("hide_render"):
+            if fam:
+                fams.setdefault(fam, []).append(name)
+        elif fam or outfit_re.search(name):
+            visible_outfit.append(name)
+    if len(fams) < 4 or visible_outfit:
+        return None
+    bikini = sorted(f for f in fams
+                    if "bikini" in f.lower())
+    if not bikini:
+        return None
+    keep = bikini[0]
+    delete = sorted(n for f, names in fams.items()
+                    if f != keep for n in names)
+    if not delete:
+        return None
+    return {"families": sorted(fams),
+            "keeper_family": keep,
+            "keeper": sorted(fams[keep]),
+            "delete": delete}
+
+
+def zero_face_control_plan(objects):
+    """Pure (FIX 80): zero-face rig-control meshes
+    (GZM_/WGT-/cs_ class, CONTROL_MESH_RE) export as
+    empty nodes and bloat the gather (Tifa: 107 visible
+    GZM controls). Delete working copy regardless of
+    visibility; a control WITH faces keeps (FIX 36
+    material-None path owns that class), real zero-face
+    non-control meshes keep."""
+    return sorted(
+        str(o.get("name")) for o in objects or []
+        if not o.get("faces")
+        and CONTROL_MESH_RE.search(str(o.get("name") or "")))
+
+
 def solid_color_decision(name, shader_colors):
     """Pure (FIX 72): shader_colors = [(node_type, rgba)]
     authored solid colors found in the tree/groups.
@@ -6169,6 +6252,71 @@ def main(argv):
                   "working copy (stacked outfit family; "
                   "children reparented %s; source "
                   "untouched)" % (name, children))
+    # FIX 80: hidden wardrobe pack (Tifa export #90 OOM:
+    # 50 hidden outfit meshes / 16 families, no visible
+    # outfit) -> bikini keeper only; zero-face rig
+    # controls deleted. Before census/grey/giant.
+    _wardrobe_objs = [
+        {"name": ob.name,
+         "hide_render": bool(ob.hide_render),
+         "faces": len(ob.data.polygons),
+         "slots": [getattr(sl.material, "name", None)
+                   for sl in ob.material_slots]}
+        for ob in bpy.data.objects if ob.type == "MESH"]
+    wardrobe_plan = hidden_wardrobe_plan(_wardrobe_objs)
+    report["hidden_wardrobe"] = wardrobe_plan
+    if wardrobe_plan:
+        print("PREP-WARDROBE80 census families=%s "
+              "keeper=%s keeper_meshes=%s delete=%d "
+              "(FIX 80)"
+              % (wardrobe_plan["families"],
+                 wardrobe_plan["keeper_family"],
+                 wardrobe_plan["keeper"],
+                 len(wardrobe_plan["delete"])))
+        for name in wardrobe_plan["delete"]:
+            if name not in bpy.data.objects:
+                continue
+            ob = bpy.data.objects[name]
+            children = [c.name for c in ob.children]
+            for child in list(ob.children):
+                mw = child.matrix_world.copy()
+                child.parent = None
+                child.matrix_world = mw
+            try:
+                ob.data.use_fake_user = True
+            except Exception:  # noqa: BLE001
+                pass
+            bpy.data.objects.remove(ob, do_unlink=True)
+            print("PREP-WARDROBE80 %r object DELETED "
+                  "from working copy (hidden wardrobe "
+                  "family; children reparented %s; "
+                  "source untouched)" % (name, children))
+    control_plan = zero_face_control_plan(
+        [{"name": ob.name,
+          "faces": len(ob.data.polygons)}
+         for ob in bpy.data.objects if ob.type == "MESH"])
+    report["zero_face_controls"] = control_plan
+    if control_plan:
+        print("PREP-CONTROL80 census delete=%d %s "
+              "(FIX 80)" % (len(control_plan),
+                            control_plan[:8]))
+        for name in control_plan:
+            if name not in bpy.data.objects:
+                continue
+            ob = bpy.data.objects[name]
+            children = [c.name for c in ob.children]
+            for child in list(ob.children):
+                mw = child.matrix_world.copy()
+                child.parent = None
+                child.matrix_world = mw
+            try:
+                ob.data.use_fake_user = True
+            except Exception:  # noqa: BLE001
+                pass
+            bpy.data.objects.remove(ob, do_unlink=True)
+        print("PREP-CONTROL80 %d zero-face control "
+              "object(s) DELETED from working copy "
+              "(source untouched)" % len(control_plan))
     # FIX 48: giant control-shape arms/hands + futa variant
     # + hidden wardrobe shells (Widowmaker solo #25).
     def _world_diag(ob):

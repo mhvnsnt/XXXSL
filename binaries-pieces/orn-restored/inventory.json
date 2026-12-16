@@ -1,0 +1,4748 @@
+{
+ "blend": "/home/hatch/workspace/restore-stripped/batch3/dl/Orn_v1.blend",
+ "blender": "5.3.1",
+ "objects": [
+  {
+   "name": "000_Rig_Orn",
+   "type": "ARMATURE",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "Orn_Append"
+   ],
+   "in_view_layer": true,
+   "bones": 460,
+   "deform_bones": 110
+  },
+  {
+   "name": "01_Orn_Body",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": "000_Rig_Orn",
+   "collections": [
+    "Meshes"
+   ],
+   "in_view_layer": true,
+   "mesh": "Plane",
+   "verts": 6235,
+   "polys": 6064,
+   "materials": [
+    "Orn_Body",
+    "Hair_Red",
+    "Black",
+    "Teeth"
+   ],
+   "vg": 135,
+   "mods": [
+    [
+     "Armature",
+     "ARMATURE"
+    ],
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": [
+    {
+     "name": "Basis",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Frown",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Smile",
+     "value": 0.8894,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "MouthOpen1",
+     "value": 0.0322,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "MouthOpen2",
+     "value": 0.1049,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "TeethShow",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Eye.Close.L",
+     "value": 0.3445,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Eye.Close.R",
+     "value": 0.1653,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Brow.Worry.L",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Brow.Worry.R",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Brow.Angry.L",
+     "value": 0.1427,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Brow.Angry.R",
+     "value": 0.1427,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Eye.Wide.L",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Eye.Wide.R",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Face_Alt",
+     "value": 1.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Flare",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Cock_Rub_Mid",
+     "value": 0.0,
+     "mute": false,
+     "min": -1.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Cock_Rub_Tip",
+     "value": -0.0,
+     "mute": false,
+     "min": -1.0,
+     "max": 1.0,
+     "rel": "Basis"
+    }
+   ],
+   "sk_drivers": 16
+  },
+  {
+   "name": "01_Orn_Eyebrows",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": "000_Rig_Orn",
+   "collections": [
+    "Meshes"
+   ],
+   "in_view_layer": true,
+   "mesh": "Plane.014",
+   "verts": 100,
+   "polys": 100,
+   "materials": [
+    "Orn_Body",
+    "Hair_Red",
+    "Black",
+    "Teeth"
+   ],
+   "vg": 126,
+   "mods": [
+    [
+     "Armature",
+     "ARMATURE"
+    ],
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": [
+    {
+     "name": "Basis",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "EyeWide",
+     "value": 1.0,
+     "mute": true,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "BrowsAngry",
+     "value": 1.0,
+     "mute": true,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "EyeClose",
+     "value": 1.0,
+     "mute": true,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "BrowsWorry",
+     "value": 1.0,
+     "mute": true,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Frown",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Smile",
+     "value": 0.8894,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "MouthOpen1",
+     "value": 0.0322,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "MouthOpen2",
+     "value": 0.1049,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "TeethShow",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Eye.Close.L",
+     "value": 0.3445,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Eye.Close.R",
+     "value": 0.1653,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Brow.Worry.L",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Brow.Worry.R",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Brow.Angry.L",
+     "value": 0.1427,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Brow.Angry.R",
+     "value": 0.1427,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Eye.Wide.L",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Eye.Wide.R",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Flare",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    }
+   ],
+   "sk_drivers": 13
+  },
+  {
+   "name": "01_Orn_Eyelashes",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": "000_Rig_Orn",
+   "collections": [
+    "Meshes"
+   ],
+   "in_view_layer": true,
+   "mesh": "Plane.016",
+   "verts": 560,
+   "polys": 488,
+   "materials": [
+    "Orn_Body",
+    "Hair_Red",
+    "Black",
+    "Teeth"
+   ],
+   "vg": 126,
+   "mods": [
+    [
+     "Armature",
+     "ARMATURE"
+    ],
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": [
+    {
+     "name": "Basis",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "EyeWide",
+     "value": 1.0,
+     "mute": true,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "BrowsAngry",
+     "value": 1.0,
+     "mute": true,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "EyeClose",
+     "value": 1.0,
+     "mute": true,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "BrowsWorry",
+     "value": 1.0,
+     "mute": true,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Frown",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Smile",
+     "value": 0.8894,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "MouthOpen1",
+     "value": 0.0322,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "MouthOpen2",
+     "value": 0.1049,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "TeethShow",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Eye.Close.L",
+     "value": 0.3445,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Eye.Close.R",
+     "value": 0.1653,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Brow.Worry.L",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Brow.Worry.R",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Brow.Angry.L",
+     "value": 0.1427,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Brow.Angry.R",
+     "value": 0.1427,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Eye.Wide.L",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Eye.Wide.R",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Flare",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Key 19",
+     "value": 1.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    }
+   ],
+   "sk_drivers": 13
+  },
+  {
+   "name": "01_Orn_Teeth",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": "000_Rig_Orn",
+   "collections": [
+    "Meshes"
+   ],
+   "in_view_layer": true,
+   "mesh": "Plane.002",
+   "verts": 791,
+   "polys": 1574,
+   "materials": [
+    "Orn_Teeth"
+   ],
+   "vg": 135,
+   "mods": [
+    [
+     "Armature",
+     "ARMATURE"
+    ],
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": [
+    {
+     "name": "Basis",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Frown",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Smile",
+     "value": 0.8894,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "MouthOpen1",
+     "value": 0.0322,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "MouthOpen2",
+     "value": 0.1049,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "TeethShow",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Eye.Close.L",
+     "value": 0.3445,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Eye.Close.R",
+     "value": 0.1653,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Brow.Worry.L",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Brow.Worry.R",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Brow.Angry.L",
+     "value": 0.1427,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Brow.Angry.R",
+     "value": 0.1427,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Eye.Wide.L",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Eye.Wide.R",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Face_Alt",
+     "value": 1.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Flare",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Cock_Rub_Mid",
+     "value": 0.0,
+     "mute": false,
+     "min": -1.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "Cock_Rub_Tip",
+     "value": -0.0,
+     "mute": false,
+     "min": -1.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "AdjTeeth",
+     "value": 1.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    }
+   ],
+   "sk_drivers": 16
+  },
+  {
+   "name": "01_Rig_Orn_Cape",
+   "type": "ARMATURE",
+   "hide": null,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "Clothes_Guard"
+   ],
+   "in_view_layer": false,
+   "bones": 22,
+   "deform_bones": 22
+  },
+  {
+   "name": "02_EyeShadow",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": "000_Rig_Orn",
+   "collections": [
+    "Meshes"
+   ],
+   "in_view_layer": true,
+   "mesh": "Sphere.002",
+   "verts": 482,
+   "polys": 512,
+   "materials": [
+    "Eye_Shadow"
+   ],
+   "vg": 190,
+   "mods": [
+    [
+     "Mirror",
+     "MIRROR"
+    ],
+    [
+     "Subsurf",
+     "SUBSURF"
+    ],
+    [
+     "Armature",
+     "ARMATURE"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "02_Orn_Beard",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": "000_Rig_Orn",
+   "collections": [
+    "Meshes"
+   ],
+   "in_view_layer": true,
+   "mesh": "BezierCurve.040",
+   "verts": 1152,
+   "polys": 704,
+   "materials": [
+    "Hair_Red"
+   ],
+   "vg": 87,
+   "mods": [
+    [
+     "Armature",
+     "ARMATURE"
+    ],
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "02_Orn_Earrings",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": "000_Rig_Orn",
+   "collections": [
+    "Meshes"
+   ],
+   "in_view_layer": true,
+   "mesh": "Torus.001",
+   "verts": 288,
+   "polys": 288,
+   "materials": [
+    "Bronze 01_1k"
+   ],
+   "vg": 93,
+   "mods": [
+    [
+     "Armature",
+     "ARMATURE"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "02_Orn_Eyes",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": "000_Rig_Orn",
+   "collections": [
+    "Meshes"
+   ],
+   "in_view_layer": true,
+   "mesh": "Sphere.001",
+   "verts": 546,
+   "polys": 576,
+   "materials": [
+    "Eru_Re_Eyes"
+   ],
+   "vg": 103,
+   "mods": [
+    [
+     "Mirror",
+     "MIRROR"
+    ],
+    [
+     "Armature",
+     "ARMATURE"
+    ],
+    [
+     "Subsurf",
+     "SUBSURF"
+    ],
+    [
+     "Auto Smooth",
+     "NODES"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": [
+    {
+     "name": "Basis",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    },
+    {
+     "name": "EyeShrink",
+     "value": 0.0,
+     "mute": false,
+     "min": 0.0,
+     "max": 1.0,
+     "rel": "Basis"
+    }
+   ],
+   "sk_drivers": 1
+  },
+  {
+   "name": "02_Orn_Eyes_Cornea",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": "000_Rig_Orn",
+   "collections": [
+    "Meshes"
+   ],
+   "in_view_layer": true,
+   "mesh": "Sphere.003",
+   "verts": 482,
+   "polys": 512,
+   "materials": [
+    "Eye_Cornea"
+   ],
+   "vg": 190,
+   "mods": [
+    [
+     "Mirror",
+     "MIRROR"
+    ],
+    [
+     "Armature",
+     "ARMATURE"
+    ],
+    [
+     "Subsurf",
+     "SUBSURF"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "02_Orn_Hair_Chest",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": "000_Rig_Orn",
+   "collections": [
+    "Meshes"
+   ],
+   "in_view_layer": true,
+   "mesh": "Plane.013",
+   "verts": 1236,
+   "polys": 618,
+   "materials": [
+    "Hair_Red"
+   ],
+   "vg": 126,
+   "mods": [
+    [
+     "Armature",
+     "ARMATURE"
+    ],
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "02_Orn_Hair_Head",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": "000_Rig_Orn",
+   "collections": [
+    "Meshes"
+   ],
+   "in_view_layer": true,
+   "mesh": "BezierCurve.009",
+   "verts": 1116,
+   "polys": 682,
+   "materials": [
+    "Hair_Red"
+   ],
+   "vg": 93,
+   "mods": [
+    [
+     "Armature",
+     "ARMATURE"
+    ],
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "02_ORN_PenisCurve",
+   "type": "CURVE",
+   "hide": false,
+   "hide_viewport": true,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "Orn_Append"
+   ],
+   "in_view_layer": true,
+   "curve_splines": 1,
+   "bevel_depth": 0.0
+  },
+  {
+   "name": "02_Orn_Pubic",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": "000_Rig_Orn",
+   "collections": [
+    "Meshes"
+   ],
+   "in_view_layer": true,
+   "mesh": "Plane.010",
+   "verts": 864,
+   "polys": 432,
+   "materials": [
+    "Hair_Red"
+   ],
+   "vg": 135,
+   "mods": [
+    [
+     "Armature",
+     "ARMATURE"
+    ],
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "02_Orn_Tail_Mane",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": "000_Rig_Orn",
+   "collections": [
+    "Meshes"
+   ],
+   "in_view_layer": true,
+   "mesh": "Plane.004",
+   "verts": 336,
+   "polys": 168,
+   "materials": [
+    "Hair_Red"
+   ],
+   "vg": 126,
+   "mods": [
+    [
+     "Armature",
+     "ARMATURE"
+    ],
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "03_Orn_BeltBuckle",
+   "type": "MESH",
+   "hide": null,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": "000_Rig_Orn",
+   "collections": [
+    "Clothes_Guard"
+   ],
+   "in_view_layer": false,
+   "mesh": "Cube.001",
+   "verts": 144,
+   "polys": 166,
+   "materials": [
+    "Brushed Iron 04_1k"
+   ],
+   "vg": 126,
+   "mods": [
+    [
+     "Armature",
+     "ARMATURE"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "03_Orn_Cape",
+   "type": "MESH",
+   "hide": null,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": "01_Rig_Orn_Cape",
+   "collections": [
+    "Clothes_Guard"
+   ],
+   "in_view_layer": false,
+   "mesh": "Plane.003",
+   "verts": 247,
+   "polys": 216,
+   "materials": [
+    "Red Fabric 006_1k",
+    "Copper 01_1k"
+   ],
+   "vg": 22,
+   "mods": [
+    [
+     "Armature",
+     "ARMATURE"
+    ],
+    [
+     "Solidify",
+     "SOLIDIFY"
+    ],
+    [
+     "Subdivision",
+     "SUBSURF"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "03_Orn_Leather_Harness",
+   "type": "MESH",
+   "hide": null,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": "000_Rig_Orn",
+   "collections": [
+    "Clothes_Guard"
+   ],
+   "in_view_layer": false,
+   "mesh": "NurbsPath",
+   "verts": 960,
+   "polys": 956,
+   "materials": [
+    "Leather Black 007_1k"
+   ],
+   "vg": 126,
+   "mods": [
+    [
+     "Armature",
+     "ARMATURE"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "03_Orn_Pants",
+   "type": "MESH",
+   "hide": null,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": "000_Rig_Orn",
+   "collections": [
+    "Clothes_Guard"
+   ],
+   "in_view_layer": false,
+   "mesh": "Plane.012",
+   "verts": 677,
+   "polys": 624,
+   "materials": [
+    "Dark Fabric 002_1k.001"
+   ],
+   "vg": 126,
+   "mods": [
+    [
+     "Armature",
+     "ARMATURE"
+    ],
+    [
+     "Solidify",
+     "SOLIDIFY"
+    ],
+    [
+     "Subdivision.001",
+     "SUBSURF"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "03_Orn_Shoulders",
+   "type": "MESH",
+   "hide": null,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": "000_Rig_Orn",
+   "collections": [
+    "Clothes_Guard"
+   ],
+   "in_view_layer": false,
+   "mesh": "4834039efabe43768fe5d2419250162e.obj",
+   "verts": 1276,
+   "polys": 1106,
+   "materials": [
+    "Shoulderpads",
+    "ShoulderpadsLeather",
+    "Copper 01_1k"
+   ],
+   "vg": 98,
+   "mods": [
+    [
+     "Armature",
+     "ARMATURE"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "03_Orn_Sword",
+   "type": "MESH",
+   "hide": null,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "Clothes_Guard"
+   ],
+   "in_view_layer": false,
+   "mesh": "Circle.002",
+   "verts": 6937,
+   "polys": 6932,
+   "materials": [
+    "gold",
+    "steel",
+    "leather"
+   ],
+   "vg": 0,
+   "mods": [
+    [
+     "Subsurf",
+     "SUBSURF"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "Area",
+   "type": "LIGHT",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "Functional"
+   ],
+   "in_view_layer": true
+  },
+  {
+   "name": "Area.002",
+   "type": "LIGHT",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "Functional"
+   ],
+   "in_view_layer": true
+  },
+  {
+   "name": "Mirror",
+   "type": "EMPTY",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true
+  },
+  {
+   "name": "Point",
+   "type": "LIGHT",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "Functional"
+   ],
+   "in_view_layer": true
+  },
+  {
+   "name": "WGT-rig_breast.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_breast",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_breast.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_breast",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_chest",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_chest.003",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_index.01.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_index.01",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_index.01.L.001",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_index.01.001",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_index.01.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_index.01",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_index.01.R.001",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_index.01.001",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_index.01_master.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_index.01_master",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_index.01_master.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_index.01_master",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_index.02.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_index.02",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_index.02.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_index.02",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_index.03.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_index.03",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_index.03.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_index.03",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_middle.01.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_middle.01",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_middle.01.L.001",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_middle.01.001",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_middle.01.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_middle.01",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_middle.01.R.001",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_middle.01.001",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_middle.01_master.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_middle.01_master",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_middle.01_master.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_middle.01_master",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_middle.02.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_middle.02",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_middle.02.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_middle.02",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_middle.03.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_middle.03",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_middle.03.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_middle.03",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_pinky.01.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_pinky.01",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_pinky.01.L.001",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_pinky.01.001",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_pinky.01.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_pinky.01",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_pinky.01.R.001",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_pinky.01.001",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_pinky.01_master.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_pinky.01_master",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_pinky.01_master.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_pinky.01_master",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_pinky.02.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_pinky.02",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_pinky.02.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_pinky.02",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_pinky.03.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_pinky.03",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_pinky.03.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_pinky.03",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_ring.01.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_ring.01",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_ring.01.L.001",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_ring.01.001",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_ring.01.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_ring.01",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_ring.01.R.001",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_ring.01.001",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_ring.01_master.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_ring.01_master",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_ring.01_master.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_ring.01_master",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_ring.02.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_ring.02",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_ring.02.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_ring.02",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_ring.03.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_ring.03",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_f_ring.03.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_f_ring.03",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_foot_fk.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_foot_fk",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_foot_fk.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_foot_fk",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_foot_heel_ik.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_foot_heel_ik",
+   "verts": 52,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_foot_heel_ik.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_foot_heel_ik",
+   "verts": 52,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_foot_ik.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_foot_ik",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [
+    [
+     "subsurf",
+     "SUBSURF"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_foot_ik.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_foot_ik",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [
+    [
+     "subsurf",
+     "SUBSURF"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_foot_spin_ik.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_foot_spin_ik",
+   "verts": 52,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_foot_spin_ik.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_foot_spin_ik",
+   "verts": 52,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_foot_tweak.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_foot_tweak",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_foot_tweak.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_foot_tweak",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_forearm_fk.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_forearm_fk",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_forearm_fk.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_forearm_fk",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_forearm_tweak.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_forearm_tweak",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_forearm_tweak.L.001",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_forearm_tweak.001",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_forearm_tweak.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_forearm_tweak",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_forearm_tweak.R.001",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_forearm_tweak.001",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_hand_fk.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_hand_fk",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_hand_fk.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_hand_fk",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_hand_ik.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_hand_ik",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [
+    [
+     "subsurf",
+     "SUBSURF"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_hand_ik.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_hand_ik",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [
+    [
+     "subsurf",
+     "SUBSURF"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_hand_tweak.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_hand_tweak",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_hand_tweak.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_hand_tweak",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_head",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_head.003",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_hips",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_hips.003",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_neck",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_neck.003",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_palm.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_palm",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [
+    [
+     "subsurf",
+     "SUBSURF"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_palm.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_palm",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [
+    [
+     "subsurf",
+     "SUBSURF"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_root",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_root.003",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_shin_fk.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_shin_fk",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_shin_fk.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_shin_fk",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_shin_tweak.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_shin_tweak",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_shin_tweak.L.001",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_shin_tweak.001",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_shin_tweak.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_shin_tweak",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_shin_tweak.R.001",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_shin_tweak.001",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_shoulder.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_shoulder",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_shoulder.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_shoulder",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_spine_fk",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_spine_fk",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_spine_fk.001",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_spine_fk.001",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_spine_fk.002",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_spine_fk.002",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_spine_fk.003",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_spine_fk.003",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_thigh_fk.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_thigh_fk",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_thigh_fk.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_thigh_fk",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_thigh_ik.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_thigh_ik",
+   "verts": 14,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_thigh_ik.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_thigh_ik",
+   "verts": 14,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_thigh_ik_target.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_thigh_ik_target",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_thigh_ik_target.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_thigh_ik_target",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_thigh_parent.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_thigh_parent",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_thigh_parent.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_thigh_parent",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_thigh_tweak.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_thigh_tweak",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_thigh_tweak.L.001",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_thigh_tweak.001",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_thigh_tweak.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_thigh_tweak",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_thigh_tweak.R.001",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_thigh_tweak.001",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_thumb.01.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_thumb.01",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_thumb.01.L.001",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_thumb.01.001",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_thumb.01.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_thumb.01",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_thumb.01.R.001",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_thumb.01.001",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_thumb.01_master.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_thumb.01_master",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_thumb.01_master.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_thumb.01_master",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_thumb.02.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_thumb.02",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_thumb.02.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_thumb.02",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_thumb.03.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_thumb.03",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_thumb.03.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_thumb.03",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_toe_fk.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_toe_fk",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_toe_fk.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_toe_fk",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_toe_ik.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_toe_ik",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_toe_ik.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_toe_ik",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_torso",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_torso.003",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_tweak_spine",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_tweak_spine.018",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_tweak_spine.001",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_tweak_spine.019",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_tweak_spine.002",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_tweak_spine.020",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_tweak_spine.003",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_tweak_spine.021",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_tweak_spine.004",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_tweak_spine.022",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_tweak_spine.005",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_tweak_spine.023",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_upper_arm_fk.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_upper_arm_fk",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_upper_arm_fk.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_upper_arm_fk",
+   "verts": 34,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_upper_arm_ik.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_upper_arm_ik",
+   "verts": 14,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_upper_arm_ik.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_upper_arm_ik",
+   "verts": 14,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_upper_arm_ik_target.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_upper_arm_ik_target",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_upper_arm_ik_target.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_upper_arm_ik_target",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_upper_arm_parent.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_upper_arm_parent",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_upper_arm_parent.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_upper_arm_parent",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_upper_arm_tweak.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_upper_arm_tweak",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_upper_arm_tweak.L.001",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_upper_arm_tweak.001",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_upper_arm_tweak.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_upper_arm_tweak",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_upper_arm_tweak.R.001",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_upper_arm_tweak.001",
+   "verts": 48,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_VIS_thigh_ik_pole.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_VIS_thigh_ik_pole",
+   "verts": 2,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_VIS_thigh_ik_pole.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_VIS_thigh_ik_pole",
+   "verts": 2,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_VIS_upper_arm_ik_pole.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_VIS_upper_arm_ik_pole",
+   "verts": 2,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT-rig_VIS_upper_arm_ik_pole.R",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "WGT-rig_VIS_upper_arm_ik_pole",
+   "verts": 2,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT_Brew.L",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "Plane.030",
+   "verts": 6,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT_Eye.Close",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "Plane.007",
+   "verts": 8,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT_Eyes",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "Plane.015",
+   "verts": 32,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT_Mouth_Control",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "Plane.008",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [
+    [
+     "Subsurf",
+     "SUBSURF"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT_Mouth_Control_Open",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": false,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "Plane.009",
+   "verts": 16,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [
+    [
+     "Subsurf",
+     "SUBSURF"
+    ]
+   ],
+   "particles": [],
+   "shape_keys": []
+  },
+  {
+   "name": "WGT_Penis_Switch",
+   "type": "MESH",
+   "hide": false,
+   "hide_viewport": false,
+   "hide_render": true,
+   "parent": null,
+   "collections": [
+    "WGTS_rig"
+   ],
+   "in_view_layer": true,
+   "mesh": "Plane.001",
+   "verts": 22,
+   "polys": 0,
+   "materials": [],
+   "vg": 0,
+   "mods": [],
+   "particles": [],
+   "shape_keys": []
+  }
+ ],
+ "actions": [
+  {
+   "name": "000_HorsemannAction",
+   "fcurves": "'bpy_func' object has no attribute 'fcurves'",
+   "frame_range": [
+    0.0,
+    0.0
+   ],
+   "users": 1
+  }
+ ],
+ "images": [
+  {
+   "name": "bronze_01_diffuse_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/bronze_01_diffuse_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "bronze_01_displace_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/bronze_01_displace_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "bronze_01_metal_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/bronze_01_metal_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "bronze_01_normal_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/bronze_01_normal_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "bronze_01_roughness_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/bronze_01_roughness_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "brushed_iron_04_diffuse_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/brushed_iron_04_diffuse_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "brushed_iron_04_displace_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/brushed_iron_04_displace_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "brushed_iron_04_metal_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/brushed_iron_04_metal_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "brushed_iron_04_normal_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/brushed_iron_04_normal_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "brushed_iron_04_roughness_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/brushed_iron_04_roughness_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "copper_01_diffuse_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/copper_01_diffuse_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "copper_01_displace_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/copper_01_displace_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "copper_01_metal_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/copper_01_metal_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "copper_01_normal_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/copper_01_normal_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "copper_01_roughness_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/copper_01_roughness_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "dark_fabric_002_diffuse_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/dark_fabric_002_diffuse_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "dark_fabric_002_displace_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/dark_fabric_002_displace_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "dark_fabric_002_normal_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/dark_fabric_002_normal_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "dark_fabric_002_occlusion_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/dark_fabric_002_occlusion_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "dark_fabric_002_roughness_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/dark_fabric_002_roughness_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "DefaultMaterial_Base_Color.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/DefaultMaterial_Base_Color.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "DefaultMaterial_Metallic.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/DefaultMaterial_Metallic.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "DefaultMaterial_Roughness.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/DefaultMaterial_Roughness.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "Eye_Shadow2.png.001",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/Eye_Shadow2.png",
+   "source": "FILE"
+  },
+  {
+   "name": "hair_front.png.002",
+   "size": [
+    512,
+    512
+   ],
+   "packed": true,
+   "filepath": "//textures/hair_front.png",
+   "source": "FILE"
+  },
+  {
+   "name": "hair_front_2.jpg.002",
+   "size": [
+    512,
+    512
+   ],
+   "packed": true,
+   "filepath": "//textures/hair_front_2.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "hair_metal.005",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/hair_metal.png",
+   "source": "FILE"
+  },
+  {
+   "name": "HairHighlightFactor",
+   "size": [
+    512,
+    512
+   ],
+   "packed": true,
+   "filepath": "//textures/HairHighlightFactor.png",
+   "source": "FILE"
+  },
+  {
+   "name": "Horsemann_BaseColor.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": true,
+   "filepath": "//textures/Horsemann_BaseColor.png",
+   "source": "FILE"
+  },
+  {
+   "name": "Horsemann_Normal.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": true,
+   "filepath": "//textures/Horsemann_Normal.png",
+   "source": "FILE"
+  },
+  {
+   "name": "Horsemann_Roughness.png",
+   "size": [
+    4096,
+    4096
+   ],
+   "packed": true,
+   "filepath": "//textures/Horsemann_Roughness.png",
+   "source": "FILE"
+  },
+  {
+   "name": "Horsemann_Tattoo",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true,
+   "filepath": "//textures/Horsemann_Tattoo.png",
+   "source": "FILE"
+  },
+  {
+   "name": "leather_black_007_alpha_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/leather_black_007_alpha_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "leather_black_007_diffuse_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/leather_black_007_diffuse_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "leather_black_007_displace_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/leather_black_007_displace_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "leather_black_007_metal_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/leather_black_007_metal_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "leather_black_007_normal_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/leather_black_007_normal_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "leather_black_007_occlusion_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/leather_black_007_occlusion_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "leather_black_007_roughness_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/leather_black_007_roughness_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "leather_black_007_specular_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/leather_black_007_specular_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "Orn_Eyes.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true,
+   "filepath": "//textures/Orn_Eyes.png",
+   "source": "FILE"
+  },
+  {
+   "name": "Orn_Teeth_Color.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/Orn_Teeth_Color.png",
+   "source": "FILE"
+  },
+  {
+   "name": "Orn_Teeth_Roughness.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/Orn_Teeth_Roughness.png",
+   "source": "FILE"
+  },
+  {
+   "name": "red_fabric_006_alpha_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/red_fabric_006_alpha_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "red_fabric_006_diffuse_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/red_fabric_006_diffuse_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "red_fabric_006_displace_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/red_fabric_006_displace_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "red_fabric_006_normal_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/red_fabric_006_normal_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "red_fabric_006_roughness_xtm_1k.jpg",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/red_fabric_006_roughness_xtm_1k.jpg",
+   "source": "FILE"
+  },
+  {
+   "name": "Shoulder_armorNormalsMap.tga.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/Shoulder_armorNormalsMap.tga.png",
+   "source": "FILE"
+  },
+  {
+   "name": "Teeth",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true,
+   "filepath": "//textures/Orn_Teeth_Roughness.png",
+   "source": "FILE"
+  }
+ ],
+ "collections": [
+  {
+   "name": "Clothes_Guard",
+   "objects": 7,
+   "children": [],
+   "hide_viewport": false,
+   "hide_render": false
+  },
+  {
+   "name": "Functional",
+   "objects": 3,
+   "children": [],
+   "hide_viewport": false,
+   "hide_render": false
+  },
+  {
+   "name": "Meshes",
+   "objects": 13,
+   "children": [],
+   "hide_viewport": false,
+   "hide_render": false
+  },
+  {
+   "name": "Orn_Append",
+   "objects": 2,
+   "children": [
+    "WGTS_rig",
+    "Clothes_Guard",
+    "Meshes"
+   ],
+   "hide_viewport": false,
+   "hide_render": false
+  },
+  {
+   "name": "WGTS_rig",
+   "objects": 139,
+   "children": [],
+   "hide_viewport": true,
+   "hide_render": true
+  }
+ ],
+ "armatures": [
+  {
+   "name": "000_Rig_Orn",
+   "bones": 460,
+   "deform": 110,
+   "action": "000_HorsemannAction"
+  },
+  {
+   "name": "01_Rig_Orn_Cape",
+   "bones": 22,
+   "deform": 22,
+   "action": null
+  }
+ ],
+ "orphan_meshes": [],
+ "totals": {
+  "objects": 164,
+  "by_type": {
+   "ARMATURE": 2,
+   "MESH": 157,
+   "CURVE": 1,
+   "LIGHT": 3,
+   "EMPTY": 1
+  },
+  "shape_key_blocks_total_incl_basis": 78,
+  "morph_entries_excl_basis": 73,
+  "unique_morph_names": 24,
+  "unique_morph_name_list": [
+   "AdjTeeth",
+   "Brow.Angry.L",
+   "Brow.Angry.R",
+   "Brow.Worry.L",
+   "Brow.Worry.R",
+   "BrowsAngry",
+   "BrowsWorry",
+   "Cock_Rub_Mid",
+   "Cock_Rub_Tip",
+   "Eye.Close.L",
+   "Eye.Close.R",
+   "Eye.Wide.L",
+   "Eye.Wide.R",
+   "EyeClose",
+   "EyeShrink",
+   "EyeWide",
+   "Face_Alt",
+   "Flare",
+   "Frown",
+   "Key 19",
+   "MouthOpen1",
+   "MouthOpen2",
+   "Smile",
+   "TeethShow"
+  ],
+  "actions": 1,
+  "images": 50,
+  "packed_images": 50
+ }
+}

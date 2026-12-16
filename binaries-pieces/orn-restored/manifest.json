@@ -1,0 +1,19 @@
+{
+ "file": "Orn_restored.glb",
+ "bytes": 25175064,
+ "sha256": "49fc410ce4c060fd70f6892bb02dadf925d2646d51c40442e5f7632f5ff5f011",
+ "parts": [
+  "orn-restored-part000",
+  "orn-restored-part001"
+ ],
+ "chunk_bytes": 16000000,
+ "reassemble": "cat orn-restored-part000 orn-restored-part001 > Orn_restored.glb",
+ "source_blend": "Orn_v1.blend",
+ "source": "mhvnsnt/physics-playground-pwa release model-intake-20261108",
+ "source_blend_sha256": "ab860ffe98ea9b42014f0ebbd0eea5ac2c11210657888c392ac0d6af59f97cad",
+ "morph_entries": 73,
+ "unique_morphs": 24,
+ "served_morph_entries": 65,
+ "served_unique_morphs": 20,
+ "exporter": "Blender 5.3.1 glTF, export_apply=False, muted shape keys unmuted+zeroed (8)"
+}

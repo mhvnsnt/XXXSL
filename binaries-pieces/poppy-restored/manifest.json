@@ -1,0 +1,28 @@
+{
+ "file": "Poppy_restored.glb",
+ "bytes": 160831120,
+ "sha256": "febcb95a1d3055529452455a0bbc70671f5eb3e07c62cb30a1406197b81c855c",
+ "parts": [
+  "poppy-restored-part000",
+  "poppy-restored-part001",
+  "poppy-restored-part002",
+  "poppy-restored-part003",
+  "poppy-restored-part004",
+  "poppy-restored-part005",
+  "poppy-restored-part006",
+  "poppy-restored-part007",
+  "poppy-restored-part008",
+  "poppy-restored-part009",
+  "poppy-restored-part010"
+ ],
+ "chunk_bytes": 16000000,
+ "reassemble": "cat poppy-restored-part000 poppy-restored-part001 poppy-restored-part002 poppy-restored-part003 poppy-restored-part004 poppy-restored-part005 poppy-restored-part006 poppy-restored-part007 poppy-restored-part008 poppy-restored-part009 poppy-restored-part010 > Poppy_restored.glb",
+ "source_blend": "Poppy_v1.0.blend",
+ "source": "mhvnsnt/physics-playground-pwa release model-intake-20261108",
+ "source_blend_sha256": "4bdc0b527763e0c5b3150bfe0d82155b02ca364e3395e747784aa2d60489ad60",
+ "morph_entries": 295,
+ "unique_morphs": 123,
+ "served_morph_entries": 235,
+ "served_unique_morphs": 121,
+ "exporter": "Blender 5.3.1 glTF, export_apply=False, muted shape keys unmuted+zeroed"
+}

@@ -349,10 +349,14 @@ def glb_facts(g):
         joints.update(s.get('joints', []))
     joint_depths = {j: depth(j) for j in joints}
     morphs = {}
+    target_names = {}
     total_targets = 0
     for m in g.get('meshes', []):
-        n = len(((m.get('extras') or {}).get('targetNames') or []))
+        names = list((m.get('extras') or {}).get(
+            'targetNames') or [])
+        n = len(names)
         morphs[m.get('name', '?')] = n
+        target_names[m.get('name', '?')] = names
         total_targets += n
     prims = []
     for m in g.get('meshes', []):
@@ -371,6 +375,7 @@ def glb_facts(g):
         'max_joint_depth': max(joint_depths.values()) if joint_depths else 0,
         'morph_targets_total': total_targets,
         'morphs_by_mesh': morphs,
+        'target_names_by_mesh': target_names,
         'mesh_count': len(g.get('meshes', [])),
         'parent': parent,
         'nodes': nodes,
@@ -397,6 +402,14 @@ def source_reference(path):
             x['shape_keys'] for x in m.get('meshes', {}).values()
             if x.get('exportable', True))
         ref['excluded_meshes'] = m.get('excluded_meshes') or []
+        # FIX 73: per-mesh key names (exportable only) so a
+        # shortfall names the missing morph, not just counts.
+        ref['shape_key_names'] = {
+            (x.get('mesh_data') or name):
+                list(x.get('shape_key_names') or [])
+            for name, x in m.get('meshes', {}).items()
+            if x.get('exportable', True)
+            and x.get('shape_key_names')}
         ref['armature_parents'] = {
             name: a.get('bone_parents', {})
             for name, a in m['armatures'].items()}
@@ -605,6 +618,7 @@ def gate(path, source=None, do_validator=True, vreport=None):
     result['joints'] = facts['joints']
     result['max_joint_depth'] = facts['max_joint_depth']
     result['morph_targets'] = facts['morph_targets_total']
+    result['morphs_by_mesh'] = facts['morphs_by_mesh']
     result['meshes'] = facts['mesh_count']
     if facts['joints'] >= 8 and facts['max_joint_depth'] <= 1:
         result['failures'].append(
@@ -623,9 +637,24 @@ def gate(path, source=None, do_validator=True, vreport=None):
                 % (facts['joints'], ref['bones']))
         if ref['shape_keys']:
             if facts['morph_targets_total'] < ref['shape_keys']:
-                result['failures'].append(
-                    'SHAPE KEYS SHORT: %d targets < %d source keys'
-                    % (facts['morph_targets_total'], ref['shape_keys']))
+                msg = ('SHAPE KEYS SHORT: %d targets < %d '
+                       'source keys'
+                       % (facts['morph_targets_total'],
+                          ref['shape_keys']))
+                # FIX 73: name missing morphs per mesh when
+                # inventory carries names. Threshold unchanged.
+                missing = {}
+                for mesh_name, want in (
+                        ref.get('shape_key_names') or {}).items():
+                    have = facts['target_names_by_mesh'].get(
+                        mesh_name, [])
+                    gone = [n for n in want if n not in have]
+                    if gone:
+                        missing[mesh_name] = gone
+                if missing:
+                    result['missing_shape_keys'] = missing
+                    msg += ' missing=%s' % missing
+                result['failures'].append(msg)
         if ref['armature_parents']:
             bad = hierarchy_mismatches_per_skin(facts,
                                                 ref['armature_parents'])

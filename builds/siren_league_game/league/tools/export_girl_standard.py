@@ -76,6 +76,10 @@ for ob in bpy.data.objects:
         kb = ob.data.shape_keys.key_blocks if ob.data.shape_keys else []
         inventory['meshes'][ob.name] = {
             'shape_keys': max(0, len(kb) - 1),  # exclude Basis
+            # FIX 73: names + mesh datablock so gate can name
+            # exactly which morph vanished (Malevola eyes).
+            'shape_key_names': [k.name for k in kb[1:]],
+            'mesh_data': ob.data.name,
             'verts': len(ob.data.vertices),
             'exportable': ob.name in _view_layer_names}
 
@@ -472,6 +476,14 @@ if missing:
     print('FATAL: this Blender build lacks locked properties:', missing)
     sys.exit(2)
 kw = {k: v for k, v in KW.items() if k in props}
+# FIX 73 (Malevola 668<670, Eye L/R -1 each): sparse-accessor
+# omit-empty can drop a zero-delta morph target whole. No-loss
+# law: force sparse shape keys OFF when this Blender has the
+# props, whatever the preset/default says. Loud, never silent.
+for _k in ('export_try_sparse_sk', 'export_try_omit_sparse_sk'):
+    if _k in props:
+        kw[_k] = False
+        print('PREP-KEYS73 %s=False (empty morphs kept)' % _k)
 kw['filepath'] = OUT
 try:
     bpy.ops.export_scene.gltf(**kw)

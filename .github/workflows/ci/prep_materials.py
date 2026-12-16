@@ -1117,6 +1117,77 @@ def trailing_outfit_variant_plan(objects):
             "kept_exempt": sorted(set(kept_exempt))}
 
 
+
+def grayscale_roughness_decision(stats, metallic):
+    """Pure (FIX 70): Thrud solo #46 face/neck grey-white
+    vs skin legs. Face-3/Torso-3 roughness = grayscale
+    Head_R/Torso_R (r=g=b~0.70) kept linked -> Khronos
+    exports it as metallicRoughness texture, B channel =
+    metallic ~0.70 -> grey metal wash over skin. Arms/Legs
+    roughness (ArmsB/LegsB bump class) was unlinked FIX 59
+    -> scalar, skin right. A neutral grayscale map wired
+    as Roughness with metallic scalar 0 is roughness-only:
+    unlink to its mean (clamped matte). Chromatic packed
+    ORM (B carries real metal) keeps. Returns scalar/None.
+    """
+    if not stats or metallic not in (0, 0.0, None):
+        return None
+    means = [stats.get(k) for k in
+             ("r_mean", "g_mean", "b_mean")]
+    if any(m is None for m in means):
+        return None
+    if max(means) - min(means) > 0.02:
+        return None
+    return min(0.85, max(0.55, float(means[1])))
+
+
+def visible_outfit_stack_plan(objects):
+    """Pure (FIX 70): Thrud solo #46 five outfit families
+    ALL hide_render=False stacked (Cage_Dress+Bra, Coquette
+    Top/Skirt, FRILL TOP/PANTY, SensationNights_Teddy,
+    Sunny Bikini Top/Bottom) -- wardrobe pack, no numbered/
+    trailing variants for FIX 44/46. When >=4 visible
+    outfit families stack AND a bikini family is present,
+    keep the bikini (league default) only; delete other
+    outfit families working copy. No bikini -> None
+    (Karlach Barbarian/Camp/Minthara/underwear untouched).
+    Hair/body/skin/face/eye exempt (not outfit class).
+    """
+    outfit_re = re.compile(
+        r"dress|skirt|top|bra|panty|teddy|bikini|bottom|"
+        r"suit|lingerie|swimsuit|outfit|cloth|armor|jacket|"
+        r"pants|stocking|glove|boot|shoe", re.I)
+    exempt_re = re.compile(
+        r"hair|body|skin|face|eye|teeth|tongue|lash|brow",
+        re.I)
+    cat_re = re.compile(
+        r"(dress|skirt|top|bra|panty|teddy|bikini|bottom|"
+        r"suit|lingerie|swimsuit|outfit|cloth|armor|jacket|"
+        r"pants|stockings?|gloves?|boots?|shoes?)$", re.I)
+    fams = {}
+    for o in objects:
+        name = str(o["name"])
+        if o.get("hide_render") or exempt_re.search(name):
+            continue
+        if not outfit_re.search(name):
+            continue
+        fam = re.sub(r"[^a-z]", "", name.lower())
+        fam = cat_re.sub("", fam)
+        fam = re.sub(r"dress|bikini", "", fam) or fam
+        fams.setdefault(fam, []).append(name)
+    if len(fams) < 4:
+        return None
+    bikini = [f for f, names in fams.items()
+              if any("bikini" in n.lower() for n in names)]
+    if not bikini:
+        return None
+    keep = sorted(bikini)[0]
+    delete = sorted(n for f, names in fams.items()
+                    if f != keep for n in names)
+    return {"families": sorted(fams), "keeper_family": keep,
+            "delete": delete}
+
+
 def giant_variant_plan(objects, pack_present=None):
     """Pure (FIX 48/49): Widowmaker solo #25 -- giant grey
     arms/hands (rig control shapes exported at huge scale),
@@ -4765,6 +4836,32 @@ def apply_pbr_wash(report):
                     print("PREP-PBR59 %s: Roughness unlinked "
                           "from packed/mask %s -> 0.65 (FIX 59)"
                           % (mat.name, rimgs))
+            # FIX 70: grayscale roughness-only map (Thrud
+            # Head_R) exports as metallicRoughness, B=metal
+            # grey wash. Unlink to mean scalar; ORM keeps.
+            if rough_inp is not None and rough_inp.links:
+                _met_inp, _met_val = _val("Metallic")
+                for _rimg in _upstream_images(rough_inp):
+                    _img = bpy.data.images.get(_rimg)
+                    _stats = (image_pixel_stats(_img)
+                              if _img else None)
+                    _scalar = grayscale_roughness_decision(
+                        _stats, _met_val)
+                    if _scalar is not None:
+                        for link in list(rough_inp.links):
+                            mat.node_tree.links.remove(link)
+                        rough_inp.default_value = _scalar
+                        washed.append({
+                            "material": mat.name,
+                            "input": "Roughness",
+                            "to": _scalar,
+                            "from_images": [_rimg]})
+                        print("PREP-PBR70 %s: grayscale "
+                              "roughness %s unlinked -> %.3f "
+                              "(B channel would export as "
+                              "metallic; FIX 70)"
+                              % (mat.name, _rimg, _scalar))
+                        break
             bc = nd.inputs.get("Base Color")
             if bc is None:
                 continue
@@ -5511,6 +5608,37 @@ def main(argv):
                   "working copy (wardrobe variant; children "
                   "reparented %s; source untouched)"
                   % (name, children))
+    # FIX 70: visible outfit-family stack (Thrud five
+    # families all visible) -> keep bikini default only.
+    stack_plan = visible_outfit_stack_plan(
+        [{"name": ob.name,
+          "hide_render": bool(ob.hide_render)}
+         for ob in bpy.data.objects if ob.type == "MESH"])
+    report["visible_outfit_stack"] = stack_plan
+    if stack_plan:
+        print("PREP-OUTFIT70 census families=%s keeper=%s "
+              "delete=%s (FIX 70)"
+              % (stack_plan["families"],
+                 stack_plan["keeper_family"],
+                 stack_plan["delete"]))
+        for name in stack_plan["delete"]:
+            if name not in bpy.data.objects:
+                continue
+            ob = bpy.data.objects[name]
+            children = [c.name for c in ob.children]
+            for child in list(ob.children):
+                mw = child.matrix_world.copy()
+                child.parent = None
+                child.matrix_world = mw
+            try:
+                ob.data.use_fake_user = True
+            except Exception:  # noqa: BLE001
+                pass
+            bpy.data.objects.remove(ob, do_unlink=True)
+            print("PREP-OUTFIT70 %r object DELETED from "
+                  "working copy (stacked outfit family; "
+                  "children reparented %s; source "
+                  "untouched)" % (name, children))
     # FIX 48: giant control-shape arms/hands + futa variant
     # + hidden wardrobe shells (Widowmaker solo #25).
     def _world_diag(ob):

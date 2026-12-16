@@ -1158,6 +1158,16 @@ def giant_variant_plan(objects, pack_present=None):
     Belt: giant-outlier deletions suppress when they would
     take half or more of the visible materialed+skinned meshes
     (reference suspect; futa/weapon/pack still delete).
+    FIX 69 (Thrud solo #45): body object 'Thrud Mesh' has
+    no body/skin name token, so reference fell to median of
+    small outfit pieces (0.579) and the full body (diag
+    2.21, slots Arms/Face/Legs/Torso/Genitalia/Mouth)
+    deleted as giant -- torso outfit + hair only, legs/
+    face gone. Body evidence is now name token OR >=2
+    skin-class material slots (caller passes slots); such
+    meshes set the reference (max) and never giant-delete.
+    GZM controls still delete (giant Master / material-None
+    proxy FIX 36).
     Returns {reference_diag, reference_source,
     suppressed_giant, delete:[{name,why,diag}]} or None
     when nothing deletes and nothing suppressed."""
@@ -1180,13 +1190,22 @@ def giant_variant_plan(objects, pack_present=None):
                 and not re.search(
                     r"futa|strapon|\bdick\b|\bpenis\b",
                     o["name"], re.I))
+    def _body_evidence(o):
+        # FIX 69: 'Thrud Mesh' -- no name token, but skin
+        # slots Arms/Face/Legs/Torso/... prove the body.
+        if body_re.search(o["name"]):
+            return True
+        skin_slots = sum(1 for s in (o.get("slots") or [])
+                         if s and skin_material(s))
+        return skin_slots >= 2
     body_pool = [float(o["diag"]) for o in objects
                  if o.get("diag") and _real(o)
-                 and body_re.search(o["name"])]
+                 and _body_evidence(o)]
     real_pool = sorted(float(o["diag"]) for o in objects
                        if o.get("diag") and _real(o))
     if body_pool:
-        ref, ref_src = max(body_pool), "body/skin max"
+        ref, ref_src = max(body_pool), \
+            "body/skin-slot max (FIX 69)"
     elif real_pool:
         ref = real_pool[len(real_pool) // 2]
         ref_src = "visible materialed skinned median"
@@ -1230,8 +1249,7 @@ def giant_variant_plan(objects, pack_present=None):
         elif weapon_re.search(name) and \
                 not exempt_re.search(name):
             why = "weapon/staff, never default (FIX 51/65)"
-        elif diag > 3.0 * ref and not (
-                body_re.search(name) and diag <= 3.0 * ref):
+        elif diag > 3.0 * ref and not _body_evidence(o):
             why = "giant bbox outlier diag=%.2f ref=%.2f" % (
                 diag, ref)
         elif pack and re.search(r"helmet", name, re.I):
@@ -5513,14 +5531,17 @@ def main(argv):
               slot.material is not None
               for slot in ob.material_slots),
           "skinned": any(
-              m.type == "ARMATURE" for m in ob.modifiers)}
+              m.type == "ARMATURE" for m in ob.modifiers),
+          # FIX 69: skin slots prove body ('Thrud Mesh').
+          "slots": [getattr(sl.material, "name", None)
+                    for sl in ob.material_slots]}
          for ob in bpy.data.objects if ob.type == "MESH"],
         pack_present=bool(trail_plan))
     report["giant_variants"] = giant_plan
     if giant_plan:
-        print("PREP-GIANT67 census reference_diag=%.3f "
+        print("PREP-GIANT69 census reference_diag=%.3f "
               "source=%s pack=%s suppressed_giant=%s "
-              "delete=%s (FIX 48/67)"
+              "delete=%s (FIX 48/67/69)"
               % (giant_plan["reference_diag"],
                  giant_plan.get("reference_source"),
                  giant_plan["pack"],

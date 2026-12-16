@@ -376,15 +376,31 @@ def _mat_texture_info(mat):
                if n.type == 'BSDF_PRINCIPLED']
     _census_pr = _reached or _all_pr
     principled = _census_pr[0] if _census_pr else None
-    for n in _census_pr:
-        if True:
-            for inp in n.inputs:
-                for l in inp.links:
-                    slot_picks[inp.name] = _pick_from_node(
-                        l.from_node, l.from_socket.name)
-                    for tn in _walk_images(l.from_node):
-                        slot_images.setdefault(tn.image.name,
-                                               set()).add(inp.name)
+    # FIX 98 (Lara export #113): sinchichiqa dress/leather
+    # torso carry FOUR output-reached Principleds (honor_guard
+    # + battle_dress variants). Census took diffuse pick from
+    # principled[0] (honor) but slot_picks/normal last-wins
+    # from principled[3] (battle), while Khronos exports ONE
+    # Principled -- the first reached (GLB diffuse+normal
+    # both honor) -- so gate failed the correct normal.
+    # Census ONE principled (first output-reached) for picks/
+    # images/normal; maps feeding only the other reached
+    # Principleds have no glTF slot and are named
+    # blend_partners below, never silently dropped.
+    _other_pr_images = set()
+    for n in _census_pr[1:]:
+        for inp in n.inputs:
+            for l in inp.links:
+                for tn in _walk_images(l.from_node):
+                    _other_pr_images.add(tn.image.name)
+    if principled is not None:
+        for inp in principled.inputs:
+            for l in inp.links:
+                slot_picks[inp.name] = _pick_from_node(
+                    l.from_node, l.from_socket.name)
+                for tn in _walk_images(l.from_node):
+                    slot_images.setdefault(tn.image.name,
+                                           set()).add(inp.name)
     # Images wired into a 'glTF Settings' group's Occlusion input are
     # carried by the exporter as occlusionTexture — a real slot, so
     # they are required like any other slot's images.
@@ -433,6 +449,12 @@ def _mat_texture_info(mat):
         or (re.search(r'(?i)(^|[_\- ])(g|gloss|glossiness|glossmap|s|spec|specular|b|bump|height)(\.|_|$)', name)
             or re.search(r'[a-z]B(_|\.|$)', name)  # FIX 52 ArmsB bump
             and name not in (pick, slot_picks.get('Normal'))))
+    # FIX 98: other-reached-Principled maps named partners
+    # unless already required/carried by the censused one.
+    partners = sorted(set(partners) | {
+        name for name in _other_pr_images
+        if name not in slot_images
+        and name not in (pick, slot_picks.get('Normal'))})
     info['blend_partners'] = partners
     info['images'] = sorted(set(slot_images) - set(partners))
     info['image'] = pick
@@ -463,7 +485,9 @@ def _mat_texture_info(mat):
         # wins, material stays strict; stamp recorded for audit.
         info['diffuse_evidence'] = {'prep_stamp': str(stamp),
                                     'census': 'diffuse exists'}
-    for n in _census_pr:
+    # FIX 98: normal from the SAME censused Principled as
+    # the diffuse pick, never last-reached-wins.
+    for n in ([principled] if principled is not None else []):
         for link in n.inputs['Normal'].links:
             src = link.from_node
             if src.type == 'NORMAL_MAP':

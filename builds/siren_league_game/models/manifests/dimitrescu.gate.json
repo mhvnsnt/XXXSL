@@ -2,7 +2,7 @@
  "file": "work/out/dimitrescu.glb",
  "failures": [],
  "warnings": [],
- "bytes": 160540976,
+ "bytes": 160541796,
  "joints": 894,
  "max_joint_depth": 18,
  "morph_targets": 30,
@@ -20,19 +20,52 @@
  },
  "meshes": 10,
  "source": {
-  "bones": 894,
-  "shape_keys": 28,
+  "bones": 887,
+  "shape_keys": 30,
   "format": "standard-inventory",
   "excluded_meshes": [
    "222",
-   "Bra",
-   "BraExtra",
-   "EarringsMetal",
-   "Jewel.001",
    "Shape_Circle",
    "Shape_Spine",
    "smd_bone_vis"
+  ],
+  "excluded_armatures": [
+   "Necklace"
   ]
+ },
+ "wardrobe": {
+  "Bra": {
+   "node": "Bra",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "BraExtra": {
+   "node": "BraExtra",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "EarringsMetal": {
+   "node": "EarringsMetal",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "Jewel.001": {
+   "node": "Jewel.001",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  }
  },
  "textures": {
   "images": 28,
@@ -63,7 +96,7 @@
   "ran": true,
   "errors": 0,
   "warnings": 28,
-  "infos": 23,
+  "infos": 24,
   "messages": []
  },
  "verdict": "PASS"

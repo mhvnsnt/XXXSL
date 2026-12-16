@@ -891,7 +891,16 @@
     "Elbow_FK.L": "Shoulder_FK.L",
     "Hand_FK.L": "Elbow_FK.L"
    },
-   "max_depth": 17
+   "max_depth": 17,
+   "exportable": true,
+   "skinned_meshes": [
+    "Body",
+    "Eye",
+    "Hair",
+    "Jewel",
+    "Teeth",
+    "hat"
+   ]
   },
   "Necklace": {
    "bone_count": 7,
@@ -904,7 +913,9 @@
     "Bone.005": "Bone",
     "Bone.006": "Bone"
    },
-   "max_depth": 4
+   "max_depth": 4,
+   "exportable": false,
+   "skinned_meshes": []
   }
  },
  "meshes": {
@@ -913,6 +924,9 @@
    "shape_key_names": [],
    "mesh_data": "\u041e\u043a\u0440\u0443\u0436\u043d\u043e\u0441\u0442\u044c",
    "verts": 22,
+   "wardrobe_role": null,
+   "default_on": null,
+   "selectable": null,
    "exportable": false
   },
   "Body": {
@@ -949,6 +963,9 @@
    ],
    "mesh_data": "Genesis3Female.008",
    "verts": 27934,
+   "wardrobe_role": null,
+   "default_on": null,
+   "selectable": null,
    "exportable": true
   },
   "Bra": {
@@ -958,7 +975,10 @@
    ],
    "mesh_data": "woman5_obj.001",
    "verts": 4480,
-   "exportable": false
+   "wardrobe_role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "exportable": true
   },
   "BraExtra": {
    "shape_keys": 1,
@@ -967,20 +987,29 @@
    ],
    "mesh_data": "woman5_obj.005",
    "verts": 6160,
-   "exportable": false
+   "wardrobe_role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "exportable": true
   },
   "EarringsMetal": {
    "shape_keys": 0,
    "shape_key_names": [],
    "mesh_data": "LODGroup_1_MainMesh_1_SubMesh_7_mesh0006",
    "verts": 123,
-   "exportable": false
+   "wardrobe_role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "exportable": true
   },
   "Eye": {
    "shape_keys": 0,
    "shape_key_names": [],
    "mesh_data": "LODGroup_1_MainMesh_1_SubMesh_1_mesh0000.001",
    "verts": 858,
+   "wardrobe_role": null,
+   "default_on": null,
+   "selectable": null,
    "exportable": true
   },
   "Hair": {
@@ -988,6 +1017,9 @@
    "shape_key_names": [],
    "mesh_data": "LODGroup_1_MainMesh_1_SubMesh_1_mesh0000",
    "verts": 23344,
+   "wardrobe_role": null,
+   "default_on": null,
+   "selectable": null,
    "exportable": true
   },
   "hat": {
@@ -995,6 +1027,9 @@
    "shape_key_names": [],
    "mesh_data": "LODGroup_1_MainMesh_6_SubMesh_1_mesh0015",
    "verts": 6631,
+   "wardrobe_role": null,
+   "default_on": null,
+   "selectable": null,
    "exportable": true
   },
   "Jewel": {
@@ -1002,6 +1037,9 @@
    "shape_key_names": [],
    "mesh_data": "LODGroup_1_MainMesh_1_SubMesh_8_mesh0007",
    "verts": 938,
+   "wardrobe_role": null,
+   "default_on": null,
+   "selectable": null,
    "exportable": true
   },
   "Jewel.001": {
@@ -1009,13 +1047,19 @@
    "shape_key_names": [],
    "mesh_data": "LODGroup_1_MainMesh_1_SubMesh_8_mesh0007.001",
    "verts": 8338,
-   "exportable": false
+   "wardrobe_role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "exportable": true
   },
   "Shape_Circle": {
    "shape_keys": 0,
    "shape_key_names": [],
    "mesh_data": "Data_Shape_Circle",
    "verts": 32,
+   "wardrobe_role": null,
+   "default_on": null,
+   "selectable": null,
    "exportable": false
   },
   "Shape_Spine": {
@@ -1023,6 +1067,9 @@
    "shape_key_names": [],
    "mesh_data": "Data_Shape_Spine",
    "verts": 32,
+   "wardrobe_role": null,
+   "default_on": null,
+   "selectable": null,
    "exportable": false
   },
   "smd_bone_vis": {
@@ -1030,6 +1077,9 @@
    "shape_key_names": [],
    "mesh_data": "smd_bone_vis",
    "verts": 162,
+   "wardrobe_role": null,
+   "default_on": null,
+   "selectable": null,
    "exportable": false
   },
   "Teeth": {
@@ -1037,6 +1087,9 @@
    "shape_key_names": [],
    "mesh_data": "LODGroup_1_MainMesh_1_SubMesh_9_mesh0008",
    "verts": 2544,
+   "wardrobe_role": null,
+   "default_on": null,
+   "selectable": null,
    "exportable": true
   }
  },
@@ -2574,14 +2627,44 @@
  },
  "excluded_meshes": [
   "222",
-  "Bra",
-  "BraExtra",
-  "EarringsMetal",
-  "Jewel.001",
   "Shape_Circle",
   "Shape_Spine",
   "smd_bone_vis"
  ],
- "glb_bytes": 160540976,
+ "wardrobe": {
+  "Bra": {
+   "node": "Bra",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "BraExtra": {
+   "node": "BraExtra",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "EarringsMetal": {
+   "node": "EarringsMetal",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "Jewel.001": {
+   "node": "Jewel.001",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  }
+ },
+ "glb_bytes": 160541796,
  "preset": "XXXSL locked no-loss glTF export preset"
 }

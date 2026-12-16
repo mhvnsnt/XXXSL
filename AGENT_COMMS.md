@@ -1316,3 +1316,5 @@ Megami textures rewired from master source build (yellow top/tan pants/brown gau
 - Physics playground character inventory (68 md/json: MASTER_INDEX, batchA/B/C sheets, summaries, raw inventory.json) landed at reports/physics-inventory-2026-12-15/. 51 characters inventoried, Megami final-combine-v2 tattoos+afro parsed separately. Quaternius/KayKit excluded; Tripo statues excluded from XXXSL per owner. Missing-original fetch list in MASTER_INDEX.md.
 
 - 2026-12-15 3D SHOW ALIVE TEST: Kiriko/Adri/Megami (final tattoos+afro) voices+lip-sync+blinking+idle in Ep1 set, video reports/3d-show-alive-2026-12-15/alive-test.mp4 commit b0c19357, report+script same folder. Adri dress export owed (base default+own hair/necklace in test).
+
+- 2026-12-15 physics playground fixed renders: 56 captures sheets1-7 reports/3d-show-physics-playground-fixed-2026-12-15/, no black blocks, base-default labelled, Spooki/Melanie defects remain.

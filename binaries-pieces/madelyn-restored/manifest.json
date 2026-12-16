@@ -1,0 +1,26 @@
+{
+ "slug": "madelyn-restored",
+ "files": [
+  {
+   "file": "Madelyn_restored_153morphs.glb",
+   "bytes": 3827096,
+   "sha256": "b80095f83d72d1f71e1ea7bb1949e35c150d1614b37a97ef61b299b9be8a49b8",
+   "parts": [
+    "Madelyn_restored_153morphs.glb.part0000"
+   ],
+   "part_bytes": 4194304,
+   "reassemble": "cat Madelyn_restored_153morphs.glb.part0000 > Madelyn_restored_153morphs.glb"
+  },
+  {
+   "file": "madelyn_squishyfx_blend_0keys_actions.blend",
+   "bytes": 6912171,
+   "sha256": "66681518c520eb73b7fe5bd351c94ef772529a432709ef439c22712228b912b2",
+   "parts": [
+    "madelyn_squishyfx_blend_0keys_actions.blend.part0000",
+    "madelyn_squishyfx_blend_0keys_actions.blend.part0001"
+   ],
+   "part_bytes": 4194304,
+   "reassemble": "cat madelyn_squishyfx_blend_0keys_actions.blend.part0000 madelyn_squishyfx_blend_0keys_actions.blend.part0001 > madelyn_squishyfx_blend_0keys_actions.blend"
+  }
+ ]
+}

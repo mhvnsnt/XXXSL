@@ -4,8 +4,8 @@
 #
 # Chain, no fallbacks anywhere: sparse checkout (repo is huge; only
 # the tools + this girl's chunk sets) -> reassemble source chunks with
-# hash verification -> source zip/rar unpack (FIX 57) -> optional
-# textures zip/rar unpack + relink on a
+# hash verification -> source zip/rar/7z unpack (FIX 57/88) -> optional
+# textures zip/rar/7z unpack (up to 5 packs, FIX 88) + relink on a
 # working copy -> official Khronos exporter via the locked preset
 # (league/tools/export_girl_standard.py) -> gate_glb.py (Khronos
 # validator + source-match counts in==out) -> chunk GLB 20 MB parts +
@@ -24,20 +24,60 @@ on:
         required: true
         type: string
       source_parts:
-        description: "Source chunk set path: .blend.parts, or .zip.parts/.rar.parts (blend inside archive)"
+        description: "Source chunk set path: .blend.parts, or .zip.parts/.rar.parts/.7z.parts (blend inside archive)"
         required: true
         type: string
       source_sha256:
-        description: "Expected SHA-256 of reassembled source file (.blend, .zip or .rar)"
+        description: "Expected SHA-256 of reassembled source file (.blend, .zip, .rar or .7z)"
         required: true
         type: string
       textures_parts:
-        description: "Optional textures .zip or .rar chunk set path (blank = none)"
+        description: "Optional textures pack 1 .zip/.rar/.7z chunk set path (blank = none)"
         required: false
         type: string
         default: ""
       textures_sha256:
-        description: "Expected SHA-256 of reassembled textures .zip/.rar"
+        description: "Expected SHA-256 of reassembled textures pack 1 archive"
+        required: false
+        type: string
+        default: ""
+      textures_parts_2:
+        description: "Optional textures pack 2 chunk set path (FIX 88 multi-pack, blank = none)"
+        required: false
+        type: string
+        default: ""
+      textures_sha256_2:
+        description: "Expected SHA-256 of reassembled textures pack 2 archive"
+        required: false
+        type: string
+        default: ""
+      textures_parts_3:
+        description: "Optional textures pack 3 chunk set path (FIX 88 multi-pack, blank = none)"
+        required: false
+        type: string
+        default: ""
+      textures_sha256_3:
+        description: "Expected SHA-256 of reassembled textures pack 3 archive"
+        required: false
+        type: string
+        default: ""
+      textures_parts_4:
+        description: "Optional textures pack 4 chunk set path (FIX 88 multi-pack, blank = none)"
+        required: false
+        type: string
+        default: ""
+      textures_sha256_4:
+        description: "Expected SHA-256 of reassembled textures pack 4 archive"
+        required: false
+        type: string
+        default: ""
+      textures_parts_5:
+        description: "Optional textures pack 5 chunk set path (FIX 88 multi-pack, blank = none)"
+        required: false
+        type: string
+        default: ""
+      textures_sha256_5:
+        description: "Expected SHA-256 of reassembled textures pack 5 archive"
         required: false
         type: string
         default: ""
@@ -69,6 +109,14 @@ jobs:
       SOURCE_SHA256: ${{ inputs.source_sha256 }}
       TEXTURES_PARTS: ${{ inputs.textures_parts }}
       TEXTURES_SHA256: ${{ inputs.textures_sha256 }}
+      TEXTURES_PARTS_2: ${{ inputs.textures_parts_2 }}
+      TEXTURES_SHA256_2: ${{ inputs.textures_sha256_2 }}
+      TEXTURES_PARTS_3: ${{ inputs.textures_parts_3 }}
+      TEXTURES_SHA256_3: ${{ inputs.textures_sha256_3 }}
+      TEXTURES_PARTS_4: ${{ inputs.textures_parts_4 }}
+      TEXTURES_SHA256_4: ${{ inputs.textures_sha256_4 }}
+      TEXTURES_PARTS_5: ${{ inputs.textures_parts_5 }}
+      TEXTURES_SHA256_5: ${{ inputs.textures_sha256_5 }}
       BLENDER_VERSION: "5.0.1"
       TOOLS: builds/siren_league_game/league/tools
       MODELS: builds/siren_league_game/models
@@ -84,6 +132,10 @@ jobs:
             source_chunks/REASSEMBLE.py
             ${{ inputs.source_parts }}
             ${{ inputs.textures_parts }}
+            ${{ inputs.textures_parts_2 }}
+            ${{ inputs.textures_parts_3 }}
+            ${{ inputs.textures_parts_4 }}
+            ${{ inputs.textures_parts_5 }}
           sparse-checkout-cone-mode: false
 
       - name: Show runner resources
@@ -126,9 +178,10 @@ jobs:
                 exit 3
               fi
               ;;
-            *.zip|*.rar)
+            *.zip|*.rar|*.7z)
               # Archive-packaged source (Master Raven zip; FIX 57
-              # Bayonetta/Karlach/Menat/Thrud rar):
+              # Bayonetta/Karlach/Menat/Thrud rar; FIX 88 Lara
+              # .7z via the same ladder, bsdtar/7zz read 7z):
               # source_sha256 is the ARCHIVE hash; verify archive,
               # unpack (rar via the FIX 45 ladder in
               # ci/extract_rar.sh, shared with textures), blend
@@ -148,7 +201,7 @@ jobs:
               mkdir -p work/src_unpacked work/textures
               case "$SOURCE_LOWER" in
                 *.zip) unzip -q "$SRCARCH" -d work/src_unpacked ;;
-                *.rar) bash .github/workflows/ci/extract_rar.sh \
+                *.rar|*.7z) bash .github/workflows/ci/extract_rar.sh \
                          "$SRCARCH" work/src_unpacked source ;;
               esac
               cp -r work/src_unpacked/. work/textures/
@@ -190,7 +243,7 @@ jobs:
               # FIX57-BLEND-DISCOVERY-END
               ;;
             *)
-              echo "FAIL: unsupported source extension in $SOURCE_FILE (want .blend.parts, .zip.parts or .rar.parts)"
+              echo "FAIL: unsupported source extension in $SOURCE_FILE (want .blend.parts, .zip.parts, .rar.parts or .7z.parts)"
               exit 3
               ;;
           esac
@@ -198,44 +251,69 @@ jobs:
           echo "BLEND_NAME=$BLEND_NAME" >> "$GITHUB_ENV"
 
       - name: Reassemble + unpack textures (if given)
-        if: inputs.textures_parts != ''
+        if: inputs.textures_parts != '' || inputs.textures_parts_2 != '' || inputs.textures_parts_3 != '' || inputs.textures_parts_4 != '' || inputs.textures_parts_5 != ''
         run: |
           set -euo pipefail
-          python3 .github/workflows/ci/reassemble.py --out-dir work/src "$TEXTURES_PARTS"
-          ARCHIVE_NAME="$(basename "$TEXTURES_PARTS" .parts)"
-          ARCHIVE="$(find work/src -name "$ARCHIVE_NAME" -type f | head -n1)"
-          if [ -z "$ARCHIVE" ]; then echo "FAIL: textures archive $ARCHIVE_NAME not found"; exit 3; fi
-          if [ -n "$TEXTURES_SHA256" ]; then
-            ACTUAL="$(sha256sum "$ARCHIVE" | cut -d' ' -f1)"
-            echo "textures sha256: $ACTUAL (expected $TEXTURES_SHA256)"
-            [ "$ACTUAL" = "$TEXTURES_SHA256" ] || { echo "FAIL: textures SHA mismatch"; exit 3; }
-          fi
+          # FIX 88 multi-pack: Lara ships FIVE texture rars
+          # (body/sotr/outfit/extras/classic); one pack input
+          # could never carry her. Slots 1-5, blank skipped,
+          # each pack hash-verified then unpacked into its OWN
+          # work/textures/pack<slot> dir -- the rar ladder
+          # rm -rf's its dest per attempt, so a shared dest
+          # would wipe earlier packs, and same-basename files
+          # across packs must not overwrite each other.
+          # relink_textures indexes recursively by basename,
+          # so pack subdirs are transparent to it.
           mkdir -p work/textures
-          # FIX 40: Widowmaker/Mercy textures ship .rar, which
-          # unzip cannot read. Detect by extension (case-folded);
-          # zip path unchanged, rar installs an extractor if the
-          # runner lacks one, anything else fails loud by name.
-          case "$(printf '%s' "$ARCHIVE_NAME" | tr '[:upper:]' '[:lower:]')" in
-            *.zip)
-              unzip -q "$ARCHIVE" -d work/textures
-              ;;
-            *.rar)
-              # FIX 45 ladder, factored to ci/extract_rar.sh in
-              # FIX 57 so source .rar reuses it exactly.
-              bash .github/workflows/ci/extract_rar.sh \
-                "$ARCHIVE" work/textures textures
-              ;;
-            *)
-              echo "FAIL: unsupported textures extension in $ARCHIVE_NAME (want .zip.parts or .rar.parts)"
+          PACK_COUNT=0
+          for SLOT in 1 2 3 4 5; do
+            case "$SLOT" in
+              1) PARTS="$TEXTURES_PARTS"; SHA="$TEXTURES_SHA256" ;;
+              2) PARTS="${TEXTURES_PARTS_2:-}"; SHA="${TEXTURES_SHA256_2:-}" ;;
+              3) PARTS="${TEXTURES_PARTS_3:-}"; SHA="${TEXTURES_SHA256_3:-}" ;;
+              4) PARTS="${TEXTURES_PARTS_4:-}"; SHA="${TEXTURES_SHA256_4:-}" ;;
+              5) PARTS="${TEXTURES_PARTS_5:-}"; SHA="${TEXTURES_SHA256_5:-}" ;;
+            esac
+            [ -n "$PARTS" ] || continue
+            PACK_COUNT=$((PACK_COUNT + 1))
+            python3 .github/workflows/ci/reassemble.py --out-dir work/src "$PARTS"
+            ARCHIVE_NAME="$(basename "$PARTS" .parts)"
+            ARCHIVE="$(find work/src -name "$ARCHIVE_NAME" -type f | head -n1)"
+            if [ -z "$ARCHIVE" ]; then echo "FAIL: textures pack $SLOT archive $ARCHIVE_NAME not found"; exit 3; fi
+            if [ -n "$SHA" ]; then
+              ACTUAL="$(sha256sum "$ARCHIVE" | cut -d' ' -f1)"
+              echo "textures pack $SLOT sha256: $ACTUAL (expected $SHA)"
+              [ "$ACTUAL" = "$SHA" ] || { echo "FAIL: textures pack $SLOT SHA mismatch"; exit 3; }
+            fi
+            PACK_DIR="work/textures/pack${SLOT}"
+            mkdir -p "$PACK_DIR"
+            # FIX 40/45: .rar via extractor ladder; FIX 88
+            # .7z joins the same ladder (bsdtar/7zz read it).
+            case "$(printf '%s' "$ARCHIVE_NAME" | tr '[:upper:]' '[:lower:]')" in
+              *.zip)
+                unzip -q -o "$ARCHIVE" -d "$PACK_DIR"
+                ;;
+              *.rar|*.7z)
+                bash .github/workflows/ci/extract_rar.sh \
+                  "$ARCHIVE" "$PACK_DIR" "textures${SLOT}"
+                ;;
+              *)
+                echo "FAIL: unsupported textures extension in $ARCHIVE_NAME (want .zip.parts, .rar.parts or .7z.parts)"
+                exit 3
+                ;;
+            esac
+            COUNT="$(find "$PACK_DIR" -type f | wc -l)"
+            echo "FIX88 textures pack $SLOT ($ARCHIVE_NAME): $COUNT files"
+            if [ "$COUNT" -eq 0 ]; then
+              echo "FAIL: textures pack $SLOT archive $ARCHIVE_NAME unpacked zero files"
               exit 3
-              ;;
-          esac
-          COUNT="$(find work/textures -type f | wc -l)"
-          echo "textures unpacked: $COUNT files"
-          if [ "$COUNT" -eq 0 ]; then
-            echo "FAIL: textures archive $ARCHIVE_NAME unpacked zero files"
+            fi
+          done
+          if [ "$PACK_COUNT" -eq 0 ]; then
+            echo "FAIL: textures step ran with no pack inputs set"
             exit 3
           fi
+          echo "FIX88 textures packs unpacked: $PACK_COUNT"
           du -sh work/textures
 
       # Cache the TARBALL, not the install dir, and save it explicitly
@@ -331,7 +409,7 @@ jobs:
             echo "FAIL: Blender version mismatch, expected ${BLENDER_VERSION}"; exit 3; }
 
       - name: Relink textures on working copy (if textures given)
-        if: inputs.textures_parts != '' || env.SOURCE_ARCHIVE == '1'
+        if: inputs.textures_parts != '' || inputs.textures_parts_2 != '' || inputs.textures_parts_3 != '' || inputs.textures_parts_4 != '' || inputs.textures_parts_5 != '' || env.SOURCE_ARCHIVE == '1'
         run: |
           set -euo pipefail
           mkdir -p work/logs

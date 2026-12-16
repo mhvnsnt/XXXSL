@@ -127,6 +127,28 @@ def alpha_merged_image_names(diffuse, alpha):
             diffuse + '_texout_' + alpha}
 
 
+def alpha_merged_match(name, diffuse, alpha):
+    """FIX 81: exact alpha-merged spellings incl. UDIM tile
+    infix. Tifa Teeth export #91: diffuse
+    'G8_1FBaseMouthMapD_1006.jpg' (census norm
+    'g8_1fbasemouthmapd_udim') + alpha MapB_1006 merged
+    to 'g8_1fbasemouthmapd_1006_g8_1fbasemouthmapb_udim'
+    -- exporter keeps the tile number on the diffuse
+    constituent, norm_img only folds a TRAILING tile.
+    Accept diffuse stem + '_10xx_' + exact alpha (and
+    texout variant); wrong diffuse/alpha still FAILs."""
+    if not name or not diffuse or not alpha:
+        return False
+    if name in alpha_merged_image_names(diffuse, alpha):
+        return True
+    if diffuse.endswith('_udim'):
+        stem = re.escape(diffuse[:-len('_udim')])
+        return bool(re.fullmatch(
+            stem + r'_10\d\d_(texout_)?' + re.escape(alpha),
+            name))
+    return False
+
+
 def norm_mat(name):
     """Normalize a material name: pipelines prefix materials with
     'GLB_' - sometimes twice ('GLB_GLB_...' in the shipped fleet);
@@ -798,6 +820,20 @@ def gate(path, source=None, do_validator=True, vreport=None):
                         if rest in tex['images']:
                             glb_by_norm.setdefault(want, idx)
                             glb_by_norm.setdefault(rest, idx)
+                # FIX 81: UDIM tile infix merged form
+                # '<diffuse-stem>_1006_<alpha>' (Tifa Teeth
+                # #91); alpha may be a blend partner.
+                for want in sorted(tex['images']):
+                    if not want.endswith('_udim'):
+                        continue
+                    m81 = re.fullmatch(
+                        re.escape(want[:-len('_udim')]) +
+                        r'_10\d\d_(?:texout_)?(.+)', merged)
+                    if m81 and (m81.group(1) in tex['images']
+                                or m81.group(1) in
+                                tex.get('partners', ())):
+                        glb_by_norm.setdefault(want, idx)
+                        glb_by_norm.setdefault(m81.group(1), idx)
             named = len(glb_by_norm)
             if tf['images'] and named * 2 < len(tf['images']):
                 # GLB image names unusable: fall back to raw counts.
@@ -889,8 +925,8 @@ def gate(path, source=None, do_validator=True, vreport=None):
                             want.get('diffuse_pick')
                             or want['image']) \
                             and not (want.get('alpha') and
-                                     img_name(row['baseColor']) in
-                                     alpha_merged_image_names(
+                                     alpha_merged_match(
+                                         img_name(row['baseColor']),
                                          want.get('diffuse_pick')
                                          or want['image'],
                                          want['alpha'])):

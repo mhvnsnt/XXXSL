@@ -1687,10 +1687,18 @@ def pick_from_node(node, sock_name=None):
                     nxt = (inp.links[0].from_node,
                            inp.links[0].from_socket.name)
                     break
-        elif node.type == "GROUP" and node.node_tree:
+        elif node.type == "GROUP" and node.node_tree \
+                and sock_name:
+            # FIX 78: empty-named group socket ('') -- Blender
+            # raises RuntimeError on inputs[''] lookups in
+            # some trees (Tifa export #88 'Group' has no
+            # input ''); fall through to first linked input.
             for gn in node.node_tree.nodes:
                 if gn.type == "GROUP_OUTPUT":
-                    inp = gn.inputs.get(sock_name)
+                    try:
+                        inp = gn.inputs.get(sock_name)
+                    except Exception:  # noqa: BLE001
+                        inp = None
                     if inp is not None and inp.links:
                         nxt = (inp.links[0].from_node,
                                inp.links[0].from_socket.name)
@@ -1773,8 +1781,12 @@ def ref_uv_map_name(tree, ref_node):
         if ref_tree is not None and \
                 getattr(nd, "node_tree", None) is not ref_tree:
             continue
-        inp = nd.inputs.get(in_name) \
-            if hasattr(nd.inputs, "get") else None
+        inp = None
+        if in_name and hasattr(nd.inputs, "get"):
+            try:
+                inp = nd.inputs.get(in_name)
+            except Exception:  # noqa: BLE001 FIX 78
+                inp = None
         if inp is not None and inp.links:
             return uv_map_name_from_socket(
                 inp.links[0].from_socket)
@@ -3432,7 +3444,17 @@ def eye_shell_alpha_action(name, diffuse_alpha,
 # itself authored evidence of black when the tree carries
 # no readable color. Never invent beyond that: no color
 # and no blackout name still FAILs loud (FIX 20 stands).
-SOLID_SHADER_TYPES = ("BSDF_DIFFUSE", "EMISSION", "RGB")
+SOLID_SHADER_TYPES = ("BSDF_DIFFUSE", "BSDF_PRINCIPLED",
+                      "EMISSION", "RGB", "GROUP_COLOR")
+# FIX 78 (Tifa export #88): 'Tifa Eyes' 688 faces on body,
+# no top-level Principled, no maps, diffuse_color flat 0.8
+# grey -> FIX 20 FAIL. Authored color can hide in a
+# group-internal Principled Base Color or a group-instance
+# color input default (maker group shader); FIX 72 only
+# read Diffuse/Emission/RGB. Collect those too. Glass/
+# Transparent colors excluded (shell class, FIX 61/68).
+GROUP_COLOR_INPUT_RE = re.compile(
+    r"color|diffuse|base|eye|sclera|iris|tint", re.I)
 
 
 def solid_color_decision(name, shader_colors):
@@ -3454,8 +3476,11 @@ def solid_color_decision(name, shader_colors):
 
 
 def collect_solid_shader_colors(tree):
-    """Authored solid colors from Diffuse/Emission/RGB
-    nodes in the tree incl. groups (FIX 72 census)."""
+    """Authored solid colors from Diffuse/Principled(group)/
+    Emission/RGB nodes in the tree incl. groups, plus
+    group-instance color-input defaults (FIX 72/78 census).
+    Linked inputs carry no default evidence; empty-named
+    sockets are skipped, never looked up (FIX 78)."""
     out, seen = [], set()
     stack = [tree] if tree is not None else []
     while stack:
@@ -3467,11 +3492,30 @@ def collect_solid_shader_colors(tree):
             if node.type == "GROUP" and \
                     getattr(node, "node_tree", None):
                 stack.append(node.node_tree)
+                for inp in node.inputs:
+                    name = getattr(inp, "name", "") or ""
+                    if not name or inp.links or \
+                            not GROUP_COLOR_INPUT_RE.search(
+                                name):
+                        continue
+                    val = getattr(inp, "default_value", None)
+                    try:
+                        vals = list(val)
+                    except Exception:  # noqa: BLE001
+                        continue
+                    if len(vals) >= 3:
+                        out.append(("GROUP_COLOR", vals))
             if node.type not in SOLID_SHADER_TYPES:
                 continue
             color = None
-            inp = node.inputs.get("Color") \
-                if hasattr(node.inputs, "get") else None
+            sock = "Base Color" \
+                if node.type == "BSDF_PRINCIPLED" else "Color"
+            inp = None
+            if hasattr(node.inputs, "get"):
+                try:
+                    inp = node.inputs.get(sock)
+                except Exception:  # noqa: BLE001 FIX 78
+                    inp = None
             if inp is not None and not inp.links:
                 color = list(inp.default_value)
             elif node.type == "RGB" and node.outputs:
@@ -3479,6 +3523,38 @@ def collect_solid_shader_colors(tree):
             if color:
                 out.append((node.type, color))
     return out
+
+
+def solid_tree_census(tree):
+    """FIX 78 loud census for no-Principled/no-map materials
+    still grey after FIX 72/78 collection: node types incl.
+    groups + group-instance inputs (name/default/links), so
+    the next log names the exact tree instead of guessing."""
+    types, group_inputs, seen = {}, [], set()
+    stack = [tree] if tree is not None else []
+    while stack:
+        t = stack.pop()
+        if t is None or _node_key(t) in seen:
+            continue
+        seen.add(_node_key(t))
+        for node in t.nodes:
+            types[node.type] = types.get(node.type, 0) + 1
+            if node.type == "GROUP" and \
+                    getattr(node, "node_tree", None):
+                stack.append(node.node_tree)
+                for inp in node.inputs:
+                    val = getattr(inp, "default_value", None)
+                    try:
+                        val = [round(float(x), 4)
+                               for x in list(val)[:4]]
+                    except Exception:  # noqa: BLE001
+                        val = None
+                    group_inputs.append(
+                        "%s=%s links=%d" % (
+                            getattr(inp, "name", "") or "''",
+                            val, len(inp.links)))
+    return {"node_types": types,
+            "group_inputs": group_inputs}
 
 
 def spike_edge_suspect(max_edge, diag):
@@ -4312,6 +4388,11 @@ def repair_material(mat, report, used=True, faces=None):
                                 _src))
             principleds = [pr]
         else:
+            _census78 = solid_tree_census(tree)
+            print("PREP-SOLID78 %s: no Principled/maps; "
+                  "tree=%s (FIX 78)"
+                  % (mat.name, _census78))
+            entry["solid_tree_census78"] = _census78
             entry["note"] = (
                 "no Principled and no diffuse-class texture "
                 "(maps present: %s); left as authored, diffuse "

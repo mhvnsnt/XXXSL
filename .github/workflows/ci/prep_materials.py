@@ -5505,6 +5505,31 @@ def pbr_wash_decisions(mat_name, vals):
     return out
 
 
+def coat_dead_links(coat_weight, coat_normal_linked,
+                    coat_roughness_linked):
+    """Pure FIX 86: Millie export #98 validator 2 errors
+    'Material requires a tangent space but the primitive
+    does not provide it and the material does not contain
+    a normal map' -- Horn + MlillieNeck, the only faced
+    materials with KHR_materials_clearcoat and NO base
+    normalTexture. Coat Weight was already forced 0 by
+    FIX 59 wash (linked maker chain), but Coat Normal /
+    Coat Roughness links survived, so the exporter still
+    emitted the clearcoat extension (clearcoatNormalTexture
+    needs tangent space; no TANGENT attribute and no base
+    normal to derive it from). Dead coat links (weight
+    exactly 0) are unlinked working-copy; live coat
+    (weight > 0 or linked/kept, coat_weight None) keeps
+    every link -- never silently strip a live coat."""
+    if coat_weight is None or coat_weight > 0:
+        return []
+    out = []
+    if coat_normal_linked:
+        out.append("Coat Normal")
+    if coat_roughness_linked:
+        out.append("Coat Roughness")
+    return out
+
 def authored_tint_decision(stats, diffuse_color, mat_name):
     """Pure FIX 59: SF6 ALBD detail maps can be near-neutral
     while authored diffuse_color carries the outfit/hair tint
@@ -5574,6 +5599,45 @@ def apply_pbr_wash(report):
                 print("PREP-PBR59 %s: %s -> %r (from %s; "
                       "FIX 59)" % (mat.name, sock_name, value,
                                    src or "scalar"))
+            # FIX 86: dead clearcoat links (Coat Weight 0
+            # after wash/skin/authored) still emit the
+            # clearcoat extension; with no base normal the
+            # validator demands tangent space (Millie #98
+            # Horn/MlillieNeck). Unlink Coat Normal /
+            # Coat Roughness, loud. Live coat untouched;
+            # live coat + coat normal + no base normal is
+            # censused by name, never stripped blind.
+            _cw_inp = nd.inputs.get("Coat Weight")
+            _cw = None
+            if _cw_inp is not None and not _cw_inp.links:
+                _cw = float(_cw_inp.default_value)
+            _cn = nd.inputs.get("Coat Normal")
+            _cr = nd.inputs.get("Coat Roughness")
+            for _sock in coat_dead_links(
+                    _cw, bool(_cn and _cn.links),
+                    bool(_cr and _cr.links)):
+                _inp = nd.inputs.get(_sock)
+                _src = _upstream_images(_inp)
+                for _link in list(_inp.links):
+                    mat.node_tree.links.remove(_link)
+                washed.append({"material": mat.name,
+                               "input": _sock,
+                               "to": "unlinked-dead-coat86",
+                               "from_images": _src})
+                print("PREP-COAT86 %s: %s unlinked "
+                      "(Coat Weight 0, dead clearcoat "
+                      "extension would demand tangent "
+                      "space; from %s; FIX 86)"
+                      % (mat.name, _sock,
+                         _src or "chain"))
+            if _cw is None and _cn is not None \
+                    and _cn.links:
+                _bn = nd.inputs.get("Normal")
+                if not (_bn is not None and _bn.links):
+                    print("PREP-COAT86 %s: LIVE coat normal "
+                          "with no base normal -- validator "
+                          "tangent risk, kept authored "
+                          "(FIX 86 census)" % mat.name)
             # Packed/mask map wired as Roughness (NRRC/CMASK/
             # MSK/ATOS channels are not roughness): unlink to
             # matte scalar; proper roughness maps keep.

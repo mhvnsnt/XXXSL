@@ -299,6 +299,50 @@ def no_diffuse_evidence(tree_names, all_image_names=()):
             "class": "solid/alpha-only, no diffuse map in source"}
 
 
+def _reached_principleds(tree):
+    """FIX 97 (Lara export #111 material alias): Principled
+    nodes reachable backward from the ACTIVE Material Output
+    Surface. Inventory used to take the LAST Principled in
+    node order -- GP_Torso/Torso reached principled[0]
+    (battledress diffuse) while inventory recorded
+    principled[1] (newdiffuse, output-unreached), and
+    sinchichiqa reached battle_dress while inventory
+    recorded honor_guard. Gate then failed the CORRECT
+    reached diffuse as an alias mismatch. Census only what
+    the active output reaches; unreached branches feed
+    nothing the exporter carries."""
+    reached = []
+    for node in tree.nodes:
+        if node.type != 'OUTPUT_MATERIAL':
+            continue
+        if not getattr(node, 'is_active_output', True):
+            continue
+        stack, seen = [node], set()
+        while stack:
+            nd = stack.pop()
+            if id(nd) in seen:
+                continue
+            seen.add(id(nd))
+            if nd.type == 'BSDF_PRINCIPLED' and \
+                    not any(nd is r for r in reached):
+                reached.append(nd)
+            for inp in nd.inputs:
+                for link in inp.links:
+                    stack.append(link.from_node)
+            if nd.type == 'GROUP' and nd.node_tree:
+                for gn in nd.node_tree.nodes:
+                    if gn.type == 'BSDF_PRINCIPLED' and \
+                            not any(gn is r for r in reached):
+                        reached.append(gn)
+    return reached
+
+
+def _is_mute_driver_path(data_path):
+    """FIX 97 pure: driver path targets a shape-key mute."""
+    return (data_path or '').endswith('.mute') and \
+        'key_blocks' in (data_path or '')
+
+
 def _mat_texture_info(mat):
     info = {'image': None, 'normal': None, 'alpha': None,
             'images': [], 'blend_partners': [],
@@ -324,10 +368,16 @@ def _mat_texture_info(mat):
     # is also a material's diffuse/normal pick.
     slot_images = {}
     slot_picks = {}
-    principled = None
-    for n in mat.node_tree.nodes:
-        if n.type == 'BSDF_PRINCIPLED':
-            principled = n
+    # FIX 97: census output-reached Principled(s) only.
+    # No reached Principled (broken wiring prep would have
+    # failed loud) falls back to all, never silent-empty.
+    _reached = _reached_principleds(mat.node_tree)
+    _all_pr = [n for n in mat.node_tree.nodes
+               if n.type == 'BSDF_PRINCIPLED']
+    _census_pr = _reached or _all_pr
+    principled = _census_pr[0] if _census_pr else None
+    for n in _census_pr:
+        if True:
             for inp in n.inputs:
                 for l in inp.links:
                     slot_picks[inp.name] = _pick_from_node(
@@ -413,9 +463,7 @@ def _mat_texture_info(mat):
         # wins, material stays strict; stamp recorded for audit.
         info['diffuse_evidence'] = {'prep_stamp': str(stamp),
                                     'census': 'diffuse exists'}
-    for n in mat.node_tree.nodes:
-        if n.type != 'BSDF_PRINCIPLED':
-            continue
+    for n in _census_pr:
         for link in n.inputs['Normal'].links:
             src = link.from_node
             if src.type == 'NORMAL_MAP':
@@ -487,6 +535,28 @@ print('SOURCE INVENTORY: %d bones, %d shape keys, %d meshes, '
 # is an in-memory session toggle only: the source file is never saved,
 # muted keys sit at value 0 so the Basis shape does not change, and no
 # key, bone, or object is added, removed, or renamed by this step.
+# FIX 97 (Lara export #111: 362 targets < 5161 keys):
+# corrective/facs keys (pJCM*, facs_*) ship MUTED with a
+# DRIVER on key_blocks["X"].mute. Unmuting alone loses:
+# depsgraph evaluation during export re-runs the driver
+# and re-mutes, Khronos skips muted keys. 4800 unmuted,
+# only the 362 non-driven keys exported. Remove mute
+# drivers in this export session only (source untouched,
+# key data/values unchanged), then unmute. Value drivers
+# stay -- morph data exports regardless of driven weight.
+_mute_drivers = 0
+for _sk in bpy.data.shape_keys:
+    _ad = _sk.animation_data
+    if not _ad:
+        continue
+    for _drv in list(_ad.drivers):
+        if _is_mute_driver_path(_drv.data_path):
+            _ad.drivers.remove(_drv)
+            _mute_drivers += 1
+if _mute_drivers:
+    print('PREP-KEYS97 removed %d shape-key mute driver(s) '
+          'in export session (source untouched)'
+          % _mute_drivers)
 unmuted = 0
 for ob in bpy.data.objects:
     if ob.type == 'MESH' and ob.data.shape_keys:

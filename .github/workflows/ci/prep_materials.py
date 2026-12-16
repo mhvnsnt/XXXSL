@@ -906,11 +906,24 @@ HAIR_CONTROL_RE = re.compile(
     r"^(?:wgt|gzm|cs)[-_]|control|ctrl|gizmo|widget|_ik\b|_fk\b|^ik_|^fk_", re.I)
 
 
+# FIX 72 (Malevola export #81): 'Pussy hair' (pubic, diag
+# 0.056) entered the head-hair variant group and WON keeper
+# over 'Hairs Mesh' on name tie-break -- head hair deleted,
+# bald export queued behind the grey-iris FAIL. Body hair
+# is not a head-hair variant: never candidate, never
+# deleted by the hair plan (object kept as authored).
+BODY_HAIR_RE = re.compile(
+    r"pussy|pubic|body\s*hair|chest\s*hair|arm\s*hair|"
+    r"leg\s*hair|armpit|underarm", re.I)
+
+
 def hair_candidate(o):
     """Pure (FIX 53): real hair variant mesh, not a rig
     control shape sharing the hair stem."""
     if not hair_variant_stem(o.get("name")):
         return False
+    if BODY_HAIR_RE.search(o.get("name") or ""):
+        return False  # FIX 72 body hair, not a variant
     if HAIR_CONTROL_RE.search(o.get("name") or ""):
         return False
     if o.get("faces") == 0:
@@ -3234,6 +3247,65 @@ def eye_shell_alpha_action(name, diffuse_alpha,
     return authored
 
 
+# FIX 72 (Malevola export #81): 'Tiny Iris 1.3 (Simple
+# Blackout)' -- no Principled, no maps, diffuse_color flat
+# 0.8 grey -> prep FAIL (FIX 20). The maker shader is a
+# non-Principled solid (Diffuse/Emission/RGB class) the
+# Khronos exporter cannot read, so it falls back to the
+# unauthored 0.8 factor. Carry the AUTHORED solid color
+# onto an added Principled; a 'blackout' material name is
+# itself authored evidence of black when the tree carries
+# no readable color. Never invent beyond that: no color
+# and no blackout name still FAILs loud (FIX 20 stands).
+SOLID_SHADER_TYPES = ("BSDF_DIFFUSE", "EMISSION", "RGB")
+
+
+def solid_color_decision(name, shader_colors):
+    """Pure (FIX 72): shader_colors = [(node_type, rgba)]
+    authored solid colors found in the tree/groups.
+    Diffuse > Emission > RGB; flat 0.8 grey is the
+    unauthored default, never evidence. Else 'blackout'
+    in the name -> black. Else (None, None)."""
+    for want in SOLID_SHADER_TYPES:
+        for ntype, color in shader_colors or []:
+            if ntype == want and color and \
+                    not is_flat_grey(list(color)):
+                c = tuple(float(x) for x in
+                          list(color)[:3])
+                return c + (1.0,), want
+    if "blackout" in str(name or "").lower():
+        return (0.0, 0.0, 0.0, 1.0), "blackout-name"
+    return None, None
+
+
+def collect_solid_shader_colors(tree):
+    """Authored solid colors from Diffuse/Emission/RGB
+    nodes in the tree incl. groups (FIX 72 census)."""
+    out, seen = [], set()
+    stack = [tree] if tree is not None else []
+    while stack:
+        t = stack.pop()
+        if t is None or _node_key(t) in seen:
+            continue
+        seen.add(_node_key(t))
+        for node in t.nodes:
+            if node.type == "GROUP" and \
+                    getattr(node, "node_tree", None):
+                stack.append(node.node_tree)
+            if node.type not in SOLID_SHADER_TYPES:
+                continue
+            color = None
+            inp = node.inputs.get("Color") \
+                if hasattr(node.inputs, "get") else None
+            if inp is not None and not inp.links:
+                color = list(inp.default_value)
+            elif node.type == "RGB" and node.outputs:
+                color = list(node.outputs[0].default_value)
+            if color:
+                out.append((node.type, color))
+    return out
+
+
 def spike_edge_suspect(max_edge, diag):
     """Pure (FIX 68 census): a single mesh edge spanning
     a large share of the mesh bounds = stretched spike
@@ -3943,6 +4015,35 @@ def repair_material(mat, report, used=True, faces=None):
             print("PREP-EYE61 %s: authored alpha %r shell "
                   "Principled BLEND (FIX 61)"
                   % (mat.name, _alpha))
+            principleds = [pr]
+        elif solid_color_decision(
+                mat.name,
+                collect_solid_shader_colors(tree))[0]:
+            # FIX 72: non-Principled solid shader (Malevola
+            # Tiny Iris 'Simple Blackout'): exporter drops
+            # it and falls back to flat 0.8 grey (FIX 20
+            # FAIL). Added Principled carries the authored
+            # solid color / blackout black; diffuse_color
+            # synced so no fallback resurrects grey.
+            _color, _src = solid_color_decision(
+                mat.name, collect_solid_shader_colors(tree))
+            pr = tree.nodes.new("ShaderNodeBsdfPrincipled")
+            pr.label = "XXXSL prep solid shader (FIX 72)"
+            pr.inputs["Base Color"].default_value = _color
+            pr.inputs["Alpha"].default_value = 1.0
+            pr.inputs["Roughness"].default_value = 0.35
+            pr.inputs["Metallic"].default_value = 0.0
+            mat.diffuse_color = _color
+            ensure_output_wiring(mat.name, tree, [pr], entry)
+            entry["repairs"].append(
+                "solid shader: no Principled/maps, authored "
+                "color %s from %s -> Principled base, "
+                "diffuse_color synced (FIX 72)"
+                % ([round(c, 4) for c in _color], _src))
+            print("PREP-SOLID72 %s: color=%s source=%s "
+                  "(FIX 72)" % (mat.name,
+                                [round(c, 4) for c in _color],
+                                _src))
             principleds = [pr]
         else:
             entry["note"] = (

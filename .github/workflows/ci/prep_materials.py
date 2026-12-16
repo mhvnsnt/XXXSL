@@ -325,7 +325,8 @@ ROLE_TOKENS = {
     "alpha": {"a", "alpha", "opacity", "transparent",
               "transparency", "atos"},  # FIX 59 SF6 ATOS
     "diffuse": {"d", "d2", "albedo", "albd", "basecolor", "base",
-                "diffuse", "color", "colour", "cm", "dif", "texture"},  # FIX 59 ALBD, FIX 61 dif/texture
+                "diffuse", "color", "colour", "cm", "dif", "texture",
+                "c"},  # FIX 59 ALBD, FIX 61 dif/texture, FIX 81 FF _C color
     "other": {"gloss", "glossiness", "sss", "height", "bump", "displacement", "metallic",
               "metallicity", "metalness", "specular", "specularity",
               "translucency", "ao", "occlusion", "mask", "m", "g", "glossmap", "b",
@@ -333,7 +334,7 @@ ROLE_TOKENS = {
               "emission",
               "emissive", "cavity", "thickness", "sheen", "coat",
               "b", "s", "srm", "spc", "micro", "bm", "sm", "tm",
-              "wetmap", "trasparency"},  # FIX 52 _B; FIX 61 DAZ _S specular/SRM/SPC/micro
+              "wetmap", "trasparency", "o"},  # FIX 52 _B; FIX 61 _S; FIX 81 FF _O occlusion/opacity
 }
 # Capital single-letter suffix on a lowercase stem: ArmsR, HeadN,
 # HairD, AccessoriesA (DAZ convention). Lowercase attached letters

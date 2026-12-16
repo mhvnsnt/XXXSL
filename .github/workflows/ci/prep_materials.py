@@ -3084,6 +3084,86 @@ def reflection_shell_action(name, has_diffuse, flat_grey,
     return "delete-opaque-shell"
 
 
+EYE_SHELL_RE = re.compile(
+    r"cornea|eye.?moisture|reflection", re.I)
+
+
+def eye_shell_alpha_action(name, diffuse_alpha,
+                           principled_alpha, alpha_linked,
+                           has_diffuse):
+    """Pure (FIX 68, Menat solo #43 white eyes): DAZ
+    Cornea/EyeMoisture WITH a Principled -- authored
+    diffuse_color alpha 0.1, Principled Alpha unlinked
+    1.0, no diffuse -- exported OPAQUE white over the
+    textured iris (FIX 61 only covered no-Principled
+    shells; FIX 53 reflection shells are object-named).
+    Returns authored alpha to apply, else None. Textured
+    or already-transparent/linked shells untouched."""
+    if not EYE_SHELL_RE.search(name or "") or has_diffuse:
+        return None
+    if alpha_linked or diffuse_alpha is None:
+        return None
+    authored = float(diffuse_alpha)
+    if not 0.0 <= authored < 0.99:
+        return None
+    if principled_alpha is not None and \
+            float(principled_alpha) < 0.99:
+        return None
+    return authored
+
+
+def spike_edge_suspect(max_edge, diag):
+    """Pure (FIX 68 census): a single mesh edge spanning
+    a large share of the mesh bounds = stretched spike
+    triangle candidate (Menat solo #43 thin lines) or a
+    legit loose bandage tail; census loud, never delete
+    on this alone."""
+    if not max_edge or not diag:
+        return False
+    return float(max_edge) > 0.18 and \
+        float(max_edge) > 0.30 * float(diag)
+
+
+def apply_eye_shell_alpha(mat, principleds, entry):
+    """FIX 68: apply eye_shell_alpha_action per Principled."""
+    dc = getattr(mat, "diffuse_color", None)
+    diffuse_alpha = float(dc[3]) if dc is not None \
+        and len(dc) >= 4 else None
+    tree = getattr(mat, "node_tree", None)
+    has_diffuse = False
+    if tree is not None:
+        for node in tree.nodes:
+            for tex in walk_tex_nodes(node):
+                img = getattr(tex, "image", None)
+                if img is not None and classify_map_role(
+                        img.name) in ("diffuse", "unknown"):
+                    has_diffuse = True
+    for pr in principleds:
+        inp = pr.inputs.get("Alpha") \
+            if hasattr(pr.inputs, "get") else None
+        if inp is None:
+            continue
+        authored = eye_shell_alpha_action(
+            mat.name, diffuse_alpha,
+            getattr(inp, "default_value", None),
+            bool(inp.links), has_diffuse)
+        if authored is None:
+            continue
+        inp.default_value = authored
+        if hasattr(mat, "blend_method"):
+            try:
+                mat.blend_method = "BLEND"
+            except Exception:  # noqa: BLE001
+                pass
+        entry["repairs"].append(
+            "eye shell: authored diffuse_color alpha %r "
+            "-> Principled Alpha BLEND (FIX 68; was "
+            "opaque white over iris)" % authored)
+        print("PREP-EYE68 %s: authored alpha %r shell "
+              "Principled BLEND (FIX 68)"
+              % (mat.name, authored))
+
+
 def apply_reflection_shells(report):
     """FIX 53: loud PREP-EYE53 census + action per shell,
     BEFORE faces census/grey sweep. FIX 54: capture the
@@ -3461,7 +3541,34 @@ def mesh_census_and_color_fix(report):
             except Exception as exc:  # noqa: BLE001
                 print("PREP-UV42 %s: UVMap add failed %r; "
                       "gate/validator decide" % (ob.name, exc))
+        # FIX 68: long-edge spike census (Menat solo #43
+        # thin lines) -- max world edge + bounds diag per
+        # materialed mesh, loud PREP-SPIKE68, no deletion.
+        max_edge = diag = None
+        try:
+            if any(slot_names) and len(mesh.edges):
+                mw = ob.matrix_world
+                pts = [mw @ v.co for v in mesh.vertices]
+                xs = [p.x for p in pts]
+                ys = [p.y for p in pts]
+                zs = [p.z for p in pts]
+                diag = ((max(xs) - min(xs)) ** 2
+                        + (max(ys) - min(ys)) ** 2
+                        + (max(zs) - min(zs)) ** 2) ** 0.5
+                max_edge = max(
+                    (pts[e.vertices[0]]
+                     - pts[e.vertices[1]]).length
+                    for e in mesh.edges)
+                if spike_edge_suspect(max_edge, diag):
+                    print("PREP-SPIKE68 %s max_edge=%.3f "
+                          "diag=%.3f slots=%s (FIX 68)"
+                          % (ob.name, max_edge, diag,
+                             slot_names))
+        except Exception as exc:  # noqa: BLE001
+            print("PREP-SPIKE68 %s census failed %r"
+                  % (ob.name, exc))
         row = {"object": ob.name, "mesh": mesh.name,
+               "max_edge": max_edge, "bounds_diag": diag,
                "slots": slot_names, "faces_by_slot": faces,
                "hide_render": bool(ob.hide_render),
                "hide_viewport": bool(ob.hide_viewport),
@@ -3995,6 +4102,7 @@ def repair_material(mat, report, used=True, faces=None):
         apply_skin_pbr(mat, tree, principleds, entry)
     if principleds:
         repair_alpha_no_image(mat, principleds, entry)
+        apply_eye_shell_alpha(mat, principleds, entry)
         ensure_output_wiring(mat.name, tree, principleds, entry)
         apply_alpha_mask(mat, principleds, entry)
         apply_grey_fix(mat, principleds, entry,

@@ -2,14 +2,14 @@
  "file": "work/out/thrud.glb",
  "failures": [],
  "warnings": [],
- "bytes": 238704676,
+ "bytes": 442013416,
  "joints": 484,
  "max_joint_depth": 17,
- "morph_targets": 2930,
- "meshes": 13,
+ "morph_targets": 3716,
+ "meshes": 14,
  "source": {
   "bones": 484,
-  "shape_keys": 576,
+  "shape_keys": 1362,
   "format": "standard-inventory",
   "excluded_meshes": [
    "CageDress_Bra",
@@ -23,6 +23,10 @@
    "GZM_Ball025",
    "GZM_Ball025End",
    "GZM_Circle025",
+   "GZM_CircleChest",
+   "GZM_CircleHips",
+   "GZM_CircleSpine",
+   "GZM_CrownHips",
    "GZM_Cube025",
    "GZM_Ellipse",
    "GZM_FaceHead",
@@ -32,32 +36,44 @@
    "GZM_FootRev",
    "GZM_Gaze",
    "GZM_Hand",
+   "GZM_HandIK",
    "GZM_Knuckle",
    "GZM_Line",
    "GZM_LoLid",
+   "GZM_MHead",
    "GZM_MJaw",
+   "GZM_MNeck",
    "GZM_MTongue",
    "GZM_Pectoral",
+   "GZM_Root",
    "GZM_Shoulder",
+   "GZM_Toe",
+   "GZM_ToeRev",
    "GZM_UpLid",
    "SensationNights_Teddy"
   ]
  },
  "textures": {
-  "images": 23,
-  "textures": 50,
-  "materials": 19,
-  "materials_with_basecolor": 15,
-  "referenced_images": 23,
+  "images": 42,
+  "textures": 88,
+  "materials": 32,
+  "materials_with_basecolor": 25,
+  "referenced_images": 42,
   "stub_images": [],
   "status": "CHECKED",
-  "source_images": 23,
+  "source_images": 37,
   "blend_partners": [
-   "bump"
+   "armsb",
+   "bump",
+   "legsb",
+   "mouthb_b"
   ],
   "solid_color_materials": [
    "bra-1",
+   "cornea-3",
+   "eyemoisture-4",
    "eyemoisture-5",
+   "pupils-3",
    "trim-2",
    "trim-3"
   ]
@@ -69,8 +85,8 @@
  "validator": {
   "ran": true,
   "errors": 0,
-  "warnings": 29,
-  "infos": 32,
+  "warnings": 41,
+  "infos": 56,
   "messages": []
  },
  "verdict": "PASS"

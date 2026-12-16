@@ -558,6 +558,26 @@
    "verts": 38,
    "exportable": false
   },
+  "GZM_CircleChest": {
+   "shape_keys": 0,
+   "verts": 68,
+   "exportable": false
+  },
+  "GZM_CircleHips": {
+   "shape_keys": 0,
+   "verts": 68,
+   "exportable": false
+  },
+  "GZM_CircleSpine": {
+   "shape_keys": 0,
+   "verts": 68,
+   "exportable": false
+  },
+  "GZM_CrownHips": {
+   "shape_keys": 0,
+   "verts": 64,
+   "exportable": false
+  },
   "GZM_Cube025": {
    "shape_keys": 0,
    "verts": 8,
@@ -603,6 +623,11 @@
    "verts": 16,
    "exportable": false
   },
+  "GZM_HandIK": {
+   "shape_keys": 0,
+   "verts": 32,
+   "exportable": false
+  },
   "GZM_Knuckle": {
    "shape_keys": 0,
    "verts": 18,
@@ -618,7 +643,17 @@
    "verts": 12,
    "exportable": false
   },
+  "GZM_MHead": {
+   "shape_keys": 0,
+   "verts": 16,
+   "exportable": false
+  },
   "GZM_MJaw": {
+   "shape_keys": 0,
+   "verts": 16,
+   "exportable": false
+  },
+  "GZM_MNeck": {
    "shape_keys": 0,
    "verts": 16,
    "exportable": false
@@ -633,9 +668,24 @@
    "verts": 16,
    "exportable": false
   },
+  "GZM_Root": {
+   "shape_keys": 0,
+   "verts": 32,
+   "exportable": false
+  },
   "GZM_Shoulder": {
    "shape_keys": 0,
    "verts": 8,
+   "exportable": false
+  },
+  "GZM_Toe": {
+   "shape_keys": 0,
+   "verts": 16,
+   "exportable": false
+  },
+  "GZM_ToeRev": {
+   "shape_keys": 0,
+   "verts": 4,
    "exportable": false
   },
   "GZM_UpLid": {
@@ -671,6 +721,11 @@
   "Thrud hair Mesh": {
    "shape_keys": 0,
    "verts": 86925,
+   "exportable": true
+  },
+  "Thrud Mesh": {
+   "shape_keys": 786,
+   "verts": 18291,
    "exportable": true
   }
  },
@@ -1042,9 +1097,295 @@
     "ThrudHair02_S"
    ],
    "faces": 16745
+  },
+  "Torso-3": {
+   "image": "TorsoB_jpg",
+   "normal": "TorsoB_jpg",
+   "alpha": null,
+   "images": [
+    "TorsoB_jpg"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "TorsoB_jpg",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "ThrudTorsoTattoo_D",
+    "ThrudTorso_N",
+    "ThrudTorso_SSS",
+    "TorsoB_jpg",
+    "TorsoS"
+   ],
+   "faces": 3004
+  },
+  "Face-3": {
+   "image": "ThrudHead_D",
+   "normal": "ThrudFace_N",
+   "alpha": null,
+   "images": [
+    "Head_R",
+    "ThrudFace_N",
+    "ThrudHead_D"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "ThrudHead_D",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Head_R",
+    "Head_S",
+    "ThrudFace_N",
+    "ThrudHead_D",
+    "ThrudHead_SSS"
+   ],
+   "faces": 2192
+  },
+  "Teeth-3": {
+   "image": "Mouth_D",
+   "normal": "Mouth_N",
+   "alpha": null,
+   "images": [
+    "Mouth_D",
+    "Mouth_N",
+    "Mouth_R"
+   ],
+   "blend_partners": [
+    "MouthB_B"
+   ],
+   "diffuse_pick": "Mouth_D",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "MouthB_B",
+    "Mouth_D",
+    "Mouth_N",
+    "Mouth_R",
+    "Mouth_RW",
+    "Mouth_SSS"
+   ],
+   "faces": 1080
+  },
+  "Legs-3": {
+   "image": "ThrudLegs_D",
+   "normal": "Legs_N",
+   "alpha": null,
+   "images": [
+    "Legs_N",
+    "ThrudLegs_D"
+   ],
+   "blend_partners": [
+    "LegsB"
+   ],
+   "diffuse_pick": "ThrudLegs_D",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "LegsB",
+    "LegsS",
+    "Legs_N",
+    "ThrudLegs_D",
+    "ThrudLegs_SSS"
+   ],
+   "faces": 3782
+  },
+  "EyeSocket-3": {
+   "image": "ThrudHead_D",
+   "normal": "ThrudFace_N",
+   "alpha": null,
+   "images": [
+    "Head_R",
+    "ThrudFace_N",
+    "ThrudHead_D"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "ThrudHead_D",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Head_R",
+    "Head_S",
+    "ThrudFace_N",
+    "ThrudHead_D",
+    "ThrudHead_SSS"
+   ],
+   "faces": 112
+  },
+  "Mouth-3": {
+   "image": "Mouth_D",
+   "normal": "Mouth_N",
+   "alpha": null,
+   "images": [
+    "Mouth_D",
+    "Mouth_N"
+   ],
+   "blend_partners": [
+    "MouthB_B"
+   ],
+   "diffuse_pick": "Mouth_D",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "MouthB_B",
+    "Mouth_D",
+    "Mouth_N",
+    "Mouth_R",
+    "Mouth_SSS"
+   ],
+   "faces": 978
+  },
+  "Arms-3": {
+   "image": "ThrudArmsTattoos_D",
+   "normal": "Arms_N",
+   "alpha": null,
+   "images": [
+    "Arms_N",
+    "ThrudArmsTattoos_D"
+   ],
+   "blend_partners": [
+    "ArmsB"
+   ],
+   "diffuse_pick": "ThrudArmsTattoos_D",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "ArmsB",
+    "ArmsS",
+    "Arms_N",
+    "ThrudArmsTattoos_D",
+    "ThrudArmsTattoos_SSS"
+   ],
+   "faces": 4446
+  },
+  "Pupils-3": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 64
+  },
+  "EyeMoisture-4": {
+   "image": null,
+   "normal": "Eyes_N",
+   "alpha": null,
+   "images": [
+    "Eyes_N"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {
+     "Eyes_N": "normal"
+    },
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [
+    "Eyes_N"
+   ],
+   "faces": 216
+  },
+  "Cornea-3": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 64
+  },
+  "Sclera-3.001": {
+   "image": "ThrudEyesBase_D",
+   "normal": "Eyes_N",
+   "alpha": null,
+   "images": [
+    "Eyes_N",
+    "ThrudEyesBase_D"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "ThrudEyesBase_D",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Eyes_N",
+    "ThrudEyesBase_D",
+    "ThrudEyesBase_SSS"
+   ],
+   "faces": 344
+  },
+  "Genitalia-1": {
+   "image": "GensMapSSS_Default_P_1009",
+   "normal": "TorsoB_jpg",
+   "alpha": null,
+   "images": [
+    "GensMapSSS_Default_P_1009",
+    "TorsoB_jpg"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "GensMapSSS_Default_P_1009",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "GensMapB_Default_1009",
+    "GensMapD_Default_P_1009",
+    "GensMapDisp_Default_1009",
+    "GensMapNM_Default_1009",
+    "GensMapSSS_Default_P_1009",
+    "GensMapS_Default_Dry_1009",
+    "GensMapT_Default_1009",
+    "ThrudTorsoTattoo_D",
+    "ThrudTorso_N",
+    "ThrudTorso_SSS",
+    "TorsoB_jpg",
+    "TorsoS"
+   ],
+   "faces": 1450
+  },
+  "Anus-2": {
+   "image": "GensMapSSS_Default_P_1009",
+   "normal": "TorsoB_jpg",
+   "alpha": null,
+   "images": [
+    "GensMapSSS_Default_P_1009",
+    "TorsoB_jpg"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "GensMapSSS_Default_P_1009",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "GensMapB_Default_1009",
+    "GensMapD_Default_P_1009",
+    "GensMapNM_Default_1009",
+    "GensMapSSS_Default_P_1009",
+    "GensMapS_Default_Dry_1009",
+    "GensMapT_Default_1009",
+    "ThrudTorsoTattoo_D",
+    "ThrudTorso_N",
+    "ThrudTorso_SSS",
+    "TorsoB_jpg",
+    "TorsoS"
+   ],
+   "faces": 350
   }
  },
  "blend_partners": [
+  "ArmsB",
+  "LegsB",
+  "MouthB_B",
   "bump"
  ],
  "images": {
@@ -1558,6 +1899,10 @@
   "GZM_Ball025",
   "GZM_Ball025End",
   "GZM_Circle025",
+  "GZM_CircleChest",
+  "GZM_CircleHips",
+  "GZM_CircleSpine",
+  "GZM_CrownHips",
   "GZM_Cube025",
   "GZM_Ellipse",
   "GZM_FaceHead",
@@ -1567,16 +1912,22 @@
   "GZM_FootRev",
   "GZM_Gaze",
   "GZM_Hand",
+  "GZM_HandIK",
   "GZM_Knuckle",
   "GZM_Line",
   "GZM_LoLid",
+  "GZM_MHead",
   "GZM_MJaw",
+  "GZM_MNeck",
   "GZM_MTongue",
   "GZM_Pectoral",
+  "GZM_Root",
   "GZM_Shoulder",
+  "GZM_Toe",
+  "GZM_ToeRev",
   "GZM_UpLid",
   "SensationNights_Teddy"
  ],
- "glb_bytes": 238704676,
+ "glb_bytes": 442013416,
  "preset": "XXXSL locked no-loss glTF export preset"
 }

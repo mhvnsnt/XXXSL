@@ -6071,6 +6071,56 @@ def apply_single_shoe_mirror(report):
                  plane))
 
 
+def disable_autopack(data):
+    """Pure-ish (FIX 83): turn OFF Blender autopack on the
+    working copy before save. A source blend authored with
+    'Automatically Pack Resources' on (Dimitrescu export
+    #94) makes save_as_mainfile try to pack EVERY external
+    image datablock -- including unreachable/unused ones
+    whose maker paths ('/d/All Models II/...Hera...') do
+    not exist on the runner -- and raises RuntimeError
+    'Unable to pack file' even though the blend itself
+    saved ('Packed 34 file(s)', 'Saved as ...'). Prep
+    then crashed (FIX 54 wrapper) with no report, though
+    every guard had passed (missing-reachable empty: the
+    Hera paths are not exporter-reachable). Autopack off
+    changes nothing the exporter reads: already-packed
+    images stay packed in the saved blend, external
+    relinked images resolve from the runner filesystem
+    exactly as every autopack-off girl before her.
+    Returns True only when it was on and is now off."""
+    try:
+        was = getattr(data, "use_autopack", None)
+    except Exception:  # noqa: BLE001
+        return False
+    if not was:
+        return False
+    try:
+        data.use_autopack = False
+    except Exception:  # noqa: BLE001
+        return False
+    return not getattr(data, "use_autopack", True)
+
+
+def pack_save_recovery(error_text, before_mtime,
+                       after_mtime, after_size):
+    """Pure (FIX 83): belt for the autopack class if the
+    attribute route ever fails -- a save that raised ONLY
+    'Unable to pack file' but still wrote a fresh non-empty
+    prepped blend this run is a saved working copy, not a
+    prep crash. Any other error, a stale file (mtime not
+    advanced), or an empty file still crashes loud."""
+    if "unable to pack file" not in str(error_text).lower():
+        return False
+    if not after_size or after_size <= 0:
+        return False
+    if before_mtime is not None and (
+            after_mtime is None
+            or after_mtime <= before_mtime):
+        return False
+    return True
+
+
 def main(argv):
     out_blend = argv[0]
     report_path = argv[1] if len(argv) > 1 else None
@@ -6633,7 +6683,32 @@ def main(argv):
                                   faces, report)
     # FIX 73: shape-key census/Basis rename/unmute before save.
     apply_shape_key_census(report)
-    bpy.ops.wm.save_as_mainfile(filepath=out_blend)
+    # FIX 83: source autopack would pack unreachable maker
+    # paths at save and crash prep after every guard passed
+    # (Dimitrescu #94). Off on the working copy only.
+    if disable_autopack(bpy.data):
+        print("PREP-PACK83 autopack was ON in source; "
+              "disabled on working copy before save "
+              "(unreachable external paths must not crash "
+              "prep; packed images stay packed; FIX 83)")
+        report["autopack_disabled"] = True
+    _before_mtime = (os.path.getmtime(out_blend)
+                     if os.path.exists(out_blend) else None)
+    try:
+        bpy.ops.wm.save_as_mainfile(filepath=out_blend)
+    except RuntimeError as exc:
+        _after_mtime = (os.path.getmtime(out_blend)
+                        if os.path.exists(out_blend) else None)
+        _after_size = (os.path.getsize(out_blend)
+                       if os.path.exists(out_blend) else 0)
+        if not pack_save_recovery(str(exc), _before_mtime,
+                                  _after_mtime, _after_size):
+            raise
+        print("PREP-PACK83 save raised pack-only error but "
+              "prepped blend saved fresh (%d B); continuing "
+              "to report/guards (FIX 83): %s"
+              % (_after_size, exc))
+        report["pack_save_recovered"] = True
     n_rep = sum(len(m["repairs"]) for m in report["materials"])
     n_clamp = sum(len(m["clamps"]) for m in report["materials"])
     print("PREP done: %d materials, %d repairs, %d clamps, "

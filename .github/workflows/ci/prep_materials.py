@@ -870,7 +870,7 @@ def choose_hair_keeper(objects):
 # proxy removal (FIX 36) still deletes material-None
 # controls. Missing faces/slots keys = eligible (tests).
 HAIR_CONTROL_RE = re.compile(
-    r"^cs_|control|ctrl|_ik\b|_fk\b|^ik_|^fk_", re.I)
+    r"^(?:wgt|gzm|cs)[-_]|control|ctrl|gizmo|widget|_ik\b|_fk\b|^ik_|^fk_", re.I)
 
 
 def hair_candidate(o):
@@ -1148,19 +1148,55 @@ def giant_variant_plan(objects, pack_present=None):
     FIX 46 hidden singleton). A weapon is never part of
     the default girl. Body/hair/skin/face exempt names
     keep. Wings keep (not a weapon name).
-    Returns {reference_diag, delete:[{name,why,diag}]} or
-    None when nothing deletes."""
+    FIX 67 (Menat solo #42): no body/skin-named object and
+    ~120 tiny WGT/GZM rig controls made median-of-all
+    ref=0.148, so the whole girl (body diag 2.31, outfit,
+    hair) deleted as "giant", leaving breasts+crown.
+    Reference now: max visible body/skin diag, else median
+    visible materialed+skinned non-control diag, else
+    median non-control. Controls never set the scale.
+    Belt: giant-outlier deletions suppress when they would
+    take half or more of the visible materialed+skinned meshes
+    (reference suspect; futa/weapon/pack still delete).
+    Returns {reference_diag, reference_source,
+    suppressed_giant, delete:[{name,why,diag}]} or None
+    when nothing deletes and nothing suppressed."""
     diags = [float(o["diag"]) for o in objects
              if o.get("diag")]
     if not diags:
         return None
     body_re = re.compile(r"body|skin", re.I)
-    ref_pool = [float(o["diag"]) for o in objects
-                if o.get("diag") and body_re.search(o["name"])
-                and not re.search(r"futa|strapon|\bdick\b|\bpenis\b", o["name"],
-                                  re.I)]
-    pool = sorted(ref_pool or diags)
-    ref = pool[len(pool) // 2]
+    control_re = re.compile(
+        r"^(?:wgt|gzm|cs)[-_]|control|ctrl|gizmo|widget",
+        re.I)  # FIX 67 rig controls never set scale
+    def _real(o):
+        # Caller supplies faces/materialed/skinned (FIX 67);
+        # absent fields (old tests) count as real.
+        return (not o.get("hide_render")
+                and not control_re.search(o["name"])
+                and o.get("faces", 1)
+                and o.get("materialed", True)
+                and o.get("skinned", True)
+                and not re.search(
+                    r"futa|strapon|\bdick\b|\bpenis\b",
+                    o["name"], re.I))
+    body_pool = [float(o["diag"]) for o in objects
+                 if o.get("diag") and _real(o)
+                 and body_re.search(o["name"])]
+    real_pool = sorted(float(o["diag"]) for o in objects
+                       if o.get("diag") and _real(o))
+    if body_pool:
+        ref, ref_src = max(body_pool), "body/skin max"
+    elif real_pool:
+        ref = real_pool[len(real_pool) // 2]
+        ref_src = "visible materialed skinned median"
+    else:
+        pool = sorted(float(o["diag"]) for o in objects
+                      if o.get("diag")
+                      and not control_re.search(o["name"]))
+        if not pool:
+            return None
+        ref, ref_src = pool[len(pool) // 2], "non-control median"
     if ref <= 0:
         return None
     outfit_re = re.compile(
@@ -1207,9 +1243,23 @@ def giant_variant_plan(objects, pack_present=None):
         if why:
             delete.append({"name": name, "why": why,
                            "diag": diag})
-    if not delete:
+    # FIX 67 belt: never giant-delete most of the girl.
+    real_names = {o["name"] for o in objects
+                  if o.get("diag") and _real(o)}
+    giant = [d for d in delete
+             if d["why"].startswith("giant bbox")]
+    suppressed = []
+    if len(real_names) >= 4 and len([d for d in giant
+                           if d["name"] in real_names]) \
+            >= len(real_names) / 2.0:
+        suppressed = sorted(d["name"] for d in giant)
+        delete = [d for d in delete if d not in giant]
+    if not delete and not suppressed:
         return None
-    return {"reference_diag": ref, "pack": pack,
+    return {"reference_diag": ref,
+            "reference_source": ref_src,
+            "suppressed_giant": suppressed,
+            "pack": pack,
             "delete": sorted(delete,
                              key=lambda d: d["name"])}
 
@@ -2932,7 +2982,7 @@ PROXY_MESH_RE = re.compile(
 # cs_circle_ik, cs_ctrl_ik..., cs_fk) -- ARP/custom-shape
 # controls, visible to exporter, render default-white.
 CONTROL_MESH_RE = re.compile(
-    r"^cs_|control|ctrl|_ik\b|_fk\b|^ik_|^fk_", re.I)
+    r"^(?:wgt|gzm|cs)[-_]|control|ctrl|gizmo|widget|_ik\b|_fk\b|^ik_|^fk_", re.I)
 
 
 def proxy_removal_reason(name, hide_render, slot_names,
@@ -5349,15 +5399,24 @@ def main(argv):
     giant_plan = giant_variant_plan(
         [{"name": ob.name,
           "hide_render": bool(ob.hide_render),
-          "diag": _world_diag(ob)}
+          "diag": _world_diag(ob),
+          "faces": len(ob.data.polygons),
+          "materialed": any(
+              slot.material is not None
+              for slot in ob.material_slots),
+          "skinned": any(
+              m.type == "ARMATURE" for m in ob.modifiers)}
          for ob in bpy.data.objects if ob.type == "MESH"],
         pack_present=bool(trail_plan))
     report["giant_variants"] = giant_plan
     if giant_plan:
-        print("PREP-GIANT48 census reference_diag=%.3f "
-              "pack=%s delete=%s (FIX 48)"
+        print("PREP-GIANT67 census reference_diag=%.3f "
+              "source=%s pack=%s suppressed_giant=%s "
+              "delete=%s (FIX 48/67)"
               % (giant_plan["reference_diag"],
+                 giant_plan.get("reference_source"),
                  giant_plan["pack"],
+                 giant_plan.get("suppressed_giant"),
                  [(d["name"], d["why"])
                   for d in giant_plan["delete"]]))
         for item in giant_plan["delete"]:

@@ -287,6 +287,59 @@ def clamp_decision(name, value):
     return None
 
 
+def final_clamp_plan(inputs):
+    """Pure FIX 87: [(name, value, fixed)] for UNLINKED
+    [0,1] factors out of range. inputs = (name, linked,
+    value) triples. Millie export #99: validator x4
+    'Value 1.4500000476837158 is out of range' -- the
+    per-material clamp in repair_material runs BEFORE the
+    PBR wash and skips linked inputs, so skin Coat
+    Roughness (linked maker chain, default 1.45) was
+    never clamped; FIX 86 then unlinked the dead coat,
+    exposing the 1.45 default, and the exporter wrote
+    clearcoatRoughnessFactor=1.45 on MillieArms /
+    MillieLegs / MlillieBody / MlillieNeck. A final sweep
+    after every unlink/wash catches any exposed default.
+    Linked factors stay maker graph; IOR 1.45 is legal
+    KHR_materials_ior and never clamped."""
+    out = []
+    for name, linked, value in inputs:
+        if linked:
+            continue
+        fixed = clamp_decision(name, value)
+        if fixed is not None:
+            out.append((name, value, fixed))
+    return out
+
+
+def apply_final_clamp_sweep(report):
+    """FIX 87: clamp every unlinked [0,1] Principled
+    factor still out of range after all repairs/washes/
+    unlinks, working copy only, loud PREP-CLAMP87."""
+    swept = []
+    for mat in bpy.data.materials:
+        if not mat.use_nodes or mat.node_tree is None:
+            continue
+        for nd in mat.node_tree.nodes:
+            if nd.type != "BSDF_PRINCIPLED":
+                continue
+            plan = final_clamp_plan(
+                (inp.name, bool(inp.links),
+                 getattr(inp, "default_value", None))
+                for inp in nd.inputs)
+            for name, value, fixed in plan:
+                nd.inputs[name].default_value = fixed
+                swept.append({"material": mat.name,
+                              "input": name,
+                              "from": value, "to": fixed})
+                print("PREP-CLAMP87 %s: %s %r -> %r "
+                      "(exposed default after unlink/wash; "
+                      "glTF schema [0,1]; FIX 87)"
+                      % (mat.name, name, value, fixed))
+    report["final_clamps87"] = swept
+    return swept
+
+
 def normal_candidate(diffuse_name, image_names):
     """Pure: paired normal-map name for a diffuse pick, from the
     material's own slot images. headd->headn, hair_d->hair_n,
@@ -7016,6 +7069,11 @@ def main(argv):
               "(unreachable external paths must not crash "
               "prep; packed images stay packed; FIX 83)")
         report["autopack_disabled"] = True
+    # FIX 87: final clamp sweep AFTER every repair/wash/
+    # unlink (FIX 86 dead-coat unlink exposed Coat
+    # Roughness default 1.45 on Millie skin, validator
+    # x4 out of range, export #99).
+    apply_final_clamp_sweep(report)
     _before_mtime = (os.path.getmtime(out_blend)
                      if os.path.exists(out_blend) else None)
     try:

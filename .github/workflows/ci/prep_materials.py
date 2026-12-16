@@ -3739,6 +3739,27 @@ def hidden_alternate_plan(objects):
             "delete": delete}
 
 
+def hidden_missing_texture_plan(objects):
+    """Pure (FIX 89): Lara export #101 -- 296 ROTR outfit
+    textures missing (pack part 2 never shipped), relink
+    now splits hidden-only missing loud instead of exit 3.
+    The exporter gathers hide_render meshes, so a hidden
+    mesh whose reachable image file does not exist cannot
+    ship (missing-reachable guard would FAIL prep anyway):
+    delete it from the working copy. Hidden meshes with
+    resolved textures keep (Shadowheart outfit, Tifa
+    bikini keeper); visible meshes never delete here --
+    visible missing still FAILs the guard loud. Needs at
+    least one visible mesh, else untouched (guard owns
+    it). objects: [{name, hide_render, missing_images}]."""
+    objs = list(objects or [])
+    if not any(not o.get("hide_render") for o in objs):
+        return []
+    return sorted(
+        str(o.get("name")) for o in objs
+        if o.get("hide_render") and o.get("missing_images"))
+
+
 def zero_face_control_plan(objects):
     """Pure (FIX 80): zero-face rig-control meshes
     (GZM_/WGT-/cs_ class, CONTROL_MESH_RE) export as
@@ -6724,6 +6745,55 @@ def main(argv):
                   "from working copy (hidden alternate/"
                   "duplicate; children reparented %s; "
                   "source untouched)" % (name, children))
+    # FIX 89: hidden meshes referencing missing texture
+    # files (Lara ROTR alternate outfits, pack not
+    # shipped) delete from working copy; visible missing
+    # still FAILs the missing-reachable guard.
+    _images_by_name = {img.name: img
+                       for img in bpy.data.images}
+    _hidden_miss_objs = []
+    for ob in bpy.data.objects:
+        if ob.type != "MESH":
+            continue
+        _miss = sorted(
+            n for n in reachable_image_names([ob])
+            if n in _images_by_name
+            and not image_file_ok(_images_by_name[n],
+                                  bpy.path.abspath))
+        _hidden_miss_objs.append(
+            {"name": ob.name,
+             "hide_render": bool(ob.hide_render),
+             "missing_images": _miss})
+    hidden_miss_plan = hidden_missing_texture_plan(
+        _hidden_miss_objs)
+    report["hidden_missing_texture"] = hidden_miss_plan
+    if hidden_miss_plan:
+        print("PREP-HIDDENMISS89 census delete=%d "
+              "visible_missing_meshes=%s (FIX 89)"
+              % (len(hidden_miss_plan),
+                 sorted(o["name"]
+                        for o in _hidden_miss_objs
+                        if not o["hide_render"]
+                        and o["missing_images"])[:8]))
+        for name in hidden_miss_plan:
+            if name not in bpy.data.objects:
+                continue
+            ob = bpy.data.objects[name]
+            children = [c.name for c in ob.children]
+            for child in list(ob.children):
+                mw = child.matrix_world.copy()
+                child.parent = None
+                child.matrix_world = mw
+            try:
+                ob.data.use_fake_user = True
+            except Exception:  # noqa: BLE001
+                pass
+            bpy.data.objects.remove(ob, do_unlink=True)
+            print("PREP-HIDDENMISS89 %r object DELETED "
+                  "from working copy (hide_render + "
+                  "missing texture file; children "
+                  "reparented %s; source untouched)"
+                  % (name, children))
     control_plan = zero_face_control_plan(
         [{"name": ob.name,
           "faces": len(ob.data.polygons)}

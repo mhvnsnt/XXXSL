@@ -424,6 +424,36 @@ def split_non_carried_missing(report):
     return moved
 
 
+def split_hidden_missing(report, hidden_objects):
+    """Pure (FIX 89): Lara export #101 relink exit 3 on 296
+    used-missing, ALL under 'Textures/Outfit/Rise of the
+    Tomb Raider/...' -- the ROTR outfit texture pack part 2
+    is MISSING from the source package (manifest gap); the
+    five shipped packs relinked 316. Those ROTR outfits are
+    alternate wardrobe beside the visible default. A missing
+    image used ONLY by hide_render meshes cannot be the
+    visible default: move it to report['hidden_missing']
+    (loud), prep then deletes those hidden meshes (FIX 89
+    PREP-HIDDENMISS89) so they cannot ship broken. Missing
+    used by ANY visible mesh stays used_missing and fails
+    exit 3 exactly as before. Returns moved entries."""
+    hidden = set(hidden_objects or [])
+    moved, kept = [], []
+    for e in report.get("used_missing", []):
+        users = [tuple(u) for u in e.get("used_by", [])]
+        if users and all(u[0] in hidden for u in users):
+            e = dict(e, reason="used only by hide_render "
+                               "mesh(es); texture pack not "
+                               "shipped, prep deletes the "
+                               "hidden mesh(es) (FIX 89)")
+            moved.append(e)
+        else:
+            kept.append(e)
+    report["used_missing"] = kept
+    report.setdefault("hidden_missing", []).extend(moved)
+    return moved
+
+
 def is_special(img):
     if img.name.lower() in SPECIAL_NAMES:
         return True
@@ -556,6 +586,20 @@ def main(argv):
         print(f"NON-CARRIED-MISSING {e['image']}: {e['filepath']} "
               f"used by {e['used_by']} -- bump-class, no glTF "
               f"slot, material resolved textured (FIX 52)")
+    # FIX 89: hidden-only missing (Lara ROTR alternate
+    # outfits, pack not shipped) is loud, not fatal; prep
+    # deletes those hidden meshes. Visible-used missing
+    # still fails below.
+    _hidden_objs = {ob.name for ob in bpy.data.objects
+                    if ob.type == "MESH" and ob.hide_render}
+    _visible_objs = {ob.name for ob in bpy.data.objects
+                     if ob.type == "MESH" and not ob.hide_render}
+    print(f"FIX89 census visible_meshes={len(_visible_objs)} "
+          f"hidden_meshes={len(_hidden_objs)}")
+    for e in split_hidden_missing(report, _hidden_objs):
+        print(f"HIDDEN-MISSING {e['image']}: {e['filepath']} "
+              f"used by {e['used_by']} -- hide_render only, "
+              f"prep deletes hidden mesh(es) (FIX 89)")
     bpy.ops.wm.save_as_mainfile(filepath=out_blend)
     print(f"working copy saved: {out_blend}")
     print(f"relinked={len(report['relinked'])} "
@@ -567,7 +611,9 @@ def main(argv):
           f"warnings={len(report['warnings'])} "
           f"used_missing={len(report['used_missing'])} "
           f"non_carried_missing="
-          f"{len(report.get('non_carried_missing', []))}")
+          f"{len(report.get('non_carried_missing', []))} "
+          f"hidden_missing="
+          f"{len(report.get('hidden_missing', []))}")
     if report_path:
         os.makedirs(os.path.dirname(report_path) or ".", exist_ok=True)
         with open(report_path, "w", encoding="utf-8") as fh:

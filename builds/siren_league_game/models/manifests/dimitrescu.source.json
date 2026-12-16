@@ -948,7 +948,7 @@
     "breast_mid"
    ],
    "mesh_data": "Genesis3Female.008",
-   "verts": 6634,
+   "verts": 27934,
    "exportable": true
   },
   "Bra": {
@@ -1112,7 +1112,33 @@
     "LADY_SSS.png",
     "Tex_Aphrodite_Skin_Normal_Ardent.png"
    ],
-   "faces": 356
+   "faces": 0
+  },
+  "Material_Futa": {
+   "image": "FUTA LADY_D.png",
+   "normal": "FUTA LADY_N.png",
+   "alpha": null,
+   "images": [
+    "FUTA LADY_D.png",
+    "FUTA LADY_N.png"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "FUTA LADY_D.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Aroela.png.001",
+    "DickMask1.jpg",
+    "DickMask2.jpg",
+    "FUTA LADY DAo.png",
+    "FUTA LADY SS.png",
+    "FUTA LADY SSS.png",
+    "FUTA LADY_D.png",
+    "FUTA LADY_N.png",
+    "Tex_Aphrodite_Skin_Normal_Ardent.png.001",
+    "VEins.png.001"
+   ],
+   "faces": 21865
   },
   "Lash.006": {
    "image": "Tex_Hera_Hair_Basecolor_Laneguard.png",
@@ -1144,7 +1170,7 @@
    "tree_images": [
     "Tex_Hera_Hair_Basecolor_Laneguard.png"
    ],
-   "faces": 1159
+   "faces": 356
   },
   "Lash.005": {
    "image": "ch02_1040_hair_albs.texout.tga",
@@ -1162,7 +1188,7 @@
     "HairText.png",
     "ch02_1040_hair_albs.texout.tga"
    ],
-   "faces": 107
+   "faces": 1159
   },
   "EyeAo": {
    "image": "ch02_1020_face_eyeao_atoc.texout.tga",
@@ -1178,7 +1204,7 @@
    "tree_images": [
     "ch02_1020_face_eyeao_atoc.texout.tga"
    ],
-   "faces": 884
+   "faces": 107
   },
   "EyeRef": {
    "image": "umwWE7B4.png",
@@ -1197,7 +1223,7 @@
     "ch02_1020_face_eyes_nrmr.texout.tga",
     "umwWE7B4.png"
    ],
-   "faces": 99
+   "faces": 884
   },
   "Material.009": {
    "image": null,
@@ -1212,7 +1238,7 @@
     "class": "solid/alpha-only, no diffuse map in source"
    },
    "tree_images": [],
-   "faces": 0
+   "faces": 99
   },
   "Lace": {
    "image": null,
@@ -2556,6 +2582,6 @@
   "Shape_Spine",
   "smd_bone_vis"
  ],
- "glb_bytes": 109201984,
+ "glb_bytes": 160540976,
  "preset": "XXXSL locked no-loss glTF export preset"
 }

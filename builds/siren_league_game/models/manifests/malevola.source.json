@@ -1,0 +1,3753 @@
+{
+ "armatures": {
+  "Rig": {
+   "bone_count": 731,
+   "bone_parents": {
+    "root": null,
+    "DEF-spine": "root",
+    "DEF-spine.001": "DEF-spine",
+    "DEF-spine.002": "DEF-spine.001",
+    "DEF-spine.003": "DEF-spine.002",
+    "DEF-spine.004": "DEF-spine.003",
+    "DEF-spine.005": "DEF-spine.004",
+    "DEF-spine.006": "DEF-spine.005",
+    "DEF-spine.007": "DEF-spine.006",
+    "upperTeeth": "DEF-spine.007",
+    "lowerJaw(drv)": "DEF-spine.007",
+    "upperFaceRig": "DEF-spine.007",
+    "rBrowInner(drv)": "upperFaceRig",
+    "rBrowMid(drv)": "upperFaceRig",
+    "rBrowOuter(drv)": "upperFaceRig",
+    "lBrowInner(drv)": "upperFaceRig",
+    "lBrowMid(drv)": "upperFaceRig",
+    "lBrowOuter(drv)": "upperFaceRig",
+    "CenterBrow(drv)": "upperFaceRig",
+    "MidNoseBridge(drv)": "upperFaceRig",
+    "lEyelidInner(drv)": "upperFaceRig",
+    "lEyelidUpperInner(drv)": "upperFaceRig",
+    "lEyelidUpper(drv)": "upperFaceRig",
+    "lEyelidUpperOuter(drv)": "upperFaceRig",
+    "lEyelidOuter(drv)": "upperFaceRig",
+    "lEyelidLowerOuter(drv)": "upperFaceRig",
+    "lEyelidLower(drv)": "upperFaceRig",
+    "lEyelidLowerInner(drv)": "upperFaceRig",
+    "rEyelidInner(drv)": "upperFaceRig",
+    "rEyelidUpperInner(drv)": "upperFaceRig",
+    "rEyelidUpper(drv)": "upperFaceRig",
+    "rEyelidUpperOuter(drv)": "upperFaceRig",
+    "rEyelidOuter(drv)": "upperFaceRig",
+    "rEyelidLowerOuter(drv)": "upperFaceRig",
+    "rEyelidLower(drv)": "upperFaceRig",
+    "rEyelidLowerInner(drv)": "upperFaceRig",
+    "lSquintInner(drv)": "upperFaceRig",
+    "lSquintOuter(drv)": "upperFaceRig",
+    "rSquintInner(drv)": "upperFaceRig",
+    "rSquintOuter(drv)": "upperFaceRig",
+    "lCheekUpper(drv)": "upperFaceRig",
+    "rCheekUpper(drv)": "upperFaceRig",
+    "Nose(drv)": "upperFaceRig",
+    "lNostril(drv)": "upperFaceRig",
+    "rNostril(drv)": "upperFaceRig",
+    "lLipBelowNose(drv)": "upperFaceRig",
+    "rLipBelowNose(drv)": "upperFaceRig",
+    "lLipNasolabialCrease(drv)": "upperFaceRig",
+    "rLipNasolabialCrease(drv)": "upperFaceRig",
+    "lNasolabialUpper(drv)": "upperFaceRig",
+    "rNasolabialUpper(drv)": "upperFaceRig",
+    "lNasolabialMiddle(drv)": "upperFaceRig",
+    "rNasolabialMiddle(drv)": "upperFaceRig",
+    "LipUpperMiddle(drv)": "upperFaceRig",
+    "lLipUpperOuter(drv)": "upperFaceRig",
+    "lLipUpperInner(drv)": "upperFaceRig",
+    "rLipUpperInner(drv)": "upperFaceRig",
+    "rLipUpperOuter(drv)": "upperFaceRig",
+    "nostril.R": "upperFaceRig",
+    "browInner.R": "upperFaceRig",
+    "eyelidUpperInner.L": "upperFaceRig",
+    "eyelidLower.R": "upperFaceRig",
+    "eyelidUpperOuter.R": "upperFaceRig",
+    "eyelidLowerInner.L": "upperFaceRig",
+    "squintInner.R": "upperFaceRig",
+    "lipUpperInner.L": "upperFaceRig",
+    "nostril.L": "upperFaceRig",
+    "eyelidLowerOuter.L": "upperFaceRig",
+    "lipUpperInner.R": "upperFaceRig",
+    "eyelidOuter.R": "upperFaceRig",
+    "eyelidInner.R": "upperFaceRig",
+    "squintOuter.L": "upperFaceRig",
+    "browMid.L": "upperFaceRig",
+    "eyelidLower.L": "upperFaceRig",
+    "eyelidLowerInner.R": "upperFaceRig",
+    "lipUpperOuter.L": "upperFaceRig",
+    "midNoseBridge": "upperFaceRig",
+    "lipBelowNose.R": "upperFaceRig",
+    "squintInner.L": "upperFaceRig",
+    "eyelidUpper.L": "upperFaceRig",
+    "nose": "upperFaceRig",
+    "lipNasolabialCrease.L": "upperFaceRig",
+    "lipUpperMiddle": "upperFaceRig",
+    "browMid.R": "upperFaceRig",
+    "eyelidUpperOuter.L": "upperFaceRig",
+    "eyelidInner.L": "upperFaceRig",
+    "lipBelowNose.L": "upperFaceRig",
+    "cheekUpper.R": "upperFaceRig",
+    "browOuter.R": "upperFaceRig",
+    "R.nasolabialMiddle": "upperFaceRig",
+    "squintOuter.R": "upperFaceRig",
+    "cheekUpper.L": "upperFaceRig",
+    "browOuter.L": "upperFaceRig",
+    "eyelidOuter.L": "upperFaceRig",
+    "nasolabialUpper.L": "upperFaceRig",
+    "centerBrow": "upperFaceRig",
+    "lipNasolabialCrease.R": "upperFaceRig",
+    "eyelidUpperInner.R": "upperFaceRig",
+    "eyelidLowerOuter.R": "upperFaceRig",
+    "lipUpperOuter.R": "upperFaceRig",
+    "L.nasolabialMiddle": "upperFaceRig",
+    "nasolabialUpper.R": "upperFaceRig",
+    "browInner.L": "upperFaceRig",
+    "eyelidUpper.R": "upperFaceRig",
+    "lEye(drv)": "DEF-spine.007",
+    "rEye(drv)": "DEF-spine.007",
+    "ear.L": "DEF-spine.007",
+    "ear.R": "DEF-spine.007",
+    "eye.R": "DEF-spine.007",
+    "eye.L": "DEF-spine.007",
+    "lowerJaw": "DEF-spine.007",
+    "lowerTeeth": "lowerJaw",
+    "tongue01(drv)": "lowerTeeth",
+    "tongue01": "lowerTeeth",
+    "tongue02(drv)": "tongue01",
+    "tongue02": "tongue01",
+    "tongue03(drv)": "tongue02",
+    "tongue03": "tongue02",
+    "tongue04(drv)": "tongue03",
+    "tongue04": "tongue03",
+    "tongue_parent": "lowerTeeth",
+    "ik_tongue04": "tongue_parent",
+    "inv_tongue04": "ik_tongue04",
+    "inv_tongue03": "inv_tongue04",
+    "inv_tongue02": "inv_tongue03",
+    "inv_tongue01": "inv_tongue02",
+    "ik_tongue03": "lowerTeeth",
+    "ik_tongue02": "lowerTeeth",
+    "ik_tongue01": "lowerTeeth",
+    "lowerFaceRig": "lowerJaw",
+    "lNasolabialLower(drv)": "lowerFaceRig",
+    "rNasolabialLower(drv)": "lowerFaceRig",
+    "lNasolabialMouthCorner(drv)": "lowerFaceRig",
+    "rNasolabialMouthCorner(drv)": "lowerFaceRig",
+    "lLipCorner(drv)": "lowerFaceRig",
+    "lLipLowerOuter(drv)": "lowerFaceRig",
+    "lLipLowerInner(drv)": "lowerFaceRig",
+    "LipLowerMiddle(drv)": "lowerFaceRig",
+    "rLipLowerInner(drv)": "lowerFaceRig",
+    "rLipLowerOuter(drv)": "lowerFaceRig",
+    "rLipCorner(drv)": "lowerFaceRig",
+    "LipBelow(drv)": "lowerFaceRig",
+    "Chin(drv)": "lowerFaceRig",
+    "lCheekLower(drv)": "lowerFaceRig",
+    "rCheekLower(drv)": "lowerFaceRig",
+    "belowJaw": "lowerFaceRig",
+    "jawClench.L": "lowerFaceRig",
+    "jawClench.R": "lowerFaceRig",
+    "nasolabialLower.L": "lowerFaceRig",
+    "lipBelow": "lowerFaceRig",
+    "lipLowerInner.L": "lowerFaceRig",
+    "nasolabialLower.R": "lowerFaceRig",
+    "nasolabialMouthCorner.R": "lowerFaceRig",
+    "lipLowerOuter.L": "lowerFaceRig",
+    "lipLowerInner.R": "lowerFaceRig",
+    "lipCorner.L": "lowerFaceRig",
+    "lipLowerOuter.R": "lowerFaceRig",
+    "lipLowerMiddle": "lowerFaceRig",
+    "nasolabialMouthCorner.L": "lowerFaceRig",
+    "cheekLower.R": "lowerFaceRig",
+    "cheekLower.L": "lowerFaceRig",
+    "chin": "lowerFaceRig",
+    "lipCorner.R": "lowerFaceRig",
+    "eye.L(drv)": "DEF-spine.007",
+    "eye.R(drv)": "DEF-spine.007",
+    "head(drv)": "DEF-spine.006",
+    "neckUpper(drv)": "DEF-spine.005",
+    "pectoral.R": "DEF-spine.004",
+    "pectoral.L": "DEF-spine.004",
+    "lCollar(drv)": "DEF-spine.004",
+    "rCollar(drv)": "DEF-spine.004",
+    "neckLower(drv)": "DEF-spine.004",
+    "chestUpper(drv)": "DEF-spine.003",
+    "lPectoral(drv)": "DEF-spine.003",
+    "rPectoral(drv)": "DEF-spine.003",
+    "chestLower(drv)": "DEF-spine.002",
+    "abdomenUpper(drv)": "DEF-spine.001",
+    "abdomenLower(drv)": "DEF-spine",
+    "lLabiumMajora1(drv)": "DEF-spine",
+    "lLabiumMajora2(drv)": "DEF-spine",
+    "rLabiumMajora1(drv)": "DEF-spine",
+    "rLabiumMajora2(drv)": "DEF-spine",
+    "Clitoris(drv)": "DEF-spine",
+    "Right Small Labia1(drv)": "DEF-spine",
+    "Right Small Labia 2(drv)": "DEF-spine",
+    "Right Small Labia 3(drv)": "DEF-spine",
+    "Right Small Labia 4(drv)": "DEF-spine",
+    "Left Small Labia 1(drv)": "DEF-spine",
+    "Left Small Labia 2(drv)": "DEF-spine",
+    "Left Small Labia 3(drv)": "DEF-spine",
+    "Left Small Labia 4(drv)": "DEF-spine",
+    "Vagina(drv)": "DEF-spine",
+    "Rectum": "DEF-spine",
+    "Colon": "Rectum",
+    "Tail root": "DEF-spine",
+    "Tail 1": "Tail root",
+    "Tail 2": "Tail 1",
+    "Tail 3": "Tail 2",
+    "Tail 4": "Tail 3",
+    "Tail 5": "Tail 4",
+    "Tail 6": "Tail 5",
+    "Tail 7": "Tail 6",
+    "Tail 8": "Tail 7",
+    "Tail 9": "Tail 8",
+    "Right Small Labia1": "DEF-spine",
+    "Left Small Labia 3": "DEF-spine",
+    "Right Small Labia 2": "DEF-spine",
+    "rLabiumMajora1": "DEF-spine",
+    "lLabiumMajora1": "DEF-spine",
+    "Clitoris": "DEF-spine",
+    "Left Small Labia 1": "DEF-spine",
+    "Left Small Labia 4": "DEF-spine",
+    "Left Small Labia 2": "DEF-spine",
+    "rLabiumMajora2": "DEF-spine",
+    "Right Small Labia 4": "DEF-spine",
+    "Right Small Labia 3": "DEF-spine",
+    "lLabiumMajora2": "DEF-spine",
+    "Vagina": "DEF-spine",
+    "VIS_upper_arm_ik_pole.L": "root",
+    "VIS_upper_arm_ik_pole.R": "root",
+    "VIS_thigh_ik_pole.L": "root",
+    "VIS_thigh_ik_pole.R": "root",
+    "tongue_root": "root",
+    "MCH-torso.parent": null,
+    "torso": "MCH-torso.parent",
+    "hips": "torso",
+    "chest": "torso",
+    "MCH-spine": "torso",
+    "spine_fk": "MCH-spine",
+    "tweak_spine": "spine_fk",
+    "ORG-spine": "tweak_spine",
+    "ORG-pelvis.L": "ORG-spine",
+    "DEF-pelvis.L": "ORG-pelvis.L",
+    "ORG-pelvis.R": "ORG-spine",
+    "DEF-pelvis.R": "ORG-pelvis.R",
+    "ORG-thigh.L": "ORG-spine",
+    "ORG-shin.L": "ORG-thigh.L",
+    "ORG-foot.L": "ORG-shin.L",
+    "ORG-toe.L": "ORG-foot.L",
+    "ORG-heel.02.L": "ORG-foot.L",
+    "MCH-foot_tweak.L": "ORG-foot.L",
+    "foot_tweak.L": "MCH-foot_tweak.L",
+    "DEF-heel.02.L": "ORG-foot.L",
+    "MCH-shin_tweak.L": "ORG-shin.L",
+    "shin_tweak.L": "MCH-shin_tweak.L",
+    "MCH-shin_tweak.L.001": "ORG-shin.L",
+    "shin_tweak.L.001": "MCH-shin_tweak.L.001",
+    "MCH-thigh_parent_widget.L": "ORG-thigh.L",
+    "MCH-thigh_tweak.L.001": "ORG-thigh.L",
+    "thigh_tweak.L.001": "MCH-thigh_tweak.L.001",
+    "ORG-thigh.R": "ORG-spine",
+    "ORG-shin.R": "ORG-thigh.R",
+    "ORG-foot.R": "ORG-shin.R",
+    "ORG-toe.R": "ORG-foot.R",
+    "ORG-heel.02.R": "ORG-foot.R",
+    "MCH-foot_tweak.R": "ORG-foot.R",
+    "foot_tweak.R": "MCH-foot_tweak.R",
+    "DEF-heel.02.R": "ORG-foot.R",
+    "MCH-shin_tweak.R": "ORG-shin.R",
+    "shin_tweak.R": "MCH-shin_tweak.R",
+    "MCH-shin_tweak.R.001": "ORG-shin.R",
+    "shin_tweak.R.001": "MCH-shin_tweak.R.001",
+    "MCH-thigh_parent_widget.R": "ORG-thigh.R",
+    "MCH-thigh_tweak.R.001": "ORG-thigh.R",
+    "thigh_tweak.R.001": "MCH-thigh_tweak.R.001",
+    "thigh_parent.L": "ORG-spine",
+    "MCH-thigh_parent.L": "ORG-spine",
+    "thigh_fk.L": "MCH-thigh_parent.L",
+    "shin_fk.L": "thigh_fk.L",
+    "MCH-foot_fk.L": "shin_fk.L",
+    "foot_fk.L": "MCH-foot_fk.L",
+    "MCH-toe_fk.L": "foot_fk.L",
+    "toe_fk.L": "MCH-toe_fk.L",
+    "MCH-thigh_ik_swing.L": "MCH-thigh_parent.L",
+    "thigh_ik.L": "MCH-thigh_ik_swing.L",
+    "MCH-shin_ik.L": "thigh_ik.L",
+    "MCH-thigh_tweak.L": "ORG-spine",
+    "thigh_tweak.L": "MCH-thigh_tweak.L",
+    "DEF-thigh.L": "ORG-spine",
+    "DEF-thigh.L.001": "DEF-thigh.L",
+    "DEF-shin.L": "DEF-thigh.L.001",
+    "DEF-shin.L.001": "DEF-shin.L",
+    "DEF-foot.L": "DEF-shin.L.001",
+    "DEF-toe.L": "DEF-foot.L",
+    "lSmallToe4(drv)": "DEF-toe.L",
+    "lSmallToe3(drv)": "DEF-toe.L",
+    "lSmallToe2(drv)": "DEF-toe.L",
+    "lSmallToe1(drv)": "DEF-toe.L",
+    "lBigToe(drv)": "DEF-toe.L",
+    "smallToe3.L": "DEF-toe.L",
+    "lSmallToe3_2(drv)": "smallToe3.L",
+    "smallToe3_2.L": "smallToe3.L",
+    "smallToe2.L": "DEF-toe.L",
+    "lSmallToe2_2(drv)": "smallToe2.L",
+    "smallToe2_2.L": "smallToe2.L",
+    "smallToe4.L": "DEF-toe.L",
+    "lSmallToe4_2(drv)": "smallToe4.L",
+    "smallToe4_2.L": "smallToe4.L",
+    "bigToe.L": "DEF-toe.L",
+    "lBigToe_2(drv)": "bigToe.L",
+    "bigToe_2.L": "bigToe.L",
+    "smallToe1.L": "DEF-toe.L",
+    "lSmallToe1_2(drv)": "smallToe1.L",
+    "smallToe1_2.L": "smallToe1.L",
+    "lToe(drv)": "DEF-foot.L",
+    "lFoot(drv)": "DEF-shin.L",
+    "lShin(drv)": "DEF-thigh.L",
+    "thigh_parent.R": "ORG-spine",
+    "MCH-thigh_parent.R": "ORG-spine",
+    "thigh_fk.R": "MCH-thigh_parent.R",
+    "shin_fk.R": "thigh_fk.R",
+    "MCH-foot_fk.R": "shin_fk.R",
+    "foot_fk.R": "MCH-foot_fk.R",
+    "MCH-toe_fk.R": "foot_fk.R",
+    "toe_fk.R": "MCH-toe_fk.R",
+    "MCH-thigh_ik_swing.R": "MCH-thigh_parent.R",
+    "thigh_ik.R": "MCH-thigh_ik_swing.R",
+    "MCH-shin_ik.R": "thigh_ik.R",
+    "MCH-thigh_tweak.R": "ORG-spine",
+    "thigh_tweak.R": "MCH-thigh_tweak.R",
+    "DEF-thigh.R": "ORG-spine",
+    "DEF-thigh.R.001": "DEF-thigh.R",
+    "DEF-shin.R": "DEF-thigh.R.001",
+    "DEF-shin.R.001": "DEF-shin.R",
+    "DEF-foot.R": "DEF-shin.R.001",
+    "DEF-toe.R": "DEF-foot.R",
+    "rSmallToe4(drv)": "DEF-toe.R",
+    "rSmallToe3(drv)": "DEF-toe.R",
+    "rSmallToe2(drv)": "DEF-toe.R",
+    "rSmallToe1(drv)": "DEF-toe.R",
+    "rBigToe(drv)": "DEF-toe.R",
+    "smallToe1.R": "DEF-toe.R",
+    "rSmallToe1_2(drv)": "smallToe1.R",
+    "smallToe1_2.R": "smallToe1.R",
+    "smallToe2.R": "DEF-toe.R",
+    "rSmallToe2_2(drv)": "smallToe2.R",
+    "smallToe2_2.R": "smallToe2.R",
+    "bigToe.R": "DEF-toe.R",
+    "rBigToe_2(drv)": "bigToe.R",
+    "bigToe_2.R": "bigToe.R",
+    "smallToe3.R": "DEF-toe.R",
+    "rSmallToe3_2(drv)": "smallToe3.R",
+    "smallToe3_2.R": "smallToe3.R",
+    "smallToe4.R": "DEF-toe.R",
+    "rSmallToe4_2(drv)": "smallToe4.R",
+    "smallToe4_2.R": "smallToe4.R",
+    "rToe(drv)": "DEF-foot.R",
+    "rFoot(drv)": "DEF-shin.R",
+    "rShin(drv)": "DEF-thigh.R",
+    "MCH-WGT-hips": "spine_fk",
+    "MCH-spine.001": "torso",
+    "spine_fk.001": "MCH-spine.001",
+    "MCH-pivot": "spine_fk.001",
+    "tweak_spine.001": "MCH-pivot",
+    "ORG-spine.001": "tweak_spine.001",
+    "MCH-spine.002": "spine_fk.001",
+    "spine_fk.002": "MCH-spine.002",
+    "tweak_spine.002": "spine_fk.002",
+    "ORG-spine.002": "tweak_spine.002",
+    "MCH-spine.003": "spine_fk.002",
+    "spine_fk.003": "MCH-spine.003",
+    "tweak_spine.003": "spine_fk.003",
+    "ORG-spine.003": "tweak_spine.003",
+    "MCH-spine.004": "spine_fk.003",
+    "spine_fk.004": "MCH-spine.004",
+    "ORG-spine.005": "spine_fk.004",
+    "ORG-spine.006": "ORG-spine.005",
+    "ORG-spine.007": "ORG-spine.006",
+    "MCH-ROT-neck": "spine_fk.004",
+    "neck": "MCH-ROT-neck",
+    "MCH-ROT-head": "neck",
+    "head": "MCH-ROT-head",
+    "gaze0": "head",
+    "tweak_spine.005": "neck",
+    "MCH-STR-neck": "neck",
+    "MCH-spine.006": "MCH-STR-neck",
+    "tweak_spine.006": "MCH-spine.006",
+    "tweak_spine.004": "spine_fk.004",
+    "ORG-spine.004": "tweak_spine.004",
+    "ORG-shoulder.L": "ORG-spine.004",
+    "ORG-upper_arm.L": "ORG-shoulder.L",
+    "ORG-forearm.L": "ORG-upper_arm.L",
+    "ORG-hand.L": "ORG-forearm.L",
+    "MCH-hand_tweak.L": "ORG-hand.L",
+    "hand_tweak.L": "MCH-hand_tweak.L",
+    "MCH-forearm_tweak.L": "ORG-forearm.L",
+    "forearm_tweak.L": "MCH-forearm_tweak.L",
+    "MCH-forearm_tweak.L.001": "ORG-forearm.L",
+    "forearm_tweak.L.001": "MCH-forearm_tweak.L.001",
+    "MCH-upper_arm_parent_widget.L": "ORG-upper_arm.L",
+    "MCH-upper_arm_tweak.L.001": "ORG-upper_arm.L",
+    "upper_arm_tweak.L.001": "MCH-upper_arm_tweak.L.001",
+    "DEF-shoulder.L": "ORG-shoulder.L",
+    "upper_arm_parent.L": "ORG-shoulder.L",
+    "MCH-upper_arm_parent.L": "ORG-shoulder.L",
+    "upper_arm_fk.L": "MCH-upper_arm_parent.L",
+    "forearm_fk.L": "upper_arm_fk.L",
+    "MCH-hand_fk.L": "forearm_fk.L",
+    "hand_fk.L": "MCH-hand_fk.L",
+    "MCH-upper_arm_ik_swing.L": "MCH-upper_arm_parent.L",
+    "upper_arm_ik.L": "MCH-upper_arm_ik_swing.L",
+    "MCH-forearm_ik.L": "upper_arm_ik.L",
+    "MCH-upper_arm_tweak.L": "ORG-shoulder.L",
+    "upper_arm_tweak.L": "MCH-upper_arm_tweak.L",
+    "DEF-upper_arm.L": "ORG-shoulder.L",
+    "DEF-upper_arm.L.001": "DEF-upper_arm.L",
+    "DEF-forearm.L": "DEF-upper_arm.L.001",
+    "DEF-forearm.L.001": "DEF-forearm.L",
+    "DEF-hand.L": "DEF-forearm.L.001",
+    "ORG-palm.01.L": "DEF-hand.L",
+    "ORG-f_index.01.L": "ORG-palm.01.L",
+    "ORG-f_index.02.L": "ORG-f_index.01.L",
+    "ORG-f_index.03.L": "ORG-f_index.02.L",
+    "ORG-thumb.01.L": "ORG-palm.01.L",
+    "ORG-thumb.02.L": "ORG-thumb.01.L",
+    "ORG-thumb.03.L": "ORG-thumb.02.L",
+    "DEF-f_index.01.L": "ORG-palm.01.L",
+    "DEF-f_index.02.L": "DEF-f_index.01.L",
+    "DEF-f_index.03.L": "DEF-f_index.02.L",
+    "lIndex3(drv)": "DEF-f_index.02.L",
+    "lIndex2(drv)": "DEF-f_index.01.L",
+    "f_index.01_master.L": "ORG-palm.01.L",
+    "DEF-thumb.01.L": "ORG-palm.01.L",
+    "DEF-thumb.02.L": "DEF-thumb.01.L",
+    "DEF-thumb.03.L": "DEF-thumb.02.L",
+    "lThumb3(drv)": "DEF-thumb.02.L",
+    "lThumb2(drv)": "DEF-thumb.01.L",
+    "thumb.01_master.L": "ORG-palm.01.L",
+    "DEF-palm.01.L": "ORG-palm.01.L",
+    "lIndex1(drv)": "DEF-palm.01.L",
+    "MCH-f_index.01_drv.L": "ORG-palm.01.L",
+    "f_index.01.L": "MCH-f_index.01_drv.L",
+    "MCH-f_index.02_drv.L": "f_index.01.L",
+    "f_index.02.L": "MCH-f_index.02_drv.L",
+    "MCH-f_index.03_drv.L": "f_index.02.L",
+    "f_index.03.L": "MCH-f_index.03_drv.L",
+    "f_index.01.L.001": "f_index.03.L",
+    "MCH-f_index.03.L": "f_index.03.L",
+    "MCH-f_index.02.L": "f_index.02.L",
+    "MCH-f_index.01.L": "ORG-palm.01.L",
+    "MCH-thumb.01_drv.L": "ORG-palm.01.L",
+    "thumb.01.L": "MCH-thumb.01_drv.L",
+    "MCH-thumb.02_drv.L": "thumb.01.L",
+    "thumb.02.L": "MCH-thumb.02_drv.L",
+    "MCH-thumb.03_drv.L": "thumb.02.L",
+    "thumb.03.L": "MCH-thumb.03_drv.L",
+    "thumb.01.L.001": "thumb.03.L",
+    "MCH-thumb.03.L": "thumb.03.L",
+    "MCH-thumb.02.L": "thumb.02.L",
+    "MCH-thumb.01.L": "ORG-palm.01.L",
+    "ORG-palm.02.L": "DEF-hand.L",
+    "ORG-f_middle.01.L": "ORG-palm.02.L",
+    "ORG-f_middle.02.L": "ORG-f_middle.01.L",
+    "ORG-f_middle.03.L": "ORG-f_middle.02.L",
+    "DEF-f_middle.01.L": "ORG-palm.02.L",
+    "DEF-f_middle.02.L": "DEF-f_middle.01.L",
+    "DEF-f_middle.03.L": "DEF-f_middle.02.L",
+    "lMid3(drv)": "DEF-f_middle.02.L",
+    "lMid2(drv)": "DEF-f_middle.01.L",
+    "f_middle.01_master.L": "ORG-palm.02.L",
+    "DEF-palm.02.L": "ORG-palm.02.L",
+    "lMid1(drv)": "DEF-palm.02.L",
+    "MCH-f_middle.01_drv.L": "ORG-palm.02.L",
+    "f_middle.01.L": "MCH-f_middle.01_drv.L",
+    "MCH-f_middle.02_drv.L": "f_middle.01.L",
+    "f_middle.02.L": "MCH-f_middle.02_drv.L",
+    "MCH-f_middle.03_drv.L": "f_middle.02.L",
+    "f_middle.03.L": "MCH-f_middle.03_drv.L",
+    "f_middle.01.L.001": "f_middle.03.L",
+    "MCH-f_middle.03.L": "f_middle.03.L",
+    "MCH-f_middle.02.L": "f_middle.02.L",
+    "MCH-f_middle.01.L": "ORG-palm.02.L",
+    "ORG-palm.03.L": "DEF-hand.L",
+    "ORG-f_ring.01.L": "ORG-palm.03.L",
+    "ORG-f_ring.02.L": "ORG-f_ring.01.L",
+    "ORG-f_ring.03.L": "ORG-f_ring.02.L",
+    "DEF-f_ring.01.L": "ORG-palm.03.L",
+    "DEF-f_ring.02.L": "DEF-f_ring.01.L",
+    "DEF-f_ring.03.L": "DEF-f_ring.02.L",
+    "lRing3(drv)": "DEF-f_ring.02.L",
+    "lRing2(drv)": "DEF-f_ring.01.L",
+    "f_ring.01_master.L": "ORG-palm.03.L",
+    "DEF-palm.03.L": "ORG-palm.03.L",
+    "lRing1(drv)": "DEF-palm.03.L",
+    "MCH-f_ring.01_drv.L": "ORG-palm.03.L",
+    "f_ring.01.L": "MCH-f_ring.01_drv.L",
+    "MCH-f_ring.02_drv.L": "f_ring.01.L",
+    "f_ring.02.L": "MCH-f_ring.02_drv.L",
+    "MCH-f_ring.03_drv.L": "f_ring.02.L",
+    "f_ring.03.L": "MCH-f_ring.03_drv.L",
+    "f_ring.01.L.001": "f_ring.03.L",
+    "MCH-f_ring.03.L": "f_ring.03.L",
+    "MCH-f_ring.02.L": "f_ring.02.L",
+    "MCH-f_ring.01.L": "ORG-palm.03.L",
+    "ORG-palm.04.L": "DEF-hand.L",
+    "ORG-f_pinky.01.L": "ORG-palm.04.L",
+    "ORG-f_pinky.02.L": "ORG-f_pinky.01.L",
+    "ORG-f_pinky.03.L": "ORG-f_pinky.02.L",
+    "DEF-f_pinky.01.L": "ORG-palm.04.L",
+    "DEF-f_pinky.02.L": "DEF-f_pinky.01.L",
+    "DEF-f_pinky.03.L": "DEF-f_pinky.02.L",
+    "lPinky3(drv)": "DEF-f_pinky.02.L",
+    "lPinky2(drv)": "DEF-f_pinky.01.L",
+    "f_pinky.01_master.L": "ORG-palm.04.L",
+    "DEF-palm.04.L": "ORG-palm.04.L",
+    "lPinky1(drv)": "DEF-palm.04.L",
+    "MCH-f_pinky.01_drv.L": "ORG-palm.04.L",
+    "f_pinky.01.L": "MCH-f_pinky.01_drv.L",
+    "MCH-f_pinky.02_drv.L": "f_pinky.01.L",
+    "f_pinky.02.L": "MCH-f_pinky.02_drv.L",
+    "MCH-f_pinky.03_drv.L": "f_pinky.02.L",
+    "f_pinky.03.L": "MCH-f_pinky.03_drv.L",
+    "f_pinky.01.L.001": "f_pinky.03.L",
+    "MCH-f_pinky.03.L": "f_pinky.03.L",
+    "MCH-f_pinky.02.L": "f_pinky.02.L",
+    "MCH-f_pinky.01.L": "ORG-palm.04.L",
+    "palm.L": "DEF-hand.L",
+    "lThumb1(drv)": "DEF-hand.L",
+    "lCarpal1(drv)": "DEF-hand.L",
+    "lCarpal2(drv)": "DEF-hand.L",
+    "lCarpal3(drv)": "DEF-hand.L",
+    "lCarpal4(drv)": "DEF-hand.L",
+    "ORG-shoulder.R": "ORG-spine.004",
+    "ORG-upper_arm.R": "ORG-shoulder.R",
+    "ORG-forearm.R": "ORG-upper_arm.R",
+    "ORG-hand.R": "ORG-forearm.R",
+    "MCH-hand_tweak.R": "ORG-hand.R",
+    "hand_tweak.R": "MCH-hand_tweak.R",
+    "MCH-forearm_tweak.R": "ORG-forearm.R",
+    "forearm_tweak.R": "MCH-forearm_tweak.R",
+    "MCH-forearm_tweak.R.001": "ORG-forearm.R",
+    "forearm_tweak.R.001": "MCH-forearm_tweak.R.001",
+    "MCH-upper_arm_parent_widget.R": "ORG-upper_arm.R",
+    "MCH-upper_arm_tweak.R.001": "ORG-upper_arm.R",
+    "upper_arm_tweak.R.001": "MCH-upper_arm_tweak.R.001",
+    "DEF-shoulder.R": "ORG-shoulder.R",
+    "upper_arm_parent.R": "ORG-shoulder.R",
+    "MCH-upper_arm_parent.R": "ORG-shoulder.R",
+    "upper_arm_fk.R": "MCH-upper_arm_parent.R",
+    "forearm_fk.R": "upper_arm_fk.R",
+    "MCH-hand_fk.R": "forearm_fk.R",
+    "hand_fk.R": "MCH-hand_fk.R",
+    "MCH-upper_arm_ik_swing.R": "MCH-upper_arm_parent.R",
+    "upper_arm_ik.R": "MCH-upper_arm_ik_swing.R",
+    "MCH-forearm_ik.R": "upper_arm_ik.R",
+    "MCH-upper_arm_tweak.R": "ORG-shoulder.R",
+    "upper_arm_tweak.R": "MCH-upper_arm_tweak.R",
+    "DEF-upper_arm.R": "ORG-shoulder.R",
+    "DEF-upper_arm.R.001": "DEF-upper_arm.R",
+    "DEF-forearm.R": "DEF-upper_arm.R.001",
+    "DEF-forearm.R.001": "DEF-forearm.R",
+    "DEF-hand.R": "DEF-forearm.R.001",
+    "ORG-palm.01.R": "DEF-hand.R",
+    "ORG-f_index.01.R": "ORG-palm.01.R",
+    "ORG-f_index.02.R": "ORG-f_index.01.R",
+    "ORG-f_index.03.R": "ORG-f_index.02.R",
+    "ORG-thumb.01.R": "ORG-palm.01.R",
+    "ORG-thumb.02.R": "ORG-thumb.01.R",
+    "ORG-thumb.03.R": "ORG-thumb.02.R",
+    "DEF-f_index.01.R": "ORG-palm.01.R",
+    "DEF-f_index.02.R": "DEF-f_index.01.R",
+    "DEF-f_index.03.R": "DEF-f_index.02.R",
+    "rIndex3(drv)": "DEF-f_index.02.R",
+    "rIndex2(drv)": "DEF-f_index.01.R",
+    "f_index.01_master.R": "ORG-palm.01.R",
+    "DEF-thumb.01.R": "ORG-palm.01.R",
+    "DEF-thumb.02.R": "DEF-thumb.01.R",
+    "DEF-thumb.03.R": "DEF-thumb.02.R",
+    "rThumb3(drv)": "DEF-thumb.02.R",
+    "rThumb2(drv)": "DEF-thumb.01.R",
+    "thumb.01_master.R": "ORG-palm.01.R",
+    "DEF-palm.01.R": "ORG-palm.01.R",
+    "rIndex1(drv)": "DEF-palm.01.R",
+    "MCH-f_index.01_drv.R": "ORG-palm.01.R",
+    "f_index.01.R": "MCH-f_index.01_drv.R",
+    "MCH-f_index.02_drv.R": "f_index.01.R",
+    "f_index.02.R": "MCH-f_index.02_drv.R",
+    "MCH-f_index.03_drv.R": "f_index.02.R",
+    "f_index.03.R": "MCH-f_index.03_drv.R",
+    "f_index.01.R.001": "f_index.03.R",
+    "MCH-f_index.03.R": "f_index.03.R",
+    "MCH-f_index.02.R": "f_index.02.R",
+    "MCH-f_index.01.R": "ORG-palm.01.R",
+    "MCH-thumb.01_drv.R": "ORG-palm.01.R",
+    "thumb.01.R": "MCH-thumb.01_drv.R",
+    "MCH-thumb.02_drv.R": "thumb.01.R",
+    "thumb.02.R": "MCH-thumb.02_drv.R",
+    "MCH-thumb.03_drv.R": "thumb.02.R",
+    "thumb.03.R": "MCH-thumb.03_drv.R",
+    "thumb.01.R.001": "thumb.03.R",
+    "MCH-thumb.03.R": "thumb.03.R",
+    "MCH-thumb.02.R": "thumb.02.R",
+    "MCH-thumb.01.R": "ORG-palm.01.R",
+    "ORG-palm.02.R": "DEF-hand.R",
+    "ORG-f_middle.01.R": "ORG-palm.02.R",
+    "ORG-f_middle.02.R": "ORG-f_middle.01.R",
+    "ORG-f_middle.03.R": "ORG-f_middle.02.R",
+    "DEF-f_middle.01.R": "ORG-palm.02.R",
+    "DEF-f_middle.02.R": "DEF-f_middle.01.R",
+    "DEF-f_middle.03.R": "DEF-f_middle.02.R",
+    "rMid3(drv)": "DEF-f_middle.02.R",
+    "rMid2(drv)": "DEF-f_middle.01.R",
+    "f_middle.01_master.R": "ORG-palm.02.R",
+    "DEF-palm.02.R": "ORG-palm.02.R",
+    "rMid1(drv)": "DEF-palm.02.R",
+    "MCH-f_middle.01_drv.R": "ORG-palm.02.R",
+    "f_middle.01.R": "MCH-f_middle.01_drv.R",
+    "MCH-f_middle.02_drv.R": "f_middle.01.R",
+    "f_middle.02.R": "MCH-f_middle.02_drv.R",
+    "MCH-f_middle.03_drv.R": "f_middle.02.R",
+    "f_middle.03.R": "MCH-f_middle.03_drv.R",
+    "f_middle.01.R.001": "f_middle.03.R",
+    "MCH-f_middle.03.R": "f_middle.03.R",
+    "MCH-f_middle.02.R": "f_middle.02.R",
+    "MCH-f_middle.01.R": "ORG-palm.02.R",
+    "ORG-palm.03.R": "DEF-hand.R",
+    "ORG-f_ring.01.R": "ORG-palm.03.R",
+    "ORG-f_ring.02.R": "ORG-f_ring.01.R",
+    "ORG-f_ring.03.R": "ORG-f_ring.02.R",
+    "DEF-f_ring.01.R": "ORG-palm.03.R",
+    "DEF-f_ring.02.R": "DEF-f_ring.01.R",
+    "DEF-f_ring.03.R": "DEF-f_ring.02.R",
+    "rRing3(drv)": "DEF-f_ring.02.R",
+    "rRing2(drv)": "DEF-f_ring.01.R",
+    "f_ring.01_master.R": "ORG-palm.03.R",
+    "DEF-palm.03.R": "ORG-palm.03.R",
+    "rRing1(drv)": "DEF-palm.03.R",
+    "MCH-f_ring.01_drv.R": "ORG-palm.03.R",
+    "f_ring.01.R": "MCH-f_ring.01_drv.R",
+    "MCH-f_ring.02_drv.R": "f_ring.01.R",
+    "f_ring.02.R": "MCH-f_ring.02_drv.R",
+    "MCH-f_ring.03_drv.R": "f_ring.02.R",
+    "f_ring.03.R": "MCH-f_ring.03_drv.R",
+    "f_ring.01.R.001": "f_ring.03.R",
+    "MCH-f_ring.03.R": "f_ring.03.R",
+    "MCH-f_ring.02.R": "f_ring.02.R",
+    "MCH-f_ring.01.R": "ORG-palm.03.R",
+    "ORG-palm.04.R": "DEF-hand.R",
+    "ORG-f_pinky.01.R": "ORG-palm.04.R",
+    "ORG-f_pinky.02.R": "ORG-f_pinky.01.R",
+    "ORG-f_pinky.03.R": "ORG-f_pinky.02.R",
+    "DEF-f_pinky.01.R": "ORG-palm.04.R",
+    "DEF-f_pinky.02.R": "DEF-f_pinky.01.R",
+    "DEF-f_pinky.03.R": "DEF-f_pinky.02.R",
+    "rPinky3(drv)": "DEF-f_pinky.02.R",
+    "rPinky2(drv)": "DEF-f_pinky.01.R",
+    "f_pinky.01_master.R": "ORG-palm.04.R",
+    "DEF-palm.04.R": "ORG-palm.04.R",
+    "rPinky1(drv)": "DEF-palm.04.R",
+    "MCH-f_pinky.01_drv.R": "ORG-palm.04.R",
+    "f_pinky.01.R": "MCH-f_pinky.01_drv.R",
+    "MCH-f_pinky.02_drv.R": "f_pinky.01.R",
+    "f_pinky.02.R": "MCH-f_pinky.02_drv.R",
+    "MCH-f_pinky.03_drv.R": "f_pinky.02.R",
+    "f_pinky.03.R": "MCH-f_pinky.03_drv.R",
+    "f_pinky.01.R.001": "f_pinky.03.R",
+    "MCH-f_pinky.03.R": "f_pinky.03.R",
+    "MCH-f_pinky.02.R": "f_pinky.02.R",
+    "MCH-f_pinky.01.R": "ORG-palm.04.R",
+    "palm.R": "DEF-hand.R",
+    "rThumb1(drv)": "DEF-hand.R",
+    "rCarpal1(drv)": "DEF-hand.R",
+    "rCarpal2(drv)": "DEF-hand.R",
+    "rCarpal3(drv)": "DEF-hand.R",
+    "rCarpal4(drv)": "DEF-hand.R",
+    "shoulder.L": "ORG-spine.004",
+    "shoulder.R": "ORG-spine.004",
+    "MCH-WGT-chest": "spine_fk.004",
+    "MCH-hand_ik.parent.L": null,
+    "hand_ik.L": "MCH-hand_ik.parent.L",
+    "MCH-upper_arm_ik_target.L": "hand_ik.L",
+    "MCH-upper_arm_ik_target.parent.L": null,
+    "upper_arm_ik_target.L": "MCH-upper_arm_ik_target.parent.L",
+    "MCH-f_index.01_ik.parent.L": null,
+    "f_index.01_ik.L": "MCH-f_index.01_ik.parent.L",
+    "MCH-thumb.01_ik.parent.L": null,
+    "thumb.01_ik.L": "MCH-thumb.01_ik.parent.L",
+    "MCH-f_middle.01_ik.parent.L": null,
+    "f_middle.01_ik.L": "MCH-f_middle.01_ik.parent.L",
+    "MCH-f_ring.01_ik.parent.L": null,
+    "f_ring.01_ik.L": "MCH-f_ring.01_ik.parent.L",
+    "MCH-f_pinky.01_ik.parent.L": null,
+    "f_pinky.01_ik.L": "MCH-f_pinky.01_ik.parent.L",
+    "MCH-hand_ik.parent.R": null,
+    "hand_ik.R": "MCH-hand_ik.parent.R",
+    "MCH-upper_arm_ik_target.R": "hand_ik.R",
+    "MCH-upper_arm_ik_target.parent.R": null,
+    "upper_arm_ik_target.R": "MCH-upper_arm_ik_target.parent.R",
+    "MCH-f_index.01_ik.parent.R": null,
+    "f_index.01_ik.R": "MCH-f_index.01_ik.parent.R",
+    "MCH-thumb.01_ik.parent.R": null,
+    "thumb.01_ik.R": "MCH-thumb.01_ik.parent.R",
+    "MCH-f_middle.01_ik.parent.R": null,
+    "f_middle.01_ik.R": "MCH-f_middle.01_ik.parent.R",
+    "MCH-f_ring.01_ik.parent.R": null,
+    "f_ring.01_ik.R": "MCH-f_ring.01_ik.parent.R",
+    "MCH-f_pinky.01_ik.parent.R": null,
+    "f_pinky.01_ik.R": "MCH-f_pinky.01_ik.parent.R",
+    "MCH-foot_ik.parent.L": null,
+    "foot_ik.L": "MCH-foot_ik.parent.L",
+    "foot_spin_ik.L": "foot_ik.L",
+    "foot_heel_ik.L": "foot_spin_ik.L",
+    "MCH-heel.02_rock2.L": "foot_spin_ik.L",
+    "MCH-heel.02_rock1.L": "MCH-heel.02_rock2.L",
+    "MCH-heel.02_roll2.L": "MCH-heel.02_rock1.L",
+    "MCH-heel.02_roll1.L": "MCH-heel.02_roll2.L",
+    "MCH-foot_roll.L": "MCH-heel.02_roll1.L",
+    "MCH-thigh_ik_target.L": "MCH-foot_roll.L",
+    "MCH-toe_ik_parent.L": "MCH-thigh_ik_target.L",
+    "toe_ik.L": "MCH-toe_ik_parent.L",
+    "MCH-thigh_ik_target.parent.L": null,
+    "thigh_ik_target.L": "MCH-thigh_ik_target.parent.L",
+    "MCH-foot_ik.parent.R": null,
+    "foot_ik.R": "MCH-foot_ik.parent.R",
+    "foot_spin_ik.R": "foot_ik.R",
+    "foot_heel_ik.R": "foot_spin_ik.R",
+    "MCH-heel.02_rock2.R": "foot_spin_ik.R",
+    "MCH-heel.02_rock1.R": "MCH-heel.02_rock2.R",
+    "MCH-heel.02_roll2.R": "MCH-heel.02_rock1.R",
+    "MCH-heel.02_roll1.R": "MCH-heel.02_roll2.R",
+    "MCH-foot_roll.R": "MCH-heel.02_roll1.R",
+    "MCH-thigh_ik_target.R": "MCH-foot_roll.R",
+    "MCH-toe_ik_parent.R": "MCH-thigh_ik_target.R",
+    "toe_ik.R": "MCH-toe_ik_parent.R",
+    "MCH-thigh_ik_target.parent.R": null,
+    "thigh_ik_target.R": "MCH-thigh_ik_target.parent.R",
+    "hip(drv)": null,
+    "gaze1": null,
+    "gaze": "gaze1",
+    "gaze.L": "gaze",
+    "gaze.R": "gaze"
+   },
+   "max_depth": 25
+  }
+ },
+ "meshes": {
+  "Body": {
+   "shape_keys": 535,
+   "shape_key_names": [
+    "PHMBrowCompression_HD_div2",
+    "ePHMCheekCreaseL",
+    "ePHMCheekCreaseR",
+    "PHMCheeksDimpleCreaseL_HD_div2",
+    "PHMCheeksDimpleCreaseR_HD_div2",
+    "PHMNoseCompression_HD_div2",
+    "facs_BrowDownLeft",
+    "facs_BrowDownRight",
+    "facs_bs_BrowInnerUpLeft_div2",
+    "facs_bs_BrowInnerUpRight_div2",
+    "facs_BrowOuterUpLeft",
+    "facs_BrowOuterUpRight",
+    "facs_bs_CheekPuffLeft_div2",
+    "facs_bs_CheekPuffRight_div2",
+    "facs_bs_CheekSquintLeft_div2",
+    "facs_bs_CheekSquintRight_div2",
+    "facs_bs_EyeLookInLeft_div2",
+    "facs_bs_EyeLookInRight_div2",
+    "facs_bs_EyeLookOutLeft_div2",
+    "facs_bs_EyeLookOutRight_div2",
+    "facs_bs_EyeSquintLeft_div2",
+    "facs_bs_EyeSquintRight_div2",
+    "facs_bs_MouthClose_div2",
+    "facs_bs_MouthDimpleLeft_div2",
+    "facs_bs_MouthDimpleRight_div2",
+    "facs_bs_MouthFrownLeft_div2",
+    "facs_bs_MouthFrownRight_div2",
+    "facs_bs_MouthFunnel_div2",
+    "facs_bs_MouthLeft_div2",
+    "facs_bs_MouthLowerDownLeft_div2",
+    "facs_bs_MouthLowerDownRight_div2",
+    "facs_bs_MouthPressLeft_div2",
+    "facs_bs_MouthPressRight_div2",
+    "facs_bs_MouthPucker_div2",
+    "facs_bs_MouthRight_div2",
+    "facs_bs_MouthRollLower_div2",
+    "facs_bs_MouthRollUpper_div2",
+    "facs_bs_MouthShrugLower_div2",
+    "facs_bs_MouthShrugUpper_div2",
+    "facs_bs_MouthSmileLeft_div2",
+    "facs_bs_MouthSmileRight_div2",
+    "facs_bs_MouthStretchLeft_div2",
+    "facs_bs_MouthStretchRight_div2",
+    "facs_bs_MouthUpperUpLeft_div2",
+    "facs_bs_MouthUpperUpRight_div2",
+    "facs_bs_NasalFlare_div2",
+    "facs_bs_NoseSneerLeft_div2",
+    "facs_bs_NoseSneerRight_div2",
+    "facs_bs_TongueIn",
+    "facs_bs_TongueNarrow",
+    "facs_bs_TongueOut",
+    "facs_bs_TongueTipNarrow",
+    "facs_bs_TongueTipWide",
+    "MCM_facs_BDL_xBIU",
+    "MCM_facs_BDR_xBIU",
+    "facs_cbs_BIUxBOUL_div2",
+    "facs_cbs_BIUxBOUR_div2",
+    "facs_cbs_EBL_BIU_div2",
+    "facs_cbs_EBL_BOUL_div2",
+    "facs_cbs_EBL_CSL_div2",
+    "facs_cbs_EBLxELDL_div2",
+    "facs_cbs_EBL_ELIL_div2",
+    "facs_cbs_EBL_ELOL_div2",
+    "facs_cbs_EBLxELUL_div2",
+    "facs_cbs_EBL_ESL_div2",
+    "facs_cbs_EBL_NSL_div2",
+    "facs_cbs_EBR_BIU_div2",
+    "facs_cbs_EBR_BOUR_div2",
+    "facs_cbs_EBR_CSR_div2",
+    "facs_cbs_EBRxELDR_div2",
+    "facs_cbs_EBR_ELIR_div2",
+    "facs_cbs_EBR_ELOR_div2",
+    "facs_cbs_EBRxELUR_div2",
+    "facs_cbs_EBR_ESR_div2",
+    "facs_cbs_EBR_NSR_div2",
+    "facs_cbs_EyeBlinkLeft_div2",
+    "facs_cbs_EyeBlinkRight_div2",
+    "facs_cbs_EyeLookDownLeft_div2",
+    "facs_cbs_EyeLookDownRight_div2",
+    "facs_cbs_EyeLookUpLeft_div2",
+    "facs_cbs_EyeLookUpRight_div2",
+    "facs_cbs_EyesWideLeft_div2",
+    "facs_cbs_EyesWideRight_div2",
+    "facs_cbs_JO_JL_div2",
+    "facs_cbs_JO_JR_div2",
+    "facs_cbs_JO_MF_div2",
+    "facs_cbs_JO_ML_div2",
+    "facs_cbs_JO_MR_div2",
+    "facs_cbs_JawForward_div2",
+    "facs_cbs_JawLeft_div2",
+    "facs_cbs_JawOpen_div2",
+    "facs_cbs_JawRecess_div2",
+    "facs_cbs_JawRight_div2",
+    "facs_cbs_MP_CPL_div2",
+    "facs_cbs_MP_CPR_div2",
+    "facs_cbs_MP_MC_div2",
+    "facs_cbs_MP_MF_div2",
+    "facs_cbs_MSL_MDL_div2",
+    "facs_cbs_MSR_MDR_div2",
+    "facs_cbs_MouthPuckerDetails_div2",
+    "pPBMlBreastsFlatten",
+    "pPBMlBreastsHangForward",
+    "pPBMrBreastsFlatten",
+    "pPBMrBreastsHangForward",
+    "TX Breast 01-0xa8d37aa",
+    "TX Breast 02-0xa8d37aa",
+    "TX Breast 03-0xa8d37aa",
+    "TX Breast 04-0xa8d37aa",
+    "TX Breast 05-0xa8d37aa",
+    "TX Breast 06-0xa8d37aa",
+    "TX Breast 07-0xa8d37aa",
+    "TX Breast 08-0xa8d37aa",
+    "TX Breast 09-0xa8d37aa",
+    "TX Breast 10-0xa8d37aa",
+    "TX Breast 11-0xa8d37aa",
+    "TX Breast 12-0xa8d37aa",
+    "TX Breast 13-0xa8d37aa",
+    "TX Breast 14-0xa8d37aa",
+    "TX Breast 15-0xa8d37aa",
+    "SG Abdomen Muscle + UD",
+    "SG Abdomen Muscle UD",
+    "SG Arm Size UD",
+    "SG Arms and Shoulders RM",
+    "SG Back L Extension RM",
+    "SG Back M",
+    "SG Back R Extension RM",
+    "SG Biceps L Tension RM",
+    "SG Biceps R Tension RM",
+    "SG Breast UD",
+    "SG Calf L Tension UD",
+    "SG Calf R Tension UD",
+    "SG Calf RM",
+    "SG Chest Details UD",
+    "SG Knee Back L RM",
+    "SG Knee Back R RM",
+    "SG Knee Whole UD",
+    "SG Neck Details UD",
+    "SG Pike Muscle UD",
+    "SG Ribs UD",
+    "SG Thigh Back L Extension RM",
+    "SG Thigh Back R Extension RM",
+    "SG Thigh Front L Extension RM",
+    "SG Thigh Front R Extension RM",
+    "SG Thigh L Tension RM",
+    "SG Thigh R Tension RM",
+    "SG Thigh Smoother UD",
+    "SG Thighs and Glutes UD",
+    "SG Waist Depth UD",
+    "SG Waist UD",
+    "LK Clitoris Folds 1",
+    "LK Clitoris Folds 2",
+    "LK Clitoris Folds 3",
+    "LK Clitoris Folds 4",
+    "LK Clitoris Folds 5",
+    "LK Clitoris Folds 6",
+    "LK Clitoris Folds 7",
+    "LK Clitoris Folds 8",
+    "LK Clitoris Shape 01",
+    "LK Clitoris Shape 02",
+    "LK Clitoris Shape 03",
+    "LK Clitoris Shape 04",
+    "LK Clitoris Shape 05",
+    "LK Clitoris Shape 06",
+    "LK Clitoris Shape 07",
+    "LK Clitoris Shape 08",
+    "LK Clitoris Shape 09",
+    "LK Clitoris Shape 10",
+    "LK Clitoris Shape 11",
+    "LK Clitoris Shape 12",
+    "LK Clitoris Shape 13",
+    "LK Clitoris Shape 14",
+    "LK Clitoris Shape 15",
+    "LK Clitoris Shape 16",
+    "LK Clitoris Shape 17",
+    "LK Clitoris Shape 18",
+    "LK Clitoris Shape 19",
+    "LK Clitoris Shape 20",
+    "LK Clitoris Shape 21",
+    "LK Clitoris Shape 22",
+    "LK Clitoris Shape 23",
+    "LK Clitoris Shape 24",
+    "LK Clitoris Size 1",
+    "LK Clitoris Size 2",
+    "LK Clitoris Size 3",
+    "LK Clitoris Size 4",
+    "LK Clitoris Size 5",
+    "LK Clitoris Size 6",
+    "LK Clitoris Size 7",
+    "LK Labia Majora Close 1",
+    "LK Labia Majora Close 2",
+    "LK Labia Majora Folds 01",
+    "LK Labia Majora Folds 02",
+    "LK Labia Majora Folds 03",
+    "LK Labia Majora Folds 04",
+    "LK Labia Majora Folds 05",
+    "LK Labia Majora Folds 06",
+    "LK Labia Majora Folds 07",
+    "LK Labia Majora Folds 08",
+    "LK Labia Majora Folds 09",
+    "LK Labia Majora Folds 10",
+    "LK Labia Majora Length 1",
+    "LK Labia Majora Length 2",
+    "LK Labia Majora Shape 01",
+    "LK Labia Majora Shape 02",
+    "LK Labia Majora Shape 03",
+    "LK Labia Majora Shape 04",
+    "LK Labia Majora Shape 05 Left",
+    "LK Labia Majora Shape 05 Right",
+    "LK Labia Majora Shape 06 Left",
+    "LK Labia Majora Shape 06 Right",
+    "LK Labia Majora Shape 07 Left",
+    "LK Labia Majora Shape 07 Right",
+    "LK Labia Majora Shape 08 Left",
+    "LK Labia Majora Shape 08 Right",
+    "LK Labia Majora Shape 09 Left",
+    "LK Labia Majora Shape 09 Right",
+    "LK Labia Majora Shape 10 Left",
+    "LK Labia Majora Shape 10 Right",
+    "LK Labia Majora Thickness 1",
+    "LK Labia Majora Thickness 2",
+    "LK Labia Majora Upper",
+    "LK Labia Minora Close 1",
+    "LK Labia Minora Close 2",
+    "LK Labia Minora Folds 1",
+    "LK Labia Minora Folds 2",
+    "LK Labia Minora Folds 3",
+    "LK Labia Minora Folds 4",
+    "LK Labia Minora Folds 5",
+    "LK Labia Minora Folds 6",
+    "LK Labia Minora Folds 7",
+    "LK Labia Minora Folds 8",
+    "LK Labia Minora Length Left 1",
+    "LK Labia Minora Length Left 2",
+    "LK Labia Minora Length Right 1",
+    "LK Labia Minora Length Right 2",
+    "LK Labia Minora Shape 1 Left",
+    "LK Labia Minora Shape 1 Right",
+    "LK Labia Minora Shape 2 Left",
+    "LK Labia Minora Shape 2 Right",
+    "LK Labia Minora Shape 3 Left",
+    "LK Labia Minora Shape 3 Right",
+    "LK Labia Minora Shape 4 Left",
+    "LK Labia Minora Shape 4 Right",
+    "LK Labia Minora Shape 5 Left",
+    "LK Labia Minora Shape 5 Right",
+    "LK Labia Minora Shape 6 Left",
+    "LK Labia Minora Shape 6 Right",
+    "LK Labia Minora Shape 7 Left",
+    "LK Labia Minora Shape 7 Right",
+    "LK Labia Minora Shape 8 Left",
+    "LK Labia Minora Shape 8 Right",
+    "LK Labia Minora Thickness 01",
+    "LK Labia Minora Thickness 02",
+    "ACLucy G8 Body",
+    "Aged Body 1 Shape HD",
+    "Aged Body 2 Assist",
+    "Aged Body 2 Assist HD",
+    "Aged Body 2 Shape HD",
+    "Ai Body",
+    "Albany Body",
+    "Anus Gape_Out",
+    "AnusGape_Height",
+    "AnusGape_Width",
+    "Anus_Blow Up",
+    "Anus_Blow Up More 2",
+    "Anus_Blow Up_More 1",
+    "Anus_Open1",
+    "Anus_Open2",
+    "Anus_Open3",
+    "Astra_Body_HD",
+    "Bridge_Forward",
+    "CB Liliana Body",
+    "CJ_India_Body_HD",
+    "COR_Vo3_Vfw",
+    "CTRLAuroreSize",
+    "Cameltoe 2_Insert",
+    "Cameltoe 2_Smooth Back",
+    "Cameltoe 2_Wider",
+    "Cameltoe2",
+    "Clitoris Inflate",
+    "Clitoris_Out",
+    "Clitoris_Out2",
+    "Clitoris_Out3",
+    "Ekaterina Body",
+    "FBM Karyssa 8 Body",
+    "FBM Kaylee 8 Body",
+    "FBM Ktarya Body",
+    "FBM Lara Body",
+    "FBM Mika 8 Body",
+    "FBM Sakura8Body",
+    "FBM Tika 8 Body",
+    "FBM-E3DCandida",
+    "FBM-E3DJulieta",
+    "FBM-E3DMckenzieYounger",
+    "FBM-E3DRowena",
+    "FBM-E3DRozy",
+    "FBM-FWSAKiara",
+    "FBM-FWSALavana",
+    "FBM-FWSARochelle",
+    "FBM-FWSAViola",
+    "FBM-ISTCaprice",
+    "FBM-ISTEmmanuelle",
+    "FBM-ISTHyuna",
+    "FBMAiko8",
+    "FBMAlexandra8",
+    "FBMAndrogyny_Male Shape",
+    "FBMAugust8_1BodyF",
+    "FBMAugust8_1MoreFeminineF",
+    "FBMAugust8_1MoreMasculineF",
+    "FBMAugust8_1SlimF",
+    "FBMAurore",
+    "FBMBabina8",
+    "FBMBodySize",
+    "FBMBodybuilderSize",
+    "FBMBonnie8_1",
+    "FBMBridget8",
+    "FBMCelani8",
+    "FBMCharlotte8",
+    "FBMCleopatraHD_lvl5",
+    "FBMDarcy8",
+    "FBMEllithia8",
+    "FBMErevan Airy",
+    "FBMEva8",
+    "FBMFitnessSize",
+    "FBMGabriela8",
+    "FBMGirl7",
+    "FBMGirl8",
+    "FBMHeavy",
+    "FBMHeight",
+    "FBMHinako",
+    "FBMJacqueline8_1",
+    "FBMJada8_1",
+    "FBMJosephene8",
+    "FBMKala8",
+    "FBMKanade8",
+    "FBMKeicy",
+    "FBMKiko8_1",
+    "FBMKiko8_1HD_div4",
+    "FBMLatonya8",
+    "FBMLeisa8",
+    "FBMMaleFigure",
+    "FBMMiriam",
+    "FBMMisha",
+    "FBMMisumi",
+    "FBMMonique8",
+    "FBMMurphy",
+    "FBMNeko",
+    "FBMOlympia8",
+    "FBMPearFigure",
+    "FBMQunBody",
+    "FBMStephanie8",
+    "FBMTasha8",
+    "FBMTilly",
+    "FBMTopsy8",
+    "FBMVictoria7",
+    "FBMVictoria8",
+    "FBMVictoria8_1",
+    "FBMVoluptuous",
+    "FBMZelara8",
+    "FBM_LY_Pinkie",
+    "FIX_PearFig",
+    "GP_G8M Shape build",
+    "GP_Penetration Bulge",
+    "Gen Scale X",
+    "Gen Scale Y",
+    "Gen Scale Z",
+    "GenMove_Forward",
+    "GenMove_SS1",
+    "GenMove_SS2",
+    "GenMove_SS3",
+    "Giseli Body",
+    "GlansClitoris_Expose",
+    "Glutes_Widen2",
+    "HH Sayble 8.1 Body",
+    "Helena Body HD",
+    "HoodRoot_Upper",
+    "Hood_Enlarge",
+    "Hood_Forward",
+    "Hood_Inflate",
+    "Hood_Length",
+    "Hood_Reduce1",
+    "Hood_Reduce2",
+    "Hood_Thin",
+    "Hood_Widen",
+    "Hood_Wrinkles",
+    "Hymen Forward",
+    "Hymen Relax",
+    "Hymen_Pinch",
+    "Hymen_Pinch Move",
+    "Hymen_Smooth",
+    "JPC_Alien_Girl_Sym",
+    "JingLing Body",
+    "Kallisto Body",
+    "Kande Body",
+    "KrashWerks - Carmela Body",
+    "KrashWerks - Sofiya Body",
+    "KrashWerks - Tegan Body",
+    "Labia Majora_Blow Up",
+    "Labia Majora_Blow Up More 1",
+    "Labia Majora_Blow Up More 2",
+    "Labia Majora_Front Fix",
+    "LabiaMajora_EdgeCrease1",
+    "LabiaMajora_EdgeCrease2",
+    "LabiaMajora_Enlarge",
+    "LabiaMajora_Flatten",
+    "LabiaMajora_Inflate",
+    "LabiaMajora_Length",
+    "LabiaMajora_Pinch1 Left",
+    "LabiaMajora_Pinch1Right",
+    "LabiaMajora_Pinch2 Left",
+    "LabiaMajora_Pinch2 Right",
+    "LabiaMajora_Push Back",
+    "LabiaMajora_Pinch3 Left",
+    "LabiaMajora_Pinch3 Right",
+    "LabiaMajora_Pinch4 Left",
+    "LabiaMajora_Pinch4 Right",
+    "LabiaMajora_Pinch5 Left",
+    "LabiaMajora_Pinch5 Right",
+    "LabiaMajora_Smooth Back",
+    "LabiaMajora_Straight",
+    "LabiaMinora_Deflate",
+    "LabiaMinora_Inflate",
+    "LabiaMinora_Inflate_Front",
+    "LabiaMinora_Length1",
+    "LabiaMinora_Length3",
+    "LabiaMinora_Length2",
+    "LabiaMinora_Length4",
+    "LabiaMinora_Length5",
+    "LabiaMinora_Length6",
+    "LabiaMinora_MoveLeft01",
+    "LabiaMinora_MoveLeft02",
+    "LabiaMinora_MoveLeft03",
+    "LabiaMinora_MoveLeft04",
+    "LabiaMinora_MoveLeft05",
+    "LabiaMinora_MoveLeft06",
+    "LabiaMinora_MoveLeft07",
+    "LabiaMinora_MoveLeft08",
+    "LabiaMinora_MoveLeft09",
+    "LabiaMinora_MoveLeft10",
+    "LabiaMinora_MoveLeft11",
+    "LabiaMinora_MoveRight01",
+    "LabiaMinora_MoveRight02",
+    "LabiaMinora_MoveRight03",
+    "LabiaMinora_MoveRight04",
+    "LabiaMinora_MoveRight05",
+    "LabiaMinora_MoveRight06",
+    "LabiaMinora_MoveRight07",
+    "LabiaMinora_MoveRight08",
+    "LabiaMinora_MoveRight09",
+    "LabiaMinora_MoveRight10",
+    "LabiaMinora_MoveRight11",
+    "LabiaMinora_Pinch1Left",
+    "LabiaMinora_Pinch1Right",
+    "LabiaMinora_Pinch2Left",
+    "LabiaMinora_Pinch2Right",
+    "LabiaMinora_Puffy",
+    "LabiaMinora_SmoothBack",
+    "LabiaMinora_Step",
+    "Mackenzie Body",
+    "Michiko Body",
+    "Michiko Body Alt",
+    "Mio Body",
+    "Miriam Body",
+    "MonsVeneris_Forward",
+    "Musoke Body",
+    "Naheve Body",
+    "Nico DMC5 TDS Body",
+    "Norah Body",
+    "Nylyssa Body",
+    "PBMGlutesLowerDepth",
+    "PBMLegsLength",
+    "PBMThighsSize",
+    "PBMThighsTone",
+    "PBMTorsoLength",
+    "Raw DarkElf HD",
+    "Raw_Cyclops-HD",
+    "Raw_G8FMassive_DetailHD",
+    "Raw_G8F_Satyr-HD",
+    "Raw_Lekku2_G8F-HD",
+    "Raw_MassiveHero_Proportions",
+    "Raw_Massive_HD",
+    "Raw_SheOrc-HD",
+    "Rectum_Deep",
+    "Reese Body",
+    "Rei Body",
+    "SC Chloe Body",
+    "SC Lauren Body",
+    "SC Marquita Body",
+    "Shangrila Body",
+    "SupremeIntelligencia",
+    "Toon Girl",
+    "Trinity Body",
+    "Uki Body",
+    "Urethra_Forward",
+    "Urethra_Open",
+    "Urethra_Wide Open 1",
+    "Urethra_Wide Open 2",
+    "Urethra_Wide Open 3",
+    "Urethra_Wide Open 4",
+    "Urethra_Wide Open_Clit Fix",
+    "VagOpen1_LongitudinalStretch",
+    "VagOpen2_LongitudinalStretch",
+    "VagOpen3_LongitudinalStretch",
+    "Vagina Gape_Out",
+    "Vagina Open_Bend Fix Left",
+    "Vagina Open_Bend Fix Right",
+    "Vagina Open_Bend Fix",
+    "Vagina Open_Bend Fix2",
+    "VaginaGape_Height",
+    "VaginaGape_Width",
+    "Vagina Open 1",
+    "Vagina_Open 1_MoveFW",
+    "Vagina_Open 2",
+    "Vagina_Open 3",
+    "Vagina_Open_SideStretch",
+    "Prolapse_Vag1",
+    "Prolapse_Vag1_More",
+    "Prolapse_Vag2",
+    "Prolapse_Vag2_More",
+    "Prolapse_Vag3",
+    "Prolapse_Vag3_More",
+    "Vagina_Shrink",
+    "Xia Body",
+    "pJCMThighFwd_115_L",
+    "pJCMThighFwd_115_R",
+    "pJCMThighFwd_57_L",
+    "pJCMThighFwd_57_R",
+    "pJCMThighSide_85_L",
+    "pJCMThighSide_85_R",
+    "pJCM_VO3_ThighSide_85_L",
+    "pJCM_VO3_ThighSide_85_R",
+    "Armature SkinBinding",
+    "Body fix?",
+    "Lips",
+    "Key 535"
+   ],
+   "mesh_data": "Genesis8_1Female",
+   "verts": 19189,
+   "exportable": true
+  },
+  "Eye L": {
+   "shape_keys": 14,
+   "shape_key_names": [
+    "Morph74_Basis Old (do not delete)",
+    "Cornea Bulge",
+    "Iris \u00b7 Grow",
+    "Iris \u00b7 Shrink",
+    "Iris \u00b7 Oval",
+    "Iris \u00b7 Square",
+    "Pupil \u00b7 Size",
+    "Pupil \u00b7 Cat",
+    "Pupil \u00b7 Goat",
+    "Pupil \u00b7 Heart",
+    "Pupil \u00b7 Oval",
+    "Pupil \u00b7 Reptile",
+    "Pupil \u00b7 Square",
+    "Key 14"
+   ],
+   "mesh_data": "Tiny Eye 1.001",
+   "verts": 387,
+   "exportable": true
+  },
+  "Eye R": {
+   "shape_keys": 14,
+   "shape_key_names": [
+    "Morph74_Basis Old (do not delete)",
+    "Cornea Bulge",
+    "Iris \u00b7 Grow",
+    "Iris \u00b7 Shrink",
+    "Iris \u00b7 Oval",
+    "Iris \u00b7 Square",
+    "Pupil \u00b7 Size",
+    "Pupil \u00b7 Cat",
+    "Pupil \u00b7 Goat",
+    "Pupil \u00b7 Heart",
+    "Pupil \u00b7 Oval",
+    "Pupil \u00b7 Reptile",
+    "Pupil \u00b7 Square",
+    "Key 14"
+   ],
+   "mesh_data": "Tiny Eye 1.003",
+   "verts": 387,
+   "exportable": true
+  },
+  "Eyelashes Mesh": {
+   "shape_keys": 51,
+   "shape_key_names": [
+    "PHMNoseCompression_HD_div2",
+    "facs_BrowDownLeft",
+    "facs_BrowDownRight",
+    "facs_bs_BrowInnerUpLeft_div2",
+    "facs_bs_BrowInnerUpRight_div2",
+    "facs_BrowOuterUpLeft",
+    "facs_BrowOuterUpRight",
+    "facs_bs_CheekSquintLeft_div2",
+    "facs_bs_CheekSquintRight_div2",
+    "facs_bs_EyeLookInLeft_div2",
+    "facs_bs_EyeLookInRight_div2",
+    "facs_bs_EyeLookOutLeft_div2",
+    "facs_bs_EyeLookOutRight_div2",
+    "facs_bs_EyeSquintLeft_div2",
+    "facs_bs_EyeSquintRight_div2",
+    "facs_bs_MouthSmileLeft_div2",
+    "facs_bs_MouthSmileRight_div2",
+    "facs_bs_MouthUpperUpLeft_div2",
+    "facs_bs_MouthUpperUpRight_div2",
+    "facs_bs_NoseSneerLeft_div2",
+    "facs_bs_NoseSneerRight_div2",
+    "MCM_facs_BDL_xBIU",
+    "MCM_facs_BDR_xBIU",
+    "facs_cbs_EBL_BIU_div2",
+    "facs_cbs_EBL_BOUL_div2",
+    "facs_cbs_EBL_CSL_div2",
+    "facs_cbs_EBLxELDL_div2",
+    "facs_cbs_EBL_ELIL_div2",
+    "facs_cbs_EBL_ELOL_div2",
+    "facs_cbs_EBLxELUL_div2",
+    "facs_cbs_EBL_ESL_div2",
+    "facs_cbs_EBL_NSL_div2",
+    "facs_cbs_EBR_BIU_div2",
+    "facs_cbs_EBR_BOUR_div2",
+    "facs_cbs_EBR_CSR_div2",
+    "facs_cbs_EBRxELDR_div2",
+    "facs_cbs_EBR_ELIR_div2",
+    "facs_cbs_EBR_ELOR_div2",
+    "facs_cbs_EBRxELUR_div2",
+    "facs_cbs_EBR_ESR_div2",
+    "facs_cbs_EBR_NSR_div2",
+    "facs_cbs_EyeBlinkLeft_div2",
+    "facs_cbs_EyeBlinkRight_div2",
+    "facs_cbs_EyeLookDownLeft_div2",
+    "facs_cbs_EyeLookDownRight_div2",
+    "facs_cbs_EyeLookUpLeft_div2",
+    "facs_cbs_EyeLookUpRight_div2",
+    "facs_cbs_EyesWideLeft_div2",
+    "facs_cbs_EyesWideRight_div2",
+    "facs_cbs_JawForward_div2",
+    "Armature SkinBinding"
+   ],
+   "mesh_data": "Genesis8_1FemaleEyelashes",
+   "verts": 1128,
+   "exportable": true
+  },
+  "GZM_Foot": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "GZM_Foot",
+   "verts": 16,
+   "exportable": true
+  },
+  "GZM_Knuckle": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "GZM_Knuckle",
+   "verts": 18,
+   "exportable": true
+  },
+  "GZM_MJaw": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "GZM_MJaw",
+   "verts": 16,
+   "exportable": true
+  },
+  "GZM_MTongue": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "GZM_MTongue",
+   "verts": 8,
+   "exportable": true
+  },
+  "GZM_Pectoral": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "GZM_Pectoral",
+   "verts": 16,
+   "exportable": true
+  },
+  "Hairs Mesh": {
+   "shape_keys": 1,
+   "shape_key_names": [
+    "Key 1"
+   ],
+   "mesh_data": "Hairs_10892",
+   "verts": 10892,
+   "exportable": true
+  },
+  "Heels Mesh": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "Heels_4011",
+   "verts": 4011,
+   "exportable": true
+  },
+  "Pussy hair": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "Hair 1_23424",
+   "verts": 23424,
+   "exportable": true
+  },
+  "Realistick brows": {
+   "shape_keys": 2,
+   "shape_key_names": [
+    "Key 1",
+    "Key 2"
+   ],
+   "mesh_data": "EyebrowFibers.001",
+   "verts": 45540,
+   "exportable": true
+  },
+  "Shorts": {
+   "shape_keys": 2,
+   "shape_key_names": [
+    "Key 1",
+    "Key 2"
+   ],
+   "mesh_data": "Outfits_27775.001",
+   "verts": 18155,
+   "exportable": true
+  },
+  "T-shirt": {
+   "shape_keys": 2,
+   "shape_key_names": [
+    "Key 1",
+    "Key 2"
+   ],
+   "mesh_data": "Outfits_27775",
+   "verts": 9620,
+   "exportable": true
+  },
+  "Tear Mesh": {
+   "shape_keys": 49,
+   "shape_key_names": [
+    "PHMNoseCompression_HD_div2",
+    "facs_BrowDownLeft",
+    "facs_BrowDownRight",
+    "facs_bs_BrowInnerUpLeft_div2",
+    "facs_bs_BrowInnerUpRight_div2",
+    "facs_BrowOuterUpLeft",
+    "facs_BrowOuterUpRight",
+    "facs_bs_CheekSquintLeft_div2",
+    "facs_bs_CheekSquintRight_div2",
+    "facs_bs_EyeLookInLeft_div2",
+    "facs_bs_EyeLookInRight_div2",
+    "facs_bs_EyeLookOutLeft_div2",
+    "facs_bs_EyeLookOutRight_div2",
+    "facs_bs_EyeSquintLeft_div2",
+    "facs_bs_EyeSquintRight_div2",
+    "facs_bs_MouthSmileLeft_div2",
+    "facs_bs_MouthSmileRight_div2",
+    "facs_bs_MouthUpperUpLeft_div2",
+    "facs_bs_MouthUpperUpRight_div2",
+    "facs_bs_NoseSneerLeft_div2",
+    "facs_bs_NoseSneerRight_div2",
+    "facs_cbs_EBL_BIU_div2",
+    "facs_cbs_EBL_BOUL_div2",
+    "facs_cbs_EBL_CSL_div2",
+    "facs_cbs_EBLxELDL_div2",
+    "facs_cbs_EBL_ELIL_div2",
+    "facs_cbs_EBL_ELOL_div2",
+    "facs_cbs_EBLxELUL_div2",
+    "facs_cbs_EBL_ESL_div2",
+    "facs_cbs_EBL_NSL_div2",
+    "facs_cbs_EBR_BIU_div2",
+    "facs_cbs_EBR_BOUR_div2",
+    "facs_cbs_EBR_CSR_div2",
+    "facs_cbs_EBRxELDR_div2",
+    "facs_cbs_EBR_ELIR_div2",
+    "facs_cbs_EBR_ELOR_div2",
+    "facs_cbs_EBRxELUR_div2",
+    "facs_cbs_EBR_ESR_div2",
+    "facs_cbs_EBR_NSR_div2",
+    "facs_cbs_EyeBlinkLeft_div2",
+    "facs_cbs_EyeBlinkRight_div2",
+    "facs_cbs_EyeLookDownLeft_div2",
+    "facs_cbs_EyeLookDownRight_div2",
+    "facs_cbs_EyeLookUpLeft_div2",
+    "facs_cbs_EyeLookUpRight_div2",
+    "facs_cbs_EyesWideLeft_div2",
+    "facs_cbs_EyesWideRight_div2",
+    "facs_cbs_JawForward_div2",
+    "Armature SkinBinding"
+   ],
+   "mesh_data": "Female 8_1 Tear",
+   "verts": 212,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_belowJaw": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_belowJaw",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_browInner.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_browInner.R.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_browInner.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_browInner.R",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_browMid.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_browMid.R.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_browMid.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_browMid.R",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_browOuter.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_browOuter.R.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_browOuter.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_browOuter.R",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_centerBrow": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_centerBrow",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_cheekLower.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_cheekLower.L",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_cheekLower.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_cheekLower.L.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_cheekUpper.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_cheekUpper.L",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_cheekUpper.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_cheekUpper.L.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_chin": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_chin",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_ear.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_ear.R.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_ear.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_ear.R",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_foot_ik.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_foot_ik.L.001",
+   "verts": 64,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_foot_ik.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_foot_ik.R",
+   "verts": 64,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_gaze": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_gaze",
+   "verts": 76,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_gaze.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_gaze.L",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_gaze.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_gaze.R",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_jawClench.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_jawClench.L",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_jawClench.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_jawClench.L.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_lipBelow": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_lipBelow",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_lipBelowNose.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_lipBelowNose.L",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_lipBelowNose.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_lipBelowNose.L.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_lipCorner.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_lipCorner.L",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_lipCorner.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_lipCorner.L.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_lipLowerInner.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_lipLowerInner.R.003",
+   "verts": 41,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_lipLowerInner.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_lipLowerInner.R",
+   "verts": 41,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_lipLowerMiddle": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_lipLowerMiddle",
+   "verts": 68,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_lipLowerOuter.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_lipLowerOuter.R.001",
+   "verts": 81,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_lipLowerOuter.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_lipLowerOuter.R",
+   "verts": 81,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_lipNasolabialCrease.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_lipNasolabialCrease.L",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_lipNasolabialCrease.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_lipNasolabialCrease.L.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_lipUpperInner.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_lipUpperInner.R.002",
+   "verts": 41,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_lipUpperInner.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_lipUpperInner.R",
+   "verts": 41,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_lipUpperMiddle": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_lipUpperMiddle",
+   "verts": 68,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_lipUpperOuter.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_lipUpperOuter.R.002",
+   "verts": 81,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_lipUpperOuter.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_lipUpperOuter.R",
+   "verts": 81,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_midNoseBridge": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_midNoseBridge",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_nasolabialLower.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_nasolabialLower.L",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_nasolabialLower.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_nasolabialLower.L.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_nasolabialMiddle.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_nasolabialMiddle.L",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_nasolabialMiddle.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_nasolabialMiddle.R",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_nasolabialMouthCorner.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_nasolabialMouthCorner.L",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_nasolabialMouthCorner.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_nasolabialMouthCorner.L.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_nasolabialUpper.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_nasolabialUpper.L",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_nasolabialUpper.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_nasolabialUpper.L.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_nose": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_nose",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_nostril.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_nostril.L",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_nostril.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_nostril.L.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_root": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_root",
+   "verts": 24,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_squintInner.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_squintInner.R.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_squintInner.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_squintInner.R",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_squintOuter.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_squintOuter.R.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_squintOuter.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_squintOuter.R",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_Tail 1": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_Tail 1",
+   "verts": 2,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_Tail 2": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_Tail 2",
+   "verts": 2,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_Tail 3": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_Tail 3",
+   "verts": 2,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_Tail 4": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_Tail 4",
+   "verts": 2,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_Tail 5": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_Tail 5",
+   "verts": 2,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_Tail 6": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_Tail 6",
+   "verts": 2,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_Tail 7": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_Tail 7",
+   "verts": 2,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_Tail 8": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_Tail 8",
+   "verts": 2,
+   "exportable": true
+  },
+  "WGT-Genesis 8.1 Female_Tail 9": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Genesis 8.1 Female_Tail 9",
+   "verts": 2,
+   "exportable": true
+  },
+  "WGT-rig_chest": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_chest",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Rig_eye.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Rig_eye.R.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-Rig_eye.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-Rig_eye.R",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_index.01.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_index.01",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_index.01.L.001": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_index.01.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_index.01.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_index.01",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_index.01.R.001": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_index.01.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_index.01_ik.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_index.01_ik",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_f_index.01_ik.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_index.01_ik",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_f_index.01_master.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_index.01_master",
+   "verts": 6,
+   "exportable": true
+  },
+  "WGT-rig_f_index.01_master.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_index.01_master",
+   "verts": 6,
+   "exportable": true
+  },
+  "WGT-rig_f_index.02.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_index.02",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_index.02.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_index.02",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_index.03.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_index.03",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_index.03.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_index.03",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_middle.01.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_middle.01",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_middle.01.L.001": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_middle.01.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_middle.01.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_middle.01",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_middle.01.R.001": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_middle.01.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_middle.01_ik.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_middle.01_ik",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_f_middle.01_ik.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_middle.01_ik",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_f_middle.01_master.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_middle.01_master",
+   "verts": 6,
+   "exportable": true
+  },
+  "WGT-rig_f_middle.01_master.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_middle.01_master",
+   "verts": 6,
+   "exportable": true
+  },
+  "WGT-rig_f_middle.02.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_middle.02",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_middle.02.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_middle.02",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_middle.03.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_middle.03",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_middle.03.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_middle.03",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_pinky.01.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_pinky.01",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_pinky.01.L.001": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_pinky.01.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_pinky.01.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_pinky.01",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_pinky.01.R.001": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_pinky.01.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_pinky.01_ik.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_pinky.01_ik",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_f_pinky.01_ik.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_pinky.01_ik",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_f_pinky.01_master.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_pinky.01_master",
+   "verts": 6,
+   "exportable": true
+  },
+  "WGT-rig_f_pinky.01_master.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_pinky.01_master",
+   "verts": 6,
+   "exportable": true
+  },
+  "WGT-rig_f_pinky.02.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_pinky.02",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_pinky.02.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_pinky.02",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_pinky.03.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_pinky.03",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_pinky.03.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_pinky.03",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_ring.01.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_ring.01",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_ring.01.L.001": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_ring.01.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_ring.01.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_ring.01",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_ring.01.R.001": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_ring.01.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_ring.01_ik.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_ring.01_ik",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_f_ring.01_ik.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_ring.01_ik",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_f_ring.01_master.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_ring.01_master",
+   "verts": 6,
+   "exportable": true
+  },
+  "WGT-rig_f_ring.01_master.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_ring.01_master",
+   "verts": 6,
+   "exportable": true
+  },
+  "WGT-rig_f_ring.02.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_ring.02",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_ring.02.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_ring.02",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_ring.03.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_ring.03",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_f_ring.03.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_f_ring.03",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_foot_fk.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_foot_fk",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_foot_fk.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_foot_fk",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_foot_heel_ik.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_foot_heel_ik",
+   "verts": 52,
+   "exportable": true
+  },
+  "WGT-rig_foot_heel_ik.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_foot_heel_ik",
+   "verts": 52,
+   "exportable": true
+  },
+  "WGT-rig_foot_spin_ik.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_foot_spin_ik",
+   "verts": 52,
+   "exportable": true
+  },
+  "WGT-rig_foot_spin_ik.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_foot_spin_ik",
+   "verts": 52,
+   "exportable": true
+  },
+  "WGT-rig_foot_tweak.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_foot_tweak",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_foot_tweak.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_foot_tweak",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_forearm_fk.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_forearm_fk",
+   "verts": 34,
+   "exportable": true
+  },
+  "WGT-rig_forearm_fk.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_forearm_fk",
+   "verts": 34,
+   "exportable": true
+  },
+  "WGT-rig_forearm_tweak.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_forearm_tweak",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_forearm_tweak.L.001": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_forearm_tweak.001",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_forearm_tweak.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_forearm_tweak",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_forearm_tweak.R.001": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_forearm_tweak.001",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_hand_fk.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_hand_fk",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_hand_fk.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_hand_fk",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_hand_ik.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_hand_ik",
+   "verts": 8,
+   "exportable": true
+  },
+  "WGT-rig_hand_ik.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_hand_ik",
+   "verts": 8,
+   "exportable": true
+  },
+  "WGT-rig_hand_tweak.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_hand_tweak",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_hand_tweak.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_hand_tweak",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_head": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_head",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_hips": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_hips",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_neck": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_neck",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_palm.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_palm",
+   "verts": 16,
+   "exportable": true
+  },
+  "WGT-rig_palm.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_palm",
+   "verts": 16,
+   "exportable": true
+  },
+  "WGT-rig_shin_fk.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_shin_fk",
+   "verts": 34,
+   "exportable": true
+  },
+  "WGT-rig_shin_fk.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_shin_fk",
+   "verts": 34,
+   "exportable": true
+  },
+  "WGT-rig_shin_tweak.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_shin_tweak",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_shin_tweak.L.001": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_shin_tweak.001",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_shin_tweak.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_shin_tweak",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_shin_tweak.R.001": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_shin_tweak.001",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_shoulder.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_shoulder",
+   "verts": 34,
+   "exportable": true
+  },
+  "WGT-rig_shoulder.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_shoulder",
+   "verts": 34,
+   "exportable": true
+  },
+  "WGT-rig_spine_fk": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_spine_fk",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_spine_fk.001": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_spine_fk.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_spine_fk.002": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_spine_fk.002",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_spine_fk.003": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_spine_fk.003",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_spine_fk.004": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_spine_fk.004",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_thigh_fk.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thigh_fk",
+   "verts": 34,
+   "exportable": true
+  },
+  "WGT-rig_thigh_fk.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thigh_fk",
+   "verts": 34,
+   "exportable": true
+  },
+  "WGT-rig_thigh_ik.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thigh_ik",
+   "verts": 14,
+   "exportable": true
+  },
+  "WGT-rig_thigh_ik.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thigh_ik",
+   "verts": 14,
+   "exportable": true
+  },
+  "WGT-rig_thigh_ik_target.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thigh_ik_target",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_thigh_ik_target.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thigh_ik_target",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_thigh_parent.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thigh_parent",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_thigh_parent.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thigh_parent",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_thigh_tweak.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thigh_tweak",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_thigh_tweak.L.001": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thigh_tweak.001",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_thigh_tweak.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thigh_tweak",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_thigh_tweak.R.001": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thigh_tweak.001",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_thumb.01.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thumb.01",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_thumb.01.L.001": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thumb.01.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_thumb.01.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thumb.01",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_thumb.01.R.001": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thumb.01.001",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_thumb.01_ik.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thumb.01_ik",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_thumb.01_ik.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thumb.01_ik",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_thumb.01_master.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thumb.01_master",
+   "verts": 6,
+   "exportable": true
+  },
+  "WGT-rig_thumb.01_master.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thumb.01_master",
+   "verts": 6,
+   "exportable": true
+  },
+  "WGT-rig_thumb.02.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thumb.02",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_thumb.02.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thumb.02",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_thumb.03.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thumb.03",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_thumb.03.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_thumb.03",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_toe_fk.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_toe_fk",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_toe_fk.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_toe_fk",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_toe_ik.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_toe_ik",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_toe_ik.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_toe_ik",
+   "verts": 32,
+   "exportable": true
+  },
+  "WGT-rig_torso": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_torso",
+   "verts": 8,
+   "exportable": true
+  },
+  "WGT-rig_tweak_spine": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_tweak_spine",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_tweak_spine.001": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_tweak_spine.001",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_tweak_spine.002": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_tweak_spine.002",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_tweak_spine.003": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_tweak_spine.003",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_tweak_spine.004": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_tweak_spine.004",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_tweak_spine.005": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_tweak_spine.005",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_tweak_spine.006": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_tweak_spine.006",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_upper_arm_fk.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_upper_arm_fk",
+   "verts": 34,
+   "exportable": true
+  },
+  "WGT-rig_upper_arm_fk.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_upper_arm_fk",
+   "verts": 34,
+   "exportable": true
+  },
+  "WGT-rig_upper_arm_ik.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_upper_arm_ik",
+   "verts": 14,
+   "exportable": true
+  },
+  "WGT-rig_upper_arm_ik.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_upper_arm_ik",
+   "verts": 14,
+   "exportable": true
+  },
+  "WGT-rig_upper_arm_ik_target.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_upper_arm_ik_target",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_upper_arm_ik_target.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_upper_arm_ik_target",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_upper_arm_parent.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_upper_arm_parent",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_upper_arm_parent.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_upper_arm_parent",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_upper_arm_tweak.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_upper_arm_tweak",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_upper_arm_tweak.L.001": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_upper_arm_tweak.001",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_upper_arm_tweak.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_upper_arm_tweak",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_upper_arm_tweak.R.001": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_upper_arm_tweak.001",
+   "verts": 48,
+   "exportable": true
+  },
+  "WGT-rig_VIS_thigh_ik_pole.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_VIS_thigh_ik_pole",
+   "verts": 2,
+   "exportable": true
+  },
+  "WGT-rig_VIS_thigh_ik_pole.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_VIS_thigh_ik_pole",
+   "verts": 2,
+   "exportable": true
+  },
+  "WGT-rig_VIS_upper_arm_ik_pole.L": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_VIS_upper_arm_ik_pole",
+   "verts": 2,
+   "exportable": true
+  },
+  "WGT-rig_VIS_upper_arm_ik_pole.R": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "WGT-rig_VIS_upper_arm_ik_pole",
+   "verts": 2,
+   "exportable": true
+  }
+ },
+ "source_blend": "/home/runner/work/XXXSL/XXXSL/work/malevola_prepped.blend",
+ "materials": {
+  "Face": {
+   "image": "Face",
+   "normal": "FaceN",
+   "alpha": null,
+   "images": [
+    "Face",
+    "FaceN"
+   ],
+   "blend_partners": [
+    "G8FBaseFaceMapS_1001"
+   ],
+   "diffuse_pick": "Face",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Face",
+    "FaceN",
+    "G8FBaseFaceMapB_1001",
+    "G8FBaseFaceMapS_1001"
+   ],
+   "faces": 2022
+  },
+  "EyeSocket": {
+   "image": "Face",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "Face",
+    "G8FBaseFaceMapB_1001"
+   ],
+   "blend_partners": [
+    "G8FBaseFaceMapS_1001"
+   ],
+   "diffuse_pick": "Face",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Face",
+    "G8FBaseFaceMapB_1001",
+    "G8FBaseFaceMapS_1001"
+   ],
+   "faces": 112
+  },
+  "Lips": {
+   "image": "Face",
+   "normal": "FaceN",
+   "alpha": null,
+   "images": [
+    "Face",
+    "FaceN"
+   ],
+   "blend_partners": [
+    "G8FBaseFaceMapS_1001"
+   ],
+   "diffuse_pick": "Face",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Face",
+    "FaceN",
+    "G8FBaseFaceMapB_1001",
+    "G8FBaseFaceMapS_1001",
+    "\u0410\u0434\u0438\u043a 3 \u043f\u043e\u043b\u043e\u0441\u043a\u0438"
+   ],
+   "faces": 170
+  },
+  "Teeth": {
+   "image": "G8FBaseMouthMapD_1005",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "G8FBaseMouthMapB_1005",
+    "G8FBaseMouthMapD_1005"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "G8FBaseMouthMapD_1005",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "G8FBaseMouthMapB_1005",
+    "G8FBaseMouthMapD_1005"
+   ],
+   "faces": 2058
+  },
+  "Arms": {
+   "image": "Arms",
+   "normal": "ArmsN",
+   "alpha": null,
+   "images": [
+    "Arms",
+    "ArmsN"
+   ],
+   "blend_partners": [
+    "G8FBaseArmsMapS_1004"
+   ],
+   "diffuse_pick": "Arms",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Arms",
+    "ArmsN",
+    "G8FBaseArmsMapB_1004",
+    "G8FBaseArmsMapS_1004"
+   ],
+   "faces": 3886
+  },
+  "Fingernails": {
+   "image": "Arms",
+   "normal": "ArmsN",
+   "alpha": null,
+   "images": [
+    "Arms",
+    "ArmsN"
+   ],
+   "blend_partners": [
+    "G8FBaseArmsMapS_1004"
+   ],
+   "diffuse_pick": "Arms",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Arms",
+    "ArmsN",
+    "G8FBaseArmsMapB_1004",
+    "G8FBaseArmsMapS_1004"
+   ],
+   "faces": 560
+  },
+  "Body": {
+   "image": "Body_BaseColor",
+   "normal": "TorsoN",
+   "alpha": null,
+   "images": [
+    "Body_BaseColor",
+    "TorsoN"
+   ],
+   "blend_partners": [
+    "G8FBaseTorsoMapS_1002"
+   ],
+   "diffuse_pick": "Body_BaseColor",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Body_BaseColor",
+    "G8FBaseTorsoMapB_1002",
+    "G8FBaseTorsoMapS_1002",
+    "TorsoN",
+    "Torso_2"
+   ],
+   "faces": 2978
+  },
+  "Tail": {
+   "image": "Tail",
+   "normal": "Body_Normal",
+   "alpha": null,
+   "images": [
+    "Body_Normal",
+    "Tail"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Tail",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Body_Normal",
+    "Body_Roughness",
+    "Tail"
+   ],
+   "faces": 1218
+  },
+  "Pussy": {
+   "image": "Torso_2",
+   "normal": "TorsoN",
+   "alpha": null,
+   "images": [
+    "TorsoN",
+    "Torso_2"
+   ],
+   "blend_partners": [
+    "G8FBaseTorsoMapS_1002"
+   ],
+   "diffuse_pick": "Torso_2",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "G8FBaseTorsoMapB_1002",
+    "G8FBaseTorsoMapS_1002",
+    "GoldenPalace_Color",
+    "GoldenPalace_Displacement",
+    "GoldenPalace_NormalMap",
+    "GoldenPalace_Specularity",
+    "GoldenPalace_Translucency",
+    "GoldenPalace_Trasparency",
+    "GoldenPalace_WetMap",
+    "TorsoN",
+    "Torso_2"
+   ],
+   "faces": 1953
+  },
+  "Anus": {
+   "image": "Torso_2",
+   "normal": "TorsoN",
+   "alpha": null,
+   "images": [
+    "TorsoN",
+    "Torso_2"
+   ],
+   "blend_partners": [
+    "G8FBaseTorsoMapS_1002"
+   ],
+   "diffuse_pick": "Torso_2",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "G8FBaseTorsoMapB_1002",
+    "G8FBaseTorsoMapS_1002",
+    "GoldenPalace_Color",
+    "GoldenPalace_Displacement",
+    "GoldenPalace_NormalMap",
+    "GoldenPalace_Specularity",
+    "GoldenPalace_Translucency",
+    "GoldenPalace_Trasparency",
+    "GoldenPalace_WetMap",
+    "TorsoN",
+    "Torso_2"
+   ],
+   "faces": 285
+  },
+  "Legs": {
+   "image": "Legs",
+   "normal": "LegsN",
+   "alpha": null,
+   "images": [
+    "Legs",
+    "LegsN"
+   ],
+   "blend_partners": [
+    "G8FBaseLegsMapS_1003"
+   ],
+   "diffuse_pick": "Legs",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "G8FBaseLegsMapB_1003",
+    "G8FBaseLegsMapS_1003",
+    "Legs",
+    "LegsN"
+   ],
+   "faces": 3364
+  },
+  "Toenails": {
+   "image": "Legs",
+   "normal": "LegsN",
+   "alpha": null,
+   "images": [
+    "Legs",
+    "LegsN"
+   ],
+   "blend_partners": [
+    "G8FBaseLegsMapS_1003"
+   ],
+   "diffuse_pick": "Legs",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "G8FBaseLegsMapB_1003",
+    "G8FBaseLegsMapS_1003",
+    "Legs",
+    "LegsN"
+   ],
+   "faces": 418
+  },
+  "Tiny Iris 1.3 (Simple Blackout)": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 272
+  },
+  "Tiny Sclera 1.3 (Simple Blackout)": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 480
+  },
+  "Eyelashes-1": {
+   "image": "G8_1FEyelashesNM",
+   "normal": "G8_1FEyelashesNM",
+   "alpha": "G8_1FEyelashesNM",
+   "images": [
+    "G8_1FEyelashesNM"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "G8_1FEyelashesNM",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "G8_1FEyelashesNM",
+    "G8_1FEyelashesO"
+   ],
+   "faces": 438
+  },
+  "Body-5": {
+   "image": "Body_BaseColor",
+   "normal": "Body_Normal",
+   "alpha": null,
+   "images": [
+    "Body_BaseColor",
+    "Body_Normal"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Body_BaseColor",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Body_BaseColor",
+    "Body_Normal"
+   ],
+   "faces": 922
+  },
+  "Hair-1": {
+   "image": "Hair_Color",
+   "normal": null,
+   "alpha": "Hair_Color",
+   "images": [
+    "Hair_Color"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Hair_Color",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Hair_Color",
+    "Hair_Opacity"
+   ],
+   "faces": 9416
+  },
+  "Outfit-2": {
+   "image": "Outfit_BaseColor",
+   "normal": null,
+   "alpha": "Outfit_Opacity",
+   "images": [
+    "Outfit_BaseColor",
+    "Outfit_Opacity"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Outfit_BaseColor",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Outfit_BaseColor",
+    "Outfit_Opacity"
+   ],
+   "faces": 7908
+  },
+  "Hairs2-1": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 8330
+  },
+  "Hairs1-1": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 650
+  },
+  "Eyebrows_Secondary-1.001": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 3400
+  },
+  "Eyebrows_Primary-1.001": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 26960
+  },
+  "Outfit-3": {
+   "image": "Outfit_BaseColor",
+   "normal": null,
+   "alpha": "Outfit_Opacity",
+   "images": [
+    "Outfit_BaseColor",
+    "Outfit_Opacity"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Outfit_BaseColor",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Outfit_BaseColor",
+    "Outfit_Opacity"
+   ],
+   "faces": 28235
+  },
+  "Tear-1": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {
+     "G8_1TearOpacity": "alpha"
+    },
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [
+    "G8_1TearOpacity"
+   ],
+   "faces": 164
+  }
+ },
+ "blend_partners": [
+  "G8FBaseArmsMapS_1004",
+  "G8FBaseFaceMapS_1001",
+  "G8FBaseLegsMapS_1003",
+  "G8FBaseTorsoMapS_1002"
+ ],
+ "images": {
+  "Arms": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Arms.png"
+  },
+  "ArmsN": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "ArmsN.png"
+  },
+  "Body_BaseColor": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Body_BaseColor.png"
+  },
+  "Body_Normal": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Body_Normal.png"
+  },
+  "Body_Roughness": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Body_Roughness.png"
+  },
+  "Face": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Face.png"
+  },
+  "FaceN": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "FaceN.png"
+  },
+  "G8_1FEyelashesNM": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "G8_1FEyelashesNM.jpg"
+  },
+  "G8_1FEyelashesO": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "G8_1FEyelashesO.jpg"
+  },
+  "G8_1TearOpacity": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "G8_1TearOpacity.jpg"
+  },
+  "G8FBaseArmsMapB_1004": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "G8FBaseArmsMapB_1004.jpg"
+  },
+  "G8FBaseArmsMapS_1004": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "G8FBaseArmsMapS_1004.jpg"
+  },
+  "G8FBaseFaceMapB_1001": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "G8FBaseFaceMapB_1001.jpg"
+  },
+  "G8FBaseFaceMapS_1001": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "G8FBaseFaceMapS_1001.jpg"
+  },
+  "G8FBaseLegsMapB_1003": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "G8FBaseLegsMapB_1003.jpg"
+  },
+  "G8FBaseLegsMapS_1003": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "G8FBaseLegsMapS_1003.jpg"
+  },
+  "G8FBaseMouthMapB_1005": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "G8FBaseMouthMapB_1005.jpg"
+  },
+  "G8FBaseMouthMapD_1005": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "G8FBaseMouthMapD_1005.jpg"
+  },
+  "G8FBaseTorsoMapB_1002": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "G8FBaseTorsoMapB_1002.jpg"
+  },
+  "G8FBaseTorsoMapS_1002": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "G8FBaseTorsoMapS_1002.jpg"
+  },
+  "GoldenPalace_Color": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "GoldenPalace_Color.jpg"
+  },
+  "GoldenPalace_Displacement": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "GoldenPalace_Displacement.jpg"
+  },
+  "GoldenPalace_NormalMap": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "GoldenPalace_NormalMap.jpg"
+  },
+  "GoldenPalace_Specularity": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "GoldenPalace_Specularity.jpg"
+  },
+  "GoldenPalace_Translucency": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "GoldenPalace_Translucency.jpg"
+  },
+  "GoldenPalace_Trasparency": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "GoldenPalace_Trasparency.jpg"
+  },
+  "GoldenPalace_WetMap": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "GoldenPalace_WetMap.jpg"
+  },
+  "Hair_Color": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Hair_Color.png"
+  },
+  "Hair_Opacity": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Hair_Opacity.jpg"
+  },
+  "Legs": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Legs.png"
+  },
+  "LegsN": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "LegsN.png"
+  },
+  "Outfit_BaseColor": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Outfit_BaseColor.png"
+  },
+  "Outfit_Opacity": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Outfit_Opacity.png"
+  },
+  "Render Result": {
+   "size": [
+    0,
+    0
+   ],
+   "filepath": ""
+  },
+  "STMap_Default.exr": {
+   "size": [
+    3840,
+    2160
+   ],
+   "filepath": "STMap_Default.exr"
+  },
+  "Sword_BaseColor": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Sword_BaseColor.png"
+  },
+  "Tail": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Tail.png"
+  },
+  "Torso_2": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Torso 2.png"
+  },
+  "TorsoN": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "TorsoN.png"
+  },
+  "Viewer Node": {
+   "size": [
+    256,
+    256
+   ],
+   "filepath": ""
+  },
+  "Viewer Node.001": {
+   "size": [
+    256,
+    256
+   ],
+   "filepath": ""
+  },
+  "\u0410\u0434\u0438\u043a 3 \u043f\u043e\u043b\u043e\u0441\u043a\u0438": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "\u0410\u0434\u0438\u043a 3 \u043f\u043e\u043b\u043e\u0441\u043a\u0438.png"
+  }
+ },
+ "excluded_meshes": [],
+ "glb_bytes": 505265472,
+ "preset": "XXXSL locked no-loss glTF export preset"
+}

@@ -1,0 +1,65 @@
+{
+ "file": "work/out/malevola.glb",
+ "failures": [],
+ "warnings": [],
+ "bytes": 505265472,
+ "joints": 731,
+ "max_joint_depth": 26,
+ "morph_targets": 670,
+ "morphs_by_mesh": {
+  "Genesis8_1Female": 535,
+  "Tiny Eye 1.003": 14,
+  "Tiny Eye 1.001": 14,
+  "Genesis8_1FemaleEyelashes": 51,
+  "Hairs_10892": 1,
+  "Heels_4011": 0,
+  "Hair 1_23424": 0,
+  "EyebrowFibers.001": 2,
+  "Outfits_27775.001": 2,
+  "Outfits_27775": 2,
+  "Female 8_1 Tear": 49
+ },
+ "meshes": 11,
+ "source": {
+  "bones": 731,
+  "shape_keys": 670,
+  "format": "standard-inventory"
+ },
+ "textures": {
+  "images": 22,
+  "textures": 41,
+  "materials": 24,
+  "materials_with_basecolor": 17,
+  "referenced_images": 22,
+  "stub_images": [],
+  "status": "CHECKED",
+  "source_images": 18,
+  "blend_partners": [
+   "g8fbasearmsmaps_udim",
+   "g8fbasefacemaps_udim",
+   "g8fbaselegsmaps_udim",
+   "g8fbasetorsomaps_udim"
+  ],
+  "solid_color_materials": [
+   "eyebrows_primary-1",
+   "eyebrows_secondary-1",
+   "hairs1-1",
+   "hairs2-1",
+   "tear-1",
+   "tiny iris 1.3 (simple blackout)",
+   "tiny sclera 1.3 (simple blackout)"
+  ]
+ },
+ "grey_materials": [],
+ "skin_color_primitives": [],
+ "material_none_primitives": [],
+ "duplicate_hair": {},
+ "validator": {
+  "ran": true,
+  "errors": 0,
+  "warnings": 24,
+  "infos": 259,
+  "messages": []
+ },
+ "verdict": "PASS"
+}

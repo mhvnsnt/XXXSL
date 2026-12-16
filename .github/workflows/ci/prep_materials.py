@@ -3457,6 +3457,23 @@ GROUP_COLOR_INPUT_RE = re.compile(
     r"color|diffuse|base|eye|sclera|iris|tint", re.I)
 
 
+# FIX 79 (Tifa export #89): 'Tifa Eyes' census tree is
+# OUTPUT_MATERIAL + BSDF_TRANSPARENT only (688 faces on
+# Tifa Body; separate textured Tifa_Eyes object carries
+# the real eyes). A Transparent BSDF alone is authored
+# full transparency -- an invisible shell slot -- but no
+# Principled/maps + diffuse_color flat 0.8 grey hit the
+# FIX 20 FAIL. Carry it as Principled alpha 0 BLEND;
+# any other shader node in the tree is NOT this class.
+def transparent_only_tree(node_types):
+    """Pure (FIX 79): True iff the tree (node type names,
+    or census dict) is only OUTPUT_MATERIAL +
+    BSDF_TRANSPARENT, with a Transparent present."""
+    types = set(node_types or [])
+    return "BSDF_TRANSPARENT" in types and \
+        types <= {"OUTPUT_MATERIAL", "BSDF_TRANSPARENT"}
+
+
 def solid_color_decision(name, shader_colors):
     """Pure (FIX 72): shader_colors = [(node_type, rgba)]
     authored solid colors found in the tree/groups.
@@ -4357,6 +4374,37 @@ def repair_material(mat, report, used=True, faces=None):
             print("PREP-EYE61 %s: authored alpha %r shell "
                   "Principled BLEND (FIX 61)"
                   % (mat.name, _alpha))
+            principleds = [pr]
+        elif transparent_only_tree(
+                [n.type for n in tree.nodes]):
+            # FIX 79: Transparent-BSDF-only tree (Tifa Eyes
+            # export #89 census OUTPUT+BSDF_TRANSPARENT) =
+            # authored invisible shell; exporter fallback
+            # flat 0.8 grey FAILed FIX 20. Principled white
+            # alpha 0 BLEND, diffuse_color synced alpha 0
+            # so no fallback resurrects grey/opaque.
+            pr = tree.nodes.new("ShaderNodeBsdfPrincipled")
+            pr.label = "XXXSL prep transparent only (FIX 79)"
+            pr.inputs["Base Color"].default_value = (
+                1.0, 1.0, 1.0, 1.0)
+            pr.inputs["Alpha"].default_value = 0.0
+            pr.inputs["Roughness"].default_value = 0.05
+            pr.inputs["Metallic"].default_value = 0.0
+            mat.diffuse_color = (1.0, 1.0, 1.0, 0.0)
+            if hasattr(mat, "blend_method"):
+                try:
+                    mat.blend_method = "BLEND"
+                except Exception:  # noqa: BLE001
+                    pass
+            ensure_output_wiring(mat.name, tree, [pr], entry)
+            entry["repairs"].append(
+                "transparent only: OUTPUT+BSDF_TRANSPARENT "
+                "tree, no Principled/maps -> Principled "
+                "white alpha=0 BLEND, diffuse_color alpha "
+                "0 synced (FIX 79)")
+            print("PREP-TRANSPARENT79 %s: transparent-only "
+                  "tree -> Principled alpha 0 BLEND (FIX 79)"
+                  % mat.name)
             principleds = [pr]
         elif solid_color_decision(
                 mat.name,

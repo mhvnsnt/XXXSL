@@ -3573,7 +3573,8 @@ CONTROL_MESH_RE = re.compile(
 
 
 def proxy_removal_reason(name, hide_render, slot_names,
-                         faces, slot_info=None):
+                         faces, slot_info=None,
+                         in_view_layer=True):
     """Pure (FIX 33, narrowing FIX 32; FIX 34 hidden
     overlay): why a mesh object must not export, or None
     to keep. Solo #16 skin CLEAN proved the overlay was
@@ -3603,6 +3604,21 @@ def proxy_removal_reason(name, hide_render, slot_names,
         if CONTROL_MESH_RE.search(name or ""):
             return ("material-None rig control shape "
                     "(FIX 36)")
+        # FIX 98 (Lara export #113): 19 MATERIAL NONE
+        # primitives were exactly the maker-excluded
+        # collection meshes (Mesh_1.004...Mesh_11.002,
+        # genesis 8 female mesh-div1) -- generic names,
+        # hide_render=False, no material at all, so FIX 92
+        # wardrobe tagging (materialed only) skipped them
+        # and the exporter gathered every collection.
+        # Maker-excluded + material-None is not wardrobe
+        # (nothing fitted to show, renders default-white):
+        # remove working copy. Materialed excluded keeps
+        # (FIX 92); visible material-None keeps and still
+        # fails the gate loud -- no loosening.
+        if not in_view_layer:
+            return ("maker-excluded+material-None "
+                    "(FIX 98)")
         if hide_render:
             return "hide_render+material-None"
         if PROXY_MESH_RE.search(name or ""):
@@ -4277,6 +4293,9 @@ def remove_hidden_proxy_meshes(report):
     report["proxy_meshes_removed"] = []
     kept = 0
     kept_hidden_materialed = []
+    # FIX 98: maker-excluded (not in view layer) census.
+    _vl98 = view_layer_names(
+        bpy.context.view_layer.objects)  # FIX 93
     for ob in list(bpy.data.objects):
         if getattr(ob, "type", "") != "MESH":
             continue
@@ -4288,7 +4307,8 @@ def remove_hidden_proxy_meshes(report):
         faces = len(ob.data.polygons)
         reason = proxy_removal_reason(
             ob.name, bool(ob.hide_render), slot_names,
-            faces, slot_info)
+            faces, slot_info,
+            in_view_layer=ob.name in _vl98)
         if reason is None:
             kept += 1
             if ob.hide_render and any(slot_names):

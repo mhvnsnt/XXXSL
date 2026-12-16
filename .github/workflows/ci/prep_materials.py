@@ -676,6 +676,15 @@ ALPHA_OK_RE = re.compile(
     r"hair|lash|brow|lace|stocking|tear|eyemoisture|"
     r"transparent|glass|lens|glasses|veil|sheer|net|mesh",
     re.I)
+# FIX 64 (Karlach solo #38): gate-exempt alpha classes ONLY.
+# Generic mesh/net/glasses/lens are NOT exempt when the name
+# also carries a skin token: 'HUM_F_ARM_DrowLeather_C_Body_
+# Mesh_0-1' matched alpha-ok via 'mesh', so diffuse alpha was
+# wired and skin exported BLEND; defect gate (correctly)
+# failed it. Skin token beats generic alpha words.
+ALPHA_HARD_OK_RE = re.compile(
+    r"hair|lash|brow|lace|stocking|tear|eyemoisture|"
+    r"transparent|glass|veil|sheer", re.I)
 SKIN_RE = re.compile(
     r"body|head|arms?|legs?|skin|genitals?|genitalia|mouth|scalp|"
     r"hands?|feet|face|neck|torso", re.I)
@@ -686,13 +695,45 @@ def alpha_ok_material(name):
     export alpha. Skin/body/head/arm materials may NOT: their
     diffuse texture alpha channel is maker data (mask/rough),
     not opacity. Wiring it to Principled Alpha exported skin
-    as BLEND and solo frames showed mottled white patches."""
-    return bool(ALPHA_OK_RE.search(str(name or "")))
+    as BLEND and solo frames showed mottled white patches.
+    FIX 64: hard alpha class always ok; generic mesh/net/
+    glasses/lens ok only with NO skin token in the name."""
+    n = str(name or "")
+    if ALPHA_HARD_OK_RE.search(n):
+        return True
+    if SKIN_RE.search(n):
+        return False
+    return bool(ALPHA_OK_RE.search(n))
 
 
 def skin_material(name):
     return bool(SKIN_RE.search(str(name or ""))) and \
         not alpha_ok_material(name)
+
+
+def apply_skin_opaque(mat, entry):
+    """FIX 64: skin material render settings forced opaque
+    (working copy): blend_method OPAQUE / surface render
+    DITHERED where present, so authored BLEND settings cannot
+    re-export alphaMode=BLEND after alpha unlink. Loud."""
+    if not skin_material(getattr(mat, "name", "")):
+        return
+    for attr, val in (("blend_method", "OPAQUE"),
+                      ("surface_render_method", "DITHERED")):
+        if hasattr(mat, attr):
+            try:
+                old = getattr(mat, attr)
+                if old != val:
+                    setattr(mat, attr, val)
+                    entry["repairs"].append(
+                        "Alpha: skin %s %r -> %r opaque "
+                        "(FIX 64)" % (attr, old, val))
+                    print("PREP-SKIN64 %s %s %r -> %r"
+                          % (mat.name, attr, old, val))
+            except Exception:  # noqa: BLE001 - loud below
+                entry["repairs"].append(
+                    "WARNING skin %s could not set %r "
+                    "(FIX 64)" % (attr, val))
 
 
 def should_wire_diffuse_alpha(name):
@@ -3316,6 +3357,7 @@ def repair_material(mat, report, used=True, faces=None):
              "used_by_mesh_slots": bool(used), "faces": faces,
              "slots": []}
     if not mat.use_nodes or mat.node_tree is None:
+        apply_skin_opaque(mat, entry)  # FIX 64
         entry["note"] = "no node tree; left as authored"
         print("PREP-SLOTS %s: no node tree" % mat.name)
         report["materials"].append(entry)
@@ -3835,6 +3877,7 @@ def repair_material(mat, report, used=True, faces=None):
         apply_alpha_mask(mat, principleds, entry)
         apply_grey_fix(mat, principleds, entry,
                        report.setdefault("grey_failures", []))
+    apply_skin_opaque(mat, entry)  # FIX 64
     # Run #11 census stamp: proven no-diffuse-source materials
     # (bra/lingerie/eyebrow class) carry evidence into the
     # inventory so the gate passes solid/alpha-only by design

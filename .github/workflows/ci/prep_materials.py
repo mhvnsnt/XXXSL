@@ -712,6 +712,23 @@ def alpha_mask_material(name):
     return bool(ALPHA_MASK_RE.search(str(name or "")))
 
 
+def mask_scalar_snap(value):
+    """Pure (FIX 75, Malevola solo #49): unlinked Alpha scalar
+    on a hair/lash/brow material has no texture alpha for the
+    Math ROUND node; a fractional scalar (e.g. FIX 61 shell
+    authored diffuse alpha) exports alphaMode=BLEND and the
+    defect gate FAILs it. MASK cutoff 0.5 semantics on a
+    scalar = snap to 0.0/1.0 (half up). Returns snapped
+    float, or None when already 0/1 or not a number."""
+    try:
+        v = float(value)
+    except (TypeError, ValueError):
+        return None
+    if v <= 0.0 or v >= 1.0:
+        return None
+    return 1.0 if v >= 0.5 else 0.0
+
+
 ALPHA_OK_RE = re.compile(
     r"hair|lash|brow|lace|stocking|tear|eyemoisture|"
     r"transparent|glass|lens|glasses|veil|sheer|net|mesh",
@@ -2300,7 +2317,7 @@ def apply_alpha_mask(mat, principleds, entry):
     BLEND. Idempotent: an existing ROUND stays."""
     if not alpha_mask_material(mat.name):
         return
-    tree = mat.node_tree
+    tree = getattr(mat, "node_tree", None)  # FIX 75
     for pr in principleds:
         if "Alpha" not in pr.inputs:
             continue
@@ -2318,9 +2335,25 @@ def apply_alpha_mask(mat, principleds, entry):
                     "Alpha: wired diffuse texture alpha "
                     "(hair/lash/brow MASK prep, solo #1)")
             else:
-                entry["repairs"].append(
-                    "Alpha: no alpha source to mask; left "
-                    "as authored (solo #1)")
+                # FIX 75: fractional unlinked scalar exports
+                # BLEND (Malevola brows solo #49); snap it
+                # with MASK cutoff semantics, loud.
+                _snap = mask_scalar_snap(
+                    getattr(inp, "default_value", None))
+                if _snap is not None:
+                    entry["repairs"].append(
+                        "Alpha: no alpha source; scalar %r "
+                        "snapped to %r MASK cutoff 0.5 "
+                        "(FIX 75, never BLEND)"
+                        % (inp.default_value, _snap))
+                    print("PREP-MASK75 %s Alpha scalar %r "
+                          "-> %r" % (mat.name,
+                                     inp.default_value, _snap))
+                    inp.default_value = _snap
+                else:
+                    entry["repairs"].append(
+                        "Alpha: no alpha source to mask; "
+                        "scalar already 0/1 (solo #1)")
                 continue
         src = inp.links[0].from_socket
         if src.node.type == "MATH" and \
@@ -2335,12 +2368,32 @@ def apply_alpha_mask(mat, principleds, entry):
             "Alpha: Math ROUND inserted before Principled "
             "Alpha -> glTF alphaMode=MASK cutoff 0.5, "
             "never BLEND (solo #1)")
-    # Older Blender material settings, where present.
-    if hasattr(mat, "blend_method"):
-        try:
-            mat.blend_method = "CLIP"
-        except Exception:  # noqa: BLE001 - node route is law
-            pass
+    # Material render settings, where present. FIX 75:
+    # Blender 5 surface_render_method BLENDED also exports
+    # BLEND; DITHERED is the MASK-side setting (FIX 64 skin
+    # opaque uses the same attr). No Principled at all:
+    # diffuse_color alpha is the exporter alpha source, so
+    # snap it with the same cutoff semantics.
+    if not principleds:
+        dc = getattr(mat, "diffuse_color", None)
+        if dc is not None and len(dc) >= 4:
+            _snap = mask_scalar_snap(dc[3])
+            if _snap is not None:
+                mat.diffuse_color = (dc[0], dc[1], dc[2],
+                                     _snap)
+                entry["repairs"].append(
+                    "Alpha: no Principled; diffuse_color "
+                    "alpha %r snapped to %r MASK cutoff "
+                    "0.5 (FIX 75)" % (dc[3], _snap))
+                print("PREP-MASK75 %s diffuse alpha %r "
+                      "-> %r" % (mat.name, dc[3], _snap))
+    for attr, val in (("blend_method", "CLIP"),
+                      ("surface_render_method", "DITHERED")):
+        if hasattr(mat, attr):
+            try:
+                setattr(mat, attr, val)
+            except Exception:  # noqa: BLE001
+                pass
     if hasattr(mat, "alpha_threshold"):
         try:
             mat.alpha_threshold = 0.5
@@ -3871,6 +3924,7 @@ def repair_material(mat, report, used=True, faces=None):
              "slots": []}
     if not mat.use_nodes or mat.node_tree is None:
         apply_skin_opaque(mat, entry)  # FIX 64
+        apply_alpha_mask(mat, [], entry)  # FIX 75
         entry["note"] = "no node tree; left as authored"
         print("PREP-SLOTS %s: no node tree" % mat.name)
         report["materials"].append(entry)
@@ -4142,6 +4196,7 @@ def repair_material(mat, report, used=True, faces=None):
                 "NOT invented (run #8 guard)"
                 % {n: classify_map_role(n)
                    for n in wirable_names})
+            apply_alpha_mask(mat, [], entry)  # FIX 75
             entry["slots"] = slot_report(mat, [])
             report["materials"].append(entry)
             for line in entry["repairs"]:

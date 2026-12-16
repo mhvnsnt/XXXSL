@@ -429,6 +429,18 @@ jobs:
             "$MODELS/manifests/${GIRL}.source.json" \
             "$MODELS/manifests/${GIRL}.gate.json"
           git status --short
+          # FIX77-NOTHING-TO-COMMIT-BEGIN
+          # Export #86: gate PASS + chunked, but chunk set +
+          # manifests identical to main (idempotent re-export)
+          # -> git commit exited 1 "nothing added to commit"
+          # and failed the run. Identical = already landed =
+          # success; only staged chunk/manifest paths count,
+          # untracked work/ + validator mode noise ignored.
+          if git diff --cached --quiet; then
+            echo "FIX77 chunk set + manifests identical to main; nothing to commit, export already landed"
+            exit 0
+          fi
+          # FIX77-NOTHING-TO-COMMIT-END
           git commit -m "XXXSL export ${GIRL}: gate PASS chunk set + manifests (Actions)"
           # Sweep/other lanes land on main constantly (run #16: gate
           # PASS, chunked, push rejected non-fast-forward). This is a

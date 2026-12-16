@@ -3513,7 +3513,7 @@ SOLID_SHADER_TYPES = ("BSDF_DIFFUSE", "BSDF_PRINCIPLED",
 # read Diffuse/Emission/RGB. Collect those too. Glass/
 # Transparent colors excluded (shell class, FIX 61/68).
 GROUP_COLOR_INPUT_RE = re.compile(
-    r"color|diffuse|base|eye|sclera|iris|tint", re.I)
+    r"colou?r|diffuse|base|eye|sclera|iris|tint", re.I)
 
 
 # FIX 79 (Tifa export #89): 'Tifa Eyes' census tree is
@@ -3599,6 +3599,90 @@ def hidden_wardrobe_plan(objects):
     return {"families": sorted(fams),
             "keeper_family": keep,
             "keeper": sorted(fams[keep]),
+            "delete": delete}
+
+
+# FIX 85 (Millie export #97): visible Default outfit +
+# 27 hidden alternate wardrobe meshes (Alt/Beach/Comfy/
+# Cowgirl/Nun/Witch/Winter, no ' - ' families so FIX 80
+# never fired) + hidden duplicate face/mouth. Exporter
+# gathers hidden meshes, so alternates stack on the
+# default and their materials gate (Material.007 flat
+# grey on hidden Nun Suit). Also 'Tiny Iris 1.3 (Style
+# Light Blue)' procedural group: authored input named
+# 'Colour' (British) missed GROUP_COLOR_INPUT_RE.
+def hidden_alternate_plan(objects):
+    """Pure (FIX 85): visible outfit present + >=4 hidden
+    outfit/accessory meshes -> delete the hidden
+    alternates (working copy). Plus hidden body-part
+    duplicates whose every faced slot material also sits
+    on a visible mesh. objects: [{name, hide_render,
+    faces, slots, faced_slots?}]. No visible outfit ->
+    wardrobe part untouched (Shadowheart/Tifa class,
+    FIX 80 owns it); body/hair/eye/lash/brow/tear names
+    never wardrobe-delete."""
+    exempt_re = re.compile(
+        r"hair|body|skin|face|eye|teeth|tongue|lash|brow|"
+        r"tear|mouth|head", re.I)
+    outfit_re = re.compile(
+        r"dress|skirt|top|bra|panty|panties|teddy|bikini|"
+        r"bottom|suit|lingerie|swimsuit|outfit|cloth|"
+        r"armor|jacket|pants|jeans|stocking|sock|glove|"
+        r"boot|shoe|sweater|shirt|shorts|hat|glasses|"
+        r"heel|sandal|sneaker|monokini|puffer|crop|"
+        r"broom|piercing|choker|chocker|underwear", re.I)
+    dup_re = re.compile(r"face|mouth|brow|head|body", re.I)
+    visible_outfit = []
+    visible_mats = set()
+    visible_names = []
+    hidden_outfit = []
+    hidden_dup = []
+    for o in objects or []:
+        name = str(o.get("name") or "")
+        if not o.get("faces"):
+            continue
+        slots = [s for s in (o.get("slots") or []) if s]
+        if not slots:
+            continue
+        faced = [s for s in
+                 (o.get("faced_slots") or slots) if s]
+        if not o.get("hide_render"):
+            visible_mats.update(faced)
+            visible_names.append(name.lower())
+            if not exempt_re.search(name) and \
+                    outfit_re.search(name):
+                visible_outfit.append(name)
+    for o in objects or []:
+        name = str(o.get("name") or "")
+        if not o.get("hide_render") or not o.get("faces"):
+            continue
+        slots = [s for s in (o.get("slots") or []) if s]
+        if not slots:
+            continue
+        faced = [s for s in
+                 (o.get("faced_slots") or slots) if s]
+        tokens = [t for t in
+                  ("face", "mouth", "brow", "head")
+                  if t in name.lower()]
+        name_dup = bool(tokens) and any(
+            t in vn for t in tokens
+            for vn in visible_names)
+        if dup_re.search(name) and faced and \
+                (all(s in visible_mats for s in faced)
+                 or name_dup):
+            hidden_dup.append(name)
+        elif not exempt_re.search(name) and \
+                outfit_re.search(name):
+            hidden_outfit.append(name)
+    wardrobe = sorted(hidden_outfit) \
+        if visible_outfit and len(hidden_outfit) >= 4 \
+        else []
+    delete = sorted(set(wardrobe) | set(hidden_dup))
+    if not delete:
+        return None
+    return {"visible_outfit": sorted(visible_outfit),
+            "wardrobe_delete": wardrobe,
+            "duplicate_delete": sorted(hidden_dup),
             "delete": delete}
 
 
@@ -6451,12 +6535,20 @@ def main(argv):
     # 50 hidden outfit meshes / 16 families, no visible
     # outfit) -> bikini keeper only; zero-face rig
     # controls deleted. Before census/grey/giant.
+    def _faced_slots(ob):
+        names = [getattr(sl.material, "name", None)
+                 for sl in ob.material_slots]
+        used = {p.material_index
+                for p in ob.data.polygons}
+        return [names[i] for i in sorted(used)
+                if i < len(names) and names[i]]
     _wardrobe_objs = [
         {"name": ob.name,
          "hide_render": bool(ob.hide_render),
          "faces": len(ob.data.polygons),
          "slots": [getattr(sl.material, "name", None)
-                   for sl in ob.material_slots]}
+                   for sl in ob.material_slots],
+         "faced_slots": _faced_slots(ob)}
         for ob in bpy.data.objects if ob.type == "MESH"]
     wardrobe_plan = hidden_wardrobe_plan(_wardrobe_objs)
     report["hidden_wardrobe"] = wardrobe_plan
@@ -6485,6 +6577,35 @@ def main(argv):
             print("PREP-WARDROBE80 %r object DELETED "
                   "from working copy (hidden wardrobe "
                   "family; children reparented %s; "
+                  "source untouched)" % (name, children))
+    # FIX 85: hidden alternate wardrobe beside a visible
+    # default outfit + hidden duplicate face/mouth.
+    alt_plan = hidden_alternate_plan(_wardrobe_objs)
+    report["hidden_alternate"] = alt_plan
+    if alt_plan:
+        print("PREP-WARDROBE85 census visible_outfit=%s "
+              "wardrobe_delete=%d duplicate_delete=%s "
+              "(FIX 85)"
+              % (alt_plan["visible_outfit"],
+                 len(alt_plan["wardrobe_delete"]),
+                 alt_plan["duplicate_delete"]))
+        for name in alt_plan["delete"]:
+            if name not in bpy.data.objects:
+                continue
+            ob = bpy.data.objects[name]
+            children = [c.name for c in ob.children]
+            for child in list(ob.children):
+                mw = child.matrix_world.copy()
+                child.parent = None
+                child.matrix_world = mw
+            try:
+                ob.data.use_fake_user = True
+            except Exception:  # noqa: BLE001
+                pass
+            bpy.data.objects.remove(ob, do_unlink=True)
+            print("PREP-WARDROBE85 %r object DELETED "
+                  "from working copy (hidden alternate/"
+                  "duplicate; children reparented %s; "
                   "source untouched)" % (name, children))
     control_plan = zero_face_control_plan(
         [{"name": ob.name,

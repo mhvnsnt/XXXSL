@@ -1,0 +1,199 @@
+# fetch-pack — XXXSL fetch one archive pack from a URL and commit
+# its chunk set to the repo, nothing else (FIX 99, 2026-12-16).
+#
+# Why: Lara ROTR textures part 2 (1.75 GB MediaFire). Export
+# #111 fetched it via FIX 96 but gate FAILed, and FIX 96 only
+# commits the pack chunk set with a gate-PASS export -- so the
+# pack never landed. #112/#114 then 403'd: MediaFire direct
+# links are signed/short-lived and expire during upload/trigger
+# delay. This workflow decouples fetch from export: trigger it
+# immediately with a fresh direct link (or the MediaFire page),
+# it downloads + verifies (size/SHA when given, archive magic,
+# full unpack check >0 files), chunks 20 MB parts + MANIFEST
+# into source_chunks/downloads_backup/<name>.parts and commits
+# that alone. Later exports pass textures_parts_6 + the recorded
+# SHA and never touch MediaFire again.
+#
+# Never overwrites: if the chunk set already exists in the repo
+# with a different SHA, loud FAIL. Same SHA = already landed,
+# exit 0. Push races: fetch + cherry-pick retry x5, never force.
+#
+# Upload map (parent, browser): this file -> .github/workflows/
+# fetch-pack.yml (ci/fetch_url_pack.py + ci/chunk_glb.py +
+# ci/extract_rar.sh already in repo from FIX 96/57).
+name: fetch-pack
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Archive URL: MediaFire file page or direct https .zip/.rar/.7z (fresh direct link -- they expire fast)"
+        required: true
+        type: string
+      name:
+        description: "Archive filename, e.g. survivor_laracroft_custombody_outfit_rotr_textures_blender_v4.1_part2.rar"
+        required: true
+        type: string
+      sha256:
+        description: "Expected SHA-256 (blank = computed + recorded in MANIFEST/log)"
+        required: false
+        type: string
+        default: ""
+      size:
+        description: "Expected byte size (blank = any non-empty)"
+        required: false
+        type: string
+        default: ""
+      dest_dir:
+        description: "Repo dir for the chunk set"
+        required: false
+        type: string
+        default: "source_chunks/downloads_backup"
+      commit_output:
+        description: "Commit chunk set back to main"
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: export-girl
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      PACK_URL: ${{ inputs.url }}
+      PACK_NAME: ${{ inputs.name }}
+      PACK_SHA256: ${{ inputs.sha256 }}
+      PACK_SIZE: ${{ inputs.size }}
+      DEST_DIR: ${{ inputs.dest_dir }}
+    steps:
+      - name: Sparse checkout (ci helpers + existing chunk set only)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            .github/workflows
+            ${{ inputs.dest_dir }}/${{ inputs.name }}.parts
+          sparse-checkout-cone-mode: false
+
+      - name: Fetch + verify archive (FIX 96 helper)
+        run: |
+          set -euo pipefail
+          free -h; df -h .
+          case "$PACK_NAME" in
+            */*|*..*) echo "FAIL: name must be a bare filename: $PACK_NAME"; exit 3 ;;
+          esac
+          case "$DEST_DIR" in
+            source_chunks/*) ;;
+            *) echo "FAIL: dest_dir must live under source_chunks/: $DEST_DIR"; exit 3 ;;
+          esac
+          mkdir -p work/downloads work/logs
+          python3 .github/workflows/ci/fetch_url_pack.py \
+            --url "$PACK_URL" --out-dir work/downloads \
+            --name "$PACK_NAME" \
+            --sha256 "${PACK_SHA256:-}" \
+            --size "${PACK_SIZE:-}" \
+            --report work/logs/fetch-pack.json \
+            2>&1 | tee work/logs/fetch-pack.log
+          cat work/logs/fetch-pack.json
+          SHA="$(python3 -c 'import json; print(json.load(open("work/logs/fetch-pack.json"))["sha256"])')"
+          SIZE="$(python3 -c 'import json; print(json.load(open("work/logs/fetch-pack.json"))["size"])')"
+          echo "FETCHED_SHA256=$SHA" >> "$GITHUB_ENV"
+          echo "FETCHED_SIZE=$SIZE" >> "$GITHUB_ENV"
+          echo "FIX99 fetched $PACK_NAME $SIZE B sha256 $SHA"
+          echo "### fetch-pack $PACK_NAME" >> "$GITHUB_STEP_SUMMARY"
+          echo "- size: $SIZE B" >> "$GITHUB_STEP_SUMMARY"
+          echo "- sha256: \`$SHA\`" >> "$GITHUB_STEP_SUMMARY"
+          echo "- chunk set: \`$DEST_DIR/$PACK_NAME.parts\`" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Unpack check (archive readable, >0 files)
+        run: |
+          set -euo pipefail
+          ARCHIVE="work/downloads/$PACK_NAME"
+          mkdir -p work/unpack_check
+          case "$(printf '%s' "$PACK_NAME" | tr '[:upper:]' '[:lower:]')" in
+            *.zip) unzip -q -o "$ARCHIVE" -d work/unpack_check ;;
+            *.rar|*.7z) bash .github/workflows/ci/extract_rar.sh \
+                     "$ARCHIVE" work/unpack_check fetchpack ;;
+            *) echo "FAIL: unsupported archive extension in $PACK_NAME"; exit 3 ;;
+          esac
+          COUNT="$(find work/unpack_check -type f | wc -l)"
+          echo "FIX99 unpack check: $COUNT files"
+          [ "$COUNT" -gt 0 ] || { echo "FAIL: archive unpacked zero files"; exit 3; }
+          rm -rf work/unpack_check
+
+      - name: Chunk into repo layout (never overwrite different SHA)
+        run: |
+          set -euo pipefail
+          DEST="$DEST_DIR/${PACK_NAME}.parts"
+          echo "DEST=$DEST" >> "$GITHUB_ENV"
+          if [ -f "$DEST/MANIFEST.json" ]; then
+            EXISTING="$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["sha256"])' "$DEST/MANIFEST.json")"
+            echo "existing chunk set sha256: $EXISTING (fetched $FETCHED_SHA256)"
+            if [ "$EXISTING" = "$FETCHED_SHA256" ]; then
+              echo "FIX99 chunk set already landed identical; nothing to chunk/commit"
+              echo "ALREADY_LANDED=1" >> "$GITHUB_ENV"
+              exit 0
+            fi
+            echo "FAIL: $DEST already exists with different SHA; refusing to overwrite"
+            exit 3
+          fi
+          python3 .github/workflows/ci/chunk_glb.py \
+            "work/downloads/$PACK_NAME" "$DEST" "downloads/$PACK_NAME"
+          ls -la "$DEST" | head -n 20
+
+      - name: Upload log artifact (always)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fetch-pack-logs
+          path: work/logs/**
+          if-no-files-found: warn
+          retention-days: 30
+
+      - name: Commit chunk set to main
+        if: inputs.commit_output && env.ALREADY_LANDED != '1'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f --sparse "$DEST"
+          git status --short
+          if git diff --cached --quiet; then
+            echo "FIX99 chunk set identical to main; already landed"
+            exit 0
+          fi
+          git commit -m "XXXSL fetch-pack ${PACK_NAME}: chunk set sha256 ${FETCHED_SHA256} (Actions)"
+          COMMIT="$(git rev-parse HEAD)"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            REMOTE="$(git rev-parse FETCH_HEAD)"
+            echo "push attempt $attempt: local $COMMIT remote main $REMOTE"
+            if git merge-base --is-ancestor "$REMOTE" HEAD 2>/dev/null; then
+              echo "remote main already ancestor of HEAD"
+            else
+              git checkout -B fetch-pack-push "$REMOTE"
+              if ! git cherry-pick "$COMMIT"; then
+                git cherry-pick --abort || true
+                echo "FAIL: cherry-pick onto origin/main conflicted; refusing to force"
+                git status --short || true
+                exit 3
+              fi
+              COMMIT="$(git rev-parse HEAD)"
+              echo "cherry-picked onto origin/main: $COMMIT"
+            fi
+            if git push origin HEAD:main; then
+              echo "pushed chunk set to main on attempt $attempt"
+              exit 0
+            fi
+            echo "push rejected on attempt $attempt; retrying"
+            sleep 5
+          done
+          echo "FAIL: push to main rejected after 5 fetch/cherry-pick attempts"
+          exit 3

@@ -700,11 +700,6 @@
    "verts": 1896,
    "exportable": true
   },
-  "Karlach Greataxe": {
-   "shape_keys": 0,
-   "verts": 922,
-   "exportable": true
-  },
   "Karlach Hair Mesh": {
    "shape_keys": 0,
    "verts": 42841,
@@ -1125,46 +1120,6 @@
    ],
    "faces": 2155
   },
-  "Handle-1": {
-   "image": "Greataxe_D",
-   "normal": "Greataxe_N",
-   "alpha": null,
-   "images": [
-    "Greataxe_D",
-    "Greataxe_N"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "Greataxe_D",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "Greataxe_B",
-    "Greataxe_D",
-    "Greataxe_N"
-   ],
-   "faces": 32
-  },
-  "Metal-1": {
-   "image": "Greataxe_D",
-   "normal": "Greataxe_N",
-   "alpha": null,
-   "images": [
-    "Greataxe_D",
-    "Greataxe_M",
-    "Greataxe_N"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "Greataxe_D",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "Greataxe_B",
-    "Greataxe_D",
-    "Greataxe_M",
-    "Greataxe_N"
-   ],
-   "faces": 1550
-  },
   "DaniHairShader-2": {
    "image": "KLCH_D",
    "normal": null,
@@ -1246,14 +1201,14 @@
    "faces": 2820
   },
   "FACE": {
-   "image": "Panam_Detail_Face.png",
+   "image": "KarlachHead_D.001",
    "normal": null,
    "alpha": null,
    "images": [
-    "Panam_Detail_Face.png"
+    "KarlachHead_D.001"
    ],
    "blend_partners": [],
-   "diffuse_pick": "Panam_Detail_Face.png",
+   "diffuse_pick": "KarlachHead_D.001",
    "no_diffuse_source": false,
    "diffuse_evidence": null,
    "tree_images": [
@@ -3570,6 +3525,6 @@
   "GZM_ToeRev",
   "GZM_UpLid"
  ],
- "glb_bytes": 878466292,
+ "glb_bytes": 860604312,
  "preset": "XXXSL locked no-loss glTF export preset"
 }

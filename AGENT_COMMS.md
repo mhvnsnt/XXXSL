@@ -1310,3 +1310,7 @@ Megami textures rewired from master source build (yellow top/tan pants/brown gau
 
 ## 2026-12-15 physics playground cast renders
 56 captures (48 pwa Tier4 + Pantera/Mariposa + Quaternius six), 53 readable, Kasumi/Spooki/Poppy failed named in report. Sheets+individuals+REPORT in reports/3d-show-physics-playground-2026-12-15/. Kiriko/Kiriko_full byte-identical in source. Silvertongue parts only, no body. Board ~45%/~4% unchanged.
+
+
+## 2026-12-15 physics inventory landed
+- Physics playground character inventory (68 md/json: MASTER_INDEX, batchA/B/C sheets, summaries, raw inventory.json) landed at reports/physics-inventory-2026-12-15/. 51 characters inventoried, Megami final-combine-v2 tattoos+afro parsed separately. Quaternius/KayKit excluded; Tripo statues excluded from XXXSL per owner. Missing-original fetch list in MASTER_INDEX.md.

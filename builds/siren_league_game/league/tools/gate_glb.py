@@ -414,7 +414,27 @@ def source_reference(path):
            'excluded_meshes': []}
     if 'armatures' in m:  # export_girl_standard.py inventory
         ref['format'] = 'standard-inventory'
-        ref['bones'] = sum(a['bone_count'] for a in m['armatures'].values())
+        # FIX 86: count bones of armatures that actually
+        # skin an exportable mesh when the inventory
+        # carries that census (Millie MILLIE 99 skins
+        # nothing exported; RIG-MILLIE 925 -> joints 926).
+        # Excluded armatures NAMED, never silent. No
+        # census / none skinned -> strict sum-all (old
+        # inventories unchanged, no loosening).
+        _arms = m['armatures']
+        _skinned_arms = {
+            n: a for n, a in _arms.items()
+            if a.get('skinned_meshes')}
+        if _skinned_arms and any(
+                'skinned_meshes' in a for a in _arms.values()):
+            ref['bones'] = sum(a['bone_count']
+                               for a in _skinned_arms.values())
+            ref['excluded_armatures'] = sorted(
+                n for n in _arms if n not in _skinned_arms)
+        else:
+            ref['bones'] = sum(a['bone_count']
+                               for a in _arms.values())
+            ref['excluded_armatures'] = []
         # FIX 42: excluded-collection meshes (rig controls,
         # maker-excluded variants) are named in the inventory
         # and never gathered by the exporter; census only
@@ -653,6 +673,9 @@ def gate(path, source=None, do_validator=True, vreport=None):
         if ref.get('excluded_meshes'):
             result['source']['excluded_meshes'] = \
                 ref['excluded_meshes']
+        if ref.get('excluded_armatures'):
+            result['source']['excluded_armatures'] = \
+                ref['excluded_armatures']
         if ref['bones'] is not None and facts['joints'] < ref['bones']:
             result['failures'].append(
                 'BONES SHORT: %d joints < %d source bones'

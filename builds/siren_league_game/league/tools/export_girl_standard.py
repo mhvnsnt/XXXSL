@@ -69,9 +69,24 @@ for ob in bpy.data.objects:
         for b in ob.data.bones:
             bones[b.name] = b.parent.name if b.parent else None
             max_depth = max(max_depth, bone_depth(b))
+        # FIX 86: census whether this armature actually
+        # skins an exportable mesh (Millie: MILLIE 99-bone
+        # rig + RIG-MILLIE 925; skin joints 926, gate
+        # summed both = 1024 false BONES SHORT). Gate
+        # counts skinned armatures only, excluded named;
+        # old inventories keep strict sum-all.
+        _skinned = sorted(
+            m.name for m in bpy.data.objects
+            if m.type == 'MESH'
+            and m.name in _view_layer_names
+            and any(mod.type == 'ARMATURE'
+                    and mod.object is ob
+                    for mod in m.modifiers))
         inventory['armatures'][ob.name] = {
             'bone_count': len(bones), 'bone_parents': bones,
-            'max_depth': max_depth}
+            'max_depth': max_depth,
+            'exportable': ob.name in _view_layer_names,
+            'skinned_meshes': _skinned}
     elif ob.type == 'MESH':
         kb = ob.data.shape_keys.key_blocks if ob.data.shape_keys else []
         inventory['meshes'][ob.name] = {

@@ -89,6 +89,117 @@ def load_json(path):
     return j
 
 
+OUTFIT_RE = re.compile(
+    r"bra|dress|top|outfit|cloth|bikini|suit|skirt|pants|"
+    r"jacket|shirt|shorts|legging|underwear|panties|stocking", re.I)
+EYE_RE = re.compile(r"eye|iris|sclera|pupil|cornea", re.I)
+
+
+def outfit_stem(name):
+    """FIX 91/92: Bra/BraExtra rendering together on the
+    default is one garment stacked loose (Dimitrescu solo
+    #55). Preserved wardrobe alternates (default-off,
+    visibility false) are selectable pieces, not a stack.
+    Strip only duplicate markers, never part numbers."""
+    n = norm(name)
+    for suf in ("extra", "copy", "duplicate", "dup"):
+        if n.endswith(suf) and len(n) > len(suf):
+            n = n[:-len(suf)]
+    return n
+
+
+def clothing_eye_defects(girl, j, mesh_nodes):
+    """FIX 91/92 permanent checks (boss 2026-12-16, corrected:
+    everything the maker ships is kept as selectable fitted
+    wardrobe; only the fitted default renders by default,
+    alternates never stack loose on it and are never
+    deleted). Duplicate-stem outfit FAILs only when both
+    render on the default; wardrobe alternates stamped
+    default_on=false + KHR_node_visibility visible=false
+    are preserved pieces. Plus eye COLOR_0 / sclera-only."""
+    defects = []
+    nodes = j.get("nodes", [])
+    meshes = j.get("meshes", [])
+    mats = j.get("materials", [])
+    def default_renders(n):
+        # FIX 92: wardrobe alternate preserved in package,
+        # excluded from default render by visibility/extras.
+        visible = ((n.get("extensions") or {}).get(
+            "KHR_node_visibility") or {}).get("visible")
+        entry = (n.get("extras") or {}).get(
+            "xxxsl_wardrobe") or {}
+        if visible is False:
+            return False
+        if entry.get("role") == "alternate" and \
+                entry.get("default_on") is False:
+            return False
+        return True
+
+    rendering = []  # (node_name, mesh_dict)
+    for n in nodes:
+        if "mesh" in n and default_renders(n) and \
+                not is_hidden(girl, n.get("name") or ""):
+            rendering.append((n.get("name") or "",
+                              meshes[n["mesh"]]))
+    # Wardrobe preservation: manifest alternates must exist
+    # as GLB nodes, selectable, default-off. Missing =
+    # deletion loss; visible = stacks on fitted default.
+    src_p = os.path.join(MODELS, "manifests",
+                         girl + ".source.json")
+    if os.path.exists(src_p):
+        try:
+            wardrobe = json.load(open(src_p)).get(
+                "wardrobe") or {}
+        except Exception:
+            wardrobe = {}
+        by_name = {n.get("name"): n for n in nodes}
+        for name, entry in sorted(wardrobe.items()):
+            node = by_name.get(name)
+            if node is None:
+                defects.append(
+                    f"wardrobe '{name}' in manifest but no "
+                    f"GLB node -- alternate lost (FIX 92)")
+                continue
+            if entry.get("role") == "alternate" and \
+                    default_renders(node):
+                defects.append(
+                    f"wardrobe alternate '{name}' renders on "
+                    f"default -- must be default-off/selectable "
+                    f"(FIX 92)")
+    stems = {}
+    for name, _m in rendering:
+        if OUTFIT_RE.search(name):
+            stems.setdefault(outfit_stem(name), []).append(name)
+    for stem, names in sorted(stems.items()):
+        if len(names) > 1:
+            defects.append(
+                f"duplicate outfit '{stem}' renders stacked {names} "
+                f"-- clothing cannot fit seated doubled "
+                f"(FIX 91/92, Dimitrescu solo #55)")
+    sclera, iris_pupil = [], []
+    for name, mesh in rendering:
+        for prim in mesh.get("primitives", []):
+            mat = mats[prim["material"]] if "material" in prim \
+                and prim["material"] < len(mats) else {}
+            label = f"{name}/{mat.get('name') or '<unnamed>'}"
+            eye_class = EYE_RE.search(name) or EYE_RE.search(
+                mat.get("name") or "")
+            if eye_class and "COLOR_0" in prim.get("attributes", {}):
+                defects.append(
+                    f"eye primitive '{label}' carries COLOR_0 "
+                    f"-- vertex color multiplies albedo and blacks "
+                    f"iris/pupil (FIX 91, Millie solo #56)")
+            if re.search(r"sclera", label, re.I):
+                sclera.append(label)
+            if re.search(r"iris|pupil", label, re.I):
+                iris_pupil.append(label)
+    if sclera and not iris_pupil:
+        defects.append(
+            f"sclera renders {sclera} with no iris/pupil primitive "
+            f"-- single-color eye oval (FIX 91, Millie solo #56)")
+    return defects
+
+
 def check(girl):
     defects = []
     path = os.path.join(MODELS, girl + ".glb")
@@ -182,6 +293,8 @@ def check(girl):
                 f"skin material '{m.get('name')}' "
                 f"alphaMode=BLEND (mottled skin, solo #7)")
 
+    # 2c. FIX 91/92 clothing-fit/wardrobe + eye iris/pupil.
+    defects += clothing_eye_defects(girl, j, mesh_nodes)
     # 3. Hair/lash alpha must be MASK, never BLEND (sorting see-through).
     for m in mats:
         if m.get("alphaMode") == "BLEND" and re.search(

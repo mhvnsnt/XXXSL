@@ -2,16 +2,43 @@
  "file": "work/out/millie.glb",
  "failures": [],
  "warnings": [],
- "bytes": 115041268,
+ "bytes": 460775920,
  "joints": 926,
  "max_joint_depth": 29,
- "morph_targets": 24,
+ "morph_targets": 119,
  "morphs_by_mesh": {
+  "geometry.003": 4,
+  "geometry.005": 1,
+  "geometry.004": 1,
+  "AH MMO Monokini": 4,
+  "FG Underwear": 1,
+  "Genesis9-1.005": 6,
+  "FG Underwear.001": 3,
+  "SPR Naked Navel Leisure Suit": 2,
+  "Boots.001": 1,
+  "Base_shirt.001": 1,
+  "Hat-1.001": 0,
+  "CowgirlJeans.001": 3,
+  "Circle.001": 0,
+  "Genesis9-1.009": 7,
+  "Sphere": 1,
+  "Sphere.001": 1,
+  "forDAZ-baked": 1,
+  "Broom-1": 0,
+  "Genesis9-1.010": 29,
+  "Hat-1": 0,
+  "body-1": 3,
+  "Gloves-1.001": 0,
   "Genesis9-1.004": 0,
   "geometry.001": 0,
   "geometry": 4,
   "emandjomuchoflowtop": 1,
   "Genesis9-1.001": 2,
+  "geometry.006": 0,
+  "Gloves Female.006": 0,
+  "pants low": 0,
+  "geometry.002": 0,
+  "Genesis9-1.006": 26,
   "Alessandra.003": 0,
   "Tiny Eye 1.042": 0,
   "BezierCurve.054": 4,
@@ -21,10 +48,10 @@
   "Genesis9-1.003": 13,
   "G9ToonMouth-1": 0
  },
- "meshes": 13,
+ "meshes": 40,
  "source": {
   "bones": 925,
-  "shape_keys": 24,
+  "shape_keys": 119,
   "format": "standard-inventory",
   "excluded_meshes": [
    "Arrow",
@@ -49,27 +76,264 @@
    "MILLIE"
   ]
  },
+ "wardrobe": {
+  "                  Alt Jeans": {
+   "node": "                  Alt Jeans",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                  Alt Jeans Top": {
+   "node": "                  Alt Jeans Top",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                  Alt Shoes": {
+   "node": "                  Alt Shoes",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                  Beach Monokini": {
+   "node": "                  Beach Monokini",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                  Comfy Bra": {
+   "node": "                  Comfy Bra",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                  Comfy Long Socks": {
+   "node": "                  Comfy Long Socks",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                  Comfy Panties": {
+   "node": "                  Comfy Panties",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                  Comfy Sweater": {
+   "node": "                  Comfy Sweater",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                  Cowgirl Boots": {
+   "node": "                  Cowgirl Boots",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                  Cowgirl Crop Top": {
+   "node": "                  Cowgirl Crop Top",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                  Cowgirl Hat": {
+   "node": "                  Cowgirl Hat",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                  Cowgirl Jeans": {
+   "node": "                  Cowgirl Jeans",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                  Nun Hat": {
+   "node": "                  Nun Hat",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                  Nun Suit": {
+   "node": "                  Nun Suit",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                  Piercing": {
+   "node": "                  Piercing",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                  Piercing2": {
+   "node": "                  Piercing2",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                  Witch Boots": {
+   "node": "                  Witch Boots",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                  Witch Broom": {
+   "node": "                  Witch Broom",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                  Witch Gloves": {
+   "node": "                  Witch Gloves",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                  Witch Hat ": {
+   "node": "                  Witch Hat ",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                  Witch Suit": {
+   "node": "                  Witch Suit",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                 Cowgirl Gloves": {
+   "node": "                 Cowgirl Gloves",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                 Winter Boots": {
+   "node": "                 Winter Boots",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                 Winter Gloves": {
+   "node": "                 Winter Gloves",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                 Winter Pants": {
+   "node": "                 Winter Pants",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                 Winter Puffer": {
+   "node": "                 Winter Puffer",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "                 Winter Tail Sock": {
+   "node": "                 Winter Tail Sock",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  }
+ },
  "textures": {
-  "images": 12,
-  "textures": 17,
-  "materials": 21,
-  "materials_with_basecolor": 8,
-  "referenced_images": 12,
+  "images": 60,
+  "textures": 78,
+  "materials": 65,
+  "materials_with_basecolor": 32,
+  "referenced_images": 60,
   "stub_images": [],
   "status": "CHECKED",
-  "source_images": 12,
+  "source_images": 60,
+  "blend_partners": [
+   "hat_hatb_roughness"
+  ],
   "solid_color_materials": [
    "base-1",
+   "body-2",
+   "broom-1",
+   "broom_wood-1",
+   "button",
+   "buttons",
    "copper insulation foil",
+   "fabric",
+   "fine gold",
+   "gem",
    "hair",
    "hooves",
    "material",
+   "metal",
+   "metal-1",
    "mlilliemouth",
+   "ribbon",
+   "rope-1",
    "socks",
+   "sole-1",
+   "tape-1",
    "teeth",
+   "tie",
    "tiny iris 1.3 (style light blue)",
    "tiny sclera 1.3 (style light blue)",
-   "top-1"
+   "top-1",
+   "underwear-1"
   ]
  },
  "grey_materials": [],
@@ -79,8 +343,8 @@
  "validator": {
   "ran": true,
   "errors": 0,
-  "warnings": 22,
-  "infos": 102,
+  "warnings": 81,
+  "infos": 158,
   "messages": []
  },
  "verdict": "PASS"

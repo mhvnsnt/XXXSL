@@ -18,6 +18,7 @@ Usage: fetch_url_pack.py --url URL --out-dir DIR
 Prints FIX96 lines + ARCHIVE=<path>. Exit 3 loud on any failure.
 """
 import argparse
+import base64
 import hashlib
 import json
 import os
@@ -57,15 +58,29 @@ def check_url(url):
 
 
 def mediafire_direct(html):
-    """Direct download URL from a MediaFire file page, or None."""
-    m = re.search(
-        r'href="(https://download[^"]*\.mediafire\.com/[^"]+)"',
-        html)
+    """Direct download URL from a MediaFire file page, or None.
+
+    Export #109 got HTTP 403 in CI: MediaFire serves the real
+    link in several shapes (downloadButton href, single-quoted,
+    JSON-escaped, or data-scrambled-url base64) and gates the
+    direct host on the page session -- parse every shape."""
+    html = html.replace("\\/", "/")
+    for pat in (r'id="downloadButton"[^>]*href="([^"]+)"',
+                r"href='(https://download[^']*\.mediafire\.com/[^']+)'",
+                r'href="(https://download[^"]*\.mediafire\.com/[^"]+)"',
+                r'"(https://download[^"]*\.mediafire\.com/[^"]+)"'):
+        m = re.search(pat, html)
+        if m and "download" in m.group(1) and "mediafire.com" in m.group(1):
+            return m.group(1).replace("&amp;", "&")
+    m = re.search(r'data-scrambled-url="([^"]+)"', html)
     if m:
-        return m.group(1).replace("&amp;", "&")
-    m = re.search(r'"(https://download[^"]*\.mediafire\.com/[^"]+)"',
-                  html)
-    return m.group(1).replace("&amp;", "&") if m else None
+        try:
+            url = base64.b64decode(m.group(1)).decode()
+        except Exception:
+            return None
+        if url.startswith("https://download") and ".mediafire.com/" in url:
+            return url
+    return None
 
 
 def derive_name(url, given=""):
@@ -87,14 +102,46 @@ def magic_ok(path, name):
     return any(head.startswith(m) for m in MAGIC[ext])
 
 
-def curl(url, dest, resume=False):
-    cmd = ["curl", "-fL", "--retry", "5", "--retry-all-errors",
-           "--retry-delay", "5", "--connect-timeout", "30",
-           "--max-time", "3600", "-A", UA, "-o", dest]
+BROWSER_HEADERS = [
+    "Accept: text/html,application/xhtml+xml,application/xml;"
+    "q=0.9,image/avif,image/webp,*/*;q=0.8",
+    "Accept-Language: en-US,en;q=0.9",
+    "Upgrade-Insecure-Requests: 1",
+    "Sec-Fetch-Dest: document",
+    "Sec-Fetch-Mode: navigate",
+    "Sec-Fetch-Site: none",
+    "Sec-Fetch-User: ?1",
+    'sec-ch-ua: "Chromium";v="126", "Google Chrome";v="126", '
+    '"Not-A.Brand";v="99"',
+    "sec-ch-ua-mobile: ?0",
+    'sec-ch-ua-platform: "Linux"',
+]
+
+
+def curl_cmd(url, dest, resume=False, referer="", cookie_jar=""):
+    """Browser-session curl: export #109 MediaFire 403'd a bare
+    UA-only request. Same cookie jar page->direct, page as
+    Referer on the direct host, full browser header set."""
+    cmd = ["curl", "-fL", "--compressed", "--retry", "5",
+           "--retry-all-errors", "--retry-delay", "5",
+           "--connect-timeout", "30", "--max-time", "3600",
+           "-A", UA]
+    for h in BROWSER_HEADERS:
+        cmd += ["-H", h]
+    if referer:
+        cmd += ["-e", referer]
+    if cookie_jar:
+        cmd += ["-b", cookie_jar, "-c", cookie_jar]
+    cmd += ["-o", dest]
     if resume and os.path.exists(dest) and os.path.getsize(dest):
         cmd[1:1] = ["-C", "-"]
     cmd.append(url)
-    return subprocess.run(cmd).returncode
+    return cmd
+
+
+def curl(url, dest, resume=False, referer="", cookie_jar=""):
+    return subprocess.run(
+        curl_cmd(url, dest, resume, referer, cookie_jar)).returncode
 
 
 def main(argv=None):
@@ -119,17 +166,24 @@ def main(argv=None):
     os.makedirs(a.out_dir, exist_ok=True)
     direct = a.url
     host = urllib.parse.urlparse(a.url).hostname.lower()
-    if host in ("mediafire.com", "www.mediafire.com"):
+    is_mediafire = host in ("mediafire.com", "www.mediafire.com")
+    jar = os.path.join(a.out_dir, "mediafire-cookies.txt")
+
+    def resolve_direct():
         page = os.path.join(a.out_dir, "mediafire-page.html")
-        if curl(a.url, page) != 0:
-            return fail("MediaFire page download failed")
+        if curl(a.url, page, cookie_jar=jar) != 0:
+            return None
         with open(page, errors="replace") as f:
-            direct = mediafire_direct(f.read())
+            return mediafire_direct(f.read())
+
+    if is_mediafire:
+        direct = resolve_direct()
         if not direct or check_url(direct) is None:
             return fail("no direct download link on MediaFire page "
                         "(file gone, or page needs interaction)")
         print("FIX96 MediaFire page -> direct link on "
-              f"{urllib.parse.urlparse(direct).hostname}")
+              f"{urllib.parse.urlparse(direct).hostname} "
+              "(browser headers + cookie session + referer)")
 
     name = derive_name(direct, a.name)
     if os.path.splitext(name.lower())[1] not in MAGIC:
@@ -140,7 +194,24 @@ def main(argv=None):
     print(f"FIX96 downloading textures pack 6 {name} from {host} "
           f"(expected size {expected_size or 'unknown'}, "
           f"sha {'given' if expected_sha else 'recorded on fetch'})")
-    if curl(direct, part, resume=True) != 0:
+    rc = curl(direct, part, resume=True,
+              referer=a.url if is_mediafire else "",
+              cookie_jar=jar if is_mediafire else "")
+    attempt = 1
+    while rc != 0 and is_mediafire and attempt < 3:
+        # Direct links are signed/session-bound and 403 stale:
+        # re-fetch the page in the same session, fresh link,
+        # fresh partial (range resume across links is unsafe).
+        attempt += 1
+        print(f"FIX96 direct download failed; re-resolving "
+              f"MediaFire link (attempt {attempt}/3)")
+        if os.path.exists(part):
+            os.remove(part)
+        direct = resolve_direct()
+        if not direct or check_url(direct) is None:
+            break
+        rc = curl(direct, part, referer=a.url, cookie_jar=jar)
+    if rc != 0:
         return fail(f"download failed for {name} "
                     f"({os.path.getsize(part) if os.path.exists(part) else 0} B partial kept)")
     size = os.path.getsize(part)

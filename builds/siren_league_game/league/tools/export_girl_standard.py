@@ -26,6 +26,7 @@ import bpy
 import json
 import re
 import os
+import struct
 import sys
 
 # ---------------------------------------------------------------- preset
@@ -89,6 +90,12 @@ for ob in bpy.data.objects:
             'skinned_meshes': _skinned}
     elif ob.type == 'MESH':
         kb = ob.data.shape_keys.key_blocks if ob.data.shape_keys else []
+        # FIX 92: wardrobe alternates (maker-excluded/hidden
+        # outfit) are PRESERVED in the package, selectable
+        # and fitted when chosen, default-off. They are
+        # exportable/censused like the default look; only
+        # node visibility separates them from default render.
+        _role = ob.get('xxxsl_wardrobe_role')
         inventory['meshes'][ob.name] = {
             'shape_keys': max(0, len(kb) - 1),  # exclude Basis
             # FIX 73: names + mesh datablock so gate can name
@@ -96,7 +103,11 @@ for ob in bpy.data.objects:
             'shape_key_names': [k.name for k in kb[1:]],
             'mesh_data': ob.data.name,
             'verts': len(ob.data.vertices),
-            'exportable': ob.name in _view_layer_names}
+            'wardrobe_role': _role,
+            'default_on': ob.get('xxxsl_default_on'),
+            'selectable': ob.get('xxxsl_selectable'),
+            'exportable': ob.name in _view_layer_names
+            or _role in ('alternate', 'default')}
 
 # Texture inventory (2026-12-05): gate_glb.py verifies every source
 # texture lands in the export. Before this, the inventory recorded no
@@ -454,6 +465,16 @@ inventory['excluded_meshes'] = excluded
 if excluded:
     print('SOURCE INVENTORY excluded-collection meshes (named, '
           'not censused): %s' % excluded)
+inventory['wardrobe'] = {
+    name: {'node': name, 'role': m.get('wardrobe_role'),
+           'default_on': m.get('default_on'),
+           'selectable': m.get('selectable'),
+           'fitted_required': True, 'preserved': True}
+    for name, m in inventory['meshes'].items()
+    if m.get('wardrobe_role') in ('alternate', 'default')}
+if inventory['wardrobe']:
+    print('WARDROBE92 manifest: %s' % {
+        n: e['role'] for n, e in inventory['wardrobe'].items()})
 print('SOURCE INVENTORY: %d bones, %d shape keys, %d meshes, '
       '%d materials, %d images'
       % (total_bones, total_keys, len(inventory['meshes']),
@@ -484,6 +505,64 @@ if INVENTORY_ONLY:
     print('INVENTORY ONLY ->', INV_PATH)
     sys.exit(0)
 
+# ---------------------------------------------------------------- wardrobe
+def stamp_wardrobe_visibility(path, wardrobe):
+    """FIX 92: alternates ship IN the GLB, hidden from the
+    default render by KHR_node_visibility visible=false
+    (Godot converts it to Node3D.visible) + extras carrying
+    the wardrobe manifest entry. Selectable in the Locker:
+    flipping visible/default_on shows the fitted piece.
+    Default pieces get extras default_on=true, no hiding.
+    BIN chunk byte-identical; JSON chunk re-padded."""
+    alternates = {n for n, e in wardrobe.items()
+                  if e.get('role') == 'alternate'}
+    if not wardrobe:
+        return []
+    with open(path, 'rb') as f:
+        data = f.read()
+    magic, version, _length = struct.unpack('<III', data[:12])
+    if magic != 0x46546C67:
+        raise RuntimeError('wardrobe stamp: not a GLB')
+    clen, ctype = struct.unpack('<II', data[12:20])
+    if ctype != 0x4E4F534A:
+        raise RuntimeError('wardrobe stamp: no JSON chunk')
+    gltf = json.loads(data[20:20 + clen])
+    rest = data[20 + clen:]
+    stamped = []
+    for node in gltf.get('nodes', []):
+        entry = wardrobe.get(node.get('name'))
+        if not entry:
+            continue
+        extras = dict(node.get('extras') or {})
+        extras['xxxsl_wardrobe'] = entry
+        node['extras'] = extras
+        if entry.get('role') == 'alternate':
+            ext = dict(node.get('extensions') or {})
+            ext['KHR_node_visibility'] = {'visible': False}
+            node['extensions'] = ext
+        stamped.append(node.get('name'))
+    missing = sorted(set(wardrobe) - set(stamped))
+    if missing:
+        raise RuntimeError(
+            'wardrobe stamp: manifest nodes missing in GLB %s'
+            % missing)
+    if alternates:
+        used = gltf.setdefault('extensionsUsed', [])
+        if 'KHR_node_visibility' not in used:
+            used.append('KHR_node_visibility')
+    payload = json.dumps(gltf, separators=(',', ':')).encode()
+    payload += b' ' * (-len(payload) % 4)
+    out = struct.pack('<III', magic, version,
+                      12 + 8 + len(payload) + len(rest))
+    out += struct.pack('<II', len(payload), ctype) + payload + rest
+    with open(path, 'wb') as f:
+        f.write(out)
+    print('WARDROBE92 stamped %d wardrobe node(s), '
+          'alternates default-hidden: %s'
+          % (len(stamped), sorted(alternates)))
+    return stamped
+
+
 # ---------------------------------------------------------------- export
 props = bpy.ops.export_scene.gltf.get_rna_type().properties
 missing = [k for k in REQUIRED if k not in props]
@@ -506,6 +585,12 @@ except Exception as e:
     print('EXPORT FAILED (no fallback, nothing degraded):', repr(e)[:300])
     sys.exit(3)
 
+try:
+    stamp_wardrobe_visibility(OUT, inventory.get('wardrobe') or {})
+except Exception as e:
+    print('WARDROBE92 STAMP FAILED (alternates would stack '
+          'on default):', repr(e)[:300])
+    sys.exit(3)
 inventory['glb_bytes'] = os.path.getsize(OUT)
 inventory['preset'] = PRESET['preset_name']
 with open(INV_PATH, 'w') as f:

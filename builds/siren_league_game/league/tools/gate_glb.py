@@ -405,13 +405,54 @@ def glb_facts(g):
     }
 
 
+def wardrobe_defects(g, wardrobe):
+    """Pure (FIX 92): wardrobe alternates must be PRESERVED
+    in the GLB (node present, selectable extras) and kept
+    out of the default render (KHR_node_visibility
+    visible=false, default_on=false). A missing alternate
+    is deletion loss; a visible alternate stacks loose on
+    the fitted default. Both FAIL, named."""
+    defects = []
+    nodes = {n.get('name'): n for n in g.get('nodes', [])}
+    for name, entry in sorted((wardrobe or {}).items()):
+        node = nodes.get(name)
+        if node is None:
+            defects.append(
+                'WARDROBE LOST: %r in manifest, no GLB node '
+                '(FIX 92)' % name)
+            continue
+        extras = (node.get('extras') or {}).get(
+            'xxxsl_wardrobe') or {}
+        if extras.get('role') != entry.get('role'):
+            defects.append(
+                'WARDROBE UNSTAMPED: %r extras role %r != '
+                'manifest %r (FIX 92)'
+                % (name, extras.get('role'),
+                   entry.get('role')))
+        if entry.get('role') == 'alternate':
+            visible = ((node.get('extensions') or {}).get(
+                'KHR_node_visibility') or {}).get('visible')
+            if visible is not False or \
+                    extras.get('default_on') is not False:
+                defects.append(
+                    'WARDROBE STACKS ON DEFAULT: %r alternate '
+                    'visible=%r default_on=%r (FIX 92)'
+                    % (name, visible,
+                       extras.get('default_on')))
+            if extras.get('selectable') is not True:
+                defects.append(
+                    'WARDROBE NOT SELECTABLE: %r (FIX 92)'
+                    % name)
+    return defects
+
+
 def source_reference(path):
     """Normalize the three recorded source-inventory formats."""
     with open(path) as f:
         m = json.load(f)
     ref = {'bones': None, 'shape_keys': None, 'bone_parents': None,
            'armature_parents': None, 'format': None, 'tex': None,
-           'excluded_meshes': []}
+           'excluded_meshes': [], 'wardrobe': {}}
     if 'armatures' in m:  # export_girl_standard.py inventory
         ref['format'] = 'standard-inventory'
         # FIX 86: count bones of armatures that actually
@@ -444,6 +485,7 @@ def source_reference(path):
             x['shape_keys'] for x in m.get('meshes', {}).values()
             if x.get('exportable', True))
         ref['excluded_meshes'] = m.get('excluded_meshes') or []
+        ref['wardrobe'] = m.get('wardrobe') or {}
         # FIX 73: per-mesh key names (exportable only) so a
         # shortfall names the missing morph, not just counts.
         ref['shape_key_names'] = {
@@ -676,6 +718,10 @@ def gate(path, source=None, do_validator=True, vreport=None):
         if ref.get('excluded_armatures'):
             result['source']['excluded_armatures'] = \
                 ref['excluded_armatures']
+        if ref.get('wardrobe'):
+            result['wardrobe'] = ref['wardrobe']
+            result['failures'] += wardrobe_defects(
+                g, ref['wardrobe'])
         if ref['bones'] is not None and facts['joints'] < ref['bones']:
             result['failures'].append(
                 'BONES SHORT: %d joints < %d source bones'

@@ -783,9 +783,34 @@
   }
  },
  "meshes": {
+  "CP_Menat Cloth 01": {
+   "shape_keys": 27,
+   "verts": 6592,
+   "exportable": true
+  },
+  "CP_Menat Cloth 02": {
+   "shape_keys": 1,
+   "verts": 9969,
+   "exportable": true
+  },
+  "CP_Menat Crown": {
+   "shape_keys": 31,
+   "verts": 5347,
+   "exportable": true
+  },
   "CP_Menat Eyelashes": {
    "shape_keys": 78,
    "verts": 1468,
+   "exportable": true
+  },
+  "CP_Menat Hair": {
+   "shape_keys": 31,
+   "verts": 5704,
+   "exportable": true
+  },
+  "CP_Menat Mesh": {
+   "shape_keys": 237,
+   "verts": 20141,
    "exportable": true
   },
   "CP_Menat Mesh.001": {
@@ -798,9 +823,49 @@
    "verts": 464,
    "exportable": true
   },
+  "GZM_Circle025.001": {
+   "shape_keys": 0,
+   "verts": 38,
+   "exportable": false
+  },
+  "GZM_Foot.001": {
+   "shape_keys": 0,
+   "verts": 16,
+   "exportable": false
+  },
+  "GZM_Gaze.001": {
+   "shape_keys": 0,
+   "verts": 32,
+   "exportable": false
+  },
+  "GZM_MJaw.001": {
+   "shape_keys": 0,
+   "verts": 16,
+   "exportable": false
+  },
+  "GZM_MTongue.001": {
+   "shape_keys": 0,
+   "verts": 8,
+   "exportable": false
+  },
   "GZM_Pectoral.001": {
    "shape_keys": 0,
    "verts": 16,
+   "exportable": false
+  },
+  "Menat Arm Shaw": {
+   "shape_keys": 90,
+   "verts": 1458,
+   "exportable": false
+  },
+  "Menat Belt": {
+   "shape_keys": 32,
+   "verts": 4747,
+   "exportable": false
+  },
+  "Menat Collar": {
+   "shape_keys": 0,
+   "verts": 2166,
    "exportable": false
   },
   "Menat Crown 1": {
@@ -811,6 +876,36 @@
   "Menat Crown 2": {
    "shape_keys": 0,
    "verts": 464,
+   "exportable": false
+  },
+  "Menat Glove": {
+   "shape_keys": 64,
+   "verts": 8572,
+   "exportable": false
+  },
+  "Menat Legging": {
+   "shape_keys": 23,
+   "verts": 2462,
+   "exportable": false
+  },
+  "Menat Suit": {
+   "shape_keys": 1,
+   "verts": 22469,
+   "exportable": false
+  },
+  "Menat Suit Bottom1": {
+   "shape_keys": 29,
+   "verts": 6801,
+   "exportable": false
+  },
+  "Menat Suit Top": {
+   "shape_keys": 0,
+   "verts": 9562,
+   "exportable": false
+  },
+  "WGT-rig_chest": {
+   "shape_keys": 0,
+   "verts": 32,
    "exportable": false
   },
   "WGT-rig_Custom ": {
@@ -1183,6 +1278,11 @@
    "verts": 32,
    "exportable": false
   },
+  "WGT-rig_hips": {
+   "shape_keys": 0,
+   "verts": 32,
+   "exportable": false
+  },
   "WGT-rig_neck": {
    "shape_keys": 0,
    "verts": 32,
@@ -1196,6 +1296,16 @@
   "WGT-rig_palm.R": {
    "shape_keys": 0,
    "verts": 16,
+   "exportable": false
+  },
+  "WGT-rig_shin_fk.L": {
+   "shape_keys": 0,
+   "verts": 34,
+   "exportable": false
+  },
+  "WGT-rig_shin_fk.R": {
+   "shape_keys": 0,
+   "verts": 34,
    "exportable": false
   },
   "WGT-rig_shin_tweak.L": {
@@ -1228,6 +1338,11 @@
    "verts": 34,
    "exportable": false
   },
+  "WGT-rig_spine_fk": {
+   "shape_keys": 0,
+   "verts": 32,
+   "exportable": false
+  },
   "WGT-rig_spine_fk.001": {
    "shape_keys": 0,
    "verts": 32,
@@ -1241,6 +1356,31 @@
   "WGT-rig_spine_fk.003": {
    "shape_keys": 0,
    "verts": 32,
+   "exportable": false
+  },
+  "WGT-rig_spine_fk.004": {
+   "shape_keys": 0,
+   "verts": 32,
+   "exportable": false
+  },
+  "WGT-rig_thigh_fk.L": {
+   "shape_keys": 0,
+   "verts": 34,
+   "exportable": false
+  },
+  "WGT-rig_thigh_fk.R": {
+   "shape_keys": 0,
+   "verts": 34,
+   "exportable": false
+  },
+  "WGT-rig_thigh_ik.L": {
+   "shape_keys": 0,
+   "verts": 14,
+   "exportable": false
+  },
+  "WGT-rig_thigh_ik.R": {
+   "shape_keys": 0,
+   "verts": 14,
    "exportable": false
   },
   "WGT-rig_thigh_ik_target.L": {
@@ -1363,6 +1503,11 @@
    "verts": 32,
    "exportable": false
   },
+  "WGT-rig_torso": {
+   "shape_keys": 0,
+   "verts": 8,
+   "exportable": false
+  },
   "WGT-rig_tweak_spine": {
    "shape_keys": 0,
    "verts": 48,
@@ -1457,10 +1602,84 @@
    "shape_keys": 0,
    "verts": 48,
    "exportable": false
+  },
+  "WGT-rig_VIS_thigh_ik_pole.L": {
+   "shape_keys": 0,
+   "verts": 2,
+   "exportable": false
+  },
+  "WGT-rig_VIS_thigh_ik_pole.R": {
+   "shape_keys": 0,
+   "verts": 2,
+   "exportable": false
+  },
+  "WGT-rig_VIS_upper_arm_ik_pole.L": {
+   "shape_keys": 0,
+   "verts": 2,
+   "exportable": false
+  },
+  "WGT-rig_VIS_upper_arm_ik_pole.R": {
+   "shape_keys": 0,
+   "verts": 2,
+   "exportable": false
   }
  },
  "source_blend": "/home/runner/work/XXXSL/XXXSL/work/menat_prepped.blend",
  "materials": {
+  "24_metals_0.8_0_0-4": {
+   "image": "CT_Z23_03_COLOR_01",
+   "normal": "CT_Z23_03_NORMAL_01",
+   "alpha": null,
+   "images": [
+    "CT_Z23_03_COLOR_01",
+    "CT_Z23_03_NORMAL_01"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "CT_Z23_03_COLOR_01",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "CT_Z23_03_COLOR_01",
+    "CT_Z23_03_NORMAL_01"
+   ],
+   "faces": 6776
+  },
+  "24_bandagesbody_0.5_0_0-3": {
+   "image": "CT_Z23_03_COLOR_01",
+   "normal": "CT_Z23_03_NORMAL_01",
+   "alpha": null,
+   "images": [
+    "CT_Z23_03_COLOR_01",
+    "CT_Z23_03_NORMAL_01"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "CT_Z23_03_COLOR_01",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "CT_Z23_03_COLOR_01",
+    "CT_Z23_03_NORMAL_01"
+   ],
+   "faces": 9840
+  },
+  "24_metals_0.8_0_0-3": {
+   "image": "CT_Z23_03_COLOR_01",
+   "normal": "CT_Z23_03_NORMAL_01",
+   "alpha": null,
+   "images": [
+    "CT_Z23_03_COLOR_01",
+    "CT_Z23_03_NORMAL_01"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "CT_Z23_03_COLOR_01",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "CT_Z23_03_COLOR_01",
+    "CT_Z23_03_NORMAL_01"
+   ],
+   "faces": 5415
+  },
   "24_skin_0.2_0_0-1": {
    "image": "CT_Z23_03_COLOR_01_Skin",
    "normal": "CT_Z23_03_NORMAL_01",
@@ -1478,6 +1697,362 @@
     "CT_Z23_03_NORMAL_01"
    ],
    "faces": 1200
+  },
+  "25_hair_1_0_0-1": {
+   "image": "CT_Z23_03_COLOR_01_Skin",
+   "normal": "CT_Z23_03_NORMAL_01",
+   "alpha": "CT_Z23_03_COLOR_01_SkinAO",
+   "images": [
+    "CT_Z23_03_COLOR_01_Skin",
+    "CT_Z23_03_COLOR_01_SkinAO",
+    "CT_Z23_03_NORMAL_01"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "CT_Z23_03_COLOR_01_Skin",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "CT_Z23_03_COLOR_01_Skin",
+    "CT_Z23_03_COLOR_01_SkinAO",
+    "CT_Z23_03_NORMAL_01"
+   ],
+   "faces": 8228
+  },
+  "25_+hairalpha_1_0_0-1": {
+   "image": "CT_Z23_03_COLOR_02",
+   "normal": "CT_Z23_03_NORMAL_02",
+   "alpha": "CT_Z23_03_COLOR_02AO",
+   "images": [
+    "CT_Z23_03_COLOR_02",
+    "CT_Z23_03_COLOR_02AO",
+    "CT_Z23_03_NORMAL_02"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "CT_Z23_03_COLOR_02",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "CT_Z23_03_COLOR_02",
+    "CT_Z23_03_COLOR_02AO",
+    "CT_Z23_03_NORMAL_02"
+   ],
+   "faces": 932
+  },
+  "Torso_Menat": {
+   "image": "Torso-C",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "Torso-C"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Torso-C",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "CJ8_Torso_NM_<UDIM>.tif.002",
+    "G8FBaseTorsoMapB_1002",
+    "G8FBaseTorsoMapS_1002",
+    "M_Headlights_CM.jpg.002",
+    "M_Headlights_TM.jpg.002",
+    "PoreMap_N.png.002",
+    "SkinMicro_02.png.002",
+    "Torso-C",
+    "UNI_SSS_R_Torso.png.002",
+    "UNI_Torso_Details.png.001"
+   ],
+   "faces": 4856
+  },
+  "Face_menat": {
+   "image": "MDBD_Blood_BaseColor.png.001",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "MDBD_Blood_BaseColor.png.001"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "MDBD_Blood_BaseColor.png.001",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Face-B",
+    "Face-C",
+    "Face-G",
+    "MDBD_Blood_BaseColor.png.001",
+    "PoreMap_N.png",
+    "SkinMicro_02.png",
+    "UNI_Face_Details.png",
+    "UNI_SSS_R_Head.png",
+    "face_n"
+   ],
+   "faces": 2022
+  },
+  "Lips-3": {
+   "image": "MDBD_Blood_BaseColor.png.001",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "MDBD_Blood_BaseColor.png.001"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "MDBD_Blood_BaseColor.png.001",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Face-B",
+    "Face-C",
+    "Face-G",
+    "MDBD_Blood_BaseColor.png.001",
+    "PoreMap_N.png",
+    "SkinMicro_02.png",
+    "UNI_Face_Details.png",
+    "UNI_SSS_R_Head.png",
+    "face_n"
+   ],
+   "faces": 170
+  },
+  "Teeth-3.001": {
+   "image": "G8FBaseMouthMapD_1005",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "G8FBaseMouthMapB_1005",
+    "G8FBaseMouthMapD_1005"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "G8FBaseMouthMapD_1005",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "G8FBaseMouthMapB_1005",
+    "G8FBaseMouthMapD_1005"
+   ],
+   "faces": 2058
+  },
+  "Legs_Chunli": {
+   "image": "MDBD_Blood_BaseColor.png.001",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "MDBD_Blood_BaseColor.png.001"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "MDBD_Blood_BaseColor.png.001",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "CJ8_Legs_NM_<UDIM>.tif.002",
+    "G8FBaseLegsMapB_1003",
+    "G8FBaseLegsMapS_1003",
+    "Legs-C",
+    "MDBD_Blood_BaseColor.png.001",
+    "PoreMap_N.png.002",
+    "SkinMicro_02.png.002",
+    "UNI_Legs_Details.png.002",
+    "UNI_SSS_R_Legs.png.003"
+   ],
+   "faces": 3364
+  },
+  "EyeSocket-3.001": {
+   "image": "Face-C",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "Face-C"
+   ],
+   "blend_partners": [
+    "Face-B",
+    "G8FBaseFaceMapSSS_1001"
+   ],
+   "diffuse_pick": "Face-C",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Face-B",
+    "Face-C",
+    "Face-G",
+    "G8FBaseFaceMapSSS_1001"
+   ],
+   "faces": 112
+  },
+  "Arms_Chunli": {
+   "image": "MDBD_Blood_BaseColor.png.001",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "MDBD_Blood_BaseColor.png.001"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "MDBD_Blood_BaseColor.png.001",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Arms-C",
+    "CJ8_Arms_NM_<UDIM>.tif.002",
+    "G8FBaseArmsMapB_1004",
+    "G8FBaseArmsMapS_1004",
+    "MDBD_Blood_BaseColor.png.001",
+    "PoreMap_N.png.002",
+    "SkinMicro_02.png.002",
+    "UNI_Arms_Details.png.002",
+    "UNI_SSS_R_Arms.png.002"
+   ],
+   "faces": 3886
+  },
+  "Pupils-3": {
+   "image": "Eye-1",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "Eye-1",
+    "G8FBaseEyesB_1007"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Eye-1",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Eye-1",
+    "G8FBaseEyesB_1007"
+   ],
+   "faces": 64
+  },
+  "EyeMoisture-4": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 216
+  },
+  "Fingernails-3.001": {
+   "image": "Arms-C",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "Arms-C",
+    "G8FBaseArmsMapB_1004"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Arms-C",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Arms-C",
+    "G8FBaseArmsMapB_1004",
+    "G8FBaseArmsMapS_1004"
+   ],
+   "faces": 560
+  },
+  "Cornea-3.001": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "G8FBaseEyesB_1007"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {
+     "G8FBaseEyesB_1007": "other"
+    },
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [
+    "G8FBaseEyesB_1007"
+   ],
+   "faces": 64
+  },
+  "Irises-3": {
+   "image": "Eye-1",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "Eye-1",
+    "G8FBaseEyesB_1007"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Eye-1",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Eye-1",
+    "G8FBaseEyesB_1007"
+   ],
+   "faces": 96
+  },
+  "Sclera-3": {
+   "image": "Eye-1",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "Eye-1",
+    "G8FBaseEyesB_1007"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Eye-1",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Eye-1",
+    "G8FBaseEyesB_1007"
+   ],
+   "faces": 248
+  },
+  "Toenails-3.001": {
+   "image": "Legs-C",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "G8FBaseLegsMapB_1003",
+    "Legs-C"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Legs-C",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "G8FBaseLegsMapB_1003",
+    "G8FBaseLegsMapS_1003",
+    "Legs-C"
+   ],
+   "faces": 418
+  },
+  "Genitalia_Chunli": {
+   "image": "MDBD_Blood_BaseColor.png.001",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "MDBD_Blood_BaseColor.png.001"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "MDBD_Blood_BaseColor.png.001",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "AnusMask.png.002",
+    "CJ8_Torso_NM_<UDIM>.tif.002",
+    "G8FBaseTorsoMapB_1002",
+    "G8FBaseTorsoMapS_1002",
+    "GensMapD2_Default_P_<UDIM>.jpg.002",
+    "GensMapNM_Default_1009.png.001",
+    "GensMapT_Default_<UDIM>.jpg.002",
+    "MDBD_Blood_BaseColor.png.001",
+    "PoreMap_N.png.002",
+    "Torso-C",
+    "UNI_SSS_R_Torso.png.002",
+    "UNI_Torso_Details.png.001"
+   ],
+   "faces": 1800
   },
   "Torso-4": {
    "image": "Torso-C",
@@ -1520,48 +2095,6 @@
    ],
    "faces": 0
   },
-  "Lips-3": {
-   "image": "MDBD_Blood_BaseColor.png.001",
-   "normal": null,
-   "alpha": null,
-   "images": [
-    "MDBD_Blood_BaseColor.png.001"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "MDBD_Blood_BaseColor.png.001",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "Face-B",
-    "Face-C",
-    "Face-G",
-    "MDBD_Blood_BaseColor.png.001",
-    "PoreMap_N.png",
-    "SkinMicro_02.png",
-    "UNI_Face_Details.png",
-    "UNI_SSS_R_Head.png",
-    "face_n"
-   ],
-   "faces": 0
-  },
-  "Teeth-3.001": {
-   "image": "G8FBaseMouthMapD_1005",
-   "normal": null,
-   "alpha": null,
-   "images": [
-    "G8FBaseMouthMapB_1005",
-    "G8FBaseMouthMapD_1005"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "G8FBaseMouthMapD_1005",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "G8FBaseMouthMapB_1005",
-    "G8FBaseMouthMapD_1005"
-   ],
-   "faces": 0
-  },
   "Legs-3.001": {
    "image": "Legs-C",
    "normal": null,
@@ -1578,28 +2111,6 @@
     "G8FBaseLegsMapB_1003",
     "G8FBaseLegsMapS_1003",
     "Legs-C"
-   ],
-   "faces": 0
-  },
-  "EyeSocket-3.001": {
-   "image": "Face-C",
-   "normal": null,
-   "alpha": null,
-   "images": [
-    "Face-C"
-   ],
-   "blend_partners": [
-    "Face-B",
-    "G8FBaseFaceMapSSS_1001"
-   ],
-   "diffuse_pick": "Face-C",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "Face-B",
-    "Face-C",
-    "Face-G",
-    "G8FBaseFaceMapSSS_1001"
    ],
    "faces": 0
   },
@@ -1621,134 +2132,6 @@
     "G8FBaseArmsMapS_1004"
    ],
    "faces": 8
-  },
-  "Pupils-3": {
-   "image": "Eye-1",
-   "normal": null,
-   "alpha": null,
-   "images": [
-    "Eye-1",
-    "G8FBaseEyesB_1007"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "Eye-1",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "Eye-1",
-    "G8FBaseEyesB_1007"
-   ],
-   "faces": 0
-  },
-  "EyeMoisture-4": {
-   "image": null,
-   "normal": null,
-   "alpha": null,
-   "images": [],
-   "blend_partners": [],
-   "diffuse_pick": null,
-   "no_diffuse_source": true,
-   "diffuse_evidence": {
-    "tree_images": {},
-    "class": "solid/alpha-only, no diffuse map in source"
-   },
-   "tree_images": [],
-   "faces": 0
-  },
-  "Fingernails-3.001": {
-   "image": "Arms-C",
-   "normal": null,
-   "alpha": null,
-   "images": [
-    "Arms-C",
-    "G8FBaseArmsMapB_1004"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "Arms-C",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "Arms-C",
-    "G8FBaseArmsMapB_1004",
-    "G8FBaseArmsMapS_1004"
-   ],
-   "faces": 0
-  },
-  "Cornea-3.001": {
-   "image": null,
-   "normal": null,
-   "alpha": null,
-   "images": [
-    "G8FBaseEyesB_1007"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": null,
-   "no_diffuse_source": true,
-   "diffuse_evidence": {
-    "tree_images": {
-     "G8FBaseEyesB_1007": "other"
-    },
-    "class": "solid/alpha-only, no diffuse map in source"
-   },
-   "tree_images": [
-    "G8FBaseEyesB_1007"
-   ],
-   "faces": 0
-  },
-  "Irises-3": {
-   "image": "Eye-1",
-   "normal": null,
-   "alpha": null,
-   "images": [
-    "Eye-1",
-    "G8FBaseEyesB_1007"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "Eye-1",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "Eye-1",
-    "G8FBaseEyesB_1007"
-   ],
-   "faces": 0
-  },
-  "Sclera-3": {
-   "image": "Eye-1",
-   "normal": null,
-   "alpha": null,
-   "images": [
-    "Eye-1",
-    "G8FBaseEyesB_1007"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "Eye-1",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "Eye-1",
-    "G8FBaseEyesB_1007"
-   ],
-   "faces": 0
-  },
-  "Toenails-3.001": {
-   "image": "Legs-C",
-   "normal": null,
-   "alpha": null,
-   "images": [
-    "G8FBaseLegsMapB_1003",
-    "Legs-C"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "Legs-C",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "G8FBaseLegsMapB_1003",
-    "G8FBaseLegsMapS_1003",
-    "Legs-C"
-   ],
-   "faces": 0
   },
   "Genitalia-1": {
    "image": "Torso-C",
@@ -1831,6 +2214,101 @@
    "tree_images": [],
    "faces": 252
   },
+  "24_+arm_shawl_0.4_0_0-1": {
+   "image": "ct_z23_01_color_01",
+   "normal": "ct_z23_01_normal_01",
+   "alpha": null,
+   "images": [
+    "ct_z23_01_color_01",
+    "ct_z23_01_normal_01"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "ct_z23_01_color_01",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "ct_z23_01_color_01",
+    "ct_z23_01_color_01_m",
+    "ct_z23_01_color_skin_01_1",
+    "ct_z23_01_normal_01"
+   ],
+   "faces": 2846
+  },
+  "24_+rope.met_0.5_0_0-1": {
+   "image": "ct_z23_01_color_01",
+   "normal": "ct_z23_01_normal_01",
+   "alpha": null,
+   "images": [
+    "ct_z23_01_color_01",
+    "ct_z23_01_normal_01"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "ct_z23_01_color_01",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "ct_z23_01_color_01",
+    "ct_z23_01_normal_01"
+   ],
+   "faces": 724
+  },
+  "24_+rope_0.3_0_0-1": {
+   "image": "ct_z23_01_color_02",
+   "normal": "ct_z23_01_normal_02",
+   "alpha": null,
+   "images": [
+    "ct_z23_01_color_02",
+    "ct_z23_01_normal_02"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "ct_z23_01_color_02",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "ct_z23_01_color_02",
+    "ct_z23_01_normal_02"
+   ],
+   "faces": 3479
+  },
+  "25_+lower_shawl_0.2_0_0-1": {
+   "image": "ct_z23_01_color_01",
+   "normal": "ct_z23_01_normal_01",
+   "alpha": "ct_z23_01_color_skin_01_1",
+   "images": [
+    "ct_z23_01_color_01",
+    "ct_z23_01_color_skin_01_1",
+    "ct_z23_01_normal_01"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "ct_z23_01_color_01",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "ct_z23_01_color_01",
+    "ct_z23_01_color_01_m",
+    "ct_z23_01_color_skin_01_1",
+    "ct_z23_01_normal_01"
+   ],
+   "faces": 5220
+  },
+  "24_+collar_0.5_0_0-1": {
+   "image": "ct_z23_01_color_02",
+   "normal": "ct_z23_01_normal_02",
+   "alpha": null,
+   "images": [
+    "ct_z23_01_color_02",
+    "ct_z23_01_normal_02"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "ct_z23_01_color_02",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "ct_z23_01_color_02",
+    "ct_z23_01_normal_02"
+   ],
+   "faces": 4332
+  },
   "24_+crown_0.5_0_0-1": {
    "image": "ct_z23_01_color_01",
    "normal": "ct_z23_01_normal_01",
@@ -1866,6 +2344,118 @@
     "ct_z23_01_normal_01"
    ],
    "faces": 928
+  },
+  "24_leggingsgloves_0.2_0_0-3": {
+   "image": "ct_z23_01_color_01",
+   "normal": "ct_z23_01_normal_01",
+   "alpha": null,
+   "images": [
+    "ct_z23_01_color_01",
+    "ct_z23_01_normal_01"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "ct_z23_01_color_01",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "ct_z23_01_color_01",
+    "ct_z23_01_normal_01"
+   ],
+   "faces": 4826
+  },
+  "24_metal_0.5_0_0-1": {
+   "image": "ct_z23_01_color_01",
+   "normal": "ct_z23_01_normal_01",
+   "alpha": null,
+   "images": [
+    "ct_z23_01_color_01",
+    "ct_z23_01_normal_01"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "ct_z23_01_color_01",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "ct_z23_01_color_01",
+    "ct_z23_01_normal_01"
+   ],
+   "faces": 3372
+  },
+  "24_leggingsgloves_0.2_0_0-2": {
+   "image": "ct_z23_01_color_01",
+   "normal": "ct_z23_01_normal_01",
+   "alpha": null,
+   "images": [
+    "ct_z23_01_color_01",
+    "ct_z23_01_normal_01"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "ct_z23_01_color_01",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "ct_z23_01_color_01",
+    "ct_z23_01_color_01_m",
+    "ct_z23_01_normal_01"
+   ],
+   "faces": 2448
+  },
+  "24_+Suit_0.2_0_0-1": {
+   "image": "ct_z23_01_color_01",
+   "normal": "ct_z23_01_normal_01",
+   "alpha": null,
+   "images": [
+    "ct_z23_01_color_01",
+    "ct_z23_01_normal_01"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "ct_z23_01_color_01",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "ct_z23_01_color_01",
+    "ct_z23_01_color_01_m",
+    "ct_z23_01_normal_01"
+   ],
+   "faces": 21947
+  },
+  "24_-Suit_0.2_0_0-2": {
+   "image": "ct_z23_01_color_01",
+   "normal": "ct_z23_01_normal_01",
+   "alpha": null,
+   "images": [
+    "ct_z23_01_color_01",
+    "ct_z23_01_normal_01"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "ct_z23_01_color_01",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "ct_z23_01_color_01",
+    "ct_z23_01_color_01_m",
+    "ct_z23_01_normal_01"
+   ],
+   "faces": 6558
+  },
+  "24_-Suit_0.2_0_0-3": {
+   "image": "ct_z23_01_color_01",
+   "normal": "ct_z23_01_normal_01",
+   "alpha": null,
+   "images": [
+    "ct_z23_01_color_01",
+    "ct_z23_01_normal_01"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "ct_z23_01_color_01",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "ct_z23_01_color_01",
+    "ct_z23_01_color_01_m",
+    "ct_z23_01_normal_01"
+   ],
+   "faces": 9191
   }
  },
  "blend_partners": [
@@ -2323,12 +2913,30 @@
   }
  },
  "excluded_meshes": [
+  "GZM_Circle025.001",
+  "GZM_Foot.001",
+  "GZM_Gaze.001",
+  "GZM_MJaw.001",
+  "GZM_MTongue.001",
   "GZM_Pectoral.001",
+  "Menat Arm Shaw",
+  "Menat Belt",
+  "Menat Collar",
   "Menat Crown 1",
   "Menat Crown 2",
+  "Menat Glove",
+  "Menat Legging",
+  "Menat Suit",
+  "Menat Suit Bottom1",
+  "Menat Suit Top",
   "WGT-rig_Custom ",
   "WGT-rig_Face ",
   "WGT-rig_Face (detail) ",
+  "WGT-rig_VIS_thigh_ik_pole.L",
+  "WGT-rig_VIS_thigh_ik_pole.R",
+  "WGT-rig_VIS_upper_arm_ik_pole.L",
+  "WGT-rig_VIS_upper_arm_ik_pole.R",
+  "WGT-rig_chest",
   "WGT-rig_f_index.01.L",
   "WGT-rig_f_index.01.L.001",
   "WGT-rig_f_index.01.R",
@@ -2400,18 +3008,27 @@
   "WGT-rig_hand_tweak.L",
   "WGT-rig_hand_tweak.R",
   "WGT-rig_head",
+  "WGT-rig_hips",
   "WGT-rig_neck",
   "WGT-rig_palm.L",
   "WGT-rig_palm.R",
+  "WGT-rig_shin_fk.L",
+  "WGT-rig_shin_fk.R",
   "WGT-rig_shin_tweak.L",
   "WGT-rig_shin_tweak.L.001",
   "WGT-rig_shin_tweak.R",
   "WGT-rig_shin_tweak.R.001",
   "WGT-rig_shoulder.L",
   "WGT-rig_shoulder.R",
+  "WGT-rig_spine_fk",
   "WGT-rig_spine_fk.001",
   "WGT-rig_spine_fk.002",
   "WGT-rig_spine_fk.003",
+  "WGT-rig_spine_fk.004",
+  "WGT-rig_thigh_fk.L",
+  "WGT-rig_thigh_fk.R",
+  "WGT-rig_thigh_ik.L",
+  "WGT-rig_thigh_ik.R",
   "WGT-rig_thigh_ik_target.L",
   "WGT-rig_thigh_ik_target.R",
   "WGT-rig_thigh_parent.L",
@@ -2436,6 +3053,7 @@
   "WGT-rig_toe_fk.R",
   "WGT-rig_toe_ik.L",
   "WGT-rig_toe_ik.R",
+  "WGT-rig_torso",
   "WGT-rig_tweak_spine",
   "WGT-rig_tweak_spine.001",
   "WGT-rig_tweak_spine.002",
@@ -2456,6 +3074,6 @@
   "WGT-rig_upper_arm_tweak.R",
   "WGT-rig_upper_arm_tweak.R.001"
  ],
- "glb_bytes": 104152120,
+ "glb_bytes": 226432424,
  "preset": "XXXSL locked no-loss glTF export preset"
 }

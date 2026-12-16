@@ -1,0 +1,56 @@
+{
+ "slug": "daldri",
+ "source": "mhvnsnt/clouddog-storage release ppw-work-likeness-pilot1-20261115 daldri_likeness.blend (derived from Daldri_Final_2.02, SmutBase project 4c4e873f-ffe1-4322-bd23-b671b06ac848, CC BY-NC-ND 4.0); original blend not in any repo release found",
+ "keys": "107 key blocks / 84 named, 2 actions (Blender census); original recorded 106 keys 0 actions",
+ "served_glb_keys": 28,
+ "files": [
+  {
+   "name": "daldri_likeness.blend",
+   "bytes": 116872909,
+   "sha256": "7f80e4485b12db88b957792dd875e09904fd5d5e5847fa6c6d0d385e3c905433",
+   "parts": [
+    {
+     "part": "daldri_likeness.blend.part000.b64",
+     "raw_bytes": 14680064,
+     "blob_sha": "18ecdfd90bb8abbe53d10c99ee25a6a86a9e0b10"
+    },
+    {
+     "part": "daldri_likeness.blend.part001.b64",
+     "raw_bytes": 14680064,
+     "blob_sha": "090e84633955b70b1c2064770d0447627dbefc0e"
+    },
+    {
+     "part": "daldri_likeness.blend.part002.b64",
+     "raw_bytes": 14680064,
+     "blob_sha": "99ee2586c32f3acfa019fe5bc9bab63ee1741a0a"
+    },
+    {
+     "part": "daldri_likeness.blend.part003.b64",
+     "raw_bytes": 14680064,
+     "blob_sha": "f111fc6e6c5f5cbaf020796035c3709695e2b5c4"
+    },
+    {
+     "part": "daldri_likeness.blend.part004.b64",
+     "raw_bytes": 14680064,
+     "blob_sha": "3321652e91622687ef0c03bc4b36da74dca85e65"
+    },
+    {
+     "part": "daldri_likeness.blend.part005.b64",
+     "raw_bytes": 14680064,
+     "blob_sha": "a0a6d552c64fa8280840bbe279ade67ef6051ac9"
+    },
+    {
+     "part": "daldri_likeness.blend.part006.b64",
+     "raw_bytes": 14680064,
+     "blob_sha": "ed937d17b0835a7499b439785b7665fd16a25f41"
+    },
+    {
+     "part": "daldri_likeness.blend.part007.b64",
+     "raw_bytes": 14112461,
+     "blob_sha": "f00c8d9a298d09ed9f689365c68dd61cd06a82ac"
+    }
+   ],
+   "reassemble": "cat daldri_likeness.blend.part*.b64 | base64 -d > daldri_likeness.blend"
+  }
+ ]
+}

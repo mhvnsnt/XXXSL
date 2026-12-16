@@ -152,11 +152,21 @@ def check(girl):
             elif not ha and not hb:
                 defects.append(f"duplicate body variants '{a}' + '{b}' both "
                                f"render (neither in both hide lists)")
-    hairs = [n for n in mesh_nodes if "hair" in n.lower()]
+    # FIX 75 (Malevola solo #49): body hair is not a head-hair
+    # variant (prep BODY_HAIR_RE, FIX 72) -- 'Hairs Mesh' +
+    # 'Pussy hair' is one head hair plus authored body hair,
+    # not a duplicate stack. Classification only: two HEAD
+    # hair meshes rendering still FAIL exactly as before.
+    body_hair = re.compile(
+        r"pussy|pubic|body\s*hair|chest\s*hair|arm\s*hair|"
+        r"leg\s*hair|armpit|underarm", re.I)
+    hairs = [n for n in mesh_nodes if "hair" in n.lower()
+             and not body_hair.search(n)]
     rendering_hairs = [n for n in hairs if not is_hidden(girl, n)]
     if len(rendering_hairs) > 1:
-        defects.append(f"{len(rendering_hairs)} hair meshes render "
-                       f"{rendering_hairs} — exactly one may render")
+        defects.append(f"{len(rendering_hairs)} head hair meshes "
+                       f"render {rendering_hairs} — exactly one "
+                       f"head hair may render")
     # 2b. Skin/body/head/arm alpha must be OPAQUE, never BLEND
     # (solo #7: diffuse alpha data wired as opacity -> mottled
     # white skin). Named.

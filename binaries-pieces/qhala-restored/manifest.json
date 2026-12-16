@@ -1,0 +1,20 @@
+{
+ "file": "Qhala_restored.glb",
+ "bytes": 41709568,
+ "sha256": "e9b4bfbe09ceec6d9232a1e3d1e05914ed72004c319c39c51f6f5497d8eca01d",
+ "parts": [
+  "qhala-restored-part000",
+  "qhala-restored-part001",
+  "qhala-restored-part002"
+ ],
+ "chunk_bytes": 16000000,
+ "reassemble": "cat qhala-restored-part000 qhala-restored-part001 qhala-restored-part002 > Qhala_restored.glb",
+ "source_blend": "Qhala_Upgrade_Version_1.1.blend",
+ "source": "mhvnsnt/physics-playground-pwa release model-intake-20261108",
+ "source_blend_sha256": "d5b715ec3f085f75fbac6a16b69c5b9f366c512ba56c36363b32ed4edff867b4",
+ "morph_entries": 128,
+ "unique_morphs": 86,
+ "served_morph_entries": 128,
+ "served_unique_morphs": 86,
+ "exporter": "Blender 5.3.1 glTF, export_apply=False, muted shape keys unmuted+zeroed"
+}

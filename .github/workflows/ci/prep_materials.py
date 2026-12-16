@@ -1492,7 +1492,7 @@ def foot_bone_name(name):
 
 
 def footwear_origin_plan(objects, foot_xs=None):
-    """Pure (FIX 76): Malevola solo #50 -- black heels pair
+    """Pure (FIX 76/77): Malevola solo #50 -- black heels pair
     on the floor centered between bare feet. NOT the FIX 66
     footwear exemption: export #85 log PREP-ORIGIN66
     kept_unskinned=['Eye L','Eye R'] only, and gate dump
@@ -1556,12 +1556,23 @@ def footwear_origin_plan(objects, foot_xs=None):
             min_foot - 0.02 * ref)
         narrow_unweighted = bool(
             width <= 0.16 * ref and not foot_weighted)
+        center_z = (minz + maxz) / 2.0
+        origin_pair = bool(
+            minz < -0.02 * ref and maxz <= 0.10 * ref
+            and abs(center_z) <= 0.02 * ref)
         why = None
         if floor and centered and inside_feet:
             why = ("footwear pair inside feet at origin "
                    "bounds_x=%.3f..%.3f foot_xs=%s "
                    "weighted=%s (FIX 76)"
                    % (minx, maxx,
+                      [round(x, 3) for x in foot_xs],
+                      weighted))
+        elif centered and origin_pair:
+            why = ("footwear origin pair straddling floor "
+                   "bounds_x=%.3f..%.3f bounds_z=%.3f..%.3f "
+                   "foot_xs=%s weighted=%s (FIX 77)"
+                   % (minx, maxx, minz, maxz,
                       [round(x, 3) for x in foot_xs],
                       weighted))
         elif floor and centered and narrow_unweighted:
@@ -1576,6 +1587,7 @@ def footwear_origin_plan(objects, foot_xs=None):
             "weighted_bones": weighted,
             "foot_weighted": foot_weighted,
             "inside_feet": inside_feet,
+            "origin_pair": origin_pair,
             "verdict": "delete" if why else "keep"})
         if why:
             delete.append({"name": o["name"], "why": why,
@@ -6194,8 +6206,8 @@ def main(argv):
         foot_xs=_foot_xs())
     report["footwear_origin"] = foot_plan
     if foot_plan:
-        print("PREP-FOOT76 census reference_height=%.3f "
-              "foot_xs=%s rows=%s (FIX 76)"
+        print("PREP-FOOT77 census reference_height=%.3f "
+              "foot_xs=%s rows=%s (FIX 77)"
               % (foot_plan["reference_height"],
                  [round(x, 3)
                   for x in foot_plan["foot_xs"]],
@@ -6215,7 +6227,7 @@ def main(argv):
             except Exception:  # noqa: BLE001
                 pass
             bpy.data.objects.remove(ob, do_unlink=True)
-            print("PREP-FOOT76 %r object DELETED from "
+            print("PREP-FOOT77 %r object DELETED from "
                   "working copy (%s; children reparented "
                   "%s; source untouched)"
                   % (name, item["why"], children))

@@ -498,36 +498,6 @@
   }
  },
  "meshes": {
-  "Cage_Dress": {
-   "shape_keys": 455,
-   "verts": 4749,
-   "exportable": false
-  },
-  "CageDress_Bra": {
-   "shape_keys": 247,
-   "verts": 669,
-   "exportable": false
-  },
-  "Coquette Skirt": {
-   "shape_keys": 246,
-   "verts": 6736,
-   "exportable": false
-  },
-  "Coquette Top": {
-   "shape_keys": 448,
-   "verts": 13933,
-   "exportable": false
-  },
-  "FRILL PANTY": {
-   "shape_keys": 253,
-   "verts": 4019,
-   "exportable": false
-  },
-  "FRILL TOP": {
-   "shape_keys": 271,
-   "verts": 5671,
-   "exportable": false
-  },
   "Genesis 8 Female Eyelashes": {
    "shape_keys": 32,
    "verts": 464,
@@ -693,11 +663,6 @@
    "verts": 12,
    "exportable": false
   },
-  "SensationNights_Teddy": {
-   "shape_keys": 434,
-   "verts": 4905,
-   "exportable": false
-  },
   "Sunny Bikini Bottom": {
    "shape_keys": 232,
    "verts": 1383,
@@ -731,185 +696,6 @@
  },
  "source_blend": "/home/runner/work/XXXSL/XXXSL/work/thrud_prepped.blend",
  "materials": {
-  "Skirt-1": {
-   "image": "Dress_Stitching02",
-   "normal": "CageDress_BM01",
-   "alpha": null,
-   "images": [
-    "CageDress_BM01",
-    "Dress_Stitching02"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "Dress_Stitching02",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "CageDress_BM01",
-    "CageDress_Normal01",
-    "Dress_Stitching01",
-    "Dress_Stitching02"
-   ],
-   "faces": 1819
-  },
-  "Straps-3": {
-   "image": "Dress_Stitching02",
-   "normal": "CageDress_BM01",
-   "alpha": null,
-   "images": [
-    "CageDress_BM01",
-    "Dress_Stitching02"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "Dress_Stitching02",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "CageDress_BM01",
-    "CageDress_Normal01",
-    "CageDress_TR01",
-    "Dress_Stitching01",
-    "Dress_Stitching02"
-   ],
-   "faces": 2536
-  },
-  "Bra-1": {
-   "image": null,
-   "normal": "CageDressBra_Normal01",
-   "alpha": null,
-   "images": [
-    "CageDressBra_Normal01"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": null,
-   "no_diffuse_source": true,
-   "diffuse_evidence": {
-    "tree_images": {
-     "CageDressBra_Normal01": "normal"
-    },
-    "class": "solid/alpha-only, no diffuse map in source"
-   },
-   "tree_images": [
-    "CageDressBra_Normal01"
-   ],
-   "faces": 590
-  },
-  "CoquetteSkirt-1": {
-   "image": "AN_VCSkirt_03",
-   "normal": "AN_VCSkirt_03B",
-   "alpha": null,
-   "images": [
-    "AN_VCSkirt_03",
-    "AN_VCSkirt_03B"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "AN_VCSkirt_03",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "AN_VCSkirt_03",
-    "AN_VCSkirt_03B"
-   ],
-   "faces": 6528
-  },
-  "CoquetteTop-1": {
-   "image": "AN_VCTop_03",
-   "normal": "AN_VCTop_03B",
-   "alpha": null,
-   "images": [
-    "AN_VCTop_03",
-    "AN_VCTop_03B"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "AN_VCTop_03",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "AN_VCTop_03",
-    "AN_VCTop_03B",
-    "AN_VCTop_03T"
-   ],
-   "faces": 13872
-  },
-  "PANTY-1": {
-   "image": "MTT_IO_FPA_PAT_01",
-   "normal": "MTT_IO_FPA_P_N",
-   "alpha": null,
-   "images": [
-    "MTT_IO_FPA_PAT_01",
-    "MTT_IO_FPA_P_N"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "MTT_IO_FPA_PAT_01",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "MTT_IO_FPA_PAT_01",
-    "MTT_IO_FPA_P_N"
-   ],
-   "faces": 3373
-  },
-  "TRIM-2": {
-   "image": null,
-   "normal": "MTT_IO_FPA_P_N",
-   "alpha": null,
-   "images": [
-    "MTT_IO_FPA_P_N"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": null,
-   "no_diffuse_source": true,
-   "diffuse_evidence": {
-    "tree_images": {
-     "MTT_IO_FPA_P_N": "normal"
-    },
-    "class": "solid/alpha-only, no diffuse map in source"
-   },
-   "tree_images": [
-    "MTT_IO_FPA_P_N"
-   ],
-   "faces": 504
-  },
-  "TRIM-3": {
-   "image": null,
-   "normal": "MTT_IO_FPA_TOP_N",
-   "alpha": null,
-   "images": [
-    "MTT_IO_FPA_TOP_N"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": null,
-   "no_diffuse_source": true,
-   "diffuse_evidence": {
-    "tree_images": {
-     "MTT_IO_FPA_TOP_N": "normal"
-    },
-    "class": "solid/alpha-only, no diffuse map in source"
-   },
-   "tree_images": [
-    "MTT_IO_FPA_TOP_N"
-   ],
-   "faces": 511
-  },
-  "TOP-1": {
-   "image": "MTT_IO_FPA_TOP_01",
-   "normal": "MTT_IO_FPA_TOP_N",
-   "alpha": null,
-   "images": [
-    "MTT_IO_FPA_PAT_01",
-    "MTT_IO_FPA_TOP_01",
-    "MTT_IO_FPA_TOP_N"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "MTT_IO_FPA_TOP_01",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "MTT_IO_FPA_PAT_01",
-    "MTT_IO_FPA_TOP_01",
-    "MTT_IO_FPA_TOP_N"
-   ],
-   "faces": 4974
-  },
   "EyeMoisture-5": {
    "image": null,
    "normal": null,
@@ -941,33 +727,13 @@
    ],
    "faces": 252
   },
-  "Suit-1": {
-   "image": "AN_VSNTeddy_02",
-   "normal": "AN_VSNTeddy_02B",
-   "alpha": null,
-   "images": [
-    "AN_VSNTeddy_02",
-    "AN_VSNTeddy_02B"
-   ],
-   "blend_partners": [],
-   "diffuse_pick": "AN_VSNTeddy_02",
-   "no_diffuse_source": false,
-   "diffuse_evidence": null,
-   "tree_images": [
-    "AN_VSNTeddy_02",
-    "AN_VSNTeddy_02B",
-    "AN_VSNTeddy_02T"
-   ],
-   "faces": 4716
-  },
   "Cloth-3": {
    "image": "Plain_Red",
    "normal": null,
    "alpha": "Opacity",
    "images": [
     "Opacity",
-    "Plain_Red",
-    "Roughness"
+    "Plain_Red"
    ],
    "blend_partners": [
     "bump"
@@ -990,8 +756,7 @@
    "alpha": "Opacity",
    "images": [
     "Opacity",
-    "Plain_Red",
-    "Roughness"
+    "Plain_Red"
    ],
    "blend_partners": [
     "bump"
@@ -1146,8 +911,7 @@
    "alpha": null,
    "images": [
     "Mouth_D",
-    "Mouth_N",
-    "Mouth_R"
+    "Mouth_N"
    ],
    "blend_partners": [
     "MouthB_B"
@@ -1888,12 +1652,6 @@
   }
  },
  "excluded_meshes": [
-  "CageDress_Bra",
-  "Cage_Dress",
-  "Coquette Skirt",
-  "Coquette Top",
-  "FRILL PANTY",
-  "FRILL TOP",
   "GZM_Arrows",
   "GZM_Ball010End",
   "GZM_Ball025",
@@ -1925,9 +1683,8 @@
   "GZM_Shoulder",
   "GZM_Toe",
   "GZM_ToeRev",
-  "GZM_UpLid",
-  "SensationNights_Teddy"
+  "GZM_UpLid"
  ],
- "glb_bytes": 442013416,
+ "glb_bytes": 261570776,
  "preset": "XXXSL locked no-loss glTF export preset"
 }

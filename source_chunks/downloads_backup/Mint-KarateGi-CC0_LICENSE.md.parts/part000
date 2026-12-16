@@ -1,0 +1,19 @@
+# Karate Gi — Mint.gg — CC0 1.0
+
+- **File:** `karate-gi-mint-cc0.glb` (1,491,652 B)
+- **SHA-256:** `e61c2840d8a46e8c21ea78b3f63e8dee70ed7291b2f08d0621f9ac2fce128a6b`
+  (verified on disk 2026-12-05 by the fighting-100% lane — matches the hunt record)
+- **Source:** Mint.gg free 3D models — https://mint.gg/free-3d-models/karate-gi
+- **License:** CC0 1.0 Universal (public domain dedication) — no attribution
+  required; recorded anyway per the league's CREDITS pattern (same as the
+  3DAssets.dev CC0 gear set, `Gear-3DAssets-CC0_LICENSE.md`).
+- **What it is:** standalone white wrap jacket + trousers + tied black belt,
+  single fused mesh (1 mesh / 1 primitive / 13,433 verts / 19,144 tris),
+  3 embedded images, human scale (bbox 1.28 × 1.90 × 0.48 m). STATIC — no
+  skeleton, no skin weights. AI-generated (Mint Modeler), untested in-game.
+- **League use:** the BJJ gi (BJJ_GI_SYSTEM.md — gi = the BJJ uniform attire
+  option; default is no-gi). Split into jacket / trousers / belt by
+  `builds/siren_league_game/league/tools/prep_gi.py`; belt is its own piece
+  so her BJJ rank color applies (color-only recolor rule). Per-girl fit =
+  weight transfer from her own body mesh, through the standard export/gate
+  chain — see FIGHTING_100_CHECKLIST.md §F.

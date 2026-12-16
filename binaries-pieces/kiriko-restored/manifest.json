@@ -1,0 +1,99 @@
+{
+ "slug": "kiriko",
+ "source": "mhvnsnt/clouddog-storage release ppw-work-bare-base-work-20261115 kiriko_bare.blend + kiriko-bare-textures.zip; derived bare variant of Kiriko Blacked.blend (SultryRenders, licence unrecorded), clothes hidden not deleted",
+ "keys": "707 key blocks / 703 named (Blender census)",
+ "served_glb_keys": 0,
+ "files": [
+  {
+   "name": "kiriko_bare.blend",
+   "bytes": 28457777,
+   "sha256": "f2145fb7a7d2f1ce2c69a3e5cfec3e0691c177f3c2a9df471aa004a46a01d64e",
+   "parts": [
+    {
+     "part": "kiriko_bare.blend.part000.b64",
+     "raw_bytes": 14680064,
+     "blob_sha": "bd9b7daad6bc3b773bb3598998d063900ee5d3b1"
+    },
+    {
+     "part": "kiriko_bare.blend.part001.b64",
+     "raw_bytes": 13777713,
+     "blob_sha": "6a5d368a7dadeba1cd5cddb61ca05427e790370d"
+    }
+   ],
+   "reassemble": "cat kiriko_bare.blend.part*.b64 | base64 -d > kiriko_bare.blend"
+  },
+  {
+   "name": "kiriko-bare-textures.zip",
+   "bytes": 176346449,
+   "sha256": "8d992557b3658656a0a315fa19367b95ecd93a8ae0aba7ec5a4f85f0f1a7aab8",
+   "parts": [
+    {
+     "part": "kiriko-bare-textures.zip.part000.b64",
+     "raw_bytes": 14680064,
+     "blob_sha": "b5a685b3c2fc2622e585eb193a3aa2e6e4bfb22a"
+    },
+    {
+     "part": "kiriko-bare-textures.zip.part001.b64",
+     "raw_bytes": 14680064,
+     "blob_sha": "6fee8d07801a58ce3bfe1fd8aa0e95d5277cd2f0"
+    },
+    {
+     "part": "kiriko-bare-textures.zip.part002.b64",
+     "raw_bytes": 14680064,
+     "blob_sha": "0c4ec1c1cf174a43a0bb9db98aea8948ad50307b"
+    },
+    {
+     "part": "kiriko-bare-textures.zip.part003.b64",
+     "raw_bytes": 14680064,
+     "blob_sha": "f3beb63879f331988510a034013b030e5037cdf5"
+    },
+    {
+     "part": "kiriko-bare-textures.zip.part004.b64",
+     "raw_bytes": 14680064,
+     "blob_sha": "78b9f67fbef6b859f2690d4cfb7d9bd26cec6b9e"
+    },
+    {
+     "part": "kiriko-bare-textures.zip.part005.b64",
+     "raw_bytes": 14680064,
+     "blob_sha": "b9c2871947be206fc02656424a725ae176c03595"
+    },
+    {
+     "part": "kiriko-bare-textures.zip.part006.b64",
+     "raw_bytes": 14680064,
+     "blob_sha": "bc33aaaaeb6ed46853cdc8ffbb8e82e21d3d14ed"
+    },
+    {
+     "part": "kiriko-bare-textures.zip.part007.b64",
+     "raw_bytes": 14680064,
+     "blob_sha": "f167fade06c8d7893772a7d4323b59f03ecfec79"
+    },
+    {
+     "part": "kiriko-bare-textures.zip.part008.b64",
+     "raw_bytes": 14680064,
+     "blob_sha": "967e7497ce2ae8a66202303b4c68d860c5ca8825"
+    },
+    {
+     "part": "kiriko-bare-textures.zip.part009.b64",
+     "raw_bytes": 14680064,
+     "blob_sha": "57d648ed769b4e6ac425775197295d5001128ef0"
+    },
+    {
+     "part": "kiriko-bare-textures.zip.part010.b64",
+     "raw_bytes": 14680064,
+     "blob_sha": "57e97e3ccf79e6125c22f33bc148b5f0ad39c7e1"
+    },
+    {
+     "part": "kiriko-bare-textures.zip.part011.b64",
+     "raw_bytes": 14680064,
+     "blob_sha": "7f5bb228add29c3674d0a3bd1bf4f99515cc3bbc"
+    },
+    {
+     "part": "kiriko-bare-textures.zip.part012.b64",
+     "raw_bytes": 185681,
+     "blob_sha": "5b9e853d6fe2eaa0d81a7a452209acd2bd36847e"
+    }
+   ],
+   "reassemble": "cat kiriko-bare-textures.zip.part*.b64 | base64 -d > kiriko-bare-textures.zip"
+  }
+ ]
+}

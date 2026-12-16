@@ -1320,3 +1320,5 @@ Megami textures rewired from master source build (yellow top/tan pants/brown gau
 - 2026-12-15 physics playground fixed renders: 56 captures sheets1-7 reports/3d-show-physics-playground-fixed-2026-12-15/, no black blocks, base-default labelled, Spooki/Melanie defects remain.
 
 - 2026-12-15 3D show Ep1 tub/flood test landed reports/3d-show-ep1-test-2026-12-15/ Kiriko/Adri/Megami, Adri dress export fixed from source blend.
+
+- 2026-12-15 Pond clothing measured + fit template + alternate 2K outfit proof landed reports/pond-fit-2026-12-15/ commit 92beb98497. Suit Holo.001 is body surface; belt/mask/goggles/gloves/boots separate.

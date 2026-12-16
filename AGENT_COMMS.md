@@ -1318,3 +1318,5 @@ Megami textures rewired from master source build (yellow top/tan pants/brown gau
 - 2026-12-15 3D SHOW ALIVE TEST: Kiriko/Adri/Megami (final tattoos+afro) voices+lip-sync+blinking+idle in Ep1 set, video reports/3d-show-alive-2026-12-15/alive-test.mp4 commit b0c19357, report+script same folder. Adri dress export owed (base default+own hair/necklace in test).
 
 - 2026-12-15 physics playground fixed renders: 56 captures sheets1-7 reports/3d-show-physics-playground-fixed-2026-12-15/, no black blocks, base-default labelled, Spooki/Melanie defects remain.
+
+- 2026-12-15 3D show Ep1 tub/flood test landed reports/3d-show-ep1-test-2026-12-15/ Kiriko/Adri/Megami, Adri dress export fixed from source blend.

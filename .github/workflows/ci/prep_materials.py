@@ -4299,6 +4299,14 @@ def needs_uv_layer(uv_layer_names, slot_has_texture):
     return not uv_layer_names and bool(slot_has_texture)
 
 
+def view_layer_names(objects):
+    """Pure FIX 93 (Millie export #104): after duplicate
+    objects are deleted, view_layer.objects can carry None
+    entries; {o.name ...} crashed prep. Skip None/dead."""
+    return {o.name for o in (objects or [])
+            if o is not None and getattr(o, "name", None)}
+
+
 def skin_generic_color_attrs(attr_rows, mesh_has_skin):
     """Pure (FIX 36, Master Raven SKIN COLOR_0): census
     removed PSKVTXCOL_0/custom_normal from Head.001
@@ -4455,7 +4463,10 @@ def mesh_census_and_color_fix(report):
         # not listed in color_attributes still export
         # COLOR_n on skin primitives.
         has_skin_mesh = any(skin_material(n)
-                            for n in slot_names if n)
+                            for n in slot_names if n) or \
+            bool(re.search(r"eye|iris|sclera|pupil|cornea",
+                           " ".join(n for n in slot_names
+                                    if n), re.I))  # FIX 93
         attr_rows = [{"name": a.name,
                       "data_type": getattr(
                           a, "data_type", None)}
@@ -6912,7 +6923,7 @@ def main(argv):
     # everything the maker ships, show the fitted default,
     # alternates fitted when selected, never stacked/loose
     # on the default and never deleted.
-    _vl = {o.name for o in bpy.context.view_layer.objects}
+    _vl = view_layer_names(bpy.context.view_layer.objects)  # FIX 93
     _excl_objs = [
         {"name": ob.name,
          "in_view_layer": ob.name in _vl,
@@ -6986,7 +6997,7 @@ def main(argv):
     # tagged default (fitted, shown) or alternate
     # (preserved, selectable, default-off). Untagged =
     # would stack loose or be lost: FAIL loud in report.
-    _vl92 = {o.name for o in bpy.context.view_layer.objects}
+    _vl92 = view_layer_names(bpy.context.view_layer.objects)  # FIX 93
     _census92 = wardrobe_preservation_census([
         {"name": ob.name, "in_view_layer": ob.name in _vl92,
          "hide_render": bool(ob.hide_render),

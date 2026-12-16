@@ -340,6 +340,128 @@ def apply_final_clamp_sweep(report):
     return swept
 
 
+def sclera_opening_plan(sclera_centers, iris_centers):
+    """Pure FIX 95: indices of sclera faces covering iris.
+
+    Millie solo #61 identical #56 orange oval, gate PASS:
+    Eyes mesh sclera 240f / iris 136f / pupil 160f, pupil
+    Material.002 exported alphaMode=MASK factor alpha 0,
+    iris opaque dark -- but opaque sclera sphere renders in
+    front of both (source group shader masked it; solid
+    conversion + Color attr removal lost the mask). A sclera
+    face covers the iris when its center is within the iris
+    disc radius (max iris center distance from iris centroid,
+    per eye side by x sign) in XY and in front (z greater
+    than iris centroid z; Blender eyes face +Y in local
+    space for Tiny Eye, so use y as front axis when the
+    iris spread in y is smallest). Returns sorted indices.
+    """
+    if not sclera_centers or not iris_centers:
+        return []
+    # front axis = axis with smallest iris spread (disc normal)
+    spreads = [max(c[a] for c in iris_centers) -
+               min(c[a] for c in iris_centers) for a in range(3)]
+    front = spreads.index(min(spreads))
+    plane = [a for a in range(3) if a != front]
+    out = []
+    for side in (lambda x: x < 0, lambda x: x >= 0):
+        iris = [c for c in iris_centers if side(c[plane[0]])]
+        if not iris:
+            continue
+        cen = [sum(c[a] for c in iris) / len(iris)
+               for a in range(3)]
+        radius = max(((c[plane[0]] - cen[plane[0]]) ** 2 +
+                      (c[plane[1]] - cen[plane[1]]) ** 2) ** 0.5
+                     for c in iris)
+        if radius <= 0:
+            continue
+        for i, c in enumerate(sclera_centers):
+            if not side(c[plane[0]]):
+                continue
+            d = ((c[plane[0]] - cen[plane[0]]) ** 2 +
+                 (c[plane[1]] - cen[plane[1]]) ** 2) ** 0.5
+            if d <= radius and c[front] >= cen[front]:
+                out.append(i)
+    return sorted(set(out))
+
+
+def apply_eye_fix95(report):
+    """FIX 95: eye slot alpha restore + sclera opening.
+
+    For every mesh carrying sclera+iris slots: force Alpha
+    scalar 1.0 opaque on sclera/iris/other eye-slot
+    materials (pupil Material.002 alpha 0 MASK, solo #61),
+    census slot bounds, delete sclera faces covering the
+    iris disc (working copy). Loud PREP-EYE95."""
+    done = []
+    for obj in bpy.data.objects:
+        if obj.type != "MESH" or obj.data is None:
+            continue
+        slots = [s.material.name if s.material else ""
+                 for s in obj.material_slots]
+        low = [n.lower() for n in slots]
+        if not (any("sclera" in n for n in low) and
+                any("iris" in n for n in low)):
+            continue
+        mesh = obj.data
+        for s in obj.material_slots:
+            mat = s.material
+            if mat is None or not mat.use_nodes or \
+                    mat.node_tree is None:
+                continue
+            for nd in mat.node_tree.nodes:
+                if nd.type != "BSDF_PRINCIPLED":
+                    continue
+                inp = nd.inputs.get("Alpha")
+                if inp is not None and not inp.links and \
+                        float(inp.default_value) < 0.99:
+                    print("PREP-EYE95 %s Alpha %r -> 1.0 "
+                          "opaque eye slot (FIX 95)"
+                          % (mat.name, inp.default_value))
+                    inp.default_value = 1.0
+            for attr, val in (("blend_method", "OPAQUE"),
+                              ("surface_render_method",
+                               "DITHERED")):
+                if hasattr(mat, attr):
+                    try:
+                        setattr(mat, attr, val)
+                    except Exception:  # noqa: BLE001
+                        pass
+        sclera_idx = [i for i, n in enumerate(low)
+                      if "sclera" in n]
+        iris_idx = [i for i, n in enumerate(low)
+                    if "iris" in n]
+        sclera_faces = [p for p in mesh.polygons
+                        if p.material_index in sclera_idx]
+        iris_faces = [p for p in mesh.polygons
+                      if p.material_index in iris_idx]
+        plan = sclera_opening_plan(
+            [tuple(p.center) for p in sclera_faces],
+            [tuple(p.center) for p in iris_faces])
+        print("PREP-EYE95 %s sclera_faces=%d iris_faces=%d "
+              "covering=%d (FIX 95)"
+              % (obj.name, len(sclera_faces),
+                 len(iris_faces), len(plan)))
+        if plan and len(plan) < len(sclera_faces):
+            import bmesh
+            bm = bmesh.new()
+            bm.from_mesh(mesh)
+            bm.faces.ensure_lookup_table()
+            doomed = [bm.faces[sclera_faces[i].index]
+                      for i in plan]
+            bmesh.ops.delete(bm, geom=doomed,
+                             context="FACES")
+            bm.to_mesh(mesh)
+            bm.free()
+            mesh.update()
+        done.append({"object": obj.name,
+                     "sclera_faces": len(sclera_faces),
+                     "iris_faces": len(iris_faces),
+                     "covering_deleted": len(plan)})
+    report["eye_fix95"] = done
+    return done
+
+
 def normal_candidate(diffuse_name, image_names):
     """Pure: paired normal-map name for a diffuse pick, from the
     material's own slot images. headd->headn, hair_d->hair_n,
@@ -7394,6 +7516,7 @@ def main(argv):
     # unlink (FIX 86 dead-coat unlink exposed Coat
     # Roughness default 1.45 on Millie skin, validator
     # x4 out of range, export #99).
+    apply_eye_fix95(report)
     apply_final_clamp_sweep(report)
     _before_mtime = (os.path.getmtime(out_blend)
                      if os.path.exists(out_blend) else None)

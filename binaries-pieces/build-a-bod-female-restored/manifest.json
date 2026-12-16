@@ -1,0 +1,21 @@
+{
+ "slug": "build-a-bod-female",
+ "source": "Blender Artists Build-A-Bod thread 1146338 attachment BuildABod_Female_1_3.7z (CC BY 4.0, Neroticus)",
+ "keys": "277 key blocks / 276 named on G3F (Blender census 2026-12-15)",
+ "served_glb_keys": 0,
+ "files": [
+  {
+   "name": "BuildABod_Female_1_3.7z",
+   "bytes": 4386706,
+   "sha256": "5db2905d3333854930e3dff724c1c39e4db2e17a0457c412993d517043e0e23b",
+   "parts": [
+    {
+     "part": "BuildABod_Female_1_3.7z.part000.b64",
+     "raw_bytes": 4386706,
+     "blob_sha": "3d6c3d8fd6d90554d8ead937cb8c836a658942c9"
+    }
+   ],
+   "reassemble": "cat BuildABod_Female_1_3.7z.part*.b64 | base64 -d > BuildABod_Female_1_3.7z"
+  }
+ ]
+}

@@ -1742,7 +1742,14 @@ def grey_sweep_verdict(rows):
     for r in rows:
         if not r.get("grey_spots"):
             continue
-        (fatal if r.get("faces") else warning).append(r["name"])
+        # FIX 94: grey ONLY on preserved alternate wardrobe
+        # (Millie Nun Suit Material.007, export #106) is
+        # white-factored in the sweep + named warning; any
+        # default-render face stays fatal exactly as before.
+        if r.get("faces") and not r.get("default_faces", r["faces"]):
+            warning.append(r["name"])
+        else:
+            (fatal if r.get("faces") else warning).append(r["name"])
     return sorted(set(fatal)), sorted(set(warning))
 
 
@@ -2833,7 +2840,7 @@ def material_grey_spots(mat):
     return spots
 
 
-def final_grey_sweep(materials, faces, report):
+def final_grey_sweep(materials, faces, report, default_faces=None):
     """FIX 20 final assert, after ALL repairs, before save:
     re-apply the grey repair to EVERY material (duplicates,
     unused, group-internal Principleds, no-node-tree,
@@ -2891,8 +2898,27 @@ def final_grey_sweep(materials, faces, report):
                     "diffuse_color flat 0.8 grey synced to "
                     "repaired Base Color %s (FIX 20)"
                     % [round(c, 4) for c in bc.default_value])
+        # FIX 94: alternate-only unauthored grey -> white
+        # factor (neutral, no diffuse invented), loud.
+        if default_faces is not None and faces.get(mat.name, 0) \
+                and not default_faces.get(mat.name, 0) \
+                and material_grey_spots(mat):
+            for pr in principleds:
+                bc = pr.inputs.get("Base Color")
+                if bc is not None and is_flat_grey(list(bc.default_value)):
+                    bc.default_value = (1.0, 1.0, 1.0, 1.0)
+            if is_flat_grey(list(getattr(mat, "diffuse_color", []) or [])):
+                mat.diffuse_color = (1.0, 1.0, 1.0, 1.0)
+            entry["repairs"].append(
+                "alternate-wardrobe-only flat 0.8 grey -> white "
+                "factor, preserved selectable, default render "
+                "unaffected (FIX 94)")
+            print("PREP-GREY94 %s: alternate-only grey white-"
+                  "factored faces=%d (FIX 94)"
+                  % (mat.name, faces.get(mat.name, 0)))
         spots = material_grey_spots(mat)
         rows.append({"name": mat.name,
+                     "default_faces": (default_faces or {}).get(mat.name, faces.get(mat.name, 0)),
                      "faces": faces.get(mat.name, 0),
                      "grey_spots": spots})
         for line in entry["repairs"]:
@@ -7249,7 +7275,7 @@ def main(argv):
     # is explained, not guessed: exporter skips materials
     # assigned to zero polygons, and the deleted hair
     # variant's materials no longer count as used.
-    faces = {}
+    faces, faces_default = {}, {}
     for ob in bpy.data.objects:
         if ob.type != "MESH":
             continue
@@ -7260,6 +7286,8 @@ def main(argv):
                 name = slot_mats[poly.material_index]
                 if name:
                     faces[name] = faces.get(name, 0) + 1
+                    if ob.get("xxxsl_wardrobe_role") != "alternate":
+                        faces_default[name] = faces_default.get(name, 0) + 1
     used_mats = {}
     for ob in bpy.data.objects:
         if ob.type != "MESH":
@@ -7350,7 +7378,7 @@ def main(argv):
     # FIX 20 final grey sweep + assert (every material incl.
     # duplicates/unused/group/no-Principled), before save.
     grey_fatal = final_grey_sweep(list(bpy.data.materials),
-                                  faces, report)
+                                  faces, report, faces_default)
     # FIX 73: shape-key census/Basis rename/unmute before save.
     apply_shape_key_census(report)
     # FIX 83: source autopack would pack unreachable maker
@@ -7423,9 +7451,11 @@ def main(argv):
     # material would export); zero-face/unused grey is named
     # warning — exporter skips it, defect gate cannot see it
     # (FIX 20 verdict alignment, shipped gate unchanged).
+    # FIX 94: alternate-only grey white-factored in sweep;
+    # fatal only with default-render faces.
     grey_fail_fatal = sorted({n for n in
                               report.get("grey_failures", [])
-                              if faces.get(n, 0)})
+                              if faces_default.get(n, 0)})
     for name in sorted({n for n in
                         report.get("grey_failures", [])
                         if not faces.get(n, 0)}):

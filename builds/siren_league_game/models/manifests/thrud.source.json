@@ -864,14 +864,17 @@
    "faces": 16745
   },
   "Torso-3": {
-   "image": "TorsoB_jpg",
-   "normal": "TorsoB_jpg",
+   "image": "ThrudTorsoTattoo_D",
+   "normal": "ThrudTorso_N",
    "alpha": null,
    "images": [
+    "ThrudTorsoTattoo_D",
+    "ThrudTorso_N"
+   ],
+   "blend_partners": [
     "TorsoB_jpg"
    ],
-   "blend_partners": [],
-   "diffuse_pick": "TorsoB_jpg",
+   "diffuse_pick": "ThrudTorsoTattoo_D",
    "no_diffuse_source": false,
    "diffuse_evidence": null,
    "tree_images": [
@@ -1091,15 +1094,17 @@
    "faces": 344
   },
   "Genitalia-1": {
-   "image": "GensMapSSS_Default_P_1009",
-   "normal": "TorsoB_jpg",
+   "image": "ThrudTorsoTattoo_D",
+   "normal": "ThrudTorso_N",
    "alpha": null,
    "images": [
-    "GensMapSSS_Default_P_1009",
+    "ThrudTorsoTattoo_D",
+    "ThrudTorso_N"
+   ],
+   "blend_partners": [
     "TorsoB_jpg"
    ],
-   "blend_partners": [],
-   "diffuse_pick": "GensMapSSS_Default_P_1009",
+   "diffuse_pick": "ThrudTorsoTattoo_D",
    "no_diffuse_source": false,
    "diffuse_evidence": null,
    "tree_images": [
@@ -1119,15 +1124,17 @@
    "faces": 1450
   },
   "Anus-2": {
-   "image": "GensMapSSS_Default_P_1009",
-   "normal": "TorsoB_jpg",
+   "image": "ThrudTorsoTattoo_D",
+   "normal": "ThrudTorso_N",
    "alpha": null,
    "images": [
-    "GensMapSSS_Default_P_1009",
+    "ThrudTorsoTattoo_D",
+    "ThrudTorso_N"
+   ],
+   "blend_partners": [
     "TorsoB_jpg"
    ],
-   "blend_partners": [],
-   "diffuse_pick": "GensMapSSS_Default_P_1009",
+   "diffuse_pick": "ThrudTorsoTattoo_D",
    "no_diffuse_source": false,
    "diffuse_evidence": null,
    "tree_images": [
@@ -1150,6 +1157,7 @@
   "ArmsB",
   "LegsB",
   "MouthB_B",
+  "TorsoB_jpg",
   "bump"
  ],
  "images": {
@@ -1685,6 +1693,6 @@
   "GZM_ToeRev",
   "GZM_UpLid"
  ],
- "glb_bytes": 261570776,
+ "glb_bytes": 282625076,
  "preset": "XXXSL locked no-loss glTF export preset"
 }

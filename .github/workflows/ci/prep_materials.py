@@ -393,7 +393,8 @@ def classify_map_role(name):
 # duplicate Head material, GenitalsColor beat BodyD on Body).
 OVERLAY_TOKENS = {"lips", "blush", "liner", "makeup", "genitals",
                   "mask", "shadow", "shadows", "eyeliner",
-                  "eyeshadow", "tattoo", "decal", "overlay"}
+                  "eyeshadow", "tattoo", "decal", "overlay",
+                  "detail", "dirt"}  # FIX 65 Karlach Panam_Detail_Face/Ada_Face_Dirt
 
 
 def _stem_core(name):
@@ -511,7 +512,13 @@ def choose_diffuse_candidate(names, material_name=None,
     Bayonetta skin trees carry sRGB 'arms texture copia'
     (chromatic pale) beside Non-Color Arms_Jessie_S specular
     (neutral grey); name order picked the specular and the
-    frame was grey-noise skin."""
+    frame was grey-noise skin. FIX 65: non-overlay beats
+    stem-overlap -- Karlach FACE picked unknown pale
+    Panam_Detail_Face (core ends 'face' = overlap) over
+    diffuse KarlachHead_D (red); detail/dirt maps are
+    overlays over the base diffuse, never the base when a
+    non-overlay candidate exists. Exact stem match still
+    ranks first."""
     names = list(names)
     mat_core = _stem_core(material_name) if material_name else ""
     best, best_score = None, None
@@ -525,8 +532,8 @@ def choose_diffuse_candidate(names, material_name=None,
             core.endswith(mat_core) or mat_core.endswith(core))
         srgb = bool(colorspaces) and \
             "srgb" in str(colorspaces.get(name, "")).lower()
-        score = (stem_match, stem_overlap, not _is_overlay(name),
-                 srgb, role == "diffuse", -idx)
+        score = (stem_match, not _is_overlay(name),
+                 stem_overlap, srgb, role == "diffuse", -idx)
         if best_score is None or score > best_score:
             best, best_score = name, score
     return best
@@ -1027,7 +1034,9 @@ def outfit_variant_plan(objects):
     exempt_re = re.compile(
         r"hair|body|skin|face|eye|teeth|tongue|lash|brow",
         re.I)
-    weapon_re = re.compile(r"weapon|gun|rifle|pistol", re.I)
+    weapon_re = re.compile(
+        r"weapon|gun|rifle|pistol|"
+        r"(?:great|battle|war|hand|throwing)?axe\b", re.I)  # FIX 65
     delete, kept_exempt = [], []
     for o in objects:
         name = o["name"]
@@ -1164,7 +1173,8 @@ def giant_variant_plan(objects, pack_present=None):
         re.I)
     weapon_re = re.compile(
         r"weapon|gun|rifle|pistol|staff|wand|sword|katana|"
-        r"spear|dagger|\baxe\b|\bmace\b|\bhammer\b", re.I)
+        r"spear|dagger|(?:great|battle|war|hand|throwing)?axe\b|"
+        r"\bmace\b|\bhammer\b", re.I)  # FIX 65 Greataxe
     cats = {}
     for o in objects:
         m = re.match(r"^(.+?)[ _](\d+)(?:\s*\(.*\))?$",
@@ -1183,7 +1193,7 @@ def giant_variant_plan(objects, pack_present=None):
             why = "futa/strapon variant"
         elif weapon_re.search(name) and \
                 not exempt_re.search(name):
-            why = "weapon/staff, never default (FIX 51)"
+            why = "weapon/staff, never default (FIX 51/65)"
         elif diag > 3.0 * ref and not (
                 body_re.search(name) and diag <= 3.0 * ref):
             why = "giant bbox outlier diag=%.2f ref=%.2f" % (

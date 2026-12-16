@@ -5,7 +5,8 @@
 # Chain, no fallbacks anywhere: sparse checkout (repo is huge; only
 # the tools + this girl's chunk sets) -> reassemble source chunks with
 # hash verification -> source zip/rar/7z unpack (FIX 57/88) -> optional
-# textures zip/rar/7z unpack (up to 5 packs, FIX 88) + relink on a
+# textures zip/rar/7z unpack (5 chunk packs FIX 88 + pack 6
+# chunk set or URL download FIX 96) + relink on a
 # working copy -> official Khronos exporter via the locked preset
 # (league/tools/export_girl_standard.py) -> gate_glb.py (Khronos
 # validator + source-match counts in==out) -> chunk GLB 20 MB parts +
@@ -81,6 +82,36 @@ on:
         required: false
         type: string
         default: ""
+      textures_parts_6:
+        description: "Optional textures pack 6 chunk set path (FIX 96, blank = none; not with textures_url_6)"
+        required: false
+        type: string
+        default: ""
+      textures_sha256_6:
+        description: "Expected SHA-256 of reassembled textures pack 6 archive"
+        required: false
+        type: string
+        default: ""
+      textures_url_6:
+        description: "Optional textures pack 6 URL: MediaFire file page or direct https .zip/.rar/.7z (FIX 96; runner downloads, verifies, chunks+commits it)"
+        required: false
+        type: string
+        default: ""
+      textures_url_sha256_6:
+        description: "Expected SHA-256 of URL pack 6 archive (blank = computed + recorded in chunk MANIFEST)"
+        required: false
+        type: string
+        default: ""
+      textures_url_size_6:
+        description: "Expected byte size of URL pack 6 archive (blank = any non-empty)"
+        required: false
+        type: string
+        default: ""
+      textures_url_name_6:
+        description: "Archive filename for URL pack 6, e.g. Lara-Croft_textures-rotr-part2.rar (blank = derive from URL)"
+        required: false
+        type: string
+        default: ""
       blend_name:
         description: "Blend filename (blank = derive from source_parts, or discover the single blend inside a source archive)"
         required: false
@@ -117,6 +148,12 @@ jobs:
       TEXTURES_SHA256_4: ${{ inputs.textures_sha256_4 }}
       TEXTURES_PARTS_5: ${{ inputs.textures_parts_5 }}
       TEXTURES_SHA256_5: ${{ inputs.textures_sha256_5 }}
+      TEXTURES_PARTS_6: ${{ inputs.textures_parts_6 }}
+      TEXTURES_SHA256_6: ${{ inputs.textures_sha256_6 }}
+      TEXTURES_URL_6: ${{ inputs.textures_url_6 }}
+      TEXTURES_URL_SHA256_6: ${{ inputs.textures_url_sha256_6 }}
+      TEXTURES_URL_SIZE_6: ${{ inputs.textures_url_size_6 }}
+      TEXTURES_URL_NAME_6: ${{ inputs.textures_url_name_6 }}
       BLENDER_VERSION: "5.0.1"
       TOOLS: builds/siren_league_game/league/tools
       MODELS: builds/siren_league_game/models
@@ -136,6 +173,7 @@ jobs:
             ${{ inputs.textures_parts_3 }}
             ${{ inputs.textures_parts_4 }}
             ${{ inputs.textures_parts_5 }}
+            ${{ inputs.textures_parts_6 }}
           sparse-checkout-cone-mode: false
 
       - name: Show runner resources
@@ -251,7 +289,7 @@ jobs:
           echo "BLEND_NAME=$BLEND_NAME" >> "$GITHUB_ENV"
 
       - name: Reassemble + unpack textures (if given)
-        if: inputs.textures_parts != '' || inputs.textures_parts_2 != '' || inputs.textures_parts_3 != '' || inputs.textures_parts_4 != '' || inputs.textures_parts_5 != ''
+        if: inputs.textures_parts != '' || inputs.textures_parts_2 != '' || inputs.textures_parts_3 != '' || inputs.textures_parts_4 != '' || inputs.textures_parts_5 != '' || inputs.textures_parts_6 != '' || inputs.textures_url_6 != ''
         run: |
           set -euo pipefail
           # FIX 88 multi-pack: Lara ships FIVE texture rars
@@ -266,20 +304,44 @@ jobs:
           # so pack subdirs are transparent to it.
           mkdir -p work/textures
           PACK_COUNT=0
-          for SLOT in 1 2 3 4 5; do
+          for SLOT in 1 2 3 4 5 6; do
             case "$SLOT" in
               1) PARTS="$TEXTURES_PARTS"; SHA="$TEXTURES_SHA256" ;;
               2) PARTS="${TEXTURES_PARTS_2:-}"; SHA="${TEXTURES_SHA256_2:-}" ;;
               3) PARTS="${TEXTURES_PARTS_3:-}"; SHA="${TEXTURES_SHA256_3:-}" ;;
               4) PARTS="${TEXTURES_PARTS_4:-}"; SHA="${TEXTURES_SHA256_4:-}" ;;
               5) PARTS="${TEXTURES_PARTS_5:-}"; SHA="${TEXTURES_SHA256_5:-}" ;;
+              6) PARTS="${TEXTURES_PARTS_6:-}"; SHA="${TEXTURES_SHA256_6:-}" ;;
             esac
-            [ -n "$PARTS" ] || continue
+            # FIX 96 pack 6 URL route: Lara ROTR part 2 (1.75 GB
+            # MediaFire) -- browser download interrupted, so the
+            # runner fetches it. Exactly one of chunk set / URL.
+            URL6=""
+            if [ "$SLOT" = 6 ]; then URL6="${TEXTURES_URL_6:-}"; fi
+            if [ -n "$PARTS" ] && [ -n "$URL6" ]; then
+              echo "FAIL: textures pack 6 given as both chunk set and URL; pick one"
+              exit 3
+            fi
+            [ -n "$PARTS" ] || [ -n "$URL6" ] || continue
             PACK_COUNT=$((PACK_COUNT + 1))
-            python3 .github/workflows/ci/reassemble.py --out-dir work/src "$PARTS"
-            ARCHIVE_NAME="$(basename "$PARTS" .parts)"
-            ARCHIVE="$(find work/src -name "$ARCHIVE_NAME" -type f | head -n1)"
-            if [ -z "$ARCHIVE" ]; then echo "FAIL: textures pack $SLOT archive $ARCHIVE_NAME not found"; exit 3; fi
+            if [ -n "$URL6" ]; then
+              mkdir -p work/downloads work/logs
+              python3 .github/workflows/ci/fetch_url_pack.py \
+                --url "$URL6" --out-dir work/downloads \
+                --name "${TEXTURES_URL_NAME_6:-}" \
+                --sha256 "${TEXTURES_URL_SHA256_6:-}" \
+                --size "${TEXTURES_URL_SIZE_6:-}" \
+                --report work/logs/textures-url6.json \
+                2>&1 | tee work/logs/textures-url6.log
+              ARCHIVE_NAME="$(python3 -c 'import json; print(json.load(open("work/logs/textures-url6.json"))["name"])')"
+              ARCHIVE="work/downloads/$ARCHIVE_NAME"
+              SHA=""
+            else
+              python3 .github/workflows/ci/reassemble.py --out-dir work/src "$PARTS"
+              ARCHIVE_NAME="$(basename "$PARTS" .parts)"
+              ARCHIVE="$(find work/src -name "$ARCHIVE_NAME" -type f | head -n1)"
+            fi
+            if [ -z "$ARCHIVE" ] || [ ! -f "$ARCHIVE" ]; then echo "FAIL: textures pack $SLOT archive $ARCHIVE_NAME not found"; exit 3; fi
             if [ -n "$SHA" ]; then
               ACTUAL="$(sha256sum "$ARCHIVE" | cut -d' ' -f1)"
               echo "textures pack $SLOT sha256: $ACTUAL (expected $SHA)"
@@ -307,6 +369,17 @@ jobs:
             if [ "$COUNT" -eq 0 ]; then
               echo "FAIL: textures pack $SLOT archive $ARCHIVE_NAME unpacked zero files"
               exit 3
+            fi
+            if [ -n "$URL6" ]; then
+              # FIX 96: chunk the fetched archive into the repo
+              # chunk-store layout; committed with the export
+              # below so later runs use textures_parts_6 and
+              # never re-download 1.75 GB.
+              PACK6_DEST="source_chunks/downloads_backup/${ARCHIVE_NAME}.parts"
+              python3 .github/workflows/ci/chunk_glb.py \
+                "$ARCHIVE" "$PACK6_DEST" "downloads/${ARCHIVE_NAME}"
+              echo "PACK6_DEST=$PACK6_DEST" >> "$GITHUB_ENV"
+              echo "FIX96 pack 6 chunked for repo: $PACK6_DEST"
             fi
           done
           if [ "$PACK_COUNT" -eq 0 ]; then
@@ -409,7 +482,7 @@ jobs:
             echo "FAIL: Blender version mismatch, expected ${BLENDER_VERSION}"; exit 3; }
 
       - name: Relink textures on working copy (if textures given)
-        if: inputs.textures_parts != '' || inputs.textures_parts_2 != '' || inputs.textures_parts_3 != '' || inputs.textures_parts_4 != '' || inputs.textures_parts_5 != '' || env.SOURCE_ARCHIVE == '1'
+        if: inputs.textures_parts != '' || inputs.textures_parts_2 != '' || inputs.textures_parts_3 != '' || inputs.textures_parts_4 != '' || inputs.textures_parts_5 != '' || inputs.textures_parts_6 != '' || inputs.textures_url_6 != '' || env.SOURCE_ARCHIVE == '1'
         run: |
           set -euo pipefail
           mkdir -p work/logs
@@ -533,6 +606,12 @@ jobs:
           git add --sparse "$DEST" \
             "$MODELS/manifests/${GIRL}.source.json" \
             "$MODELS/manifests/${GIRL}.gate.json"
+          # FIX 96: URL-fetched pack 6 chunk set rides the same
+          # commit (gate PASS only, like the GLB).
+          if [ -n "${PACK6_DEST:-}" ]; then
+            git add -f --sparse "$PACK6_DEST"
+            echo "FIX96 committing fetched pack 6 chunk set: $PACK6_DEST"
+          fi
           git status --short
           # FIX77-NOTHING-TO-COMMIT-BEGIN
           # Export #86: gate PASS + chunked, but chunk set +

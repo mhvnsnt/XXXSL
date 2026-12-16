@@ -368,6 +368,11 @@ def classify_map_role(name):
     stem = re.sub(r"\.texout$", "", stem, flags=re.I)  # FIX 59
     stem = re.sub(r"[._]<UDIM>$", "", stem, flags=re.I)
     stem = re.sub(r"[._]1\d{3}$", "", stem)
+    # FIX 82: maker 'wrapped' suffix hides the role letter --
+    # Tifa_Head_D_wrapped / Tifa_Head_N_wrapped read unknown,
+    # so white mascara_dripping_c (FIX 81 _C diffuse) beat the
+    # real sRGB head skin diffuse and solo #52 face was white.
+    stem = re.sub(r"[._ ]wrapped$", "", stem, flags=re.I)
     tokens = [t for t in re.split(r"[^A-Za-z0-9]+", stem) if t]
     if tokens:
         last = tokens[-1].lower()
@@ -415,7 +420,7 @@ def classify_map_role(name):
 OVERLAY_TOKENS = {"lips", "blush", "liner", "makeup", "genitals",
                   "mask", "shadow", "shadows", "eyeliner",
                   "eyeshadow", "tattoo", "decal", "overlay",
-                  "detail", "dirt"}  # FIX 65 Karlach Panam_Detail_Face/Ada_Face_Dirt
+                  "detail", "dirt", "mascara"}  # FIX 65 detail/dirt; FIX 82 mascara layer
 
 
 def _stem_core(name):

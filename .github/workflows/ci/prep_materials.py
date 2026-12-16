@@ -3508,26 +3508,41 @@ def remove_hidden_proxy_meshes(report):
              kept_hidden_materialed))
 
 
+BASIS_KEY_RE = re.compile(r"^basis(?=$|[^a-zA-Z])", re.I)
+
+
 def shape_key_rename_plan(names):
-    """Pure FIX 73 (Malevola export #82, 668<670): Eye L/R
-    each carry 14 keys, GLB carries 13 (old manifest same).
-    Khronos exporter skips the first key block AND any later
-    key literally named 'Basis'; inventory counts len-1, so
-    a non-first Basis morph vanishes silently. Rename plan:
-    every 'Basis' after index 0 -> 'Basis_morph73' (unique
+    """Pure FIX 73/74 (Malevola exports #82/#83, 668<670):
+    Eye L/R each carry 14 keys, GLB carries 13. Export #83
+    gate named the missing morphs exactly: non-first
+    'Basis Old (do not delete)' on each eye (first key
+    'Basis (do not delete)' is the reference). Khronos
+    exporter skips the first key block AND any later
+    Basis-named key; inventory counts len-1, so a non-first
+    Basis morph vanishes silently. Rename plan: every
+    Basis* key after index 0 -> 'Morph74_' + name (unique
     suffix if taken). Data untouched, working copy only."""
     plan = {}
     taken = set(names)
     for i, name in enumerate(names):
-        if i and name == "Basis":
-            new = "Basis_morph73"
+        if i and BASIS_KEY_RE.match(name or ""):
+            new = "Morph74_" + name
             n = 1
             while new in taken:
                 n += 1
-                new = "Basis_morph73_%d" % n
+                new = "Morph74_%s_%d" % (name, n)
             plan[i] = new
             taken.add(new)
     return plan
+
+
+def shape_key_relative_plan(names, relative_names):
+    """Pure FIX 74: a non-first key whose relative_key is
+    itself reads as a second basis to the exporter and is
+    skipped like the reference. Plan: indices to re-point
+    at the reference (index 0)."""
+    return [i for i in range(1, len(names))
+            if relative_names[i] == names[i]]
 
 
 def apply_shape_key_census(report):
@@ -3546,11 +3561,20 @@ def apply_shape_key_census(report):
         names = [kb.name for kb in blocks]
         plan = shape_key_rename_plan(names)
         for i, new in plan.items():
-            print("PREP-KEYS73 %r key[%d] %r -> %r (non-first "
-                  "Basis morph exporter would skip; FIX 73)"
+            print("PREP-KEYS74 %r key[%d] %r -> %r (non-first "
+                  "Basis morph exporter would skip; FIX 74)"
                   % (ob.name, i, names[i], new))
             blocks[i].name = new
             names[i] = new
+        relative = [getattr(getattr(kb, "relative_key", None),
+                            "name", None) for kb in blocks]
+        for i in shape_key_relative_plan(names, relative):
+            print("PREP-KEYS74 %r key[%d] %r relative_key "
+                  "was itself -> %r (second basis exporter "
+                  "would skip; FIX 74)"
+                  % (ob.name, i, names[i], names[0]))
+            blocks[i].relative_key = blocks[0]
+            relative[i] = names[0]
         muted = [kb.name for kb in blocks if kb.mute]
         for kb in blocks:
             kb.mute = False
@@ -3564,6 +3588,7 @@ def apply_shape_key_census(report):
                     zero.append(kb.name)
         row = {"object": ob.name, "mesh": ob.data.name,
                "keys": names, "muted": muted,
+               "relative": relative,
                "zero_delta": zero,
                "reference": getattr(
                    getattr(sk, "reference_key", None),

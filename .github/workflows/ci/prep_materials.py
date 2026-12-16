@@ -1039,10 +1039,63 @@ def futa_slot_plan(objects):
             if not mat or not FUTA_SLOT_RE.search(mat):
                 continue
             n = faces.get(mat, 0)
-            if n and total > n:
+            # FIX 84: a futa-named slot that IS most of the
+            # mesh is the maker's main skin material
+            # (Dimitrescu Material_Futa 21,865 of 26,254
+            # Body faces, FUTA LADY_D skin diffuse) -- deleting
+            # it gutted the body, solo #54 hat/bra floating.
+            # Only a minority slot (Zarya Dick 995) deletes
+            # whole; majority slots go to component surgery
+            # (futa_majority_slot_plan).
+            if n and total > n and n * 4 <= total:
                 out.append({"object": o["name"],
                             "slot_index": idx,
                             "material": mat, "faces": n})
+    return out
+
+
+def futa_majority_slot_plan(objects):
+    """Pure (FIX 84): futa-named slots covering >25% of
+    their mesh = main skin material under a futa name.
+    Never whole-slot delete; apply_futa_slot_faces keeps
+    the largest connected component (the body) and deletes
+    only small separate islands (the graft) plus faces
+    weighted solely to futa/dick-named bones.
+    -> [{object, slot_index, material, faces, total}]"""
+    out = []
+    for o in objects:
+        slots = o.get("slots") or []
+        faces = o.get("faces_by_slot") or {}
+        total = sum(faces.get(m, 0) for m in slots if m)
+        for idx, mat in enumerate(slots):
+            if not mat or not FUTA_SLOT_RE.search(mat):
+                continue
+            n = faces.get(mat, 0)
+            if n and total > n and n * 4 > total:
+                out.append({"object": o["name"],
+                            "slot_index": idx,
+                            "material": mat, "faces": n,
+                            "total": total})
+    return out
+
+
+def futa_component_plan(component_sizes):
+    """Pure (FIX 84): indices of connected components of a
+    majority futa slot to delete. Largest component is the
+    body, always kept. Other islands delete only when each
+    is <=10% of slot faces and together <=15% -- a graft
+    island, never a limb. Single component -> [] (merged
+    graft is bone-weight surgery / census, not blind cut).
+    """
+    sizes = list(component_sizes or [])
+    if len(sizes) < 2:
+        return []
+    total = sum(sizes)
+    keep = max(range(len(sizes)), key=lambda i: sizes[i])
+    out = [i for i, n in enumerate(sizes)
+           if i != keep and n * 10 <= total]
+    if sum(sizes[i] for i in out) * 20 > total * 3:
+        return []
     return out
 
 
@@ -5670,6 +5723,92 @@ def apply_futa_slot_faces(report):
                      "faces_by_slot": faces})
     plan = futa_slot_plan(objs)
     report["futa_slot_faces"] = plan
+    # FIX 84 majority futa slot = main skin: component
+    # surgery, never whole-slot delete (solo #54 body gone).
+    majority = futa_majority_slot_plan(objs)
+    report["futa_majority_slots"] = majority
+    for item in majority:
+        ob = bpy.data.objects[item["object"]]
+        idx = item["slot_index"]
+        bm = bmesh.new()
+        bm.from_mesh(ob.data)
+        bm.faces.ensure_lookup_table()
+        slot_faces = [f for f in bm.faces
+                      if f.material_index == idx]
+        # connected components via shared verts
+        parent = list(range(len(slot_faces)))
+
+        def find(a):
+            while parent[a] != a:
+                parent[a] = parent[parent[a]]
+                a = parent[a]
+            return a
+
+        by_vert = {}
+        for i, f in enumerate(slot_faces):
+            for v in f.verts:
+                j = by_vert.setdefault(v.index, i)
+                ra, rb = find(i), find(j)
+                if ra != rb:
+                    parent[ra] = rb
+        comps = {}
+        for i, f in enumerate(slot_faces):
+            comps.setdefault(find(i), []).append(f)
+        comp_list = sorted(comps.values(),
+                           key=len, reverse=True)
+        sizes = [len(c) for c in comp_list]
+        # census: component bounds + futa-bone weights, so a
+        # merged graft is named exactly in the next log
+        mw = ob.matrix_world
+        census = []
+        for c in comp_list[:8]:
+            pts = [mw @ v.co for f in c for v in f.verts]
+            census.append({
+                "faces": len(c),
+                "bounds": [round(min(q[k] for q in pts), 3)
+                           for k in range(3)] + [
+                    round(max(q[k] for q in pts), 3)
+                    for k in range(3)]})
+        deform = bm.verts.layers.deform.active
+        group_names = {g.index: g.name
+                       for g in ob.vertex_groups}
+        futa_groups = {i for i, n in group_names.items()
+                       if FUTA_SLOT_RE.search(n)}
+        bone_faces = []
+        if deform is not None and futa_groups:
+            for f in slot_faces:
+                if all(any(gi in futa_groups and w >= 0.5
+                           for gi, w in v[deform].items())
+                       for v in f.verts):
+                    bone_faces.append(f)
+        print("PREP-FUTA84 %r slot %r majority skin "
+              "%d/%d faces components=%s census=%s "
+              "futa_bone_groups=%s bone_faces=%d (FIX 84)"
+              % (item["object"], item["material"],
+                 item["faces"], item["total"], sizes,
+                 census,
+                 sorted(group_names[i]
+                        for i in futa_groups),
+                 len(bone_faces)))
+        doomed = []
+        for ci in futa_component_plan(sizes):
+            doomed.extend(comp_list[ci])
+        # merged graft: faces weighted solely to futa bones,
+        # capped at 15% of the slot, never the body
+        if bone_faces and len(bone_faces) * 20 <= \
+                len(slot_faces) * 3:
+            seen = {id(f) for f in doomed}
+            doomed.extend(f for f in bone_faces
+                          if id(f) not in seen)
+        if doomed:
+            bmesh.ops.delete(bm, geom=doomed,
+                             context="FACES")
+            bm.to_mesh(ob.data)
+            print("PREP-FUTA84 %r slot %r: %d graft faces "
+                  "DELETED, body component kept (FIX 84)"
+                  % (item["object"], item["material"],
+                     len(doomed)))
+        bm.free()
     for item in plan:
         ob = bpy.data.objects[item["object"]]
         idx = item["slot_index"]

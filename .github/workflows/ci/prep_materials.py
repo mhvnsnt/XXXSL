@@ -1478,6 +1478,116 @@ def unskinned_origin_plan(objects):
             "kept_unskinned": sorted(kept)}
 
 
+def foot_bone_name(name):
+    """Pure (FIX 76): ankle/foot bone names for foot-x
+    census. DEF-foot.L/R, foot_fk.L, lFoot/rFoot, Foot_L.
+    IK/heel/spin/tweak controls and toes excluded."""
+    n = name or ""
+    if re.search(r"ik|target|heel|spin|tweak|ctrl|pole",
+                 n, re.I):
+        return False
+    return bool(re.search(
+        r"(^|[-_.])foot([._\-]|$)|^[lr]foot$|foot[lr]$",
+        n, re.I))
+
+
+def footwear_origin_plan(objects, foot_xs=None):
+    """Pure (FIX 76): Malevola solo #50 -- black heels pair
+    on the floor centered between bare feet. NOT the FIX 66
+    footwear exemption: export #85 log PREP-ORIGIN66
+    kept_unskinned=['Eye L','Eye R'] only, and gate dump
+    Heels_4011 HAS JOINTS_0 -- 'Heels Mesh' is skinned, so
+    unskinned_origin_plan skipped it entirely, exemption
+    or not. Its geometry is a close pair at the origin
+    (diag 0.419) while her feet stand wide; skinning that
+    cannot place it on the feet (root/no/mismatched
+    weights, or foot weights on origin geometry in rest
+    pose) exports the pair at floor center.
+
+    objects: [{name, faces, skinned, bounds, slots,
+    weighted_bones}] bounds world (minx,maxx,miny,maxy,
+    minz,maxz); weighted_bones = armature bone names with
+    real vertex weight. foot_xs = world x of foot bone
+    heads. Delete working copy: footwear (name/slot),
+    floor + centered, AND either wholly inside the feet
+    (max|x| < min|foot_x| - margin: a pair between the
+    feet, never on them) or a narrow pair with no
+    foot/toe/ankle weights. Placed pairs keep: bounds
+    reaching the foot bones, single shoe off-center
+    (FIX 62 mirror class), wide unskinned sandals.
+    Census rows for every footwear mesh, loud in caller.
+    Returns {reference_height, foot_xs, census, delete}
+    or None when no reference / no footwear."""
+    tops = [float(o["bounds"][5]) for o in objects
+            if o.get("bounds") and o.get("skinned")]
+    if not tops:
+        tops = [float(o["bounds"][5]) for o in objects
+                if o.get("bounds")]
+    if not tops:
+        return None
+    ref = max(tops)
+    if ref <= 0:
+        return None
+    foot_re = re.compile(
+        r"shoe|boot|heel|sandal|sneaker|footwear", re.I)
+    foot_xs = sorted(float(x) for x in (foot_xs or []))
+    min_foot = min((abs(x) for x in foot_xs), default=None)
+    census, delete = [], []
+    for o in objects:
+        if not o.get("bounds") or not o.get("faces"):
+            continue
+        slots = [s for s in (o.get("slots") or []) if s]
+        if not (foot_re.search(o["name"]) or
+                any(foot_re.search(s) for s in slots)):
+            continue
+        minx, maxx, miny, maxy, minz, maxz = \
+            [float(v) for v in o["bounds"]]
+        center_x = (minx + maxx) / 2.0
+        width = maxx - minx
+        weighted = list(o.get("weighted_bones") or [])
+        foot_weighted = any(
+            re.search(r"foot|toe|ankle", b, re.I)
+            for b in weighted)
+        floor = maxz <= 0.30 * ref and minz >= -0.05 * ref
+        centered = abs(center_x) <= 0.10 * ref
+        inside_feet = bool(
+            min_foot is not None and
+            max(abs(minx), abs(maxx)) <
+            min_foot - 0.02 * ref)
+        narrow_unweighted = bool(
+            width <= 0.16 * ref and not foot_weighted)
+        why = None
+        if floor and centered and inside_feet:
+            why = ("footwear pair inside feet at origin "
+                   "bounds_x=%.3f..%.3f foot_xs=%s "
+                   "weighted=%s (FIX 76)"
+                   % (minx, maxx,
+                      [round(x, 3) for x in foot_xs],
+                      weighted))
+        elif floor and centered and narrow_unweighted:
+            why = ("narrow footwear pair at origin, no "
+                   "foot/toe/ankle weights width=%.3f "
+                   "weighted=%s (FIX 76)"
+                   % (width, weighted))
+        census.append({
+            "name": o["name"], "skinned": bool(
+                o.get("skinned")),
+            "bounds": [minx, maxx, miny, maxy, minz, maxz],
+            "weighted_bones": weighted,
+            "foot_weighted": foot_weighted,
+            "inside_feet": inside_feet,
+            "verdict": "delete" if why else "keep"})
+        if why:
+            delete.append({"name": o["name"], "why": why,
+                           "bounds": census[-1]["bounds"]})
+    if not census:
+        return None
+    return {"reference_height": ref, "foot_xs": foot_xs,
+            "census": census,
+            "delete": sorted(delete,
+                             key=lambda d: d["name"])}
+
+
 def remaining_hair_violations(object_names, plan):
     """Pure (FIX 20): after deletion exactly the keeper of
     each duplicate stem may remain. Returns loud strings."""
@@ -6024,6 +6134,88 @@ def main(argv):
                 pass
             bpy.data.objects.remove(ob, do_unlink=True)
             print("PREP-ORIGIN66 %r object DELETED from "
+                  "working copy (%s; children reparented "
+                  "%s; source untouched)"
+                  % (name, item["why"], children))
+    # FIX 76: footwear pair at origin (Malevola solo #50
+    # heels between bare feet; skinned, so FIX 66 skipped
+    # it -- its footwear exemption never applied). Compare
+    # shoe bounds to foot bone head x + weighted bones.
+    def _foot_xs():
+        xs = []
+        for arm in bpy.data.objects:
+            if arm.type != "ARMATURE":
+                continue
+            cands = [b for b in arm.data.bones
+                     if foot_bone_name(b.name)]
+            defs = [b for b in cands
+                    if b.name.upper().startswith("DEF")]
+            for bone in (defs or cands):
+                mw = arm.matrix_world
+                head = bone.head_local
+                xs.append(sum(mw[0][c] * head[c]
+                              for c in range(3)) + mw[0][3])
+        return sorted(xs)
+    def _weighted_bones(ob):
+        arm = None
+        for m in ob.modifiers:
+            if m.type == "ARMATURE" and m.object:
+                arm = m.object
+                break
+        bones = ({b.name for b in arm.data.bones}
+                 if arm else set())
+        groups = {g.index: g.name
+                  for g in ob.vertex_groups}
+        used = set()
+        for v in ob.data.vertices:
+            for ge in v.groups:
+                name = groups.get(ge.group)
+                if ge.weight > 0.001 and name in bones:
+                    used.add(name)
+        return sorted(used)
+    _foot_re = re.compile(
+        r"shoe|boot|heel|sandal|sneaker|footwear", re.I)
+    foot_plan = footwear_origin_plan(
+        [{"name": ob.name,
+          "faces": len(ob.data.polygons),
+          "skinned": any(m.type == "ARMATURE"
+                         for m in ob.modifiers),
+          "bounds": _world_bounds(ob),
+          "slots": [getattr(sl.material, "name", None)
+                    for sl in ob.material_slots],
+          "weighted_bones": (
+              _weighted_bones(ob)
+              if (_foot_re.search(ob.name) or any(
+                  _foot_re.search(
+                      getattr(sl.material, "name", "") or "")
+                  for sl in ob.material_slots))
+              else [])}
+         for ob in bpy.data.objects if ob.type == "MESH"],
+        foot_xs=_foot_xs())
+    report["footwear_origin"] = foot_plan
+    if foot_plan:
+        print("PREP-FOOT76 census reference_height=%.3f "
+              "foot_xs=%s rows=%s (FIX 76)"
+              % (foot_plan["reference_height"],
+                 [round(x, 3)
+                  for x in foot_plan["foot_xs"]],
+                 foot_plan["census"]))
+        for item in foot_plan["delete"]:
+            name = item["name"]
+            if name not in bpy.data.objects:
+                continue
+            ob = bpy.data.objects[name]
+            children = [c.name for c in ob.children]
+            for child in list(ob.children):
+                mw = child.matrix_world.copy()
+                child.parent = None
+                child.matrix_world = mw
+            try:
+                ob.data.use_fake_user = True
+            except Exception:  # noqa: BLE001
+                pass
+            bpy.data.objects.remove(ob, do_unlink=True)
+            print("PREP-FOOT76 %r object DELETED from "
                   "working copy (%s; children reparented "
                   "%s; source untouched)"
                   % (name, item["why"], children))

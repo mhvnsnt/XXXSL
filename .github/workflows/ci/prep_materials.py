@@ -3354,7 +3354,8 @@ def apply_skin_uv(mat, tree, principleds, entry):
 
 
 def color_attr_decision(name, referenced_names,
-                        mesh_has_skin=False):
+                        mesh_has_skin=False,
+                        mesh_has_eye=False):
     """Pure (FIX 29/30): a color attribute exports as
     glTF COLOR_0 (and COLOR_1) on EVERY primitive of
     its mesh, and Godot multiplies COLOR_0 into albedo
@@ -3371,7 +3372,11 @@ def color_attr_decision(name, referenced_names,
     regardless of reference (genitals diffuse texture
     remains wired; source never saved). Non-skin
     meshes: unreferenced removed, referenced kept."""
-    if mesh_has_skin:
+    if mesh_has_skin or mesh_has_eye:
+        # FIX 90: eye mesh same class (Millie solo #56:
+        # referenced 'Color' kept, COLOR_0 multiplied
+        # every eye primitive, iris/pupil blacked out
+        # leaving orange sclera oval).
         return "remove-working-copy"
     return "keep" if name in (referenced_names or set()) \
         else "remove-working-copy"
@@ -3759,6 +3764,98 @@ def hidden_missing_texture_plan(objects):
         str(o.get("name")) for o in objs
         if o.get("hide_render") and o.get("missing_images"))
 
+
+WARDROBE_OUTFIT_RE = re.compile(
+    r"dress|skirt|top|bra|panty|panties|teddy|bikini|"
+    r"bottom|suit|lingerie|swimsuit|outfit|cloth|armor|"
+    r"jacket|pants|jeans|stocking|sock|glove|boot|shoe|"
+    r"sweater|shirt|shorts|hat|glasses|heel|sandal|"
+    r"sneaker|monokini|puffer|crop|jewel|earring|"
+    r"necklace|choker|garter|underwear|extra", re.I)
+WARDROBE_EXEMPT_RE = re.compile(
+    r"hair|body|skin|face|eye|teeth|tongue|lash|brow|"
+    r"tear|mouth|head", re.I)
+
+
+def wardrobe_alternate_plan(objects):
+    """Pure (FIX 92, correcting FIX 90/91): Dimitrescu
+    solo #55 loose bra. Boss never said alternates stay
+    out of the game: EVERYTHING the maker ships is kept
+    as selectable wardrobe, fitted when selected; only
+    the default look is shown by default, and alternates
+    must not stack loose on it. Bra + BraExtra +
+    Jewel.001 + EarringsMetal are maker-excluded
+    collection (not default) -- classify them wardrobe
+    alternates (default_on=False, selectable=True),
+    preserve the objects, never delete. Body/hair/eye/
+    face/teeth exempt; needs a visible body mesh, else
+    untouched. objects: [{name,in_view_layer,faces,slots}].
+    Returns alternate names to TAG, not delete."""
+    objs = list(objects or [])
+    if not any(o.get("in_view_layer") and o.get("faces")
+               and re.search(r"body|skin|mesh",
+                             str(o.get("name") or ""), re.I)
+               for o in objs):
+        return []
+    return sorted(
+        str(o.get("name")) for o in objs
+        if not o.get("in_view_layer") and o.get("faces")
+        and any(o.get("slots") or [])
+        and WARDROBE_OUTFIT_RE.search(str(o.get("name") or ""))
+        and not WARDROBE_EXEMPT_RE.search(
+            str(o.get("name") or "")))
+
+
+# Back-compat name: FIX 90 called this a delete plan;
+# FIX 92 semantics are preserve-as-wardrobe.
+excluded_collection_outfit_plan = wardrobe_alternate_plan
+
+
+def wardrobe_preservation_census(objects):
+    """Pure (FIX 92): every maker-excluded or hidden
+    outfit/accessory mesh must be PRESERVED as wardrobe:
+    tagged alternate, default_on=False, selectable=True,
+    present in the package. The default render is the
+    maker's default look only -- alternates ship in the
+    GLB + wardrobe manifest, hidden by node visibility,
+    selectable and fitted when chosen, never stacked or
+    loose on the default, and never deleted. FAIL names
+    any excluded/hidden outfit left untagged, default-on,
+    or unselectable. objects: dicts name/in_view_layer/
+    hide_render/faces/slots/wardrobe_role/default_on/
+    selectable/preserved."""
+    alternates, unclassified, default_render = [], [], []
+    for o in objects or []:
+        name = str(o.get("name") or "")
+        if not o.get("faces") or not any(o.get("slots") or []):
+            continue
+        if WARDROBE_EXEMPT_RE.search(name) or \
+                not WARDROBE_OUTFIT_RE.search(name):
+            continue
+        role = o.get("wardrobe_role")
+        if role == "alternate":
+            alternates.append(name)
+            if o.get("default_on") is not False or \
+                    o.get("selectable") is not True or \
+                    o.get("preserved") is not True:
+                unclassified.append(name)
+        elif role == "default":
+            default_render.append(name)
+        elif not o.get("in_view_layer") or \
+                o.get("hide_render"):
+            unclassified.append(name)
+        else:
+            default_render.append(name)
+    return {"rule": "wardrobe preserved, default render only",
+            "wardrobe_alternates": sorted(alternates),
+            "default_render_outfit": sorted(default_render),
+            "unclassified_alternates": sorted(
+                set(unclassified)),
+            "verdict": "PASS" if not unclassified else "FAIL"}
+
+
+# Back-compat name with corrected semantics.
+source_default_census = wardrobe_preservation_census
 
 def zero_face_control_plan(objects):
     """Pure (FIX 80): zero-face rig-control meshes
@@ -4328,8 +4425,13 @@ def mesh_census_and_color_fix(report):
                 stats = "stats-failed:%r" % exc
             has_skin = any(skin_material(n)
                            for n in slot_names if n)
+            has_eye = bool(re.search(
+                r"eye|iris|sclera|pupil|cornea",
+                ob.name + " " + " ".join(
+                    n for n in slot_names if n), re.I))
             decision = color_attr_decision(
-                ca.name, refs, mesh_has_skin=has_skin)
+                ca.name, refs, mesh_has_skin=has_skin,
+                mesh_has_eye=has_eye)
             cas.append({"name": ca.name,
                         "domain": getattr(ca, "domain", None),
                         "data_type": getattr(
@@ -6486,6 +6588,50 @@ def main(argv):
     out_blend = argv[0]
     report_path = argv[1] if len(argv) > 1 else None
     report = {"materials": [], "census": []}
+    # FIX 92: wardrobe preservation. Alternates are tagged
+    # and kept in the package (GLB node visibility off +
+    # wardrobe manifest), selectable/fitted when chosen;
+    # only the default look renders by default. No outfit
+    # alternate is deleted to clean the default.
+    report["wardrobe_manifest"] = {}
+
+    def _tag_wardrobe(name, role, source_state):
+        if name not in bpy.data.objects:
+            return None
+        ob = bpy.data.objects[name]
+        ob["xxxsl_wardrobe_role"] = role
+        ob["xxxsl_default_on"] = role == "default"
+        ob["xxxsl_selectable"] = True
+        ob["xxxsl_fitted_required"] = True
+        ob["xxxsl_source_state"] = source_state
+        if role == "alternate":
+            ob.hide_render = True
+        elif role == "default":
+            ob.hide_render = False
+        entry = {
+            "node": name, "role": role,
+            "default_on": role == "default",
+            "selectable": True, "fitted_required": True,
+            "preserved": True, "source_state": source_state,
+            "faces": len(ob.data.polygons)
+            if ob.type == "MESH" else 0,
+            "slots": [getattr(sl.material, "name", None)
+                      for sl in ob.material_slots]
+            if ob.type == "MESH" else [],
+            "collections": sorted(
+                c.name for c in ob.users_collection)}
+        report["wardrobe_manifest"][name] = entry
+        print("PREP-WARDROBE92 %r role=%s default_on=%s "
+              "selectable=True preserved=True source=%s "
+              "(FIX 92)" % (name, role,
+                            role == "default",
+                            source_state))
+        return entry
+
+    def _preserve_alternates(names, source_state):
+        return [n for n in names
+                if _tag_wardrobe(n, "alternate",
+                                 source_state)]
     # Duplicate hair variants (solo #1/#6, FIX 20): exactly
     # one may render/export. Keeper by source visibility, tie
     # to "- Default". Solo #6 proved hide+unlink is NOT
@@ -6578,39 +6724,26 @@ def main(argv):
               "reparented %s; source untouched; FIX 56)"
               % (name, item["deleted_variant_prefix"],
                  children))
-    # FIX 44: numbered outfit variant sets stacked
-    # (Sojourn solo #23 helmet/weapon/bulky outfits):
-    # keep 0/default set only, delete other numbered
-    # outfit/weapon/helmet meshes working copy; hair
-    # keeper + body exempt. Loud census.
+    # FIX 44/92: numbered outfit variant sets stacked
+    # (Sojourn solo #23): 0/default set renders by
+    # default; other numbered sets are PRESERVED as
+    # selectable wardrobe alternates, never deleted.
     outfit_plan = outfit_variant_plan(
         [{"name": ob.name} for ob in bpy.data.objects
          if ob.type == "MESH"])
     report["outfit_variants"] = outfit_plan
     if outfit_plan:
         print("PREP-OUTFIT44 census keeper_set=%r sets=%s "
-              "delete=%s kept_exempt=%s (FIX 44)"
+              "wardrobe_alternates=%s kept_exempt=%s "
+              "(FIX 44/92)"
               % (outfit_plan["keeper_set"],
                  outfit_plan["sets"], outfit_plan["delete"],
                  outfit_plan["kept_exempt"]))
-        for name in outfit_plan["delete"]:
-            ob = bpy.data.objects[name]
-            children = [c.name for c in ob.children]
-            for child in list(ob.children):
-                mw = child.matrix_world.copy()
-                child.parent = None
-                child.matrix_world = mw
-            try:
-                ob.data.use_fake_user = True
-            except Exception:  # noqa: BLE001
-                pass
-            bpy.data.objects.remove(ob, do_unlink=True)
-            print("PREP-OUTFIT44 %r object DELETED from "
-                  "working copy (variant set; children "
-                  "reparented %s; source untouched)"
-                  % (name, children))
-    # FIX 46: trailing-number wardrobe pack (Widowmaker
-    # Bottom/Top/Suit numbered hidden variants stack).
+        _preserve_alternates(outfit_plan["delete"],
+                             "numbered-variant-set")
+    # FIX 46/92: trailing-number wardrobe pack
+    # (Widowmaker Bottom/Top/Suit numbered variants):
+    # keeper renders default, rest preserved selectable.
     trail_plan = trailing_outfit_variant_plan(
         [{"name": ob.name,
           "hide_render": bool(ob.hide_render)}
@@ -6618,28 +6751,16 @@ def main(argv):
     report["trailing_outfit_variants"] = trail_plan
     if trail_plan:
         print("PREP-OUTFIT46 census categories=%s keepers=%s "
-              "delete=%s kept_exempt=%s (FIX 46)"
+              "wardrobe_alternates=%s kept_exempt=%s "
+              "(FIX 46/92)"
               % (trail_plan["categories"], trail_plan["keepers"],
                  trail_plan["delete"],
                  trail_plan["kept_exempt"]))
-        for name in trail_plan["delete"]:
-            ob = bpy.data.objects[name]
-            children = [c.name for c in ob.children]
-            for child in list(ob.children):
-                mw = child.matrix_world.copy()
-                child.parent = None
-                child.matrix_world = mw
-            try:
-                ob.data.use_fake_user = True
-            except Exception:  # noqa: BLE001
-                pass
-            bpy.data.objects.remove(ob, do_unlink=True)
-            print("PREP-OUTFIT46 %r object DELETED from "
-                  "working copy (wardrobe variant; children "
-                  "reparented %s; source untouched)"
-                  % (name, children))
-    # FIX 70: visible outfit-family stack (Thrud five
-    # families all visible) -> keep bikini default only.
+        _preserve_alternates(trail_plan["delete"],
+                             "trailing-number-variant")
+    # FIX 70/92: visible outfit-family stack (Thrud five
+    # families) -> bikini renders default, other families
+    # preserved as selectable wardrobe, never deleted.
     stack_plan = visible_outfit_stack_plan(
         [{"name": ob.name,
           "hide_render": bool(ob.hide_render)}
@@ -6647,32 +6768,17 @@ def main(argv):
     report["visible_outfit_stack"] = stack_plan
     if stack_plan:
         print("PREP-OUTFIT70 census families=%s keeper=%s "
-              "delete=%s (FIX 70)"
+              "wardrobe_alternates=%s (FIX 70/92)"
               % (stack_plan["families"],
                  stack_plan["keeper_family"],
                  stack_plan["delete"]))
-        for name in stack_plan["delete"]:
-            if name not in bpy.data.objects:
-                continue
-            ob = bpy.data.objects[name]
-            children = [c.name for c in ob.children]
-            for child in list(ob.children):
-                mw = child.matrix_world.copy()
-                child.parent = None
-                child.matrix_world = mw
-            try:
-                ob.data.use_fake_user = True
-            except Exception:  # noqa: BLE001
-                pass
-            bpy.data.objects.remove(ob, do_unlink=True)
-            print("PREP-OUTFIT70 %r object DELETED from "
-                  "working copy (stacked outfit family; "
-                  "children reparented %s; source "
-                  "untouched)" % (name, children))
-    # FIX 80: hidden wardrobe pack (Tifa export #90 OOM:
-    # 50 hidden outfit meshes / 16 families, no visible
-    # outfit) -> bikini keeper only; zero-face rig
-    # controls deleted. Before census/grey/giant.
+        _preserve_alternates(stack_plan["delete"],
+                             "visible-family-stack")
+    # FIX 80/92: hidden wardrobe pack (Tifa: 50 hidden
+    # outfit meshes / 16 families, no visible outfit) ->
+    # bikini family is the fitted default shown; every
+    # other family PRESERVED selectable wardrobe. Swap
+    # headroom (FIX 80) carries the full package.
     def _faced_slots(ob):
         names = [getattr(sl.material, "name", None)
                  for sl in ob.material_slots]
@@ -6692,42 +6798,32 @@ def main(argv):
     report["hidden_wardrobe"] = wardrobe_plan
     if wardrobe_plan:
         print("PREP-WARDROBE80 census families=%s "
-              "keeper=%s keeper_meshes=%s delete=%d "
-              "(FIX 80)"
+              "keeper=%s keeper_meshes=%s alternates=%d "
+              "(FIX 80/92)"
               % (wardrobe_plan["families"],
                  wardrobe_plan["keeper_family"],
                  wardrobe_plan["keeper"],
                  len(wardrobe_plan["delete"])))
-        for name in wardrobe_plan["delete"]:
-            if name not in bpy.data.objects:
-                continue
-            ob = bpy.data.objects[name]
-            children = [c.name for c in ob.children]
-            for child in list(ob.children):
-                mw = child.matrix_world.copy()
-                child.parent = None
-                child.matrix_world = mw
-            try:
-                ob.data.use_fake_user = True
-            except Exception:  # noqa: BLE001
-                pass
-            bpy.data.objects.remove(ob, do_unlink=True)
-            print("PREP-WARDROBE80 %r object DELETED "
-                  "from working copy (hidden wardrobe "
-                  "family; children reparented %s; "
-                  "source untouched)" % (name, children))
-    # FIX 85: hidden alternate wardrobe beside a visible
-    # default outfit + hidden duplicate face/mouth.
+        for name in wardrobe_plan["keeper"]:
+            _tag_wardrobe(name, "default",
+                          "hidden-wardrobe-keeper")
+        _preserve_alternates(wardrobe_plan["delete"],
+                             "hidden-wardrobe-family")
+    # FIX 85/92: hidden alternate wardrobe beside a
+    # visible default outfit -> preserved selectable;
+    # hidden duplicate face/mouth still removed.
     alt_plan = hidden_alternate_plan(_wardrobe_objs)
     report["hidden_alternate"] = alt_plan
     if alt_plan:
         print("PREP-WARDROBE85 census visible_outfit=%s "
-              "wardrobe_delete=%d duplicate_delete=%s "
-              "(FIX 85)"
+              "wardrobe_alternates=%d duplicate_delete=%s "
+              "(FIX 85/92)"
               % (alt_plan["visible_outfit"],
                  len(alt_plan["wardrobe_delete"]),
                  alt_plan["duplicate_delete"]))
-        for name in alt_plan["delete"]:
+        _preserve_alternates(alt_plan["wardrobe_delete"],
+                             "hidden-alternate")
+        for name in alt_plan["duplicate_delete"]:
             if name not in bpy.data.objects:
                 continue
             ob = bpy.data.objects[name]
@@ -6742,8 +6838,8 @@ def main(argv):
                 pass
             bpy.data.objects.remove(ob, do_unlink=True)
             print("PREP-WARDROBE85 %r object DELETED "
-                  "from working copy (hidden alternate/"
-                  "duplicate; children reparented %s; "
+                  "from working copy (hidden duplicate "
+                  "body part; children reparented %s; "
                   "source untouched)" % (name, children))
     # FIX 89: hidden meshes referencing missing texture
     # files (Lara ROTR alternate outfits, pack not
@@ -6779,6 +6875,22 @@ def main(argv):
             if name not in bpy.data.objects:
                 continue
             ob = bpy.data.objects[name]
+            # FIX 92: recorded in wardrobe manifest as
+            # preserved-in-source, not selectable until the
+            # missing texture pack ships; never silent loss.
+            _miss_entry = _tag_wardrobe(
+                name, "alternate", "hidden-missing-texture")
+            if _miss_entry is not None:
+                _miss_entry["preserved"] = False
+                _miss_entry["selectable"] = False
+                _miss_entry["missing_textures"] = sorted(
+                    o["missing_images"]
+                    for o in _hidden_miss_objs
+                    if o["name"] == name)[0] \
+                    if any(o["name"] == name
+                           for o in _hidden_miss_objs) else []
+                _miss_entry["status"] = \
+                    "in-source-package-awaiting-textures"
             children = [c.name for c in ob.children]
             for child in list(ob.children):
                 mw = child.matrix_world.copy()
@@ -6794,6 +6906,106 @@ def main(argv):
                   "missing texture file; children "
                   "reparented %s; source untouched)"
                   % (name, children))
+    # FIX 90/92: maker-excluded-collection outfit/accessory
+    # (Dimitrescu Bra+BraExtra loose stack) is PRESERVED
+    # as selectable wardrobe, default-off -- boss: get
+    # everything the maker ships, show the fitted default,
+    # alternates fitted when selected, never stacked/loose
+    # on the default and never deleted.
+    _vl = {o.name for o in bpy.context.view_layer.objects}
+    _excl_objs = [
+        {"name": ob.name,
+         "in_view_layer": ob.name in _vl,
+         "hide_render": bool(ob.hide_render),
+         "faces": len(ob.data.polygons),
+         "slots": [getattr(sl.material, "name", None)
+                   for sl in ob.material_slots]}
+        for ob in bpy.data.objects if ob.type == "MESH"]
+    for ob in bpy.data.objects:
+        if ob.type != "MESH" or not re.search(
+                r"bra|dress|top|outfit|cloth|bikini|suit|"
+                r"skirt|pants|jacket|shirt", ob.name, re.I):
+            continue
+        _kb = ob.data.shape_keys.key_blocks \
+            if ob.data.shape_keys else []
+        print("PREP-FIT90 %r in_view_layer=%s "
+              "hide_render=%s faces=%d diag=%.3f "
+              "modifiers=%s shape_key_values=%s (FIX 90/92)"
+              % (ob.name, ob.name in _vl,
+                 bool(ob.hide_render),
+                 len(ob.data.polygons),
+                 sum(float(ob.dimensions[i]) ** 2
+                     for i in range(3)) ** 0.5,
+                 [m.type for m in ob.modifiers],
+                 {k.name: round(float(k.value), 3)
+                  for k in _kb if abs(float(k.value)) > 1e-4}))
+    excl_plan = wardrobe_alternate_plan(_excl_objs)
+    report["excluded_collection_wardrobe"] = excl_plan
+    report["excluded_collection_outfit"] = excl_plan
+    if excl_plan:
+        print("PREP-WARDROBE92 census excluded_alternates=%s "
+              "preserved selectable default_off (FIX 92)"
+              % excl_plan)
+        _preserve_alternates(excl_plan,
+                             "maker-excluded-collection")
+    # FIX 92 final classification: any remaining excluded/
+    # hidden outfit/accessory gets tagged now -- alternate
+    # when a visible/default outfit exists or it is maker-
+    # excluded; a lone hidden outfit with no visible outfit
+    # is the fitted default keeper (Shadowheart class).
+    _visible_outfit92 = any(
+        ob.type == "MESH" and ob.name in _vl
+        and not ob.hide_render and len(ob.data.polygons)
+        and WARDROBE_OUTFIT_RE.search(ob.name)
+        and not WARDROBE_EXEMPT_RE.search(ob.name)
+        for ob in bpy.data.objects) or any(
+        e.get("role") == "default"
+        for e in report["wardrobe_manifest"].values())
+    for ob in list(bpy.data.objects):
+        if ob.type != "MESH" or not len(ob.data.polygons):
+            continue
+        if ob.get("xxxsl_wardrobe_role"):
+            continue
+        if WARDROBE_EXEMPT_RE.search(ob.name) or \
+                not WARDROBE_OUTFIT_RE.search(ob.name):
+            continue
+        if not any(sl.material for sl in ob.material_slots):
+            continue
+        if ob.name not in _vl:
+            _tag_wardrobe(ob.name, "alternate",
+                          "maker-excluded-collection")
+        elif ob.hide_render:
+            if _visible_outfit92:
+                _tag_wardrobe(ob.name, "alternate",
+                              "hidden-alternate")
+            else:
+                _tag_wardrobe(ob.name, "default",
+                              "hidden-default-keeper")
+                _visible_outfit92 = True
+    # FIX 92 census: every excluded/hidden outfit is either
+    # tagged default (fitted, shown) or alternate
+    # (preserved, selectable, default-off). Untagged =
+    # would stack loose or be lost: FAIL loud in report.
+    _vl92 = {o.name for o in bpy.context.view_layer.objects}
+    _census92 = wardrobe_preservation_census([
+        {"name": ob.name, "in_view_layer": ob.name in _vl92,
+         "hide_render": bool(ob.hide_render),
+         "faces": len(ob.data.polygons),
+         "slots": [getattr(sl.material, "name", None)
+                   for sl in ob.material_slots],
+         "wardrobe_role": ob.get("xxxsl_wardrobe_role"),
+         "default_on": ob.get("xxxsl_default_on"),
+         "selectable": ob.get("xxxsl_selectable"),
+         "preserved": ob.name in bpy.data.objects}
+        for ob in bpy.data.objects if ob.type == "MESH"])
+    report["wardrobe_census"] = _census92
+    report["source_default_census"] = _census92
+    print("PREP-WARDROBE92 wardrobe preserved, default "
+          "render only verdict=%s alternates=%s "
+          "unclassified=%s (FIX 92)"
+          % (_census92["verdict"],
+             _census92["wardrobe_alternates"],
+             _census92["unclassified_alternates"]))
     control_plan = zero_face_control_plan(
         [{"name": ob.name,
           "faces": len(ob.data.polygons)}

@@ -1,0 +1,63 @@
+{
+ "file": "work/out/tifa.glb",
+ "failures": [],
+ "warnings": [],
+ "bytes": 782004704,
+ "joints": 915,
+ "max_joint_depth": 15,
+ "morph_targets": 1786,
+ "morphs_by_mesh": {
+  "geometry-9": 181,
+  "DashBikini_Bra": 170,
+  "Genesis81FemaleGeom": 807,
+  "25_eyebrows_0.15_0_0.001": 84,
+  "EyelashesCollapsed": 66,
+  "7_eyelashes_1_0_0": 68,
+  "24_eyes_0.25_0_0.001": 2,
+  "geometry-11": 344,
+  "bs_TearProjectionShape": 64,
+  "25_hair_0.2_0_0.001": 0
+ },
+ "meshes": 10,
+ "source": {
+  "bones": 915,
+  "shape_keys": 1091,
+  "format": "standard-inventory",
+  "excluded_meshes": [
+   "Tifa Bikini A - Bottom",
+   "Tifa Bikini A - Bra",
+   "Tifa Sport - Bodysuit"
+  ]
+ },
+ "textures": {
+  "images": 34,
+  "textures": 45,
+  "materials": 23,
+  "materials_with_basecolor": 19,
+  "referenced_images": 34,
+  "stub_images": [],
+  "status": "CHECKED",
+  "source_images": 29,
+  "blend_partners": [
+   "g8_1fbasemouthmapb_udim"
+  ],
+  "solid_color_materials": [
+   "7_eyelashes_1_0_0",
+   "tear-1",
+   "tifa eyes",
+   "tifa_eyeglass"
+  ]
+ },
+ "grey_materials": [],
+ "skin_color_primitives": [],
+ "material_none_primitives": [],
+ "duplicate_hair": {},
+ "validator": {
+  "ran": true,
+  "errors": 0,
+  "warnings": 34,
+  "infos": 48,
+  "messages": []
+ },
+ "verdict": "PASS"
+}

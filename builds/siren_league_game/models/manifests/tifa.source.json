@@ -1,0 +1,4909 @@
+{
+ "armatures": {
+  "Tifa": {
+   "bone_count": 734,
+   "bone_parents": {
+    "hip(drv)": null,
+    "master": null,
+    "hip": "master",
+    "spine": "hip",
+    "spine.twk": "spine",
+    "abdomenUpper(drv)": "spine.twk",
+    "spine-1": "spine",
+    "spine-1.twk": "spine-1",
+    "chestLower(drv)": "spine-1.twk",
+    "chest": "spine-1",
+    "chest.twk": "chest",
+    "chestUpper(drv)": "chest.twk",
+    "lPectoral(drv)": "chest.twk",
+    "rPectoral(drv)": "chest.twk",
+    "pectoral.L": "chest.twk",
+    "lBreast(drv)": "pectoral.L",
+    "Breast.l": "pectoral.L",
+    "lAreola(drv)": "Breast.l",
+    "lAreola": "Breast.l",
+    "lNipple(drv)": "lAreola",
+    "lNipple": "lAreola",
+    "pectoral.R": "chest.twk",
+    "rBreast(drv)": "pectoral.R",
+    "Breast.r": "pectoral.R",
+    "rAreola(drv)": "Breast.r",
+    "rAreola": "Breast.r",
+    "rNipple(drv)": "rAreola",
+    "rNipple": "rAreola",
+    "chest-1": "chest",
+    "chest-1.twk": "chest-1",
+    "lCollar(drv)": "chest-1.twk",
+    "rCollar(drv)": "chest-1.twk",
+    "neckLower(drv)": "chest-1.twk",
+    "clavicle.L": "chest-1",
+    "armSocket.L": "clavicle.L",
+    "elbowPoleA.L": "armSocket.L",
+    "clavicle.R": "chest-1",
+    "armSocket.R": "clavicle.R",
+    "elbowPoleA.R": "armSocket.R",
+    "neck": "chest-1",
+    "neck.twk": "neck",
+    "neckUpper(drv)": "neck.twk",
+    "neck-1": "neck",
+    "neck-1.twk": "neck-1",
+    "head(drv)": "neck-1.twk",
+    "head": "neck-1",
+    "upperTeeth(drv)": "head",
+    "lowerJaw(drv)": "head",
+    "upperFaceRig(drv)": "head",
+    "lEye(drv)": "head",
+    "rEye(drv)": "head",
+    "lEar(drv)": "head",
+    "rEar(drv)": "head",
+    "Face_Controls_XYZ(drv)": "head",
+    "upperTeeth": "head",
+    "lowerJaw": "head",
+    "lowerTeeth(drv)": "lowerJaw",
+    "lowerFaceRig(drv)": "lowerJaw",
+    "lowerTeeth": "lowerJaw",
+    "tongue01(drv)": "lowerTeeth",
+    "tongue01": "lowerTeeth",
+    "tongue02(drv)": "tongue01",
+    "tongue02": "tongue01",
+    "tongue03(drv)": "tongue02",
+    "tongue03": "tongue02",
+    "tongue04(drv)": "tongue03",
+    "tongue04": "tongue03",
+    "ik_tongue": "lowerTeeth",
+    "lowerFaceRig": "lowerJaw",
+    "lNasolabialLower(drv)": "lowerFaceRig",
+    "rNasolabialLower(drv)": "lowerFaceRig",
+    "lNasolabialMouthCorner(drv)": "lowerFaceRig",
+    "rNasolabialMouthCorner(drv)": "lowerFaceRig",
+    "lLipCorner(drv)": "lowerFaceRig",
+    "lLipLowerOuter(drv)": "lowerFaceRig",
+    "lLipLowerInner(drv)": "lowerFaceRig",
+    "LipLowerMiddle(drv)": "lowerFaceRig",
+    "rLipLowerInner(drv)": "lowerFaceRig",
+    "rLipLowerOuter(drv)": "lowerFaceRig",
+    "rLipCorner(drv)": "lowerFaceRig",
+    "LipBelow(drv)": "lowerFaceRig",
+    "Chin(drv)": "lowerFaceRig",
+    "lCheekLower(drv)": "lowerFaceRig",
+    "rCheekLower(drv)": "lowerFaceRig",
+    "BelowJaw(drv)": "lowerFaceRig",
+    "lJawClench(drv)": "lowerFaceRig",
+    "rJawClench(drv)": "lowerFaceRig",
+    "nasolabialLower.L": "lowerFaceRig",
+    "nasolabialLower.R": "lowerFaceRig",
+    "nasolabialMouthCorner.L": "lowerFaceRig",
+    "nasolabialMouthCorner.R": "lowerFaceRig",
+    "lipCorner.L": "lowerFaceRig",
+    "lipLowerOuter.L": "lowerFaceRig",
+    "lipLowerInner.L": "lowerFaceRig",
+    "lipLowerMiddle": "lowerFaceRig",
+    "lipLowerInner.R": "lowerFaceRig",
+    "lipLowerOuter.R": "lowerFaceRig",
+    "lipCorner.R": "lowerFaceRig",
+    "lipBelow": "lowerFaceRig",
+    "chin": "lowerFaceRig",
+    "cheekLower.L": "lowerFaceRig",
+    "cheekLower.R": "lowerFaceRig",
+    "belowJaw": "lowerFaceRig",
+    "jawClench.L": "lowerFaceRig",
+    "jawClench.R": "lowerFaceRig",
+    "upperFaceRig": "head",
+    "rBrowInner(drv)": "upperFaceRig",
+    "rBrowMid(drv)": "upperFaceRig",
+    "rBrowOuter(drv)": "upperFaceRig",
+    "lBrowInner(drv)": "upperFaceRig",
+    "lBrowMid(drv)": "upperFaceRig",
+    "lBrowOuter(drv)": "upperFaceRig",
+    "CenterBrow(drv)": "upperFaceRig",
+    "MidNoseBridge(drv)": "upperFaceRig",
+    "lEyelidInner(drv)": "upperFaceRig",
+    "lEyelidUpperInner(drv)": "upperFaceRig",
+    "lEyelidUpper(drv)": "upperFaceRig",
+    "lEyelidUpperOuter(drv)": "upperFaceRig",
+    "lEyelidOuter(drv)": "upperFaceRig",
+    "lEyelidLowerOuter(drv)": "upperFaceRig",
+    "lEyelidLower(drv)": "upperFaceRig",
+    "lEyelidLowerInner(drv)": "upperFaceRig",
+    "rEyelidInner(drv)": "upperFaceRig",
+    "rEyelidUpperInner(drv)": "upperFaceRig",
+    "rEyelidUpper(drv)": "upperFaceRig",
+    "rEyelidUpperOuter(drv)": "upperFaceRig",
+    "rEyelidOuter(drv)": "upperFaceRig",
+    "rEyelidLowerOuter(drv)": "upperFaceRig",
+    "rEyelidLower(drv)": "upperFaceRig",
+    "rEyelidLowerInner(drv)": "upperFaceRig",
+    "lSquintInner(drv)": "upperFaceRig",
+    "lSquintOuter(drv)": "upperFaceRig",
+    "rSquintInner(drv)": "upperFaceRig",
+    "rSquintOuter(drv)": "upperFaceRig",
+    "lCheekUpper(drv)": "upperFaceRig",
+    "rCheekUpper(drv)": "upperFaceRig",
+    "Nose(drv)": "upperFaceRig",
+    "lNostril(drv)": "upperFaceRig",
+    "rNostril(drv)": "upperFaceRig",
+    "lLipBelowNose(drv)": "upperFaceRig",
+    "rLipBelowNose(drv)": "upperFaceRig",
+    "lLipNasolabialCrease(drv)": "upperFaceRig",
+    "rLipNasolabialCrease(drv)": "upperFaceRig",
+    "lNasolabialUpper(drv)": "upperFaceRig",
+    "rNasolabialUpper(drv)": "upperFaceRig",
+    "lNasolabialMiddle(drv)": "upperFaceRig",
+    "rNasolabialMiddle(drv)": "upperFaceRig",
+    "LipUpperMiddle(drv)": "upperFaceRig",
+    "lLipUpperOuter(drv)": "upperFaceRig",
+    "lLipUpperInner(drv)": "upperFaceRig",
+    "rLipUpperInner(drv)": "upperFaceRig",
+    "rLipUpperOuter(drv)": "upperFaceRig",
+    "browInner.R": "upperFaceRig",
+    "browMid.R": "upperFaceRig",
+    "browOuter.R": "upperFaceRig",
+    "browInner.L": "upperFaceRig",
+    "browMid.L": "upperFaceRig",
+    "browOuter.L": "upperFaceRig",
+    "centerBrow": "upperFaceRig",
+    "midNoseBridge": "upperFaceRig",
+    "eyelidInner.L": "upperFaceRig",
+    "eyelidUpperInner.L": "upperFaceRig",
+    "eyelidUpper.L": "upperFaceRig",
+    "eyelidUpperOuter.L": "upperFaceRig",
+    "eyelidOuter.L": "upperFaceRig",
+    "eyelidLowerOuter.L": "upperFaceRig",
+    "eyelidLower.L": "upperFaceRig",
+    "eyelidLowerInner.L": "upperFaceRig",
+    "eyelidInner.R": "upperFaceRig",
+    "eyelidUpperInner.R": "upperFaceRig",
+    "eyelidUpper.R": "upperFaceRig",
+    "eyelidUpperOuter.R": "upperFaceRig",
+    "eyelidOuter.R": "upperFaceRig",
+    "eyelidLowerOuter.R": "upperFaceRig",
+    "eyelidLower.R": "upperFaceRig",
+    "eyelidLowerInner.R": "upperFaceRig",
+    "squintInner.L": "upperFaceRig",
+    "squintOuter.L": "upperFaceRig",
+    "squintInner.R": "upperFaceRig",
+    "squintOuter.R": "upperFaceRig",
+    "cheekUpper.L": "upperFaceRig",
+    "cheekUpper.R": "upperFaceRig",
+    "nose": "upperFaceRig",
+    "nostril.L": "upperFaceRig",
+    "nostril.R": "upperFaceRig",
+    "lipBelowNose.L": "upperFaceRig",
+    "lipBelowNose.R": "upperFaceRig",
+    "lipNasolabialCrease.L": "upperFaceRig",
+    "lipNasolabialCrease.R": "upperFaceRig",
+    "nasolabialUpper.L": "upperFaceRig",
+    "nasolabialUpper.R": "upperFaceRig",
+    "nasolabialMiddle.L": "upperFaceRig",
+    "nasolabialMiddle.R": "upperFaceRig",
+    "lipUpperMiddle": "upperFaceRig",
+    "lipUpperOuter.L": "upperFaceRig",
+    "lipUpperInner.L": "upperFaceRig",
+    "lipUpperInner.R": "upperFaceRig",
+    "lipUpperOuter.R": "upperFaceRig",
+    "ear.L": "head",
+    "ear.R": "head",
+    "Face_Controls_XYZ": "head",
+    "l_Eyebrows_Outer_L(drv)": "Face_Controls_XYZ",
+    "r_Mouth_Corner(drv)": "Face_Controls_XYZ",
+    "l_Mouth_Corner(drv)": "Face_Controls_XYZ",
+    "Mouth_Corners_R(drv)": "Face_Controls_XYZ",
+    "Tongue_Out(drv)": "Face_Controls_XYZ",
+    "Tongue_In(drv)": "Face_Controls_XYZ",
+    "Tongue_Tip_Narrow_Wide_R(drv)": "Face_Controls_XYZ",
+    "Tongue_Tip(drv)": "Face_Controls_XYZ",
+    "Tongue(drv)": "Face_Controls_XYZ",
+    "Mouth_Press_Top(drv)": "Face_Controls_XYZ",
+    "Mouth_Shrug_Upper(drv)": "Face_Controls_XYZ",
+    "Mouth_Shrug_Lower(drv)": "Face_Controls_XYZ",
+    "Lips_Funnel_R(drv)": "Face_Controls_XYZ",
+    "r_Dimple(drv)": "Face_Controls_XYZ",
+    "Dimples_R(drv)": "Face_Controls_XYZ",
+    "l_Dimple(drv)": "Face_Controls_XYZ",
+    "Mouth_Down_R(drv)": "Face_Controls_XYZ",
+    "r_Mouth_Down(drv)": "Face_Controls_XYZ",
+    "r_Mouth_Up(drv)": "Face_Controls_XYZ",
+    "Mouth(drv)": "Face_Controls_XYZ",
+    "l_Mouth_Down(drv)": "Face_Controls_XYZ",
+    "Mouth_Up_R(drv)": "Face_Controls_XYZ",
+    "l_Mouth_Up(drv)": "Face_Controls_XYZ",
+    "r_Squint(drv)": "Face_Controls_XYZ",
+    "r_Eye(drv)": "Face_Controls_XYZ",
+    "r_Eyelid(drv)": "Face_Controls_XYZ",
+    "r_Blink(drv)": "Face_Controls_XYZ",
+    "Squint_R(drv)": "Face_Controls_XYZ",
+    "l_Squint(drv)": "Face_Controls_XYZ",
+    "l_Eye(drv)": "Face_Controls_XYZ",
+    "Eyelids_R(drv)": "Face_Controls_XYZ",
+    "l_Eyelid(drv)": "Face_Controls_XYZ",
+    "l_Blink(drv)": "Face_Controls_XYZ",
+    "Eyes(drv)": "Face_Controls_XYZ",
+    "r_Nose(drv)": "Face_Controls_XYZ",
+    "Sneer_R(drv)": "Face_Controls_XYZ",
+    "l_Nose(drv)": "Face_Controls_XYZ",
+    "Jaw(drv)": "Face_Controls_XYZ",
+    "r_Cheek(drv)": "Face_Controls_XYZ",
+    "Cheeks_R(drv)": "Face_Controls_XYZ",
+    "l_Cheek(drv)": "Face_Controls_XYZ",
+    "r_Puff(drv)": "Face_Controls_XYZ",
+    "Cheek_Puff_R(drv)": "Face_Controls_XYZ",
+    "l_Puff(drv)": "Face_Controls_XYZ",
+    "r_Brow_Down(drv)": "Face_Controls_XYZ",
+    "r_Brow_Up(drv)": "Face_Controls_XYZ",
+    "r_Eyebrow_Outer(drv)": "Face_Controls_XYZ",
+    "Brows_L(drv)": "Face_Controls_XYZ",
+    "l_Brow_Down(drv)": "Face_Controls_XYZ",
+    "l_Brow_Up(drv)": "Face_Controls_XYZ",
+    "l_Eyebrows_Inner_L(drv)": "Face_Controls_XYZ",
+    "Nostrils_Dilate(drv)": "Face_Controls_XYZ",
+    "l_Eyebrow_Outer(drv)": "Face_Controls_XYZ",
+    "Eyebrows_Inner_R(drv)": "Face_Controls_XYZ",
+    "Brows_R(drv)": "Face_Controls_XYZ",
+    "r_Eyebrows_Outer_R(drv)": "Face_Controls_XYZ",
+    "l_Eyebrow_Inner(drv)": "Face_Controls_XYZ",
+    "r_Eyebrow_Inner(drv)": "Face_Controls_XYZ",
+    "Eyelids_L(drv)": "Face_Controls_XYZ",
+    "Squint_L(drv)": "Face_Controls_XYZ",
+    "Cheeks_L(drv)": "Face_Controls_XYZ",
+    "Sneer_L(drv)": "Face_Controls_XYZ",
+    "Mouth_Up_L(drv)": "Face_Controls_XYZ",
+    "Mouth_Down_L(drv)": "Face_Controls_XYZ",
+    "Cheek_Puff_L(drv)": "Face_Controls_XYZ",
+    "Mouth_Corners_L(drv)": "Face_Controls_XYZ",
+    "Dimples_L(drv)": "Face_Controls_XYZ",
+    "Mouth_Press_Bottom(drv)": "Face_Controls_XYZ",
+    "Lips_Funnel_L(drv)": "Face_Controls_XYZ",
+    "Tongue_Tip_Narrow_Wide_L(drv)": "Face_Controls_XYZ",
+    "l_Eyebrows_Outer_L": "Face_Controls_XYZ",
+    "r_Mouth_Corner": "Face_Controls_XYZ",
+    "l_Mouth_Corner": "Face_Controls_XYZ",
+    "Mouth_Corners_R": "Face_Controls_XYZ",
+    "Tongue_Out": "Face_Controls_XYZ",
+    "Tongue_In": "Face_Controls_XYZ",
+    "Tongue_Tip_Narrow_Wide_R": "Face_Controls_XYZ",
+    "Tongue_Tip": "Face_Controls_XYZ",
+    "Tongue": "Face_Controls_XYZ",
+    "Tongue_Narrow_R(drv)": "Tongue",
+    "Tongue_Narrow(drv)": "Tongue",
+    "Tongue_Narrow_R": "Tongue",
+    "Tongue_Narrow": "Tongue",
+    "Mouth_Press_Top": "Face_Controls_XYZ",
+    "Mouth_Shrug_Upper": "Face_Controls_XYZ",
+    "Mouth_Shrug_Lower": "Face_Controls_XYZ",
+    "Lips_Funnel_R": "Face_Controls_XYZ",
+    "r_Dimple": "Face_Controls_XYZ",
+    "Dimples_R": "Face_Controls_XYZ",
+    "l_Dimple": "Face_Controls_XYZ",
+    "Mouth_Down_R": "Face_Controls_XYZ",
+    "r_Mouth_Down": "Face_Controls_XYZ",
+    "r_Mouth_Up": "Face_Controls_XYZ",
+    "Mouth": "Face_Controls_XYZ",
+    "l_Mouth_Down": "Face_Controls_XYZ",
+    "Mouth_Up_R": "Face_Controls_XYZ",
+    "l_Mouth_Up": "Face_Controls_XYZ",
+    "r_Squint": "Face_Controls_XYZ",
+    "r_Eye": "Face_Controls_XYZ",
+    "r_Eyelid": "Face_Controls_XYZ",
+    "r_Blink": "Face_Controls_XYZ",
+    "Squint_R": "Face_Controls_XYZ",
+    "l_Squint": "Face_Controls_XYZ",
+    "l_Eye": "Face_Controls_XYZ",
+    "Eyelids_R": "Face_Controls_XYZ",
+    "l_Eyelid": "Face_Controls_XYZ",
+    "l_Blink": "Face_Controls_XYZ",
+    "Eyes": "Face_Controls_XYZ",
+    "r_Nose": "Face_Controls_XYZ",
+    "Sneer_R": "Face_Controls_XYZ",
+    "l_Nose": "Face_Controls_XYZ",
+    "Jaw": "Face_Controls_XYZ",
+    "Jaw_In(drv)": "Jaw",
+    "Jaw_Out(drv)": "Jaw",
+    "Mouth_Close(drv)": "Jaw",
+    "Jaw_In": "Jaw",
+    "Jaw_Out": "Jaw",
+    "Mouth_Close": "Jaw",
+    "r_Cheek": "Face_Controls_XYZ",
+    "Cheeks_R": "Face_Controls_XYZ",
+    "l_Cheek": "Face_Controls_XYZ",
+    "r_Puff": "Face_Controls_XYZ",
+    "Cheek_Puff_R": "Face_Controls_XYZ",
+    "l_Puff": "Face_Controls_XYZ",
+    "r_Brow_Down": "Face_Controls_XYZ",
+    "r_Brow_Up": "Face_Controls_XYZ",
+    "r_Eyebrow_Outer": "Face_Controls_XYZ",
+    "Brows_L": "Face_Controls_XYZ",
+    "l_Brow_Down": "Face_Controls_XYZ",
+    "l_Brow_Up": "Face_Controls_XYZ",
+    "l_Eyebrows_Inner_L": "Face_Controls_XYZ",
+    "Nostrils_Dilate": "Face_Controls_XYZ",
+    "l_Eyebrow_Outer": "Face_Controls_XYZ",
+    "Eyebrows_Inner_R": "Face_Controls_XYZ",
+    "Brows_R": "Face_Controls_XYZ",
+    "r_Eyebrows_Outer_R": "Face_Controls_XYZ",
+    "l_Eyebrow_Inner": "Face_Controls_XYZ",
+    "r_Eyebrow_Inner": "Face_Controls_XYZ",
+    "Eyelids_L": "Face_Controls_XYZ",
+    "Squint_L": "Face_Controls_XYZ",
+    "Cheeks_L": "Face_Controls_XYZ",
+    "Sneer_L": "Face_Controls_XYZ",
+    "Mouth_Up_L": "Face_Controls_XYZ",
+    "Mouth_Down_L": "Face_Controls_XYZ",
+    "Cheek_Puff_L": "Face_Controls_XYZ",
+    "Mouth_Corners_L": "Face_Controls_XYZ",
+    "Dimples_L": "Face_Controls_XYZ",
+    "Mouth_Press_Bottom": "Face_Controls_XYZ",
+    "Lips_Funnel_L": "Face_Controls_XYZ",
+    "Tongue_Tip_Narrow_Wide_L": "Face_Controls_XYZ",
+    "r_CloseEye": "Face_Controls_XYZ",
+    "l_CloseEye": "Face_Controls_XYZ",
+    "lEyeGaze": "head",
+    "eye.L": "lEyeGaze",
+    "rEyeGaze": "head",
+    "eye.R": "rEyeGaze",
+    "gaze0": "head",
+    "neckhead": "chest-1",
+    "Breath": "chest",
+    "Breath.Belly": "spine-1",
+    "pelvis": "hip",
+    "pelvis.twk": "pelvis",
+    "lLabiumMajora1(drv)": "pelvis.twk",
+    "lLabiumMajora2(drv)": "pelvis.twk",
+    "rLabiumMajora1(drv)": "pelvis.twk",
+    "rLabiumMajora2(drv)": "pelvis.twk",
+    "Clitoris(drv)": "pelvis.twk",
+    "Right Small Labia1(drv)": "pelvis.twk",
+    "Right Small Labia 2(drv)": "pelvis.twk",
+    "Right Small Labia 3(drv)": "pelvis.twk",
+    "Right Small Labia 4(drv)": "pelvis.twk",
+    "Left Small Labia 1(drv)": "pelvis.twk",
+    "Left Small Labia 2(drv)": "pelvis.twk",
+    "Left Small Labia 3(drv)": "pelvis.twk",
+    "Left Small Labia 4(drv)": "pelvis.twk",
+    "Vagina(drv)": "pelvis.twk",
+    "Rectum": "pelvis.twk",
+    "Colon": "Rectum",
+    "Rectum_open": "Rectum",
+    "lLabiumMajora1": "pelvis.twk",
+    "lLabiumMajora2": "pelvis.twk",
+    "rLabiumMajora1": "pelvis.twk",
+    "rLabiumMajora2": "pelvis.twk",
+    "Clitoris": "pelvis.twk",
+    "Right Small Labia1": "pelvis.twk",
+    "Right Small Labia 2": "pelvis.twk",
+    "Right Small Labia 3": "pelvis.twk",
+    "Right Small Labia 4": "pelvis.twk",
+    "Left Small Labia 1": "pelvis.twk",
+    "Left Small Labia 2": "pelvis.twk",
+    "Left Small Labia 3": "pelvis.twk",
+    "Left Small Labia 4": "pelvis.twk",
+    "Vagina": "pelvis.twk",
+    "Vagina_open": "pelvis.twk",
+    "FrontL": "pelvis.twk",
+    "FrontR": "pelvis.twk",
+    "BackR": "pelvis.twk",
+    "BackL": "pelvis.twk",
+    "legSocket.L": "pelvis",
+    "kneePoleA.L": "legSocket.L",
+    "legSocket.R": "pelvis",
+    "kneePoleA.R": "legSocket.R",
+    "C SkirtA Spo": "pelvis",
+    "C SkirtA a Phy": "C SkirtA Spo",
+    "C SkirtA b Phy": "C SkirtA a Phy",
+    "C SkirtB Spo": "pelvis",
+    "C SkirtB a Phy": "C SkirtB Spo",
+    "C SkirtB b Phy": "C SkirtB a Phy",
+    "R SkirtA Spo": "pelvis",
+    "R SkirtA a Phy": "R SkirtA Spo",
+    "R SkirtA b Phy": "R SkirtA a Phy",
+    "R SkirtB Spo": "pelvis",
+    "R SkirtB a Phy": "R SkirtB Spo",
+    "R SkirtB b Phy": "R SkirtB a Phy",
+    "R SkirtC Spo": "pelvis",
+    "R SkirtC a Phy": "R SkirtC Spo",
+    "R SkirtC b Phy": "R SkirtC a Phy",
+    "R SkirtD Spo": "pelvis",
+    "R SkirtD a Phy": "R SkirtD Spo",
+    "R SkirtD b Phy": "R SkirtD a Phy",
+    "L SkirtB Spo": "pelvis",
+    "L SkirtB a Phy": "L SkirtB Spo",
+    "L SkirtB b Phy": "L SkirtB a Phy",
+    "L SkirtC Spo": "pelvis",
+    "L SkirtC a Phy": "L SkirtC Spo",
+    "L SkirtC b Phy": "L SkirtC a Phy",
+    "L SkirtD Spo": "pelvis",
+    "L SkirtD a Phy": "L SkirtD Spo",
+    "L SkirtD b Phy": "L SkirtD a Phy",
+    "R BeltA Spo": "pelvis",
+    "R BeltA a Phy": "R BeltA Spo",
+    "R BeltA b Phy": "R BeltA a Phy",
+    "R BeltA c Phy": "R BeltA b Phy",
+    "R BeltB Spo": "pelvis",
+    "R BeltB a Phy": "R BeltB Spo",
+    "R BeltB b Phy": "R BeltB a Phy",
+    "R BeltB c Phy": "R BeltB b Phy",
+    "L BeltA Spo": "pelvis",
+    "L BeltA a Phy": "L BeltA Spo",
+    "L BeltA b Phy": "L BeltA a Phy",
+    "L BeltA c Phy": "L BeltA b Phy",
+    "L BeltB Spo": "pelvis",
+    "L BeltB a Phy": "L BeltB Spo",
+    "L BeltB b Phy": "L BeltB a Phy",
+    "L BeltB c Phy": "L BeltB b Phy",
+    "L SkirtA Spo": "pelvis",
+    "L SkirtA a Phy": "L SkirtA Spo",
+    "L SkirtA b Phy": "L SkirtA a Phy",
+    "bowknot.l": "pelvis",
+    "bowknot2.l": "bowknot.l",
+    "bowknot.r": "pelvis",
+    "bowknot2.r": "bowknot.r",
+    "back": "hip",
+    "arm_parent.L": "hip",
+    "upper_arm.L": "arm_parent.L",
+    "forearm.L": "upper_arm.L",
+    "lHand(drv)": "forearm.L",
+    "hand.L": "forearm.L",
+    "hand0.L": "hand.L",
+    "hand.twk.L": "hand0.L",
+    "lThumb1(drv)": "hand.twk.L",
+    "lCarpal1(drv)": "hand.twk.L",
+    "lCarpal2(drv)": "hand.twk.L",
+    "lCarpal3(drv)": "hand.twk.L",
+    "lCarpal4(drv)": "hand.twk.L",
+    "thumb.01.L": "hand.twk.L",
+    "lThumb2(drv)": "thumb.01.L",
+    "thumb.02.L": "thumb.01.L",
+    "lThumb3(drv)": "thumb.02.L",
+    "thumb.03.L": "thumb.02.L",
+    "thumb.L": "thumb.01.L",
+    "palm_index.L": "hand.twk.L",
+    "lIndex1(drv)": "palm_index.L",
+    "f_index.01.L": "palm_index.L",
+    "lIndex2(drv)": "f_index.01.L",
+    "f_index.02.L": "f_index.01.L",
+    "lIndex3(drv)": "f_index.02.L",
+    "f_index.03.L": "f_index.02.L",
+    "index.L": "palm_index.L",
+    "middle.L": "palm_index.L",
+    "palm_middle.L": "hand.twk.L",
+    "lMid1(drv)": "palm_middle.L",
+    "f_middle.01.L": "palm_middle.L",
+    "lMid2(drv)": "f_middle.01.L",
+    "f_middle.02.L": "f_middle.01.L",
+    "lMid3(drv)": "f_middle.02.L",
+    "f_middle.03.L": "f_middle.02.L",
+    "ring.L": "palm_middle.L",
+    "pinky.L": "palm_middle.L",
+    "palm_ring.L": "hand.twk.L",
+    "lRing1(drv)": "palm_ring.L",
+    "f_ring.01.L": "palm_ring.L",
+    "lRing2(drv)": "f_ring.01.L",
+    "f_ring.02.L": "f_ring.01.L",
+    "lRing3(drv)": "f_ring.02.L",
+    "f_ring.03.L": "f_ring.02.L",
+    "palm_pinky.L": "hand.twk.L",
+    "lPinky1(drv)": "palm_pinky.L",
+    "f_pinky.01.L": "palm_pinky.L",
+    "lPinky2(drv)": "f_pinky.01.L",
+    "f_pinky.02.L": "f_pinky.01.L",
+    "lPinky3(drv)": "f_pinky.02.L",
+    "f_pinky.03.L": "f_pinky.02.L",
+    "ik_thumb.L": "hand.twk.L",
+    "ik_index.L": "hand.twk.L",
+    "ik_middle.L": "hand.twk.L",
+    "ik_ring.L": "hand.twk.L",
+    "ik_pinky.L": "hand.twk.L",
+    "fist.l": "hand.L",
+    "forearm.bend.L": "upper_arm.L",
+    "forearm.twist.L": "forearm.bend.L",
+    "forearm.twist.twk.L": "forearm.twist.L",
+    "forearm.bend.twk.L": "forearm.bend.L",
+    "upper_arm.bend.L": "arm_parent.L",
+    "upper_arm.twist.L": "upper_arm.bend.L",
+    "upper_arm.twist.twk.L": "upper_arm.twist.L",
+    "upper_arm.bend.twk.L": "upper_arm.bend.L",
+    "upper_arm.fk.L": "arm_parent.L",
+    "forearm.fk.L": "upper_arm.fk.L",
+    "hand.fk.L": "forearm.fk.L",
+    "upper_arm.ik.L": "arm_parent.L",
+    "forearm.ik.L": "upper_arm.ik.L",
+    "hand0.ik.L": "forearm.ik.L",
+    "forearm.ik.twist.L": "forearm.ik.L",
+    "upper_arm.ik.twist.L": "upper_arm.ik.L",
+    "elbow.link.L": "upper_arm.ik.L",
+    "elbowPoleP.L": "arm_parent.L",
+    "elbow.pt.ik.L": "elbowPoleP.L",
+    "leg_parent.L": "hip",
+    "thigh.bend.L": "leg_parent.L",
+    "thigh.twist.L": "thigh.bend.L",
+    "thigh.twist.twk.L": "thigh.twist.L",
+    "thigh.bend.twk.L": "thigh.bend.L",
+    "thigh.L": "leg_parent.L",
+    "shin.L": "thigh.L",
+    "lFoot(drv)": "shin.L",
+    "foot.L": "shin.L",
+    "foot.twk.L": "foot.L",
+    "tarsal.L": "foot.twk.L",
+    "lToe(drv)": "tarsal.L",
+    "l_rib(drv)": "tarsal.L",
+    "toe.L": "tarsal.L",
+    "lSmallToe4(drv)": "toe.L",
+    "lSmallToe3(drv)": "toe.L",
+    "lSmallToe2(drv)": "toe.L",
+    "lSmallToe1(drv)": "toe.L",
+    "lBigToe(drv)": "toe.L",
+    "small_toe_4.01.L": "toe.L",
+    "lSmallToe4_2(drv)": "small_toe_4.01.L",
+    "small_toe_4.02.L": "small_toe_4.01.L",
+    "small_toe_3.01.L": "toe.L",
+    "lSmallToe3_2(drv)": "small_toe_3.01.L",
+    "small_toe_3.02.L": "small_toe_3.01.L",
+    "small_toe_2.01.L": "toe.L",
+    "lSmallToe2_2(drv)": "small_toe_2.01.L",
+    "small_toe_2.02.L": "small_toe_2.01.L",
+    "small_toe_1.01.L": "toe.L",
+    "lSmallToe1_2(drv)": "small_toe_1.01.L",
+    "small_toe_1.02.L": "small_toe_1.01.L",
+    "big_toe.01.L": "toe.L",
+    "lBigToe_2(drv)": "big_toe.01.L",
+    "big_toe.02.L": "big_toe.01.L",
+    "toe.marker.L": "toe.L",
+    "l_rib": "tarsal.L",
+    "l_belt(drv)": "foot.twk.L",
+    "l_belt": "foot.twk.L",
+    "ball.marker.L": "foot.L",
+    "heel.marker.L": "foot.L",
+    "shin.bend.L": "thigh.L",
+    "shin.twist.L": "shin.bend.L",
+    "shin.twist.twk.L": "shin.twist.L",
+    "shin.bend.twk.L": "shin.bend.L",
+    "thigh.fk.L": "leg_parent.L",
+    "shin.fk.L": "thigh.fk.L",
+    "foot.fk.L": "shin.fk.L",
+    "toe.fk.L": "foot.fk.L",
+    "toe.inv.fk.L": "toe.fk.L",
+    "foot.inv.fk.L": "foot.fk.L",
+    "thigh.ik.L": "leg_parent.L",
+    "shin.ik.L": "thigh.ik.L",
+    "shin.ik.twist.L": "shin.ik.L",
+    "thigh.ik.twist.L": "thigh.ik.L",
+    "knee.link.L": "thigh.ik.L",
+    "kneePoleP.L": "hip",
+    "knee.pt.ik.L": "kneePoleP.L",
+    "arm_parent.R": "hip",
+    "upper_arm.R": "arm_parent.R",
+    "forearm.R": "upper_arm.R",
+    "rHand(drv)": "forearm.R",
+    "hand.R": "forearm.R",
+    "fist.r": "hand.R",
+    "hand0.R": "hand.R",
+    "hand.twk.R": "hand0.R",
+    "rThumb1(drv)": "hand.twk.R",
+    "rCarpal1(drv)": "hand.twk.R",
+    "rCarpal2(drv)": "hand.twk.R",
+    "rCarpal3(drv)": "hand.twk.R",
+    "rCarpal4(drv)": "hand.twk.R",
+    "thumb.01.R": "hand.twk.R",
+    "rThumb2(drv)": "thumb.01.R",
+    "thumb.02.R": "thumb.01.R",
+    "rThumb3(drv)": "thumb.02.R",
+    "thumb.03.R": "thumb.02.R",
+    "thumb.R": "thumb.01.R",
+    "palm_index.R": "hand.twk.R",
+    "rIndex1(drv)": "palm_index.R",
+    "f_index.01.R": "palm_index.R",
+    "rIndex2(drv)": "f_index.01.R",
+    "f_index.02.R": "f_index.01.R",
+    "rIndex3(drv)": "f_index.02.R",
+    "f_index.03.R": "f_index.02.R",
+    "index.R": "palm_index.R",
+    "middle.R": "palm_index.R",
+    "palm_middle.R": "hand.twk.R",
+    "rMid1(drv)": "palm_middle.R",
+    "f_middle.01.R": "palm_middle.R",
+    "rMid2(drv)": "f_middle.01.R",
+    "f_middle.02.R": "f_middle.01.R",
+    "rMid3(drv)": "f_middle.02.R",
+    "f_middle.03.R": "f_middle.02.R",
+    "ring.R": "palm_middle.R",
+    "pinky.R": "palm_middle.R",
+    "palm_ring.R": "hand.twk.R",
+    "rRing1(drv)": "palm_ring.R",
+    "f_ring.01.R": "palm_ring.R",
+    "rRing2(drv)": "f_ring.01.R",
+    "f_ring.02.R": "f_ring.01.R",
+    "rRing3(drv)": "f_ring.02.R",
+    "f_ring.03.R": "f_ring.02.R",
+    "palm_pinky.R": "hand.twk.R",
+    "rPinky1(drv)": "palm_pinky.R",
+    "f_pinky.01.R": "palm_pinky.R",
+    "rPinky2(drv)": "f_pinky.01.R",
+    "f_pinky.02.R": "f_pinky.01.R",
+    "rPinky3(drv)": "f_pinky.02.R",
+    "f_pinky.03.R": "f_pinky.02.R",
+    "ik_thumb.R": "hand.twk.R",
+    "ik_index.R": "hand.twk.R",
+    "ik_middle.R": "hand.twk.R",
+    "ik_ring.R": "hand.twk.R",
+    "ik_pinky.R": "hand.twk.R",
+    "forearm.bend.R": "upper_arm.R",
+    "forearm.twist.R": "forearm.bend.R",
+    "forearm.twist.twk.R": "forearm.twist.R",
+    "forearm.bend.twk.R": "forearm.bend.R",
+    "upper_arm.bend.R": "arm_parent.R",
+    "upper_arm.twist.R": "upper_arm.bend.R",
+    "upper_arm.twist.twk.R": "upper_arm.twist.R",
+    "upper_arm.bend.twk.R": "upper_arm.bend.R",
+    "upper_arm.fk.R": "arm_parent.R",
+    "forearm.fk.R": "upper_arm.fk.R",
+    "hand.fk.R": "forearm.fk.R",
+    "upper_arm.ik.R": "arm_parent.R",
+    "forearm.ik.R": "upper_arm.ik.R",
+    "hand0.ik.R": "forearm.ik.R",
+    "forearm.ik.twist.R": "forearm.ik.R",
+    "upper_arm.ik.twist.R": "upper_arm.ik.R",
+    "elbow.link.R": "upper_arm.ik.R",
+    "elbowPoleP.R": "arm_parent.R",
+    "elbow.pt.ik.R": "elbowPoleP.R",
+    "leg_parent.R": "hip",
+    "thigh.bend.R": "leg_parent.R",
+    "thigh.twist.R": "thigh.bend.R",
+    "thigh.twist.twk.R": "thigh.twist.R",
+    "thigh.bend.twk.R": "thigh.bend.R",
+    "thigh.R": "leg_parent.R",
+    "shin.R": "thigh.R",
+    "foot.R": "shin.R",
+    "foot.twk.R": "foot.R",
+    "tarsal.R": "foot.twk.R",
+    "toe.R": "tarsal.R",
+    "rSmallToe4(drv)": "toe.R",
+    "rSmallToe3(drv)": "toe.R",
+    "rSmallToe2(drv)": "toe.R",
+    "rSmallToe1(drv)": "toe.R",
+    "rBigToe(drv)": "toe.R",
+    "small_toe_4.01.R": "toe.R",
+    "rSmallToe4_2(drv)": "small_toe_4.01.R",
+    "small_toe_4.02.R": "small_toe_4.01.R",
+    "small_toe_3.01.R": "toe.R",
+    "rSmallToe3_2(drv)": "small_toe_3.01.R",
+    "small_toe_3.02.R": "small_toe_3.01.R",
+    "small_toe_2.01.R": "toe.R",
+    "rSmallToe2_2(drv)": "small_toe_2.01.R",
+    "small_toe_2.02.R": "small_toe_2.01.R",
+    "small_toe_1.01.R": "toe.R",
+    "rSmallToe1_2(drv)": "small_toe_1.01.R",
+    "small_toe_1.02.R": "small_toe_1.01.R",
+    "big_toe.01.R": "toe.R",
+    "rBigToe_2(drv)": "big_toe.01.R",
+    "big_toe.02.R": "big_toe.01.R",
+    "toe.marker.R": "toe.R",
+    "r_rib": "tarsal.R",
+    "r_belt": "foot.twk.R",
+    "ball.marker.R": "foot.R",
+    "heel.marker.R": "foot.R",
+    "shin.bend.R": "thigh.R",
+    "shin.twist.R": "shin.bend.R",
+    "shin.twist.twk.R": "shin.twist.R",
+    "shin.bend.twk.R": "shin.bend.R",
+    "thigh.fk.R": "leg_parent.R",
+    "shin.fk.R": "thigh.fk.R",
+    "foot.fk.R": "shin.fk.R",
+    "toe.fk.R": "foot.fk.R",
+    "toe.inv.fk.R": "toe.fk.R",
+    "foot.inv.fk.R": "foot.fk.R",
+    "thigh.ik.R": "leg_parent.R",
+    "shin.ik.R": "thigh.ik.R",
+    "shin.ik.twist.R": "shin.ik.R",
+    "thigh.ik.twist.R": "thigh.ik.R",
+    "knee.link.R": "thigh.ik.R",
+    "kneePoleP.R": "hip",
+    "knee.pt.ik.R": "kneePoleP.R",
+    "hand.ik.L": "master",
+    "foot.ik.L": "master",
+    "toe.rev.L": "foot.ik.L",
+    "foot.rev.L": "toe.rev.L",
+    "ankle.ik.L": "foot.rev.L",
+    "foot.inv.ik.L": "foot.rev.L",
+    "toe.inv.ik.L": "toe.rev.L",
+    "ankle.L": "master",
+    "hand.ik.R": "master",
+    "foot.ik.R": "master",
+    "toe.rev.R": "foot.ik.R",
+    "foot.rev.R": "toe.rev.R",
+    "ankle.ik.R": "foot.rev.R",
+    "foot.inv.ik.R": "foot.rev.R",
+    "toe.inv.ik.R": "toe.rev.R",
+    "ankle.R": "master",
+    "gaze1": null,
+    "gaze": "gaze1",
+    "gaze.L": "gaze",
+    "gaze.R": "gaze"
+   },
+   "max_depth": 14
+  },
+  "Tifa Christmas - Hat Armature": {
+   "bone_count": 7,
+   "bone_parents": {
+    "main": null,
+    "back": "main",
+    "back.002": "back",
+    "back.003": "back.002",
+    "back.004": "back.003",
+    "back.005": "back.004",
+    "back.006": "back.005"
+   },
+   "max_depth": 6
+  },
+  "Tifa Final Fantasy Default - Earring Armature": {
+   "bone_count": 5,
+   "bone_parents": {
+    "earring_main": null,
+    "earring1": "earring_main",
+    "earring2": "earring1",
+    "earring3": "earring2",
+    "earring4": "earring3"
+   },
+   "max_depth": 4
+  },
+  "Tifa Final Fantasy Pink Dress - Earring Armature": {
+   "bone_count": 3,
+   "bone_parents": {
+    "earring left a": null,
+    "earring left b": "earring left a",
+    "earring left c": "earring left b"
+   },
+   "max_depth": 2
+  },
+  "Tifa Final Fantasy Pink Dress - Neck Ribbon Armature": {
+   "bone_count": 6,
+   "bone_parents": {
+    "neck ribbon right a": null,
+    "neck ribbon right b": "neck ribbon right a",
+    "neck ribbon left a": null,
+    "neck ribbon left b": "neck ribbon left a",
+    "neck ribbon middle a": null,
+    "neck ribbon middle b": "neck ribbon middle a"
+   },
+   "max_depth": 1
+  },
+  "Tifa Hair - Chinese Armature": {
+   "bone_count": 45,
+   "bone_parents": {
+    "unusedC_HairBase_a": null,
+    "hair front middle 1a": "unusedC_HairBase_a",
+    "hair front middle 1b": "hair front middle 1a",
+    "hair front middle 1c": "hair front middle 1b",
+    "hair front middle 2a": "unusedC_HairBase_a",
+    "hair front middle 2b": "hair front middle 2a",
+    "hair front middle 2c": "hair front middle 2b",
+    "hair front right 1a": "unusedC_HairBase_a",
+    "hair front right 1b": "hair front right 1a",
+    "hair front right 1c": "hair front right 1b",
+    "hair front right 1d": "hair front right 1c",
+    "hair front right 2a": "unusedC_HairBase_a",
+    "hair front right 2b": "hair front right 2a",
+    "hair front right 2c": "hair front right 2b",
+    "hair front right 2d": "hair front right 2c",
+    "hair front right 2e": "hair front right 2d",
+    "hair front right 3a": "unusedC_HairBase_a",
+    "hair front right 3b": "hair front right 3a",
+    "hair front right 3c": "hair front right 3b",
+    "hair front right 3d": "hair front right 3c",
+    "hair front right 3e": "hair front right 3d",
+    "hair front right 4a": "unusedC_HairBase_a",
+    "hair front right 4b": "hair front right 4a",
+    "hair front right 4c": "hair front right 4b",
+    "hair front right 4d": "hair front right 4c",
+    "hair front right 4e": "hair front right 4d",
+    "hair right 1a": "unusedC_HairBase_a",
+    "hair right 1b": "hair right 1a",
+    "hair right 1c": "hair right 1b",
+    "hair right 2a": "unusedC_HairBase_a",
+    "hair right 2b": "hair right 2a",
+    "hair right 2c": "hair right 2b",
+    "hair right 3a": "unusedC_HairBase_a",
+    "hair right 3b": "hair right 3a",
+    "hair right 3c": "hair right 3b",
+    "hair left a": "unusedC_HairBase_a",
+    "hair left b": "hair left a",
+    "hair left c": "hair left b",
+    "hair left d": "hair left c",
+    "hair acc left a": "unusedC_HairBase_a",
+    "hair acc left b": "hair acc left a",
+    "hair acc left c": "hair acc left b",
+    "hair acc right a": "unusedC_HairBase_a",
+    "hair acc right b": "hair acc right a",
+    "hair acc right c": "hair acc right b"
+   },
+   "max_depth": 5
+  },
+  "Tifa Hair - Loose A Armature": {
+   "bone_count": 63,
+   "bone_parents": {
+    "unusedC_HairBase_a": null,
+    "hair front middle 1a": "unusedC_HairBase_a",
+    "hair front middle 1b": "hair front middle 1a",
+    "hair front middle 2a": "unusedC_HairBase_a",
+    "hair front middle 2b": "hair front middle 2a",
+    "hair front right 1a": "unusedC_HairBase_a",
+    "hair front right 1b": "hair front right 1a",
+    "hair front right 1c": "hair front right 1b",
+    "hair back middle a": "unusedC_HairBase_a",
+    "hair back middle b": "hair back middle a",
+    "hair back middle c": "hair back middle b",
+    "hair back middle d": "hair back middle c",
+    "hair back middle e": "hair back middle d",
+    "hair back middle f": "hair back middle e",
+    "hair back middle g": "hair back middle f",
+    "hair back middle h": "hair back middle g",
+    "hair back middle i": "hair back middle h",
+    "hair back middle j": "hair back middle i",
+    "hair front right 2a": "unusedC_HairBase_a",
+    "hair front right 2b": "hair front right 2a",
+    "hair front right 2c": "hair front right 2b",
+    "hair front right 4a": "unusedC_HairBase_a",
+    "hair front right 4b": "hair front right 4a",
+    "hair front right 4c": "hair front right 4b",
+    "hair front right 4d": "hair front right 4c",
+    "hair front right 4e": "hair front right 4d",
+    "hair front right 5a": "unusedC_HairBase_a",
+    "hair front right 5b": "hair front right 5a",
+    "hair front right 5c": "hair front right 5b",
+    "hair front right 5d": "hair front right 5c",
+    "hair front right 5e": "hair front right 5d",
+    "hair front right 3a": "unusedC_HairBase_a",
+    "hair front right 3b": "hair front right 3a",
+    "hair front right 3c": "hair front right 3b",
+    "hair front right 3d": "hair front right 3c",
+    "hair front right 3e": "hair front right 3d",
+    "hair right 1a": "unusedC_HairBase_a",
+    "hair right 1b": "hair right 1a",
+    "hair right 2a": "unusedC_HairBase_a",
+    "hair right 2b": "hair right 2a",
+    "hair right 2c": "hair right 2b",
+    "hair back right a": "unusedC_HairBase_a",
+    "hair back right b": "hair back right a",
+    "hair back right c": "hair back right b",
+    "hair back right d": "hair back right c",
+    "hair back right e": "hair back right d",
+    "hair back right f": "hair back right e",
+    "hair back right g": "hair back right f",
+    "hair front left 2a": "unusedC_HairBase_a",
+    "hair front left 2b": "hair front left 2a",
+    "hair front left 1a": "unusedC_HairBase_a",
+    "hair front left 1b": "hair front left 1a",
+    "hair front left 3": "unusedC_HairBase_a",
+    "hair left a": "unusedC_HairBase_a",
+    "hair left b": "hair left a",
+    "hair left c": "hair left b",
+    "hair back left a": "unusedC_HairBase_a",
+    "hair back left b": "hair back left a",
+    "hair back left c": "hair back left b",
+    "hair back left d": "hair back left c",
+    "hair back left e": "hair back left d",
+    "hair back left f": "hair back left e",
+    "hair back left g": "hair back left f"
+   },
+   "max_depth": 10
+  },
+  "Tifa Hair - Loose B Armature": {
+   "bone_count": 52,
+   "bone_parents": {
+    "hair main": null,
+    "hair left a": "hair main",
+    "hair left b": "hair left a",
+    "hair left c": "hair left b",
+    "hair front left 2a": "hair main",
+    "hair front left 2b": "hair front left 2a",
+    "hair front right 2a": "hair main",
+    "hair front right 2b": "hair front right 2a",
+    "hair front right 2c": "hair front right 2b",
+    "hair back right a": "hair main",
+    "hair back right b": "hair back right a",
+    "hair back right c": "hair back right b",
+    "hair back right d": "hair back right c",
+    "hair back right e": "hair back right d",
+    "hair back right f": "hair back right e",
+    "hair back right g": "hair back right f",
+    "hair back right h": "hair back right g",
+    "hair front left 3": "hair main",
+    "hair front right 1a": "hair main",
+    "hair front right 1b": "hair front right 1a",
+    "hair front right 1c": "hair front right 1b",
+    "hair back left a": "hair main",
+    "hair back left b": "hair back left a",
+    "hair back left c": "hair back left b",
+    "hair back left d": "hair back left c",
+    "hair back left e": "hair back left d",
+    "hair back left f": "hair back left e",
+    "hair back left g": "hair back left f",
+    "hair back left h": "hair back left g",
+    "hair front right 4a": "hair main",
+    "hair front right 4b": "hair front right 4a",
+    "hair front middle 2a": "hair main",
+    "hair front middle 2b": "hair front middle 2a",
+    "hair front middle 1a": "hair main",
+    "hair front middle 1b": "hair front middle 1a",
+    "hair back middle a": "hair main",
+    "hair back middle b": "hair back middle a",
+    "hair back middle c": "hair back middle b",
+    "hair back middle d": "hair back middle c",
+    "hair back middle e": "hair back middle d",
+    "hair back middle f": "hair back middle e",
+    "hair back middle g": "hair back middle f",
+    "hair back middle h": "hair back middle g",
+    "hair right a": "hair main",
+    "hair right b": "hair right a",
+    "hair right c": "hair right b",
+    "hair front left 1a": "hair main",
+    "hair front left 1b": "hair front left 1a",
+    "hair front right 3a": "hair main",
+    "hair front right 3b": "hair front right 3a",
+    "hair front right 3c": "hair front right 3b",
+    "hair front right 3d": "hair front right 3c"
+   },
+   "max_depth": 8
+  }
+ },
+ "meshes": {
+  "Tifa Bikini A - Bottom": {
+   "shape_keys": 181,
+   "shape_key_names": [
+    "Pull_Back",
+    "Pull_Front",
+    "Pull_Left",
+    "Pull_Right",
+    "pJCMAbdomen2Fwd_40",
+    "pJCMAbdomen2Side_24_L",
+    "pJCMAbdomen2Side_24_R",
+    "pJCMAbdomenFwd_35",
+    "pJCMAbdomenLowerFwd_Navel",
+    "pJCMAbdomenUpperFwd_Navel",
+    "pJCMChestSide_24_L",
+    "pJCMChestSide_24_R",
+    "pJCMPelvisFwd_25",
+    "pJCMThighBack_35_L",
+    "pJCMThighBack_35_R",
+    "pJCMThighFwd_115_L",
+    "pJCMThighFwd_115_R",
+    "pJCMThighFwd_57_L",
+    "pJCMThighFwd_57_R",
+    "pJCMThighSide_85_L",
+    "pJCMThighSide_85_R",
+    "pJCMFlexGluteClench_L",
+    "pJCMFlexGluteClench_R",
+    "pJCMFlexQuad_L",
+    "pJCMFlexQuad_R",
+    "EX_Breathe",
+    "EX_BellyBreathe",
+    "Glute Left Down 01",
+    "Glute Left Down 02",
+    "Glute Left Side",
+    "Glute Left Up",
+    "Glute Right Down 01",
+    "Glute Right Down 02",
+    "Glute Right Side",
+    "Glute Right Up",
+    "Glutes 01",
+    "Glutes 02",
+    "Glutes 03",
+    "Glutes 04",
+    "Glutes 05",
+    "Glutes 06",
+    "Glutes 07",
+    "Glutes 08",
+    "Glutes 09",
+    "Glutes 10",
+    "Glutes 11",
+    "Glutes 12",
+    "Glutes 13",
+    "Glutes 14",
+    "Glutes 15",
+    "Glutes 16",
+    "Glutes 17",
+    "Glutes 18",
+    "Glutes 19",
+    "Glutes 20",
+    "Glutes 21",
+    "Glutes 22",
+    "Glutes 23",
+    "Glutes 24",
+    "Glutes 25",
+    "Glutes 26",
+    "Glutes 27",
+    "Glutes 28",
+    "Glutes 29",
+    "Glutes 30",
+    "Glutes Both Down 01",
+    "Glutes Both Down 02",
+    "Glutes Both Flat",
+    "Glutes Both Up 01",
+    "Glutes Both Up 02",
+    "FBMBodySize",
+    "FBMBodyTone",
+    "FBMBodybuilderDetails",
+    "FBMBodybuilderSize",
+    "FBMEmaciated",
+    "FBMFitnessDetails",
+    "FBMFitnessSize",
+    "FBMHeavy",
+    "FBMHeight",
+    "FBMPearFigure",
+    "FBMThin",
+    "FBMVoluptuous",
+    "PBMForearmsSize",
+    "PBMGluteCreaseL",
+    "PBMGluteCreaseR",
+    "PBMGlutesLowerDepth",
+    "PBMGlutesSize",
+    "PBMGlutesUpperDepth",
+    "PBMGlutesWidth",
+    "PBMHandsThickness",
+    "PBMHipBoneCrest",
+    "PBMHipBoneSize",
+    "PBMHipSize",
+    "PBMIliacLine",
+    "PBMLegsLength",
+    "PBMLineaAlbaDepth",
+    "PBMLoveHandles",
+    "PBMNavelDepth",
+    "PBMNavelHollow",
+    "PBMNavelHorizontal",
+    "PBMNavelOut",
+    "PBMNavelSize",
+    "PBMNavelVertical",
+    "PBMPregnant",
+    "PBMRectusOuterDetail",
+    "PBMRectusWidth",
+    "PBMSacralDimples",
+    "PBMSternumDepth",
+    "PBMStomachDepth",
+    "PBMStomachLowerDepth",
+    "PBMStomachSoften",
+    "PBMThighsSize",
+    "PBMThighsTone",
+    "PBMTorsoLength",
+    "PBMWaistWidth",
+    "SCR Anatomy Definition",
+    "SCR Anatomy Definition Plus",
+    "SCR Anatomy Height",
+    "SCR Anatomy Puffy",
+    "SCR Anatomy Width",
+    "SCR Arm Size",
+    "SCR Belly Definition",
+    "SCR Belly Fat",
+    "SCR Belly Lower Bulge",
+    "SCR Belly Muscular",
+    "SCR Belly Out In",
+    "SCR Belly Size",
+    "SCR Belly Width",
+    "SCR Belly Width 2",
+    "SCR Cage Strenght",
+    "SCR Calf Height",
+    "SCR Calf Thickness",
+    "SCR Glute Inner Close",
+    "SCR Glute Lower",
+    "SCR Glute Narrow",
+    "SCR Glute Top",
+    "SCR Glute Up Down",
+    "SCR Glute Width",
+    "SCR Glute Width Top",
+    "SCR Glutes Depth",
+    "SCR Hip Depth",
+    "SCR Hip Hight",
+    "SCR Hip Shape 1",
+    "SCR Hip Shape 2",
+    "SCR Hip Shape 3",
+    "SCR Hip Shape 4",
+    "SCR Hip Shape 5",
+    "SCR Hip Size",
+    "SCR Pelvis Bone Width",
+    "SCR Thigh Back",
+    "SCR Thigh Back 2",
+    "SCR Thigh Front",
+    "SCR Thigh Inner 1",
+    "SCR Thigh Inner 2",
+    "SCR Thigh Outer 1",
+    "SCR Thigh Outer 2",
+    "SCR Thigh Outer 3",
+    "SCR Waist Thinner",
+    "SG Abdomen Muscle + UD",
+    "SG Abdomen Muscle UD",
+    "SG Arm Size UD",
+    "SG Back M",
+    "SG Knee Whole UD",
+    "SG Thigh Front L Extension RM",
+    "SG Thigh Front R Extension RM",
+    "SG Thigh L Tension RM",
+    "SG Thigh R Tension RM",
+    "SG Thigh Smoother UD",
+    "SG Thighs and Glutes",
+    "SG Thighs and Glutes UD",
+    "SG Waist",
+    "SG Waist Depth UD",
+    "SG Waist UD",
+    "SGPS Abdomen",
+    "SGPS Thighs and Glutes",
+    "SGPS Waist",
+    "SGPS Whole Knee",
+    "Glutes_Widen2",
+    "pJCM_VO3_ThighSide_85_L",
+    "pJCM_VO3_ThighSide_85_R",
+    "Fix"
+   ],
+   "mesh_data": "geometry-9",
+   "verts": 2471,
+   "exportable": false
+  },
+  "Tifa Bikini A - Bra": {
+   "shape_keys": 170,
+   "shape_key_names": [
+    "Bowtie_Back",
+    "Bowtie_Left",
+    "Bowtie_Right",
+    "Show_BreastL",
+    "Show_BreastR",
+    "pJCMAbdomen2Fwd_40",
+    "pJCMAbdomen2Side_24_L",
+    "pJCMAbdomen2Side_24_R",
+    "pJCMAbdomenFwd_35",
+    "pJCMChestFwd_35",
+    "pJCMChestSide_24_L",
+    "pJCMChestSide_24_R",
+    "pJCMCollarTwist_n30_L",
+    "pJCMCollarTwist_n30_R",
+    "pJCMCollarTwist_p30_L",
+    "pJCMCollarTwist_p30_R",
+    "pJCMCollarUp_55_L",
+    "pJCMCollarUp_55_R",
+    "pJCMHeadBack_27",
+    "pJCMHeadFwd_25",
+    "pJCMNeckBack_27",
+    "pJCMNeckFwd_35",
+    "pJCMNeckLowerSide_40_L",
+    "pJCMNeckLowerSide_40_R",
+    "pJCMNeckTwist_22_L",
+    "pJCMNeckTwist_22_R",
+    "pJCMShldrDown_40_L",
+    "pJCMShldrDown_40_R",
+    "pJCMShldrFront_n110_Bend_n40_L",
+    "pJCMShldrFront_n110_Bend_p90_L",
+    "pJCMShldrFront_p110_Bend_n90_R",
+    "pJCMShldrFront_p110_Bend_p40_R",
+    "pJCMShldrFwd_110_L",
+    "pJCMShldrFwd_110_R",
+    "pJCMShldrUp_90_L",
+    "pJCMShldrUp_90_R",
+    "pJCMFlexBiceps_L",
+    "pJCMFlexBiceps_R",
+    "pJCMFlexCollarUpperBack_L",
+    "pJCMFlexCollarUpperBack_R",
+    "pJCMFlexTriceps_L",
+    "pJCMFlexTriceps_R",
+    "EX_Breathe",
+    "Glutes 16",
+    "CTRLBreastsImplants",
+    "CTRLBreastsNatural",
+    "FBMBodySize",
+    "FBMBodyTone",
+    "FBMBodybuilderDetails",
+    "FBMBodybuilderSize",
+    "FBMEmaciated",
+    "FBMFitnessDetails",
+    "FBMFitnessSize",
+    "FBMHeavy",
+    "FBMHeight",
+    "FBMPearFigure",
+    "FBMThin",
+    "FBMVoluptuous",
+    "PBMAreolaeDepth",
+    "PBMAreolaeDiameter",
+    "PBMAreolaePerk",
+    "PBMBreastsCleavage",
+    "PBMBreastsDiameter",
+    "PBMBreastsDownwardSlope",
+    "PBMBreastsGone",
+    "PBMBreastsHeavy",
+    "PBMBreastsImplantsL",
+    "PBMBreastsImplantsR",
+    "PBMBreastsNaturalL",
+    "PBMBreastsNaturalR",
+    "PBMBreastsPerkSide",
+    "PBMBreastsShape01",
+    "PBMBreastsShape02",
+    "PBMBreastsShape03",
+    "PBMBreastsShape04",
+    "PBMBreastsShape05",
+    "PBMBreastsShape06",
+    "PBMBreastsShape07",
+    "PBMBreastsShape08",
+    "PBMBreastsSize",
+    "PBMBreastsSmall",
+    "PBMBreastsUnderCurve",
+    "PBMBreastsUpwardSlope",
+    "PBMCollarboneDetail",
+    "PBMCostalAngleArched",
+    "PBMCostalAnglePointed",
+    "PBMForearmsSize",
+    "PBMLatsSize",
+    "PBMLineaAlbaDepth",
+    "PBMNeckSize",
+    "PBMNipplesDepth",
+    "PBMNipplesDiameter",
+    "PBMNipplesLarge",
+    "PBMNipplesSize",
+    "PBMPregnant",
+    "PBMRectusOuterDetail",
+    "PBMRectusWidth",
+    "PBMRibcageSize",
+    "PBMScapulaDepth",
+    "PBMScapulaSize",
+    "PBMShouldersSize",
+    "PBMSternumDepth",
+    "PBMSternumHeight",
+    "PBMSternumWidth",
+    "PBMStomachDepth",
+    "PBMStomachSoften",
+    "PBMTorsoLength",
+    "PBMTrapsSize",
+    "PBMUpperArmsSize",
+    "PBMWaistWidth",
+    "SCR Arm Details",
+    "SCR Arm Size",
+    "SCR Armpit Curve",
+    "SCR Back Details",
+    "SCR Back Width",
+    "SCR Belly Definition",
+    "SCR Belly Fat",
+    "SCR Belly Muscular",
+    "SCR Belly Out In",
+    "SCR Belly Size",
+    "SCR Belly Width",
+    "SCR Belly Width 2",
+    "SCR Cage Strenght",
+    "SCR Calf Height",
+    "SCR Calf Thickness",
+    "SCR Chest Details",
+    "SCR Hip Depth",
+    "SCR Hip Hight",
+    "SCR Hip Shape 1",
+    "SCR Hip Shape 2",
+    "SCR Hip Shape 4",
+    "SCR Hip Shape 5",
+    "SCR Hip Size",
+    "SCR Neck Details",
+    "SCR Ribs Definition",
+    "SCR Waist Thinner",
+    "SG Abdomen Muscle UD",
+    "SG Arm Size UD",
+    "SG Arms and Shoulders",
+    "SG Arms and Shoulders RM",
+    "SG Back Details",
+    "SG Back L Extension RM",
+    "SG Back M",
+    "SG Back R Extension RM",
+    "SG Biceps L Tension RM",
+    "SG Biceps R Tension RM",
+    "SG Breast Implant",
+    "SG Breast UD",
+    "SG Chest Details UD",
+    "SG Chest and Neck Details",
+    "SG Neck Details UD",
+    "SG Pike Muscle UD",
+    "SG Ribs UD",
+    "SG Waist",
+    "SG Waist UD",
+    "SGPS Abdomen",
+    "SGPS Arm Flab",
+    "SGPS Back",
+    "SGPS Breast Large",
+    "SGPS Chest",
+    "SGPS Neck Thickness",
+    "SGPS Thighs and Glutes",
+    "Collision Scale Breast Left",
+    "Collision Scale Breast Right",
+    "PBMNipples",
+    "pPBMlBreastsFlatten",
+    "pPBMlBreastsHangForward",
+    "pPBMrBreastsFlatten",
+    "pPBMrBreastsHangForward",
+    "Fix"
+   ],
+   "mesh_data": "DashBikini_Bra",
+   "verts": 7542,
+   "exportable": false
+  },
+  "Tifa Body": {
+   "shape_keys": 807,
+   "shape_key_names": [
+    "PHMBrowCompression_HD_div2",
+    "PHMCheeksDimpleCreaseL_HD_div2",
+    "PHMCheeksDimpleCreaseR_HD_div2",
+    "PHMNoseCompression_HD_div2",
+    "ePHMCheekCreaseL",
+    "ePHMCheekCreaseR",
+    "eJCMAfraid_HD_div2",
+    "eJCMAngry_HD_div2",
+    "eJCMBereft_HD_div2",
+    "eJCMBored_HD_div2",
+    "eJCMConcentrate_HD_div2",
+    "eJCMConfident_HD_div2",
+    "eJCMConfused_HD_div2",
+    "eJCMContempt_HD_div2",
+    "eJCMDesire_HD_div2",
+    "eJCMDisgust_HD_div2",
+    "eJCMDrunk_HD_div2",
+    "eJCMExcitement_HD_div2",
+    "eJCMFear_HD_div2",
+    "eJCMFierce_HD_div2",
+    "eJCMFlirting_HD_div2",
+    "eJCMFrown_HD_div2",
+    "eJCMGlare_HD_div2",
+    "eJCMHappy_HD_div2",
+    "eJCMIgnore_HD_div2",
+    "eJCMIll_HD_div2",
+    "eJCMIncredulous_HD_div2",
+    "eJCMIrritated_HD_div2",
+    "eJCMPain_HD_div2",
+    "eJCMPleased_HD_div2",
+    "eJCMPouty_HD_div2",
+    "eJCMRage_HD_div2",
+    "eJCMSad_HD_div2",
+    "eJCMSarcastic_HD_div2",
+    "eJCMScream_HD_div2",
+    "eJCMSerious_HD_div2",
+    "eJCMShock_HD_div2",
+    "eJCMSilly_HD_div2",
+    "eJCMSmileFullFace_HD_div2",
+    "eJCMSmileOpenFullFace_HD_div2",
+    "eJCMSnarl_HD_div2",
+    "eJCMSurprise_HD_div2",
+    "eJCMSuspicious_HD_div2",
+    "eJCMTired_HD_div2",
+    "eJCMTriumph_HD_div2",
+    "eJCMWink_HD_div2",
+    "facs_BrowDownLeft",
+    "facs_BrowDownRight",
+    "facs_BrowOuterUpLeft",
+    "facs_BrowOuterUpRight",
+    "facs_bs_BrowInnerUpLeft_div2",
+    "facs_bs_BrowInnerUpRight_div2",
+    "facs_bs_CheekPuffLeft_div2",
+    "facs_bs_CheekPuffRight_div2",
+    "facs_bs_CheekSquintLeft_div2",
+    "facs_bs_CheekSquintRight_div2",
+    "facs_bs_EyeLookInLeft_div2",
+    "facs_bs_EyeLookInRight_div2",
+    "facs_bs_EyeLookOutLeft_div2",
+    "facs_bs_EyeLookOutRight_div2",
+    "facs_bs_EyeSquintLeft_div2",
+    "facs_bs_EyeSquintRight_div2",
+    "facs_bs_MouthClose_div2",
+    "facs_bs_MouthDimpleLeft_div2",
+    "facs_bs_MouthDimpleRight_div2",
+    "facs_bs_MouthFrownLeft_div2",
+    "facs_bs_MouthFrownRight_div2",
+    "facs_bs_MouthFunnel_div2",
+    "facs_bs_MouthLeft_div2",
+    "facs_bs_MouthLowerDownLeft_div2",
+    "facs_bs_MouthLowerDownRight_div2",
+    "facs_bs_MouthPressLeft_div2",
+    "facs_bs_MouthPressRight_div2",
+    "facs_bs_MouthPucker_div2",
+    "facs_bs_MouthRight_div2",
+    "facs_bs_MouthRollLower_div2",
+    "facs_bs_MouthRollUpper_div2",
+    "facs_bs_MouthShrugLower_div2",
+    "facs_bs_MouthShrugUpper_div2",
+    "facs_bs_MouthSmileLeft_div2",
+    "facs_bs_MouthSmileRight_div2",
+    "facs_bs_MouthStretchLeft_div2",
+    "facs_bs_MouthStretchRight_div2",
+    "facs_bs_MouthUpperUpLeft_div2",
+    "facs_bs_MouthUpperUpRight_div2",
+    "facs_bs_NasalFlare_div2",
+    "facs_bs_NoseSneerLeft_div2",
+    "facs_bs_NoseSneerRight_div2",
+    "facs_bs_TongueIn",
+    "facs_bs_TongueNarrow",
+    "facs_bs_TongueOut",
+    "facs_bs_TongueTipNarrow",
+    "facs_bs_TongueTipWide",
+    "MCM_facs_BDL_xBIU",
+    "MCM_facs_BDR_xBIU",
+    "facs_cbs_BIUxBOUL_div2",
+    "facs_cbs_BIUxBOUR_div2",
+    "facs_cbs_EBL_BIU_div2",
+    "facs_cbs_EBL_BOUL_div2",
+    "facs_cbs_EBL_CSL_div2",
+    "facs_cbs_EBLxELDL_div2",
+    "facs_cbs_EBL_ELIL_div2",
+    "facs_cbs_EBL_ELOL_div2",
+    "facs_cbs_EBLxELUL_div2",
+    "facs_cbs_EBL_ESL_div2",
+    "facs_cbs_EBL_NSL_div2",
+    "facs_cbs_EBR_BIU_div2",
+    "facs_cbs_EBR_BOUR_div2",
+    "facs_cbs_EBR_CSR_div2",
+    "facs_cbs_EBRxELDR_div2",
+    "facs_cbs_EBR_ELIR_div2",
+    "facs_cbs_EBR_ELOR_div2",
+    "facs_cbs_EBRxELUR_div2",
+    "facs_cbs_EBR_ESR_div2",
+    "facs_cbs_EBR_NSR_div2",
+    "facs_cbs_EyeBlinkLeft_div2",
+    "facs_cbs_EyeBlinkRight_div2",
+    "facs_cbs_EyeLookDownLeft_div2",
+    "facs_cbs_EyeLookDownRight_div2",
+    "facs_cbs_EyeLookUpLeft_div2",
+    "facs_cbs_EyeLookUpRight_div2",
+    "facs_cbs_EyesWideLeft_div2",
+    "facs_cbs_EyesWideRight_div2",
+    "facs_cbs_JO_JL_div2",
+    "facs_cbs_JO_JR_div2",
+    "facs_cbs_JO_MF_div2",
+    "facs_cbs_JO_ML_div2",
+    "facs_cbs_JO_MR_div2",
+    "facs_cbs_JawForward_div2",
+    "facs_cbs_JawLeft_div2",
+    "facs_cbs_JawOpen_div2",
+    "facs_cbs_JawRecess_div2",
+    "facs_cbs_JawRight_div2",
+    "facs_cbs_MP_CPL_div2",
+    "facs_cbs_MP_CPR_div2",
+    "facs_cbs_MP_MC_div2",
+    "facs_cbs_MP_MF_div2",
+    "facs_cbs_MSL_MDL_div2",
+    "facs_cbs_MSR_MDR_div2",
+    "facs_cbs_MouthPuckerDetails_div2",
+    "pJCMAbdomen2Fwd_40",
+    "pJCMAbdomen2Side_24_L",
+    "pJCMAbdomen2Side_24_R",
+    "pJCMAbdomenFwd_35",
+    "pJCMAbdomenLowerFwd_Navel",
+    "pJCMAbdomenUpperFwd_Navel",
+    "pJCMBigToeDown_45_L",
+    "pJCMBigToeDown_45_R",
+    "pJCMChestFwd_35",
+    "pJCMChestSide_24_L",
+    "pJCMChestSide_24_R",
+    "pJCMCollarTwist_n30_L",
+    "pJCMCollarTwist_n30_R",
+    "pJCMCollarTwist_p30_L",
+    "pJCMCollarTwist_p30_R",
+    "pJCMCollarUp_55_L",
+    "pJCMCollarUp_55_R",
+    "pJCMFootDwn_75_L",
+    "pJCMFootDwn_75_R",
+    "pJCMHDFootUp_40_L",
+    "pJCMHDFootUp_40_R",
+    "pJCMForeArmFwdL",
+    "pJCMForeArmFwdR",
+    "pJCMForeArmFwd_75_L",
+    "pJCMForeArmFwd_75_R",
+    "pJCMHandDwn_70_L",
+    "pJCMHandDwn_70_R",
+    "pJCMHandUp_80_L",
+    "pJCMHandUp_80_R",
+    "pJCMHeadBack_27",
+    "pJCMHeadFwd_25",
+    "pJCMIndex1Dwn_90_L",
+    "pJCMIndex1Dwn_90_R",
+    "pJCMIndex2Dwn_105_L",
+    "pJCMIndex2Dwn_105_R",
+    "pJCMIndex3Dwn_90_L",
+    "pJCMIndex3Dwn_90_R",
+    "pJCMMid1Dwn_95_L",
+    "pJCMMid1Dwn_95_R",
+    "pJCMMid2Dwn_105_L",
+    "pJCMMid2Dwn_105_R",
+    "pJCMMid3Dwn_90_L",
+    "pJCMMid3Dwn_90_R",
+    "pJCMNeckBack_27",
+    "pJCMNeckFwd_35",
+    "pJCMNeckLowerSide_40_L",
+    "pJCMNeckLowerSide_40_R",
+    "pJCMNeckTwist_22_L",
+    "pJCMNeckTwist_22_R",
+    "pJCMPelvisFwd_25",
+    "pJCMPinky1Dwn_95_L",
+    "pJCMPinky1Dwn_95_R",
+    "pJCMPinky2Dwn_105_L",
+    "pJCMPinky2Dwn_105_R",
+    "pJCMPinky3Dwn_90_L",
+    "pJCMPinky3Dwn_90_R",
+    "pJCMRing1Dwn_95_L",
+    "pJCMRing1Dwn_95_R",
+    "pJCMRing2Dwn_105_L",
+    "pJCMRing2Dwn_105_R",
+    "pJCMRing3Dwn_90_L",
+    "pJCMRing3Dwn_90_R",
+    "pJCMShinBend_155_L",
+    "pJCMShinBend_155_R",
+    "pJCMShinBend_90_L",
+    "pJCMShinBend_90_R",
+    "pJCMShldrDown_40_L",
+    "pJCMShldrDown_40_R",
+    "pJCMShldrFront_n110_Bend_n40_L",
+    "pJCMShldrFront_n110_Bend_p90_L",
+    "pJCMShldrFront_p110_Bend_n90_R",
+    "pJCMShldrFront_p110_Bend_p40_R",
+    "pJCMShldrFwd_110_L",
+    "pJCMShldrFwd_110_R",
+    "pJCMShldrUp_90_L",
+    "pJCMShldrUp_90_R",
+    "pJCMThighBack_35_L",
+    "pJCMThighBack_35_R",
+    "pJCMThighFwd_115_L",
+    "pJCMThighFwd_115_R",
+    "pJCMThighFwd_57_L",
+    "pJCMThighFwd_57_R",
+    "pJCMThighSide_85_L",
+    "pJCMThighSide_85_R",
+    "pJCMThumb1Bend_50_L",
+    "pJCMThumb1Bend_50_R",
+    "pJCMThumb1Up_20_L",
+    "pJCMThumb1Up_20_R",
+    "pJCMThumb2Bend_65_L",
+    "pJCMThumb2Bend_65_R",
+    "pJCMThumb3Bend_90_L",
+    "pJCMThumb3Bend_90_R",
+    "pJCMToesUp_60_L",
+    "pJCMToesUp_60_R",
+    "pJCMFlexBiceps_L",
+    "pJCMFlexBiceps_R",
+    "pJCMFlexCalf_L",
+    "pJCMFlexCalf_R",
+    "pJCMFlexCollarUpperBack_L",
+    "pJCMFlexCollarUpperBack_R",
+    "pJCMFlexGluteClench_L",
+    "pJCMFlexGluteClench_R",
+    "pJCMFlexHamstring_L",
+    "pJCMFlexHamstring_R",
+    "pJCMFlexQuad_L",
+    "pJCMFlexQuad_R",
+    "pJCMFlexTriceps_L",
+    "pJCMFlexTriceps_R",
+    "EX_Breathe",
+    "EX_BellyBreathe",
+    "Japanese Bathing Suit 02 Pressure",
+    "Japanese Bathing Suit Pressure Morph",
+    "Japanese School Swimsuit 02 Pressure Morph",
+    "Japanese School Swimsuit 02 Stockings Pressure Morph",
+    "Lingerie Bodysuit Pressure Morph",
+    "OneSix Japaense School Swimsuit Panty Pressure",
+    "OneSix Japanese School Swimsuit Top Pressure",
+    "XF-GC Skirt BP",
+    "XF-LightWeight Bottom BP",
+    "XF-LightWeight BottomB BP",
+    "XF-LightWeight Bra BP",
+    "XF-SS Bottom BP",
+    "XF-SS Top BP",
+    "XF-SSweet BP LStockings",
+    "XF-SSweet BP Top",
+    "XF-SSweet Bottom BP",
+    "XF-SpicyL-Bottom BP",
+    "XF-SpicyL-Top BP",
+    "XF-WildLace Bottom BP",
+    "XF-WildLace Stocking BP",
+    "XF-WildLace Top BP",
+    "Glute Left Down 01",
+    "Glute Left Down 02",
+    "Glute Left Side",
+    "Glute Left Up",
+    "Glute Right Down 01",
+    "Glute Right Down 02",
+    "Glute Right Side",
+    "Glute Right Up",
+    "Glutes 01",
+    "Glutes 02",
+    "Glutes 03",
+    "Glutes 04",
+    "Glutes 05",
+    "Glutes 06",
+    "Glutes 07",
+    "Glutes 08",
+    "Glutes 09",
+    "Glutes 10",
+    "Glutes 11",
+    "Glutes 12",
+    "Glutes 13",
+    "Glutes 14",
+    "Glutes 15",
+    "Glutes 16",
+    "Glutes 17",
+    "Glutes 18",
+    "Glutes 19",
+    "Glutes 20",
+    "Glutes 21",
+    "Glutes 22",
+    "Glutes 23",
+    "Glutes 24",
+    "Glutes 25",
+    "Glutes 26",
+    "Glutes 27",
+    "Glutes 28",
+    "Glutes 29",
+    "Glutes 30",
+    "Glutes Both Down 01",
+    "Glutes Both Down 02",
+    "Glutes Both Flat",
+    "Glutes Both Up 01",
+    "Glutes Both Up 02",
+    "CTRLBreastsImplants",
+    "CTRLBreastsNatural",
+    "FBMBodySize",
+    "FBMBodyTone",
+    "FBMBodybuilderDetails",
+    "FBMBodybuilderSize",
+    "FBMEmaciated",
+    "FBMFitnessDetails",
+    "FBMFitnessSize",
+    "FBMHeavy",
+    "FBMHeight",
+    "FBMPearFigure",
+    "FBMThin",
+    "FBMVoluptuous",
+    "PBMAreolaeDepth",
+    "PBMAreolaeDiameter",
+    "PBMAreolaePerk",
+    "PBMBreastsCleavage",
+    "PBMBreastsDiameter",
+    "PBMBreastsDownwardSlope",
+    "PBMBreastsGone",
+    "PBMBreastsHeavy",
+    "PBMBreastsImplantsL",
+    "PBMBreastsImplantsR",
+    "PBMBreastsNaturalL",
+    "PBMBreastsNaturalR",
+    "PBMBreastsPerkSide",
+    "PBMBreastsShape01",
+    "PBMBreastsShape02",
+    "PBMBreastsShape03",
+    "PBMBreastsShape04",
+    "PBMBreastsShape05",
+    "PBMBreastsShape06",
+    "PBMBreastsShape07",
+    "PBMBreastsShape08",
+    "PBMBreastsSize",
+    "PBMBreastsSmall",
+    "PBMBreastsUnderCurve",
+    "PBMBreastsUpwardSlope",
+    "PBMCalvesSize",
+    "PBMCollarboneDetail",
+    "PBMCostalAngleArched",
+    "PBMCostalAnglePointed",
+    "PBMFeetArch",
+    "PBMFeetThickness",
+    "PBMFootLengthL",
+    "PBMFootLengthR",
+    "PBMForearmsSize",
+    "PBMGluteCreaseL",
+    "PBMGluteCreaseR",
+    "PBMGlutesLowerDepth",
+    "PBMGlutesSize",
+    "PBMGlutesUpperDepth",
+    "PBMGlutesWidth",
+    "PBMHandsThickness",
+    "PBMHipBoneCrest",
+    "PBMHipBoneSize",
+    "PBMHipSize",
+    "PBMIliacLine",
+    "PBMKneeBonesSize",
+    "PBMLatsSize",
+    "PBMLegsLength",
+    "PBMLineaAlbaDepth",
+    "PBMLoveHandles",
+    "PBMNavelDepth",
+    "PBMNavelHollow",
+    "PBMNavelHorizontal",
+    "PBMNavelOut",
+    "PBMNavelSize",
+    "PBMNavelVertical",
+    "PBMNeckSize",
+    "PBMNipplesDepth",
+    "PBMNipplesDiameter",
+    "PBMNipplesLarge",
+    "PBMNipplesSize",
+    "PBMPregnant",
+    "PBMRectusOuterDetail",
+    "PBMRectusWidth",
+    "PBMRibcageSize",
+    "PBMSacralDimples",
+    "PBMScapulaDepth",
+    "PBMScapulaSize",
+    "PBMShinsSize",
+    "PBMShouldersSize",
+    "PBMSternumDepth",
+    "PBMSternumHeight",
+    "PBMSternumWidth",
+    "PBMStomachDepth",
+    "PBMStomachLowerDepth",
+    "PBMStomachSoften",
+    "PBMThighsSize",
+    "PBMThighsTone",
+    "PBMTorsoLength",
+    "PBMTrapsSize",
+    "PBMUpperArmsSize",
+    "PBMWaistWidth",
+    "PBMWristSize",
+    "PHMEyesIrisSize_neg",
+    "PHMEyesIrisSize_pos",
+    "Eyes Pupils Dilate",
+    "PHMEyesPupilsSlit",
+    "SCR Anatomy Definition",
+    "SCR Anatomy Definition Plus",
+    "SCR Anatomy Height",
+    "SCR Anatomy Puffy",
+    "SCR Anatomy Width",
+    "SCR Arm Details",
+    "SCR Arm Size",
+    "SCR Armpit Curve",
+    "SCR Back Details",
+    "SCR Back Width",
+    "SCR Belly Definition",
+    "SCR Belly Fat",
+    "SCR Belly Lower Bulge",
+    "SCR Belly Muscular",
+    "SCR Belly Out In",
+    "SCR Belly Size",
+    "SCR Belly Width",
+    "SCR Belly Width 2",
+    "SCR Cage Strenght",
+    "SCR Calf Back Curve",
+    "SCR Calf Back Depth",
+    "SCR Calf Details",
+    "SCR Calf Height",
+    "SCR Calf Inner 1",
+    "SCR Calf Inner 2",
+    "SCR Calf Inner 3",
+    "SCR Calf Outer 2",
+    "SCR Calf Rotate Out",
+    "SCR Calf Thickness",
+    "SCR Chest Details",
+    "SCR Glute Inner Close",
+    "SCR Glute Lower",
+    "SCR Glute Narrow",
+    "SCR Glute Top",
+    "SCR Glute Up Down",
+    "SCR Glute Width",
+    "SCR Glute Width Top",
+    "SCR Glutes Depth",
+    "SCR Hip Depth",
+    "SCR Hip Hight",
+    "SCR Hip Shape 1",
+    "SCR Hip Shape 2",
+    "SCR Hip Shape 3",
+    "SCR Hip Shape 4",
+    "SCR Hip Shape 5",
+    "SCR Hip Size",
+    "SCR Pelvis Bone Width",
+    "SCR Knee Back",
+    "Knee Deformation",
+    "SCR Knee Depth",
+    "SCR Knee Details",
+    "SCR Knee Inner",
+    "SCR Knee Outer",
+    "SCR Neck Details",
+    "SCR Ribs Definition",
+    "SCR Thigh Back",
+    "SCR Thigh Back 2",
+    "SCR Thigh Details",
+    "SCR Thigh Front",
+    "SCR Thigh Inner 1",
+    "SCR Thigh Inner 2",
+    "SCR Thigh Muscular",
+    "SCR Thigh Outer 1",
+    "SCR Thigh Outer 2",
+    "SCR Thigh Outer 3",
+    "SCR Waist Thinner",
+    "SG Abdomen Muscle + UD",
+    "SG Abdomen Muscle UD",
+    "SG Arm Size UD",
+    "SG Arms and Shoulders",
+    "SG Arms and Shoulders RM",
+    "SG Back Details",
+    "SG Back L Extension RM",
+    "SG Back M",
+    "SG Back R Extension RM",
+    "SG Biceps L Tension RM",
+    "SG Biceps R Tension RM",
+    "SG Breast Implant",
+    "SG Breast UD",
+    "SG Calf",
+    "SG Calf L Tension UD",
+    "SG Calf R Tension UD",
+    "SG Calf RM",
+    "SG Chest Details UD",
+    "SG Chest and Neck Details",
+    "SG Knee Back",
+    "SG Knee Back L RM",
+    "SG Knee Back R RM",
+    "SG Knee Bone Inner",
+    "SG Knee Outer",
+    "SG Knee Whole UD",
+    "SG Neck Details UD",
+    "SG Pike Muscle UD",
+    "SG Ribs UD",
+    "SG Thigh Back L Extension RM",
+    "SG Thigh Back R Extension RM",
+    "SG Thigh Front L Extension RM",
+    "SG Thigh Front R Extension RM",
+    "SG Thigh L Tension RM",
+    "SG Thigh R Tension RM",
+    "SG Thigh Smoother UD",
+    "SG Thighs and Glutes",
+    "SG Thighs and Glutes UD",
+    "SG Waist",
+    "SG Waist Depth UD",
+    "SG Waist UD",
+    "SGPS Abdomen",
+    "SGPS Arm Flab",
+    "SGPS Back",
+    "SGPS Breast Large",
+    "SGPS Calf",
+    "SGPS Chest",
+    "SGPS Neck Thickness",
+    "SGPS Thighs and Glutes",
+    "SGPS Waist",
+    "SGPS Whole Knee",
+    "Areola Conical",
+    "Areola Forward 1",
+    "Areola Forward 2",
+    "Areola Forward 3",
+    "Areola Forward 4",
+    "Areola Forward 5",
+    "Areola Inflate",
+    "Areola Tip Out 1",
+    "Areola Tip Out 2",
+    "Areola Tip Out 3",
+    "Areola Tip Out 4",
+    "Base Folds Narrow 1",
+    "Base Folds Narrow 2",
+    "Base Folds Rotate",
+    "BaseShape",
+    "BL_Collision Push In Left",
+    "BL_Collision Push In Right",
+    "BL_Collision Push In_Flatten",
+    "BL_Collision Push In_More1_Left",
+    "BL_Collision Push In_More1_Right",
+    "BL_Collision Push In_More2_Left",
+    "BL_Collision Push In_More2_Right",
+    "BL_Collision Push Mix Fix Left",
+    "BL_Collision Push Mix Fix Right",
+    "BL_Collision Push Up_More1_Left",
+    "BL_Collision Push Up_More1_Right",
+    "BL_Collision Push Up_More2_Left",
+    "BL_Collision Push Up_More2_Right",
+    "BL_Collision Push Up__Left",
+    "BL_Collision Push Up__Right",
+    "Collision Scale Breast Left",
+    "Collision Scale Breast Right",
+    "BL_Collision Squeeze 1 Left",
+    "BL_Collision Squeeze 1 Right",
+    "BL_Collision Squeeze 2 Left",
+    "BL_Collision Squeeze 2 Right",
+    "BL_Collision Squeeze 3 Left",
+    "BL_Collision Squeeze 3 Right",
+    "Collision Squeeze 4 Left",
+    "Collision Squeeze 4 Right",
+    "BL_Crazy_01",
+    "BL_Crazy_02",
+    "BL_Fantasy_01",
+    "BL_Fantasy_02",
+    "BL_Fantasy_03",
+    "BL_Fantasy_04",
+    "BL_Fantasy_05",
+    "BL_Fantasy_06",
+    "BL_Fantasy_07",
+    "BL_Fantasy_08",
+    "BL_Fantasy_09",
+    "BL_Fantasy_10",
+    "BL_Gravity",
+    "BL_Gravity_Deflate",
+    "BL_Gravity_Pointy",
+    "BL_Implant_01",
+    "BL_Implant_02",
+    "BL_Implant_03",
+    "BL_Implant_04",
+    "BL_Implant_05",
+    "BL_Implant_06",
+    "BL_Implant_07",
+    "BL_Implant_08",
+    "BL_Medium_01",
+    "BL_Medium_02",
+    "BL_Medium_03",
+    "BL_Medium_04",
+    "BL_Medium_05",
+    "BL_Medium_06",
+    "BL_Natural_01",
+    "BL_Natural_02",
+    "BL_Natural_03",
+    "BL_Natural_04",
+    "BL_Natural_05",
+    "BL_Natural_06",
+    "BL_Natural_07",
+    "BL_Natural_08",
+    "Nipple Base Folds 1",
+    "Nipple Base Folds 2",
+    "Nipple Base Folds 3",
+    "Nipple Base Folds 4",
+    "Nipple Base Inflate",
+    "Nipple Contour 1",
+    "Nipple Contour 2",
+    "Nipple Contour 3",
+    "Nipple Contour 4",
+    "Nipple Contour 5",
+    "Nipple Contour 6",
+    "Nipple Contour 7",
+    "Nipple Contour 8",
+    "Nipple Flatten 1",
+    "Nipple Flatten 2",
+    "Nipple Flatten 3",
+    "Nipple Flatten 4",
+    "Nipple Forward",
+    "Nipple Inflate",
+    "Nipple Ring Inflate 1",
+    "Nipple Ring Inflate 2",
+    "Nipple Ring Inflate 3",
+    "Nipple Ring Inflate 4",
+    "Nipple Ring Inflate 5",
+    "Nipple Scale All",
+    "Nipple Scale All More",
+    "Nipple Spiky",
+    "Nipple Tip Forward 1",
+    "Nipple Tip Forward 2",
+    "Nipple Tip Forward 3",
+    "Nipple Tip Forward 4",
+    "Nipple Tip Forward 5",
+    "Nipple Tip Forward 6",
+    "Nipple Tip Forward 7",
+    "Nipple Tip In 01",
+    "Nipple Tip In 01 Close",
+    "Nipple Tip In 02",
+    "Nipple Tip In 03",
+    "Nipple Tip In 04",
+    "Nipple Tip In 05",
+    "Nipple Tip In 06",
+    "Nipple Tip In 07",
+    "Nipple Tip In 08",
+    "Nipple Tip In 09",
+    "Nipple Tip In 10",
+    "Nipple Tip In 11",
+    "Nipple Tip In 12",
+    "Nipple Tip In 13",
+    "Nipple Tip In 14",
+    "Nipple Tip In 15",
+    "Nipple Tip In 16",
+    "Nipple Tip Inflate",
+    "Nipples Inflate 01",
+    "Nipples Inflate 02",
+    "Nipples Scall All 2",
+    "BL_Small_01+5",
+    "BL_Small_02",
+    "BL_Small_03",
+    "BL_Small_04",
+    "BL_Small_05",
+    "BL_Small_06",
+    "BL_Small_07",
+    "FBMCharlotte8",
+    "PBMNipples",
+    "pPBMlBreastsFlatten",
+    "pPBMlBreastsHangForward",
+    "pPBMrBreastsFlatten",
+    "pPBMrBreastsHangForward",
+    "Anus Gape_Out",
+    "AnusGape_Height",
+    "AnusGape_Width",
+    "Anus_Open1",
+    "Anus_Open2",
+    "Anus_Open3",
+    "Bridge_Forward",
+    "CTRLAuroreSize",
+    "Clitoris Inflate",
+    "Clitoris_Out",
+    "Clitoris_Out2",
+    "Clitoris_Out3",
+    "Gen Scale X",
+    "Gen Scale Y",
+    "Gen Scale Z",
+    "GenMove_Forward",
+    "GenMove_SS1",
+    "GenMove_SS2",
+    "GenMove_SS3",
+    "GlansClitoris_Expose",
+    "Glutes_Widen2",
+    "HoodRoot_Upper",
+    "Hood_Enlarge",
+    "Hood_Forward",
+    "Hood_Inflate",
+    "Hood_Length",
+    "Hood_Reduce1",
+    "Hood_Reduce2",
+    "Hood_Thin",
+    "Hood_Widen",
+    "Hood_Wrinkles",
+    "Hymen Forward",
+    "Hymen Relax",
+    "Hymen_Pinch",
+    "Hymen_Pinch Move",
+    "Hymen_Smooth",
+    "Labia Majora_Front Fix",
+    "LabiaMajora_EdgeCrease1",
+    "LabiaMajora_EdgeCrease2",
+    "LabiaMajora_Enlarge",
+    "LabiaMajora_Flatten",
+    "LabiaMajora_Inflate",
+    "LabiaMajora_Length",
+    "LabiaMajora_Pinch1 Left",
+    "LabiaMajora_Pinch1Right",
+    "LabiaMajora_Pinch2 Left",
+    "LabiaMajora_Pinch2 Right",
+    "LabiaMajora_Push Back",
+    "LabiaMajora_Pinch3 Left",
+    "LabiaMajora_Pinch3 Right",
+    "LabiaMajora_Pinch4 Left",
+    "LabiaMajora_Pinch4 Right",
+    "LabiaMajora_Pinch5 Left",
+    "LabiaMajora_Pinch5 Right",
+    "LabiaMajora_Smooth Back",
+    "LabiaMajora_Straight",
+    "LabiaMinora_Deflate",
+    "LabiaMinora_Inflate",
+    "LabiaMinora_Inflate_Front",
+    "LabiaMinora_Length1",
+    "LabiaMinora_Length3",
+    "LabiaMinora_Length2",
+    "LabiaMinora_Length4",
+    "LabiaMinora_Length5",
+    "LabiaMinora_Length6",
+    "LabiaMinora_MoveLeft01",
+    "LabiaMinora_MoveLeft02",
+    "LabiaMinora_MoveLeft03",
+    "LabiaMinora_MoveLeft04",
+    "LabiaMinora_MoveLeft05",
+    "LabiaMinora_MoveLeft06",
+    "LabiaMinora_MoveLeft07",
+    "LabiaMinora_MoveLeft08",
+    "LabiaMinora_MoveLeft09",
+    "LabiaMinora_MoveLeft10",
+    "LabiaMinora_MoveLeft11",
+    "LabiaMinora_MoveRight01",
+    "LabiaMinora_MoveRight02",
+    "LabiaMinora_MoveRight03",
+    "LabiaMinora_MoveRight04",
+    "LabiaMinora_MoveRight05",
+    "LabiaMinora_MoveRight06",
+    "LabiaMinora_MoveRight07",
+    "LabiaMinora_MoveRight08",
+    "LabiaMinora_MoveRight09",
+    "LabiaMinora_MoveRight10",
+    "LabiaMinora_MoveRight11",
+    "LabiaMinora_Pinch1Left",
+    "LabiaMinora_Pinch1Right",
+    "LabiaMinora_Pinch2Left",
+    "LabiaMinora_Pinch2Right",
+    "LabiaMinora_Puffy",
+    "LabiaMinora_SmoothBack",
+    "LabiaMinora_Step",
+    "MonsVeneris_Forward",
+    "Urethra_Forward",
+    "Urethra_Open",
+    "Vagina Gape_Out",
+    "Vagina Open_Bend Fix Left",
+    "Vagina Open_Bend Fix Right",
+    "Vagina Open_Bend Fix",
+    "Vagina Open_Bend Fix2",
+    "VaginaGape_Height",
+    "VaginaGape_Width",
+    "Vagina Open 1",
+    "Vagina_Open 1_MoveFW",
+    "Vagina_Open 2",
+    "Vagina_Open 3",
+    "Vagina_Shrink",
+    "pJCM_VO3_ThighSide_85_L",
+    "pJCM_VO3_ThighSide_85_R",
+    "MouthFix",
+    "EyeLClose",
+    "EyeRClose",
+    "EyeLCloseTifaFix",
+    "EyeRCloseTifaFix",
+    "EyeLCloseTifaFixSquint",
+    "EyeRCloseTifaFixSquint",
+    "BreastsSmooth",
+    "EyesRemove",
+    "VagEvenMore",
+    "DefaultOutfitPressure",
+    "DefaultOutfitPressurePanties",
+    "DefaultOutfitPressureTop",
+    "TeethFix",
+    "SmileFix1",
+    "SmileFix2",
+    "NipplesDown",
+    "PressureExtrasSweater",
+    "Key 806",
+    "Key 807"
+   ],
+   "mesh_data": "Genesis81FemaleGeom",
+   "verts": 20525,
+   "exportable": true
+  },
+  "Tifa Eyebrows": {
+   "shape_keys": 84,
+   "shape_key_names": [
+    "facs_BrowDownLeft",
+    "facs_BrowDownRight",
+    "facs_BrowOuterUpLeft",
+    "facs_BrowOuterUpRight",
+    "facs_bs_BrowInnerUpLeft_div2",
+    "facs_bs_BrowInnerUpRight_div2",
+    "facs_bs_CheekSquintLeft_div2",
+    "facs_bs_CheekSquintRight_div2",
+    "facs_bs_EyeLookInLeft_div2",
+    "facs_bs_EyeLookInRight_div2",
+    "facs_bs_EyeLookOutLeft_div2",
+    "facs_bs_EyeLookOutRight_div2",
+    "facs_bs_EyeSquintLeft_div2",
+    "facs_bs_EyeSquintRight_div2",
+    "facs_bs_MouthSmileLeft_div2",
+    "facs_bs_MouthSmileRight_div2",
+    "facs_bs_NoseSneerLeft_div2",
+    "facs_bs_NoseSneerRight_div2",
+    "MCM_facs_BDL_xBIU",
+    "MCM_facs_BDR_xBIU",
+    "facs_cbs_EBL_CSL_div2",
+    "facs_cbs_EBLxELDL_div2",
+    "facs_cbs_EBL_ELIL_div2",
+    "facs_cbs_EBL_ELOL_div2",
+    "facs_cbs_EBL_ESL_div2",
+    "facs_cbs_EBR_CSR_div2",
+    "facs_cbs_EBRxELDR_div2",
+    "facs_cbs_EBR_ELIR_div2",
+    "facs_cbs_EBR_ELOR_div2",
+    "facs_cbs_EBR_ESR_div2",
+    "facs_cbs_EyeBlinkLeft_div2",
+    "facs_cbs_EyeBlinkRight_div2",
+    "facs_cbs_EyeLookDownLeft_div2",
+    "facs_cbs_EyeLookDownRight_div2",
+    "facs_cbs_EyeLookUpLeft_div2",
+    "facs_cbs_EyeLookUpRight_div2",
+    "facs_cbs_EyesWideLeft_div2",
+    "facs_cbs_EyesWideRight_div2",
+    "facs_cbs_JawForward_div2",
+    "facs_cbs_JawLeft_div2",
+    "facs_cbs_JawOpen_div2",
+    "facs_cbs_JawRecess_div2",
+    "facs_cbs_JawRight_div2",
+    "Fix",
+    "eJCMAfraid_HD_div2",
+    "eJCMAngry_HD_div2",
+    "eJCMBereft_HD_div2",
+    "eJCMBored_HD_div2",
+    "eJCMConcentrate_HD_div2",
+    "eJCMConfident_HD_div2",
+    "eJCMConfused_HD_div2",
+    "eJCMContempt_HD_div2",
+    "eJCMDesire_HD_div2",
+    "eJCMDisgust_HD_div2",
+    "eJCMDrunk_HD_div2",
+    "eJCMExcitement_HD_div2",
+    "eJCMFear_HD_div2",
+    "eJCMFierce_HD_div2",
+    "eJCMFlirting_HD_div2",
+    "eJCMFrown_HD_div2",
+    "eJCMGlare_HD_div2",
+    "eJCMHappy_HD_div2",
+    "eJCMIgnore_HD_div2",
+    "eJCMIll_HD_div2",
+    "eJCMIncredulous_HD_div2",
+    "eJCMIrritated_HD_div2",
+    "eJCMPain_HD_div2",
+    "eJCMPleased_HD_div2",
+    "eJCMPouty_HD_div2",
+    "eJCMRage_HD_div2",
+    "eJCMSad_HD_div2",
+    "eJCMSarcastic_HD_div2",
+    "eJCMScream_HD_div2",
+    "eJCMSerious_HD_div2",
+    "eJCMShock_HD_div2",
+    "eJCMSilly_HD_div2",
+    "eJCMSmileFullFace_HD_div2",
+    "eJCMSmileOpenFullFace_HD_div2",
+    "eJCMSnarl_HD_div2",
+    "eJCMSurprise_HD_div2",
+    "eJCMSuspicious_HD_div2",
+    "eJCMTired_HD_div2",
+    "eJCMTriumph_HD_div2",
+    "eJCMWink_HD_div2"
+   ],
+   "mesh_data": "25_eyebrows_0.15_0_0.001",
+   "verts": 596,
+   "exportable": true
+  },
+  "Tifa Eyelashes": {
+   "shape_keys": 66,
+   "shape_key_names": [
+    "facs_BrowDownLeft",
+    "facs_BrowDownRight",
+    "facs_BrowOuterUpLeft",
+    "facs_BrowOuterUpRight",
+    "facs_bs_BrowInnerUpLeft_div2",
+    "facs_bs_BrowInnerUpRight_div2",
+    "facs_bs_CheekPuffLeft_div2",
+    "facs_bs_CheekPuffRight_div2",
+    "facs_bs_CheekSquintLeft_div2",
+    "facs_bs_CheekSquintRight_div2",
+    "facs_bs_EyeLookInLeft_div2",
+    "facs_bs_EyeLookInRight_div2",
+    "facs_bs_EyeLookOutLeft_div2",
+    "facs_bs_EyeLookOutRight_div2",
+    "facs_bs_EyeSquintLeft_div2",
+    "facs_bs_EyeSquintRight_div2",
+    "facs_bs_MouthDimpleLeft_div2",
+    "facs_bs_MouthDimpleRight_div2",
+    "facs_bs_MouthLeft_div2",
+    "facs_bs_MouthPressLeft_div2",
+    "facs_bs_MouthPressRight_div2",
+    "facs_bs_MouthRight_div2",
+    "facs_bs_MouthSmileLeft_div2",
+    "facs_bs_MouthSmileRight_div2",
+    "facs_bs_MouthStretchLeft_div2",
+    "facs_bs_MouthStretchRight_div2",
+    "facs_bs_MouthUpperUpLeft_div2",
+    "facs_bs_MouthUpperUpRight_div2",
+    "facs_bs_NoseSneerLeft_div2",
+    "facs_bs_NoseSneerRight_div2",
+    "MCM_facs_BDL_xBIU",
+    "MCM_facs_BDR_xBIU",
+    "facs_cbs_EBL_BIU_div2",
+    "facs_cbs_EBL_BOUL_div2",
+    "facs_cbs_EBL_CSL_div2",
+    "facs_cbs_EBLxELDL_div2",
+    "facs_cbs_EBL_ELIL_div2",
+    "facs_cbs_EBL_ELOL_div2",
+    "facs_cbs_EBLxELUL_div2",
+    "facs_cbs_EBL_ESL_div2",
+    "facs_cbs_EBL_NSL_div2",
+    "facs_cbs_EBR_BIU_div2",
+    "facs_cbs_EBR_BOUR_div2",
+    "facs_cbs_EBR_CSR_div2",
+    "facs_cbs_EBRxELDR_div2",
+    "facs_cbs_EBR_ELIR_div2",
+    "facs_cbs_EBR_ELOR_div2",
+    "facs_cbs_EBRxELUR_div2",
+    "facs_cbs_EBR_ESR_div2",
+    "facs_cbs_EBR_NSR_div2",
+    "facs_cbs_EyeBlinkLeft_div2",
+    "facs_cbs_EyeBlinkRight_div2",
+    "facs_cbs_EyeLookDownLeft_div2",
+    "facs_cbs_EyeLookDownRight_div2",
+    "facs_cbs_EyeLookUpLeft_div2",
+    "facs_cbs_EyeLookUpRight_div2",
+    "facs_cbs_EyesWideLeft_div2",
+    "facs_cbs_EyesWideRight_div2",
+    "facs_cbs_JO_JL_div2",
+    "facs_cbs_JO_JR_div2",
+    "facs_cbs_JawForward_div2",
+    "facs_cbs_JawLeft_div2",
+    "facs_cbs_JawOpen_div2",
+    "facs_cbs_JawRecess_div2",
+    "facs_cbs_JawRight_div2",
+    "facs_cbs_MP_MC_div2"
+   ],
+   "mesh_data": "EyelashesCollapsed",
+   "verts": 1128,
+   "exportable": true
+  },
+  "Tifa Eyelashes Final Fantasy": {
+   "shape_keys": 68,
+   "shape_key_names": [
+    "facs_BrowDownLeft",
+    "facs_BrowDownRight",
+    "facs_BrowOuterUpLeft",
+    "facs_BrowOuterUpRight",
+    "facs_bs_BrowInnerUpLeft_div2",
+    "facs_bs_BrowInnerUpRight_div2",
+    "facs_bs_CheekPuffLeft_div2",
+    "facs_bs_CheekPuffRight_div2",
+    "facs_bs_EyeLookInLeft_div2",
+    "facs_bs_EyeLookInRight_div2",
+    "facs_bs_EyeLookOutLeft_div2",
+    "facs_bs_EyeLookOutRight_div2",
+    "facs_bs_MouthDimpleLeft_div2",
+    "facs_bs_MouthDimpleRight_div2",
+    "facs_bs_MouthLeft_div2",
+    "facs_bs_MouthPressLeft_div2",
+    "facs_bs_MouthPressRight_div2",
+    "facs_bs_MouthRight_div2",
+    "facs_bs_MouthSmileLeft_div2",
+    "facs_bs_MouthSmileRight_div2",
+    "facs_bs_MouthStretchLeft_div2",
+    "facs_bs_MouthStretchRight_div2",
+    "facs_bs_MouthUpperUpLeft_div2",
+    "facs_bs_MouthUpperUpRight_div2",
+    "facs_bs_NoseSneerLeft_div2",
+    "facs_bs_NoseSneerRight_div2",
+    "MCM_facs_BDL_xBIU",
+    "MCM_facs_BDR_xBIU",
+    "facs_cbs_EBL_BIU_div2",
+    "facs_cbs_EBL_BOUL_div2",
+    "facs_cbs_EBL_CSL_div2",
+    "facs_cbs_EBLxELDL_div2",
+    "facs_cbs_EBL_ELIL_div2",
+    "facs_cbs_EBL_ELOL_div2",
+    "facs_cbs_EBLxELUL_div2",
+    "facs_cbs_EBL_ESL_div2",
+    "facs_cbs_EBL_NSL_div2",
+    "facs_cbs_EBR_BIU_div2",
+    "facs_cbs_EBR_BOUR_div2",
+    "facs_cbs_EBR_CSR_div2",
+    "facs_cbs_EBRxELDR_div2",
+    "facs_cbs_EBR_ELIR_div2",
+    "facs_cbs_EBR_ELOR_div2",
+    "facs_cbs_EBRxELUR_div2",
+    "facs_cbs_EBR_ESR_div2",
+    "facs_cbs_EBR_NSR_div2",
+    "facs_cbs_EyeLookDownLeft_div2",
+    "facs_cbs_EyeLookDownRight_div2",
+    "facs_cbs_EyeLookUpLeft_div2",
+    "facs_cbs_EyeLookUpRight_div2",
+    "facs_cbs_EyesWideLeft_div2",
+    "facs_cbs_EyesWideRight_div2",
+    "facs_cbs_JO_JL_div2",
+    "facs_cbs_JO_JR_div2",
+    "facs_cbs_JawForward_div2",
+    "facs_cbs_JawLeft_div2",
+    "facs_cbs_JawOpen_div2",
+    "facs_cbs_JawRecess_div2",
+    "facs_cbs_JawRight_div2",
+    "facs_cbs_MP_MC_div2",
+    "facs_bs_CheekSquintLeft_div2",
+    "facs_bs_CheekSquintRight_div2",
+    "facs_bs_EyeSquintLeft_div2",
+    "facs_bs_EyeSquintRight_div2",
+    "facs_cbs_EyeBlinkLeft_div2",
+    "facs_cbs_EyeBlinkRight_div2",
+    "EyeCloseL",
+    "EyeCloseR"
+   ],
+   "mesh_data": "7_eyelashes_1_0_0",
+   "verts": 8673,
+   "exportable": true
+  },
+  "Tifa Eyes": {
+   "shape_keys": 2,
+   "shape_key_names": [
+    "Armature",
+    "Fix"
+   ],
+   "mesh_data": "24_eyes_0.25_0_0.001",
+   "verts": 916,
+   "exportable": true
+  },
+  "Tifa Hair - Loose A": {
+   "shape_keys": 0,
+   "shape_key_names": [],
+   "mesh_data": "25_hair_0.2_0_0.001",
+   "verts": 47184,
+   "exportable": true
+  },
+  "Tifa Sport - Bodysuit": {
+   "shape_keys": 344,
+   "shape_key_names": [
+    "Bottom_OverSneakers",
+    "Bottom_Wide",
+    "Breast_ShowL",
+    "Breast_ShowR",
+    "Pants_FrontStretch",
+    "Strap_StretchL",
+    "Strap_StretchR",
+    "pJCMThighSide_p26L",
+    "pJCMThighSide_p26R",
+    "pJCMAbdomen2Fwd_40",
+    "pJCMAbdomen2Side_24_L",
+    "pJCMAbdomen2Side_24_R",
+    "pJCMAbdomenFwd_35",
+    "pJCMAbdomenLowerFwd_Navel",
+    "pJCMAbdomenUpperFwd_Navel",
+    "pJCMChestFwd_35",
+    "pJCMChestSide_24_L",
+    "pJCMChestSide_24_R",
+    "pJCMCollarTwist_n30_L",
+    "pJCMCollarTwist_n30_R",
+    "pJCMCollarTwist_p30_L",
+    "pJCMCollarTwist_p30_R",
+    "pJCMCollarUp_55_L",
+    "pJCMCollarUp_55_R",
+    "pJCMFootDwn_75_L",
+    "pJCMFootDwn_75_R",
+    "pJCMHDFootUp_40_L",
+    "pJCMHDFootUp_40_R",
+    "pJCMForeArmFwdL",
+    "pJCMForeArmFwdR",
+    "pJCMForeArmFwd_75_L",
+    "pJCMForeArmFwd_75_R",
+    "pJCMHeadBack_27",
+    "pJCMNeckBack_27",
+    "pJCMNeckFwd_35",
+    "pJCMNeckLowerSide_40_L",
+    "pJCMNeckLowerSide_40_R",
+    "pJCMNeckTwist_22_L",
+    "pJCMNeckTwist_22_R",
+    "pJCMPelvisFwd_25",
+    "pJCMShinBend_155_L",
+    "pJCMShinBend_155_R",
+    "pJCMShinBend_90_L",
+    "pJCMShinBend_90_R",
+    "pJCMShldrDown_40_L",
+    "pJCMShldrDown_40_R",
+    "pJCMShldrFront_n110_Bend_n40_L",
+    "pJCMShldrFront_n110_Bend_p90_L",
+    "pJCMShldrFront_p110_Bend_n90_R",
+    "pJCMShldrFront_p110_Bend_p40_R",
+    "pJCMShldrFwd_110_L",
+    "pJCMShldrFwd_110_R",
+    "pJCMShldrUp_90_L",
+    "pJCMShldrUp_90_R",
+    "pJCMThighBack_35_L",
+    "pJCMThighBack_35_R",
+    "pJCMThighFwd_115_L",
+    "pJCMThighFwd_115_R",
+    "pJCMThighFwd_57_L",
+    "pJCMThighFwd_57_R",
+    "pJCMThighSide_85_L",
+    "pJCMThighSide_85_R",
+    "pJCMFlexBiceps_L",
+    "pJCMFlexBiceps_R",
+    "pJCMFlexCalf_L",
+    "pJCMFlexCalf_R",
+    "pJCMFlexCollarUpperBack_L",
+    "pJCMFlexCollarUpperBack_R",
+    "pJCMFlexGluteClench_L",
+    "pJCMFlexGluteClench_R",
+    "pJCMFlexHamstring_L",
+    "pJCMFlexHamstring_R",
+    "pJCMFlexQuad_L",
+    "pJCMFlexQuad_R",
+    "pJCMFlexTriceps_L",
+    "pJCMFlexTriceps_R",
+    "EX_Breathe",
+    "EX_BellyBreathe",
+    "Glute Left Down 01",
+    "Glute Left Down 02",
+    "Glute Left Side",
+    "Glute Left Up",
+    "Glute Right Down 01",
+    "Glute Right Down 02",
+    "Glute Right Side",
+    "Glute Right Up",
+    "Glutes 01",
+    "Glutes 02",
+    "Glutes 03",
+    "Glutes 04",
+    "Glutes 05",
+    "Glutes 06",
+    "Glutes 07",
+    "Glutes 08",
+    "Glutes 09",
+    "Glutes 10",
+    "Glutes 11",
+    "Glutes 12",
+    "Glutes 13",
+    "Glutes 14",
+    "Glutes 15",
+    "Glutes 16",
+    "Glutes 17",
+    "Glutes 18",
+    "Glutes 19",
+    "Glutes 20",
+    "Glutes 21",
+    "Glutes 22",
+    "Glutes 23",
+    "Glutes 24",
+    "Glutes 25",
+    "Glutes 26",
+    "Glutes 27",
+    "Glutes 28",
+    "Glutes 29",
+    "Glutes 30",
+    "Glutes Both Down 01",
+    "Glutes Both Down 02",
+    "Glutes Both Flat",
+    "Glutes Both Up 01",
+    "Glutes Both Up 02",
+    "CTRLBreastsImplants",
+    "CTRLBreastsNatural",
+    "FBMBodySize",
+    "FBMBodyTone",
+    "FBMBodybuilderDetails",
+    "FBMBodybuilderSize",
+    "FBMEmaciated",
+    "FBMFitnessDetails",
+    "FBMFitnessSize",
+    "FBMHeavy",
+    "FBMHeight",
+    "FBMPearFigure",
+    "FBMThin",
+    "FBMVoluptuous",
+    "PBMAreolaeDepth",
+    "PBMAreolaeDiameter",
+    "PBMAreolaePerk",
+    "PBMBreastsCleavage",
+    "PBMBreastsDiameter",
+    "PBMBreastsDownwardSlope",
+    "PBMBreastsGone",
+    "PBMBreastsHeavy",
+    "PBMBreastsImplantsL",
+    "PBMBreastsImplantsR",
+    "PBMBreastsNaturalL",
+    "PBMBreastsNaturalR",
+    "PBMBreastsPerkSide",
+    "PBMBreastsShape01",
+    "PBMBreastsShape02",
+    "PBMBreastsShape03",
+    "PBMBreastsShape04",
+    "PBMBreastsShape05",
+    "PBMBreastsShape06",
+    "PBMBreastsShape07",
+    "PBMBreastsShape08",
+    "PBMBreastsSize",
+    "PBMBreastsSmall",
+    "PBMBreastsUnderCurve",
+    "PBMBreastsUpwardSlope",
+    "PBMCalvesSize",
+    "PBMCollarboneDetail",
+    "PBMCostalAngleArched",
+    "PBMCostalAnglePointed",
+    "PBMFeetArch",
+    "PBMFeetThickness",
+    "PBMFootLengthL",
+    "PBMFootLengthR",
+    "PBMForearmsSize",
+    "PBMGluteCreaseL",
+    "PBMGluteCreaseR",
+    "PBMGlutesLowerDepth",
+    "PBMGlutesSize",
+    "PBMGlutesUpperDepth",
+    "PBMGlutesWidth",
+    "PBMHandsThickness",
+    "PBMHipBoneCrest",
+    "PBMHipBoneSize",
+    "PBMHipSize",
+    "PBMIliacLine",
+    "PBMKneeBonesSize",
+    "PBMLatsSize",
+    "PBMLegsLength",
+    "PBMLineaAlbaDepth",
+    "PBMLoveHandles",
+    "PBMNavelDepth",
+    "PBMNavelHollow",
+    "PBMNavelHorizontal",
+    "PBMNavelOut",
+    "PBMNavelSize",
+    "PBMNavelVertical",
+    "PBMNeckSize",
+    "PBMNipplesDepth",
+    "PBMNipplesDiameter",
+    "PBMNipplesLarge",
+    "PBMNipplesSize",
+    "PBMPregnant",
+    "PBMRectusOuterDetail",
+    "PBMRectusWidth",
+    "PBMRibcageSize",
+    "PBMSacralDimples",
+    "PBMScapulaDepth",
+    "PBMScapulaSize",
+    "PBMShinsSize",
+    "PBMShouldersSize",
+    "PBMSternumDepth",
+    "PBMSternumHeight",
+    "PBMSternumWidth",
+    "PBMStomachDepth",
+    "PBMStomachLowerDepth",
+    "PBMStomachSoften",
+    "PBMThighsSize",
+    "PBMThighsTone",
+    "PBMTorsoLength",
+    "PBMTrapsSize",
+    "PBMUpperArmsSize",
+    "PBMWaistWidth",
+    "PBMWristSize",
+    "SCR Anatomy Definition",
+    "SCR Anatomy Definition Plus",
+    "SCR Anatomy Height",
+    "SCR Anatomy Puffy",
+    "SCR Anatomy Width",
+    "SCR Arm Details",
+    "SCR Arm Size",
+    "SCR Armpit Curve",
+    "SCR Back Details",
+    "SCR Back Width",
+    "SCR Belly Definition",
+    "SCR Belly Fat",
+    "SCR Belly Lower Bulge",
+    "SCR Belly Muscular",
+    "SCR Belly Out In",
+    "SCR Belly Size",
+    "SCR Belly Width",
+    "SCR Belly Width 2",
+    "SCR Cage Strenght",
+    "SCR Calf Back Curve",
+    "SCR Calf Back Depth",
+    "SCR Calf Details",
+    "SCR Calf Height",
+    "SCR Calf Inner 1",
+    "SCR Calf Inner 2",
+    "SCR Calf Inner 3",
+    "SCR Calf Outer 2",
+    "SCR Calf Rotate Out",
+    "SCR Calf Thickness",
+    "SCR Chest Details",
+    "SCR Glute Inner Close",
+    "SCR Glute Lower",
+    "SCR Glute Narrow",
+    "SCR Glute Top",
+    "SCR Glute Up Down",
+    "SCR Glute Width",
+    "SCR Glute Width Top",
+    "SCR Glutes Depth",
+    "SCR Hip Depth",
+    "SCR Hip Hight",
+    "SCR Hip Shape 1",
+    "SCR Hip Shape 2",
+    "SCR Hip Shape 3",
+    "SCR Hip Shape 4",
+    "SCR Hip Shape 5",
+    "SCR Hip Size",
+    "SCR Pelvis Bone Width",
+    "SCR Knee Back",
+    "SCR Knee Depth",
+    "SCR Knee Details",
+    "SCR Knee Inner",
+    "SCR Knee Outer",
+    "SCR Neck Details",
+    "SCR Ribs Definition",
+    "SCR Thigh Back",
+    "SCR Thigh Back 2",
+    "SCR Thigh Details",
+    "SCR Thigh Front",
+    "SCR Thigh Inner 1",
+    "SCR Thigh Inner 2",
+    "SCR Thigh Muscular",
+    "SCR Thigh Outer 1",
+    "SCR Thigh Outer 2",
+    "SCR Thigh Outer 3",
+    "SCR Waist Thinner",
+    "SG Abdomen Muscle + UD",
+    "SG Abdomen Muscle UD",
+    "SG Arm Size UD",
+    "SG Arms and Shoulders",
+    "SG Arms and Shoulders RM",
+    "SG Back Details",
+    "SG Back L Extension RM",
+    "SG Back M",
+    "SG Back R Extension RM",
+    "SG Biceps L Tension RM",
+    "SG Biceps R Tension RM",
+    "SG Breast Implant",
+    "SG Breast UD",
+    "SG Calf",
+    "SG Calf L Tension UD",
+    "SG Calf R Tension UD",
+    "SG Calf RM",
+    "SG Chest Details UD",
+    "SG Chest and Neck Details",
+    "SG Knee Back",
+    "SG Knee Back L RM",
+    "SG Knee Back R RM",
+    "SG Knee Bone Inner",
+    "SG Knee Outer",
+    "SG Knee Whole UD",
+    "SG Neck Details UD",
+    "SG Pike Muscle UD",
+    "SG Ribs UD",
+    "SG Thigh Back L Extension RM",
+    "SG Thigh Back R Extension RM",
+    "SG Thigh Front L Extension RM",
+    "SG Thigh Front R Extension RM",
+    "SG Thigh L Tension RM",
+    "SG Thigh R Tension RM",
+    "SG Thigh Smoother UD",
+    "SG Thighs and Glutes",
+    "SG Thighs and Glutes UD",
+    "SG Waist",
+    "SG Waist Depth UD",
+    "SG Waist UD",
+    "SGPS Abdomen",
+    "SGPS Arm Flab",
+    "SGPS Back",
+    "SGPS Breast Large",
+    "SGPS Calf",
+    "SGPS Chest",
+    "SGPS Neck Thickness",
+    "SGPS Thighs and Glutes",
+    "SGPS Waist",
+    "SGPS Whole Knee",
+    "Collision Scale Breast Left",
+    "Collision Scale Breast Right",
+    "PBMNipples",
+    "pPBMlBreastsFlatten",
+    "pPBMlBreastsHangForward",
+    "pPBMrBreastsFlatten",
+    "pPBMrBreastsHangForward",
+    "Glutes_Widen2",
+    "pJCM_VO3_ThighSide_85_L",
+    "pJCM_VO3_ThighSide_85_R",
+    "Fix"
+   ],
+   "mesh_data": "geometry-11",
+   "verts": 5557,
+   "exportable": false
+  },
+  "Tifa Tear": {
+   "shape_keys": 64,
+   "shape_key_names": [
+    "facs_BrowDownLeft",
+    "facs_BrowDownRight",
+    "facs_BrowOuterUpLeft",
+    "facs_BrowOuterUpRight",
+    "facs_bs_BrowInnerUpLeft_div2",
+    "facs_bs_BrowInnerUpRight_div2",
+    "facs_bs_CheekPuffLeft_div2",
+    "facs_bs_CheekPuffRight_div2",
+    "facs_bs_CheekSquintLeft_div2",
+    "facs_bs_CheekSquintRight_div2",
+    "facs_bs_EyeLookInLeft_div2",
+    "facs_bs_EyeLookInRight_div2",
+    "facs_bs_EyeLookOutLeft_div2",
+    "facs_bs_EyeLookOutRight_div2",
+    "facs_bs_EyeSquintLeft_div2",
+    "facs_bs_EyeSquintRight_div2",
+    "facs_bs_MouthLeft_div2",
+    "facs_bs_MouthPressLeft_div2",
+    "facs_bs_MouthPressRight_div2",
+    "facs_bs_MouthRight_div2",
+    "facs_bs_MouthSmileLeft_div2",
+    "facs_bs_MouthSmileRight_div2",
+    "facs_bs_MouthStretchLeft_div2",
+    "facs_bs_MouthStretchRight_div2",
+    "facs_bs_MouthUpperUpLeft_div2",
+    "facs_bs_MouthUpperUpRight_div2",
+    "facs_bs_NoseSneerLeft_div2",
+    "facs_bs_NoseSneerRight_div2",
+    "MCM_facs_BDL_xBIU",
+    "MCM_facs_BDR_xBIU",
+    "facs_cbs_EBL_BIU_div2",
+    "facs_cbs_EBL_BOUL_div2",
+    "facs_cbs_EBL_CSL_div2",
+    "facs_cbs_EBLxELDL_div2",
+    "facs_cbs_EBL_ELIL_div2",
+    "facs_cbs_EBL_ELOL_div2",
+    "facs_cbs_EBLxELUL_div2",
+    "facs_cbs_EBL_ESL_div2",
+    "facs_cbs_EBL_NSL_div2",
+    "facs_cbs_EBR_BIU_div2",
+    "facs_cbs_EBR_BOUR_div2",
+    "facs_cbs_EBR_CSR_div2",
+    "facs_cbs_EBRxELDR_div2",
+    "facs_cbs_EBR_ELIR_div2",
+    "facs_cbs_EBR_ELOR_div2",
+    "facs_cbs_EBRxELUR_div2",
+    "facs_cbs_EBR_ESR_div2",
+    "facs_cbs_EBR_NSR_div2",
+    "facs_cbs_EyeBlinkLeft_div2",
+    "facs_cbs_EyeBlinkRight_div2",
+    "facs_cbs_EyeLookDownLeft_div2",
+    "facs_cbs_EyeLookDownRight_div2",
+    "facs_cbs_EyeLookUpLeft_div2",
+    "facs_cbs_EyeLookUpRight_div2",
+    "facs_cbs_EyesWideLeft_div2",
+    "facs_cbs_EyesWideRight_div2",
+    "facs_cbs_JawForward_div2",
+    "facs_cbs_JawLeft_div2",
+    "facs_cbs_JawOpen_div2",
+    "facs_cbs_JawRecess_div2",
+    "facs_cbs_JawRight_div2",
+    "facs_cbs_MP_MC_div2",
+    "EyeLClose",
+    "EyeRClose"
+   ],
+   "mesh_data": "bs_TearProjectionShape",
+   "verts": 212,
+   "exportable": true
+  }
+ },
+ "source_blend": "/home/runner/work/XXXSL/XXXSL/work/tifa_prepped.blend",
+ "materials": {
+  "BikiniBottom-1": {
+   "image": "SC_DashBikini_Bottom_16.jpg",
+   "normal": "SC_DashBikini_Bottom_01B",
+   "alpha": null,
+   "images": [
+    "SC_DashBikini_Bottom_01B",
+    "SC_DashBikini_Bottom_16.jpg"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "SC_DashBikini_Bottom_16.jpg",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "DashBikini_BottomN1",
+    "SC_DashBikini_Bottom_01B",
+    "SC_DashBikini_Bottom_05.jpg",
+    "SC_DashBikini_Bottom_10.jpg",
+    "SC_DashBikini_Bottom_16.jpg"
+   ],
+   "faces": 2312
+  },
+  "BikiniBra-1": {
+   "image": "SC_DashBikini_Bra_10.jpg",
+   "normal": "SC_DashBikini_Bra_01B",
+   "alpha": null,
+   "images": [
+    "SC_DashBikini_Bra_01B",
+    "SC_DashBikini_Bra_10.jpg"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "SC_DashBikini_Bra_10.jpg",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "DBikiniBra_N2",
+    "SC_DashBikini_Bra_01B",
+    "SC_DashBikini_Bra_05.jpg",
+    "SC_DashBikini_Bra_10.jpg",
+    "SC_DashBikini_Bra_16.jpg"
+   ],
+   "faces": 7101
+  },
+  "Tifa Body": {
+   "image": "Tifa_D_Torso.png",
+   "normal": "Torso_Normal.png",
+   "alpha": null,
+   "images": [
+    "Tifa_D_Torso.png",
+    "Torso_Normal.png"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Tifa_D_Torso.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Tifa_D_Torso.png",
+    "Tifa_Torso_Details2.png",
+    "Torso_Details.png",
+    "Torso_Normal.png"
+   ],
+   "faces": 4206
+  },
+  "Tifa Face": {
+   "image": "mascara_dripping_c.png.002",
+   "normal": "HS_G8F_Lips1Cayla_N.png",
+   "alpha": null,
+   "images": [
+    "HS_G8F_Lips1Cayla_N.png",
+    "mascara_dripping_c.png.002"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "mascara_dripping_c.png.002",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "HS_G8F_Lips1Cayla_M.png",
+    "HS_G8F_Lips1Cayla_N.png",
+    "Tifa_Face_Details2.png",
+    "Tifa_Head_D_wrapped.png",
+    "Tifa_Head_N_wrapped.png",
+    "Yalin_Face_Detail.png",
+    "eyes.png.001",
+    "mascara_dripping_c.png.002"
+   ],
+   "faces": 2192
+  },
+  "Tifa Teeth": {
+   "image": "G8_1FBaseMouthMapD_1006.jpg",
+   "normal": "risotto_map_nrm.tga",
+   "alpha": "G8_1FBaseMouthMapB_1006.jpg",
+   "images": [
+    "G8_1FBaseMouthMapD_1006.jpg",
+    "risotto_map_nrm.tga"
+   ],
+   "blend_partners": [
+    "G8_1FBaseMouthMapB_1006.jpg"
+   ],
+   "diffuse_pick": "G8_1FBaseMouthMapD_1006.jpg",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "G8_1FBaseMouthMapB_1006.jpg",
+    "G8_1FBaseMouthMapD_1006.jpg",
+    "risotto_map_nrm.tga"
+   ],
+   "faces": 1080
+  },
+  "Tifa Legs": {
+   "image": "Tifa_D_Legs.png",
+   "normal": "Nam_LegsNormals-0.png",
+   "alpha": null,
+   "images": [
+    "Nam_LegsNormals-0.png",
+    "Tifa_D_Legs.png"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Tifa_D_Legs.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Nam_LegsNormals-0.png",
+    "Tifa_D_Legs.png",
+    "Tifa_Legs_Details2.png",
+    "Yalin_Legs_Detail.png"
+   ],
+   "faces": 3364
+  },
+  "Tifa EyeSocket": {
+   "image": "Tifa_Head_D_wrapped.png",
+   "normal": "Tifa_Head_N_wrapped.png",
+   "alpha": null,
+   "images": [
+    "Tifa_Head_D_wrapped.png",
+    "Tifa_Head_N_wrapped.png"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Tifa_Head_D_wrapped.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Tifa_Head_D_wrapped.png",
+    "Tifa_Head_N_wrapped.png"
+   ],
+   "faces": 112
+  },
+  "Tifa Mouth": {
+   "image": "G8_1FBaseMouthMapD_1006.jpg",
+   "normal": "risotto_map_nrm.tga",
+   "alpha": null,
+   "images": [
+    "G8_1FBaseMouthMapD_1006.jpg",
+    "risotto_map_nrm.tga"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "G8_1FBaseMouthMapD_1006.jpg",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "G8_1FBaseMouthMapB_1006.jpg",
+    "G8_1FBaseMouthMapD_1006.jpg",
+    "risotto_map_nrm.tga"
+   ],
+   "faces": 978
+  },
+  "Tifa Arms": {
+   "image": "Tifa_D_Arms.png",
+   "normal": "Nam_ArmsNormals-0.png",
+   "alpha": null,
+   "images": [
+    "Nam_ArmsNormals-0.png",
+    "Tifa_D_Arms.png"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Tifa_D_Arms.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Nam_ArmsNormals-0.png",
+    "Tifa_Arms_Details2.png",
+    "Tifa_D_Arms.png",
+    "Yalin_Arms_Detail.png"
+   ],
+   "faces": 3886
+  },
+  "Tifa Fingernails": {
+   "image": "Tifa_D_Arms.png",
+   "normal": "Nam_ArmsNormals-0.png",
+   "alpha": null,
+   "images": [
+    "Nam_ArmsNormals-0.png",
+    "Tifa_D_Arms.png",
+    "Yalin_Arms_Detail.png"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Tifa_D_Arms.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Nam_ArmsNormals-0.png",
+    "Tifa_D_Arms.png",
+    "Yalin_Arms_Detail.png"
+   ],
+   "faces": 560
+  },
+  "Tifa Toenails": {
+   "image": "Tifa_D_Legs.png",
+   "normal": "Nam_LegsNormals-0.png",
+   "alpha": null,
+   "images": [
+    "Nam_LegsNormals-0.png",
+    "Tifa_D_Legs.png",
+    "Yalin_Legs_Detail.png"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Tifa_D_Legs.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Nam_LegsNormals-0.png",
+    "Tifa_D_Legs.png",
+    "Yalin_Legs_Detail.png"
+   ],
+   "faces": 418
+  },
+  "Tifa Head": {
+   "image": "Tifa_D_Head.png",
+   "normal": "Head_Normal.png",
+   "alpha": null,
+   "images": [
+    "Head_Normal.png",
+    "Tifa_D_Head.png"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Tifa_D_Head.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Head_Details.png",
+    "Head_Normal.png",
+    "Tifa_D_Head.png",
+    "Tifa_Head_Details2.png"
+   ],
+   "faces": 624
+  },
+  "Tifa Genitals": {
+   "image": "GoldenPalace_Color",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "GoldenPalace_Color"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "GoldenPalace_Color",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "GoldenPalace_Color",
+    "GoldenPalace_Details.png",
+    "GoldenPalace_Details.png.001",
+    "GoldenPalace_Displacement",
+    "GoldenPalace_NormalMap",
+    "GoldenPalace_Trasparency",
+    "Tifa_D_Torso.png",
+    "Tifa_Torso_Details2.png",
+    "Torso_Details.png",
+    "Torso_Normal.png"
+   ],
+   "faces": 2238
+  },
+  "Tifa Eyes": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 688
+  },
+  "Tifa Peach Fuzz": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 0
+  },
+  "Tifa Particle Hair Main": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 0
+  },
+  "Tifa Eyebrows": {
+   "image": "Tifa_Hair_D.tga",
+   "normal": null,
+   "alpha": "Tifa_Hair_D.tga",
+   "images": [
+    "Tifa_Hair_D.tga"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Tifa_Hair_D.tga",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Tifa_Hair_D.tga"
+   ],
+   "faces": 400
+  },
+  "Eyelashes-1": {
+   "image": "G8_1FEyelashesNM",
+   "normal": "G8_1FEyelashesNM",
+   "alpha": "G8_1FEyelashesO",
+   "images": [
+    "G8_1FEyelashesNM",
+    "G8_1FEyelashesO"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "G8_1FEyelashesNM",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "G8_1FEyelashesNM",
+    "G8_1FEyelashesO"
+   ],
+   "faces": 438
+  },
+  "7_eyelashes_1_0_0": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 10548
+  },
+  "Tifa_Eyes": {
+   "image": "PC0002_00_Eye_C.png",
+   "normal": null,
+   "alpha": null,
+   "images": [
+    "PC0002_00_Eye_C.png"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "PC0002_00_Eye_C.png",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "PC0002_00_Eye_C.png",
+    "PC0002_00_Eye_O.tga"
+   ],
+   "faces": 456
+  },
+  "Tifa_Eyeglass": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {},
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [],
+   "faces": 456
+  },
+  "Tifa Hair Loose": {
+   "image": "Tifa_Hair_D.tga",
+   "normal": "Tifa_Hair_N.tga",
+   "alpha": "Tifa_Hair_D.tga",
+   "images": [
+    "Tifa_Hair_D.tga",
+    "Tifa_Hair_N.tga"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Tifa_Hair_D.tga",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Tifa_Hair_AO.tga",
+    "Tifa_Hair_D.tga",
+    "Tifa_Hair_N.tga",
+    "Tifa_Hair_S.tga"
+   ],
+   "faces": 44584
+  },
+  "Tifa Hair Elastic": {
+   "image": null,
+   "normal": "Harley_Skin_Micro.png",
+   "alpha": "Harley_Skin_Micro.png",
+   "images": [
+    "Harley_Skin_Micro.png"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {
+     "Harley_Skin_Micro.png": "other"
+    },
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [
+    "Harley_Skin_Micro.png"
+   ],
+   "faces": 92
+  },
+  "BodySuit-1": {
+   "image": "Jogging_BodySuit_T03.jpg",
+   "normal": "Jogging_BodySuit_B01",
+   "alpha": null,
+   "images": [
+    "Jogging_BodySuit_B01",
+    "Jogging_BodySuit_T03.jpg"
+   ],
+   "blend_partners": [],
+   "diffuse_pick": "Jogging_BodySuit_T03.jpg",
+   "no_diffuse_source": false,
+   "diffuse_evidence": null,
+   "tree_images": [
+    "Jogging_BodySuit_B01",
+    "Jogging_BodySuit_N01",
+    "Jogging_BodySuit_T01",
+    "Jogging_BodySuit_T02.jpg",
+    "Jogging_BodySuit_T03.jpg",
+    "Jogging_BodySuit_T04.jpg",
+    "Jogging_BodySuit_Tr01"
+   ],
+   "faces": 5422
+  },
+  "Tear-1": {
+   "image": null,
+   "normal": null,
+   "alpha": null,
+   "images": [],
+   "blend_partners": [],
+   "diffuse_pick": null,
+   "no_diffuse_source": true,
+   "diffuse_evidence": {
+    "tree_images": {
+     "G8_1TearOpacity": "alpha"
+    },
+    "class": "solid/alpha-only, no diffuse map in source"
+   },
+   "tree_images": [
+    "G8_1TearOpacity"
+   ],
+   "faces": 164
+  }
+ },
+ "blend_partners": [
+  "G8_1FBaseMouthMapB_1006.jpg"
+ ],
+ "images": {
+  "Black_l_SHOES_Base_Color": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Black_l_SHOES_Base_Color.jpg"
+  },
+  "Black_l_SHOES_Height": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Black_l_SHOES_Height.jpg"
+  },
+  "Black_l_SHOES_Metallic": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Black_l_SHOES_Metallic.jpg"
+  },
+  "Black_l_SHOES_Normal_OpenGL": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Black_l_SHOES_Normal_OpenGL.jpg"
+  },
+  "Black_l_SHOES_Roughness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Black_l_SHOES_Roughness.jpg"
+  },
+  "Bodysuit_Sweater_Albedo": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Bodysuit Sweater Albedo.jpg"
+  },
+  "Bodysuit_Sweater_N": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Bodysuit Sweater N.jpg"
+  },
+  "Bodysuit_Sweater_R": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Bodysuit Sweater R.jpg"
+  },
+  "bump_cloth.png": {
+   "size": [
+    256,
+    256
+   ],
+   "filepath": "bump_cloth.png"
+  },
+  "Cotton S.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Cotton S.jpg"
+  },
+  "CSuit_Base_Color05": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "CSuit_Base_Color05.jpg"
+  },
+  "CSuit_Base_Stitching": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "CSuit_Base_Stitching.jpg"
+  },
+  "CSuit_Normal_02": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "CSuit_Normal_02.jpg"
+  },
+  "CSuit_Roughness02": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "CSuit_Roughness02.jpg"
+  },
+  "Cute_High_Heels_Base_Color_1": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Cute High Heels Base Color 1.jpg"
+  },
+  "Cute_High_Heels_Metallicity2": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Cute High Heels Metallicity2.jpg"
+  },
+  "Cute_High_Heels_Normal": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Cute High Heels Normal.jpg"
+  },
+  "Cute_High_Heels_Roughness": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Cute High Heels Roughness.jpg"
+  },
+  "DashBikini_BottomN1": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "DashBikini_BottomN1.jpg"
+  },
+  "DBikiniBra_N2": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "DBikiniBra_N2.jpg"
+  },
+  "detail_metal.vtf.png": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "detail_metal.vtf.png"
+  },
+  "detail_metal2.vtf.png": {
+   "size": [
+    256,
+    256
+   ],
+   "filepath": "detail_metal2.vtf.png"
+  },
+  "detail_metal3.vtf.png": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "detail_metal3.vtf.png"
+  },
+  "DMAHleather_black": {
+   "size": [
+    4000,
+    4000
+   ],
+   "filepath": "DMAHleather_black.jpg"
+  },
+  "DMAHleatherB": {
+   "size": [
+    4000,
+    4000
+   ],
+   "filepath": "DMAHleatherB.jpg"
+  },
+  "DMAHleatherS": {
+   "size": [
+    4000,
+    4000
+   ],
+   "filepath": "DMAHleatherS.jpg"
+  },
+  "Edge_Pantst_B1l": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Edge_Pantst_B1l.jpg"
+  },
+  "Edge_Pantst_Normal": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Edge_Pantst_Normal.jpg"
+  },
+  "Edge_Pantst_T3": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Edge_Pantst_T3.jpg"
+  },
+  "Edge_Pantst_T3.001": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Edge_Pantst_T3.jpg"
+  },
+  "Edge_Pantst_Tr1": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Edge_Pantst_Tr1.jpg"
+  },
+  "Edge_SandalsB1": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Edge_SandalsB1.jpg"
+  },
+  "Edge_SandalsN1": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Edge_SandalsN1.jpg"
+  },
+  "Edge_SandalsT1": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Edge_SandalsT1.jpg"
+  },
+  "Edge_Shirt_B01": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Edge_Shirt_B01.jpg"
+  },
+  "Edge_Shirt_Normal": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Edge_Shirt_Normal.jpg"
+  },
+  "Edge_Shirt_T05": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Edge_Shirt_T05.jpg"
+  },
+  "eyes.png.001": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "eyes.png"
+  },
+  "fabricdetail.vtf.png": {
+   "size": [
+    256,
+    256
+   ],
+   "filepath": "fabricdetail.vtf.png"
+  },
+  "fabricshirtdetail.vtf.png": {
+   "size": [
+    256,
+    256
+   ],
+   "filepath": "fabricshirtdetail.vtf.png"
+  },
+  "G8_1FBaseMouthMapB_1006.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "G8_1FBaseMouthMapB_1006.jpg"
+  },
+  "G8_1FBaseMouthMapD_1006.jpg": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "G8_1FBaseMouthMapD_1006.jpg"
+  },
+  "G8_1FEyelashesNM": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "G8_1FEyelashesNM.jpg"
+  },
+  "G8_1FEyelashesO": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "G8_1FEyelashesO.jpg"
+  },
+  "G8_1TearOpacity": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "G8_1TearOpacity.jpg"
+  },
+  "GoldenPalace_Color": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "GoldenPalace_Color.jpg"
+  },
+  "GoldenPalace_Details.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "GoldenPalace_Details.png"
+  },
+  "GoldenPalace_Details.png.001": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "GoldenPalace_Details.png"
+  },
+  "GoldenPalace_Displacement": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "GoldenPalace_Displacement.jpg"
+  },
+  "GoldenPalace_NormalMap": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "GoldenPalace_NormalMap.jpg"
+  },
+  "GoldenPalace_Trasparency": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "GoldenPalace_Trasparency.jpg"
+  },
+  "Harley_Skin_Micro.png": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "Harley_Skin_Micro.png"
+  },
+  "Head_Details.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Head_Details.png"
+  },
+  "Head_Normal.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Head_Normal.png"
+  },
+  "HS_G8F_Lips1Cayla_M.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "HS_G8F_Lips1Cayla_M.png"
+  },
+  "HS_G8F_Lips1Cayla_N.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "HS_G8F_Lips1Cayla_N.png"
+  },
+  "IchigoHair__Bump3": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "IchigoHair  Bump3.jpg"
+  },
+  "IchigoHair__Dark": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "IchigoHair  Dark.jpg"
+  },
+  "IchigoHair__T1": {
+   "size": [
+    4000,
+    4000
+   ],
+   "filepath": "IchigoHair _T1.jpg"
+  },
+  "IchigoHair_Cap_Dark": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "IchigoHair Cap Dark.jpg"
+  },
+  "IchigoHair_Cap_T": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "IchigoHair Cap_T.jpg"
+  },
+  "IchigoHair_T2": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "IchigoHair_T2.jpg"
+  },
+  "Japanese_School_Swimsuit_02_Swimsuit_N": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Japanese School Swimsuit 02 Swimsuit N.png"
+  },
+  "Jogging_BodySuit_B01": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Jogging_BodySuit_B01.jpg"
+  },
+  "Jogging_BodySuit_N01": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Jogging_BodySuit_N01.jpg"
+  },
+  "Jogging_BodySuit_T01": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Jogging_BodySuit_T01.jpg"
+  },
+  "Jogging_BodySuit_T02.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Jogging_BodySuit_T02.jpg"
+  },
+  "Jogging_BodySuit_T03.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Jogging_BodySuit_T03.jpg"
+  },
+  "Jogging_BodySuit_T04.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Jogging_BodySuit_T04.jpg"
+  },
+  "Jogging_BodySuit_Tr01": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Jogging_BodySuit_Tr01.jpg"
+  },
+  "Jogging_Sneakers_N01": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Jogging_Sneakers_N01.jpg"
+  },
+  "Jogging_Sneakers_T01": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Jogging_Sneakers_T01.jpg"
+  },
+  "Jogging_Sneakers_T02.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Jogging_Sneakers_T02.jpg"
+  },
+  "Jogging_Sneakers_T03.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Jogging_Sneakers_T03.jpg"
+  },
+  "Jogging_Sneakers_T04.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Jogging_Sneakers_T04.jpg"
+  },
+  "Jogging_SneakersTop_B01": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Jogging_SneakersTop_B01.jpg"
+  },
+  "mascara_dripping_c.png.002": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "mascara_dripping_c.png"
+  },
+  "Modesty_Bra_B4": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Modesty_Bra_B4.jpg"
+  },
+  "Modesty_Bra_NM1": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Modesty_Bra_NM1.jpg"
+  },
+  "Modesty_Bra_T4": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Modesty_Bra_T4.jpg"
+  },
+  "Modesty_Bra_Tr4": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Modesty_Bra_Tr4.jpg"
+  },
+  "Modesty_Panty_NM1": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Modesty_Panty_NM1.jpg"
+  },
+  "Modesty_PantyB4": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Modesty_PantyB4.jpg"
+  },
+  "Modesty_PantyT4": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Modesty_PantyT4.jpg"
+  },
+  "Modesty_PantyTr4": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Modesty_PantyTr4.jpg"
+  },
+  "Nam_ArmsNormals-0.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Nam_ArmsNormals-0.png"
+  },
+  "Nam_LegsNormals-0.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Nam_LegsNormals-0.png"
+  },
+  "Pantie_Normal": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Pantie_Normal.jpg"
+  },
+  "PC0002_00_BodyA_M_resultat_resultat.tga": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "PC0002_00_BodyA_M_resultat_resultat.tga"
+  },
+  "PC0002_00_BodyB_M_resultat_resultat.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "PC0002_00_BodyB_M_resultat_resultat.png"
+  },
+  "PC0002_00_Eye_C.png": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "PC0002_00_Eye_C.png"
+  },
+  "PC0002_00_Eye_O.tga": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "PC0002_00_Eye_O.tga"
+  },
+  "risotto_map_nrm.tga": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "risotto_map_nrm.tga"
+  },
+  "SC_DashBikini_Bottom_01B": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SC_DashBikini_Bottom_01B.jpg"
+  },
+  "SC_DashBikini_Bottom_05.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SC_DashBikini_Bottom_05.jpg"
+  },
+  "SC_DashBikini_Bottom_10.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SC_DashBikini_Bottom_10.jpg"
+  },
+  "SC_DashBikini_Bottom_16.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SC_DashBikini_Bottom_16.jpg"
+  },
+  "SC_DashBikini_Bra_01B": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SC_DashBikini_Bra_01B.jpg"
+  },
+  "SC_DashBikini_Bra_05.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SC_DashBikini_Bra_05.jpg"
+  },
+  "SC_DashBikini_Bra_10.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SC_DashBikini_Bra_10.jpg"
+  },
+  "SC_DashBikini_Bra_16.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SC_DashBikini_Bra_16.jpg"
+  },
+  "SH_CutieShortPJ_Shirt_01_2.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SH_CutieShortPJ_Shirt_01_2.jpg"
+  },
+  "SH_CutieShortPJ_Shirt_01_3.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SH_CutieShortPJ_Shirt_01_3.png"
+  },
+  "SH_CutieShortPJ_Shirt_01_4.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SH_CutieShortPJ_Shirt_01_4.png"
+  },
+  "SH_CutieShortPJ_Shirt_01B": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SH_CutieShortPJ_Shirt_01B.jpg"
+  },
+  "SH_CutieShortPJ_Shirt_01T": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SH_CutieShortPJ_Shirt_01T.jpg"
+  },
+  "SH_CutieShortPJ_Shirt_Christmas.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SH_CutieShortPJ_Shirt_Christmas.png"
+  },
+  "SH_CutieShortPJ_Shorts_01": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SH_CutieShortPJ_Shorts_01.jpg"
+  },
+  "SH_CutieShortPJ_Shorts_01B": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SH_CutieShortPJ_Shorts_01B.jpg"
+  },
+  "SH_CutieShortPJ_Shorts_Christmas.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SH_CutieShortPJ_Shorts_Christmas.png"
+  },
+  "SkinMicro_01.png": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "SkinMicro_01.png"
+  },
+  "SkinMicro_02.png": {
+   "size": [
+    512,
+    512
+   ],
+   "filepath": "SkinMicro_02.png"
+  },
+  "StockingB": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "StockingB.jpg"
+  },
+  "Stockings_Albedo_01": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Stockings Albedo 01.png"
+  },
+  "Stockings_H_01": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Stockings H 01.png"
+  },
+  "Stockings_H_02": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Stockings H 02.png"
+  },
+  "Stockings_Roughness": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Stockings Roughness.png"
+  },
+  "Strip_Sweater_Albedo": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Strip Sweater Albedo.jpg"
+  },
+  "Strip_Sweater_B": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Strip Sweater B.jpg"
+  },
+  "Strip_Sweater_D": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Strip Sweater D.jpg"
+  },
+  "Strip_Sweater_N": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Strip Sweater N.jpg"
+  },
+  "Strip_Sweater_R": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Strip Sweater R.jpg"
+  },
+  "SU_Summer_Cool_Set_Camisole_Bump": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SU Summer Cool Set Camisole Bump.jpg"
+  },
+  "SU_Summer_Cool_Set_Camisole_Normal": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SU Summer Cool Set Camisole Normal.jpg"
+  },
+  "SU_Summer_Cool_Set_Camisole_Roughness": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SU Summer Cool Set Camisole Roughness.jpg"
+  },
+  "SU_Summer_Cool_Set_Shorts_Bump": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SU Summer Cool Set Shorts Bump.jpg"
+  },
+  "SU_Summer_Cool_Set_Shorts_Normal_02": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SU Summer Cool Set Shorts Normal 02.jpg"
+  },
+  "SU_Summer_Cool_Set_Shorts_Roughness": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SU Summer Cool Set Shorts Roughness.jpg"
+  },
+  "Swimsuit_B": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Swimsuit B.png"
+  },
+  "SWT_XPasties_Height_1001": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SWT_XPasties_Height_1001.jpg"
+  },
+  "SWT_XPasties_Normal_OpenGL_1001": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SWT_XPasties_Normal_OpenGL_1001.jpg"
+  },
+  "SWT_XPasties_Roughness_1001": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "SWT_XPasties_Roughness_1001.jpg"
+  },
+  "Thong Lace 02.jpg": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Thong Lace 02.jpg"
+  },
+  "Thong_Lace_01": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Thong Lace 01.jpg"
+  },
+  "Thong_Lace_01_D": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Thong Lace 01 D.jpg"
+  },
+  "Thong_N": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Thong N.jpg"
+  },
+  "Thong_R": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Thong R.jpg"
+  },
+  "Tifa_Arms_Details2.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Tifa_Arms_Details2.png"
+  },
+  "Tifa_Charm_AO.png": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Tifa_Charm_AO.png"
+  },
+  "Tifa_Charm_D.png": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Tifa_Charm_D.png"
+  },
+  "Tifa_Charm_N.png": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Tifa_Charm_N.png"
+  },
+  "Tifa_ChineseA_D.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Tifa_ChineseA_D.png"
+  },
+  "Tifa_ChineseA_N.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Tifa_ChineseA_N.png"
+  },
+  "Tifa_D_Arms.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Tifa_D_Arms_2.png"
+  },
+  "Tifa_D_Head.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Tifa_D_Head.png"
+  },
+  "Tifa_D_Legs.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Tifa_D_Legs_2.png"
+  },
+  "Tifa_D_Torso.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Tifa_D_Torso.png"
+  },
+  "Tifa_Dress_AO.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Tifa_Dress_AO.png"
+  },
+  "Tifa_Dress_D.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Tifa_Dress_D.png"
+  },
+  "Tifa_Dress_M.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Tifa_Dress_M.png"
+  },
+  "Tifa_Dress_N.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Tifa_Dress_N.png"
+  },
+  "Tifa_Dress_S.png": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Tifa_Dress_S.png"
+  },
+  "Tifa_Face_Details2.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Tifa_Face_Details2.png"
+  },
+  "Tifa_Hair_AO.tga": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Tifa_Hair_AO.tga"
+  },
+  "Tifa_Hair_D.tga": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Tifa_Hair_D.tga"
+  },
+  "Tifa_Hair_N.tga": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Tifa_Hair_N.tga"
+  },
+  "Tifa_Hair_S.tga": {
+   "size": [
+    1024,
+    1024
+   ],
+   "filepath": "Tifa_Hair_S.tga"
+  },
+  "Tifa_Head_D_wrapped.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Tifa_Head_D_wrapped.png"
+  },
+  "Tifa_Head_Details2.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Tifa_Head_Details2.png"
+  },
+  "Tifa_Head_N_wrapped.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Tifa_Head_N_wrapped.png"
+  },
+  "Tifa_LeatherGlove_D": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Tifa_LeatherGlove_D.tga"
+  },
+  "Tifa_LeatherGlove_N": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Tifa_LeatherGlove_N.tga"
+  },
+  "Tifa_LeatherGlove_S": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Tifa_LeatherGlove_S.tga"
+  },
+  "Tifa_Legs_Details2.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Tifa_Legs_Details2.png"
+  },
+  "Tifa_MainA_D": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Tifa_MainA_D.tga"
+  },
+  "Tifa_MainA_N": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Tifa_MainA_N.tga"
+  },
+  "Tifa_MainB_D": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Tifa_MainB_D.tga"
+  },
+  "Tifa_MainB_N": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "Tifa_MainB_N.tga"
+  },
+  "Tifa_Torso_Details2.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Tifa_Torso_Details2.png"
+  },
+  "Top_Albedo": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Top Albedo.jpg"
+  },
+  "Top_H": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Top H.jpg"
+  },
+  "Top_N": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Top N.jpg"
+  },
+  "Top_R": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Top R.jpg"
+  },
+  "Torso_Details.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Torso_Details.png"
+  },
+  "Torso_Normal.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Torso_Normal.png"
+  },
+  "VMX_O__Hat_BaseColor": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "VMX_O_!Hat_BaseColor.jpg"
+  },
+  "VMX_O__Hat_Height": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "VMX_O_!Hat_Height.jpg"
+  },
+  "VMX_O__Hat_Metallic": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "VMX_O_!Hat_Metallic.jpg"
+  },
+  "VMX_O__Hat_Normal": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "VMX_O_!Hat_Normal.jpg"
+  },
+  "VMX_O__Hat_Roughness": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "VMX_O_!Hat_Roughness.jpg"
+  },
+  "VMX_O_Displacement": {
+   "size": [
+    4000,
+    4000
+   ],
+   "filepath": "VMX_O_Displacement.png"
+  },
+  "VMX_O_Dress_BaseColor": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "VMX_O_Dress_BaseColor.jpg"
+  },
+  "VMX_O_Dress_Height": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "VMX_O_Dress_Height.jpg"
+  },
+  "VMX_O_Dress_Metallic": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "VMX_O_Dress_Metallic.jpg"
+  },
+  "VMX_O_Dress_Normal": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "VMX_O_Dress_Normal.jpg"
+  },
+  "VMX_O_Dress_Roughness": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "VMX_O_Dress_Roughness.jpg"
+  },
+  "VMX_O_Dress_Specular": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "VMX_O_Dress_Specular.jpg"
+  },
+  "wrist trans": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "wrist trans.png"
+  },
+  "WS_l_SOCKS_Base_Color": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "WS_l_SOCKS_Base_Color.jpg"
+  },
+  "WS_l_SOCKS_Height": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "WS_l_SOCKS_Height.jpg"
+  },
+  "WS_l_SOCKS_Normal_OpenGL": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "WS_l_SOCKS_Normal_OpenGL.jpg"
+  },
+  "WS_l_SOCKS_Roughness": {
+   "size": [
+    2048,
+    2048
+   ],
+   "filepath": "WS_l_SOCKS_Roughness.jpg"
+  },
+  "XF-SexySweet_Bottom_B": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SexySweet Bottom_B.jpg"
+  },
+  "XF-SexySweet_Bottom_D08": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SexySweet Bottom_D08.jpg"
+  },
+  "XF-SexySweet_Bottom_N": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SexySweet Bottom_N.jpg"
+  },
+  "XF-SexySweet_Bottom_T": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SexySweet Bottom_T.jpg"
+  },
+  "XF-SexySweet_LS_T": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SexySweet LS_T.jpg"
+  },
+  "XF-SexySweet_Top_B": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SexySweet Top_B.jpg"
+  },
+  "XF-SexySweet_Top_D08": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SexySweet Top_D08.jpg"
+  },
+  "XF-SexySweet_Top_N": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SexySweet Top_N.jpg"
+  },
+  "XF-SexySweet_Top_T": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SexySweet Top_T.jpg"
+  },
+  "XF-SpacyL_Bottom_B": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SpacyL Bottom_B.jpg"
+  },
+  "XF-SpacyL_Bottom_D07": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SpacyL Bottom_D07.jpg"
+  },
+  "XF-SpacyL_Bottom_N": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SpacyL Bottom_N.jpg"
+  },
+  "XF-SpacyL_Bottom_O": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SpacyL Bottom_O.jpg"
+  },
+  "XF-SpacyL_Bottom_R": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SpacyL Bottom_R.jpg"
+  },
+  "XF-SpacyL_NavelRing_B": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SpacyL NavelRing_B.jpg"
+  },
+  "XF-SpacyL_Top_B": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SpacyL Top_B.jpg"
+  },
+  "XF-SpacyL_Top_D07": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SpacyL Top_D07.jpg"
+  },
+  "XF-SpacyL_Top_N": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SpacyL Top_N.jpg"
+  },
+  "XF-SpacyL_Top_O": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SpacyL Top_O.jpg"
+  },
+  "XF-SpacyL_Top_R": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SpacyL Top_R.jpg"
+  },
+  "XF-SS_Bottom_B": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SS Bottom_B.jpg"
+  },
+  "XF-SS_Bottom_D03": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SS Bottom_D03.jpg"
+  },
+  "XF-SS_Bottom_N": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SS Bottom_N.jpg"
+  },
+  "XF-SS_Bottom_R": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SS Bottom_R.jpg"
+  },
+  "XF-SS_Sweatshirt_B": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SS Sweatshirt_B.jpg"
+  },
+  "XF-SS_Sweatshirt_N": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SS Sweatshirt_N.jpg"
+  },
+  "XF-SS_Sweatshirt_R": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SS Sweatshirt_R.jpg"
+  },
+  "XF-SS_Top_B": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SS Top_B.jpg"
+  },
+  "XF-SS_Top_D03": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SS Top_D03.jpg"
+  },
+  "XF-SS_Top_N": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SS Top_N.jpg"
+  },
+  "XF-SS_Top_R": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "XF-SS Top_R.jpg"
+  },
+  "Yalin_Arms_Detail.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Yalin_Arms_Detail.png"
+  },
+  "Yalin_Face_Detail.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Yalin_Face_Detail.png"
+  },
+  "Yalin_Legs_Detail.png": {
+   "size": [
+    4096,
+    4096
+   ],
+   "filepath": "Yalin_Legs_Detail.png"
+  }
+ },
+ "excluded_meshes": [
+  "Tifa Bikini A - Bottom",
+  "Tifa Bikini A - Bra",
+  "Tifa Sport - Bodysuit"
+ ],
+ "glb_bytes": 782004704,
+ "preset": "XXXSL locked no-loss glTF export preset"
+}

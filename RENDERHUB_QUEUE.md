@@ -32,6 +32,8 @@ Auto-run approved by user 2026-12-03 — daily cron `renderhub-daily-freebies` a
 > Streetwear, Kathy Tai Chi) claimed the same day; all five landed
 > in repo commit e0639f57 by batched direct push. Free only; nothing bought without explicit buy words.
 
+> **2026-12-16 run: items 48, 49, 50, 53, 54 claimed FREE (5/5 slots, My Downloads 70 -> 75, daily cap reached), ZIPs verified + chunked/manifests landed in main; item 51 skipped (no separate bare base shown, statue rule), item 52 Ginzyu already owned (0 slots); next item 55 ITF Dev Kit.**
+
 1. [x] (already owned) Vikings Lagertha (DazWraps)
 2. [x] (already owned) Jane for Genesis 8/8.1 (Sonne)
 3. [x] (already owned) Hippy Girl (al5929)
@@ -69,23 +71,23 @@ Auto-run approved by user 2026-12-03 — daily cron `renderhub-daily-freebies` a
 35. [x] (claimed 2026-12-13 FREE, claimed FREE, landed 2026-12-13) KK Mini Morph
 36. [x] (claimed 2026-12-13 FREE, claimed FREE, landed 2026-12-13) Icelynn (Kusmana)
 37. [x] (claimed 2026-12-13 FREE, claimed FREE, landed 2026-12-13) Ximena Azura (Kusmana)
-38. [ ] Emma (Henrika)
-39. [ ] Naya
-40. [ ] VFox Harley for Genesis 8 Female (VFoxGames — the FREE one)
-41. [ ] VFox Delphine G9 (VFoxGames)
-42. [ ] Nadine for Genesis 9 (CaramelDream3D)
+38. [x] (claimed 2026-12-14 FREE, landed) Emma (Henrika)
+39. [x] (SKIPPED 2026-12-15: paid only, no free pack) Naya
+40. [x] (claimed 2026-12-14 FREE, landed) VFox Harley for Genesis 8 Female (VFoxGames)
+41. [x] (claimed 2026-12-14 FREE, landed) VFox Delphine G9 (VFoxGames)
+42. [x] (SKIPPED 2026-12-15: no free CaramelDream3D pack found, only paid) Nadine for Genesis 9 (CaramelDream3D)
 43. [x] (already owned, landed 2026-12-09; no slot spent) Bimbo Lips Morph for G9 (XR71 — tool, not a character)
-44. [ ] SCH Demo Freebie — standalone G9 hair (Sensualspirit)
-45. [ ] Zero Gravity Alien for Genesis 9 (Henrika)
-46. [ ] Genesis 9 Female TopA2 (tobi999)
-47. [ ] The Bride Pose 02 for Victoria 9 (Rival Underground)
-48. [ ] Fashion Poses, Darkshade Outfit (rolow)
-49. [ ] Generation Bridge (BloodyBooger — tool)
-50. [ ] 3 Morphs for G9 (kemel — thick-booty + boobs morphs, found by BBW visual hunt 2026-12-03)
-51. [ ] Free Toon Female Character — Big Plus Size Stylized Fat Woman (Elegant Mesh 3D — rigged, FBX/Blend/Unreal)
-52. [ ] Ginzyu for Genesis 8 Female (Kusmana — free; fills the mixed-race slot by picture, substitute hunt 2026-12-03)
-53. [ ] AC Freebie Breast Animation for Genesis 8/8.1 (After Choices — free jiggle morph slider, physics hunt 2026-12-03)
-54. [ ] Clothed Chest Morphs for G9 (HevieState3D — creator-free, BBW equivalents round 2, 2026-12-03)
+44. [x] (claimed 2026-12-14 FREE, landed) SCH Demo Freebie — standalone G9 hair (Sensualspirit)
+45. [x] (claimed 2026-12-14 FREE, landed) Zero Gravity Alien for Genesis 9 (Henrika)
+46. [x] (claimed 2026-12-15 FREE, landed) Genesis 9 Female TopA2 (tobi999)
+47. [x] (claimed 2026-12-15 FREE, landed) The Bride Pose 02 for Victoria 9 (Rival Underground)
+48. [x] (claimed 2026-12-16 FREE, landed) Fashion Poses, Darkshade Outfit (rolow)
+49. [x] (claimed 2026-12-16 FREE, landed) Generation Bridge (BloodyBooger — tool)
+50. [x] (claimed 2026-12-16 FREE, landed) 3 Morphs for G9 (kemel)
+51. [x] (SKIPPED 2026-12-16: standalone rigged character, listing showed no separate bare base body / removable clothes — not clearly default-capable, statue rule) Free Toon Female Character — Big Plus Size Stylized Fat Woman (Elegant Mesh 3D)
+52. [x] (claimed 2026-12-15 FREE, landed; verified already owned 2026-12-16, no slot spent) Ginzyu for Genesis 8 Female (Kusmana)
+53. [x] (claimed 2026-12-16 FREE, landed) AC Freebie Breast Animation for Genesis 8/8.1 (After Choices)
+54. [x] (claimed 2026-12-16 FREE, landed) Clothed Chest Morphs for G9 (HevieState3D)
 55. [ ] ITF Dev Kit for Genesis 9 – Volume 1 (intheflesh — free; includes G9 female genitalia geograft + nipple presets, nude morph hunt 2026-12-03)
 56. [ ] Fitness Body Morph for Genesis 8/8.1 Female (Gymbo — free; HD fitness body + separate breast/butt dials, nude morph hunt 2026-12-03)
 57. [ ] Breast Implants Genesis 9 (matteoio — CHECK FIRST: listed free in a credit list but $0 UNVERIFIED; auto-run skips if not free)

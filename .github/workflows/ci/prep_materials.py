@@ -564,6 +564,13 @@ def classify_map_role(name):
         # Thrud's tattoo skin diffuse). SSS maps are never base.
         if re.search(r"sss(?![a-z])", stem.lower()):
             return "other"
+        # FIX 102: maskmap/mask_map2 is a packed mask, never
+        # diffuse (Lara shirt grey-noise poncho); a
+        # detailmerged_diffusemap IS the diffuse.
+        if "maskmap" in joined or joined.endswith("mask"):
+            return "other"
+        if "diffusemap" in joined or "albedomap" in joined:
+            return "diffuse"
         if joined.endswith("dif"):
             return "diffuse"
         if joined.endswith("nrm"):
@@ -645,6 +652,12 @@ def _is_overlay(name):
     # torso rendered grey. Tattoo-only hit + diffuse role
     # is base; any other overlay token still counts.
     if hits <= {"tattoo"} and \
+            classify_map_role(name) == "diffuse":
+        return False
+    # FIX 102: detailmerged_diffusemap (Lara ROTR outfit
+    # diffuse) -- detail-only hit + diffuse role is base,
+    # never replaced by maskmap rescue.
+    if hits <= {"detail"} and \
             classify_map_role(name) == "diffuse":
         return False
     return True
@@ -1502,7 +1515,7 @@ def visible_family_stack_plan(objects):
     Returns {families, keeper_family, keeper, delete}
     (delete = alternates to tag) or None."""
     exempt_re = re.compile(
-        r"hair|body|\bskin\b|face|eye|teeth|tongue|lash|brow|"
+        r"hair|body|face|eye|teeth|tongue|lash|brow|"
         r"tear", re.I)
     fams = {}
     for o in objects or []:
@@ -1511,7 +1524,14 @@ def visible_family_stack_plan(objects):
             continue
         if not any(o.get("slots") or []):
             continue
-        if " - " not in name or exempt_re.search(name):
+        # FIX 102: 'Animal skin' poncho pieces (Apex/Hope's/
+        # Immortal/Nightshade) escaped via \bskin\b exempt
+        # and stacked grey over the default (solo #65).
+        # Only a bare body-skin piece is exempt.
+        piece = name.split(" - ")[-1].strip().lower() \
+            if " - " in name else ""
+        if " - " not in name or exempt_re.search(name) or \
+                piece in ("skin", "body skin", "skin mesh"):
             continue
         fam = name.split(" - ")[0].strip()
         fams.setdefault(fam, []).append(name)
@@ -6953,6 +6973,14 @@ def main(argv):
         name = item["name"]
         if name not in bpy.data.objects:
             continue
+        # FIX 102: preserved hair alternates match their own
+        # deleted-variant prefix; never delete wardrobe.
+        if bpy.data.objects[name].get(
+                "xxxsl_wardrobe_role") == "alternate":
+            print("PREP-HAIR102 %r preserved wardrobe "
+                  "alternate, accessory deletion skipped "
+                  "(FIX 102)" % name)
+            continue
         ob = bpy.data.objects[name]
         children = [c.name for c in ob.children]
         for child in list(ob.children):
@@ -7093,6 +7121,12 @@ def main(argv):
                              "hidden-alternate")
         for name in alt_plan["duplicate_delete"]:
             if name not in bpy.data.objects:
+                continue
+            # FIX 102: headwear duplicate = wardrobe alternate
+            # preserved; only control targets delete.
+            if "headwear" in name.lower():
+                _preserve_alternates([name],
+                                     "hidden-headwear")
                 continue
             ob = bpy.data.objects[name]
             children = [c.name for c in ob.children]
@@ -7341,6 +7375,12 @@ def main(argv):
             name = item["name"]
             if name not in bpy.data.objects:
                 continue
+            # FIX 102: tagged wardrobe alternates preserved
+            # selectable default-off, never giant-deleted
+            # (447 deletions incl. Lara family alternates).
+            if bpy.data.objects[name].get(
+                    "xxxsl_wardrobe_role") == "alternate":
+                continue
             ob = bpy.data.objects[name]
             children = [c.name for c in ob.children]
             for child in list(ob.children):
@@ -7394,6 +7434,9 @@ def main(argv):
             name = item["name"]
             if name not in bpy.data.objects:
                 continue
+            if bpy.data.objects[name].get(
+                    "xxxsl_wardrobe_role") == "alternate":
+                continue  # FIX 102 wardrobe preserved
             ob = bpy.data.objects[name]
             children = [c.name for c in ob.children]
             for child in list(ob.children):
@@ -7476,6 +7519,9 @@ def main(argv):
             name = item["name"]
             if name not in bpy.data.objects:
                 continue
+            if bpy.data.objects[name].get(
+                    "xxxsl_wardrobe_role") == "alternate":
+                continue  # FIX 102 wardrobe preserved
             ob = bpy.data.objects[name]
             children = [c.name for c in ob.children]
             for child in list(ob.children):

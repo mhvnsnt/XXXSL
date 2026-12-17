@@ -282,7 +282,21 @@ def check(girl):
         r"hair\s*cap|haircap|scalp\s*cap", re.I)
     hairs = [n for n in mesh_nodes if "hair" in n.lower()
              and not body_hair.search(n)]
-    rendering = [n for n in hairs if not is_hidden(girl, n)]
+    # FIX 103 (Lara solo #66): preserved hair-variant wardrobe
+    # alternates stamped KHR_node_visibility visible=false /
+    # extras alternate default_on=false do NOT render on the
+    # default (FIX 92/101); only unstamped duplicates FAIL.
+    _wardrobe_hidden = set()
+    for _n in j.get("nodes", []):
+        _vis = ((_n.get("extensions") or {}).get(
+            "KHR_node_visibility") or {}).get("visible")
+        _entry = (_n.get("extras") or {}).get(
+            "xxxsl_wardrobe") or {}
+        if _vis is False or (_entry.get("role") == "alternate"
+                             and _entry.get("default_on") is False):
+            _wardrobe_hidden.add(_n.get("name"))
+    rendering = [n for n in hairs if not is_hidden(girl, n)
+                 and n not in _wardrobe_hidden]
     rendering_hairs = [n for n in rendering
                        if not hair_cap.search(n)]
     rendering_caps = [n for n in rendering

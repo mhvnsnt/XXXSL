@@ -95,3 +95,31 @@ Auto-run approved by user 2026-12-03 — daily cron `renderhub-daily-freebies` a
 57. [x] (claimed 2026-12-17 FREE verified on page, landed) Breast Implants Genesis 9 (matteoio)
 
 Product page URLs for most items are in RENDERHUB_EXPLORE.md, FREE_EQUIVALENTS.md, DIVERSITY_HUNT.md and ARCHETYPE_HUNT.md in this folder. Verify each item is FREE / $0.00 on its own page before adding — if an item is no longer free, skip it, mark it SKIPPED-NOT-FREE here, and take the next one so the day still gets 5.
+
+## Genesis ecosystem expansion queue (user Dec 17 2026: dev kits/morphs like ITF/Fitness/Breast Implants, plus ALL free G8/8.1/9 types)
+All verified FREE $0.00 on listing/search Dec 17 2026 unless noted verify. Genesis-base morph/dev/character packs default-capable by construction. Check My Downloads/already-owned before spending a slot. Canonical chunks+manifest in XXXSL; registry entries in so-real, Physics-sandbox-playground-, chimera-female-models (docs/GENESIS_ECOSYSTEM_REGISTRY.md). Creator/physics menu wiring owed, not claimed wired.
+58. [ ] ITF Dev Kit For Genesis 8 Female (intheflesh) — dev kit, G8 twin of today's G9 Vol 1 — https://www.renderhub.com/intheflesh/itf-dev-kit-for-genesis-8-female [TODAY pick 1]
+59. [ ] Art Theory Body Morphs for G9 (undeadcrabb) — proportion/posture body morphs, Extended Use — https://www.renderhub.com/undeadcrabb/art-theory-body-morphs [TODAY pick 2]
+60. [ ] FaceShifter For Genesis 8 Female (intheflesh) — 48 FACS facial expressions, Extended Use — https://www.renderhub.com/intheflesh/faceshifter-for-genesis-8-female
+61. [ ] ITF Merchant Morphs Vol 1 For Genesis 8 Female (intheflesh) — merchant-resource morphs — https://www.renderhub.com/intheflesh/itf-merchant-morphs-vol-1-for-genesis-8-female
+62. [ ] Spirited Girl for Genesis 9 (KuraiKya) — full character+hair+dForce pants outfit+shoes — https://www.renderhub.com/kuraikya/spirited-girl-for-genesis-9
+63. [ ] Modern Ronin HD Complete Character & Outfit (KuraiKya) — G9 character, hair, boots, accessories — https://www.renderhub.com/kuraikya/freebie-modern-ronin-hd-complete-character-outfit
+64. [ ] Mother of Dragons for Genesis 9 (KuraiKya) — G9 morph, dForce hair+dress, boots, rings; Extended Use IP-restricted recorded — https://www.renderhub.com/kuraikya/mother-of-dragons
+65. [ ] Genesis 9 Female Danielle (tobi999) — head/body morph, skin, makeup LIE, tattoo, nails — https://www.renderhub.com/tobi999/genesis-9-female-danielle
+66. [ ] NC Naima Genesis 9 (Nara Creations) — skin, head/body morph, makeup/lips — https://www.renderhub.com/nara-creations/nc-naima-genesis-9
+67. [ ] Evelyn for G9 (Hyp-St) — 4K skin, morph, nails, makeup — https://www.renderhub.com/hyp-st/evelyn-for-g9 [check already-owned first]
+68. [ ] Alia Body Morph for Genesis 8 Female (Rango2001) — body morph+character, Extended Use — https://www.renderhub.com/rango2001/alia-body-morph-for-genesis-8-female
+69. [ ] AN2 Morph for Genesis 8 Female (anisa18) — head/body morph+skin, Extended Use — https://www.renderhub.com/anisa18/an2-for-genesis-8-female
+70. [ ] Chameleon ROse 3 for Genesis 8.1 Female (zoro-d) — head/body morphs, skin, nails, lashes — https://www.renderhub.com/zoro-d/chameleon-rose-3-for-genesis-8-1-female
+71. [ ] Body Dress One for Genesis 8/8.1 (shadowyartsdirty) — dForce dress + morph edition — https://www.renderhub.com/shadowyartsdirty/body-dress-one-for-genesis-8-and-genesis-8-1
+72. [ ] Sporty Suit Morphs Pack G8F/G9 (PH3Dee) — clothing morphs, breast pressure morph; requires Sporty Bodysuit — https://www.renderhub.com/ph3dee/sporty-suit-morphs-pack
+73. [ ] Moonlit Sorcery Pose Sample G8F (Hyp-St) — 3 poses, Extended Use — https://www.renderhub.com/hyp-st/moonlit-sorcery-pose-sample-for-genesis-8-female
+74. [ ] PinHead for Genesis 9 (intenzo) — 4K skin overlay, normal maps, props — https://www.renderhub.com/intenzo/pinhead-for-genesis-9
+75. [ ] Fantasy Street Market (Silent Winter) — environment/props, Iray+3DL, Extended Use — https://www.renderhub.com/silent-winter/fantasy-street-market
+76. [ ] G3D Free Portrait Light (mirikoya) — HDRI portrait light + camera + G9 pose, Extended Use — https://www.renderhub.com/mirikoya/g3d-free-portrait-light
+77. [ ] Hot HDRI Sets Tropical Pool (Dreamlight) — 8 HDRI maps 10k — https://www.renderhub.com/dreamlight/hot-hdri-sets-tropical-pool-daz-studio
+78. [ ] ITF Studio HDRI Pack 01 (intheflesh) — HDRI lighting (from vendor store listing FREE; verify on page) — https://www.renderhub.com/intheflesh [verify exact item page]
+79. [ ] Tattoos For Isobel Redley & Genesis 8 Female (intheflesh) — tattoos (store listing FREE; verify) — https://www.renderhub.com/intheflesh [verify exact item page]
+
+Other free sources behind RenderHub (no daily slot): SY 200 Free Morphs Genesis 8 (Sickleyield, DeviantArt/ShareCG), SY Free Morphs Merchant Resource G9 (DeviantArt), Renderosity freestuff: Hair Starter Pack, Capes and Cloaks dForce G8F, Dress A for G9, Pajamas for G9, dForce French Twist Hair G8F, CRP Standing Cute Poses. Verify FREE + default-capable on page before claiming.
+Paid, NOT queued (free only): ITF Dev Kit G9 Vol 2 $20, Sonsy 2023 G9, Auto Gravity bundle $31.50, MakeupArtist $30.

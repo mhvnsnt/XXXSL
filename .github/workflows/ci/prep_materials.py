@@ -1485,6 +1485,74 @@ def visible_outfit_stack_plan(objects):
             "delete": delete}
 
 
+def visible_family_stack_plan(objects):
+    """Pure (FIX 101): Lara solo #64 -- 30 outfit families
+    ('Lara Croft <Family> - <piece>') ALL hide_render=False
+    stacked: noise, extra sleeves/arms, hood+poncho pile.
+    Maker ships a toggle wardrobe; prep only handled
+    hidden alternates (FIX 85) and bikini stacks (FIX 70),
+    so 245 outfit meshes rendered as 'default'. When >=8
+    visible dash families (>=3 faced materialed meshes
+    each, >=40 total) stack, ONE family is the fitted
+    default shown (bikini > default > adventurer >
+    henley > tanktop preference, else first sorted);
+    every other family is PRESERVED selectable wardrobe
+    alternate default-off, never deleted (FIX 92).
+    Hair/body/skin/face/eye/teeth/lash/brow/tear exempt.
+    Returns {families, keeper_family, keeper, delete}
+    (delete = alternates to tag) or None."""
+    exempt_re = re.compile(
+        r"hair|body|\bskin\b|face|eye|teeth|tongue|lash|brow|"
+        r"tear", re.I)
+    fams = {}
+    for o in objects or []:
+        name = str(o.get("name") or "")
+        if o.get("hide_render") or not o.get("faces"):
+            continue
+        if not any(o.get("slots") or []):
+            continue
+        if " - " not in name or exempt_re.search(name):
+            continue
+        fam = name.split(" - ")[0].strip()
+        fams.setdefault(fam, []).append(name)
+    fams = {f: sorted(n) for f, n in fams.items()
+            if len(n) >= 3}
+    if len(fams) < 8 or \
+            sum(len(n) for n in fams.values()) < 40:
+        return None
+    keep = None
+    for pref in ("bikini", "default", "adventurer",
+                 "henley", "tanktop"):
+        hits = sorted(f for f in fams
+                      if pref in f.lower())
+        if hits:
+            keep = hits[0]
+            break
+    if keep is None:
+        keep = sorted(fams)[0]
+    # Keeper-family trailing duplicates (Holster 1..4 all
+    # visible) -> #1 default, rest alternate.
+    keeper, extra = [], []
+    seen = set()
+    for n in fams[keep]:
+        m = re.match(r"^(.+?)[ _](\d+)$", n)
+        if m and int(m.group(2)) > 1 and \
+                m.group(1).lower() in seen:
+            extra.append(n)
+        else:
+            keeper.append(n)
+            if m:
+                seen.add(m.group(1).lower())
+    delete = sorted([n for f, names in fams.items()
+                     if f != keep for n in names] + extra)
+    if not delete:
+        return None
+    return {"families": sorted(fams),
+            "keeper_family": keep,
+            "keeper": keeper,
+            "delete": delete}
+
+
 def giant_variant_plan(objects, pack_present=None):
     """Pure (FIX 48/49): Widowmaker solo #25 -- giant grey
     arms/hands (rig control shapes exported at huge scale),
@@ -1834,10 +1902,15 @@ def footwear_origin_plan(objects, foot_xs=None):
                              key=lambda d: d["name"])}
 
 
-def remaining_hair_violations(object_names, plan):
-    """Pure (FIX 20): after deletion exactly the keeper of
-    each duplicate stem may remain. Returns loud strings."""
-    names = list(object_names)
+def remaining_hair_violations(object_names, plan,
+                              alternate_names=()):
+    """Pure (FIX 20/101): exactly the keeper of each
+    duplicate stem may RENDER; non-keepers preserved as
+    wardrobe alternates (FIX 101, tagged default-off)
+    may remain in the package. Untagged non-keeper
+    remaining = violation. Returns loud strings."""
+    names = [n for n in object_names
+             if n not in set(alternate_names)]
     out = []
     for item in plan:
         # FIX 37 merged groups: keeper present, every
@@ -6845,32 +6918,25 @@ def main(argv):
               % (item["stem"], item["keeper"],
                  [item["keeper"]] + item["delete"],
                  item["delete"]))
+    # FIX 101: hair variants preserved as selectable
+    # wardrobe alternates default-off (FIX 92 rule),
+    # never deleted; keeper renders.
+    _hair_alternates = []
     for item in hair_plan:
+        _hair_alternates.extend(
+            _preserve_alternates(item["delete"],
+                                 "hair-variant"))
         for name in item["delete"]:
-            ob = bpy.data.objects[name]
-            children = [c.name for c in ob.children]
-            for child in list(ob.children):
-                mw = child.matrix_world.copy()
-                child.parent = None
-                child.matrix_world = mw
-            try:
-                ob.data.use_fake_user = True
-            except Exception:  # noqa: BLE001
-                pass
-            bpy.data.objects.remove(ob, do_unlink=True)
             report["hair_variants"].append({
                 "stem": item["stem"], "keeper": item["keeper"],
-                "deleted_object": name,
-                "children_reparented": children})
-            print("PREP-HAIR %s: keeper %r; %r object DELETED "
-                  "from working copy (mesh datablock kept, "
-                  "fake user; children reparented %s; source "
-                  "untouched; FIX 20)"
-                  % (item["stem"], item["keeper"], name,
-                     children))
+                "wardrobe_alternate": name})
+            print("PREP-HAIR101 %s: keeper %r; %r preserved "
+                  "wardrobe alternate default-off "
+                  "(FIX 101)" % (item["stem"],
+                                 item["keeper"], name))
     report["hair_failures"] = remaining_hair_violations(
         [ob.name for ob in bpy.data.objects if ob.type == "MESH"],
-        hair_plan)
+        hair_plan, _hair_alternates)
     for msg in report["hair_failures"]:
         print("PREP-HAIR FAIL: " + msg)
     # FIX 56: accessories of deleted hair variants
@@ -6952,6 +7018,29 @@ def main(argv):
                  stack_plan["keeper_family"],
                  stack_plan["delete"]))
         _preserve_alternates(stack_plan["delete"],
+                             "visible-family-stack")
+    # FIX 101: dash-family wardrobe stack (Lara 30
+    # families all visible) -> one fitted default family,
+    # rest preserved selectable default-off.
+    family_plan = visible_family_stack_plan(
+        [{"name": ob.name,
+          "hide_render": bool(ob.hide_render),
+          "faces": len(ob.data.polygons),
+          "slots": [getattr(sl.material, "name", None)
+                    for sl in ob.material_slots]}
+         for ob in bpy.data.objects if ob.type == "MESH"])
+    report["visible_family_stack"] = family_plan
+    if family_plan:
+        print("PREP-FAMILY101 census families=%d keeper=%r "
+              "keeper_meshes=%d alternates=%d (FIX 101)"
+              % (len(family_plan["families"]),
+                 family_plan["keeper_family"],
+                 len(family_plan["keeper"]),
+                 len(family_plan["delete"])))
+        for name in family_plan["keeper"]:
+            _tag_wardrobe(name, "default",
+                          "visible-family-keeper")
+        _preserve_alternates(family_plan["delete"],
                              "visible-family-stack")
     # FIX 80/92: hidden wardrobe pack (Tifa: 50 hidden
     # outfit meshes / 16 families, no visible outfit) ->

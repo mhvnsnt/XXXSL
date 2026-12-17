@@ -146,7 +146,8 @@ jobs:
           fi
           python3 .github/workflows/ci/chunk_glb.py \
             "work/downloads/$PACK_NAME" "$DEST" "downloads/$PACK_NAME"
-          ls -la "$DEST" | head -n 20
+          echo "chunk files: $(find "$DEST" -maxdepth 1 -type f | wc -l)"
+          ls "$DEST"
 
       - name: Upload log artifact (always)
         if: always()

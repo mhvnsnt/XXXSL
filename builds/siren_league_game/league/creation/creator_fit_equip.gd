@@ -16,6 +16,8 @@ var registry: Dictionary = {}
 var equipped: Dictionary = {}  # slot -> {id, fit, node, hide_node}
 var body_meshes: Array = []    # original body MeshInstance3D list
 var body_mats: Array = []      # their materials, copied onto hide mesh
+var body_mat_by_name: Dictionary = {}  # name -> material (index copy broke
+                                       # when a hide slot emptied: white patch)
 
 func setup(p_holder: Node3D, p_inst: Node3D, p_skel: Skeleton3D,
 		p_girl: String, registry_path: String) -> void:
@@ -28,6 +30,9 @@ func setup(p_holder: Node3D, p_inst: Node3D, p_skel: Skeleton3D,
 		for si in mi.mesh.get_surface_count():
 			mats.append(mi.get_active_material(si))
 		body_mats.append(mats)
+		for m in mats:
+			if m != null and m.resource_name != "":
+				body_mat_by_name[m.resource_name] = m
 
 func _find_body(node: Node) -> void:
 	if node is MeshInstance3D:
@@ -81,7 +86,14 @@ func _refresh_hide() -> void:
 	var slots: Array = equipped.keys(); slots.sort()
 	var key := "+".join(slots)
 	var unions: Dictionary = registry.get("body_hide_unions", {})
-	var path := String(unions.get(girl + ":" + key, ""))
+	var path := ""
+	# cut-aware union: equipped top/bottom items carry their own cut union
+	var ukey := "union_" + key.replace("+", "_")
+	for slot in slots:
+		var cand := String(equipped[slot].item.get(ukey, ""))
+		if cand != "": path = cand
+	if path == "":
+		path = String(unions.get(girl + ":" + key, ""))
 	if path == "" and equipped.size() == 1:
 		path = String(equipped[slots[0]].item.get("body_hide_glb", ""))
 	if path == "":
@@ -97,10 +109,23 @@ func _refresh_hide() -> void:
 func _apply_body_mats(hide_node: Node) -> void:
 	var meshes: Array = []; _find_meshes(hide_node, meshes)
 	for mi in meshes:
-		# copy her own body materials by surface index; no invented skin
+		# copy her own body materials BY NAME (hide GLBs keep original
+		# material names; surface-index copy shifted when a slot emptied
+		# and painted the butt white). Index fallback only if unnamed.
 		var src: Array = body_mats[0] if body_mats.size() > 0 else []
 		for si in mi.mesh.get_surface_count():
-			if si < src.size() and src[si] != null:
+			var cur: Material = mi.get_active_material(si)
+			var nm: String = cur.resource_name if cur != null else ""
+			# glTF import may suffix duplicates; strip trailing _<n>
+			var base: String = nm
+			var us: int = base.rfind("_")
+			if us > 0 and base.substr(us + 1).is_valid_int():
+				base = base.substr(0, us)
+			if body_mat_by_name.has(nm):
+				mi.set_surface_override_material(si, body_mat_by_name[nm])
+			elif body_mat_by_name.has(base):
+				mi.set_surface_override_material(si, body_mat_by_name[base])
+			elif si < src.size() and src[si] != null:
 				mi.set_surface_override_material(si, src[si])
 
 func remove(slot: String) -> void:

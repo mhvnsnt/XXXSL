@@ -1,24 +1,85 @@
 {
- "system": "permanent fit pipeline + creator equip + body-hide union (Dec 16 fix list)",
+ "system": "Eirie cuts CLEAN Dec 17: full-coverage saved labeled DEFAULT first, Pond-clean sparse cuts selectable; Dani/Lilith items preserved from fix-list registry",
  "creator_slots": {
   "top": {
    "label": "Top",
    "items": [
     {
-     "id": "eirie_torso_top",
+     "id": "eirie_full_coverage_top",
      "girl": "eirie",
-     "garment": "torso_top",
-     "fit": "DEFAULT BASE FIT",
-     "glb": "res://models/eirie_torso_top_fitted.glb",
-     "body_hide_glb": "res://models/eirie_torso_top_body_hide.glb"
+     "garment": "full_coverage_top",
+     "cut": "full_coverage",
+     "fit": "DEFAULT BASE FIT \u2014 FULL-COVERAGE CUT (saved as-is)",
+     "glb": "res://models/eirie_full_coverage_top_fitted.glb",
+     "body_hide_glb": "res://models/eirie_full_coverage_top_body_hide.glb",
+     "union_bottom_top": "res://models/eirie_full_coverage_hide_bottom_top.glb",
+     "union_bottom_socks_top": "res://models/eirie_full_coverage_hide_bottom_socks_top.glb"
     },
     {
      "id": "eirie_torso_top_sexy_loose_glitch_variant",
      "girl": "eirie",
      "garment": "torso_top",
+     "cut": "full_coverage",
      "fit": "SEXY LOOSE / GLITCH WEARING DEFAULT (labeled variant)",
-     "glb": "res://models/eirie_torso_top_fitted.glb",
-     "body_hide_glb": "res://models/eirie_torso_top_body_hide.glb"
+     "glb": "res://models/eirie_full_coverage_top_fitted.glb",
+     "body_hide_glb": "res://models/eirie_full_coverage_top_body_hide.glb",
+     "union_bottom_top": "res://models/eirie_full_coverage_hide_bottom_top.glb",
+     "union_bottom_socks_top": "res://models/eirie_full_coverage_hide_bottom_socks_top.glb"
+    },
+    {
+     "id": "eirie_pond_sparse_triangle_top",
+     "girl": "eirie",
+     "garment": "pond_sparse_triangle_top",
+     "cut": "pond_sparse_triangle",
+     "fit": "POND SPARSE TRIANGLE + HIGH-V THONG (sparse cut)",
+     "glb": "res://models/eirie_pond_sparse_triangle_top_fitted.glb",
+     "body_hide_glb": "res://models/eirie_pond_sparse_triangle_top_body_hide.glb",
+     "union_bottom_top": "res://models/eirie_pond_sparse_triangle_hide_bottom_top.glb",
+     "union_bottom_socks_top": "res://models/eirie_pond_sparse_triangle_hide_bottom_socks_top.glb"
+    },
+    {
+     "id": "eirie_micro_string_top",
+     "girl": "eirie",
+     "garment": "micro_string_top",
+     "cut": "micro_string",
+     "fit": "MICRO TRIANGLE + TIE-SIDE CHEEKY (sparse cut)",
+     "glb": "res://models/eirie_micro_string_top_fitted.glb",
+     "body_hide_glb": "res://models/eirie_micro_string_top_body_hide.glb",
+     "union_bottom_top": "res://models/eirie_micro_string_hide_bottom_top.glb",
+     "union_bottom_socks_top": "res://models/eirie_micro_string_hide_bottom_socks_top.glb"
+    },
+    {
+     "id": "eirie_bandeau_tanga_top",
+     "girl": "eirie",
+     "garment": "bandeau_tanga_top",
+     "cut": "bandeau_tanga",
+     "fit": "BANDEAU + TANGA (sparse cut)",
+     "glb": "res://models/eirie_bandeau_tanga_top_fitted.glb",
+     "body_hide_glb": "res://models/eirie_bandeau_tanga_top_body_hide.glb",
+     "union_bottom_top": "res://models/eirie_bandeau_tanga_hide_bottom_top.glb",
+     "union_bottom_socks_top": "res://models/eirie_bandeau_tanga_hide_bottom_socks_top.glb"
+    },
+    {
+     "id": "eirie_halter_gstring_top",
+     "girl": "eirie",
+     "garment": "halter_gstring_top",
+     "cut": "halter_gstring",
+     "fit": "HALTER SCOOP + G-STRING (sparse cut)",
+     "glb": "res://models/eirie_halter_gstring_top_fitted.glb",
+     "body_hide_glb": "res://models/eirie_halter_gstring_top_body_hide.glb",
+     "union_bottom_top": "res://models/eirie_halter_gstring_hide_bottom_top.glb",
+     "union_bottom_socks_top": "res://models/eirie_halter_gstring_hide_bottom_socks_top.glb"
+    },
+    {
+     "id": "eirie_teardrop_brazilian_top",
+     "girl": "eirie",
+     "garment": "teardrop_brazilian_top",
+     "cut": "teardrop_brazilian",
+     "fit": "TEARDROP + BRAZILIAN (sparse cut)",
+     "glb": "res://models/eirie_teardrop_brazilian_top_fitted.glb",
+     "body_hide_glb": "res://models/eirie_teardrop_brazilian_top_body_hide.glb",
+     "union_bottom_top": "res://models/eirie_teardrop_brazilian_hide_bottom_top.glb",
+     "union_bottom_socks_top": "res://models/eirie_teardrop_brazilian_hide_bottom_socks_top.glb"
     },
     {
      "id": "dani_torso_top",
@@ -42,12 +103,70 @@
    "label": "Bottom",
    "items": [
     {
-     "id": "eirie_torso_bottom",
+     "id": "eirie_full_coverage_bottom",
      "girl": "eirie",
-     "garment": "torso_bottom",
-     "fit": "DEFAULT BASE FIT",
-     "glb": "res://models/eirie_torso_bottom_fitted.glb",
-     "body_hide_glb": "res://models/eirie_torso_bottom_body_hide.glb"
+     "garment": "full_coverage_bottom",
+     "cut": "full_coverage",
+     "fit": "DEFAULT BASE FIT \u2014 FULL-COVERAGE CUT (saved as-is)",
+     "glb": "res://models/eirie_full_coverage_bottom_fitted.glb",
+     "body_hide_glb": "res://models/eirie_full_coverage_bottom_body_hide.glb",
+     "union_bottom_top": "res://models/eirie_full_coverage_hide_bottom_top.glb",
+     "union_bottom_socks_top": "res://models/eirie_full_coverage_hide_bottom_socks_top.glb"
+    },
+    {
+     "id": "eirie_pond_sparse_triangle_bottom",
+     "girl": "eirie",
+     "garment": "pond_sparse_triangle_bottom",
+     "cut": "pond_sparse_triangle",
+     "fit": "POND SPARSE TRIANGLE + HIGH-V THONG (sparse cut)",
+     "glb": "res://models/eirie_pond_sparse_triangle_bottom_fitted.glb",
+     "body_hide_glb": "res://models/eirie_pond_sparse_triangle_bottom_body_hide.glb",
+     "union_bottom_top": "res://models/eirie_pond_sparse_triangle_hide_bottom_top.glb",
+     "union_bottom_socks_top": "res://models/eirie_pond_sparse_triangle_hide_bottom_socks_top.glb"
+    },
+    {
+     "id": "eirie_micro_string_bottom",
+     "girl": "eirie",
+     "garment": "micro_string_bottom",
+     "cut": "micro_string",
+     "fit": "MICRO TRIANGLE + TIE-SIDE CHEEKY (sparse cut)",
+     "glb": "res://models/eirie_micro_string_bottom_fitted.glb",
+     "body_hide_glb": "res://models/eirie_micro_string_bottom_body_hide.glb",
+     "union_bottom_top": "res://models/eirie_micro_string_hide_bottom_top.glb",
+     "union_bottom_socks_top": "res://models/eirie_micro_string_hide_bottom_socks_top.glb"
+    },
+    {
+     "id": "eirie_bandeau_tanga_bottom",
+     "girl": "eirie",
+     "garment": "bandeau_tanga_bottom",
+     "cut": "bandeau_tanga",
+     "fit": "BANDEAU + TANGA (sparse cut)",
+     "glb": "res://models/eirie_bandeau_tanga_bottom_fitted.glb",
+     "body_hide_glb": "res://models/eirie_bandeau_tanga_bottom_body_hide.glb",
+     "union_bottom_top": "res://models/eirie_bandeau_tanga_hide_bottom_top.glb",
+     "union_bottom_socks_top": "res://models/eirie_bandeau_tanga_hide_bottom_socks_top.glb"
+    },
+    {
+     "id": "eirie_halter_gstring_bottom",
+     "girl": "eirie",
+     "garment": "halter_gstring_bottom",
+     "cut": "halter_gstring",
+     "fit": "HALTER SCOOP + G-STRING (sparse cut)",
+     "glb": "res://models/eirie_halter_gstring_bottom_fitted.glb",
+     "body_hide_glb": "res://models/eirie_halter_gstring_bottom_body_hide.glb",
+     "union_bottom_top": "res://models/eirie_halter_gstring_hide_bottom_top.glb",
+     "union_bottom_socks_top": "res://models/eirie_halter_gstring_hide_bottom_socks_top.glb"
+    },
+    {
+     "id": "eirie_teardrop_brazilian_bottom",
+     "girl": "eirie",
+     "garment": "teardrop_brazilian_bottom",
+     "cut": "teardrop_brazilian",
+     "fit": "TEARDROP + BRAZILIAN (sparse cut)",
+     "glb": "res://models/eirie_teardrop_brazilian_bottom_fitted.glb",
+     "body_hide_glb": "res://models/eirie_teardrop_brazilian_bottom_body_hide.glb",
+     "union_bottom_top": "res://models/eirie_teardrop_brazilian_hide_bottom_top.glb",
+     "union_bottom_socks_top": "res://models/eirie_teardrop_brazilian_hide_bottom_socks_top.glb"
     },
     {
      "id": "dani_torso_bottom",
@@ -98,8 +217,8 @@
   }
  },
  "body_hide_unions": {
-  "eirie:bottom+top": "res://models/eirie_hide_bottom_top.glb",
-  "eirie:bottom+socks+top": "res://models/eirie_hide_bottom_socks_top.glb",
+  "eirie:bottom+top": "res://models/eirie_full_coverage_hide_bottom_top.glb",
+  "eirie:bottom+socks+top": "res://models/eirie_full_coverage_hide_bottom_socks_top.glb",
   "eirie:socks+top": "res://models/eirie_hide_socks_top.glb",
   "dani:bottom+top": "res://models/dani_hide_bottom_top.glb",
   "dani:bottom+socks+top": "res://models/dani_hide_bottom_socks_top.glb",

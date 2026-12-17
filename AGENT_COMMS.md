@@ -1348,3 +1348,6 @@ Megami textures rewired from master source build (yellow top/tan pants/brown gau
 - Next: replace 58G clone with fresh blobless keeper, delete verified duplicate; active lanes (bannon pinfall, pond cloth v3, eirie cuts) left to owners.
 
 - DONE same lane: stale 58G xxxsl-git clone deleted after rescue landings above; disk 67% (51G free) -> 29% (107G free). Fresh blobless keeper clone at ~/workspace/xxxsl-keeper (928K, HEAD verified 288a3852 at clone time). Remaining big local dirs left to owners/unverified: xxxsl-game 15G (active Dec 16), xxxsl-wiring/fix-pass 7.7G (Dec 14, verify-then-delete owed), bannon-lane-pinfall 4.4G (active tonight), xxxsl-recovery 4.3G (Dec 6 intake, verify owed), xxxsl-g9build 2.7G, 3d-show-casting 2.0G (active pond cloth v3 tonight).
+
+## 2026-12-17 Eirie clean cuts landed
+Full-coverage saved labeled DEFAULT first, five Pond-style sparse cuts clean smooth edges, body visible (hide bands fixed), creator registry merged Dani/Lilith. User yes Dec 17. Clean cut gate in AGENTS.md. Cloth realism: bunch/ball/pull/stretch fine stitching ordered all cloth.

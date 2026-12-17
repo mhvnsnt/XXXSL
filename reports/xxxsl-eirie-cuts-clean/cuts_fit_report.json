@@ -1,0 +1,310 @@
+{
+ "method": "parametric smooth patches + ribbon straps projected to own morphed surface, solidify 3mm, smooth shading (Pond clean)",
+ "landmarks": {
+  "breast_x": 0.108,
+  "breast_z": 1.295
+ },
+ "cuts": {
+  "pond_sparse_triangle": {
+   "label": "POND SPARSE TRIANGLE + HIGH-V THONG",
+   "color": [
+    0.92,
+    0.25,
+    0.55
+   ],
+   "top": {
+    "file": "models/eirie_pond_sparse_triangle_top_fitted.glb",
+    "bytes": 1516484,
+    "verts": 22758,
+    "faces": 22744,
+    "sha256": "a7970fca9227689aa6990bee135afe6800e1bb37f06ce8760456d4daac6f97ea"
+   },
+   "bottom": {
+    "file": "models/eirie_pond_sparse_triangle_bottom_fitted.glb",
+    "bytes": 697916,
+    "verts": 9968,
+    "faces": 9954,
+    "sha256": "fd08a4b456722851ab941202ebfb783b9ba9418b221dead13cb017c0b50a27e9"
+   },
+   "top_hide": {
+    "file": "models/eirie_pond_sparse_triangle_top_body_hide.glb",
+    "bytes": 1229168,
+    "verts": 18398,
+    "faces": 32736,
+    "sha256": "0640832e912a749f2935ae967f81d55f358a9bdc3fae052bc0e3e0d65ad0402b"
+   },
+   "bottom_hide": {
+    "file": "models/eirie_pond_sparse_triangle_bottom_body_hide.glb",
+    "bytes": 1229172,
+    "verts": 18398,
+    "faces": 32736,
+    "sha256": "2685f5bcb06075670639f23d32d3bc02a48641e0b9faed2430487a2701727847"
+   },
+   "union_bottom_top": {
+    "file": "models/eirie_pond_sparse_triangle_hide_bottom_top.glb",
+    "bytes": 1229172,
+    "verts": 18398,
+    "faces": 32736,
+    "sha256": "3f7b9985e4907a8bb5ed6bdbd9eb943e99c4dff82a07e1d7f83319cd6a964573"
+   },
+   "union_bottom_socks_top": {
+    "file": "models/eirie_pond_sparse_triangle_hide_bottom_socks_top.glb",
+    "bytes": 1058748,
+    "verts": 18398,
+    "faces": 27876,
+    "sha256": "6402c8e7947a4c32609ffb0217a742de361d7e19a0036774d7c754e63ef3d334"
+   }
+  },
+  "micro_string": {
+   "label": "MICRO TRIANGLE + TIE-SIDE CHEEKY",
+   "color": [
+    0.85,
+    0.08,
+    0.16
+   ],
+   "top": {
+    "file": "models/eirie_micro_string_top_fitted.glb",
+    "bytes": 1157328,
+    "verts": 17146,
+    "faces": 17134,
+    "sha256": "d57e5960ee4ccca43a25a4361dc7755ac5ceb6ccccb4b8f698fce82ebf35b879"
+   },
+   "bottom": {
+    "file": "models/eirie_micro_string_bottom_fitted.glb",
+    "bytes": 585324,
+    "verts": 8210,
+    "faces": 8190,
+    "sha256": "9f0782d217eea267a4e529efccfe21800ffbf13567f12cb5c91f9ec61cb15d20"
+   },
+   "top_hide": {
+    "file": "models/eirie_micro_string_top_body_hide.glb",
+    "bytes": 1229160,
+    "verts": 18398,
+    "faces": 32736,
+    "sha256": "e05db7c64301f48bfdecf6d16ddb2a6af2298d34fe4743708aa49d266b6c117c"
+   },
+   "bottom_hide": {
+    "file": "models/eirie_micro_string_bottom_body_hide.glb",
+    "bytes": 1229164,
+    "verts": 18398,
+    "faces": 32736,
+    "sha256": "46c34143c2bb888e77af8326b7e3c55f9e80bd19f85bcbcee28c70f71e09a659"
+   },
+   "union_bottom_top": {
+    "file": "models/eirie_micro_string_hide_bottom_top.glb",
+    "bytes": 1229164,
+    "verts": 18398,
+    "faces": 32736,
+    "sha256": "4d043de9b66d6af1d8316ef36917c5749782a5155a9acb0b07619dd15f9ed69c"
+   },
+   "union_bottom_socks_top": {
+    "file": "models/eirie_micro_string_hide_bottom_socks_top.glb",
+    "bytes": 1058740,
+    "verts": 18398,
+    "faces": 27876,
+    "sha256": "8bad608924d1ebe440efb909818310c6dbf71b1dc13f219129295d57a41ba097"
+   }
+  },
+  "bandeau_tanga": {
+   "label": "BANDEAU + TANGA",
+   "color": [
+    0.05,
+    0.65,
+    0.7
+   ],
+   "top": {
+    "file": "models/eirie_bandeau_tanga_top_fitted.glb",
+    "bytes": 1443992,
+    "verts": 24714,
+    "faces": 24716,
+    "sha256": "c648fca686f73cb9b7a51bb70cd1d24d3da7ddc8ea298bfd414392076e9254a0"
+   },
+   "bottom": {
+    "file": "models/eirie_bandeau_tanga_bottom_fitted.glb",
+    "bytes": 524720,
+    "verts": 7262,
+    "faces": 7248,
+    "sha256": "98020843c0fb49b14f5ccb143179668d96abff095da1f340e75a428a4dc961d3"
+   },
+   "top_hide": {
+    "file": "models/eirie_bandeau_tanga_top_body_hide.glb",
+    "bytes": 1229160,
+    "verts": 18398,
+    "faces": 32736,
+    "sha256": "55d53c8bfa8ce10c18d89543adb35bccb3273b1b92734d7efa1413ab6d963030"
+   },
+   "bottom_hide": {
+    "file": "models/eirie_bandeau_tanga_bottom_body_hide.glb",
+    "bytes": 1229164,
+    "verts": 18398,
+    "faces": 32736,
+    "sha256": "d084417781bfd0281fea8947fa1b4ecf0f59d69585879fb9835fdd1500ed04ad"
+   },
+   "union_bottom_top": {
+    "file": "models/eirie_bandeau_tanga_hide_bottom_top.glb",
+    "bytes": 1229164,
+    "verts": 18398,
+    "faces": 32736,
+    "sha256": "bf9c74bf9f4119fb5e9fc69373b0e111884435e06548243430da003408575cf9"
+   },
+   "union_bottom_socks_top": {
+    "file": "models/eirie_bandeau_tanga_hide_bottom_socks_top.glb",
+    "bytes": 1058744,
+    "verts": 18398,
+    "faces": 27876,
+    "sha256": "1ffde7bf905ec2ad5db4206dbf5df528a1a80d942fbe84b876efdae678e93233"
+   }
+  },
+  "halter_gstring": {
+   "label": "HALTER SCOOP + G-STRING",
+   "color": [
+    0.55,
+    0.25,
+    0.9
+   ],
+   "top": {
+    "file": "models/eirie_halter_gstring_top_fitted.glb",
+    "bytes": 1672372,
+    "verts": 25194,
+    "faces": 25180,
+    "sha256": "39bb7c871193937a049a339b82283844e3a220144dbeddbda01b76493b59a590"
+   },
+   "bottom": {
+    "file": "models/eirie_halter_gstring_bottom_fitted.glb",
+    "bytes": 519080,
+    "verts": 7174,
+    "faces": 7160,
+    "sha256": "2f63e953c3fa3d03a88c32001c8d0258e760226da3514fd2bf86fb90b2b85957"
+   },
+   "top_hide": {
+    "file": "models/eirie_halter_gstring_top_body_hide.glb",
+    "bytes": 1229164,
+    "verts": 18398,
+    "faces": 32736,
+    "sha256": "754abab1d5eceab360bf8143a59a865437f3174249dbc532428ba15c7bbd0de5"
+   },
+   "bottom_hide": {
+    "file": "models/eirie_halter_gstring_bottom_body_hide.glb",
+    "bytes": 1229164,
+    "verts": 18398,
+    "faces": 32736,
+    "sha256": "72f11962efb4733e10a3abf40e165cce0c5900a0d174f4a221031b330ee3cf8f"
+   },
+   "union_bottom_top": {
+    "file": "models/eirie_halter_gstring_hide_bottom_top.glb",
+    "bytes": 1229164,
+    "verts": 18398,
+    "faces": 32736,
+    "sha256": "fa2c9a600cf77a000c57a8f42cc5414300bb15215bb31ad20304233ba2c5f711"
+   },
+   "union_bottom_socks_top": {
+    "file": "models/eirie_halter_gstring_hide_bottom_socks_top.glb",
+    "bytes": 1058744,
+    "verts": 18398,
+    "faces": 27876,
+    "sha256": "6d245d6b1d21ba1e9869702e63999e29b61158695dc5720a8f4ff58341cb87e8"
+   }
+  },
+  "teardrop_brazilian": {
+   "label": "TEARDROP + BRAZILIAN",
+   "color": [
+    0.95,
+    0.7,
+    0.12
+   ],
+   "top": {
+    "file": "models/eirie_teardrop_brazilian_top_fitted.glb",
+    "bytes": 1457228,
+    "verts": 21832,
+    "faces": 21818,
+    "sha256": "9b2808b68f2f8f7d4a66189a65d0cdc4e956c846b6ce2c15e5741103e6696ed2"
+   },
+   "bottom": {
+    "file": "models/eirie_teardrop_brazilian_bottom_fitted.glb",
+    "bytes": 590916,
+    "verts": 8296,
+    "faces": 8282,
+    "sha256": "8836619dd52b65790a87c6d1a55f865693202b74a4ff38398e3ac8c21c9db809"
+   },
+   "top_hide": {
+    "file": "models/eirie_teardrop_brazilian_top_body_hide.glb",
+    "bytes": 1229168,
+    "verts": 18398,
+    "faces": 32736,
+    "sha256": "ba490d7ad0fea68dfd3e54a2718b97c8c71e604b75d8564db28df8ec1aa93fa3"
+   },
+   "bottom_hide": {
+    "file": "models/eirie_teardrop_brazilian_bottom_body_hide.glb",
+    "bytes": 1229168,
+    "verts": 18398,
+    "faces": 32736,
+    "sha256": "8ce6a97a2a764b2e7c7592901a16c15b04d6d3560823dc19d6d40d0127fa0d39"
+   },
+   "union_bottom_top": {
+    "file": "models/eirie_teardrop_brazilian_hide_bottom_top.glb",
+    "bytes": 1229168,
+    "verts": 18398,
+    "faces": 32736,
+    "sha256": "8480424696d0d11db16a2cef9e7e80968fa4b629d13e0423fda90106b1e312a3"
+   },
+   "union_bottom_socks_top": {
+    "file": "models/eirie_teardrop_brazilian_hide_bottom_socks_top.glb",
+    "bytes": 1058748,
+    "verts": 18398,
+    "faces": 27876,
+    "sha256": "2d7e6496d4f9d0ffbeb93242e4d0aaea40833b1c606242ed3a1a5ad96d3a1d2f"
+   }
+  }
+ },
+ "full_coverage": {
+  "top": {
+   "file": "models/eirie_full_coverage_top_body_hide.glb",
+   "bytes": 1146628,
+   "verts": 18398,
+   "faces": 30103,
+   "sha256": "fe31ddf0702e043e9a00413169effe445c534c61e5289ee21dc9cbd6751eb5d5"
+  },
+  "bottom": {
+   "file": "models/eirie_full_coverage_bottom_body_hide.glb",
+   "bytes": 1181796,
+   "verts": 18398,
+   "faces": 31231,
+   "sha256": "d6d7e0c83c5925922b32bfd456df3ffdb6f50a9663cb8304e65ffe6351033b90"
+  },
+  "union_bottom_top": {
+   "file": "models/eirie_full_coverage_hide_bottom_top.glb",
+   "bytes": 1099560,
+   "verts": 18398,
+   "faces": 28598,
+   "sha256": "0e7738ba0bce9109888deb9f0bf156ca0ae6af2918955b4260e4cdf47719ce43"
+  },
+  "union_bottom_socks_top": {
+   "file": "models/eirie_full_coverage_hide_bottom_socks_top.glb",
+   "bytes": 929180,
+   "verts": 18398,
+   "faces": 23738,
+   "sha256": "24f60216bbc19701e68c56f5ba8e6c731c0b44e908a0be672d5747ed3ef854d0"
+  },
+  "socks_top": {
+   "file": "models/eirie_hide_socks_top.glb",
+   "bytes": 976208,
+   "verts": 18398,
+   "faces": 25243,
+   "sha256": "f5b0cb1a6d3817602445942fe275f533e8e2ebe754e39785f49804c228fa2bd6"
+  },
+  "bottom_top": {
+   "file": "models/eirie_hide_bottom_top.glb",
+   "bytes": 1099548,
+   "verts": 18398,
+   "faces": 28598,
+   "sha256": "d612c147e68a05df98f4bcacc83792ae3d887ce2f8edb6eeffdd695e1cae8572"
+  },
+  "bottom_socks_top": {
+   "file": "models/eirie_hide_bottom_socks_top.glb",
+   "bytes": 929164,
+   "verts": 18398,
+   "faces": 23738,
+   "sha256": "0c5ae32d3eeaf59503e41bc3edaef050cb77d566ff325d7314ce335b781fe37b"
+  }
+ }
+}

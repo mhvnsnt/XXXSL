@@ -184,7 +184,9 @@ def grey_material_names(materials):
 def duplicate_hair_nodes(g):
     """FIX 20: duplicate hair variant mesh nodes by stem
     ('Shadowheart Hair' / 'Shadowheart Hair - Default').
-    Exactly one per stem may export (solo #6 both did)."""
+    Exactly one per stem may RENDER (solo #6 both did).
+    FIX 101: wardrobe alternates stamped visible=false
+    are preserved selectable, not duplicates."""
     import re as _re
     groups = {}
     for n in g.get('nodes', []):
@@ -192,6 +194,13 @@ def duplicate_hair_nodes(g):
             continue
         name = n.get('name') or ''
         if 'hair' not in name.lower():
+            continue
+        _vis = ((n.get('extensions') or {}).get(
+            'KHR_node_visibility') or {}).get('visible')
+        _ward = (n.get('extras') or {}).get(
+            'xxxsl_wardrobe') or {}
+        if _vis is False or \
+                _ward.get('role') == 'alternate':
             continue
         stem = _re.sub(r'\s*[-_]\s*default\s*$', '', name,
                        flags=_re.I)

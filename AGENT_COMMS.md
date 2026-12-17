@@ -1410,3 +1410,17 @@ creator_pilot_eirie_implants_g9.glb (39.4MB, local only, quota).
 Mapping error mean 2.9-3.3cm aligned space; variant 05 extreme by pack
 design (16.5cm delta), smooth, named. Front+side pictures per variant in
 reports/genesis-fix-2026-12-17/. Board overall ~45%, models in game ~4%.
+
+## 2026-12-17 cloth v5 (attachment + pants-down + anti-clip)
+User v4 verdict: pants clipping, takeoff through body, top/hair/pants
+floating world-space not attached. Root cause: sim world positions
+skinned again in renderer (double transform) + no animated base layer.
+v5: bone poses dumped, exact-weights skinned base layer drives XPBD
+cloth, animated body collision, rendered unskinned; attach median
+3.3-4.8mm. Collision push along body normal (was inward): shell inside
+pants 394->1, top 212->0. Pants pulled DOWN hips/thighs/knees/ankles/
+off feet, top up/off, redress, walk. Proof reports/xxxsl-cloth-realism-v5-2026-12-17/
+(video 32.8s + captures + code + report). Defects: jagged waistband
+edge, thigh fragment line, shin clip at knee bunch, strain spike mid
+pull-down, hair bald at back, sphere hand, CPU sim not realtime.
+Board unchanged ~45%.

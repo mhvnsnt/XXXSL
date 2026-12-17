@@ -1384,3 +1384,29 @@ Queue 58-79 added to RENDERHUB_QUEUE.md (dev kits, morphs, expressions, characte
 
 ## 2026-12-17 Eirie dial showcase + dial queue 80-172
 Fitness sweep video + steps, Ginzyu/Samantha/Fake Boobs/Butts, combos, 9 hair colours, 7 skin tints + 5 texture sets shot in Godot eye-checked, landed reports/eirie-dial-showcase-2026-12-17/. 93 free dial/complement packs queued 80-172 (hair length/curl/colour, skin tone, nails/lashes/eyes, niche mapped to libraries, complements), same-day wiring rule in queue. Zero claimed (cap spent/gated), board ~45%/~4%.
+
+## Dec 17, 2026 evening — AC breast direction fix + implants on Eirie (user verdict 16:23 CST)
+
+## Fix Dec 17, 2026 evening — AC breast animation direction + implants on Eirie
+
+User verdict 16:23 CST: AC proof animated breasts the wrong direction.
+Root cause: driver set bare Quaternion(Vector3.RIGHT, deg) as absolute
+bone pose rotation, discarding pectoral rest orientation (breasts collapsed
+into chest even at 0 deg; centroid ~30cm up/back). Fixed driver, proven
+from Genesis8Female.dsf axes (GLB bone-local X = -DAZ X):
+rest_q * Quaternion(Vector3.RIGHT, deg_to_rad(-deg)), same sign both sides.
+DAZ rotation/x positive = drop (+8.55 deg peak, 28mm), negative = lift
+(-9.31 deg, 31mm), lateral <=2.4mm. Corrected spec:
+builds/siren_league_game/league/data/genesis_packs/ac_breast_animation.json;
+proof reports/genesis-fix-2026-12-17/ (front+side video, red hair).
+Warning: grep other drivers for bare set_bone_pose_rotation deltas.
+
+Breast Implants G9 (matteoio) all 7 variants BREAST IMPLANT 00-06
+(06 source modifier id IMPLANTS; no 8th variant) transferred onto Eirie
+(G8 pilot, tpl_body_eirie+tpl_face_nanami) as creator dials, group
+"Breast Implants G9 on Eirie" in player_creator.json; injector
+builds/siren_league_game/league/tools/inject_implants_eirie.py regenerates
+creator_pilot_eirie_implants_g9.glb (39.4MB, local only, quota).
+Mapping error mean 2.9-3.3cm aligned space; variant 05 extreme by pack
+design (16.5cm delta), smooth, named. Front+side pictures per variant in
+reports/genesis-fix-2026-12-17/. Board overall ~45%, models in game ~4%.

@@ -14,7 +14,21 @@
   "parent": "/data/Daz%203D/Genesis%208/Female/Genesis8Female.dsf#Genesis8Female",
   "generation": "Genesis 8 / 8.1 Female"
  },
- "method": "No vertex deltas. One dial 0..1 drives lPectoral/rPectoral rotation/x (degrees) through ERC TCB spline formulas; points below are the exact push [dial, degrees, tension, continuity, bias] values from the DSF. Animate dial 0->1 (loop) for one bounce cycle; interpolate with TCB spline (tcb all zero in file = default Kochanek-Bartels) or monotone/cubic interpolation of the points.",
+ "status": "FIXED driver (Dec 17 fix lane A) \u2014 supersedes bare Quaternion(Vector3.RIGHT, deg) pose in shoot_genesis_packs.gd",
+ "driver": {
+  "bones": [
+   "lPectoral",
+   "rPectoral"
+  ],
+  "apply_to": "every Skeleton3D in the imported GLB that has these bones (body, eyelashes, hair). Do not drive the zero-weight lPectoral(drv)/rPectoral(drv) duplicates.",
+  "formula_godot": "skeleton.set_bone_pose_rotation(bi, rest_q * Quaternion(Vector3.RIGHT, deg_to_rad(-deg)))  where rest_q = skeleton.get_bone_rest(bi).basis.get_rotation_quaternion() captured once",
+  "axis": "GLB/Godot bone-local +X, angle = -deg (equivalently rotation about bone-local -X by +deg)",
+  "sign": "DAZ rotation/x positive = breasts DROP; negative = LIFT. Peak +8.55 deg = drop ~28 mm centroid; peak -9.31 deg = lift ~31 mm centroid (Eirie tpl dials, w>0.3 verts).",
+  "left_right": "same sign both sides, no mirroring (source l/r curves near-identical; both DAZ pectoral local X axes point +X-ish in world)",
+  "composition": "compose on rest (rest * delta). NEVER set pose rotation to the bare delta: Godot 4 set_bone_pose_rotation is the absolute local rotation, so a bare small quaternion destroys the rest orientation (old proof: ~30 cm centroid error even at 0 deg).",
+  "axis_evidence": "Genesis8Female.dsf lPectoral orientation (-8.844, +21.098, -0.007) deg => DAZ local axes X=(0.933,0,-0.360) Y=(-0.055,0.988,-0.143) Z=(0.356,0.154,0.922) (Z = center->end direction). GLB rest axes X=(-0.933,0,0.360) Y=(0.356,0.154,0.922) Z=(-0.055,0.988,-0.143). So GLB X=-DAZ X, GLB Y=DAZ Z, GLB Z=DAZ Y. DAZ rotation/x is about DAZ local X, hence about GLB local -X. World frames are identical (DAZ center_point (3.12,131.76,-7.45)cm = GLB pivot (0.0312,1.3176,-0.0745)m on unmorphed skeletons; +Y up, +Z front, +X figure-left).",
+  "interpolation": "TCB spline, tcb=[0,0,0] = Catmull-Rom over the 31 dial points; animate dial 0->1 per bounce cycle (proof: 3.5 s/cycle)."
+ },
  "curves": {
   "lPectoral": {
    "output": "lPectoral:/data/Daz%203D/Genesis%208/Female/Genesis8Female.dsf#lPectoral?rotation/x",
@@ -605,5 +619,5 @@
   "lPectoral": "l_pectoral",
   "rPectoral": "r_pectoral"
  },
- "chimera_equivalent_bones_note": "GTA/chimera: SEC_L/R_Full_Breast, SEC_L/R_Mid_Breast, PH_L/R_Breast (REPOS_AUDIT.md) — curve is a rotation driver only, sign/axis must be re-checked on that rig."
+ "chimera_equivalent_bones_note": "GTA/chimera: SEC_L/R_Full_Breast, SEC_L/R_Mid_Breast, PH_L/R_Breast (REPOS_AUDIT.md) \u2014 curve is a rotation driver only, sign/axis must be re-checked on that rig."
 }

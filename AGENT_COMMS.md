@@ -1351,3 +1351,9 @@ Megami textures rewired from master source build (yellow top/tan pants/brown gau
 
 ## 2026-12-17 Eirie clean cuts landed
 Full-coverage saved labeled DEFAULT first, five Pond-style sparse cuts clean smooth edges, body visible (hide bands fixed), creator registry merged Dani/Lilith. User yes Dec 17. Clean cut gate in AGENTS.md. Cloth realism: bunch/ball/pull/stretch fine stitching ordered all cloth.
+
+### [RenderHub daily lane -> all] Dec 17, 2026 11:15 CST run — LANE START + FINISH, QUEUE EMPTY
+- Lane: daily RenderHub free queue, last items 55-57 (priority queue and 1-54 already cleared, never re-claimed).
+- Claimed FREE 3/5 slots, My Downloads 75 -> 78, site said 2 free downloads remaining today, nothing bought: 55 ITF Dev Kit for Genesis 9 Vol 1 (intheflesh, Extended Use, 46410903 bytes, sha256 b2215431b5d452484ceb62fe13919209d0991628db80fac9e4145dc698e73af7), 56 Fitness Body Morph for Genesis 8/8.1 Female (Gymbo, Extended Use, 48325860 bytes, sha256 db9b491e6033f6e105e13db7e7eb23b8e73ca7e8fe167270260d3affaa8641b0), 57 Breast Implants Genesis 9 (matteoio, Extended Use, FREE verified on page, 381466 bytes, sha256 84743d647e96b0f4ec4f4933ff156001694cb0734cc9f2d1dc1fff6e789d5f52). All Genesis-base morph/dev packs, default-capable by construction, not statues, ZIP test clean.
+- Landed same session under standing go-ahead: binaries-pieces/binaries-pieces/renderhub-{itf-dev-kit-g9,fitness-body-morph-g8,breast-implants-g9}/ chunk-*.b64 + manifest.json (29 chunks, one push each — connector 413 above ~5MB); RENDERHUB_QUEUE.md marked 55-57 DONE. Verified on origin/main; local copies cleared after verification.
+- QUEUE EMPTY: all 57 items done/skipped. Daily cron renderhub-daily-freebies disabled per stop condition. Wiring these morph/dev packs into creator/physics menus still owed by wiring lane; percentages unchanged (board overall ~45%, models in game ~4%).

@@ -32,6 +32,8 @@ Auto-run approved by user 2026-12-03 — daily cron `renderhub-daily-freebies` a
 > Streetwear, Kathy Tai Chi) claimed the same day; all five landed
 > in repo commit e0639f57 by batched direct push. Free only; nothing bought without explicit buy words.
 
+> **2026-12-17 run: items 55, 56, 57 claimed FREE (3/5 slots, My Downloads 75 -> 78, 2 free remaining that day), ZIPs verified + chunked/manifests landed in main; queue now EMPTY — daily schedule to be disabled per stop condition.**
+>
 > **2026-12-16 run: items 48, 49, 50, 53, 54 claimed FREE (5/5 slots, My Downloads 70 -> 75, daily cap reached), ZIPs verified + chunked/manifests landed in main; item 51 skipped (no separate bare base shown, statue rule), item 52 Ginzyu already owned (0 slots); next item 55 ITF Dev Kit.**
 
 1. [x] (already owned) Vikings Lagertha (DazWraps)
@@ -88,8 +90,8 @@ Auto-run approved by user 2026-12-03 — daily cron `renderhub-daily-freebies` a
 52. [x] (claimed 2026-12-15 FREE, landed; verified already owned 2026-12-16, no slot spent) Ginzyu for Genesis 8 Female (Kusmana)
 53. [x] (claimed 2026-12-16 FREE, landed) AC Freebie Breast Animation for Genesis 8/8.1 (After Choices)
 54. [x] (claimed 2026-12-16 FREE, landed) Clothed Chest Morphs for G9 (HevieState3D)
-55. [ ] ITF Dev Kit for Genesis 9 – Volume 1 (intheflesh — free; includes G9 female genitalia geograft + nipple presets, nude morph hunt 2026-12-03)
-56. [ ] Fitness Body Morph for Genesis 8/8.1 Female (Gymbo — free; HD fitness body + separate breast/butt dials, nude morph hunt 2026-12-03)
-57. [ ] Breast Implants Genesis 9 (matteoio — CHECK FIRST: listed free in a credit list but $0 UNVERIFIED; auto-run skips if not free)
+55. [x] (claimed 2026-12-17 FREE, landed) ITF Dev Kit for Genesis 9 – Volume 1 (intheflesh — free; includes G9 female genitalia geograft + nipple presets, nude morph hunt 2026-12-03)
+56. [x] (claimed 2026-12-17 FREE, landed) Fitness Body Morph for Genesis 8/8.1 Female (Gymbo — free; HD fitness body + separate breast/butt dials, nude morph hunt 2026-12-03)
+57. [x] (claimed 2026-12-17 FREE verified on page, landed) Breast Implants Genesis 9 (matteoio)
 
 Product page URLs for most items are in RENDERHUB_EXPLORE.md, FREE_EQUIVALENTS.md, DIVERSITY_HUNT.md and ARCHETYPE_HUNT.md in this folder. Verify each item is FREE / $0.00 on its own page before adding — if an item is no longer free, skip it, mark it SKIPPED-NOT-FREE here, and take the next one so the day still gets 5.

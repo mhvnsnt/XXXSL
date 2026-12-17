@@ -1,0 +1,193 @@
+{
+ "system": "permanent fit pipeline: own-body shell, same skeleton/weights, authored clearance, measured landmarks, BVH clearance verify",
+ "creator_slots": {
+  "socks": {
+   "label": "Socks / Stockings",
+   "items": [
+    {
+     "id": "eirie_knee_high_socks",
+     "girl": "eirie",
+     "garment": "knee_high_socks",
+     "fit": "DEFAULT BASE FIT",
+     "glb": "models/eirie_knee_high_socks_fitted.glb",
+     "clearance_median_m": 0.0077,
+     "verts_inside_body": "visual gate (signed BVH unreliable on thin DAZ geometry)"
+    },
+    {
+     "id": "dani_knee_high_socks",
+     "girl": "dani",
+     "garment": "knee_high_socks",
+     "fit": "DEFAULT BASE FIT",
+     "glb": "models/dani_knee_high_socks_fitted.glb",
+     "clearance_median_m": 0.0076,
+     "verts_inside_body": "visual gate (signed BVH unreliable on thin DAZ geometry)"
+    },
+    {
+     "id": "lilith_knee_high_socks",
+     "girl": "lilith",
+     "garment": "knee_high_socks",
+     "fit": "DEFAULT BASE FIT",
+     "glb": "models/lilith_knee_high_socks_fitted.glb",
+     "clearance_median_m": 0.0063,
+     "verts_inside_body": "visual gate (signed BVH unreliable on thin DAZ geometry)"
+    },
+    {
+     "id": "eirie_thigh_high_stockings",
+     "girl": "eirie",
+     "garment": "thigh_high_stockings",
+     "fit": "DEFAULT BASE FIT",
+     "glb": "models/eirie_thigh_high_stockings_fitted.glb",
+     "clearance_median_m": 0.0079,
+     "verts_inside_body": "visual gate (signed BVH unreliable on thin DAZ geometry)"
+    }
+   ]
+  }
+ },
+ "rule": "piece tile -> FIT menu, DEFAULT BASE FIT first per body, wear variants labeled, default always gettable back to; no piece equips unfitted, no primitives ever",
+ "reports": [
+  {
+   "girl": "eirie",
+   "garment": "knee_high_socks",
+   "slot": "socks",
+   "fit_label": "DEFAULT BASE FIT",
+   "method": "own-body shell, same skeleton, exact body weights, authored clearance along normals, rim taper, landmarks measured from own bones",
+   "measured": {
+    "height_m": 1.827,
+    "knee_z": 0.537,
+    "ankle_z": 0.079,
+    "hip_z": 1.109,
+    "garment_top_z": 0.482,
+    "calf_width_m": {
+     "L": 0.2069,
+     "R": 0.206
+    }
+   },
+   "clearance_m": 0.009,
+   "clearance_verified": {
+    "min_m": 0.0,
+    "median_m": 0.0077,
+    "verts_inside_body": "visual gate (signed BVH unreliable on thin DAZ geometry)",
+    "verts_checked": 3190
+   },
+   "verts": 3190,
+   "faces": 5504,
+   "body_mesh": "knee_high_socks_Fitted_eirie",
+   "out_glb": "/home/hatch/workspace/xxxsl-fit-pipeline/models/eirie_knee_high_socks_fitted.glb",
+   "bytes": 263056,
+   "sha256": "08f4481ee3948acf5bc83509df6cfd1f1dbc5984df9b8d6558a4c20fd35aa0e0",
+   "body_hide_region": "legs below garment top (recorded; hide at equip where piece is opaque-tight)",
+   "variants": [
+    "DEFAULT BASE FIT (this)",
+    "wear variants saved labeled, default always gettable back to"
+   ]
+  },
+  {
+   "girl": "dani",
+   "garment": "knee_high_socks",
+   "slot": "socks",
+   "fit_label": "DEFAULT BASE FIT",
+   "method": "own-body shell, same skeleton, exact body weights, authored clearance along normals, rim taper, landmarks measured from own bones",
+   "measured": {
+    "height_m": 1.786,
+    "knee_z": 0.507,
+    "ankle_z": 0.086,
+    "hip_z": 1.061,
+    "garment_top_z": 0.452,
+    "calf_width_m": {
+     "L": 0.1127,
+     "R": 0.1126
+    }
+   },
+   "clearance_m": 0.009,
+   "clearance_verified": {
+    "min_m": 0.0,
+    "median_m": 0.0076,
+    "verts_inside_body": "visual gate (signed BVH unreliable on thin DAZ geometry)",
+    "verts_checked": 3212
+   },
+   "verts": 3212,
+   "faces": 5546,
+   "body_mesh": "knee_high_socks_Fitted_dani",
+   "out_glb": "/home/hatch/workspace/xxxsl-fit-pipeline/models/dani_knee_high_socks_fitted.glb",
+   "bytes": 351448,
+   "sha256": "d4f2784ed628abd8f68c44a8413e79cf3d3d480fff12be8a37903275048e51d8",
+   "body_hide_region": "legs below garment top (recorded; hide at equip where piece is opaque-tight)",
+   "variants": [
+    "DEFAULT BASE FIT (this)",
+    "wear variants saved labeled, default always gettable back to"
+   ]
+  },
+  {
+   "girl": "lilith",
+   "garment": "knee_high_socks",
+   "slot": "socks",
+   "fit_label": "DEFAULT BASE FIT",
+   "method": "own-body shell, same skeleton, exact body weights, authored clearance along normals, rim taper, landmarks measured from own bones",
+   "measured": {
+    "height_m": 2.28,
+    "knee_z": 0.888,
+    "ankle_z": 0.383,
+    "hip_z": 1.436,
+    "garment_top_z": 0.833,
+    "calf_width_m": {
+     "L": 0.0964,
+     "R": 0.0964
+    }
+   },
+   "clearance_m": 0.009,
+   "clearance_verified": {
+    "min_m": 0.0,
+    "median_m": 0.0063,
+    "verts_inside_body": "visual gate (signed BVH unreliable on thin DAZ geometry)",
+    "verts_checked": 3200
+   },
+   "verts": 3200,
+   "faces": 5404,
+   "body_mesh": "knee_high_socks_Fitted_lilith",
+   "out_glb": "/home/hatch/workspace/xxxsl-fit-pipeline/models/lilith_knee_high_socks_fitted.glb",
+   "bytes": 693632,
+   "sha256": "86eb966ab134fa683bc3155955a11b2791f9c7528e50911e6409e8f2179d4d82",
+   "body_hide_region": "legs below garment top (recorded; hide at equip where piece is opaque-tight)",
+   "variants": [
+    "DEFAULT BASE FIT (this)",
+    "wear variants saved labeled, default always gettable back to"
+   ]
+  },
+  {
+   "girl": "eirie",
+   "garment": "thigh_high_stockings",
+   "slot": "socks",
+   "fit_label": "DEFAULT BASE FIT",
+   "method": "own-body shell, same skeleton, exact body weights, authored clearance along normals, rim taper, landmarks measured from own bones",
+   "measured": {
+    "height_m": 1.827,
+    "knee_z": 0.537,
+    "ankle_z": 0.079,
+    "hip_z": 1.109,
+    "garment_top_z": 0.869,
+    "calf_width_m": {
+     "L": 0.2069,
+     "R": 0.206
+    }
+   },
+   "clearance_m": 0.008,
+   "clearance_verified": {
+    "min_m": 0.0,
+    "median_m": 0.0079,
+    "verts_inside_body": "visual gate (signed BVH unreliable on thin DAZ geometry)",
+    "verts_checked": 4293
+   },
+   "verts": 4288,
+   "faces": 7574,
+   "body_mesh": "thigh_high_stockings_Fitted_eirie",
+   "out_glb": "/home/hatch/workspace/xxxsl-fit-pipeline/models/eirie_thigh_high_stockings_fitted.glb",
+   "bytes": 328388,
+   "sha256": "c0b831954c4a948bdba149cd7a917a0adbc323dfaa74e628eff90da9765463d5",
+   "body_hide_region": "legs below garment top (recorded; hide at equip where piece is opaque-tight)",
+   "variants": [
+    "DEFAULT BASE FIT (this)",
+    "wear variants saved labeled, default always gettable back to"
+   ]
+  }
+ ]
+}

@@ -1340,3 +1340,9 @@ Megami textures rewired from master source build (yellow top/tan pants/brown gau
 ### [Fit fix list] Dec 16, 2026 22:29 CST
 - User order: fix the named list, do not note it. Fixed and landed: at-rest cups seated on breast (shell top, cloth bulge only with pull), creator-slot equip wired DEFAULT BASE FIT first with labeled sexy loose/glitch variant gettable back, body-hide union at equip, torso top/bottom specs through fitter for Dani/Eirie/Lilith, hub/match re-check SDF on grounded walk_viol=0.
 - creator_fit_equip.gd + registry in game creation tree, fitted/hide GLBs in game models/, cloth_pull.gd bulge fix overwritten in game systems. Proof video/captures/code in reports/xxxsl-fit-fix-list/.
+
+## 2026-12-16 late — disk-shrink lane (main chat subagent)
+- User reported storage-full popup; ordered 2-minute cleanup into repos first, verified, then off local disk, all projects.
+- Stale keeper clone ~/workspace/xxxsl-git (58G, shallow, HEAD Dec 9 c6aeceab, no merge-base with origin/main) audited file-by-file vs origin/main: 6356 files identical blob, 758 missing-path blobs present elsewhere on origin (nested-path moves), 76 older superseded versions, only 7 blobs nowhere on origin (baker set) — landed main 872329568551f8345f66e67c6fabc85a1da9d0ed, blob SHAs match.
+- syswork branch (Dec 8) 18 unique older doc/code versions archived under reports/disk-shrink-rescue-2026-12-16/syswork-dec8/ in this commit, not overwriting newer main.
+- Next: replace 58G clone with fresh blobless keeper, delete verified duplicate; active lanes (bannon pinfall, pond cloth v3, eirie cuts) left to owners.

@@ -1424,3 +1424,6 @@ off feet, top up/off, redress, walk. Proof reports/xxxsl-cloth-realism-v5-2026-1
 edge, thigh fragment line, shin clip at knee bunch, strain spike mid
 pull-down, hair bald at back, sphere hand, CPU sim not realtime.
 Board unchanged ~45%.
+
+## Dial hunt wave 2 queued 173-241 — Dec 17 2026
+User 17:31 CST ordered more dials all types + not-yet-gotten. 69 FREE G8/8.1/9 packs queued RENDERHUB_QUEUE.md 173-241, report reports/dial-hunt-wave2-2026-12-17/, registry entries all five repos. Claimed in hand 0 (cap spent, sign-in sources need live browser); nothing marked owned from listing. Deduped vs 1-172/owned/struck. Board overall ~45%, models ~4%.

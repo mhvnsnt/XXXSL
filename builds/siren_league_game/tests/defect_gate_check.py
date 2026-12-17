@@ -271,10 +271,24 @@ def check(girl):
     body_hair = re.compile(
         r"pussy|pubic|body\s*hair|chest\s*hair|arm\s*hair|"
         r"leg\s*hair|armpit|underarm", re.I)
+    # FIX 100 (Lara solo #63): a haircap/scalp cap is the
+    # authored companion UNDER the main hair cards, not a
+    # duplicate variant -- Lara source ships Ponytail
+    # Haircap (1,145 faces, purehair_cap material) +
+    # Ponytail Main Hair (99,810 faces), both source-
+    # visible, plus ponytail/fringes. One cap + one head
+    # hair renders; two head hairs, or two caps, still FAIL.
+    hair_cap = re.compile(
+        r"hair\s*cap|haircap|scalp\s*cap", re.I)
     hairs = [n for n in mesh_nodes if "hair" in n.lower()
              and not body_hair.search(n)]
-    rendering_hairs = [n for n in hairs if not is_hidden(girl, n)]
-    if len(rendering_hairs) > 1:
+    rendering = [n for n in hairs if not is_hidden(girl, n)]
+    rendering_hairs = [n for n in rendering
+                       if not hair_cap.search(n)]
+    rendering_caps = [n for n in rendering
+                      if hair_cap.search(n)]
+    if len(rendering_hairs) > 1 or len(rendering_caps) > 1:
+        rendering_hairs = rendering
         defects.append(f"{len(rendering_hairs)} head hair meshes "
                        f"render {rendering_hairs} — exactly one "
                        f"head hair may render")

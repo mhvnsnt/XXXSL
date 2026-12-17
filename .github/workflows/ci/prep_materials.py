@@ -7070,6 +7070,27 @@ def main(argv):
                           "visible-family-keeper")
         _preserve_alternates(family_plan["delete"],
                              "visible-family-stack")
+    # FIX 104 (Lara solo #67): acronym-prefix outfit set
+    # (DOTD Poncho/Bag/Mask/Rope...) has no dash family, so
+    # it rendered stacked grey over the keeper outfit.
+    # Visible acronym-prefix groups (>=3 meshes) that are
+    # not already wardrobe-tagged are alternate outfit
+    # sets: preserved selectable default-off, never deleted.
+    _prefix_groups = {}
+    for ob in bpy.data.objects:
+        if ob.type != "MESH" or ob.hide_render:
+            continue
+        if ob.get("xxxsl_wardrobe_role"):
+            continue
+        m = re.match(r"^([A-Z]{2,})[ _]", ob.name)
+        if m:
+            _prefix_groups.setdefault(m.group(1), []).append(ob.name)
+    for _prefix, _names in sorted(_prefix_groups.items()):
+        if len(_names) >= 3:
+            print("PREP-PREFIX104 %r alternate outfit set %s "
+                  "(FIX 104)" % (_prefix, sorted(_names)))
+            _preserve_alternates(sorted(_names),
+                                 "prefix-outfit-set")
     # FIX 80/92: hidden wardrobe pack (Tifa: 50 hidden
     # outfit meshes / 16 families, no visible outfit) ->
     # bikini family is the fitted default shown; every

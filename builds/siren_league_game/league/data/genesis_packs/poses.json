@@ -1,0 +1,3185 @@
+{
+ "generated": "2026-12-17",
+ "units": {
+  "rotation": "degrees",
+  "translation": "cm (DAZ units)"
+ },
+ "rotation_order": "NOT stated in any of the 4 duf files (no rotation-order field present). DAZ Studio applies per-bone rotation order from the figure's bone definition, which is not in these packs; do not assume XYZ when retargeting — verify against the Genesis 9 base figure or use Generation Bridge world-turn method (generation_bridge.json).",
+ "notes": [
+  "Values are first key (time 0) of scene.animations channels, exactly as stored.",
+  "Pose L-Sword / Pose R-Sword are prop root-node placements only (no bones, rotation 0): sword position offsets, parent swords to hands first per pack readme.",
+  "Pose Hands rotates hand/finger bones only (sword grip).",
+  "Bride Pose 02 also sets 5 nonzero morph/expression channels (listed per pose)."
+ ],
+ "pose_count": 4,
+ "poses": [
+  {
+   "name": "V9 The Bride Pose 02",
+   "pack": "renderhub-bride-pose-02-victoria-9",
+   "generation": "Genesis 9 (Victoria 9)",
+   "source_file": "small/renderhub-bride-pose-02-victoria-9/V9 The Bride Pose 02 Freebie/People/Genesis 9/Poses/Rival Underground Comics Group/V9 The Bride Pose 02.duf",
+   "asset_id": "/Presets/My%20Presets/Poses/V9%20The%20Bride%20Pose%2002.duf",
+   "asset_type": "preset_pose",
+   "channels": 2671,
+   "root_translation_cm": {
+    "x": 0,
+    "y": 7.907292,
+    "z": 0
+   },
+   "root_rotation_deg": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "bones_addressed": 138,
+   "bones_nonzero_rotation": 58,
+   "bones_nonzero_translation": 0,
+   "bones": {
+    "l_bigtoe2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_bigtoe1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_indextoe2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_indextoe1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_midtoe2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_midtoe1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_ringtoe2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_ringtoe1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_pinkytoe2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_pinkytoe1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_toes": {
+     "rotation_deg": {
+      "x": -35,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_metatarsal": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_foot": {
+     "rotation_deg": {
+      "x": 45,
+      "y": 0,
+      "z": -3
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_shin": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_thightwist1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_thightwist2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_thigh": {
+     "rotation_deg": {
+      "x": 7.651939,
+      "y": 3,
+      "z": -3.756907
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_bigtoe2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_bigtoe1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_indextoe2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_indextoe1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_midtoe2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_midtoe1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_ringtoe2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_ringtoe1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_pinkytoe2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_pinkytoe1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_toes": {
+     "rotation_deg": {
+      "x": -45.55248,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_metatarsal": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_foot": {
+     "rotation_deg": {
+      "x": 57.8453,
+      "y": -10,
+      "z": 3
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_shin": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_thightwist1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_thightwist2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_thigh": {
+     "rotation_deg": {
+      "x": 12.39725,
+      "y": -3,
+      "z": 1.356163
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "pelvis": {
+     "rotation_deg": {
+      "x": -2.62431,
+      "y": 6.546961,
+      "z": 1.933702
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_thumb3": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_thumb2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 22.38274,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_thumb1": {
+     "rotation_deg": {
+      "x": 1.62431,
+      "y": -6.309391,
+      "z": 11.8232
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_index3": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": -0.82
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_index2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": -8.835617
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_index1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": -3
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_indexmetacarpal": {
+     "rotation_deg": {
+      "x": 0,
+      "y": -3,
+      "z": -1.192982
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_mid3": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 1.29
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_mid2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": -8.685089
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_mid1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": -10.58219
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_midmetacarpal": {
+     "rotation_deg": {
+      "x": 0,
+      "y": -1.157895,
+      "z": 0.7017546
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_ring3": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_ring2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": -21.61326
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_ring1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": -8.685083,
+      "z": -5.690613
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_ringmetacarpal": {
+     "rotation_deg": {
+      "x": 0,
+      "y": -0.5263157,
+      "z": 0.9122806
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_pinky3": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 5.774563
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_pinky2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": -31.30939
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_pinky1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": -10.11742,
+      "z": -0.2762451
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_pinkymetacarpal": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0.2368422,
+      "z": 0.1403508
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_hand_anchor": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_hand": {
+     "rotation_deg": {
+      "x": -3.701658,
+      "y": -28,
+      "z": 78.47859
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_forearmtwist1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_forearmtwist2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_forearm": {
+     "rotation_deg": {
+      "x": -43.9779,
+      "y": -123.011,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_upperarmtwist1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_upperarmtwist2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_upperarm": {
+     "rotation_deg": {
+      "x": 40.35912,
+      "y": -72.70718,
+      "z": -31.38122
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_shoulder": {
+     "rotation_deg": {
+      "x": -7.458563,
+      "y": 2.983425,
+      "z": -0.381216
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_thumb3": {
+     "rotation_deg": {
+      "x": 0,
+      "y": -6.698191,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_thumb2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": -10.19337,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_thumb1": {
+     "rotation_deg": {
+      "x": 22.45271,
+      "y": -3.171272,
+      "z": -16.0221
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_index3": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_index2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": -4.787671
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_index1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 12.56849
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_indexmetacarpal": {
+     "rotation_deg": {
+      "x": 0,
+      "y": -3,
+      "z": -1.192982
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_mid3": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_mid2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": -12
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_mid1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 5.917809,
+      "z": 17.53425
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_midmetacarpal": {
+     "rotation_deg": {
+      "x": 0,
+      "y": -1.157895,
+      "z": 0.7017546
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_ring3": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 2.3
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_ring2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": -12
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_ring1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 12,
+      "z": 10.58219
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_ringmetacarpal": {
+     "rotation_deg": {
+      "x": 0,
+      "y": -0.5263157,
+      "z": 0.9122806
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_pinky3": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": -0.4109573
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_pinky2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 12.0411
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_pinky1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 19.48888,
+      "z": -3.321918
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_pinkymetacarpal": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0.2368422,
+      "z": 0.1403508
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_hand_anchor": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_hand": {
+     "rotation_deg": {
+      "x": -6.65662,
+      "y": 2.972603,
+      "z": -57.39726
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_forearmtwist1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_forearmtwist2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_forearm": {
+     "rotation_deg": {
+      "x": 37.73481,
+      "y": 124.7238,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_upperarmtwist1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_upperarmtwist2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_upperarm": {
+     "rotation_deg": {
+      "x": 6.88356,
+      "y": 64.41989,
+      "z": 19.44751
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_shoulder": {
+     "rotation_deg": {
+      "x": -7.790056,
+      "y": 6.756907,
+      "z": -2.270718
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "upperteeth": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "lowerteeth": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_lipcorner": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_liplower": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "liplowermiddle": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_liplower": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_lipcorner": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_cheeklower": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_cheeklower": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "chin": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "lowerfacerig": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "lowerjaw": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_browinner": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_browouter": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_browinner": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_browouter": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "centerbrow": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_eyelidupper": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_eyelidlower": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_eyelidupper": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_eyelidlower": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_squint": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_squint": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_cheek": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_cheek": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_nostril": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_nostril": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "lipuppermiddle": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_lipupper": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_lipupper": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_infraorbital": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_infraorbital": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "upperfacerig": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_eye": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_eye": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_ear": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_ear": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "head": {
+     "rotation_deg": {
+      "x": 16.38121,
+      "y": -6.928177,
+      "z": 2.762432
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "neck2": {
+     "rotation_deg": {
+      "x": -19.45856,
+      "y": -6.685083,
+      "z": 2.928176
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "neck1": {
+     "rotation_deg": {
+      "x": -3.812153,
+      "y": -8.872928,
+      "z": -0.6629829
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "spine4": {
+     "rotation_deg": {
+      "x": -0.7458563,
+      "y": 2.486189,
+      "z": -0.2762432
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_pectoral": {
+     "rotation_deg": {
+      "x": -0.2071824,
+      "y": 4.104972,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_pectoral": {
+     "rotation_deg": {
+      "x": 0.1906077,
+      "y": -7.027072,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "spine3": {
+     "rotation_deg": {
+      "x": 0.5248604,
+      "y": 2.585635,
+      "z": 2.320442
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "spine2": {
+     "rotation_deg": {
+      "x": 0.4972382,
+      "y": 3.425415,
+      "z": 7.55801
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "spine1": {
+     "rotation_deg": {
+      "x": -5.110497,
+      "y": 1.243095,
+      "z": 6.381214
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "hip": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    }
+   },
+   "nonzero_morph_channels": {
+    "facs_ctrl_BrowUp": 1,
+    "facs_bs_JawOpen": 1,
+    "EC for Victoria 9 Slinky": 1,
+    "facs_ctrl_EyeWide": 1,
+    "facs_ctrl_MouthStickyPower": 1
+   },
+   "morph_channels_total_note": "nonzero only listed; see INVENTORY.md for total channel count"
+  },
+  {
+   "name": "Pose Hands",
+   "pack": "renderhub-fashion-poses-darkshade-outfit-g9",
+   "generation": "Genesis 9 Female (Darkshade G3F outfit fit)",
+   "source_file": "small/renderhub-fashion-poses-darkshade-outfit-g9/My DAZ 3D Library/People/Genesis 3 Female/Clothing/Darkshade/Fashion-Fits G9F/Pose Hands.duf",
+   "asset_id": "/People/Genesis%203%20Female/Clothing/Darkshade/Fashion-Fits%20G9F/zPosition%20L-Hand.duf",
+   "asset_type": "preset_pose",
+   "channels": 452,
+   "root_translation_cm": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "root_rotation_deg": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "bones_addressed": 42,
+   "bones_nonzero_rotation": 24,
+   "bones_nonzero_translation": 0,
+   "bones": {
+    "l_hand_anchor": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_thumb3": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_thumb2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_thumb1": {
+     "rotation_deg": {
+      "x": 45,
+      "y": 26,
+      "z": -9.333334
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_index3": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_index2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": -104.2909
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_index1": {
+     "rotation_deg": {
+      "x": -4.646184,
+      "y": 2.909091,
+      "z": -44.90909
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_indexmetacarpal": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_mid3": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": -44
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_mid2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": -80.89091
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_mid1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": -59.84848
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_midmetacarpal": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_ring3": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": -32
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_ring2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": -88.69091
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_ring1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": -50.18182
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_ringmetacarpal": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_pinky3": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": -16
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_pinky2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": -85.85455
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_pinky1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": -23.81818
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_pinkymetacarpal": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "l_hand": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_hand_anchor": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_thumb3": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_thumb2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_thumb1": {
+     "rotation_deg": {
+      "x": 45,
+      "y": -26,
+      "z": 9.333334
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_index3": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_index2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 104.2909
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_index1": {
+     "rotation_deg": {
+      "x": -4.646184,
+      "y": -2.909091,
+      "z": 44.90909
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_indexmetacarpal": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_mid3": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 44
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_mid2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 80.89091
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_mid1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 59.84848
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_midmetacarpal": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_ring3": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 32
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_ring2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 88.69091
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_ring1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 50.18182
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_ringmetacarpal": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_pinky3": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 16
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_pinky2": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 85.85455
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_pinky1": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 23.81818
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_pinkymetacarpal": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    },
+    "r_hand": {
+     "rotation_deg": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "translation_cm": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     },
+     "scale": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+     }
+    }
+   },
+   "nonzero_morph_channels": {},
+   "morph_channels_total_note": "nonzero only listed; see INVENTORY.md for total channel count"
+  },
+  {
+   "name": "Pose L-Sword",
+   "pack": "renderhub-fashion-poses-darkshade-outfit-g9",
+   "generation": "Genesis 9 Female (Darkshade G3F outfit fit)",
+   "source_file": "small/renderhub-fashion-poses-darkshade-outfit-g9/My DAZ 3D Library/People/Genesis 3 Female/Clothing/Darkshade/Fashion-Fits G9F/Pose L-Sword.duf",
+   "asset_id": "/People/Genesis%203%20Female/Clothing/Darkshade/Fashion-Fits%20G9F/zPosition%20L-Sword.duf",
+   "asset_type": "preset_pose",
+   "channels": 10,
+   "root_translation_cm": {
+    "x": -20.97125,
+    "y": -50.31166,
+    "z": 0.558585
+   },
+   "root_rotation_deg": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "bones_addressed": 0,
+   "bones_nonzero_rotation": 0,
+   "bones_nonzero_translation": 0,
+   "bones": {},
+   "nonzero_morph_channels": {},
+   "morph_channels_total_note": "nonzero only listed; see INVENTORY.md for total channel count"
+  },
+  {
+   "name": "Pose R-Sword",
+   "pack": "renderhub-fashion-poses-darkshade-outfit-g9",
+   "generation": "Genesis 9 Female (Darkshade G3F outfit fit)",
+   "source_file": "small/renderhub-fashion-poses-darkshade-outfit-g9/My DAZ 3D Library/People/Genesis 3 Female/Clothing/Darkshade/Fashion-Fits G9F/Pose R-Sword.duf",
+   "asset_id": "/People/Genesis%203%20Female/Clothing/Darkshade/Fashion-Fits%20G9F/zPosition%20R-Sword.duf",
+   "asset_type": "preset_pose",
+   "channels": 10,
+   "root_translation_cm": {
+    "x": 21.38593,
+    "y": -50.38408,
+    "z": 0.5585847
+   },
+   "root_rotation_deg": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+   },
+   "bones_addressed": 0,
+   "bones_nonzero_rotation": 0,
+   "bones_nonzero_translation": 0,
+   "bones": {},
+   "nonzero_morph_channels": {},
+   "morph_channels_total_note": "nonzero only listed; see INVENTORY.md for total channel count"
+  }
+ ]
+}

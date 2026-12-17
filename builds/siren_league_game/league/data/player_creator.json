@@ -71,13 +71,13 @@
  "template_faces": [
   {
    "id": "nanami",
-   "label": "Nanami — Eirie default face",
+   "label": "Nanami \u2014 Eirie default face",
    "key": "tpl_face_nanami",
    "note": "Eirie DEFAULT face everywhere (Jay Dec 10, reconfirmed Dec 11 17:08). Old face is a named template option only, never default."
   },
   {
    "id": "eirie_original_face",
-   "label": "Eirie — original face",
+   "label": "Eirie \u2014 original face",
    "key": "tpl_face_eirie",
    "piece_file": "league/data/template_pieces/eirie_original_face.json",
    "note": "Eirie's original face, saved as a named selectable template piece (user rule 2026-12-10: swapped-out originals are never lost). Nanami face is her default; this stays selectable and usable on other models. Named option only, never the default (Jay Dec 11)."
@@ -311,6 +311,22 @@
    "key": "face_face_shape_5",
    "min": -0.5,
    "max": 1.0
+  },
+  {
+   "id": "ginzyu_head",
+   "label": "Ginzyu head (pack)",
+   "group": "Genesis Packs G8",
+   "key": "Ginzyu Head-0xaa96a82",
+   "min": 0.0,
+   "max": 1.0
+  },
+  {
+   "id": "samantha_g8_head",
+   "label": "Samantha G8 head (pack)",
+   "group": "Genesis Packs G8",
+   "key": "Samantha Head Morph-0xa9a7b45",
+   "min": 0.0,
+   "max": 1.0
   }
  ],
  "body_sliders": [
@@ -489,6 +505,54 @@
    "key": "body_love_handles",
    "min": -0.5,
    "max": 1.0
+  },
+  {
+   "id": "fitness_base",
+   "label": "Fitness base body (Gymbo pack)",
+   "group": "Genesis Packs G8",
+   "key": "Fitness base body morph-0xa615922",
+   "min": 0.0,
+   "max": 1.0
+  },
+  {
+   "id": "fitness_boobs",
+   "label": "Fitness fake boobs (Gymbo pack)",
+   "group": "Genesis Packs G8",
+   "key": "Fitness Fake Boobs Morph",
+   "min": 0.0,
+   "max": 1.0
+  },
+  {
+   "id": "fitness_butts",
+   "label": "Fitness fake butts (Gymbo pack)",
+   "group": "Genesis Packs G8",
+   "key": "Fitness Fake Butts Morph",
+   "min": 0.0,
+   "max": 1.0
+  },
+  {
+   "id": "fitness_hd",
+   "label": "Fitness HD addon base-res (Gymbo pack)",
+   "group": "Genesis Packs G8",
+   "key": "Fitness base body HD addon",
+   "min": 0.0,
+   "max": 1.0
+  },
+  {
+   "id": "ginzyu_body",
+   "label": "Ginzyu body (pack)",
+   "group": "Genesis Packs G8",
+   "key": "Ginzyu Body-0xaa96ac9",
+   "min": 0.0,
+   "max": 1.0
+  },
+  {
+   "id": "samantha_g8_body",
+   "label": "Samantha G8 body (pack)",
+   "group": "Genesis Packs G8",
+   "key": "Samantha Body Morph-0xa9a7b45",
+   "min": 0.0,
+   "max": 1.0
   }
  ],
  "swaps": {
@@ -504,7 +568,7 @@
    },
    {
     "id": "authored",
-    "label": "Eirie — original iris",
+    "label": "Eirie \u2014 original iris",
     "tint": [
      1,
      1,
@@ -562,7 +626,7 @@
    },
    {
     "id": "natural",
-    "label": "Eirie — original lashes (natural)",
+    "label": "Eirie \u2014 original lashes (natural)",
     "morphs": {},
     "piece_file": "league/data/template_pieces/eirie_original_lashes.json"
    },
@@ -591,7 +655,7 @@
   "hair": [
    {
     "id": "toulouse_red",
-    "label": "Toulouse — red",
+    "label": "Toulouse \u2014 red",
     "tint": [
      0.95,
      0.32,
@@ -600,7 +664,7 @@
    },
    {
     "id": "toulouse_authored",
-    "label": "Eirie — original hair (Toulouse authored)",
+    "label": "Eirie \u2014 original hair (Toulouse authored)",
     "tint": [
      1,
      1,
@@ -610,7 +674,7 @@
    },
    {
     "id": "toulouse_brunette",
-    "label": "Toulouse — brunette",
+    "label": "Toulouse \u2014 brunette",
     "tint": [
      0.42,
      0.25,
@@ -619,7 +683,7 @@
    },
    {
     "id": "toulouse_black",
-    "label": "Toulouse — black",
+    "label": "Toulouse \u2014 black",
     "tint": [
      0.12,
      0.11,
@@ -628,7 +692,7 @@
    },
    {
     "id": "toulouse_platinum",
-    "label": "Toulouse — platinum",
+    "label": "Toulouse \u2014 platinum",
     "tint": [
      1.25,
      1.18,
@@ -954,7 +1018,7 @@
  "test_characters": [
   {
    "id": "eirie_main",
-   "label": "Eirie — main testing model",
+   "label": "Eirie \u2014 main testing model",
    "recipe_name": "Eirie",
    "note": "Kept body, Nanami face, red Toulouse hair, blue iris, dramatic lashes. Main testing model for morph/face/body variations, skin tones and textures (user, 2026-12-10).",
    "recipe": {
@@ -974,7 +1038,7 @@
   },
   {
    "id": "eirie_clone",
-   "label": "Eirie Clone — second testing character",
+   "label": "Eirie Clone \u2014 second testing character",
    "recipe_name": "Eirie Clone",
    "note": "Clone copy under a different name for skin-tone variations, facial features across phenotypes, and parts swapping; similar body unless parts/textures are switched (user, 2026-12-10). Rename in Finish.",
    "recipe": {
@@ -1002,7 +1066,7 @@
   },
   {
    "id": "strong_brow_jaw",
-   "label": "Phenotype test — strong brow + jaw",
+   "label": "Phenotype test \u2014 strong brow + jaw",
    "face": {
     "brow_heavy": 0.5,
     "jaw_width": 0.4,
@@ -1012,7 +1076,7 @@
   },
   {
    "id": "soft_round",
-   "label": "Phenotype test — soft round face",
+   "label": "Phenotype test \u2014 soft round face",
    "face": {
     "cheeks_round": 0.6,
     "jaw_narrow": 0.3,
@@ -1022,7 +1086,7 @@
   },
   {
    "id": "wide_nose_full_lips",
-   "label": "Phenotype test — wide nose + full lips",
+   "label": "Phenotype test \u2014 wide nose + full lips",
    "face": {
     "nose_width": 0.6,
     "lip_upper": 0.5,
@@ -1033,7 +1097,7 @@
   },
   {
    "id": "narrow_long",
-   "label": "Phenotype test — narrow long face",
+   "label": "Phenotype test \u2014 narrow long face",
    "face": {
     "nose_length": 0.5,
     "head_width": -0.3,
@@ -1045,7 +1109,7 @@
   },
   {
    "id": "athletic_build",
-   "label": "Phenotype test — athletic build",
+   "label": "Phenotype test \u2014 athletic build",
    "face": {},
    "body": {
     "abs": 0.6,
@@ -1145,9 +1209,9 @@
    "held": 0,
    "organisation": "2K: FACE_PAINT + MAKE_UP + BODY_PAINT_* tables, layered paint pieces by region. Tekken: MAKE_UP texture slot (not a mesh). XXXSL: base/full-face, blush, dots, brows, eye makeup, lips, forehead designs; mirrored + partial variants; colour/material variants; opacity/offset controls; source name per piece.",
    "fetch_queue": [
-    "RenderHub free: Lana for Genesis 8 Female (steelhand) — 3 makeup options, 24 textures https://www.renderhub.com/steelhand/lana-for-genesis-8-female",
-    "RenderHub free: Kk Kate G8/G8.1 (melovephoto) — 5 lip colours, 4 blush styles https://www.renderhub.com/melovephoto/kk-kate-character-for-genesis-8-8-1-female",
-    "RenderHub free: Emma G8.1 (Henrika) — tattoo MAT options https://www.renderhub.com/henrika/emma-for-genesis-8-1-female",
+    "RenderHub free: Lana for Genesis 8 Female (steelhand) \u2014 3 makeup options, 24 textures https://www.renderhub.com/steelhand/lana-for-genesis-8-female",
+    "RenderHub free: Kk Kate G8/G8.1 (melovephoto) \u2014 5 lip colours, 4 blush styles https://www.renderhub.com/melovephoto/kk-kate-character-for-genesis-8-8-1-female",
+    "RenderHub free: Emma G8.1 (Henrika) \u2014 tattoo MAT options https://www.renderhub.com/henrika/emma-for-genesis-8-1-female",
     "DAZ forum free Makeup LIE presets G8F (layered image presets) https://gumroad.com/l/makeupLIE",
     "Paid reference only, no buy without buy word: MMX Face Paint geoshell series (organisation model)"
    ]
@@ -1177,7 +1241,7 @@
    "organisation": "Per-sport shelf: polo/top, skirt/shorts/pants, visor/cap, single golf glove left/right, shoes/spikes, colourways/team-kit variants.",
    "fetch_queue": [
     "Paid leads only, no buy without buy word: RenderHub Fairway Set G8F ($9), Fairway Polo ($6), Sporty Polo Outfit Set ($9)",
-    "CGTrader golf glove listings exist; free status unverified — visual check next"
+    "CGTrader golf glove listings exist; free status unverified \u2014 visual check next"
    ]
   },
   "fighting": {
@@ -1266,13 +1330,13 @@
   },
   {
    "id": "mira_test",
-   "label": "Mira — Eirie clone (testing grounds, working name)",
+   "label": "Mira \u2014 Eirie clone (testing grounds, working name)",
    "role": "clone_test_model",
    "cloned_from": "eirie",
    "recipe": {
     "_about": "Clone of Eirie's current recipe (user order 2026-12-10): second character under a working name for skin-tone/phenotype/parts testing. Similar body by default; Eirie herself is never overwritten. Working name Mira is for the user's rename call.",
     "recipe_version": 1,
-    "name": "Mira (Eirie clone — testing grounds)",
+    "name": "Mira (Eirie clone \u2014 testing grounds)",
     "pilot": "mira_test",
     "template_body": "eirie",
     "template_face": "nanami",
@@ -1618,5 +1682,39 @@
     }
    }
   ]
+ },
+ "genesis_packs": {
+  "_about": "Dec 15-17 2026 RenderHub Genesis packs wired Dec 17: G8 pack dials are blendshape targets in creator_pilot_eirie_genesis_packs GLB (injector league/tools/inject_genesis_packs_g8.py, dial list league/data/genesis_packs/g8_pack_dials.json); G9 packs are dials in genesis9_morphlib_v2 GLB (195 dials, binaries-pieces/genesis9-morphlib-v2 chunks, dial list league/data/genesis_packs/genesis9_dials_v2.json). Poses/AC breast curve/dev kits/generation bridge data in league/data/genesis_packs/. Proof reports/genesis-wiring-2026-12-17/.",
+  "g8_dials": [
+   "Fitness base body morph-0xa615922",
+   "Fitness Fake Boobs Morph",
+   "Fitness Fake Butts Morph",
+   "Fitness base body HD addon",
+   "Ginzyu Body-0xaa96ac9",
+   "Ginzyu Head-0xaa96a82",
+   "Samantha Body Morph-0xa9a7b45",
+   "Samantha Head Morph-0xa9a7b45",
+   "Explode Eyes and Teeth"
+  ],
+  "g9_new_dials": [
+   "Amana",
+   "fem saria",
+   "g9 femenine boobs",
+   "g9 femenine thick booty",
+   "Big 1",
+   "Big 2",
+   "Big 3",
+   "BREAST IMPLANT 00",
+   "BREAST IMPLANT 01",
+   "BREAST IMPLANT 02",
+   "BREAST IMPLANT 03",
+   "BREAST IMPLANT 04",
+   "BREAST IMPLANT 05",
+   "IMPLANTS",
+   "Samantha Body Morph-0xa9a7f48",
+   "Samantha Head Morph-0xa9a7f48"
+  ],
+  "ac_breast_animation": "league/data/genesis_packs/ac_breast_animation.json drives lPectoral/rPectoral rotation/x spline",
+  "topa2_piece": "binaries-pieces/genesis9-topa2-piece/topa2_g9_piece.glb fitted shell, clearance median 14.4mm min 1.0mm, body whole underneath"
  }
 }

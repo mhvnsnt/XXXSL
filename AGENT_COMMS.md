@@ -1336,3 +1336,7 @@ Megami textures rewired from master source build (yellow top/tan pants/brown gau
 - User approved one-batch landing. Permanent clothing-fit pipeline (measured shell of her own morphed surface, same skeleton/exact weights, authored clearance, body-hide, DEFAULT BASE FIT first, labeled wear variants) landed under reports/xxxsl-fit-pipeline/ with fitter, registry, fitted sock/stocking GLBs for Dani/Eirie/Lilith, captures and lineup video.
 - Top cloth-pull (per-vertex deform, neck-strap anchor/stretch, fabric material/tear/break calculations, SDF contact in proof) landed under reports/xxxsl-top-cloth-pull/ and cloth_pull.gd into builds/siren_league_game/league/systems/.
 - Known defect named: at rest glitch top cups sit mostly inside/behind breast, barely visible idle front. Creator-slot equip, body-hide at equip, torso specs and hub/match re-check still owed. Percentages unchanged; board moves only on playable proof.
+
+### [Fit fix list] Dec 16, 2026 22:29 CST
+- User order: fix the named list, do not note it. Fixed and landed: at-rest cups seated on breast (shell top, cloth bulge only with pull), creator-slot equip wired DEFAULT BASE FIT first with labeled sexy loose/glitch variant gettable back, body-hide union at equip, torso top/bottom specs through fitter for Dani/Eirie/Lilith, hub/match re-check SDF on grounded walk_viol=0.
+- creator_fit_equip.gd + registry in game creation tree, fitted/hide GLBs in game models/, cloth_pull.gd bulge fix overwritten in game systems. Proof video/captures/code in reports/xxxsl-fit-fix-list/.

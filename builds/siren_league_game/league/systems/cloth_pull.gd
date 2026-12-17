@@ -122,7 +122,7 @@ func _build(up: float, lo: float) -> void:
 		var dy := -0.115 * pull * s
 		# contact: cups bulge out along normal as they slide over breast,
 		# peaking mid-garment, less at pinned strap and at settled band
-		var bulge := (0.058 + 0.038 * pull) * sin(t * PI) * clampf(n.z * 0.5 + 0.5, 0.15, 1.0)
+		var bulge := (0.003 + 0.055 * clampf(pull, 0.0, 1.2))  # at rest cups sit ON breast surface, no forward float * sin(t * PI) * clampf(n.z * 0.5 + 0.5, 0.15, 1.0)
 		# tension wrinkles along normal, growing with stretch
 		var wrinkle := 0.0022 * pull * s * sin(v.x * 60.0 + v.y * 40.0) \
 				+ 0.0014 * pull * s * sin(v.x * 110.0 - v.y * 24.0)

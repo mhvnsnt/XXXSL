@@ -1,0 +1,112 @@
+{
+ "system": "permanent fit pipeline + creator equip + body-hide union (Dec 16 fix list)",
+ "creator_slots": {
+  "top": {
+   "label": "Top",
+   "items": [
+    {
+     "id": "eirie_torso_top",
+     "girl": "eirie",
+     "garment": "torso_top",
+     "fit": "DEFAULT BASE FIT",
+     "glb": "res://models/eirie_torso_top_fitted.glb",
+     "body_hide_glb": "res://models/eirie_torso_top_body_hide.glb"
+    },
+    {
+     "id": "eirie_torso_top_sexy_loose_glitch_variant",
+     "girl": "eirie",
+     "garment": "torso_top",
+     "fit": "SEXY LOOSE / GLITCH WEARING DEFAULT (labeled variant)",
+     "glb": "res://models/eirie_torso_top_fitted.glb",
+     "body_hide_glb": "res://models/eirie_torso_top_body_hide.glb"
+    },
+    {
+     "id": "dani_torso_top",
+     "girl": "dani",
+     "garment": "torso_top",
+     "fit": "DEFAULT BASE FIT",
+     "glb": "res://models/dani_torso_top_fitted.glb",
+     "body_hide_glb": "res://models/dani_torso_top_body_hide.glb"
+    },
+    {
+     "id": "lilith_torso_top",
+     "girl": "lilith",
+     "garment": "torso_top",
+     "fit": "DEFAULT BASE FIT",
+     "glb": "res://models/lilith_torso_top_fitted.glb",
+     "body_hide_glb": "res://models/lilith_torso_top_body_hide.glb"
+    }
+   ]
+  },
+  "bottom": {
+   "label": "Bottom",
+   "items": [
+    {
+     "id": "eirie_torso_bottom",
+     "girl": "eirie",
+     "garment": "torso_bottom",
+     "fit": "DEFAULT BASE FIT",
+     "glb": "res://models/eirie_torso_bottom_fitted.glb",
+     "body_hide_glb": "res://models/eirie_torso_bottom_body_hide.glb"
+    },
+    {
+     "id": "dani_torso_bottom",
+     "girl": "dani",
+     "garment": "torso_bottom",
+     "fit": "DEFAULT BASE FIT",
+     "glb": "res://models/dani_torso_bottom_fitted.glb",
+     "body_hide_glb": "res://models/dani_torso_bottom_body_hide.glb"
+    },
+    {
+     "id": "lilith_torso_bottom",
+     "girl": "lilith",
+     "garment": "torso_bottom",
+     "fit": "DEFAULT BASE FIT",
+     "glb": "res://models/lilith_torso_bottom_fitted.glb",
+     "body_hide_glb": "res://models/lilith_torso_bottom_body_hide.glb"
+    }
+   ]
+  },
+  "socks": {
+   "label": "Socks / Stockings",
+   "items": [
+    {
+     "id": "eirie_knee_high_socks",
+     "girl": "eirie",
+     "garment": "knee_high_socks",
+     "fit": "DEFAULT BASE FIT",
+     "glb": "res://models/eirie_knee_high_socks_fitted.glb",
+     "body_hide_glb": ""
+    },
+    {
+     "id": "dani_knee_high_socks",
+     "girl": "dani",
+     "garment": "knee_high_socks",
+     "fit": "DEFAULT BASE FIT",
+     "glb": "res://models/dani_knee_high_socks_fitted.glb",
+     "body_hide_glb": ""
+    },
+    {
+     "id": "lilith_knee_high_socks",
+     "girl": "lilith",
+     "garment": "knee_high_socks",
+     "fit": "DEFAULT BASE FIT",
+     "glb": "res://models/lilith_knee_high_socks_fitted.glb",
+     "body_hide_glb": ""
+    }
+   ]
+  }
+ },
+ "body_hide_unions": {
+  "eirie:bottom+top": "res://models/eirie_hide_bottom_top.glb",
+  "eirie:bottom+socks+top": "res://models/eirie_hide_bottom_socks_top.glb",
+  "eirie:socks+top": "res://models/eirie_hide_socks_top.glb",
+  "dani:bottom+top": "res://models/dani_hide_bottom_top.glb",
+  "dani:bottom+socks+top": "res://models/dani_hide_bottom_socks_top.glb",
+  "dani:socks+top": "res://models/dani_hide_socks_top.glb",
+  "lilith:bottom+top": "res://models/lilith_hide_bottom_top.glb",
+  "lilith:bottom+socks+top": "res://models/lilith_hide_bottom_socks_top.glb",
+  "lilith:socks+top": "res://models/lilith_hide_socks_top.glb"
+ },
+ "rule": "DEFAULT BASE FIT first per body, wear variants labeled, default always gettable back to; equip worn on model with body-hide swap; remove restores body"
+}

@@ -1,0 +1,37 @@
+{
+ "girl": "dani",
+ "garment": "torso_bottom",
+ "slot": "bottom",
+ "fit_label": "DEFAULT BASE FIT",
+ "method": "own-body shell, same skeleton, exact body weights, authored clearance along normals, rim taper, landmarks measured from own bones",
+ "measured": {
+  "height_m": 1.786,
+  "knee_z": 0.507,
+  "ankle_z": 0.086,
+  "hip_z": 1.061,
+  "garment_top_z": 1.171,
+  "calf_width_m": {
+   "L": 0.1127,
+   "R": 0.1126
+  }
+ },
+ "clearance_m": 0.007,
+ "clearance_verified": {
+  "min_m": 0.0003,
+  "median_m": 0.007,
+  "verts_inside_body": "visual gate (signed BVH unreliable on thin DAZ geometry)",
+  "verts_checked": 823
+ },
+ "verts": 789,
+ "faces": 1322,
+ "body_mesh": "torso_bottom_Fitted_dani",
+ "out_glb": "/home/hatch/workspace/xxxsl-fit-fix-list/models/dani_torso_bottom_fitted.glb",
+ "bytes": 165520,
+ "sha256": "3b88568ef6ec53994719534020810462cbaded38dd66c1604015ebb3ef711105",
+ "body_hide_region": "own body minus garment region, exported hide GLB, swapped at equip",
+ "hide_out_glb": "/home/hatch/workspace/xxxsl-fit-fix-list/models/dani_torso_bottom_body_hide.glb",
+ "variants": [
+  "DEFAULT BASE FIT (this)",
+  "wear variants saved labeled, default always gettable back to"
+ ]
+}

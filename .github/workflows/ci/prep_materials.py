@@ -7212,6 +7212,11 @@ def main(argv):
             _m = bpy.data.materials.get("xxxsl_flat") or \
                 bpy.data.materials.new("xxxsl_flat")
             _m.use_nodes = True
+            _m.diffuse_color = (0.2, 0.15, 0.1, 1.0)
+            for _n in _m.node_tree.nodes:
+                if _n.type == "BSDF_PRINCIPLED":
+                    _n.inputs["Base Color"].default_value = \
+                        (0.2, 0.15, 0.1, 1.0)
             ob.data.materials.append(_m)
             print("PREP-MAT114 %r flat material (FIX 114)"
                   % ob.name)

@@ -223,6 +223,9 @@ def classify_map_role(name):
         # FIX 61 joined packed suffixes: GlassesSRM, shoesSPC
         if joined.endswith(("srm", "spc")):
             return "other"
+        if "bumpy" in joined or "maskmap" in joined or "blendmap" in joined or \
+                re.match(r"^section\d+$", joined):
+            return "other"  # FIX 102/106 masks never diffuse
         if joined.endswith("dif"):
             return "diffuse"
         if joined.endswith("nrm"):

@@ -7175,8 +7175,11 @@ def main(argv):
                 w = sum(ge.weight for ge in v.groups
                         if ge.group in fidx)
                 pp = mw @ v.co
-                if w >= 0.5 and 0.10 <= pp.z <= 0.16:
+                if w >= 0.25 and 0.08 <= pp.z <= 0.18:
                     anchors.setdefault(pp.x < 0, []).append(pp)
+            print("PREP-FOOT113DBG %r fidx=%d anchors=%s"
+                  % (ob.name, len(fidx),
+                     {s: len(v) for s, v in anchors.items()}))
             if len(anchors) < 2:
                 continue
             anchor = {s: sum(ps, ps[0].copy() * 0) / len(ps)
@@ -7191,7 +7194,7 @@ def main(argv):
                 w = sum(ge.weight for ge in v.groups
                         if ge.group in fidx)
                 pp = mw @ v.co
-                if w < 0.5 or pp.z >= 0.14:
+                if w < 0.25 or pp.z >= 0.14:
                     continue
                 tt = min(1.0, max(0.0, (0.14 - pp.z) / 0.06))
                 kb.data[v.index].co = inv @ pp.lerp(

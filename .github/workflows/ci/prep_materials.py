@@ -572,7 +572,7 @@ def classify_map_role(name):
         # FIX 106: blendmap + Section### mask tiles are
         # never diffuse (Lara blue holster, solo #70).
         if "bumpy" in joined or "blendmap" in joined or \
-                re.match(r"^section\d+$", joined):
+                re.match(r"^section\d*$", joined):
             return "other"
         if "diffusemap" in joined or "albedomap" in joined:
             return "diffuse"

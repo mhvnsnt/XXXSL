@@ -7078,7 +7078,10 @@ def main(argv):
     # sets: preserved selectable default-off, never deleted.
     _prefix_groups = {}
     for ob in bpy.data.objects:
-        if ob.type != "MESH" or ob.hide_render:
+        # FIX 104b: source-hidden DOTD set still exports
+        # visible (exporter gathers hide_render objects);
+        # tag regardless of hide_render.
+        if ob.type != "MESH":
             continue
         if ob.get("xxxsl_wardrobe_role"):
             continue

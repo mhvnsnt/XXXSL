@@ -1434,3 +1434,6 @@ User approved queue 60-241 except Demon G9: Demon Morph for Genesis 9 (queue 194
 
 ## Dec 17, 2026 — Cloth/hair v6 landed
 Hair root cause measured: ToulouseHR joints garbage (lForearmBend dominant, no head weight) = side-to-side float in walk, bald back. Fix: roots rigid head bone exact, strand lag below roots, head collision; back covered. Garment clearance up, fragments dropped, boundary smoothing. Defects: hair flat red texture lost, waistband jagged/sagging, crotch fragment, shin clip at knee bunch, strain spike pull-down. reports/xxxsl-cloth-realism-v6-2026-12-17/. Board ~45% unchanged.
+
+## Dec 17, 2026 — Models alive + bone-collider cloth v9 landed
+User video technique (bone collider solvers, cloth vs skin vertex mesh) wired: 84 bone capsules + 40k skin-triangle samples skinned/frame, signed pushout; skin-inside top 64079->2436, pants 105928->7934. Alive layer: expr/breathing morphs, eyes/blink, finger/toe bones over shipped Idle/Walk, hair+cloth physics attached. Defects: eyes grey (iris tint owed), jaw/tongue/lip bone axis deformed face so zeroed (smile morph only), waistband flare, hair solver pass timed out, CPU offline. reports/xxxsl-cloth-alive-v9-2026-12-17/. Board ~45% unchanged.

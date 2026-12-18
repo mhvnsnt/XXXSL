@@ -569,6 +569,11 @@ def classify_map_role(name):
         # detailmerged_diffusemap IS the diffuse.
         if "maskmap" in joined or joined.endswith("mask"):
             return "other"
+        # FIX 106: blendmap + Section### mask tiles are
+        # never diffuse (Lara blue holster, solo #70).
+        if "blendmap" in joined or \
+                re.match(r"^section\d+$", joined):
+            return "other"
         if "diffusemap" in joined or "albedomap" in joined:
             return "diffuse"
         if joined.endswith("dif"):

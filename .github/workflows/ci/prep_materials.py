@@ -7155,6 +7155,51 @@ def main(argv):
                 r"Lar_(big_|small_)?toe", ob.name):
             _tag_wardrobe(ob.name, "alternate",
                           "default-boots-toes-fix112")
+    # FIX 113: default boots -> body foot-hide key on.
+    if _boots_default:
+        _foot_grp = re.compile(r"(foot|toe)(?!\.(ik|fk))", re.I)
+        for ob in bpy.data.objects:
+            if ob.type != "MESH" or ob.get(
+                    "xxxsl_wardrobe_role") in ("default",
+                                               "alternate"):
+                continue
+            groups = {g.index: g.name
+                      for g in ob.vertex_groups}
+            fidx = {i for i, n in groups.items()
+                    if _foot_grp.search(n)}
+            if not fidx:
+                continue
+            mw = ob.matrix_world
+            anchors = {}
+            for v in ob.data.vertices:
+                w = sum(ge.weight for ge in v.groups
+                        if ge.group in fidx)
+                pp = mw @ v.co
+                if w >= 0.5 and 0.10 <= pp.z <= 0.16:
+                    anchors.setdefault(pp.x < 0, []).append(pp)
+            if len(anchors) < 2:
+                continue
+            anchor = {s: sum(ps, ps[0].copy() * 0) / len(ps)
+                      for s, ps in anchors.items()}
+            if not ob.data.shape_keys:
+                ob.shape_key_add(name="Basis")
+            kb = ob.shape_key_add(name="xxxsl_foot_hide")
+            kb.relative_key = ob.data.shape_keys.key_blocks[0]
+            inv = mw.inverted()
+            moved = 0
+            for v in ob.data.vertices:
+                w = sum(ge.weight for ge in v.groups
+                        if ge.group in fidx)
+                pp = mw @ v.co
+                if w < 0.5 or pp.z >= 0.14:
+                    continue
+                tt = min(1.0, max(0.0, (0.14 - pp.z) / 0.06))
+                kb.data[v.index].co = inv @ pp.lerp(
+                    anchor[pp.x < 0], tt)
+                moved += 1
+            kb.value = 1.0
+            print("PREP-FOOT113 %r foot-hide %d verts (FIX 113)"
+                  % (ob.name, moved))
     # FIX 80/92: hidden wardrobe pack (Tifa: 50 hidden
     # outfit meshes / 16 families, no visible outfit) ->
     # bikini family is the fitted default shown; every

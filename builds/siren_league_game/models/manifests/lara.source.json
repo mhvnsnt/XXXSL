@@ -7542,9 +7542,9 @@
    "shape_key_names": [],
    "mesh_data": "Mesh_7_mesh0006.005",
    "verts": 4764,
-   "wardrobe_role": null,
-   "default_on": null,
-   "selectable": null,
+   "wardrobe_role": "alternate",
+   "default_on": false,
+   "selectable": true,
    "exportable": true
   },
   "Lara Croft Croft Fitness - Pants": {
@@ -8769,9 +8769,9 @@
    "shape_key_names": [],
    "mesh_data": "Mesh_7_mesh0006.009",
    "verts": 4764,
-   "wardrobe_role": null,
-   "default_on": null,
-   "selectable": null,
+   "wardrobe_role": "alternate",
+   "default_on": false,
+   "selectable": true,
    "exportable": true
   },
   "Lara Croft Henley - Holster 1": {
@@ -10333,9 +10333,9 @@
    "shape_key_names": [],
    "mesh_data": "Mesh_7_mesh0006.011",
    "verts": 4764,
-   "wardrobe_role": null,
-   "default_on": null,
-   "selectable": null,
+   "wardrobe_role": "alternate",
+   "default_on": false,
+   "selectable": true,
    "exportable": true
   },
   "Lara Croft Kantu's Gilded Vest - Gloves": {
@@ -15037,9 +15037,9 @@
    "shape_key_names": [],
    "mesh_data": "Mesh_7_mesh0006.014",
    "verts": 4764,
-   "wardrobe_role": null,
-   "default_on": null,
-   "selectable": null,
+   "wardrobe_role": "alternate",
+   "default_on": false,
+   "selectable": true,
    "exportable": true
   },
   "Lara Croft Tactical Adventurer - DOTD Backbag": {
@@ -15047,9 +15047,9 @@
    "shape_key_names": [],
    "mesh_data": "DOTD Bag",
    "verts": 4978,
-   "wardrobe_role": null,
-   "default_on": null,
-   "selectable": null,
+   "wardrobe_role": "alternate",
+   "default_on": false,
+   "selectable": true,
    "exportable": true
   },
   "Lara Croft Tactical Adventurer - DOTD Bow Bag": {
@@ -15057,9 +15057,9 @@
    "shape_key_names": [],
    "mesh_data": "DOTD Bow Bag",
    "verts": 3454,
-   "wardrobe_role": null,
-   "default_on": null,
-   "selectable": null,
+   "wardrobe_role": "alternate",
+   "default_on": false,
+   "selectable": true,
    "exportable": true
   },
   "Lara Croft Tactical Adventurer - DOTD Carabiner": {
@@ -15067,9 +15067,9 @@
    "shape_key_names": [],
    "mesh_data": "DOTD Carabiner",
    "verts": 2456,
-   "wardrobe_role": null,
-   "default_on": null,
-   "selectable": null,
+   "wardrobe_role": "alternate",
+   "default_on": false,
+   "selectable": true,
    "exportable": true
   },
   "Lara Croft Tactical Adventurer - DOTD Mask": {
@@ -15077,9 +15077,9 @@
    "shape_key_names": [],
    "mesh_data": "DOTD Mask",
    "verts": 1356,
-   "wardrobe_role": null,
-   "default_on": null,
-   "selectable": null,
+   "wardrobe_role": "alternate",
+   "default_on": false,
+   "selectable": true,
    "exportable": true
   },
   "Lara Croft Tactical Adventurer - DOTD Poncho": {
@@ -15087,9 +15087,9 @@
    "shape_key_names": [],
    "mesh_data": "DOTD Poncho",
    "verts": 4917,
-   "wardrobe_role": null,
-   "default_on": null,
-   "selectable": null,
+   "wardrobe_role": "alternate",
+   "default_on": false,
+   "selectable": true,
    "exportable": true
   },
   "Lara Croft Tactical Adventurer - DOTD Rope": {
@@ -15097,9 +15097,9 @@
    "shape_key_names": [],
    "mesh_data": "DOTD Rope",
    "verts": 6634,
-   "wardrobe_role": null,
-   "default_on": null,
-   "selectable": null,
+   "wardrobe_role": "alternate",
+   "default_on": false,
+   "selectable": true,
    "exportable": true
   },
   "Lara Croft Tactical Adventurer - Gloves": {
@@ -15930,9 +15930,9 @@
    "shape_key_names": [],
    "mesh_data": "Mesh_7_mesh0006.008",
    "verts": 4764,
-   "wardrobe_role": null,
-   "default_on": null,
-   "selectable": null,
+   "wardrobe_role": "alternate",
+   "default_on": false,
+   "selectable": true,
    "exportable": true
   },
   "Lara Croft Tunic of the Exiled Fox - Gloves": {
@@ -17328,9 +17328,9 @@
    ],
    "mesh_data": "Lara Croft Wraithskin - Pants Pulled Up",
    "verts": 8919,
-   "wardrobe_role": null,
-   "default_on": null,
-   "selectable": null,
+   "wardrobe_role": "alternate",
+   "default_on": false,
+   "selectable": true,
    "exportable": true
   },
   "Lara Croft Wraithskin - Shoes": {
@@ -17450,9 +17450,9 @@
    "shape_key_names": [],
    "mesh_data": "Lara Croft Wraithskin - Tank top Shirt Pulled Up",
    "verts": 6703,
-   "wardrobe_role": null,
-   "default_on": null,
-   "selectable": null,
+   "wardrobe_role": "alternate",
+   "default_on": false,
+   "selectable": true,
    "exportable": true
   },
   "Lara_Croft_Eyes_OG": {
@@ -31141,6 +31141,14 @@
    "fitted_required": true,
    "preserved": true
   },
+  "Lara Croft Croft Fitness - Crampons": {
+   "node": "Lara Croft Croft Fitness - Crampons",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
   "Lara Croft Croft Fitness - Pants": {
    "node": "Lara Croft Croft Fitness - Pants",
    "role": "alternate",
@@ -31471,6 +31479,14 @@
   },
   "Lara Croft Henley - Boots": {
    "node": "Lara Croft Henley - Boots",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "Lara Croft Henley - Crampons": {
+   "node": "Lara Croft Henley - Crampons",
    "role": "alternate",
    "default_on": false,
    "selectable": true,
@@ -32135,6 +32151,14 @@
   },
   "Lara Croft Kantu's Gilded Vest - Coins": {
    "node": "Lara Croft Kantu's Gilded Vest - Coins",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "Lara Croft Kantu's Gilded Vest - Crampons": {
+   "node": "Lara Croft Kantu's Gilded Vest - Crampons",
    "role": "alternate",
    "default_on": false,
    "selectable": true,
@@ -33677,6 +33701,62 @@
    "fitted_required": true,
    "preserved": true
   },
+  "Lara Croft Tactical Adventurer - Crampons": {
+   "node": "Lara Croft Tactical Adventurer - Crampons",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "Lara Croft Tactical Adventurer - DOTD Backbag": {
+   "node": "Lara Croft Tactical Adventurer - DOTD Backbag",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "Lara Croft Tactical Adventurer - DOTD Bow Bag": {
+   "node": "Lara Croft Tactical Adventurer - DOTD Bow Bag",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "Lara Croft Tactical Adventurer - DOTD Carabiner": {
+   "node": "Lara Croft Tactical Adventurer - DOTD Carabiner",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "Lara Croft Tactical Adventurer - DOTD Mask": {
+   "node": "Lara Croft Tactical Adventurer - DOTD Mask",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "Lara Croft Tactical Adventurer - DOTD Poncho": {
+   "node": "Lara Croft Tactical Adventurer - DOTD Poncho",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "Lara Croft Tactical Adventurer - DOTD Rope": {
+   "node": "Lara Croft Tactical Adventurer - DOTD Rope",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
   "Lara Croft Tactical Adventurer - Gloves": {
    "node": "Lara Croft Tactical Adventurer - Gloves",
    "role": "alternate",
@@ -33799,6 +33879,14 @@
   },
   "Lara Croft Tunic of the Exiled Fox - Boots": {
    "node": "Lara Croft Tunic of the Exiled Fox - Boots",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
+  "Lara Croft Tunic of the Exiled Fox - Crampons": {
+   "node": "Lara Croft Tunic of the Exiled Fox - Crampons",
    "role": "alternate",
    "default_on": false,
    "selectable": true,
@@ -34253,6 +34341,14 @@
    "fitted_required": true,
    "preserved": true
   },
+  "Lara Croft Wraithskin - Pants Pulled Up": {
+   "node": "Lara Croft Wraithskin - Pants Pulled Up",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
   "Lara Croft Wraithskin - Shoes": {
    "node": "Lara Croft Wraithskin - Shoes",
    "role": "alternate",
@@ -34277,6 +34373,14 @@
    "fitted_required": true,
    "preserved": true
   },
+  "Lara Croft Wraithskin - Tank top Shirt Pulled Up": {
+   "node": "Lara Croft Wraithskin - Tank top Shirt Pulled Up",
+   "role": "alternate",
+   "default_on": false,
+   "selectable": true,
+   "fitted_required": true,
+   "preserved": true
+  },
   "Mesh_0_1": {
    "node": "Mesh_0_1",
    "role": "alternate",
@@ -34294,6 +34398,6 @@
    "preserved": true
   }
  },
- "glb_bytes": 3160732188,
+ "glb_bytes": 3160735212,
  "preset": "XXXSL locked no-loss glTF export preset"
 }

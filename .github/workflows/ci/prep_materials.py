@@ -7132,6 +7132,29 @@ def main(argv):
                   "pieces %s (FIX 105)" % sorted(_hidden_alts))
             _preserve_alternates(sorted(_hidden_alts),
                                  "hidden-family-stack")
+    # FIX 112: default footwear Clip fix on; toes alternate
+    # when boots are default (Lara bare feet, solo #75).
+    _boots_default = any(
+        ob.get("xxxsl_wardrobe_role") == "default" and
+        re.search(r"boot|shoe|heel|sneaker", ob.name, re.I)
+        for ob in bpy.data.objects if ob.type == "MESH")
+    for ob in bpy.data.objects:
+        if ob.type != "MESH":
+            continue
+        if ob.get("xxxsl_wardrobe_role") == "default" and \
+                re.search(r"boot|shoe|heel|sneaker",
+                          ob.name, re.I):
+            sk = ob.data.shape_keys
+            if sk:
+                for kb in sk.key_blocks:
+                    if re.search(r"clip ?fix", kb.name, re.I):
+                        print("PREP-FOOT112 %r %r %r -> 1.0"
+                              % (ob.name, kb.name, kb.value))
+                        kb.value = 1.0
+        if _boots_default and re.match(
+                r"Lar_(big_|small_)?toe", ob.name):
+            _tag_wardrobe(ob.name, "alternate",
+                          "default-boots-toes-fix112")
     # FIX 80/92: hidden wardrobe pack (Tifa: 50 hidden
     # outfit meshes / 16 families, no visible outfit) ->
     # bikini family is the fitted default shown; every

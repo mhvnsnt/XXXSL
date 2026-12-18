@@ -4403,6 +4403,11 @@ def remove_hidden_proxy_meshes(report):
                      for sl in ob.material_slots
                      if sl.material is not None]
         faces = len(ob.data.polygons)
+        # FIX 110: wardrobe alternates never proxy-deleted
+        # (Lara belt/holster alternates, solo #73).
+        if ob.get("xxxsl_wardrobe_role") == "alternate":
+            kept += 1
+            continue
         reason = proxy_removal_reason(
             ob.name, bool(ob.hide_render), slot_names,
             faces, slot_info,

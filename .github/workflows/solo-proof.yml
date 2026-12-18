@@ -25,6 +25,11 @@ on:
         required: false
         type: string
         default: ""
+      export_run_id:
+        description: "Export run ID to pull export-<girl> artifact GLB from (repo quota route)"
+        required: false
+        type: string
+        default: ""
       godot_url:
         description: "Godot linux x86_64 zip URL (UNTESTED default)"
         required: false
@@ -33,6 +38,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 concurrency:
   group: solo-proof
@@ -121,6 +127,19 @@ jobs:
           print("SOLO-GLB identity verified: gate target == chunk MANIFEST"
                 " == gate manifest bytes")
           PYEOF
+
+      - name: Install GLB from export artifact (if given)
+        if: inputs.export_run_id != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p work/artifact "$GAME/models"
+          gh run download "${{ inputs.export_run_id }}" --repo "$GITHUB_REPOSITORY" --name "export-${GIRL}" --dir work/artifact
+          GLB="$(find work/artifact -name "${GIRL}.glb" -type f | head -n1)"
+          [ -n "$GLB" ] || { echo "FAIL: no ${GIRL}.glb in artifact"; find work/artifact | head; exit 3; }
+          cp "$GLB" "$GAME/models/${GIRL}.glb"
+          echo "SOLO-GLB artifact target: $(stat -c%s "$GAME/models/${GIRL}.glb") bytes sha256 $(sha256sum "$GAME/models/${GIRL}.glb" | cut -d' ' -f1)"
 
       - name: Static defect gate (must PASS before capture)
         run: |

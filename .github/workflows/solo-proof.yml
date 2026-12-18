@@ -139,6 +139,8 @@ jobs:
           GLB="$(find work/artifact -name "${GIRL}.glb" -type f | head -n1)"
           [ -n "$GLB" ] || { echo "FAIL: no ${GIRL}.glb in artifact"; find work/artifact | head; exit 3; }
           cp "$GLB" "$GAME/models/${GIRL}.glb"
+          GM="$(find work/artifact -name "${GIRL}.gate.json" -type f | head -n1)"
+          if [ -n "$GM" ]; then mkdir -p "$GAME/models/manifests"; cp "$GM" "$GAME/models/manifests/${GIRL}.gate.json"; echo "SOLO-GLB gate manifest installed from artifact"; fi
           echo "SOLO-GLB artifact target: $(stat -c%s "$GAME/models/${GIRL}.glb") bytes sha256 $(sha256sum "$GAME/models/${GIRL}.glb" | cut -d' ' -f1)"
 
       - name: Static defect gate (must PASS before capture)

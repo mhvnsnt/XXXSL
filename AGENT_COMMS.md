@@ -1427,3 +1427,7 @@ Board unchanged ~45%.
 
 ## Dial hunt wave 2 queued 173-241 — Dec 17 2026
 User 17:31 CST ordered more dials all types + not-yet-gotten. 69 FREE G8/8.1/9 packs queued RENDERHUB_QUEUE.md 173-241, report reports/dial-hunt-wave2-2026-12-17/, registry entries all five repos. Claimed in hand 0 (cap spent, sign-in sources need live browser); nothing marked owned from listing. Deduped vs 1-172/owned/struck. Board overall ~45%, models ~4%.
+
+## Dec 17, 2026 — Demon G9 struck, Chidinma replacement
+
+User approved queue 60-241 except Demon G9: Demon Morph for Genesis 9 (queue 194) struck, never claim/re-present. Demon Legs G9 (195) and Genesis 9 Horns (196) are separate packs, kept. Queue 194 replaced with Chidinma for Genesis 8 Female (USB), FREE $0.00 verified, default-capable, same-day wiring target G8 creator dials. Queue + registry in all five repos updated.

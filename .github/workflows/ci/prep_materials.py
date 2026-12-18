@@ -7186,7 +7186,7 @@ def main(argv):
                       for s, ps in anchors.items()}
             if not ob.data.shape_keys:
                 ob.shape_key_add(name="Basis")
-            kb = ob.shape_key_add(name="xxxsl_foot_hide")
+            kb = ob.shape_key_add(name="xxxsl_foot_restore")
             kb.relative_key = ob.data.shape_keys.key_blocks[0]
             inv = mw.inverted()
             moved = 0
@@ -7197,12 +7197,24 @@ def main(argv):
                 if w < 0.25 or pp.z >= 0.14:
                     continue
                 tt = min(1.0, max(0.0, (0.14 - pp.z) / 0.06))
-                kb.data[v.index].co = inv @ pp.lerp(
-                    anchor[pp.x < 0], tt)
+                _collapsed = inv @ pp.lerp(anchor[pp.x < 0], tt)
+                kb.data[v.index].co = v.co.copy()
+                ob.data.shape_keys.key_blocks[0].data[
+                    v.index].co = _collapsed
+                v.co = _collapsed
                 moved += 1
-            kb.value = 1.0
+            kb.value = 0.0
             print("PREP-FOOT113 %r foot-hide %d verts (FIX 113)"
                   % (ob.name, moved))
+    # FIX 114: no-slot meshes get flat material (gate).
+    for ob in bpy.data.objects:
+        if ob.type == "MESH" and not ob.material_slots:
+            _m = bpy.data.materials.get("xxxsl_flat") or \
+                bpy.data.materials.new("xxxsl_flat")
+            _m.use_nodes = True
+            ob.data.materials.append(_m)
+            print("PREP-MAT114 %r flat material (FIX 114)"
+                  % ob.name)
     # FIX 80/92: hidden wardrobe pack (Tifa: 50 hidden
     # outfit meshes / 16 families, no visible outfit) ->
     # bikini family is the fitted default shown; every

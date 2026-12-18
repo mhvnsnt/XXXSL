@@ -1431,3 +1431,6 @@ User 17:31 CST ordered more dials all types + not-yet-gotten. 69 FREE G8/8.1/9 p
 ## Dec 17, 2026 — Demon G9 struck, Chidinma replacement
 
 User approved queue 60-241 except Demon G9: Demon Morph for Genesis 9 (queue 194) struck, never claim/re-present. Demon Legs G9 (195) and Genesis 9 Horns (196) are separate packs, kept. Queue 194 replaced with Chidinma for Genesis 8 Female (USB), FREE $0.00 verified, default-capable, same-day wiring target G8 creator dials. Queue + registry in all five repos updated.
+
+## Dec 17, 2026 — Cloth/hair v6 landed
+Hair root cause measured: ToulouseHR joints garbage (lForearmBend dominant, no head weight) = side-to-side float in walk, bald back. Fix: roots rigid head bone exact, strand lag below roots, head collision; back covered. Garment clearance up, fragments dropped, boundary smoothing. Defects: hair flat red texture lost, waistband jagged/sagging, crotch fragment, shin clip at knee bunch, strain spike pull-down. reports/xxxsl-cloth-realism-v6-2026-12-17/. Board ~45% unchanged.

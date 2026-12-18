@@ -5150,6 +5150,16 @@ def repair_material(mat, report, used=True, faces=None):
                 entry["clamps"].append(
                     "%s %r -> %r (glTF schema [0,1])"
                     % (inp.name, val, fixed))
+        # FIX 111: capture authored chain colors before collapse.
+        _authored111 = []
+        try:
+            for _s in base_color_chain_sockets(pr):
+                _c = _color_default(_s["socket"])
+                if _c and not is_flat_grey(_c) and \
+                        max(_c[:3]) < 0.999:
+                    _authored111.append((_s["label"], _c))
+        except Exception:
+            _authored111 = []
         # Direct-wire slot picks the exporter cannot recognize.
         for slot in DIRECT_SLOTS:
             if slot not in pr.inputs or is_direct(pr, slot):
@@ -5236,6 +5246,22 @@ def repair_material(mat, report, used=True, faces=None):
                     "invented (run #8/#9 guard)"
                     % {n: classify_map_role(n)
                        for n in sorted(tex_by_name)})
+            if not rescue and name and classify_map_role(name) \
+                    not in ("diffuse", "unknown") and _authored111:
+                _label, _c = max(
+                    _authored111,
+                    key=lambda lc: max(lc[1][:3]) - min(lc[1][:3]))
+                _bc = pr.inputs["Base Color"]
+                for _l in list(_bc.links):
+                    tree.links.remove(_l)
+                _bc.default_value = tuple(_c[:3]) + (1.0,)
+                mat.diffuse_color = _bc.default_value
+                entry["repairs"].append(
+                    "Base Color: non-diffuse pick %s unlinked; "
+                    "authored chain color %s from %s "
+                    "(candidates %s) (FIX 111)"
+                    % (name, list(_bc.default_value), _label,
+                       _authored111))
             if rescue:
                 node = new_tex_node(tree,
                                     bpy.data.images[rescue],

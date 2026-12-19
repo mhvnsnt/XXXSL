@@ -7155,6 +7155,11 @@ def main(argv):
                 r"Lar_(big_|small_)?toe", ob.name):
             _tag_wardrobe(ob.name, "alternate",
                           "default-boots-toes-fix112")
+            # FIX 115: collapse toe verts to ankle (renderer
+            # ignores alternate visibility for these).
+            for v in ob.data.vertices:
+                v.co.z = max(v.co.z, 0.12)
+                v.co.y *= 0.2
     # FIX 113: default boots -> body foot-hide key on.
     if _boots_default:
         _foot_grp = re.compile(r"(foot|toe)(?!\.(ik|fk))", re.I)

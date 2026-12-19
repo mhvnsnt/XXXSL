@@ -7194,9 +7194,9 @@ def main(argv):
                 w = sum(ge.weight for ge in v.groups
                         if ge.group in fidx)
                 pp = mw @ v.co
-                if w < 0.25 or pp.z >= 0.14:
+                if w < 0.25 or pp.z >= 0.20:
                     continue
-                tt = min(1.0, max(0.0, (0.14 - pp.z) / 0.06))
+                tt = min(1.0, max(0.0, (0.20 - pp.z) / 0.06))
                 _collapsed = inv @ pp.lerp(anchor[pp.x < 0], tt)
                 kb.data[v.index].co = v.co.copy()
                 ob.data.shape_keys.key_blocks[0].data[

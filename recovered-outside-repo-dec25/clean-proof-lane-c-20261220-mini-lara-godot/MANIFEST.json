@@ -1,0 +1,3305 @@
+{
+ "batch": "clean_proof_lane_c_mini_lara_godot_20261220",
+ "source": "clean_proof_lane_c_20261220/mini_lara/.godot",
+ "dest": "recovered-outside-repo-dec25/clean-proof-lane-c-20261220-mini-lara-godot",
+ "file_count": 646,
+ "original_bytes": 193968158,
+ "zip_name": "clean_proof_lane_c_mini_lara_godot_20261220.zip",
+ "zip_size": 193198988,
+ "zip_sha256": "e092b3dcf78e913f261e40373fdf23e25650f7bfbf432f78d1757d28acdf0c5f",
+ "reassemble": "cat clean_proof_lane_c_mini_lara_godot_20261220.zip.part* > clean_proof_lane_c_mini_lara_godot_20261220.zip (pieces in numeric order); verify zip_sha256, then unzip",
+ "parts": [
+  {
+   "name": "clean_proof_lane_c_mini_lara_godot_20261220.zip.part001",
+   "size": 20000000,
+   "sha256": "e733355d6984ef7e10a06f3c2a39b193e1cac80134f071f3e2c7f3ed7289461f",
+   "blob_sha": "5115a606f97c76135cf10479ebcf0f088f0fd083"
+  },
+  {
+   "name": "clean_proof_lane_c_mini_lara_godot_20261220.zip.part002",
+   "size": 20000000,
+   "sha256": "9d04c8ac8157920c878c9f3143597dc036eedb26ec34ab7a1d41862933f930d9",
+   "blob_sha": "b45a692dcba5c39cf1c677f9c2b9486ec2183eb9"
+  },
+  {
+   "name": "clean_proof_lane_c_mini_lara_godot_20261220.zip.part003",
+   "size": 20000000,
+   "sha256": "596ee683e576c34eb4047616443bc064050ec0f88d773ec3c7cef5f260a5d90b",
+   "blob_sha": "d2e125ed1600ed5a97b05f2b29828829312230d0"
+  },
+  {
+   "name": "clean_proof_lane_c_mini_lara_godot_20261220.zip.part004",
+   "size": 20000000,
+   "sha256": "181c7ebdda5a783fb556c377423cb5cb82f43fd363d5ddb91318de420bec1a6b",
+   "blob_sha": "36a8bb0e54f6eb6b2947ffed5522ac04130aeb7a"
+  },
+  {
+   "name": "clean_proof_lane_c_mini_lara_godot_20261220.zip.part005",
+   "size": 20000000,
+   "sha256": "4ecd5acfabe6eb40c256f8e5022aa10e3f9fe8ddca5050ae70d25b8ac9a0147a",
+   "blob_sha": "7746236b61fb3e5b2a78a9d746017c457178e65d"
+  },
+  {
+   "name": "clean_proof_lane_c_mini_lara_godot_20261220.zip.part006",
+   "size": 20000000,
+   "sha256": "6877967b25db9ec39751ec6e7014fecc8d52b338af5703cd05b91c731919b456",
+   "blob_sha": "a88e810c5bcda8291093f81106f1c6161bc384e3"
+  },
+  {
+   "name": "clean_proof_lane_c_mini_lara_godot_20261220.zip.part007",
+   "size": 20000000,
+   "sha256": "20e1feb478a956689a8321a9ebca2459fab97ec231611bddcafaffc6e3735565",
+   "blob_sha": "6ecf365ae5f09825f98bf603484958937db6b660"
+  },
+  {
+   "name": "clean_proof_lane_c_mini_lara_godot_20261220.zip.part008",
+   "size": 20000000,
+   "sha256": "45ea59900566323dcd9f278db421ea533f535736b76e65f2055a2c187cb5d07f",
+   "blob_sha": "a0af6a06331e91b8a6351082975b9ff7b3832aa4"
+  },
+  {
+   "name": "clean_proof_lane_c_mini_lara_godot_20261220.zip.part009",
+   "size": 20000000,
+   "sha256": "645cc7027a6f572a64a793cc84f58e6a173a97697132e3780440484cc14a1ece",
+   "blob_sha": "ad6a55c29b618b069529e9b1b6076309b6289453"
+  },
+  {
+   "name": "clean_proof_lane_c_mini_lara_godot_20261220.zip.part010",
+   "size": 13198988,
+   "sha256": "a75c293af718cd42391154d8d293110d8ae4067e93500530508d001ac2be87fa",
+   "blob_sha": "9ddb0166e364418e1acd22ce6352a24832bfadbc"
+  }
+ ],
+ "files": [
+  {
+   "path": ".godot/.gdignore",
+   "size": 1,
+   "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+   "path": ".godot/global_script_class_cache.cfg",
+   "size": 8,
+   "sha256": "f61aa7ad3097022d6a9d110ca3f73fa7bb348ec2cf9a6e7c9523574dc75f5a16"
+  },
+  {
+   "path": ".godot/imported/lara.glb-58a67f6fbd4187f9a9dfa918c60162a2.scn-2DlIOA",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": ".godot/imported/lara.glb-58a67f6fbd4187f9a9dfa918c60162a2.scn-AJrdES",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": ".godot/imported/lara_G8FBaseEyesB.webp-7a154b7590df835dab6582f02cd54db1.ctex",
+   "size": 155106,
+   "sha256": "3a9540ca4d193fd539fbe80645de89b5206f4cdeebbdadea4bef67d9b759fc87"
+  },
+  {
+   "path": ".godot/imported/lara_G8FBaseEyesB.webp-7a154b7590df835dab6582f02cd54db1.md5",
+   "size": 91,
+   "sha256": "37b00e33f861ebb9e416438cb6d4d940594b7a844df5256ab8bb34212815d95c"
+  },
+  {
+   "path": ".godot/imported/lara_ana_detail_cotton1_d.webp-2a07427c41892cc89c1f330fbf127759.ctex",
+   "size": 281248,
+   "sha256": "f023d01506956c4ffd58d03c438732b3ee4947e21f63f71dd85d8575816f9110"
+  },
+  {
+   "path": ".godot/imported/lara_ana_detail_cotton1_d.webp-2a07427c41892cc89c1f330fbf127759.md5",
+   "size": 91,
+   "sha256": "f7a9ca5898edebc30b4af15c80489519330d63342191d2586ef2d990194c83d0"
+  },
+  {
+   "path": ".godot/imported/lara_ana_lowerbody_d.webp-3f4cc68907aa8d97b12873cd78b92230.ctex",
+   "size": 700428,
+   "sha256": "f4e27b58e4a62c344acdf385be7306a520c9215a8e726d235a0198fe8a7b98a1"
+  },
+  {
+   "path": ".godot/imported/lara_ana_lowerbody_d.webp-3f4cc68907aa8d97b12873cd78b92230.md5",
+   "size": 91,
+   "sha256": "c4e5804e9ab5f668d8aa05ec847f3a6c74b4b8e8aae728b666cadcace93e217e"
+  },
+  {
+   "path": ".godot/imported/lara_ana_lowerbody_detail_mask_r.webp-c0266da497557f7447a47898009d5997.ctex",
+   "size": 413576,
+   "sha256": "d160210f6397d0b73dd96d04e754c2c05efec25070dc6f7d8fdae69239136690"
+  },
+  {
+   "path": ".godot/imported/lara_ana_lowerbody_detail_mask_r.webp-c0266da497557f7447a47898009d5997.md5",
+   "size": 91,
+   "sha256": "95709f511fac4162f6f021d99b8bca4e5e2344ed07b0ba4f48fa71baa3e4686e"
+  },
+  {
+   "path": ".godot/imported/lara_ana_lowerbody_n.webp-7b492ac5ab328a5bb24b5573a4165735.ctex",
+   "size": 316102,
+   "sha256": "512c34c78e7dec0d3a8fd3251f2c122e1be2086a5d532d3e42bb82b8ca22bb48"
+  },
+  {
+   "path": ".godot/imported/lara_ana_lowerbody_n.webp-7b492ac5ab328a5bb24b5573a4165735.md5",
+   "size": 91,
+   "sha256": "2dbf4e710d6e36d368a04058e8f4be11c8f74e7d7bfeb52bc8620647d3ef9c12"
+  },
+  {
+   "path": ".godot/imported/lara_ana_sweater_detail_nout.webp-14dd0d723c397fa0a060455ca23384fa.ctex",
+   "size": 730376,
+   "sha256": "dd0c30e596dcc5fd25171f98d4c6d439ac8523cd925babb58382c9bfcda00f8c"
+  },
+  {
+   "path": ".godot/imported/lara_ana_sweater_detail_nout.webp-14dd0d723c397fa0a060455ca23384fa.md5",
+   "size": 91,
+   "sha256": "46100549055542b262313a0a5dd7f80830febbbb00c5a839d53ca96ba2ca4d1e"
+  },
+  {
+   "path": ".godot/imported/lara_ana_turtleneck_aoout.webp-12a02ae443e313b87bfa6d885dfc5bed.ctex",
+   "size": 129608,
+   "sha256": "27cfbdf69b0beec7c51948d6fdcc8f4b1322f3165782d92681a12dc90606cace"
+  },
+  {
+   "path": ".godot/imported/lara_ana_turtleneck_aoout.webp-12a02ae443e313b87bfa6d885dfc5bed.md5",
+   "size": 91,
+   "sha256": "646826e83b8222d902110737ad3ee00f768ab52cbb0735650ee8e6c056cbc338"
+  },
+  {
+   "path": ".godot/imported/lara_babayaga_accessories_d.webp-13db0dbf9a7f8e8c0ab4fbbdd03fbcda.ctex",
+   "size": 179000,
+   "sha256": "e18ad79f0aa4b64e168c8c9fe2f4ef11dc220eaa2f7397b46bcb25dcc0e73a7d"
+  },
+  {
+   "path": ".godot/imported/lara_babayaga_accessories_d.webp-13db0dbf9a7f8e8c0ab4fbbdd03fbcda.md5",
+   "size": 91,
+   "sha256": "92e764e7e1ac985f29d7bdefdfbb4a6bca369e85cfca691153deec1f61a3496e"
+  },
+  {
+   "path": ".godot/imported/lara_babayaga_accessories_n.webp-15dc75a16ca7de910825cbae2ebf4fa5.ctex",
+   "size": 352144,
+   "sha256": "86442ff5de06767dfb7b30b9d3d33a220b16fb93359e2e7e901e023c64a83148"
+  },
+  {
+   "path": ".godot/imported/lara_babayaga_accessories_n.webp-15dc75a16ca7de910825cbae2ebf4fa5.md5",
+   "size": 91,
+   "sha256": "40d0a4817e4b4ce96e30f681fbb2c0a3c6d4ea60f70b1493ed97db3dc282b54d"
+  },
+  {
+   "path": ".godot/imported/lara_babayaga_headdress_d.webp-110c32b383626d3eb55ed7261e06072b.ctex",
+   "size": 728250,
+   "sha256": "5650f3c8a4d5baadcda2970cc1d9f28ea00d30b851783f44b6d9ef379bedb9de"
+  },
+  {
+   "path": ".godot/imported/lara_babayaga_headdress_d.webp-110c32b383626d3eb55ed7261e06072b.md5",
+   "size": 91,
+   "sha256": "6b3db3af6d92ffa9eba120face88254b89870193c5e6b858bd2afe03244a340d"
+  },
+  {
+   "path": ".godot/imported/lara_babayaga_headdress_n.webp-a18020ca62cc0c54ddf2c8900a0f4d0e.ctex",
+   "size": 385788,
+   "sha256": "16eed726cc4ce596f385c748573b83a01dc1983b0baa030b7c5b46402a48010a"
+  },
+  {
+   "path": ".godot/imported/lara_babayaga_headdress_n.webp-a18020ca62cc0c54ddf2c8900a0f4d0e.md5",
+   "size": 91,
+   "sha256": "6878a235a09d9bb917457f2ecf97a46ae7b534b5db806f40784892da2a99f340"
+  },
+  {
+   "path": ".godot/imported/lara_babayaga_headdress_r.webp-78a9b823006aef2871d2497803536285.ctex",
+   "size": 411506,
+   "sha256": "616bd1e9bb8e79a52683873a1251a835e685bf61fa04056b22e3d5146dc3a195"
+  },
+  {
+   "path": ".godot/imported/lara_babayaga_headdress_r.webp-78a9b823006aef2871d2497803536285.md5",
+   "size": 91,
+   "sha256": "d311e457ee232fa47b4bf16eb473ddffdd86e26ba0a0fd995c8c0889f8092b1e"
+  },
+  {
+   "path": ".godot/imported/lara_babayaga_legs_d.webp-e2c3cf0e3cbd8d27da6e78df14a1f0c6.ctex",
+   "size": 698460,
+   "sha256": "21b0dfcff439c928c66aba8d7abfb13b031b7d99acba2ef2c1d35b652417db09"
+  },
+  {
+   "path": ".godot/imported/lara_babayaga_legs_d.webp-e2c3cf0e3cbd8d27da6e78df14a1f0c6.md5",
+   "size": 91,
+   "sha256": "eb888b15532a9797c5995f800f209aacdad8be35501ed69599c2655ed3600ef0"
+  },
+  {
+   "path": ".godot/imported/lara_babayaga_legs_n.webp-72a680aa780eda46b2d53eb09952e5ca.ctex",
+   "size": 442288,
+   "sha256": "dd1bb3267988fa3d264e115e473e1729bf2acde747f37beaf8c030e668e5d44b"
+  },
+  {
+   "path": ".godot/imported/lara_babayaga_legs_n.webp-72a680aa780eda46b2d53eb09952e5ca.md5",
+   "size": 91,
+   "sha256": "d4184bad032feb4cc7037e1a2a296a7e8dbc324dcfe0e3cec98def6d12f06c9f"
+  },
+  {
+   "path": ".godot/imported/lara_babayaga_legs_r.webp-57fd2dbf07aa5ff4ae183d202cff935d.ctex",
+   "size": 29608,
+   "sha256": "4dd840e0db3a858cfaaab84f85978b9894da81e09d11553735aef168ae2bd142"
+  },
+  {
+   "path": ".godot/imported/lara_babayaga_legs_r.webp-57fd2dbf07aa5ff4ae183d202cff935d.md5",
+   "size": 91,
+   "sha256": "cbacc6a63c257cee7752955fd7d60064d248f94a233ce5001088255ef5139be4"
+  },
+  {
+   "path": ".godot/imported/lara_babayaga_torso_d.webp-db9890399050d9455bab79bf9978b2f9.ctex",
+   "size": 751842,
+   "sha256": "789dc1e58365b81ac55d985728bc90ed11317e36c2df981b57b67cbac508142d"
+  },
+  {
+   "path": ".godot/imported/lara_babayaga_torso_d.webp-db9890399050d9455bab79bf9978b2f9.md5",
+   "size": 91,
+   "sha256": "99e00d371c16b142e11ccd307cf44bee9acbb9d9a2e06d2aa4129fe3a4f47753"
+  },
+  {
+   "path": ".godot/imported/lara_babayaga_torso_n.webp-a1cf741aca86376259b3ecbc9183bde4.ctex",
+   "size": 515874,
+   "sha256": "3760b71ff550e0fd9a4298ab13d146f6ceaecddabc233ba6252d06a1551b174b"
+  },
+  {
+   "path": ".godot/imported/lara_babayaga_torso_n.webp-a1cf741aca86376259b3ecbc9183bde4.md5",
+   "size": 91,
+   "sha256": "35ca46d0cd4faf41370fba2d863fc7bce169b9a30bdcce7f8777789b9c396873"
+  },
+  {
+   "path": ".godot/imported/lara_bumpy_nout.webp-36994a9fd6300b900e43045e0de9f0e9.ctex",
+   "size": 541400,
+   "sha256": "50754b27168d480560336309a1ae693f14872fc177806edf14f90e3f6ecb7fab"
+  },
+  {
+   "path": ".godot/imported/lara_bumpy_nout.webp-36994a9fd6300b900e43045e0de9f0e9.md5",
+   "size": 91,
+   "sha256": "9214eb2d5109686fc0229b921eb385f2a2cd37407e8299adc3b286021e87905e"
+  },
+  {
+   "path": ".godot/imported/lara_dayofthedead_bag_d.webp-4035ea2c7343d196725f5b0722e3d420.ctex",
+   "size": 939814,
+   "sha256": "bac040ab0b30ac4a098e533817b6dfb0268fba16b8f63189803e2c639f7be56d"
+  },
+  {
+   "path": ".godot/imported/lara_dayofthedead_bag_d.webp-4035ea2c7343d196725f5b0722e3d420.md5",
+   "size": 91,
+   "sha256": "afcb51175c6909b5cf3ca9d32e5d874d391e1eae2f55503d0121ffcdc83958c3"
+  },
+  {
+   "path": ".godot/imported/lara_dayofthedead_bag_n.webp-0b333679f06587dc49f4961730571cf5.ctex",
+   "size": 377844,
+   "sha256": "5c352b19fc13e46b401e45e35a1e2da1245f211fe1f10655126f551694b201a9"
+  },
+  {
+   "path": ".godot/imported/lara_dayofthedead_bag_n.webp-0b333679f06587dc49f4961730571cf5.md5",
+   "size": 91,
+   "sha256": "edbcbf30eeaad41b1ca49e7593f624f79282a6e4c8c050d5e689f57562648673"
+  },
+  {
+   "path": ".godot/imported/lara_dayofthedead_mas_d.webp-cd8265ca4fc634f3aab37c4c33514266.ctex",
+   "size": 868056,
+   "sha256": "2e7685bfdff2f23ae77f85558661f55404ec561e2860dc0da81d6e06ee15e6ed"
+  },
+  {
+   "path": ".godot/imported/lara_dayofthedead_mas_d.webp-cd8265ca4fc634f3aab37c4c33514266.md5",
+   "size": 91,
+   "sha256": "d6b90c33dfa34bddc95f7e14e725e57da9b4e7e9988bc00c10284d9b7ebc7773"
+  },
+  {
+   "path": ".godot/imported/lara_dayofthedead_mas_n.webp-4370fe6d16b76afb9f97740229f9eb09.ctex",
+   "size": 166156,
+   "sha256": "9fc1421fa574b2ef2970c8f8f51f9f93a3387ed7e09666ddb55fbcf5fc763609"
+  },
+  {
+   "path": ".godot/imported/lara_dayofthedead_mas_n.webp-4370fe6d16b76afb9f97740229f9eb09.md5",
+   "size": 91,
+   "sha256": "149f11f69cb261bf0a15b6e8bb9801b7cd8950a6e1f24879c20280a926ecfa3d"
+  },
+  {
+   "path": ".godot/imported/lara_dayofthedead_poncho_d.webp-6921ced23a3dd3b7d861fa1af9bb2cde.ctex",
+   "size": 572744,
+   "sha256": "0bc43c6ee470845291961818ec9c5075e13a4b05eeae6e95807b8f25406238ff"
+  },
+  {
+   "path": ".godot/imported/lara_dayofthedead_poncho_d.webp-6921ced23a3dd3b7d861fa1af9bb2cde.md5",
+   "size": 91,
+   "sha256": "94ead30db91877c1a89e1781d4139233f26b9a7ac7ab3a529b57f81022712b51"
+  },
+  {
+   "path": ".godot/imported/lara_dayofthedead_poncho_n.webp-09543253b060b5ea2066768e45a97a4d.ctex",
+   "size": 125228,
+   "sha256": "173a9bdb04a746bd98ee4ee4c03fefe3aeba23f49bfea7db7f4ef1e330aabe3f"
+  },
+  {
+   "path": ".godot/imported/lara_dayofthedead_poncho_n.webp-09543253b060b5ea2066768e45a97a4d.md5",
+   "size": 91,
+   "sha256": "bc4ba8c310e0697dd5c72b067fd5cbbf5e40009825b1e2a44bcfecaf61cdc7c6"
+  },
+  {
+   "path": ".godot/imported/lara_deathless_fur_capes_d.webp-b0db6e9093e6d65c089d96684383cb2d.ctex",
+   "size": 1381426,
+   "sha256": "a207b36f6da3a5525e86ec5f560d035412e6d6c5c81357edabb9618a2e2e2f85"
+  },
+  {
+   "path": ".godot/imported/lara_deathless_fur_capes_d.webp-b0db6e9093e6d65c089d96684383cb2d.md5",
+   "size": 91,
+   "sha256": "de5273b1e9676abf9391193fb2d43dd244b26811c0d8e5e9f83714d5b7d4a9f9"
+  },
+  {
+   "path": ".godot/imported/lara_deathless_fur_capes_n.webp-cc490891edd069b54d83f8578b13eb95.ctex",
+   "size": 500774,
+   "sha256": "a8cb3e552edfb96ae05f0f606dc1bd47acbc02f6f0bc04d97e5ca04dc9c81cc4"
+  },
+  {
+   "path": ".godot/imported/lara_deathless_fur_capes_n.webp-cc490891edd069b54d83f8578b13eb95.md5",
+   "size": 91,
+   "sha256": "27406ef5c65495f7b0f82a458843b3aaa5e89888fdb400f19ba84ae638cd706e"
+  },
+  {
+   "path": ".godot/imported/lara_deathless_fur_capes_r.webp-51a13bac30f2a7a56005a1d3e4a56f71.ctex",
+   "size": 221840,
+   "sha256": "83498453cca7017da9cb170ea76310bab61041c4156d257f10b88ee2bbac287e"
+  },
+  {
+   "path": ".godot/imported/lara_deathless_fur_capes_r.webp-51a13bac30f2a7a56005a1d3e4a56f71.md5",
+   "size": 91,
+   "sha256": "34d9e88f30abb430184d706d1b0b828ab152abf7ca33b5ac385d8a759e2c6b6a"
+  },
+  {
+   "path": ".godot/imported/lara_denim_d.webp-b61d85838c224963597537a2c40c94a8.ctex",
+   "size": 400844,
+   "sha256": "1c366187403abcbbddafe661bca97b777b6e695475878beebf4144b920263e05"
+  },
+  {
+   "path": ".godot/imported/lara_denim_d.webp-b61d85838c224963597537a2c40c94a8.md5",
+   "size": 91,
+   "sha256": "330d9ed53b0802aa7af63b942ab8532cf88ba46dc60f7e731c1f207fb07865cb"
+  },
+  {
+   "path": ".godot/imported/lara_denim_n.webp-af6b8a397b36ad1de23a9af05f4a0165.ctex",
+   "size": 635694,
+   "sha256": "bea41e28ef4f57c8b17ffcf58eb48eead2631b5257a6d8fb1a792c60710de662"
+  },
+  {
+   "path": ".godot/imported/lara_denim_n.webp-af6b8a397b36ad1de23a9af05f4a0165.md5",
+   "size": 91,
+   "sha256": "d47e372e69967c2f09407a2a210cc95a3ba13f698f90d42a16b055d64587289e"
+  },
+  {
+   "path": ".godot/imported/lara_denim_r.webp-383c12217eec659385c56f0de1f83c88.ctex",
+   "size": 541770,
+   "sha256": "10403a85e4e2619e800a3b5d595422c10fc2d370f73c6aab3febb60b63123968"
+  },
+  {
+   "path": ".godot/imported/lara_denim_r.webp-383c12217eec659385c56f0de1f83c88.md5",
+   "size": 91,
+   "sha256": "f3eeccaae917c4ddb9f8406b15090e6182b00831f9ef76090e5ef6cf328025c0"
+  },
+  {
+   "path": ".godot/imported/lara_flare_ao_v01out.webp-bc66b7dd19675a64724e6b7595d4c91f.ctex",
+   "size": 22736,
+   "sha256": "e8c16cd4db0c8339a3b1b83d5326c175636ddecfbd68d05a92ffe831b9c0880d"
+  },
+  {
+   "path": ".godot/imported/lara_flare_ao_v01out.webp-bc66b7dd19675a64724e6b7595d4c91f.md5",
+   "size": 91,
+   "sha256": "4f7ef196a99dd2f06011eded040907fbe4594a05f25e958976f1c6fb69a1b4d8"
+  },
+  {
+   "path": ".godot/imported/lara_flare_detail_normal_v01out.webp-dbef0c80a1298716cbb2aaf770cf3a8a.ctex",
+   "size": 94838,
+   "sha256": "ae521c5f33802cc078c0b0d66a01b762185a625e149d40ce80d996968fc8108c"
+  },
+  {
+   "path": ".godot/imported/lara_flare_detail_normal_v01out.webp-dbef0c80a1298716cbb2aaf770cf3a8a.md5",
+   "size": 91,
+   "sha256": "6bbfb35d8fe4000aa2a14bf3ab372a722ff4469933abbe64eec154d606be2342"
+  },
+  {
+   "path": ".godot/imported/lara_fur hair.webp-2176e6eb260771cfcd751559c24018d4.ctex",
+   "size": 861706,
+   "sha256": "04bb3cc0da8dfa4ed568308c8b6a4f7e41b2eef9faa857fbde558db9faa06db8"
+  },
+  {
+   "path": ".godot/imported/lara_fur hair.webp-2176e6eb260771cfcd751559c24018d4.md5",
+   "size": 91,
+   "sha256": "bfa8679c9a803c8055f76a1ee3c119b5f78e9191f159ade201e1275ed7df2654"
+  },
+  {
+   "path": ".godot/imported/lara_g_carabiner_diffusemap.webp-3484fedde83eea4e6984fdd49d78e13c.ctex",
+   "size": 74246,
+   "sha256": "2ff15dfc8789a5e5304b861ee65ba970ef1f9657da86266a9bdf2c69914d2cc6"
+  },
+  {
+   "path": ".godot/imported/lara_g_carabiner_diffusemap.webp-3484fedde83eea4e6984fdd49d78e13c.md5",
+   "size": 91,
+   "sha256": "17801248dd69f81f3f26f89a1c7ee350e59544cd97f8960fc405f391782012e2"
+  },
+  {
+   "path": ".godot/imported/lara_g_carabiner_normalmap.webp-c186229a305da98724f9c9b8048593e8.ctex",
+   "size": 16200,
+   "sha256": "e6a2b1912d44a3fb6da3182bd37b5f24fe2f62f7dda1001fe3367dc92204a96e"
+  },
+  {
+   "path": ".godot/imported/lara_g_carabiner_normalmap.webp-c186229a305da98724f9c9b8048593e8.md5",
+   "size": 91,
+   "sha256": "53c339428c5dee17e2f2c7d12efec5705e8fdc74eea815bebd89d6c4268fdc8a"
+  },
+  {
+   "path": ".godot/imported/lara_g_flashlight_diffusemap.webp-7e903bfcd6020bc98e2a6fa0f333a329.ctex",
+   "size": 98378,
+   "sha256": "8074c496d605544905481f467c7f606370d9c355f306393aba2217876d9138ad"
+  },
+  {
+   "path": ".godot/imported/lara_g_flashlight_diffusemap.webp-7e903bfcd6020bc98e2a6fa0f333a329.md5",
+   "size": 91,
+   "sha256": "496890aa1e9723145f3153c46d35814225e9d280e7e11b4ca412717bfb9a513e"
+  },
+  {
+   "path": ".godot/imported/lara_g_flashlight_normalmap.webp-ff6a3ac0f3c0b493355382140c8ef60e.ctex",
+   "size": 398278,
+   "sha256": "efe6328479435fb79dd4fe606aa04250353492a5ecb01705cf6f4294d671b936"
+  },
+  {
+   "path": ".godot/imported/lara_g_flashlight_normalmap.webp-ff6a3ac0f3c0b493355382140c8ef60e.md5",
+   "size": 91,
+   "sha256": "77089858a66e7309390cf37932c455ac4c87c67ef37adb96d9fc9f9df6a194d7"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_diffusemap.webp-ae7cc0e92e3edc3e093ec0821e4f584e.ctex",
+   "size": 284400,
+   "sha256": "7a7d1e88fa4d5195dee96a08e80e57b0f1cce8d28224d9eb7a79bfa20b874f56"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_diffusemap.webp-ae7cc0e92e3edc3e093ec0821e4f584e.md5",
+   "size": 91,
+   "sha256": "0527e15ecd644ddc8791da88588b6bd47dbb7594e34dca89e1b28a650a4f31f9"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_feathers_diffusemap.webp-180a153f6e91be388197a1d0f6787cd1.ctex",
+   "size": 1355354,
+   "sha256": "782e6bc3ebe1d548de63f49164c0558584010ecdd24c8a5688330b950ae5b3bf"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_feathers_diffusemap.webp-180a153f6e91be388197a1d0f6787cd1.md5",
+   "size": 91,
+   "sha256": "10f21da35e4004f378a3bc1aa1962c6fa81aa33dd1ce7e5cce305270d9b726bf"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_feathers_normalmap.webp-37a4d0ab0c2e09319a32d12da8e1a390.ctex",
+   "size": 567224,
+   "sha256": "572500ea944c9ee83632284b03ef4ebc0147479416b071c6dd2eca5897997f4a"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_feathers_normalmap.webp-37a4d0ab0c2e09319a32d12da8e1a390.md5",
+   "size": 91,
+   "sha256": "353872de0659cec8a7a34bf6d49ec30428ebdc592921572c8fb96670adebaa40"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_lvl0_diffusemap.webp-f090ad648d675890e9d8af2b7e83f1a1.ctex",
+   "size": 663412,
+   "sha256": "c1a7e71eb435ea06fa347d4158399b7bc8f7d312c918633fe62e3a8f94c4e0ab"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_lvl0_diffusemap.webp-f090ad648d675890e9d8af2b7e83f1a1.md5",
+   "size": 91,
+   "sha256": "27cb92fd4d9f61ac555b74f1be35e82e75c97f7d62cf6a815142ccf09d59e784"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_lvl0_normalmap.webp-3d699d9ed58e90e918e73e910fa09e95.ctex",
+   "size": 172898,
+   "sha256": "671fe40b3115dd94df28266fde0d52628ebfd5d983a0979bc7df0c02666bae3f"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_lvl0_normalmap.webp-3d699d9ed58e90e918e73e910fa09e95.md5",
+   "size": 91,
+   "sha256": "c0bb7da17c7dcdb3b69bed07648b80ad0fa2ca23bc24d2ab691a5477804e6710"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_lvl1_diffusemap.webp-08ab9508d6df4d2d80165e8d0ee16cea.ctex",
+   "size": 948758,
+   "sha256": "02551c5ea8b90973acba13e49cf2f1a993060973c2d2798180eec72c37bf82b4"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_lvl1_diffusemap.webp-08ab9508d6df4d2d80165e8d0ee16cea.md5",
+   "size": 91,
+   "sha256": "6b0f1d1d99b44240913121edac33c36adfe560dbcc5be4ca864e5c1a41d81bb8"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_lvl1_normalmap.webp-3e11b362b299f011ceb6fd0df725a689.ctex",
+   "size": 426968,
+   "sha256": "6e2ca7f6140d6df7019e4616564aac1743294860d00c7f662963634e6058c322"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_lvl1_normalmap.webp-3e11b362b299f011ceb6fd0df725a689.md5",
+   "size": 91,
+   "sha256": "a7a7d09d7e11085f39188d2d1368625f0757101f2bb631dff4f60cb66dcf28d8"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_lvl2_diffusemap.webp-1e4b393d404dc7ff718aa9696509c560.ctex",
+   "size": 1203828,
+   "sha256": "5443b969ebafda03aeafd9a44be20f3d62220bbb15de164882407e9048ce99d6"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_lvl2_diffusemap.webp-1e4b393d404dc7ff718aa9696509c560.md5",
+   "size": 91,
+   "sha256": "55546d6c5a5fc10bc1f7b7271a7dc06134e0994e39dfde85f7e6b188b71a3ff6"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_lvl2_normalmap.webp-5488c94b84e6ea5c9927b8922f2b4148.ctex",
+   "size": 414936,
+   "sha256": "d54657e3f063063494db94cc28fbb14604d193362f4d7fb5b509ee975543f35e"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_lvl2_normalmap.webp-5488c94b84e6ea5c9927b8922f2b4148.md5",
+   "size": 91,
+   "sha256": "730fa0948808e8e2ce379d04b1e3d3da00f8b94641263c62865a3540ca1972a2"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_lvl3_diffusemap.webp-609da2bfbe7d6d5c93cd23b8cdbfaf05.ctex",
+   "size": 850530,
+   "sha256": "26e3a4b35adedfdd533bb0e59136d565cc8026944a0533fd6cd921b62bfa25d3"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_lvl3_diffusemap.webp-609da2bfbe7d6d5c93cd23b8cdbfaf05.md5",
+   "size": 91,
+   "sha256": "aea22a1032f6803dbd1c9e24ba83343eee69d15d43ad0f499326f4da556c6c33"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_lvl3_normalmap.webp-bc1ae878be8a4891e7d7c5dd16a9f60d.ctex",
+   "size": 362516,
+   "sha256": "fcfbf8b986a6043ca6f5d967cdd027ce0ab6ef06e3daf43e9ca0c12b2daac417"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_lvl3_normalmap.webp-bc1ae878be8a4891e7d7c5dd16a9f60d.md5",
+   "size": 91,
+   "sha256": "551378f0764af245ee6761303e4c9e31dcd933b0eb6eb91508268d355c26e222"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_normalmap.webp-eb1f8eb727c72615bdee2145a66f8099.ctex",
+   "size": 243610,
+   "sha256": "67845bfdd2c32d4f41e3a88166dbab1a9fd842165b37e37b4f3e12b113c2e585"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_normalmap.webp-eb1f8eb727c72615bdee2145a66f8099.md5",
+   "size": 91,
+   "sha256": "5dead62cd9fe5aa36a31e80913809efde5a9bd7adaedab10236b741c143fb87f"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_sheath_makeshift1_diffusemap.webp-59a4d60fdf1f156f871efc61dd81d4c3.ctex",
+   "size": 358270,
+   "sha256": "25b6b43c1575b9a796108aa9a3353c7609b7449433c36022838c8d510f6c5d61"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_sheath_makeshift1_diffusemap.webp-59a4d60fdf1f156f871efc61dd81d4c3.md5",
+   "size": 91,
+   "sha256": "5d01b9695a97291cc2a6dc875ae77257f94dd1332721afb2f2f896b258722059"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_sheath_makeshift1_normalmap.webp-4f51c7bc928329c94efecc109c92ed26.ctex",
+   "size": 588762,
+   "sha256": "476b93c01b8078c991a8b7ebd56e7caf769990728883a248d96a4e4c88f26b27"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_sheath_makeshift1_normalmap.webp-4f51c7bc928329c94efecc109c92ed26.md5",
+   "size": 91,
+   "sha256": "5cc8faa5a6f0a124130a09f714d4c2778b6b78016f29fb818b883834a9367f96"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_sheath_makeshift2_diffusemap.webp-964fd6468a13702f40b7fd741a30de16.ctex",
+   "size": 382794,
+   "sha256": "23ee8c0b3727183a3e5728105c896800fd640e686b3b42f82ee1ca0386ea1b41"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_sheath_makeshift2_diffusemap.webp-964fd6468a13702f40b7fd741a30de16.md5",
+   "size": 91,
+   "sha256": "717b6e7145272e51057db272ad552cc887a583f591e8b00f6ceb7ae8a5b496e1"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_sheath_makeshift2_normalmap.webp-c8991f6150525c318b7762a74eb70ba9.ctex",
+   "size": 564514,
+   "sha256": "cd3117d6386d4c5e45b02b3a949ae389fcb918976c20b42a22b586cf9de47251"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_sheath_makeshift2_normalmap.webp-c8991f6150525c318b7762a74eb70ba9.md5",
+   "size": 91,
+   "sha256": "6e572d4525b392a589486d2ca9d4448987170bf9e8a70b9f646bf24a3f4c1792"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_sheath_makeshift3_diffusemap.webp-cda7e4d46453c7f44b6c8b3607952aa7.ctex",
+   "size": 440260,
+   "sha256": "ae9ddc159b6e5f28a6017e11299e11d803f95a5ee38b528f66b8dae7086d61e0"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_sheath_makeshift3_diffusemap.webp-cda7e4d46453c7f44b6c8b3607952aa7.md5",
+   "size": 91,
+   "sha256": "0214eeb3d2fe26b75f9456b45ef419674972f64b831ad885a55d755514b37620"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_sheath_makeshift3_normalmap.webp-0b59e5312011d3c3472eef39b7f6dda0.ctex",
+   "size": 593784,
+   "sha256": "ae31c66595b3b379890d26cb8f9832436444c6646ef606ea350f1674fa5281f8"
+  },
+  {
+   "path": ".godot/imported/lara_g_knife_sheath_makeshift3_normalmap.webp-0b59e5312011d3c3472eef39b7f6dda0.md5",
+   "size": 91,
+   "sha256": "62d57d70433ce34b163633ef4ad924d5279d4c581b28a0e16486b88d96ae30fa"
+  },
+  {
+   "path": ".godot/imported/lara_g_pickaxe_blade_diffusemap.webp-c84c9965360681fbd717814a759d8bbb.ctex",
+   "size": 235228,
+   "sha256": "8919e3100ed2ff663b4af8a242fdd24e9a6ce7dcac9865f2763401c76499e6c8"
+  },
+  {
+   "path": ".godot/imported/lara_g_pickaxe_blade_diffusemap.webp-c84c9965360681fbd717814a759d8bbb.md5",
+   "size": 91,
+   "sha256": "4a9e927f769cf7112cfb2c3047f83d3c1bc5f7847cd2d4bd5217db278f1306c2"
+  },
+  {
+   "path": ".godot/imported/lara_g_pickaxe_blade_normalmap.webp-e8df259db617f9c4fc4b1441f5c074a5.ctex",
+   "size": 478184,
+   "sha256": "0a8d07fcbd965c11d027fdc6a68025e2db2def476cf63d6d892e38e50328427f"
+  },
+  {
+   "path": ".godot/imported/lara_g_pickaxe_blade_normalmap.webp-e8df259db617f9c4fc4b1441f5c074a5.md5",
+   "size": 91,
+   "sha256": "7ecda4798ea4b613f78af8f78e94031e8fe2e0947fed3150fe8c6e3309341eff"
+  },
+  {
+   "path": ".godot/imported/lara_g_pickaxe_handle_diffusemap.webp-54c85d383e74e9e102f1531d7e9721a3.ctex",
+   "size": 339358,
+   "sha256": "f039f5aa9ada8c50e45a5578e33b33423a2c5c441d7975bb872d1ae1aa23325e"
+  },
+  {
+   "path": ".godot/imported/lara_g_pickaxe_handle_diffusemap.webp-54c85d383e74e9e102f1531d7e9721a3.md5",
+   "size": 91,
+   "sha256": "441a7f4f5761a15b0e983c2549a63c5039876d86e5d57e84a92c672df42dbff0"
+  },
+  {
+   "path": ".godot/imported/lara_g_pickaxe_handle_normalmap.webp-1e49b885226a1b7ded545fb99ed9e36f.ctex",
+   "size": 107516,
+   "sha256": "4b12f315f5172763258486e70713c753c8dd2e91ae1280ef65f0ce53676e3c26"
+  },
+  {
+   "path": ".godot/imported/lara_g_pickaxe_handle_normalmap.webp-1e49b885226a1b7ded545fb99ed9e36f.md5",
+   "size": 91,
+   "sha256": "75187569f29955146630aa7f792a82ffaa70e2403c6026929fd5caea46b0802e"
+  },
+  {
+   "path": ".godot/imported/lara_g_pickaxe_makeshift_diffusemap.webp-dcd43d3ba1741c029bf0923e83b11449.ctex",
+   "size": 437844,
+   "sha256": "8b60570aba1a51076baa7370115b8742391c148b690732bb09c2978f2c390ce9"
+  },
+  {
+   "path": ".godot/imported/lara_g_pickaxe_makeshift_diffusemap.webp-dcd43d3ba1741c029bf0923e83b11449.md5",
+   "size": 91,
+   "sha256": "c63bc2d2c0b59ef578d8860759cbc9076ca81a87dd5b75358231fa53a4822491"
+  },
+  {
+   "path": ".godot/imported/lara_g_pickaxe_makeshift_normalmap.webp-0f1c1349e0c4e6200200137ae2166ce6.ctex",
+   "size": 574694,
+   "sha256": "6cff68a718869b4db004c7675fc7da49d7b375c36da3a9a4449504432db3b9fd"
+  },
+  {
+   "path": ".godot/imported/lara_g_pickaxe_makeshift_normalmap.webp-0f1c1349e0c4e6200200137ae2166ce6.md5",
+   "size": 91,
+   "sha256": "7dae3f71f4f597947c63d78bdeee23d24fc4269fe291616181512a03786196fc"
+  },
+  {
+   "path": ".godot/imported/lara_g_pouch_diffusemap.webp-8f628c258a1b1e035bcee2449a5daa54.ctex",
+   "size": 1510772,
+   "sha256": "ed50bd9ddb44cdb3e74f02c8cebb69a7eb0fde12e18ec968134ff46a78ec75a8"
+  },
+  {
+   "path": ".godot/imported/lara_g_pouch_diffusemap.webp-8f628c258a1b1e035bcee2449a5daa54.md5",
+   "size": 91,
+   "sha256": "06f8444a3f248499cd17f4e136f64ff4376ef0b2aaa01cb1fe41849b337cca76"
+  },
+  {
+   "path": ".godot/imported/lara_g_pouch_normalmap.webp-77894157df6fd5eae903088459603ed3.ctex",
+   "size": 511740,
+   "sha256": "b7da93ab8b5028f633b5eadfabad29c2d740dda886b733c3a1c7af8ec751046f"
+  },
+  {
+   "path": ".godot/imported/lara_g_pouch_normalmap.webp-77894157df6fd5eae903088459603ed3.md5",
+   "size": 91,
+   "sha256": "3885a0c06189125677e0a4a304a0988670a9c8fa264dd6d3368a6a849591068f"
+  },
+  {
+   "path": ".godot/imported/lara_g_quiver_large_diffusemap.webp-acbcf60b3641aef3f80dcebcedb47bb5.ctex",
+   "size": 439802,
+   "sha256": "72a21e280894091c178ad4340fdae320584b17332717dc65ab3522cb186b9e96"
+  },
+  {
+   "path": ".godot/imported/lara_g_quiver_large_diffusemap.webp-acbcf60b3641aef3f80dcebcedb47bb5.md5",
+   "size": 91,
+   "sha256": "e27eb636acaa57ed2571d8455628449bd4fe702e2d9d855e4c843d4d8838e538"
+  },
+  {
+   "path": ".godot/imported/lara_g_quiver_large_normalmap.webp-0c9f30185c2a9515514e14194ef0aa43.ctex",
+   "size": 593784,
+   "sha256": "ae31c66595b3b379890d26cb8f9832436444c6646ef606ea350f1674fa5281f8"
+  },
+  {
+   "path": ".godot/imported/lara_g_quiver_large_normalmap.webp-0c9f30185c2a9515514e14194ef0aa43.md5",
+   "size": 91,
+   "sha256": "62d57d70433ce34b163633ef4ad924d5279d4c581b28a0e16486b88d96ae30fa"
+  },
+  {
+   "path": ".godot/imported/lara_g_quiver_medium_diffusemap.webp-b506cd013ea4646a24e4bff465f6445b.ctex",
+   "size": 382914,
+   "sha256": "ca1aa75bb4135215280ffae7dd09fdb2cb3c3d29883224356eeb404c07de6000"
+  },
+  {
+   "path": ".godot/imported/lara_g_quiver_medium_diffusemap.webp-b506cd013ea4646a24e4bff465f6445b.md5",
+   "size": 91,
+   "sha256": "8789581441400d2e6028e9ab53e859623428a06f5ba1f0d8039eda8b2c097512"
+  },
+  {
+   "path": ".godot/imported/lara_g_quiver_medium_normalmap.webp-e72095a095cd6735413191e583d89c53.ctex",
+   "size": 564514,
+   "sha256": "cd3117d6386d4c5e45b02b3a949ae389fcb918976c20b42a22b586cf9de47251"
+  },
+  {
+   "path": ".godot/imported/lara_g_quiver_medium_normalmap.webp-e72095a095cd6735413191e583d89c53.md5",
+   "size": 91,
+   "sha256": "6e572d4525b392a589486d2ca9d4448987170bf9e8a70b9f646bf24a3f4c1792"
+  },
+  {
+   "path": ".godot/imported/lara_g_quiver_small_diffusemap.webp-123d48454f161c636373e93c56bcd6f0.ctex",
+   "size": 358270,
+   "sha256": "25b6b43c1575b9a796108aa9a3353c7609b7449433c36022838c8d510f6c5d61"
+  },
+  {
+   "path": ".godot/imported/lara_g_quiver_small_diffusemap.webp-123d48454f161c636373e93c56bcd6f0.md5",
+   "size": 91,
+   "sha256": "5d01b9695a97291cc2a6dc875ae77257f94dd1332721afb2f2f896b258722059"
+  },
+  {
+   "path": ".godot/imported/lara_g_quiver_small_normalmap.webp-52bcdee5e040137cfac1b2c36d129b12.ctex",
+   "size": 588762,
+   "sha256": "476b93c01b8078c991a8b7ebd56e7caf769990728883a248d96a4e4c88f26b27"
+  },
+  {
+   "path": ".godot/imported/lara_g_quiver_small_normalmap.webp-52bcdee5e040137cfac1b2c36d129b12.md5",
+   "size": 91,
+   "sha256": "5cc8faa5a6f0a124130a09f714d4c2778b6b78016f29fb818b883834a9367f96"
+  },
+  {
+   "path": ".godot/imported/lara_g_rope_satchel_diffusemap.webp-921080960b7d8af01fc730a22076850c.ctex",
+   "size": 1447072,
+   "sha256": "17798ab27d62ca8d3f3f0c91909218b045b6e2c33fec91bd387fd5d075cf33ca"
+  },
+  {
+   "path": ".godot/imported/lara_g_rope_satchel_diffusemap.webp-921080960b7d8af01fc730a22076850c.md5",
+   "size": 91,
+   "sha256": "4fc0884d9558fac4a5eae9e66550e1326e2b0b27e68dedf554d3cfc019afc61c"
+  },
+  {
+   "path": ".godot/imported/lara_g_rope_satchel_normalmap.webp-655c7e912d764e87e971754abff1fa94.ctex",
+   "size": 530282,
+   "sha256": "ce365de1d18b2581917a55d1b30a68b7bc597e9b60008aa64452cd4ba61bb762"
+  },
+  {
+   "path": ".godot/imported/lara_g_rope_satchel_normalmap.webp-655c7e912d764e87e971754abff1fa94.md5",
+   "size": 91,
+   "sha256": "cd7ec464b23460a38fd17909156aae2647b245fd169ade94a5cab4ebfa74bb49"
+  },
+  {
+   "path": ".godot/imported/lara_g_walkie_talkie_diffusemap.webp-590ffa82ae40e2c860f7be1129fb9c1e.ctex",
+   "size": 659370,
+   "sha256": "bf3db7630621db34d80f7a77c63e42e8c0484de9e083bd2d3b873f251d29632f"
+  },
+  {
+   "path": ".godot/imported/lara_g_walkie_talkie_diffusemap.webp-590ffa82ae40e2c860f7be1129fb9c1e.md5",
+   "size": 91,
+   "sha256": "cee57062f7e5810f760176aa39cf10f35714b8d246ed56ef85d70d0ae17b4fda"
+  },
+  {
+   "path": ".godot/imported/lara_g_walkie_talkie_normalmap.webp-29332aa752692ff052eef89e2af23508.ctex",
+   "size": 475480,
+   "sha256": "fc299ebe1461da1c88c35af139f8e83f7465efe09d9790de0bcb4e24daabeef9"
+  },
+  {
+   "path": ".godot/imported/lara_g_walkie_talkie_normalmap.webp-29332aa752692ff052eef89e2af23508.md5",
+   "size": 91,
+   "sha256": "876e968b3f69c257cbaac6ae51f720f1aa87ab67d559a373eff07a4390371f2b"
+  },
+  {
+   "path": ".godot/imported/lara_glowstick_01.webp-7b523881a786de1340e5fa2c47a06a10.ctex",
+   "size": 304708,
+   "sha256": "36c687687ad9aa17f5741f2ac654cf7b01c3d96903f939c83df85e8bd7c1d444"
+  },
+  {
+   "path": ".godot/imported/lara_glowstick_01.webp-7b523881a786de1340e5fa2c47a06a10.md5",
+   "size": 91,
+   "sha256": "b846e8bd121077d04ce8bbabd7a13647dfbde92123cba049a165b4b150f5f3cc"
+  },
+  {
+   "path": ".godot/imported/lara_jonah_gear_d.webp-53e1fea0381e6cbceaf8b22fc8474e40.ctex",
+   "size": 1901796,
+   "sha256": "7466ba26e5bd5f08a0808ae228d14d9bb7c30e8d601df6edead5b0389391a42e"
+  },
+  {
+   "path": ".godot/imported/lara_jonah_gear_d.webp-53e1fea0381e6cbceaf8b22fc8474e40.md5",
+   "size": 91,
+   "sha256": "f69ed0f0e33f2c6a41ca0a6e2c20e33f7e363d2764949fc1949f412e86bf502b"
+  },
+  {
+   "path": ".godot/imported/lara_jonah_gear_n.webp-96a56de80fa4c04d671acd7e7f3eb924.ctex",
+   "size": 469642,
+   "sha256": "6ee1006a617d5c9bce8824dc41cc860c8d3ecec206234f89ffe266393111a3fd"
+  },
+  {
+   "path": ".godot/imported/lara_jonah_gear_n.webp-96a56de80fa4c04d671acd7e7f3eb924.md5",
+   "size": 91,
+   "sha256": "b11aefd93c0cddb78c13fb641e5f966bc0c7544d18c19cf6c420342a8777ebe8"
+  },
+  {
+   "path": ".godot/imported/lara_jonah_gear_r.webp-2b5c4e81abf4b7372feae2899c6225a3.ctex",
+   "size": 619278,
+   "sha256": "203ba65a4ef9c85252ad8cbeecabb402db2d07b430789fbf1133bc42a25ffec0"
+  },
+  {
+   "path": ".godot/imported/lara_jonah_gear_r.webp-2b5c4e81abf4b7372feae2899c6225a3.md5",
+   "size": 91,
+   "sha256": "10d5b3c751f83cd9495899305db942ebcaaf7910968f18f367ad736596d744ad"
+  },
+  {
+   "path": ".godot/imported/lara_jonah_gear_r_125.webp-93831de48bf4b6fe2f07f1ae432a0e5b.ctex",
+   "size": 237518,
+   "sha256": "c33ed5c1f6806749b80aa6a97b4cd72e53578224fc45c8887213425c3ba1be9b"
+  },
+  {
+   "path": ".godot/imported/lara_jonah_gear_r_125.webp-93831de48bf4b6fe2f07f1ae432a0e5b.md5",
+   "size": 91,
+   "sha256": "eda95a8fa56327a9be6451799c0a5c4e89880950eafce7cb9b30cf0ba1411f08"
+  },
+  {
+   "path": ".godot/imported/lara_jonah_legs_n.webp-8ccd906c21985be869a014d427c30598.ctex",
+   "size": 463912,
+   "sha256": "c4dc23f6d93a9772a2b48339598e11615cce5e43199562799877c54423d83821"
+  },
+  {
+   "path": ".godot/imported/lara_jonah_legs_n.webp-8ccd906c21985be869a014d427c30598.md5",
+   "size": 91,
+   "sha256": "78a717cb17fe209f8880fca19dc3613a61bf584ca523bdb80cc12206c37f5b3f"
+  },
+  {
+   "path": ".godot/imported/lara_jonah_legs_r.webp-eb9d7ce4e3c61357731cf653395eafbd.ctex",
+   "size": 734772,
+   "sha256": "090c24101bc5aea612828a13b306ae7a37ddef67a9a789ab9263be49bb1901d8"
+  },
+  {
+   "path": ".godot/imported/lara_jonah_legs_r.webp-eb9d7ce4e3c61357731cf653395eafbd.md5",
+   "size": 91,
+   "sha256": "160b2de99b410be5eca95243d423b55d290151b6355290bf344584bde6daaf35"
+  },
+  {
+   "path": ".godot/imported/lara_lara_amelia_boots_n.webp-e47a5d393335460ecf8875e5b0dcb23e.ctex",
+   "size": 319386,
+   "sha256": "bf8030fadca7c7573382e03a404629530ded2d8b49798487ec629206045edcd7"
+  },
+  {
+   "path": ".godot/imported/lara_lara_amelia_boots_n.webp-e47a5d393335460ecf8875e5b0dcb23e.md5",
+   "size": 91,
+   "sha256": "3360ec40d46fa6d3215fce88bb417de4f2555b5ad653cbc8cddec89fbe3b1491"
+  },
+  {
+   "path": ".godot/imported/lara_lara_amelia_gloves_n.webp-78362c9397cae5962ff474089498ff54.ctex",
+   "size": 325926,
+   "sha256": "d0e8c0b7022c02846fff67d9a6453b400f5c21cce83bb053c1a3a660ab4f7958"
+  },
+  {
+   "path": ".godot/imported/lara_lara_amelia_gloves_n.webp-78362c9397cae5962ff474089498ff54.md5",
+   "size": 91,
+   "sha256": "0dd27d8b4034c8862d1885bdd7089ee73b7b85038dfe901ea3acf1c5297cfa9f"
+  },
+  {
+   "path": ".godot/imported/lara_lara_amelia_jacket_detailmask02.webp-e7e2ae2f84e9580320ab7f482255198a.ctex",
+   "size": 98304,
+   "sha256": "e7082cbc153c63ffb60b235e65a269fda509506864d44c6b0ce76456c7a8818d"
+  },
+  {
+   "path": ".godot/imported/lara_lara_amelia_jacket_detailmask02.webp-e7e2ae2f84e9580320ab7f482255198a.md5",
+   "size": 91,
+   "sha256": "660a8820b9f4f9f54fcb459b6e3a5eef992940f5dab8ebe9fdc99b2fdb11f07a"
+  },
+  {
+   "path": ".godot/imported/lara_lara_amelia_jacket_detailmask02_257.webp-633746b1edb29dcc89ee62a74aaa44b9.ctex",
+   "size": 52438,
+   "sha256": "fd62c9961ca1d9967cdd4a9ef99f96ef293f4d82208730c3c6c176b7c2a6bc38"
+  },
+  {
+   "path": ".godot/imported/lara_lara_amelia_jacket_detailmask02_257.webp-633746b1edb29dcc89ee62a74aaa44b9.md5",
+   "size": 91,
+   "sha256": "9d5fe1545e78438b7495d04884af4f1b77d1c4ca856579e2d3dff535b8767e43"
+  },
+  {
+   "path": ".godot/imported/lara_lara_amelia_jacket_n.webp-9e8098c39101af43b594438830064ea1.ctex",
+   "size": 480346,
+   "sha256": "e549a04512fb738fb565b06b127a11d776f70587668158be048f411b97d4e06d"
+  },
+  {
+   "path": ".godot/imported/lara_lara_amelia_jacket_n.webp-9e8098c39101af43b594438830064ea1.md5",
+   "size": 91,
+   "sha256": "86014cbab841acb05ae16aa4bdaf61b7110aa0f188532acc18dc4f06c75f0cbc"
+  },
+  {
+   "path": ".godot/imported/lara_lara_boots_d.webp-53a4bfd700c51e98ebb55e46b435d382.ctex",
+   "size": 891810,
+   "sha256": "bcb3613ab2c8db5a1d014bd860af656b5a60c068f88557d95f90c54a62201263"
+  },
+  {
+   "path": ".godot/imported/lara_lara_boots_d.webp-53a4bfd700c51e98ebb55e46b435d382.md5",
+   "size": 91,
+   "sha256": "751ba9707ce8620748cbe0c5cc6e820178abafcf9b772e5191ebf58418718b56"
+  },
+  {
+   "path": ".godot/imported/lara_lara_boots_n.webp-d2b2449d3b0a0a74657ca707db22dd19.ctex",
+   "size": 305254,
+   "sha256": "8036f121f95cb5d0c8799359c4938d42188e098f0668823ff1e7e57045dca4fc"
+  },
+  {
+   "path": ".godot/imported/lara_lara_boots_n.webp-d2b2449d3b0a0a74657ca707db22dd19.md5",
+   "size": 91,
+   "sha256": "51315ef011985dd0e4f855dc54547f8386e7a98387bb143536d2f4c9be5ed290"
+  },
+  {
+   "path": ".godot/imported/lara_lara_boots_r.webp-c0b4f51c9b9a55155a8364430607322e.ctex",
+   "size": 100046,
+   "sha256": "763465662811e29da0d9b4891f5494c5be752e012e3621c189727d563788319d"
+  },
+  {
+   "path": ".godot/imported/lara_lara_boots_r.webp-c0b4f51c9b9a55155a8364430607322e.md5",
+   "size": 91,
+   "sha256": "4e2d06e061ef4ecce87f3dcb2bdfb7eddd218a462a140b100dfd0448df10bf17"
+  },
+  {
+   "path": ".godot/imported/lara_lara_colddarkness_fur_d.webp-1ee940c9f0340fda4ec7ba961d4ff9f0.ctex",
+   "size": 797214,
+   "sha256": "46efd8c675bcf63a95825f281417964c5d72035d25a271ac9e532d7fbd5456eb"
+  },
+  {
+   "path": ".godot/imported/lara_lara_colddarkness_fur_d.webp-1ee940c9f0340fda4ec7ba961d4ff9f0.md5",
+   "size": 91,
+   "sha256": "6ed2821eebd2c530fdd2aa2c94e091d2dbd3877d61a6acece254d012c3060327"
+  },
+  {
+   "path": ".godot/imported/lara_lara_colddarkness_fur_n.webp-228e8da74b62e8ffaa3546bc3a7f7836.ctex",
+   "size": 257610,
+   "sha256": "b1cc3b349c2a148a3c11c3d0c1b3c81c30b0187cd9adb62447a79f2772883ced"
+  },
+  {
+   "path": ".godot/imported/lara_lara_colddarkness_fur_n.webp-228e8da74b62e8ffaa3546bc3a7f7836.md5",
+   "size": 91,
+   "sha256": "d4669bda9a673f1fddc7da74d4f950e2283446cd75509065af58b3cdccb3b53f"
+  },
+  {
+   "path": ".godot/imported/lara_lara_colddarkness_fur_r.webp-c3145995cbdacca47ef619205a81eba3.ctex",
+   "size": 310218,
+   "sha256": "a03b19e6afd339f339a30cfff8051eddd00b1ac583dd0bdc983424466e149931"
+  },
+  {
+   "path": ".godot/imported/lara_lara_colddarkness_fur_r.webp-c3145995cbdacca47ef619205a81eba3.md5",
+   "size": 91,
+   "sha256": "d8eb91d2bdaf0d7e55b65d33871eeeb32a58401950421e6b33304a9454f7831e"
+  },
+  {
+   "path": ".godot/imported/lara_lara_colddarkness_hat_d.webp-ec268c842b67cbdfe0ac329a2bcf64c2.ctex",
+   "size": 201622,
+   "sha256": "650e550c27b7393c719c554f99dc4a09aace136fb3aa20446457f4505afc6198"
+  },
+  {
+   "path": ".godot/imported/lara_lara_colddarkness_hat_d.webp-ec268c842b67cbdfe0ac329a2bcf64c2.md5",
+   "size": 91,
+   "sha256": "d04de20c67c190630150fab22f6035b1c2899bdb02048f8490d9335559285477"
+  },
+  {
+   "path": ".godot/imported/lara_lara_colddarkness_hat_n.webp-f35b7a465618de789125bb5e216fd62e.ctex",
+   "size": 96892,
+   "sha256": "ad3d0b33ae29c3dd46a94f9423e62d11c96a0a9843adf2649b020ecdb9029ffd"
+  },
+  {
+   "path": ".godot/imported/lara_lara_colddarkness_hat_n.webp-f35b7a465618de789125bb5e216fd62e.md5",
+   "size": 91,
+   "sha256": "09c2bd1ac9db1dc3c9b555898138764205fa913864b166d0da0fc26c20a1cf31"
+  },
+  {
+   "path": ".godot/imported/lara_lara_colddarkness_lightjacket_n.webp-66e318c8c156eb0f6ed5e752a7fd00af.ctex",
+   "size": 381606,
+   "sha256": "c1f46d7c7cafdeaa105e23e806e97bb6472c5e8f7cb6c87a98eb103c1b64d6ea"
+  },
+  {
+   "path": ".godot/imported/lara_lara_colddarkness_lightjacket_n.webp-66e318c8c156eb0f6ed5e752a7fd00af.md5",
+   "size": 91,
+   "sha256": "5daef8b468e7cbe524f8763a6c6570ea49cc5fcf081440a4e060f1a0759c8661"
+  },
+  {
+   "path": ".godot/imported/lara_lara_colddarkness_pants_d.webp-0546cc07d635aea4a87646618e413913.ctex",
+   "size": 350622,
+   "sha256": "7b03ebc66ba100ba5cfa1ce78b2386d0f186c13cae6d842c509b0f163a47bb33"
+  },
+  {
+   "path": ".godot/imported/lara_lara_colddarkness_pants_d.webp-0546cc07d635aea4a87646618e413913.md5",
+   "size": 91,
+   "sha256": "2a7218fbd562ea214a06388346c20bdd4f822cf4eda641d0898b73434633a833"
+  },
+  {
+   "path": ".godot/imported/lara_lara_colddarkness_patches_d.webp-18ea6cf4252b47ddd6a802884d1ec591.ctex",
+   "size": 1720834,
+   "sha256": "5c57fbf48aeaadbb6ad36f32fdb05f03760e6057dbb99f422aa4eb7d0400fa38"
+  },
+  {
+   "path": ".godot/imported/lara_lara_colddarkness_patches_d.webp-18ea6cf4252b47ddd6a802884d1ec591.md5",
+   "size": 91,
+   "sha256": "1d01400903c4678ddb84b46f04dc0e42929f195194a750969d541dc28d8d1fcb"
+  },
+  {
+   "path": ".godot/imported/lara_lara_colddarkness_patches_n.webp-83044a25575d45178b56d92bf93feb16.ctex",
+   "size": 176248,
+   "sha256": "1aa4a0b466a5f5bc5cf82afd4e0b6bcb6d91a7c0c84c34aee695808bc6eab74b"
+  },
+  {
+   "path": ".godot/imported/lara_lara_colddarkness_patches_n.webp-83044a25575d45178b56d92bf93feb16.md5",
+   "size": 91,
+   "sha256": "89ea3c5e18f93ade250a430c1f3bbfcf39f0a344122c145e157da95ea9ac8eca"
+  },
+  {
+   "path": ".godot/imported/lara_lara_colddarkness_pouch_detailmask1.webp-d1c5b5b7130a27366b90684dd6d1e794.ctex",
+   "size": 314240,
+   "sha256": "176b704f72a8a302ffbb591a8ddb3b36d095818de3e9491cb27ce305a287564a"
+  },
+  {
+   "path": ".godot/imported/lara_lara_colddarkness_pouch_detailmask1.webp-d1c5b5b7130a27366b90684dd6d1e794.md5",
+   "size": 91,
+   "sha256": "5639c49b9cc079fc767312226c27bc2837980445310c90d1090163c661b92e55"
+  },
+  {
+   "path": ".godot/imported/lara_lara_colddarkness_pouch_n.webp-47e52543e88e2f573426029b67b6f821.ctex",
+   "size": 125186,
+   "sha256": "a8aee6c154f07b57205ebbc52d322ca8e0918775c2fe8f5d30f39ac2faf2a6df"
+  },
+  {
+   "path": ".godot/imported/lara_lara_colddarkness_pouch_n.webp-47e52543e88e2f573426029b67b6f821.md5",
+   "size": 91,
+   "sha256": "73cc89185d9058f998d275c7b2bef8010e774beb2dbca06c2457100a54325445"
+  },
+  {
+   "path": ".godot/imported/lara_lara_croft_gear_detail_d.webp-7852ef8f6f01d7010d6b98ea261920bf.ctex",
+   "size": 808314,
+   "sha256": "469c675d1a0624945c9641eff6ab1edf45d3f9e57033e9876fe7ae53f0b7a35d"
+  },
+  {
+   "path": ".godot/imported/lara_lara_croft_gear_detail_d.webp-7852ef8f6f01d7010d6b98ea261920bf.md5",
+   "size": 91,
+   "sha256": "10cff49078916aac7de9e2b93e8f70adb4c505c53de51d4e4d11a353fb4d103f"
+  },
+  {
+   "path": ".godot/imported/lara_lara_croft_gear_detail_n.webp-f063f3ee15fb2ac8c3e60f5c67604cba.ctex",
+   "size": 284070,
+   "sha256": "7b27d21c539e2ad8ae2ac87c6d710a6d11f24c3ec97ba7ebb3e5793ffb55028a"
+  },
+  {
+   "path": ".godot/imported/lara_lara_croft_gear_detail_n.webp-f063f3ee15fb2ac8c3e60f5c67604cba.md5",
+   "size": 91,
+   "sha256": "8c6b3729a263bc8414310a27d41edbeac9923b141d9c9c22c0cbd55d9f7dfb49"
+  },
+  {
+   "path": ".godot/imported/lara_lara_croft_gear_r.webp-0e6a5c3dd96a68862525cdf44267463a.ctex",
+   "size": 632250,
+   "sha256": "e300d0ce856272fa056cae56a1c132cc3f0b69a0f94d795d4ca349d9f1edd73c"
+  },
+  {
+   "path": ".godot/imported/lara_lara_croft_gear_r.webp-0e6a5c3dd96a68862525cdf44267463a.md5",
+   "size": 91,
+   "sha256": "b5c738be83bcfafd450e0b131b5103c83b7fa914b03e0fee0ca7208a3b5d9ee8"
+  },
+  {
+   "path": ".godot/imported/lara_lara_croft_gear_r_147.webp-5ceaab2f78095ee4805dceb83f7ffd4c.ctex",
+   "size": 300578,
+   "sha256": "fd3ec9f16a5469ec284f12bab639ed45a0b51a838344ee7718f1d36446377471"
+  },
+  {
+   "path": ".godot/imported/lara_lara_croft_gear_r_147.webp-5ceaab2f78095ee4805dceb83f7ffd4c.md5",
+   "size": 91,
+   "sha256": "13495ebffdf7ccb2f0c180d1c6b915a6162649197b3296ca5259369d31d28437"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_armor_d.webp-a9c4521942ab4b80134b4f58c15e824c.ctex",
+   "size": 1274626,
+   "sha256": "8233eb6db7bdd328c17e6d902ae8a1fb6fc3177832caa33c15b1b7bf9ee938bb"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_armor_d.webp-a9c4521942ab4b80134b4f58c15e824c.md5",
+   "size": 91,
+   "sha256": "8d7f01a0927aa36d2aef94c6b596f1ba85ae9d44f3c877ffe0f66bb5011c57fe"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_armor_n.webp-eeda9c9b8e849f86deb6d1faa1bd92e0.ctex",
+   "size": 445164,
+   "sha256": "5d48c32cdc9b447d38b6ea01ad9d43781048cf7f51ffd83aa2cff2d6fbeb0be9"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_armor_n.webp-eeda9c9b8e849f86deb6d1faa1bd92e0.md5",
+   "size": 91,
+   "sha256": "303775870fb0efb8d0cd3fda7158e7e475ae03bcc9e520010f503271c05572d8"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_basebody_d.webp-053507c46174ccc457aab56e9ead9053.ctex",
+   "size": 1211450,
+   "sha256": "115fb14cdacd248e8348680a4763db2b823795f003f6539fc217c2034bfb0ef4"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_basebody_d.webp-053507c46174ccc457aab56e9ead9053.md5",
+   "size": 91,
+   "sha256": "6bff33db5067ec0a9f2f8c3755965f2a6626aeb82ff29b7856e4681e5232d7e6"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_basebody_detail_mask.webp-ca041a9d0542787998be1a19e00fa2b6.ctex",
+   "size": 530024,
+   "sha256": "c7d1f26b8adc369743e321bdfbd38698cd16f01727a3b387e56a1b44ace301fb"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_basebody_detail_mask.webp-ca041a9d0542787998be1a19e00fa2b6.md5",
+   "size": 91,
+   "sha256": "ef62145de676c0f4688d82f014b2379ecff53f53050429b1de140ca5ef087e52"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_basebody_n.webp-a12285c50bd5a22615d4b05e45ac015d.ctex",
+   "size": 395638,
+   "sha256": "8192819935815628e646cb129b5e69b09423a7861ed04600469de448f2753a94"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_basebody_n.webp-a12285c50bd5a22615d4b05e45ac015d.md5",
+   "size": 91,
+   "sha256": "6a8407108960c893c784863080cce7c52a3ea2ca74ffd839023ac14c6fad1f37"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_upperbody_d.webp-cf20b2766c4ee5b71a6e1dc812eafbb0.ctex",
+   "size": 1615356,
+   "sha256": "d008bc5a413ad077cbf13f2e7bfec7b9c4b5b0665e06bc3bcd0246a962af44de"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_upperbody_d.webp-cf20b2766c4ee5b71a6e1dc812eafbb0.md5",
+   "size": 91,
+   "sha256": "3afd3c53794b0883ec17d598ceedb1f4a60216e26ee94d41471045622c16a753"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_upperbody_detailmask01.webp-6a7e70f0e562a68d1e5894125ceaf9aa.ctex",
+   "size": 693244,
+   "sha256": "397234dfa8da500bcff4832e14e1c10c7ad091b4e2c3906c4a79154b862f59b1"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_upperbody_detailmask01.webp-6a7e70f0e562a68d1e5894125ceaf9aa.md5",
+   "size": 91,
+   "sha256": "ce4b1dbae967073223ca5d77f5fbd9136af055ae4148d6fd38e5f031b2e3056b"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_upperbody_detailmask01_55.webp-be9232e3aacaf04b2c2d7bb1eff90240.ctex",
+   "size": 385640,
+   "sha256": "8db2b5908397344146756634ada70ed6d08e2643e13765d542b6c05f4dfd3faa"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_upperbody_detailmask01_55.webp-be9232e3aacaf04b2c2d7bb1eff90240.md5",
+   "size": 91,
+   "sha256": "ea93c70155254e81374bf71c09cce18409d5dd649ec33093c5c1d0fc0ef0b007"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_upperbody_n.webp-1ee363f11f0ec34779afd2d61d10a1f9.ctex",
+   "size": 566548,
+   "sha256": "4f8132ec5fcd66666ba9b757ae600ec8824b1ff033698ceb490d3d8e9638216c"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_upperbody_n.webp-1ee363f11f0ec34779afd2d61d10a1f9.md5",
+   "size": 91,
+   "sha256": "4f8489123b23c65a044d0b431cdbe5eebe8e5c2fc023f98fffef666b9a5ab7a0"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_waist_fur_d.webp-60c4e58d499bd010c73d72d656b92f12.ctex",
+   "size": 605798,
+   "sha256": "ae25d496c6464ebfefcc023c639bfa9874b5c5bb3176601b3f6205f29d979b76"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_waist_fur_d.webp-60c4e58d499bd010c73d72d656b92f12.md5",
+   "size": 91,
+   "sha256": "34af98c4994573c49ab5a1e5ad84c7ed7c81470a0dd1d77d2de479be46a902b3"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_waist_fur_n.webp-ecdf3ff6f81a4d15f4775fba4abda7e6.ctex",
+   "size": 170062,
+   "sha256": "57f60047bfa2a2057f0999ed91bef353b916732a3c7be85597418f89d871aaea"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_waist_fur_n.webp-ecdf3ff6f81a4d15f4775fba4abda7e6.md5",
+   "size": 91,
+   "sha256": "04ecb94daea8a11822cf59bd31ec465237d93d4210cde505c13289e058db3766"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_waist_fur_r.webp-49a7c387d813b1f17c94a4a57c37cae3.ctex",
+   "size": 194052,
+   "sha256": "2997641229173fb790e6156f508831e8c62c7bc6355e9e845788710beae8fa90"
+  },
+  {
+   "path": ".godot/imported/lara_lara_deathless_waist_fur_r.webp-49a7c387d813b1f17c94a4a57c37cae3.md5",
+   "size": 91,
+   "sha256": "b098eb23bf7404beed0fbf4ebf333aa6ca40c3f7a3f8171954155b09ed43f00a"
+  },
+  {
+   "path": ".godot/imported/lara_lara_endurance_gear_dout.webp-c83f3abe57c428dac4c4f43dafe22150.ctex",
+   "size": 253028,
+   "sha256": "0a4bf76870a539c01559f34e6f46d7134eda122fabc210ecde6c1c3f3eca019d"
+  },
+  {
+   "path": ".godot/imported/lara_lara_endurance_gear_dout.webp-c83f3abe57c428dac4c4f43dafe22150.md5",
+   "size": 91,
+   "sha256": "20f8012666a295515bf9588bf7de9da4347294a6cff5d494be2fd84cb08a9376"
+  },
+  {
+   "path": ".godot/imported/lara_lara_endurance_gear_effectsmask01out.webp-d21a369a8cc1e7c8935e992f66866a3e.ctex",
+   "size": 200658,
+   "sha256": "f3dc5e8ac5eaa613c75543d212100e257446c2a2e46212cbac3ea5005f89aac0"
+  },
+  {
+   "path": ".godot/imported/lara_lara_endurance_gear_effectsmask01out.webp-d21a369a8cc1e7c8935e992f66866a3e.md5",
+   "size": 91,
+   "sha256": "1909c566928a3c100a3ca326debf6d5fd82aa7f43c16604e7aa64ad07514cf73"
+  },
+  {
+   "path": ".godot/imported/lara_lara_endurance_gear_nout.webp-bc2fe56ff30ba2d118878b952dfd5003.ctex",
+   "size": 147084,
+   "sha256": "56cc18a9329aedb4ee8788aeabc1e86317631f99ffa04fb14fbef84754468ce4"
+  },
+  {
+   "path": ".godot/imported/lara_lara_endurance_gear_nout.webp-bc2fe56ff30ba2d118878b952dfd5003.md5",
+   "size": 91,
+   "sha256": "8ae6701a4190cf3a3a049e7fda8e30104262ca5d9499e3a58ac7b8b0269d60a8"
+  },
+  {
+   "path": ".godot/imported/lara_lara_endurance_hat_aoout.webp-f471d07520ada7aad7813fc6ea2cc6d1.ctex",
+   "size": 455424,
+   "sha256": "84f76fd0ad96ce5b0b89fa727e77b4f8bcd5a8591c89e6b112a5256d8776c0db"
+  },
+  {
+   "path": ".godot/imported/lara_lara_endurance_hat_aoout.webp-f471d07520ada7aad7813fc6ea2cc6d1.md5",
+   "size": 91,
+   "sha256": "34295fa669fcac6483656efbf962db833de571079c1c5e4b49776236c3cd1432"
+  },
+  {
+   "path": ".godot/imported/lara_lara_endurance_hat_rout.webp-dc59c25e8aa0883e5e723161ac6c5bed.ctex",
+   "size": 300120,
+   "sha256": "6bcc5e7dcc29b24b1eeb9253a2861fc734d06568b4bd76bef64b56664f7ffeb6"
+  },
+  {
+   "path": ".godot/imported/lara_lara_endurance_hat_rout.webp-dc59c25e8aa0883e5e723161ac6c5bed.md5",
+   "size": 91,
+   "sha256": "618d38b2a94f345064719c9afe6a4a6f5f73097741313a1fd457b11fd17cb328"
+  },
+  {
+   "path": ".godot/imported/lara_lara_endurance_jacket_aoout.webp-03f2042423178f348370504e6e73f659.ctex",
+   "size": 551456,
+   "sha256": "28686f69a27df188390f393b7cdc4fb2c6ccc914420a633dfa9904d041627874"
+  },
+  {
+   "path": ".godot/imported/lara_lara_endurance_jacket_aoout.webp-03f2042423178f348370504e6e73f659.md5",
+   "size": 91,
+   "sha256": "96c7be5d8b8d60cc383e095a4223fc4921b5aa2137b479af5be787a007b3c5ff"
+  },
+  {
+   "path": ".godot/imported/lara_lara_endurance_jacket_nout.webp-7ed727416dc8957158da46a1e9e7c2dd.ctex",
+   "size": 394014,
+   "sha256": "821428fc6d8ad61ba1cc270c03f1d81200ac36e64b1b0056d1f983faa5a34339"
+  },
+  {
+   "path": ".godot/imported/lara_lara_endurance_jacket_nout.webp-7ed727416dc8957158da46a1e9e7c2dd.md5",
+   "size": 91,
+   "sha256": "d9132071bd8efbbe6e7cbf572c7a5728c8f5edfe8f90d66ef7bbf8265ca58a64"
+  },
+  {
+   "path": ".godot/imported/lara_lara_endurance_pants_dout.webp-63f065a8207ca9f63847a32bf70e7ef2.ctex",
+   "size": 948488,
+   "sha256": "ca65c24e821ed7a3350c52d1d31b9889f22083bb7054cc20553acc214fdbd2b5"
+  },
+  {
+   "path": ".godot/imported/lara_lara_endurance_pants_dout.webp-63f065a8207ca9f63847a32bf70e7ef2.md5",
+   "size": 91,
+   "sha256": "372634073ef5cfe5dc63797177f8173a724045da87f1d17fcadc17901ed91190"
+  },
+  {
+   "path": ".godot/imported/lara_lara_eyebrows_d.webp-4dca3b1d267500fd10aef5d682694202.ctex",
+   "size": 182514,
+   "sha256": "a13d31a5067a2bf84e39576c6fb0a3ec91e36c544f0186f43ad17e5a8246a971"
+  },
+  {
+   "path": ".godot/imported/lara_lara_eyebrows_d.webp-4dca3b1d267500fd10aef5d682694202.md5",
+   "size": 91,
+   "sha256": "6efc88e67b2f7a17a40db132227ab612175a09068f61d99151a5cca5c7571812"
+  },
+  {
+   "path": ".godot/imported/lara_lara_eyebrows_n.webp-fd4b8a75a558b1973c8d1150b0aa471c.ctex",
+   "size": 102838,
+   "sha256": "8aa84a5d127c413993018d2c55fb85bc1d94de217a323ef4b515eb281ba5aa06"
+  },
+  {
+   "path": ".godot/imported/lara_lara_eyebrows_n.webp-fd4b8a75a558b1973c8d1150b0aa471c.md5",
+   "size": 91,
+   "sha256": "797c3a477bf56621a40f0001b2aa6e72695305d632ece93b51505e0c38aa4f32"
+  },
+  {
+   "path": ".godot/imported/lara_lara_heavyjacket_d.webp-fb6c175ab37f51de8fe5929f6a0d2a40.ctex",
+   "size": 798560,
+   "sha256": "a5592696998862fdeadb6888d71e7c564aafca4341e181129d75fdcf0c2d7558"
+  },
+  {
+   "path": ".godot/imported/lara_lara_heavyjacket_d.webp-fb6c175ab37f51de8fe5929f6a0d2a40.md5",
+   "size": 91,
+   "sha256": "9d3e139e08b934ba69b879adc289531fa281aecbef69c2ea615473cc1b749de9"
+  },
+  {
+   "path": ".godot/imported/lara_lara_heavyjacket_n.webp-db759c0c8da1984351ffad6ac56d579d.ctex",
+   "size": 466784,
+   "sha256": "caf1f099b0ce71dca14e29a0c1cec034611659ff41ab150a32999f34dfdd19b9"
+  },
+  {
+   "path": ".godot/imported/lara_lara_heavyjacket_n.webp-db759c0c8da1984351ffad6ac56d579d.md5",
+   "size": 91,
+   "sha256": "fdfdcb265879686c42151685f86e34f122ca4e8a56fcd1914eea76b5e7984c76"
+  },
+  {
+   "path": ".godot/imported/lara_lara_heavyjacket_r.webp-947412c1498402c9ebf36b6ca90b05c2.ctex",
+   "size": 47070,
+   "sha256": "222b01a7192af40bfce5e9cebfb0e09af30c4f9dd9dbf9177b4fb76aac5ba9fd"
+  },
+  {
+   "path": ".godot/imported/lara_lara_heavyjacket_r.webp-947412c1498402c9ebf36b6ca90b05c2.md5",
+   "size": 91,
+   "sha256": "5bfd6a644762f0f1cac37c42bdaba579c3357c1f1ea7aea631d000ffc015c9fc"
+  },
+  {
+   "path": ".godot/imported/lara_lara_heavyjacket_r_137.webp-a73c19e95bd318e4353452f6ed492ea0.ctex",
+   "size": 462574,
+   "sha256": "bf4344cd7340f17fa6d5eaf009b125cacd3fd4f6b642a4c1848445ecf56c5a84"
+  },
+  {
+   "path": ".godot/imported/lara_lara_heavyjacket_r_137.webp-a73c19e95bd318e4353452f6ed492ea0.md5",
+   "size": 91,
+   "sha256": "c5bdf2f169124b653fa6b9b765ef675adf28cfda711ef8e2999df942d80091a0"
+  },
+  {
+   "path": ".godot/imported/lara_lara_holster_blendmap.webp-e9ecccf6cfaf93af3e6b4b2cf7ad7654.ctex",
+   "size": 492112,
+   "sha256": "bdd7ff7722af4086706771b52bfdd341e5164d68366bea952d86fd2721d72f75"
+  },
+  {
+   "path": ".godot/imported/lara_lara_holster_blendmap.webp-e9ecccf6cfaf93af3e6b4b2cf7ad7654.md5",
+   "size": 91,
+   "sha256": "d9aa69797f21f73c1ce66565061bef84f3eb45aa9019fbaf5ea809adfc17fc9b"
+  },
+  {
+   "path": ".godot/imported/lara_lara_holster_n.webp-7685c13d811af7c90ccb727b168dd1dc.ctex",
+   "size": 457198,
+   "sha256": "f2ec1bd8bec53d637f0f7f424201c9bf867bd720ccc1fce494d83a2aa594b6e2"
+  },
+  {
+   "path": ".godot/imported/lara_lara_holster_n.webp-7685c13d811af7c90ccb727b168dd1dc.md5",
+   "size": 91,
+   "sha256": "a3267e0fa6534e47a33aec2fddbd0a856aba6805e9eb40134166421ded4f69a1"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_beastmaster_gear_d.webp-755f7ad2bde5665bdc251b06b4cca7cd.ctex",
+   "size": 1401728,
+   "sha256": "9e0a7601bba84e3d1060a3f578f41b7cb998353ddb21f46e92125f721694e6c8"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_beastmaster_gear_d.webp-755f7ad2bde5665bdc251b06b4cca7cd.md5",
+   "size": 91,
+   "sha256": "fab35af214b795ecbfea1d260d97c6b54ebc552d2ebda37b4ab2b45b0f64647d"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_bloodred_torso_d.webp-9e17b51a546fdbe0c2d90a26007b0819.ctex",
+   "size": 1565060,
+   "sha256": "0f620e39b7a52c6306df7124ce890ba03e2dce49bb6aa99d6e660fc7c148f383"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_bloodred_torso_d.webp-9e17b51a546fdbe0c2d90a26007b0819.md5",
+   "size": 91,
+   "sha256": "470e4d5a89c269d6710f7cfdc6c6726e90f1d32e8907ce68d4f7ed1de204b2e6"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_boots_d.webp-57dafdf72da9834d6888cd4661e01f94.ctex",
+   "size": 1428278,
+   "sha256": "4c5bf9ff9f5844167ea74bcd0ca38f19071e881411d0bf0022472b2720c7e34e"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_boots_d.webp-57dafdf72da9834d6888cd4661e01f94.md5",
+   "size": 91,
+   "sha256": "9a0a7e31b3c0adb0ecea6f57453519e950624f1571a850c8db51f17b7622e40c"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_boots_detailmask.webp-40fbc5d412aee6da602061fc4874fe19.ctex",
+   "size": 68868,
+   "sha256": "8339588a3f0cf8d9e8d6c00348b59b20beaabcd026118a025e397d0286a93d83"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_boots_detailmask.webp-40fbc5d412aee6da602061fc4874fe19.md5",
+   "size": 91,
+   "sha256": "3bef3750c9abf398602771cec8b42d08ec6c34f5bc85af9b0861fa36bd1ba193"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_boots_n.webp-00f65d1631df3ad461dbe350b82d15a2.ctex",
+   "size": 428828,
+   "sha256": "c8bdea94546fdacd2e8fa1c6856d7e74c4a78ed9c5da93feb9cadd41315eca49"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_boots_n.webp-00f65d1631df3ad461dbe350b82d15a2.md5",
+   "size": 91,
+   "sha256": "0c779df1984b4db2289a257470e8acf1e133e36db5f7f3b9ecec064d9288d188"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_boots_r.webp-dac92f35abd00f98194db10c64a8b251.ctex",
+   "size": 162524,
+   "sha256": "412b638b0a56d9fd31ac1bd51502e3df8d97b5642768af4426dc4b12aef743d8"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_boots_r.webp-dac92f35abd00f98194db10c64a8b251.md5",
+   "size": 91,
+   "sha256": "d1c4fb443d09c18906d5ff96d15ff2a44cfba5b180794f5c21640e8576faec57"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_fur_da.webp-46d31e8aa558cea448d33fdfcd12b061.ctex",
+   "size": 1651160,
+   "sha256": "401e7b8987063d5f6d6641fcbf87034300f1d28ea8fd9d82ebb03457dffc1fe7"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_fur_da.webp-46d31e8aa558cea448d33fdfcd12b061.md5",
+   "size": 91,
+   "sha256": "c73f349169e6062affda4ec7e97898be9f091ba5676d1da417aa59abd9bf591e"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_fur_n.webp-975409f4fb145fd9a4966d39001fd844.ctex",
+   "size": 454164,
+   "sha256": "77502fe1838dc5dfa6566eabeb33ecb9d92bd24d9b2dd22317ad578010d7cec2"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_fur_n.webp-975409f4fb145fd9a4966d39001fd844.md5",
+   "size": 91,
+   "sha256": "eb2455dd7d6ef3635128a8bf4f19b302fd0bdf3f40392a2d68e95badb0f2e096"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_fur_r.webp-be92610636ee1eb33881df9b67571b37.ctex",
+   "size": 370782,
+   "sha256": "0f0528ce047c7179ba2f9f1834ad201e2d3b96bda7c12d2e76d6810ac8d6db11"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_fur_r.webp-be92610636ee1eb33881df9b67571b37.md5",
+   "size": 91,
+   "sha256": "d8290ead1da25ccd3a89e552e2b67bbeff8627226f970e4f28df30e63605be02"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_gear_d.webp-29024b023d6aaf4671470174ad558991.ctex",
+   "size": 1390222,
+   "sha256": "26ee7ecad08d7e0a81e732d667d9f791bf3e1d9d328e09944b66be1d9194240b"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_gear_d.webp-29024b023d6aaf4671470174ad558991.md5",
+   "size": 91,
+   "sha256": "989f45893db3b8fd72a55643767c1fd5f846c7baf5c9db072fd6d9c6673a9cd1"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_gear_n.webp-5d5b8a8db5b566b9dd2ccfa04d04505f.ctex",
+   "size": 482984,
+   "sha256": "a4e53abfd0f19665136f4429e2de2a6aaede41775874b939f7bcaea71989e21e"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_gear_n.webp-5d5b8a8db5b566b9dd2ccfa04d04505f.md5",
+   "size": 91,
+   "sha256": "ba38cfaa21ecc10b34080e47f211c0fbbb45540f64d60c086ba0db3eb34f5cdd"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_pants_d.webp-653fc51179ad6275ee20625cfe4111c6.ctex",
+   "size": 935124,
+   "sha256": "41cf00a916804bd7d36c2037acbc1890d410d29de56a5125a8c1c1108e1f8bea"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_pants_d.webp-653fc51179ad6275ee20625cfe4111c6.md5",
+   "size": 91,
+   "sha256": "75fd019522512dfdf335d3e14be9ddf0360f2d065e68ca45d63be25543e67b0a"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_snowwhite_torso_d.webp-65f4b6603dcc45fad83f1ac6cd2cec24.ctex",
+   "size": 1609376,
+   "sha256": "be7e9869508250f2c7d5b07a3ed3faea49f25c9ba8599579b809f7d04f413035"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_snowwhite_torso_d.webp-65f4b6603dcc45fad83f1ac6cd2cec24.md5",
+   "size": 91,
+   "sha256": "699bc09dc162a7497c1deaa12df27b11f0f2580eec546851386f687bf4bef4de"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_thebeast_torso_d.webp-4f14c30a0bca01dc54221ca61395a2f9.ctex",
+   "size": 1655848,
+   "sha256": "2dd39414bae9829edf34abe932b3f63f3d044d4cfd36a6cfa161c23337490682"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_thebeast_torso_d.webp-4f14c30a0bca01dc54221ca61395a2f9.md5",
+   "size": 91,
+   "sha256": "569c905d9fa51e745cdb5ae0478a3b043c74035b8f90223c29d003b150d27f52"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_torso_d.webp-18043508ea9d7cce1a1998d9fa863d14.ctex",
+   "size": 1527728,
+   "sha256": "29cadca10baf5c70df28e2053f5af662f3cc11250e4c6dc0d3ace871cf9aca08"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_torso_d.webp-18043508ea9d7cce1a1998d9fa863d14.md5",
+   "size": 91,
+   "sha256": "dbe00c329809496401259b6779bbd4bd7d6f1a5928cd0bfa104187882c3b3b7c"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_torso_detailmask01.webp-cb8f36957ce18545c903d06293eaa172.ctex",
+   "size": 417314,
+   "sha256": "a629102e676afaf9908bfc62f3ea23ea1252bd61be4804cca43ed0cf42d00901"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_torso_detailmask01.webp-cb8f36957ce18545c903d06293eaa172.md5",
+   "size": 91,
+   "sha256": "cc35d01543e293b78a1ba46aa216aa00edbed8c5803477ab45f4b4651a28ca59"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_torso_n.webp-f643addf024d56d9172ac8f7d8c15865.ctex",
+   "size": 568208,
+   "sha256": "d35c93d56bc6e8231341c932e8154f376ceccee88b3df1142d41abd2dcafb812"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_torso_n.webp-f643addf024d56d9172ac8f7d8c15865.md5",
+   "size": 91,
+   "sha256": "741982903690ff9d334d4eb3b80af29fbbcd98c3f9f8d7d931d5abea9d95a728"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_torso_r.webp-e0d66c994c16ccb213f547ed435bd687.ctex",
+   "size": 1668482,
+   "sha256": "292b4636e5602d94a7e9318b8b0374d5825e4243d8be0e8ca95e97aa848ef8dd"
+  },
+  {
+   "path": ".godot/imported/lara_lara_huntress_torso_r.webp-e0d66c994c16ccb213f547ed435bd687.md5",
+   "size": 91,
+   "sha256": "97984bb08334e572275fff45b822560939e717f4a899d2ba8ea28491387867c0"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_boots_d.webp-7d28109515fe880bb57215cdcce060a6.ctex",
+   "size": 736312,
+   "sha256": "17d6fb168c407ff9aef947ac5ec45a62d5711f88b409acd303e9d1e11e35e39c"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_boots_d.webp-7d28109515fe880bb57215cdcce060a6.md5",
+   "size": 91,
+   "sha256": "2d438312bd23f00e6efd872705ad8b80d5d8d270e926c727f0699f56d68f2d27"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_gear_d.webp-ff25b7c5234a46a88f607a8d56dd6c8e.ctex",
+   "size": 1380630,
+   "sha256": "0358edecbf910617689bc8fcbfb205b8ae6dbfee86e5af07da38a95b8c3b008f"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_gear_d.webp-ff25b7c5234a46a88f607a8d56dd6c8e.md5",
+   "size": 91,
+   "sha256": "b100ae4c1bb801f62ac74605eac9665f25854cdc5b772c4bd869b8977dd29ad8"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_gear_n.webp-0787c55fb9b0ed2bf003ce7dfc8b008e.ctex",
+   "size": 451894,
+   "sha256": "fcc9943937f229465c5f21ae7f55cd5feadcba08fd9dc4d204369a530e7ac54c"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_gear_n.webp-0787c55fb9b0ed2bf003ce7dfc8b008e.md5",
+   "size": 91,
+   "sha256": "60a4823204a6c02e675dd789c3c2f9d4fc8af5391f2f4cd606845bc4e57ef02f"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_gear_r.webp-1f32fd8b37e6c1ad85748420ba38726d.ctex",
+   "size": 185190,
+   "sha256": "bb82b96f36f1d5ae96fc5f0b0204d0fb7e8ca9c480a4245915f255e8ab6a49de"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_gear_r.webp-1f32fd8b37e6c1ad85748420ba38726d.md5",
+   "size": 91,
+   "sha256": "4ea8996441f598f4befc2cc879a47e3c18facadfba00907691c5d927ab17a21a"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_gear_r_14.webp-fa04baa193adaa52290e106ca93ac12d.ctex",
+   "size": 484382,
+   "sha256": "25d53897599c275d35f5463035637add3b79ea3d25447354fd27b72284fe28df"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_gear_r_14.webp-fa04baa193adaa52290e106ca93ac12d.md5",
+   "size": 91,
+   "sha256": "3f6f6e41886f1baa02dcda54bc2d214e76890ec2c4e38964a0000de890647a96"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_gear_watchalpha_d.webp-f319545ba3410d2b99a302f8a0854c8b.ctex",
+   "size": 202920,
+   "sha256": "20fc508181c117c75aec37f129bc0cf800b2971b5559bce7212487f0fdce8e2f"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_gear_watchalpha_d.webp-f319545ba3410d2b99a302f8a0854c8b.md5",
+   "size": 91,
+   "sha256": "289571e5b4a0e44b9f68a8917ba24bf7e2f3a2d3cfe533a5c654f40444a0e391"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_gear_watchalpha_n.webp-32d29102cdccc7d0b69a26d207ba6f5f.ctex",
+   "size": 141378,
+   "sha256": "e9b829ca5f6972e742245b33d3d6dcdc51bee88fdf181e3fbf1412f89d8257f9"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_gear_watchalpha_n.webp-32d29102cdccc7d0b69a26d207ba6f5f.md5",
+   "size": 91,
+   "sha256": "189252099e1535073336dd737bcdc14aa6275e245c0d764c2c9fb478cb48486d"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_gear_watchalpha_r.webp-8c9b67b20eb98b45f2ff3b45e5aad951.ctex",
+   "size": 206632,
+   "sha256": "f62a2765d3f7f33a03f5fe3db8d4a1824d62b119cbaccf90d82a067953f0b5ce"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_gear_watchalpha_r.webp-8c9b67b20eb98b45f2ff3b45e5aad951.md5",
+   "size": 91,
+   "sha256": "692616a0b6932bebb232c1ededac4cdc7b4230bca99e4e14d801d62e7e6d7f15"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_pants_d.webp-43b7eba72b345dc1976c56c0c1fa7941.ctex",
+   "size": 691494,
+   "sha256": "0f7f66aee8b1c0b3587463852e2490bdb8386fc418c96022a0b7124a2de64938"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_pants_d.webp-43b7eba72b345dc1976c56c0c1fa7941.md5",
+   "size": 91,
+   "sha256": "64a58cd50698d1b64b7c910d8e51617c0a203fa72e09feb0ef9407634984545d"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_upperbody_d.webp-8fb0db13e5bafd399cb078b7f29844a4.ctex",
+   "size": 1139368,
+   "sha256": "f51617170b3e048ac00b59b344c3efa8d5e75a89a5d0eb5eb7b51154314f482e"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_upperbody_d.webp-8fb0db13e5bafd399cb078b7f29844a4.md5",
+   "size": 91,
+   "sha256": "64d266a03489206d51dd18fc963b777754e502b5e2ca723565dd72ff2875aaa7"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_upperbody_n.webp-f9e623f20af4bb54f25089c70ddd09d1.ctex",
+   "size": 509578,
+   "sha256": "785e809fb38b02bb5a6aa8ce7d5e7aa8edb55c2cc32cb4fdde93421f7837e3fa"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_upperbody_n.webp-f9e623f20af4bb54f25089c70ddd09d1.md5",
+   "size": 91,
+   "sha256": "d3ebf4b3f8949c6b3a56d210496eba204e2b133e21d45d62fc853638649f332e"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_upperbody_r.webp-7595b4524fb74e1d9cea29e93ebbf201.ctex",
+   "size": 366730,
+   "sha256": "f1ba09be427e528f3af9117c9dc90c7b8d0c0bb7878ef6c7487d364d8f7739bf"
+  },
+  {
+   "path": ".godot/imported/lara_lara_infiltrator_upperbody_r.webp-7595b4524fb74e1d9cea29e93ebbf201.md5",
+   "size": 91,
+   "sha256": "2dbeab895c587f5e718fad5e41c0d9ed572859f49e4031b28eb3ba89e14c90ca"
+  },
+  {
+   "path": ".godot/imported/lara_lara_lightjacket_d.webp-8b25d9bada160a4b1712a05a03366dcb.ctex",
+   "size": 1433134,
+   "sha256": "5aaf1a16754a3df89d7c583aabc513c418a8f2d7726d3e7f67294a8e2ce0092f"
+  },
+  {
+   "path": ".godot/imported/lara_lara_lightjacket_d.webp-8b25d9bada160a4b1712a05a03366dcb.md5",
+   "size": 91,
+   "sha256": "e5befdbc0a73f40c47a36ecc74098882398c5801df9ada18300c9eb8ab077e8f"
+  },
+  {
+   "path": ".godot/imported/lara_lara_lightjacket_detail_r.webp-13b855b9d72c52facc7bba0fe409744c.ctex",
+   "size": 40388,
+   "sha256": "907de056293b2f3ef28368028231dacbdccba7ba803d1f581a202da65c9940b6"
+  },
+  {
+   "path": ".godot/imported/lara_lara_lightjacket_detail_r.webp-13b855b9d72c52facc7bba0fe409744c.md5",
+   "size": 91,
+   "sha256": "deb679f8e5fc20759c28c6755d074d1df9f870071eabdb926aa94322e9152cd2"
+  },
+  {
+   "path": ".godot/imported/lara_lara_lightjacket_n.webp-ac0de1220b94c6dc99408d7dae6dd1b9.ctex",
+   "size": 494214,
+   "sha256": "e1106681f0b8877c220624417a1eedf2cdf9edae38b3afc64fa3d37ed6bf0faa"
+  },
+  {
+   "path": ".godot/imported/lara_lara_lightjacket_n.webp-ac0de1220b94c6dc99408d7dae6dd1b9.md5",
+   "size": 91,
+   "sha256": "76fd77fc77bbe9bdf662bc1542ad6055f00c3e12cbac1abf90829451855525f9"
+  },
+  {
+   "path": ".godot/imported/lara_lara_lightjacket_scarf_d.webp-cc1f72884767ce1a28d2e84b103cf997.ctex",
+   "size": 543892,
+   "sha256": "bc659856930f5ab0208744d510a9658bd47ccbd580307d8a55675268c830eac2"
+  },
+  {
+   "path": ".godot/imported/lara_lara_lightjacket_scarf_d.webp-cc1f72884767ce1a28d2e84b103cf997.md5",
+   "size": 91,
+   "sha256": "cd0db6d2688a09ba4bac0c4f4f6fbbc19eac838c1d31f338a9c6a68d147c0bbb"
+  },
+  {
+   "path": ".godot/imported/lara_lara_lightjacket_scarf_n.webp-00a527a77bd32fd1e7a1d20cce82155b.ctex",
+   "size": 332218,
+   "sha256": "13075460a16e15784e750523887f11b51032a4398a2d9dbd1c10eb8757e0f83d"
+  },
+  {
+   "path": ".godot/imported/lara_lara_lightjacket_scarf_n.webp-00a527a77bd32fd1e7a1d20cce82155b.md5",
+   "size": 91,
+   "sha256": "0e748072a49bbd6325c8307ff66cef2bc76f791157474427f1091241de8d68ae"
+  },
+  {
+   "path": ".godot/imported/lara_lara_london_legs_d.webp-b06f9097b61982aa119bec5b5ffbc14e.ctex",
+   "size": 1449438,
+   "sha256": "72a4dcdd77e6168dca0f839d503eb881bf0ab8760290e563147e495042b40ea4"
+  },
+  {
+   "path": ".godot/imported/lara_lara_london_legs_d.webp-b06f9097b61982aa119bec5b5ffbc14e.md5",
+   "size": 91,
+   "sha256": "b0664a4aa0d4b96713579cccb9610da29b65bf133b189cc150e5e7c2f09924e6"
+  },
+  {
+   "path": ".godot/imported/lara_lara_london_legs_n.webp-9714c8ba86b4efcbc6e45d2a3f76f297.ctex",
+   "size": 365604,
+   "sha256": "25c2ad2cb912e495984140a6bb21fe7c96f00c4917ad12d5fafcab52ed36bbeb"
+  },
+  {
+   "path": ".godot/imported/lara_lara_london_legs_n.webp-9714c8ba86b4efcbc6e45d2a3f76f297.md5",
+   "size": 91,
+   "sha256": "876a72d3d2f870285ecc6c0abc17bc676459771507d610596528ecc0603250a5"
+  },
+  {
+   "path": ".godot/imported/lara_lara_london_legs_r.webp-135a38754889ee4172c168d4cad114d3.ctex",
+   "size": 180386,
+   "sha256": "ee75c8fc8ef0d0fc76e974607bedbac0986a5dd43a862559bc696aa1379ef2e3"
+  },
+  {
+   "path": ".godot/imported/lara_lara_london_legs_r.webp-135a38754889ee4172c168d4cad114d3.md5",
+   "size": 91,
+   "sha256": "9907f16b3c6ded11bf244702690248fa9bd765347da4a38d25bc3dd71cc56531"
+  },
+  {
+   "path": ".godot/imported/lara_lara_london_torso1_d.webp-e2785c8ee325996ca897c6e0aa3c47a0.ctex",
+   "size": 1304258,
+   "sha256": "6b66b7601b07de40497d00feee96fb7b3518ef9a5636ecb19df438244b749b98"
+  },
+  {
+   "path": ".godot/imported/lara_lara_london_torso1_d.webp-e2785c8ee325996ca897c6e0aa3c47a0.md5",
+   "size": 91,
+   "sha256": "2059e65e4e7000aa9976eb9bcb691be7ba18c506c942a3b1581c6a5ca9983fa2"
+  },
+  {
+   "path": ".godot/imported/lara_lara_london_torso1_n.webp-91881f555e03fa62a716e513b2e4b281.ctex",
+   "size": 493322,
+   "sha256": "45210cda27e8193dc78dbb172b9d013f6982d219916c0963fdeff7beedeb863d"
+  },
+  {
+   "path": ".godot/imported/lara_lara_london_torso1_n.webp-91881f555e03fa62a716e513b2e4b281.md5",
+   "size": 91,
+   "sha256": "955ff602e819f0aef287f070d0e3fcf4a71fe85e2fb7a8fc3c71070f746b4a6f"
+  },
+  {
+   "path": ".godot/imported/lara_lara_london_torso_d.webp-b053c8ee177b561ef23d6f97b78270cc.ctex",
+   "size": 1137308,
+   "sha256": "1c90ae2845d9349f665f2554149141fb8834feb18566526c7e56e73d0aefe00b"
+  },
+  {
+   "path": ".godot/imported/lara_lara_london_torso_d.webp-b053c8ee177b561ef23d6f97b78270cc.md5",
+   "size": 91,
+   "sha256": "15010458fe53c2b4ff1af49f29a03c8a10cff35f99214dd6543cbf6167f8883f"
+  },
+  {
+   "path": ".godot/imported/lara_lara_london_torso_n.webp-c4d5caeebe1bca03522cc066b0079661.ctex",
+   "size": 502096,
+   "sha256": "1f8bfbf9a02c0d37d80d969d8ea2be60f7fdd4cfd9123953ce6f33415b157074"
+  },
+  {
+   "path": ".godot/imported/lara_lara_london_torso_n.webp-c4d5caeebe1bca03522cc066b0079661.md5",
+   "size": 91,
+   "sha256": "3f9c0cce469a4013ddbb9b01794a590f8e2cc96597350d10ccf832917c325c84"
+  },
+  {
+   "path": ".godot/imported/lara_lara_longsleeve_d.webp-88299f304b3a5b4abb5ff58407bca3aa.ctex",
+   "size": 1296926,
+   "sha256": "f5afbab75f427c22d8d9ebc604f6e34dc78faae243ed13c59eac916ebc3525d2"
+  },
+  {
+   "path": ".godot/imported/lara_lara_longsleeve_d.webp-88299f304b3a5b4abb5ff58407bca3aa.md5",
+   "size": 91,
+   "sha256": "705d1ff6c7964d6035de50e0de1a9c938f9ae4d9667551f30e1d06327cf3ba7b"
+  },
+  {
+   "path": ".godot/imported/lara_lara_longsleeve_n.webp-1dc76823da90716a7c665267c4f6e4d6.ctex",
+   "size": 316914,
+   "sha256": "609ac07881d3996732aa78121551447d73b78e119c63e2a13e761b605a064ca3"
+  },
+  {
+   "path": ".godot/imported/lara_lara_longsleeve_n.webp-1dc76823da90716a7c665267c4f6e4d6.md5",
+   "size": 91,
+   "sha256": "bf69c3b98802c8ca792ddad5018a2fc47ebcd862d3f6896eab224523cf15ce7d"
+  },
+  {
+   "path": ".godot/imported/lara_lara_longsleeve_r.webp-35b5ee839d5f6ca8ce1f176df005143d.ctex",
+   "size": 73856,
+   "sha256": "3f38c253c1871d80c6760b1e04b1118cbefc4387b85cd9b32f84d53bc93bc2b9"
+  },
+  {
+   "path": ".godot/imported/lara_lara_longsleeve_r.webp-35b5ee839d5f6ca8ce1f176df005143d.md5",
+   "size": 91,
+   "sha256": "f126170f633fa298af28b16f1e5af9d6fe5ac91a2dd482b6e3a127dc7871240d"
+  },
+  {
+   "path": ".godot/imported/lara_lara_newhaircap_diffuse.webp-fd4154084c01d129bafdab60b4969ef8.ctex",
+   "size": 1461424,
+   "sha256": "8f5b60241bbcdf647ebe5540b987f11f5174a0bb1663408441ee2fef68152ce7"
+  },
+  {
+   "path": ".godot/imported/lara_lara_newhaircap_diffuse.webp-fd4154084c01d129bafdab60b4969ef8.md5",
+   "size": 91,
+   "sha256": "7c11c7a922946f9bbddcab423af15361684124904b679b162317e92194ac2d63"
+  },
+  {
+   "path": ".godot/imported/lara_lara_newhaircap_normal.webp-d8f47268c5c981e53daf7a3698a9cd08.ctex",
+   "size": 379194,
+   "sha256": "5c292b6d1ebe3fa7a819e2bb6d9ffb201a4d98c7e8d683b7e6361302c14b0843"
+  },
+  {
+   "path": ".godot/imported/lara_lara_newhaircap_normal.webp-d8f47268c5c981e53daf7a3698a9cd08.md5",
+   "size": 91,
+   "sha256": "477c3e93a792cbabdead2113676f8e5a10e5e917a7d45e25fd094db8e9c1563c"
+  },
+  {
+   "path": ".godot/imported/lara_lara_orange_accessories_dout.webp-e8955f74ec598f8cd6365e487af04c3e.ctex",
+   "size": 335818,
+   "sha256": "8a8e0a73a5b469e8c56d872f163bd9a47af040e2ddf038b030f6a96871de133a"
+  },
+  {
+   "path": ".godot/imported/lara_lara_orange_accessories_dout.webp-e8955f74ec598f8cd6365e487af04c3e.md5",
+   "size": 91,
+   "sha256": "c3a20e9b8a27edbf6863a317396c450b2bfb4a07aaab7f52d38e731e61cfbffd"
+  },
+  {
+   "path": ".godot/imported/lara_lara_pants_bloody_d.webp-5f37738086e53375f87cfca370154c41.ctex",
+   "size": 1157828,
+   "sha256": "9fe596c7e9d05ff97325dcd17328dc4a7291e27b52dfe09aa9c548a74a601662"
+  },
+  {
+   "path": ".godot/imported/lara_lara_pants_bloody_d.webp-5f37738086e53375f87cfca370154c41.md5",
+   "size": 91,
+   "sha256": "d1b3b0858035dee962f491e5082f893eb07c2b432c89462fc0d536c65f106459"
+  },
+  {
+   "path": ".godot/imported/lara_lara_pants_d.webp-dc30dadba512134bca69fdd27e68538e.ctex",
+   "size": 1242156,
+   "sha256": "087e4d10427367d99cb3a17b271faa07f35dc700cc857a061b6c7421c4be0645"
+  },
+  {
+   "path": ".godot/imported/lara_lara_pants_d.webp-dc30dadba512134bca69fdd27e68538e.md5",
+   "size": 91,
+   "sha256": "14526cb9d562c26f841007c325927847edf3a939e5d3bd51da4b86d5469e8497"
+  },
+  {
+   "path": ".godot/imported/lara_lara_pants_n.webp-f318e74fb10bbf45c20bc1671af7610a.ctex",
+   "size": 292126,
+   "sha256": "b5efcf1bb5e29f0ab0efd0a85efe8d292aa5799985a23e7d496e60de9d9549c7"
+  },
+  {
+   "path": ".godot/imported/lara_lara_pants_n.webp-f318e74fb10bbf45c20bc1671af7610a.md5",
+   "size": 91,
+   "sha256": "ee27a507577a0b1559e00f57d451ddec2727c622000bbff1df671b19109b0a93"
+  },
+  {
+   "path": ".godot/imported/lara_lara_shirtscarf_d.webp-49a3fc66d1a1f6f374bd0a54acb7c8f5.ctex",
+   "size": 752024,
+   "sha256": "e12ae1a2ae232c760a81bdcbc9b7613b7dfb6778401e2a4d2ef4a2713570c23e"
+  },
+  {
+   "path": ".godot/imported/lara_lara_shirtscarf_d.webp-49a3fc66d1a1f6f374bd0a54acb7c8f5.md5",
+   "size": 91,
+   "sha256": "ba1a4da9fee7161d14f4165442b8f4f44976ca4a36d47181654a6d0205383fdb"
+  },
+  {
+   "path": ".godot/imported/lara_lara_shirtscarf_n.webp-e99faf75ff275d99148ec0a7218e0ab1.ctex",
+   "size": 395396,
+   "sha256": "2c939d3a9fe8af541b6d695e8417cb57b3f4e15e587daf863835407aa02eaaf9"
+  },
+  {
+   "path": ".godot/imported/lara_lara_shirtscarf_n.webp-e99faf75ff275d99148ec0a7218e0ab1.md5",
+   "size": 91,
+   "sha256": "201ff7c1c36a5201c35c263307923ccb5806849fc85fc727dcc40e5dedd4c25d"
+  },
+  {
+   "path": ".godot/imported/lara_lara_snowgear_d.webp-2abba486a6d348420a4bf1f0863e2bcf.ctex",
+   "size": 512384,
+   "sha256": "b2ba08870b56fd958b6fc2eddc2036f73cb025292ec5277adfb0070924f4f780"
+  },
+  {
+   "path": ".godot/imported/lara_lara_snowgear_d.webp-2abba486a6d348420a4bf1f0863e2bcf.md5",
+   "size": 91,
+   "sha256": "d0f1b20152aa6fd1d68d38f01951c5f9db1a70863038c86b48164fd8aaa84617"
+  },
+  {
+   "path": ".godot/imported/lara_lara_snowgear_n.webp-cef09b0077095ac8b8ee638f4417af59.ctex",
+   "size": 350540,
+   "sha256": "22f5766d06baaa061653b869a9017ef71101febdf3c79af3137a0cefae6057dd"
+  },
+  {
+   "path": ".godot/imported/lara_lara_snowgear_n.webp-cef09b0077095ac8b8ee638f4417af59.md5",
+   "size": 91,
+   "sha256": "29bf7e001b84b78927b50968f4c84070eef5c54579c8821d209fdf00bda08071"
+  },
+  {
+   "path": ".godot/imported/lara_lara_snowjacket_fur_d.webp-562fd9fc52ee7a3fba123fc2dc457bfb.ctex",
+   "size": 1304760,
+   "sha256": "b99d3f599c9163a69b4de377edc97590001dde2db127ca25f3dc9a0deffaca28"
+  },
+  {
+   "path": ".godot/imported/lara_lara_snowjacket_fur_d.webp-562fd9fc52ee7a3fba123fc2dc457bfb.md5",
+   "size": 91,
+   "sha256": "fd0279fa3245914b42e73984948e5336c030709796df9563229498d505cd10fd"
+  },
+  {
+   "path": ".godot/imported/lara_lara_snowjacket_fur_r.webp-6150088bdcf33c21e665daa2b2b98d7d.ctex",
+   "size": 305988,
+   "sha256": "0c398413369181aa4b762dc0a3a651db5c6f0c1c0312e245c0eeea0bca987613"
+  },
+  {
+   "path": ".godot/imported/lara_lara_snowjacket_fur_r.webp-6150088bdcf33c21e665daa2b2b98d7d.md5",
+   "size": 91,
+   "sha256": "aa361e905838029a03f6ddc6ea83cd55dafdeb5e7f391c3d895ba26e411b008d"
+  },
+  {
+   "path": ".godot/imported/lara_lara_snowlegs_d.webp-15f0153257a1b1fe9624871fcfa74ae5.ctex",
+   "size": 775422,
+   "sha256": "c6dea2f1350759d7689047d1cea2abbcd8606ddf47ca989d979d5c4a469ab6c5"
+  },
+  {
+   "path": ".godot/imported/lara_lara_snowlegs_d.webp-15f0153257a1b1fe9624871fcfa74ae5.md5",
+   "size": 91,
+   "sha256": "33884d9d9ca150399a0ff08131da2fc9c6164db73452a4e6204dbdb996356330"
+  },
+  {
+   "path": ".godot/imported/lara_lara_spiritweaver_torso_d.webp-0c00880f93d0eddcc8a5f8edc2511272.ctex",
+   "size": 1379442,
+   "sha256": "f7bd79622f2aa177e98629fd3ae0007ffd8776e66020cbe1cfd599236d8774df"
+  },
+  {
+   "path": ".godot/imported/lara_lara_spiritweaver_torso_d.webp-0c00880f93d0eddcc8a5f8edc2511272.md5",
+   "size": 91,
+   "sha256": "3fd42c28e2813a0174aa34c2b18548eb075103dd2c39887a6609e1e96c3acf84"
+  },
+  {
+   "path": ".godot/imported/lara_lara_spiritweaver_torso_gear_d.webp-81ff0e8ff3fd2f0b7e0b564092d14a69.ctex",
+   "size": 156050,
+   "sha256": "e801132fd3f4806810d42325cb1752dfde93cbcfa74aac83e525173828de16b2"
+  },
+  {
+   "path": ".godot/imported/lara_lara_spiritweaver_torso_gear_d.webp-81ff0e8ff3fd2f0b7e0b564092d14a69.md5",
+   "size": 91,
+   "sha256": "43cc7d3bba25802ac6d6f7dea0f35246c806159885c48ad4f3df39d4eb412303"
+  },
+  {
+   "path": ".godot/imported/lara_lara_spiritweaver_torso_gear_detailmask01.webp-83e3665586e1be22be679ab571e26d0d.ctex",
+   "size": 587462,
+   "sha256": "6032ca7e7d27435a5a82b689fd6f986a04d3719cc8ed6d7d27d381b247984955"
+  },
+  {
+   "path": ".godot/imported/lara_lara_spiritweaver_torso_gear_detailmask01.webp-83e3665586e1be22be679ab571e26d0d.md5",
+   "size": 91,
+   "sha256": "93a62ca77c3d0cfc0e826f47dbbaccc37598c8b576fc27a3d8ac68a5cfca045f"
+  },
+  {
+   "path": ".godot/imported/lara_lara_spiritweaver_torso_gear_detailmask01_222.webp-e5a2c82be399e7ccbcb0cf4e608782aa.ctex",
+   "size": 122596,
+   "sha256": "ded5a3c99d18dba1bfe4339861df0f5b68d0e88aeaf73c9cf6963adae7c78ac0"
+  },
+  {
+   "path": ".godot/imported/lara_lara_spiritweaver_torso_gear_detailmask01_222.webp-e5a2c82be399e7ccbcb0cf4e608782aa.md5",
+   "size": 91,
+   "sha256": "1a37c46a25b2637fd7ca172fd0b05c65394cfa4f3317ca4ed64f546df171d92f"
+  },
+  {
+   "path": ".godot/imported/lara_lara_spiritweaver_torso_gear_n.webp-cc1abd27f9a32be2e6b064031b136896.ctex",
+   "size": 477448,
+   "sha256": "8ed11334bfe78ed687af5050effbfe45a783633b13af0bf5c8b133178dc4dc54"
+  },
+  {
+   "path": ".godot/imported/lara_lara_spiritweaver_torso_gear_n.webp-cc1abd27f9a32be2e6b064031b136896.md5",
+   "size": 91,
+   "sha256": "9977a5d3a2c009de1bca404715f42c6245ca445426788cd9370f0defddce28d0"
+  },
+  {
+   "path": ".godot/imported/lara_lara_spiritweaver_torso_n.webp-37d22d76a6d90b6af12103c02955b3e9.ctex",
+   "size": 502006,
+   "sha256": "b7dd8610d6e10d781e8ca3ba2daf4395bf696fbc445cdfdec208bc2fc04554b4"
+  },
+  {
+   "path": ".godot/imported/lara_lara_spiritweaver_torso_n.webp-37d22d76a6d90b6af12103c02955b3e9.md5",
+   "size": 91,
+   "sha256": "374e17da89b66e1b4566891a1ee872972b2c64c82e23a4bd263e0f1833c32957"
+  },
+  {
+   "path": ".godot/imported/lara_lara_tanktop_d.webp-d51e6c0d5ac04ef0b0d76d3a2ad12797.ctex",
+   "size": 1024702,
+   "sha256": "52f87bda3509129109e2c0996c9baeb989e722c240e4593a3f8d7a3ac74511aa"
+  },
+  {
+   "path": ".godot/imported/lara_lara_tanktop_d.webp-d51e6c0d5ac04ef0b0d76d3a2ad12797.md5",
+   "size": 91,
+   "sha256": "0b1fc875bfa759123a5daa024c410efde6b70b26a31d78bc830472c2b53c9556"
+  },
+  {
+   "path": ".godot/imported/lara_lara_tanktop_n.webp-d48b39cc37e352f7daf2d9f1304b5fe1.ctex",
+   "size": 233446,
+   "sha256": "294477c5dc5cded4a1d189502f8e82707e6a11b6ce0c3a0b48ac56d2686116a6"
+  },
+  {
+   "path": ".godot/imported/lara_lara_tanktop_n.webp-d48b39cc37e352f7daf2d9f1304b5fe1.md5",
+   "size": 91,
+   "sha256": "c4de34eceac857a97ec80e3206e50e3e52cb23a2d0b967f05428c6258d3930ba"
+  },
+  {
+   "path": ".godot/imported/lara_lara_tanktop_r.webp-f5c96a3ab9cda07e17b3a9c881f2cf53.ctex",
+   "size": 72662,
+   "sha256": "421f606b1b518e542c3a15833ec635e10dfb722d1fe2720bf79c5705738d8f45"
+  },
+  {
+   "path": ".godot/imported/lara_lara_tanktop_r.webp-f5c96a3ab9cda07e17b3a9c881f2cf53.md5",
+   "size": 91,
+   "sha256": "5dadec1bd416b20c1fffb38598637e31dc94bcc19ac4cd34a10ef5fca9778cb9"
+  },
+  {
+   "path": ".godot/imported/lara_laracroft_for_g8f_mouth_diffuse.webp-e5ce8f77e75dd131d8eb2b22e8918f3f.ctex",
+   "size": 560108,
+   "sha256": "7679e018ef87f2e36acb8c94bad8cfb48f2563104b66f0a057eedc0a63f1d67e"
+  },
+  {
+   "path": ".godot/imported/lara_laracroft_for_g8f_mouth_diffuse.webp-e5ce8f77e75dd131d8eb2b22e8918f3f.md5",
+   "size": 91,
+   "sha256": "90567e4f31754a0b9a3477be750c2ef7e467dd31144cae0a9454aa42cc1557eb"
+  },
+  {
+   "path": ".godot/imported/lara_laracroft_for_g8f_mouth_normal.webp-645c85de5b731bac781c0ef7cfee6978.ctex",
+   "size": 74208,
+   "sha256": "b83ceb6c24f41a155ab6c427eeee5030f7c5f32d4bec47e5fe7541d943259d48"
+  },
+  {
+   "path": ".godot/imported/lara_laracroft_for_g8f_mouth_normal.webp-645c85de5b731bac781c0ef7cfee6978.md5",
+   "size": 91,
+   "sha256": "f08f4718489391e71ebd75846828bfcb03a582ecb7046a98b8644353338024ca"
+  },
+  {
+   "path": ".godot/imported/lara_laracroft_survivor_sole_wrinkle1.webp-64a84d119939ce3674741f8c97b7f2ce.ctex",
+   "size": 8578,
+   "sha256": "c32956cb1ce02e4168b7c57291ffe87621daaa9a3a8748e5e7f6ca72d9bc7aa4"
+  },
+  {
+   "path": ".godot/imported/lara_laracroft_survivor_sole_wrinkle1.webp-64a84d119939ce3674741f8c97b7f2ce.md5",
+   "size": 91,
+   "sha256": "417e72b077ee5573fc3390859e2089a5ac6fa18fb425773fc06fafbb979b99c4"
+  },
+  {
+   "path": ".godot/imported/lara_lc Iris color l.webp-e65a420ab6dd454989700c797e55fff7.ctex",
+   "size": 571024,
+   "sha256": "4a5e8956f069cb021b223f355939212b0ef047d82b90dd68d12fb518d645f605"
+  },
+  {
+   "path": ".godot/imported/lara_lc Iris color l.webp-e65a420ab6dd454989700c797e55fff7.md5",
+   "size": 91,
+   "sha256": "92ce14aa8a52db955e718ad56d934c067eb754c61b1734b31549e527dcbbd7b4"
+  },
+  {
+   "path": ".godot/imported/lara_lc Iris normal l.webp-2f07b1ee233d2596ac1863239a90e788.ctex",
+   "size": 456624,
+   "sha256": "e7f9b8185c2d1e54065bbf3a2a38bb9b3eab29add050a2e77887cf3d2902846c"
+  },
+  {
+   "path": ".godot/imported/lara_lc Iris normal l.webp-2f07b1ee233d2596ac1863239a90e788.md5",
+   "size": 91,
+   "sha256": "27b196af8cbb2e23f27a26446f114260da34695bcb0fd1fc4a5efdcce1cedce8"
+  },
+  {
+   "path": ".godot/imported/lara_lc Iris normal r.webp-c874917ad358002ab38b61683336663a.ctex",
+   "size": 453158,
+   "sha256": "411e56f951ec04b03839ac21c47e8fc52623ff6308ad583d78d40e8c8384e679"
+  },
+  {
+   "path": ".godot/imported/lara_lc Iris normal r.webp-c874917ad358002ab38b61683336663a.md5",
+   "size": 91,
+   "sha256": "147bfca922d1d84c62c064098bae140d1ddd4d85245fa14a73574830478039c6"
+  },
+  {
+   "path": ".godot/imported/lara_lc sclera color l.webp-62dfc8a189a836fe5593debee45d68f6.ctex",
+   "size": 591712,
+   "sha256": "6bfac835250c1b793254f9c39d228c36125e6757abd8797681b4539bc1506d6b"
+  },
+  {
+   "path": ".godot/imported/lara_lc sclera color l.webp-62dfc8a189a836fe5593debee45d68f6.md5",
+   "size": 91,
+   "sha256": "3b071e7ea1d67dfbc872348fcfa6f5c47550a546e7c44b72647b805a3437fa7d"
+  },
+  {
+   "path": ".godot/imported/lara_lc sclera normal l.webp-9f3c4cac6fcdf793993c9f6b687cc387.ctex",
+   "size": 124388,
+   "sha256": "d6a87810db74a8a02d0ec28aa7d4f60a3b9e517563ab1ce6b8e4fcece23a2ef1"
+  },
+  {
+   "path": ".godot/imported/lara_lc sclera normal l.webp-9f3c4cac6fcdf793993c9f6b687cc387.md5",
+   "size": 91,
+   "sha256": "e20ce7b484a19a8aa1eb4b899f83d01618e3236a06460ef306ec72d3a99f8af2"
+  },
+  {
+   "path": ".godot/imported/lara_leather_tile_v01_n.webp-150d353ef58e16900ec1c8daf015d03a.ctex",
+   "size": 669366,
+   "sha256": "2e1dcba893a199e85f10c8baadd36842539e3544134a7c9f9e1abbdf6cd9faf7"
+  },
+  {
+   "path": ".godot/imported/lara_leather_tile_v01_n.webp-150d353ef58e16900ec1c8daf015d03a.md5",
+   "size": 91,
+   "sha256": "312dfd07aa0480373970b29935b94c2a75d7a849dc6322ea50440c5e6addb3e3"
+  },
+  {
+   "path": ".godot/imported/lara_looter_detail_grid_d.webp-e6ef780eb50a24ef85b41b63f9c7cfeb.ctex",
+   "size": 19420,
+   "sha256": "a5ba65c662f0962922581f04f30e7f22d8929b8eb48772c1f0da01bd963b85a8"
+  },
+  {
+   "path": ".godot/imported/lara_looter_detail_grid_d.webp-e6ef780eb50a24ef85b41b63f9c7cfeb.md5",
+   "size": 91,
+   "sha256": "2c3291d19240e8e5e836594bf263340c4c1db9b15fca2b2a730406f995edf5b6"
+  },
+  {
+   "path": ".godot/imported/lara_looter_detail_grid_n.webp-5325eacf92cb11483d588b027ec12d0b.ctex",
+   "size": 38964,
+   "sha256": "cd8e5d24da7540235e90972818dc7fbf3a864a0022e1c81c71d6b12549ace9f6"
+  },
+  {
+   "path": ".godot/imported/lara_looter_detail_grid_n.webp-5325eacf92cb11483d588b027ec12d0b.md5",
+   "size": 91,
+   "sha256": "0dc141be1974c13ebc14219b3d14d697ffb673dd1a9e39fe8d981c62aff1a106"
+  },
+  {
+   "path": ".godot/imported/lara_looter_detail_grid_r.webp-ff8643aab00a2d262dd33233bd150a89.ctex",
+   "size": 29530,
+   "sha256": "ce09a2ca8c24476ca6b27eefa5b07a9690353d0748450b08357904d21131acda"
+  },
+  {
+   "path": ".godot/imported/lara_looter_detail_grid_r.webp-ff8643aab00a2d262dd33233bd150a89.md5",
+   "size": 91,
+   "sha256": "6004fb8da903135b8f13c8857dfe392422c8362cc67bd0f1fe21ab5bab1f3ce7"
+  },
+  {
+   "path": ".godot/imported/lara_makeshift_rope1_diffusemap.webp-b772318c36949f45830079270c3c20d0.ctex",
+   "size": 1236722,
+   "sha256": "265060b852775d4a35611cfb2e3d9064a1e0a30fa022abfd625ee885941e7683"
+  },
+  {
+   "path": ".godot/imported/lara_makeshift_rope1_diffusemap.webp-b772318c36949f45830079270c3c20d0.md5",
+   "size": 91,
+   "sha256": "165fa653b7f20d0a37d087b27d2241f465c521959d9abce33ab89fd2f0f97390"
+  },
+  {
+   "path": ".godot/imported/lara_makeshift_rope2_diffusemap.webp-d5897a37b925cdd99ac2659b4dd19fd5.ctex",
+   "size": 1506582,
+   "sha256": "bf2da52cf1382c0ce2994860efe32fc0c79576e9839abaac958d3ce5121d57ec"
+  },
+  {
+   "path": ".godot/imported/lara_makeshift_rope2_diffusemap.webp-d5897a37b925cdd99ac2659b4dd19fd5.md5",
+   "size": 91,
+   "sha256": "f97c5aac9de5b8aa870da29eca49a225eea0d67e149e46a000a6421bf3419e8a"
+  },
+  {
+   "path": ".godot/imported/lara_makeshift_rope_normalmap.webp-f865d5ec2be2c85561b9c731ca8c0006.ctex",
+   "size": 691900,
+   "sha256": "cd712ad8c000e62ed76a2e01e110d6a9fa60716dda5e0357de1c2b44ebdd6e24"
+  },
+  {
+   "path": ".godot/imported/lara_makeshift_rope_normalmap.webp-f865d5ec2be2c85561b9c731ca8c0006.md5",
+   "size": 91,
+   "sha256": "3402199122f4811a5a396e33607747a24010d60fed369b7d4c3e75ba43116dde"
+  },
+  {
+   "path": ".godot/imported/lara_sofia_torso_r.webp-e1109f7ada9ac9da275fd849c7859d32.ctex",
+   "size": 680,
+   "sha256": "a8949f6740c16a66dd8f68753cfcbe19f63d6bba8fa6daa025421edfecdf67a6"
+  },
+  {
+   "path": ".godot/imported/lara_sofia_torso_r.webp-e1109f7ada9ac9da275fd849c7859d32.md5",
+   "size": 91,
+   "sha256": "98fd8312cc505be377384a955b8e658b7bf5c740c84ddb58c3af9e5c6060a7fa"
+  },
+  {
+   "path": ".godot/imported/lara_sotrlc_hair_albedo-sotrlc_hair_alpha.webp-c63c0557b112b94f07bbe9b74a07f31a.ctex",
+   "size": 1183770,
+   "sha256": "25738bcf68be543126c61a1d42e717422b1785d58f0398c3fefed4458b598020"
+  },
+  {
+   "path": ".godot/imported/lara_sotrlc_hair_albedo-sotrlc_hair_alpha.webp-c63c0557b112b94f07bbe9b74a07f31a.md5",
+   "size": 91,
+   "sha256": "10ebcbf9d39936faa4c301bda677f2436d36adbabbe06e60a1a156246bb99902"
+  },
+  {
+   "path": ".godot/imported/lara_sotrlc_hair_normal.webp-5c89726bbf5127ac1768eb5a7362bdc6.ctex",
+   "size": 105308,
+   "sha256": "2f93a3d5e47295185816367f1d23b373fa91e4366d76f76a28e1095e66a5fa7e"
+  },
+  {
+   "path": ".godot/imported/lara_sotrlc_hair_normal.webp-5c89726bbf5127ac1768eb5a7362bdc6.md5",
+   "size": 91,
+   "sha256": "ba73c7baa7a32933d088686d636ab01ec190f28ceeb2edd80c956e99a82119b6"
+  },
+  {
+   "path": ".godot/imported/lara_straps indent detail dense n.webp-f96aeb0c51182f1ebe402201e990e8bd.ctex",
+   "size": 8426,
+   "sha256": "323b7030347532b5b888a46d702bd7fd5e91b3c62e4acc6178df507ed64bd17d"
+  },
+  {
+   "path": ".godot/imported/lara_straps indent detail dense n.webp-f96aeb0c51182f1ebe402201e990e8bd.md5",
+   "size": 91,
+   "sha256": "aefe9e93254846bfeb31625d9e430508d50f7149cafb9ea1d8e1fa15bc2f57de"
+  },
+  {
+   "path": ".godot/imported/lara_survivor laracroft eye diffuse.webp-bb9330fedebc28f8d8e68fb196cf8e43.ctex",
+   "size": 649090,
+   "sha256": "51730a6fe299ca278dad43df61383b933f2df6df2836335df5a56ec68ee59d5c"
+  },
+  {
+   "path": ".godot/imported/lara_survivor laracroft eye diffuse.webp-bb9330fedebc28f8d8e68fb196cf8e43.md5",
+   "size": 91,
+   "sha256": "30cc18369cf1da8984892e0724711b7814d1a504174cf7213ba86b0969953ddf"
+  },
+  {
+   "path": ".godot/imported/lara_survivor laracroft eye normal.webp-c532600ea53c27ae9d2ebae4f950fce1.ctex",
+   "size": 349452,
+   "sha256": "d598b50684f5fa6cbe86eaf6d2eacb1654837ace1cbcb8c3e9cbf25fa5432cbf"
+  },
+  {
+   "path": ".godot/imported/lara_survivor laracroft eye normal.webp-c532600ea53c27ae9d2ebae4f950fce1.md5",
+   "size": 91,
+   "sha256": "f9a3eae5376f777ea444b465cac8e92ada4ac009cf1fe1007a5c35f663caa137"
+  },
+  {
+   "path": ".godot/imported/lara_tile_cloth_white_base_v01_r.webp-4e8fd74fd807e1a780196508a0b27e19.ctex",
+   "size": 396740,
+   "sha256": "27fcd60974fefd36491dc21eac479fb0752323124ee7783679439e0c2aaad07a"
+  },
+  {
+   "path": ".godot/imported/lara_tile_cloth_white_base_v01_r.webp-4e8fd74fd807e1a780196508a0b27e19.md5",
+   "size": 91,
+   "sha256": "329e6216aaeab3a0a3b72b9c53449363849da73809f38aede2ebc1c721308bc9"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fabric_tightknit_01_d.webp-cf47f6febe952f4ac34a6fbae13b3186.ctex",
+   "size": 423504,
+   "sha256": "94d92b134df102815b1bc2b0bb7bff9f500ea503a9aa97d47ed50fa4e380bc1f"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fabric_tightknit_01_d.webp-cf47f6febe952f4ac34a6fbae13b3186.md5",
+   "size": 91,
+   "sha256": "c86859e1076c1401bb1bf60a43d7899c80c7275c829c9cb7beb96f96fdeed8bc"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fabric_tightknit_01_n.webp-65a1b7f9ce19a3a37b0e411e0a96b955.ctex",
+   "size": 588666,
+   "sha256": "20479bae8fb48f43cd2b8adf645e9732dc985c9db6b8cd54e9ec79184d7d74e9"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fabric_tightknit_01_n.webp-65a1b7f9ce19a3a37b0e411e0a96b955.md5",
+   "size": 91,
+   "sha256": "ff14e29e3f8674dee04258998b9a7a88a6c50cd9163b08eba60fda5e1f32b4b2"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fabric_tightknit_01_r.webp-a15eedcc3ff3169431bfa709d35e3c2a.ctex",
+   "size": 699434,
+   "sha256": "2e7e41b27afc28bc45fbab2639e753fc6f49529bacb2a0447ec71d51fc9d969a"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fabric_tightknit_01_r.webp-a15eedcc3ff3169431bfa709d35e3c2a.md5",
+   "size": 91,
+   "sha256": "6b8fc0e9da5c228afe4f5f66c7fb67fc4fdcd712d28a2453f3a10c0a1efb5ad5"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fabric_tightknit_02_d.webp-acceec51109386a7b26635045f1e474e.ctex",
+   "size": 402048,
+   "sha256": "be797d72ef7edd4493ab0b7c5f0011fafae2c9536e66acf03f3cf84e00f06118"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fabric_tightknit_02_d.webp-acceec51109386a7b26635045f1e474e.md5",
+   "size": 91,
+   "sha256": "3e6894ee7d0b5725b3b118afd2970277224d477e31f05e7e7160de0df91441b9"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fabric_tightknit_02_n.webp-45d370e1b8c35d38b1fcafc69f2ca5ac.ctex",
+   "size": 734044,
+   "sha256": "7c956354adafadbe21510ace61f88a969729fb19716dff577c40afc5ee24d2a8"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fabric_tightknit_02_n.webp-45d370e1b8c35d38b1fcafc69f2ca5ac.md5",
+   "size": 91,
+   "sha256": "aff8770727842d246a5905970a498b77f38fd5166acf239a4abeff6df973c05f"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fabric_webbingbelt_01_nout.webp-3b4b2fc8c02f71e3ed0b2426a2ff449c.ctex",
+   "size": 613154,
+   "sha256": "ceddc9e1238b419aa313ab246bedaabbea919d7ffb112751e5ef7b81b6e69710"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fabric_webbingbelt_01_nout.webp-3b4b2fc8c02f71e3ed0b2426a2ff449c.md5",
+   "size": 91,
+   "sha256": "a60b8fb2df5f8cae7f4c96287fb98b9fc0a9f5b3ed08a1dfa1eb8f8c4e4a27fe"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fabric_woolknit_02_d.webp-838122b6233c87a661c20267a187f4ed.ctex",
+   "size": 1760568,
+   "sha256": "f247f07ca7617e4f84f7422e6b252dfc8a635fe7daa0412c05758e51caf761d0"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fabric_woolknit_02_d.webp-838122b6233c87a661c20267a187f4ed.md5",
+   "size": 91,
+   "sha256": "2b3fd687f3b84600760b4e242905881dbf7665dc8899114ac4b29617e62be9ab"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fabric_woolknit_02_n.webp-9998e933ad0d0da23fc2a518b1257f2d.ctex",
+   "size": 725332,
+   "sha256": "adfe97cc4f097de4127df6c8a62dcb1a4ea06676551ff3d9e30f302f39212b60"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fabric_woolknit_02_n.webp-9998e933ad0d0da23fc2a518b1257f2d.md5",
+   "size": 91,
+   "sha256": "1b1d5d4f3e36d614e269977c00d6fc59f6b85928344510bd71872d47fa4df411"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fabric_woolknit_02_r.webp-896d068e3215d12ea2941921a2ccc3f4.ctex",
+   "size": 655892,
+   "sha256": "2741486b2bc68523082f34765f9d20abddb620c8710d6e138acedc214989e319"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fabric_woolknit_02_r.webp-896d068e3215d12ea2941921a2ccc3f4.md5",
+   "size": 91,
+   "sha256": "ede136a2d409a78b3a4630f1e3f1d89594691d90391b4913660eebb71c783e75"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fur_n.webp-9602033b99939ddb2b0b23fa86fb7835.ctex",
+   "size": 689302,
+   "sha256": "9758a011bcc9fae7c0f63c7c22a8ffd456c8ebdb5b013ef569a89bf093ed5d0b"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fur_n.webp-9602033b99939ddb2b0b23fa86fb7835.md5",
+   "size": 91,
+   "sha256": "ea6e074ddd096210431929cb2326789baa9891080f3f8f1e8ab03c8b9f4f0e1e"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fur_sheepskin_d.webp-a0c0534c6bc5d60e595c9ae6a17fd2b9.ctex",
+   "size": 1315206,
+   "sha256": "0979500fa52cd197fe58e4e497c4ed43c7a79a76d351034c2d8e2844aa8ff16c"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fur_sheepskin_d.webp-a0c0534c6bc5d60e595c9ae6a17fd2b9.md5",
+   "size": 91,
+   "sha256": "a7c77e79c6f47af05ba657d028c824810b2f833900d9863df25f14e232ac87ec"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fur_sheepskin_n.webp-b5ff7cc6302af2e1588af263f3afe395.ctex",
+   "size": 714208,
+   "sha256": "3a1171a33c216873b237bccfe15d838f352659d7fe9792da799fae7898dce441"
+  },
+  {
+   "path": ".godot/imported/lara_tile_fur_sheepskin_n.webp-b5ff7cc6302af2e1588af263f3afe395.md5",
+   "size": 91,
+   "sha256": "9f657ae94b162f10c9053986d57574bb2d7d26e76484bde2695b2637b443a67f"
+  },
+  {
+   "path": ".godot/imported/lara_tile_leather_d.webp-018cae1f280d6e329dfc1291e7e7ae48.ctex",
+   "size": 358048,
+   "sha256": "754150133c5d0c1f790e81c4a79a79c8e11865a11c8c33eda7bc09c742de7bb7"
+  },
+  {
+   "path": ".godot/imported/lara_tile_leather_d.webp-018cae1f280d6e329dfc1291e7e7ae48.md5",
+   "size": 91,
+   "sha256": "41020a8f3813dd9d089c1e5323d02d7f4c44557e4b75f8b02cc927ef10f1a7fb"
+  },
+  {
+   "path": ".godot/imported/lara_tile_leather_n.webp-c2c755a6afcba12447679bba0299d856.ctex",
+   "size": 510428,
+   "sha256": "44cfbe2b5bbd524d6ca18d47006706924620226728acec87e60b0f5c0bc3b85b"
+  },
+  {
+   "path": ".godot/imported/lara_tile_leather_n.webp-c2c755a6afcba12447679bba0299d856.md5",
+   "size": 91,
+   "sha256": "113148415a1df37c44ff45605d22e597a889c23774838864da889af706634c6f"
+  },
+  {
+   "path": ".godot/imported/lara_tile_leather_r.webp-9d4f00c15f263acb08b586187fe20648.ctex",
+   "size": 598846,
+   "sha256": "82bc69feb87f4c0b6cb242e42bd95b7e0551f0d833480588e8dcff943c23ad69"
+  },
+  {
+   "path": ".godot/imported/lara_tile_leather_r.webp-9d4f00c15f263acb08b586187fe20648.md5",
+   "size": 91,
+   "sha256": "ce1c0c74dbd0ce5166498233e528c8299bcd369aa2257daf6cc1f7230a3302c1"
+  },
+  {
+   "path": ".godot/imported/lara_tile_ramp_metal_scratchedpaint_v01.webp-4caf2c6066004fc795c32f543bf95456.ctex",
+   "size": 1673560,
+   "sha256": "43a9148ea7070178f5784394875971b71ab47f554489a9941aaec4e558a5b286"
+  },
+  {
+   "path": ".godot/imported/lara_tile_ramp_metal_scratchedpaint_v01.webp-4caf2c6066004fc795c32f543bf95456.md5",
+   "size": 91,
+   "sha256": "49b4097deb8e06c312fd615c9c7e8e7a50cccb6e10debc66c5d5f8e6b705cb27"
+  },
+  {
+   "path": ".godot/imported/lara_tile_rope_base_v01_n.webp-8990f1d1f281871480832cf4221044e9.ctex",
+   "size": 492322,
+   "sha256": "0c1fca93ef700e7297425e51deaf2cfcf15c640b8a32d4f6c1538daef5f5aed9"
+  },
+  {
+   "path": ".godot/imported/lara_tile_rope_base_v01_n.webp-8990f1d1f281871480832cf4221044e9.md5",
+   "size": 91,
+   "sha256": "c83b45762f0b1e4e90ba9520cbd66985355c9ee75614f3048ca02637b778ff99"
+  },
+  {
+   "path": ".godot/imported/lara_tile_rope_base_v01_r.webp-77b8feaecb032862a190221fe3132297.ctex",
+   "size": 377118,
+   "sha256": "952040eedfe85690c1941759259329f51c39a858743b0a506c114af063ff4520"
+  },
+  {
+   "path": ".godot/imported/lara_tile_rope_base_v01_r.webp-77b8feaecb032862a190221fe3132297.md5",
+   "size": 91,
+   "sha256": "e744005e3f54802641fb5294d7d47f45c3e54c66607316c56b2469d55a81d88c"
+  },
+  {
+   "path": ".godot/imported/lara_tile_textured_plastic_01_n.webp-8dc14dd58d5c2a93c5ba4d12d33433b8.ctex",
+   "size": 652332,
+   "sha256": "2c587834b385822c5375be73d27fd7585ad8728de93c7d4e7b1598cb4a771368"
+  },
+  {
+   "path": ".godot/imported/lara_tile_textured_plastic_01_n.webp-8dc14dd58d5c2a93c5ba4d12d33433b8.md5",
+   "size": 91,
+   "sha256": "60fbbe696d529772d224ed031e478f44dd9b89af714d3fdbcc59cab3aeeb4c98"
+  },
+  {
+   "path": ".godot/imported/lara_tr10_laracroft_for_g8f_face_nomakeup_eyebrows_newdiffuse.webp-a43cba996400163562adc01cb7d2232c.ctex",
+   "size": 762830,
+   "sha256": "f6000401ef8f3f68241e6f0d82177bcc87daecd706d61d22556879d24f271865"
+  },
+  {
+   "path": ".godot/imported/lara_tr10_laracroft_for_g8f_face_nomakeup_eyebrows_newdiffuse.webp-a43cba996400163562adc01cb7d2232c.md5",
+   "size": 91,
+   "sha256": "286790518cbce77acbaf53f9c4a7549f568468ed5b648f4382242c85ca61a142"
+  },
+  {
+   "path": ".godot/imported/lara_tr10_laracroft_for_g8f_face_snowhead_nomakeup_newdiffuse.webp-01ae215296956bb6ffbfeb3854cd2ed0.ctex",
+   "size": 758902,
+   "sha256": "49bf6ef826c9a9fa686677ecde7e3d25820513f16c87b21c66fb66e852c2f8a6"
+  },
+  {
+   "path": ".godot/imported/lara_tr10_laracroft_for_g8f_face_snowhead_nomakeup_newdiffuse.webp-01ae215296956bb6ffbfeb3854cd2ed0.md5",
+   "size": 91,
+   "sha256": "02a0fd85806adae2dae036b08eedcfce557ae50bdad9dc3dfe1ac3abb345f218"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_custom_laracroft_for_g8f_eyes_custom_diffuse.webp-258e11e2e8815e27c25bbb63b10f19db.ctex",
+   "size": 1043106,
+   "sha256": "e4c676771789311c94d3ea6019f56e57f504e47cc01f8b73369314b0f7c2fa49"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_custom_laracroft_for_g8f_eyes_custom_diffuse.webp-258e11e2e8815e27c25bbb63b10f19db.md5",
+   "size": 91,
+   "sha256": "6c9f19ef70c4c150b2981a0ab216466ff581a140032b7ef2aff71bcfdc73adc0"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_custom_laracroft_for_g8f_eyes_custom_normal.webp-c92fdd6fc19eaf9692400b7c19c9f2a1.ctex",
+   "size": 195594,
+   "sha256": "8aa6f34bc84e91549b198285e8b0118fcdbc91c2369fd554ee3e1c57f6d08918"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_custom_laracroft_for_g8f_eyes_custom_normal.webp-c92fdd6fc19eaf9692400b7c19c9f2a1.md5",
+   "size": 91,
+   "sha256": "87ac4cae046f2c8aa8c92c665c970529488c0adf9e06b64bf6f3cd8e9fb9fac0"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_boots_detailmerged_diffusemap.webp-2b3dbfe9f3da229f42fdf6f0a8d8328b.ctex",
+   "size": 1230960,
+   "sha256": "8b2c166923976b399d418b5e4c8fbb2b0b174177b6b2ca4d086287f267740520"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_boots_detailmerged_diffusemap.webp-2b3dbfe9f3da229f42fdf6f0a8d8328b.md5",
+   "size": 91,
+   "sha256": "3f3d2266923d440be225f15fb0534ef982e4ba802cdf4f351ecc26510e23c906"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_boots_detailmerged_normalmap.webp-7a45e70b59c5557cc687e1fff22ff5dd.ctex",
+   "size": 549206,
+   "sha256": "2be46f0d4011cb03e829f45208453d11b7b4295b7af1749de1cae0bac5122218"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_boots_detailmerged_normalmap.webp-7a45e70b59c5557cc687e1fff22ff5dd.md5",
+   "size": 91,
+   "sha256": "cecc5ca94ddff16bd0366b5ebc0dacbde3d60602639c50ad16cd6bc6b424d931"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_boots_specularmap.webp-360d9198e7f0cc6192ead59449271632.ctex",
+   "size": 255788,
+   "sha256": "1de260589ebad4529e5966b3e72f61d2d4b3af1c0d9081e237adf49a229ba11d"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_boots_specularmap.webp-360d9198e7f0cc6192ead59449271632.md5",
+   "size": 91,
+   "sha256": "86a166823365d2f00e719aeae63e9f23054a13b43f4cc85e9bb8696c7f3710e4"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_jacket_detailcombined_normalmap.webp-29ea83f9f0b5f6528de790cf28d4f8c9.ctex",
+   "size": 519382,
+   "sha256": "75604c7a40088ec52bbb2b9076c5e342463733470c04c03408cc115f4a7acae5"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_jacket_detailcombined_normalmap.webp-29ea83f9f0b5f6528de790cf28d4f8c9.md5",
+   "size": 91,
+   "sha256": "68e4cc35662b6d594c026fca30b4ee017ca60f64643c2cce6e8bc6509666f11e"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_jacket_detailmerged_diffusemap.webp-b5b99cc9db046b86be02be13960bb1ac.ctex",
+   "size": 1470862,
+   "sha256": "54cfc8215f72d8c55be825ecc00b3f2547d7341d1ca91485c92a6664a52f2cfc"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_jacket_detailmerged_diffusemap.webp-b5b99cc9db046b86be02be13960bb1ac.md5",
+   "size": 91,
+   "sha256": "c6368fd4b85ea54c5d2230e3c28a4f271e40f993c34953e71305f52e84136ada"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_jacket_specularmap.webp-9d5923a6060a67f07be63cb7ec8e61ca.ctex",
+   "size": 659196,
+   "sha256": "9f92b9b75a63977a94384f327f78f34c3240a32c7c2fc50bcdabf461158c5fc5"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_jacket_specularmap.webp-9d5923a6060a67f07be63cb7ec8e61ca.md5",
+   "size": 91,
+   "sha256": "53a63a6b42ae8a392177ded8f4990fa82803624b3e62fe81aaed9b9f9ad69ad3"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_necklace_diffusemap.webp-bbd293e12c51b02bf91e4c341bf9cc98.ctex",
+   "size": 300152,
+   "sha256": "7036cdcfb7e94e174920b2995403a5ff411284b7f76047e68d5123ddf960106a"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_necklace_diffusemap.webp-bbd293e12c51b02bf91e4c341bf9cc98.md5",
+   "size": 91,
+   "sha256": "8b3556a1442913369919ae8783f348b396cef78be16a208c00d5ddb13802c7be"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_pants_detailmerged_diffusemap.webp-e62364a8da9d4ede4d3544b5b0fbccba.ctex",
+   "size": 960104,
+   "sha256": "66336303c6cb2ddfbaf0714a71e0ab98013e141fa52d6961bc5b0908e5702512"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_pants_detailmerged_diffusemap.webp-e62364a8da9d4ede4d3544b5b0fbccba.md5",
+   "size": 91,
+   "sha256": "9a649c1d767ee22ddd6432f10827eee3bb72ecb50e223ff898dd029417ff7804"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_pants_detailmerged_normalmap.webp-a8047808817c369282fd359fafbd848e.ctex",
+   "size": 470582,
+   "sha256": "69771f7404ea90d172dec555eb3680010b875ba7ae336a409e8f2a67fec0ae11"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_pants_detailmerged_normalmap.webp-a8047808817c369282fd359fafbd848e.md5",
+   "size": 91,
+   "sha256": "c9071e86f4ca5c2e026006f21f45768b97802ceabbfe5326dfb42ea031f4a229"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_pants_specularmap.webp-9baf31e59b87336f7e452251c236cb53.ctex",
+   "size": 570200,
+   "sha256": "55594d958004ac387742a09a968060a8b9344b82b12e45a61e0cbf1232e8c455"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_pants_specularmap.webp-9baf31e59b87336f7e452251c236cb53.md5",
+   "size": 91,
+   "sha256": "8d62dc4c3ac28e30d1504961a2221a99ae98a8e303513ddf1083adf5f0505998"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_strap_detailmerged_diffusemap.webp-07c766366d9f21dca8e24f08adb536e2.ctex",
+   "size": 896066,
+   "sha256": "edb9da1f245a0b5ca77be9ab1e9f7ab69f1e1b93db7b0635b2769d5a823a8359"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_strap_detailmerged_diffusemap.webp-07c766366d9f21dca8e24f08adb536e2.md5",
+   "size": 91,
+   "sha256": "a5d2464f87181f7c6464af815a94beb33fcbc14f8dd563cd50d4739ef745abcd"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_strap_detailmerged_normalmap.webp-1f56bc72435c77a1dd7673ae212110cf.ctex",
+   "size": 316712,
+   "sha256": "43771616e8d4889afbb926dac5618ad5a37f465f301a6081a84c860abdc1ac42"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_strap_detailmerged_normalmap.webp-1f56bc72435c77a1dd7673ae212110cf.md5",
+   "size": 91,
+   "sha256": "c97938c39d2be4ee7da9966a0a8a7f5551181c1b570fdd341e73d4f8ccde896f"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_strap_specularmap.webp-b4a9b1f40d8d4d32473ba9c039099974.ctex",
+   "size": 791306,
+   "sha256": "a6fd772a82763ac1c2f9dda37c6b1a9c91a9a0a8c91fe280ef6bf19f7049beb4"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_adventurer_strap_specularmap.webp-b4a9b1f40d8d4d32473ba9c039099974.md5",
+   "size": 91,
+   "sha256": "c5eb8bce38ce5880bb01088597baf88b55680c57d6a5136ebbd7ddd1340df2aa"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_battle_dress_fur_diffusemap.webp-92d1d003df20cfecff78336f450a1d1d.ctex",
+   "size": 1306268,
+   "sha256": "5ed8f62922d910073374b172985392a2a14048a45a8a20c9dfba5cfcc926469b"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_battle_dress_fur_diffusemap.webp-92d1d003df20cfecff78336f450a1d1d.md5",
+   "size": 91,
+   "sha256": "60be5e6820d96c2b98e0df6da66655a2a284ed6e0396d8dbdfe3ab6a4103fb7d"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_battle_dress_merged_diffusemap.webp-37454610024ab12c31c8c4e66c8db8f6.ctex",
+   "size": 1335942,
+   "sha256": "9b38f166eb24f72061f102ec3fabd6b1577b4a16c06d1686d10521553ff7f0eb"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_battle_dress_merged_diffusemap.webp-37454610024ab12c31c8c4e66c8db8f6.md5",
+   "size": 91,
+   "sha256": "c6314b8157dd3b4c9b5fc995c0bb1a3dff88945d302e87cbf64f323ddc99bccd"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_battle_dress_merged_normalmap.webp-b039fe7d9ad9a0636c29125dbcda0565.ctex",
+   "size": 581332,
+   "sha256": "fb48a0fc8582e793a682249d512a658cef65ccd4921bd2f3027787ac0669969d"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_battle_dress_merged_normalmap.webp-b039fe7d9ad9a0636c29125dbcda0565.md5",
+   "size": 91,
+   "sha256": "f5b476369afdaf2f6eeef3ab5a6975f2c7937a7056980a8be09ff7eb7defbf18"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_battle_dress_pants_merged_diffusemap.webp-dca010a7c1f0ed6400f9b11bf01b5082.ctex",
+   "size": 759592,
+   "sha256": "76a27e31be2b21b4082e88230953fc6d0482e8418d6a65933a5b0f022fdc7339"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_battle_dress_pants_merged_diffusemap.webp-dca010a7c1f0ed6400f9b11bf01b5082.md5",
+   "size": 91,
+   "sha256": "d881dfdba3023d1e6d7ca0b4fd8901b9a1a3bfca6071ae6b8a60c9607f82d28b"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_battle_dress_pants_merged_normalmap.webp-cdf224d6512e27c102ef281cb47bc150.ctex",
+   "size": 543246,
+   "sha256": "479e3a90faac90e61056876cd5d60da5dd657c3f79c37f17952a8987cb7a3f72"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_battle_dress_pants_merged_normalmap.webp-cdf224d6512e27c102ef281cb47bc150.md5",
+   "size": 91,
+   "sha256": "e9310d93718bae47bbe866c8a3afae0a95ab199627f6917761ed02fdb4e1dd01"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_crampons_diffusemap.webp-d99614fdc6ef3299225f8963ae44b880.ctex",
+   "size": 161072,
+   "sha256": "60daa4eed65541ce8692d3965e39b1fdf9763e45d779abefa7c49abfd10b9b33"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_crampons_diffusemap.webp-d99614fdc6ef3299225f8963ae44b880.md5",
+   "size": 91,
+   "sha256": "bfa075d3dda4a872b59b32850220a1826204e772b6fc9a73a4ef56911e254c7e"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exiledfox_fur_normalmap.webp-09bca6676d6c53dde040d2265567813d.ctex",
+   "size": 415976,
+   "sha256": "cae96fca63a999ad69f84633e01d42a7c11996fc2d3814f0e954fea0afdec18e"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exiledfox_fur_normalmap.webp-09bca6676d6c53dde040d2265567813d.md5",
+   "size": 91,
+   "sha256": "78cac6e484d71daeb1689453ea3b488c2c91c15b76803ab0c298a637f335a36a"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exiledfox_shinpad_diffusemap_combined.webp-3ff5a1f633c787e2c14bcc17c66a346e.ctex",
+   "size": 1002682,
+   "sha256": "813c3b7acf9bf5c45e0c23d9a1db86c2707c0e20d3d4549cf523a1473b2acce3"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exiledfox_shinpad_diffusemap_combined.webp-3ff5a1f633c787e2c14bcc17c66a346e.md5",
+   "size": 91,
+   "sha256": "f4cfc850b5927f1e74e1c88d0118dfade40ef18a66b5a94a66ddee8c0e1e7c18"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exiledfox_shinpad_normalmap_combined.webp-95c676b070f5766a63dbe23c18e954d6.ctex",
+   "size": 363678,
+   "sha256": "557b8de38045dc309192570017e29ca1d39c8117877b13e302050f93e69f7338"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exiledfox_shinpad_normalmap_combined.webp-95c676b070f5766a63dbe23c18e954d6.md5",
+   "size": 91,
+   "sha256": "4f49671c3f80facfc7e885f20547add8750a07f0b5ff3116059c6185daf45f33"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exiledfox_torso_diffusemap_combined.webp-e59fe6a7da480eadd996a3f7e33351ba.ctex",
+   "size": 1728530,
+   "sha256": "306696dc8d365e5a949adb396db3af185713146079384b7691e65b22fbbdc6e7"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exiledfox_torso_diffusemap_combined.webp-e59fe6a7da480eadd996a3f7e33351ba.md5",
+   "size": 91,
+   "sha256": "8752e472ddbda6de8ad7e35d4520ecc7a96fcd882a4872afaaf8e946eaa272e4"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exiledfox_torso_normalmap_combined.webp-1ead0909b8e23fdbc4f85aa024de28df.ctex",
+   "size": 614006,
+   "sha256": "bbf34cbd672a18e20fa228aff426e1de8390f6c696e103de5d4fae6bd49688b2"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exiledfox_torso_normalmap_combined.webp-1ead0909b8e23fdbc4f85aa024de28df.md5",
+   "size": 91,
+   "sha256": "df397ee469fddd6c37c8437d4b722d203a30e03672380ae3563c9e66d387f502"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exploratio_03_legs_merged_diffusemap.webp-b97d2ddfeaac88ca98fe47af9d3d9e71.ctex",
+   "size": 1472928,
+   "sha256": "d5750e7f7a781f4dd503cff61c7267607ec7dc315499436d0e05dcc0d5529611"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exploratio_03_legs_merged_diffusemap.webp-b97d2ddfeaac88ca98fe47af9d3d9e71.md5",
+   "size": 91,
+   "sha256": "d1e37fe62acc6eb058032738280e5582acd25e0db41e8c8151859986cc52f0b3"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exploratio_03_legs_merged_normalmap.webp-47184cee76cfb8e332d1226bde3eb1db.ctex",
+   "size": 651530,
+   "sha256": "284a5a3f3f8219f5196dd0b8e1a86c5fc65bf72d892c1b37d974a7f491872f3f"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exploratio_03_legs_merged_normalmap.webp-47184cee76cfb8e332d1226bde3eb1db.md5",
+   "size": 91,
+   "sha256": "adec49429bca21ee24fe470988db7b0769167945a8aac8d5a2af9aeff8b345a5"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exploratio_03_torso_merged_diffusemap.webp-03e7b4bacad0c9c80e62369650bc42fd.ctex",
+   "size": 1705714,
+   "sha256": "e981290ebc5d29ba82ea0ced0c90bd42b81ad39f38a9c13b580ac7361db9eb57"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exploratio_03_torso_merged_diffusemap.webp-03e7b4bacad0c9c80e62369650bc42fd.md5",
+   "size": 91,
+   "sha256": "398fc4f96ec1882fb9430f2c19ef7b7861d24397ac310698b38525de81d75b25"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exploratio_03_torso_merged_normalmap.webp-7683a408f43a705934e7134d90010e31.ctex",
+   "size": 599322,
+   "sha256": "77840099c31ba28dd0fdf750798e5238e178fc0f1924bd30b7fd1521c4996397"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exploratio_03_torso_merged_normalmap.webp-7683a408f43a705934e7134d90010e31.md5",
+   "size": 91,
+   "sha256": "6e763d83e3048583d7347508aa6c6c36ce6bd39615190419665d82f7ca88b1b4"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exploratio_03_torso_merged_specularmap.webp-2d86c0e17d134223f4c325da8d102f20.ctex",
+   "size": 1596036,
+   "sha256": "993fabd168a62472834d535d653a21af6309f3333221fd7650cc3ba8deb63211"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exploratio_03_torso_merged_specularmap.webp-2d86c0e17d134223f4c325da8d102f20.md5",
+   "size": 91,
+   "sha256": "acb9025de48800cfe98e7afaa23886267f0cc67db313b350a749db578932a1f7"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exploration03_fur_diffusemap.webp-7a3f67dd5ad3a6efe941ec86b99c835a.ctex",
+   "size": 424266,
+   "sha256": "38fc6d869c15a36fe27bbe270c9c0119189cf584ef22578d2cdfbf31906b4b15"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exploration03_fur_diffusemap.webp-7a3f67dd5ad3a6efe941ec86b99c835a.md5",
+   "size": 91,
+   "sha256": "6427d030644975082293024b498aafa27e0ee98f36938a78d3c0bb008549132c"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exploration03_fur_normalmap.webp-2f5b5fa5649996d8153a881c9336c248.ctex",
+   "size": 228988,
+   "sha256": "7a873170bc329ad8856c3288162a412101100ababecae4143983be9baa64abe6"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_exploration03_fur_normalmap.webp-2f5b5fa5649996d8153a881c9336c248.md5",
+   "size": 91,
+   "sha256": "119842bdc2c6c8110091ee96fc6d7fdc8328ec79983f41cd5639f5570e713bd4"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_fitness_legs_merged_diffusemap.webp-78f00c8284600376033fcbb67efd22dc.ctex",
+   "size": 686750,
+   "sha256": "ff027581953995c8c70328aad7faade4ca049b2aa1ef084523d54ddcb6dc699c"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_fitness_legs_merged_diffusemap.webp-78f00c8284600376033fcbb67efd22dc.md5",
+   "size": 91,
+   "sha256": "541ccb2ec0e9671251b15d1f20d48571c1531d7670c92b6424ec7a4f924fe793"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_fitness_legs_merged_normalmap.webp-2882847222742f2e3defad0a361b1dce.ctex",
+   "size": 540596,
+   "sha256": "b7469df128c7510710402bbe114b9e9d1c6de0e7299bd7c2de233ef638bc9ef4"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_fitness_legs_merged_normalmap.webp-2882847222742f2e3defad0a361b1dce.md5",
+   "size": 91,
+   "sha256": "ac393a6e0a039a524e9d6e8a628776b4aa7950ba2b4405175b0e0ca43d8d8f07"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_fitness_torso_merged_diffusemap.webp-978b40a55d17596c1f0fb6f863b1ed99.ctex",
+   "size": 956068,
+   "sha256": "682fcafb6c5165de443eb406ba328051c59bc3958679d4c02915bc1aac5aeaae"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_fitness_torso_merged_diffusemap.webp-978b40a55d17596c1f0fb6f863b1ed99.md5",
+   "size": 91,
+   "sha256": "7fc22bf9bb819d8aab82f73906f010fc45393ec08a236b4f8f0b4954d59f739c"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_fitness_torso_merged_normalmap.webp-935b9f038e243acd4c896e729c742bd2.ctex",
+   "size": 475008,
+   "sha256": "630a59b028ee4b2adc1000d4c50f83193de57c20042c84c72348c45f23c03741"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_fitness_torso_merged_normalmap.webp-935b9f038e243acd4c896e729c742bd2.md5",
+   "size": 91,
+   "sha256": "8452a17b09f9ef9f7d497f826ec18fdd8bf87f8d848f57d34071c27bb25e3e44"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_for_g8f_arms_newdiffuse.webp-00d676d87f6c364091582772c3b83012.ctex",
+   "size": 547344,
+   "sha256": "a94a0a458f919c21ba87d2e458d97a382eba52eb60b98b2f1738dae7d4d2a4ef"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_for_g8f_arms_newdiffuse.webp-00d676d87f6c364091582772c3b83012.md5",
+   "size": 91,
+   "sha256": "684b10fea1464c337f8f104174120c68345f1562eb6fc6c51b3e2f6f1d1a05d2"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_for_g8f_face_eyebrows_newnormal.webp-706da09d39c573378746f928e40fc31f.ctex",
+   "size": 198964,
+   "sha256": "fdb8a9187c6571955d2910096c7c4e415b9a12f8560a3d4e22890a844bdcaffd"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_for_g8f_face_eyebrows_newnormal.webp-706da09d39c573378746f928e40fc31f.md5",
+   "size": 91,
+   "sha256": "19ab959df5e842f90f3c9b196eb4e181f79c058fe3260966efa7f0d26b39ec79"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_for_g8f_face_wrinklemap1_normal.webp-44bb6cef6fbfb76b661204b06b6b7880.ctex",
+   "size": 32916,
+   "sha256": "6bdcabc2a932cd4ffaa3d01f794ee65b06204b062662c2c43b94e37312331c74"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_for_g8f_face_wrinklemap1_normal.webp-44bb6cef6fbfb76b661204b06b6b7880.md5",
+   "size": 91,
+   "sha256": "079490e57df1f81c0a2c68bc96d005523236ea020907a30eda697dcb89e1be57"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_for_g8f_gens_sp_newdiffuse.webp-3b12497fed96c0fda65e323dc73133de.ctex",
+   "size": 585784,
+   "sha256": "da28036d0c9d472573bf913326067f07153cc92376e464085536cb6cf0140e28"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_for_g8f_gens_sp_newdiffuse.webp-3b12497fed96c0fda65e323dc73133de.md5",
+   "size": 91,
+   "sha256": "fe9f7e80b4cc61bc33c39c0880782ad264ae64b9e923f777cb7c808aeaa8ed33"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_for_g8f_gens_sp_newnormal.webp-f4e0ae99a920cddf4cde26baa16c8798.ctex",
+   "size": 147900,
+   "sha256": "b45d639fb0205bf6ad8b9c37b53bd134fa88e33d3037155c1cc87aad3337ad21"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_for_g8f_gens_sp_newnormal.webp-f4e0ae99a920cddf4cde26baa16c8798.md5",
+   "size": 91,
+   "sha256": "80c14fda33496d71d1fafa9528cd86e523328e4009e02dcb02176d5fb7e9dae5"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_for_g8f_legs_newdiffuse.webp-350496b06a9cf97dd7134bd62e519bb8.ctex",
+   "size": 448978,
+   "sha256": "c8b3ece346cd8cb2e3b722a3e11f22d36390bfb3ac0ca78ba40e90ac1a7dd06e"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_for_g8f_legs_newdiffuse.webp-350496b06a9cf97dd7134bd62e519bb8.md5",
+   "size": 91,
+   "sha256": "5134a84ede29d9a630d96645274d94da427630439c7e2644bf6c71cd82d8984f"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_for_g8f_legs_newnormal.webp-c7a960d09353c60ce14c42ba76261a84.ctex",
+   "size": 72674,
+   "sha256": "41af3c83b91a0fba51df1a0234957761ed4c0a05776ec57fc1a2d50effa6a572"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_for_g8f_legs_newnormal.webp-c7a960d09353c60ce14c42ba76261a84.md5",
+   "size": 91,
+   "sha256": "b8011817dcfdaceab27fc2750e914f5aaa0c43d909c94dfca1d256ae971ac2c1"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_for_g8f_noscar_arms_newdiffuse.webp-c53d679631fce51b67f420f46c568320.ctex",
+   "size": 520884,
+   "sha256": "6f30a64f5a4542e80db6cc93a6584cbf847d536b7a7c0f5daa3fa2146da8aee0"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_for_g8f_noscar_arms_newdiffuse.webp-c53d679631fce51b67f420f46c568320.md5",
+   "size": 91,
+   "sha256": "19da257cb1706b6aae52c135c8d8a63234bf1e7004095d2d6b63df6aedef3f73"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_for_g8f_noscar_arms_newnormal.webp-4d781bc546903b2ea5d2351d3f0116f4.ctex",
+   "size": 101356,
+   "sha256": "f4e4874e41408e9a55706a90454479fa38f93f5021b1d8c0da8425649e29aae2"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_for_g8f_noscar_arms_newnormal.webp-4d781bc546903b2ea5d2351d3f0116f4.md5",
+   "size": 91,
+   "sha256": "5749c72de34b186bb75a84f67eee82e999c37a898b506d75bd3ebefc40da303b"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_for_g8f_torso_gens_sp_battledress_newdiffuse.webp-6b9ea87d78c9d94f6ea2cef398c5dc80.ctex",
+   "size": 437192,
+   "sha256": "d25d295768fb360a14934635236d8933e7201a73d5d396364e89e656cc87021f"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_for_g8f_torso_gens_sp_battledress_newdiffuse.webp-6b9ea87d78c9d94f6ea2cef398c5dc80.md5",
+   "size": 91,
+   "sha256": "9dee1e23c55d831068e2b0b828ec002c688583387078aa09b3e7531288f493f5"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_for_g8f_torso_gens_sp_newnormal.webp-34090bacf3f1a5b80d808bf641716442.ctex",
+   "size": 71114,
+   "sha256": "3bba1aba0a0178bea5925cd35623754f3cc313695a8b79ab2dc9a3d14db433e4"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_for_g8f_torso_gens_sp_newnormal.webp-34090bacf3f1a5b80d808bf641716442.md5",
+   "size": 91,
+   "sha256": "1c1e70a76ae38b17cc9dacc6509c1a4b2d2d915f034b78d24f0f542996a3038e"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_honor_guard_merged_diffusemap.webp-b597356fc4fab93f334f3c6a744c052d.ctex",
+   "size": 1140598,
+   "sha256": "a45b1fe084b0f8032f15156a46fbdee209ac75c558dcc64f7d799f3f92c52dd0"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_honor_guard_merged_diffusemap.webp-b597356fc4fab93f334f3c6a744c052d.md5",
+   "size": 91,
+   "sha256": "ca86c605c550a750f652bf8849fe9848e014eb9b8647fae21eff2e424f1ea976"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_honor_guard_merged_normalmap.webp-e888fdd3f7a9bf4c7db8ed26bf86566d.ctex",
+   "size": 569590,
+   "sha256": "4744427a321d2bae5465664582a5b6ddf264f5e5cc3bdd25bf8b04ee1e215beb"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_honor_guard_merged_normalmap.webp-e888fdd3f7a9bf4c7db8ed26bf86566d.md5",
+   "size": 91,
+   "sha256": "a3259d1d26f842cfb9f146333adb4a14c42e9424b0cba2e5cf026a54f1482db8"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_boots_normalmap_combined.webp-0ef2dcfe3a9a5b64d54c9a452c4dc6b2.ctex",
+   "size": 446534,
+   "sha256": "98d1bb69f1e09b36a98ac903fa04d56d135539a13cc5f5631e7de1b11a522993"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_boots_normalmap_combined.webp-0ef2dcfe3a9a5b64d54c9a452c4dc6b2.md5",
+   "size": 91,
+   "sha256": "15cfb33ee04354821291a8196c5cd8820fe751908623dfa91c464da34c1574d2"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_classic_harness_diffusemap.webp-c33e1e2546b0b616b63e23ca64179c1a.ctex",
+   "size": 1083298,
+   "sha256": "53ef134cbbbb87f265f6152ff068d6e2b9b189c0f7abadfd9d85217288dfc762"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_classic_harness_diffusemap.webp-c33e1e2546b0b616b63e23ca64179c1a.md5",
+   "size": 91,
+   "sha256": "15214808780c889d6aa0debca77202fa3f7e54bd62005789627df4cfe635d7dc"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_classic_holster_diffusemap.webp-eeac49c1149eb40a2e2b7b606f52ee22.ctex",
+   "size": 869396,
+   "sha256": "8365fa32c931b756fd76a96088b67bb06ad0b24c34c482eed298d74070642f62"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_classic_holster_diffusemap.webp-eeac49c1149eb40a2e2b7b606f52ee22.md5",
+   "size": 91,
+   "sha256": "fce81796098a2c8e4b7ca76a506d81529df61a627e762e3304fa99eacb6aedc9"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_classic_holsterstraps_diffusemap.webp-7d3c7bce24681912dc1170e86cbe161d.ctex",
+   "size": 595050,
+   "sha256": "a2d878227a15e1065703b0e33c2822b4e72af56812426b09491e16075c957d4d"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_classic_holsterstraps_diffusemap.webp-7d3c7bce24681912dc1170e86cbe161d.md5",
+   "size": 91,
+   "sha256": "af80c3ffbc2ccddae962a130d62866602e9ebe6cb4c0b7a4803f7befd211fda1"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_classic_shoes_diffusemap1.webp-cb375d5db1a488718faf4189834ffa17.ctex",
+   "size": 858474,
+   "sha256": "1bbc95550b2f464f23141c0f8b08d18c31c887bec43b6b6cc68b6f75133da837"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_classic_shoes_diffusemap1.webp-cb375d5db1a488718faf4189834ffa17.md5",
+   "size": 91,
+   "sha256": "f1a36e3b82350e8856a2b1433867dd8ab80f397c1ea1765b9293508adf4f66b1"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_classic_torso_diffusemap.webp-e006b9fc313a7a10f4f7e4464bd23b59.ctex",
+   "size": 1174652,
+   "sha256": "6fbf000a2914437025391adc3e859499f9f73deb986ca0a0bd7ebc2682f9e3c7"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_classic_torso_diffusemap.webp-e006b9fc313a7a10f4f7e4464bd23b59.md5",
+   "size": 91,
+   "sha256": "87717b239cb27895ca9381926b10d0b84d84ff2c9b8ea5534a43aecc626ccf31"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_gloves_diffusemap_combined.webp-cb3b5a4579e58c44a8803997fefb855e.ctex",
+   "size": 799090,
+   "sha256": "57f326cc3a2522a5efcbcae1528aa26658902ca51937a8c3d672d53ea0f75fc8"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_gloves_diffusemap_combined.webp-cb3b5a4579e58c44a8803997fefb855e.md5",
+   "size": 91,
+   "sha256": "c38133a7a6072401142a4b8b54d98ee9ba23feb4f759d0ddc1c629a37d64b3ff"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_gloves_normalmap_combined.webp-5dce1d1662dd26c982bf5ea8f9c89680.ctex",
+   "size": 496788,
+   "sha256": "0f452151ecdeaeb4940c3700a20ef4b04d2875296fa7fe7c1e42371cb4ddca8e"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_gloves_normalmap_combined.webp-5dce1d1662dd26c982bf5ea8f9c89680.md5",
+   "size": 91,
+   "sha256": "199d7fc874d0c656382ec25044b6234ea41ad2b62f742287f08fabb718a043a6"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_harness_diffusemap_combined.webp-bce3e30933a08072c634c92bf67fe8b8.ctex",
+   "size": 1011854,
+   "sha256": "a2f15b3b0fe528f888bbbc3549bd653540bf61e530a1b37b649782afddb48efc"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_harness_diffusemap_combined.webp-bce3e30933a08072c634c92bf67fe8b8.md5",
+   "size": 91,
+   "sha256": "ab83682a7f7b24e6a7f44b4742b056a2ebb8d2b04963c1c03ad5c7c94da0d2ef"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_harness_normalmap_combined.webp-e2f00894c45737d082e303a6f2ff1111.ctex",
+   "size": 418818,
+   "sha256": "03d038086702429f1cf6f2176e9f18c2bbdd6550ce9b6cada7b2b7d5a3aedcb5"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_harness_normalmap_combined.webp-e2f00894c45737d082e303a6f2ff1111.md5",
+   "size": 91,
+   "sha256": "ac36cbde439efdb7257bbdc7a2b1b95c49d3095b36083e6ce1a6417953727ed3"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_holster_normalmap_combined.webp-946c5a57b5b6bc6800f5cb5fac058db5.ctex",
+   "size": 386108,
+   "sha256": "47b0dcb5288c1e18711fa242c1d39b6308275171ebaf91dbde13059a0a227572"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_holster_normalmap_combined.webp-946c5a57b5b6bc6800f5cb5fac058db5.md5",
+   "size": 91,
+   "sha256": "be94865954f92bafa3b3b4c525ca1e6d99289ca0ace1ffe7bd09d3c8a2206473"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_holsterstraps_normalmap_combined.webp-6a73cb0e6c41bf0a45d0d1b3b874379b.ctex",
+   "size": 399000,
+   "sha256": "7bfa377750a6f9bec0aa91e20c76072104115472c38389190ee8d2106b585b93"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_holsterstraps_normalmap_combined.webp-6a73cb0e6c41bf0a45d0d1b3b874379b.md5",
+   "size": 91,
+   "sha256": "90095a80d65df05ddb18da4ebcb57a9f944f250e754dd25154df952e3e9cbc2a"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_necklace_normalmap_combined.webp-3e1817c14854bca0805fd5b39e47c800.ctex",
+   "size": 457056,
+   "sha256": "90f3b0bff4ae53c22e23741916e2574ae3c6eb46038475323381f216b4e17132"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_necklace_normalmap_combined.webp-3e1817c14854bca0805fd5b39e47c800.md5",
+   "size": 91,
+   "sha256": "9a38e9bf0ef4b70fab34284cb028c1dab9daf619df597f0c5db2415218ca1176"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_pants_classic_diffusemap.webp-62030d5c6fb989903c8d98a02f3fd21c.ctex",
+   "size": 1047106,
+   "sha256": "36068a42f91e13144ede602e40249ded4681cce7a58914f7a43dcfd491b158b1"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_pants_classic_diffusemap.webp-62030d5c6fb989903c8d98a02f3fd21c.md5",
+   "size": 91,
+   "sha256": "e4f9c4c30adddc0ad45774e407e895262308ed624214a3f5f2d2c2c406ef3a54"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_pants_diffusemap_combined.webp-91ff8256026835c5b61866d60345e177.ctex",
+   "size": 1022790,
+   "sha256": "fb97145a9785b30b413896c8fd3f98439884510cf1fe1c9ff4dcf1cc210f6abb"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_pants_diffusemap_combined.webp-91ff8256026835c5b61866d60345e177.md5",
+   "size": 91,
+   "sha256": "bdc14e3f347144e30eedcfc63e21653e7124ac7905c8ce2bde27db589e1f79d8"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_pants_normalmap_combined.webp-caaccbefdad91fcaa71a143d110a0836.ctex",
+   "size": 379536,
+   "sha256": "02bf0e51ede3ccc934975a89c7ffc8a911582a9e3ce75867e9be10c182574958"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_pants_normalmap_combined.webp-caaccbefdad91fcaa71a143d110a0836.md5",
+   "size": 91,
+   "sha256": "35783686f4df2eb950c3553fbad57eeab9ac8cb145504ed5d749bf51a0133bfe"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_pants_specularmap_combined.webp-0c1a06d0d7b94869b460363523a03385.ctex",
+   "size": 50476,
+   "sha256": "3874704c890861498cd6115139577bb77cf36f03692049b60c147aaa9c16181b"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_pants_specularmap_combined.webp-0c1a06d0d7b94869b460363523a03385.md5",
+   "size": 91,
+   "sha256": "d7d4d6764511878ab6efd7ae90ab62188696ed92a9db375841ec0030765776f4"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_torso_normalmap_combined.webp-f0dea4bf16972058abae28cea299b366.ctex",
+   "size": 438282,
+   "sha256": "4f0700f147ba214e7b9dc81421a724e38d0e2d40c1d99c18b4a67fbe21c882d3"
+  },
+  {
+   "path": ".godot/imported/lara_tr11_laracroft_tacticaladventurer_torso_normalmap_combined.webp-f0dea4bf16972058abae28cea299b366.md5",
+   "size": 91,
+   "sha256": "a961db37d99b43d644c8724bb0f51bcc98459368615b2501044c8fd4e8903d5c"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_1a25b13114b484c0_n.webp-cd117bd3c2e5ac6b097f940a6709caff.ctex",
+   "size": 527506,
+   "sha256": "85b1f6bd35794a74485c23d70364fa277fe0559fe0dbe08c8f6ef8ee30544381"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_1a25b13114b484c0_n.webp-cd117bd3c2e5ac6b097f940a6709caff.md5",
+   "size": 91,
+   "sha256": "7093544dc8dd0276ebabcfc7af4d4364cd5326f6b9ead6836bb842d32e3f572f"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_228827679240e88d.webp-be93ed1ab861fb5305f9edd55bd9db99.ctex",
+   "size": 1395672,
+   "sha256": "81e4a208172f8439321fd1375c783152e9224adf2658c7771e78f148eee59f0b"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_228827679240e88d.webp-be93ed1ab861fb5305f9edd55bd9db99.md5",
+   "size": 91,
+   "sha256": "2390b14e8ec2d039a2a236a0fba915a3c28f770bf54c6ad82888d79558399628"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_36760d75432327dc.webp-3fbd81c5646a8c44ee70b82e1f6d3c53.ctex",
+   "size": 961504,
+   "sha256": "d2ef8b84dc810b720d86a6aa6f022c849809e879798ab9e3bcaa819067298cad"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_36760d75432327dc.webp-3fbd81c5646a8c44ee70b82e1f6d3c53.md5",
+   "size": 91,
+   "sha256": "3a3ccee8b3cb2bf02eb864cb6efc11178062cce0bdc0c724e21631f9946e35c7"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_46d364d49af9f90d.webp-82434237ba95a43bb3e336e6e65f1cc2.ctex",
+   "size": 1927982,
+   "sha256": "b2e21a54b0062b95e8a6caa2554718e2bfbdcfeda8ef5cb948d9defe63eb743c"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_46d364d49af9f90d.webp-82434237ba95a43bb3e336e6e65f1cc2.md5",
+   "size": 91,
+   "sha256": "87ab8da95645414eb191f483af798d25c876b2732097899e66b0f62f57e3b57c"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_4b1746b2fd55a23f_n.webp-1972661021702d7e0f68e32a1999cb48.ctex",
+   "size": 523148,
+   "sha256": "cd0b1e71044a1bf8cabcae2daed23c35d76fc227de18f3e671c933617fc366d8"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_4b1746b2fd55a23f_n.webp-1972661021702d7e0f68e32a1999cb48.md5",
+   "size": 91,
+   "sha256": "e4f0ec0cd5f6a0791d71defa0ecfd4f4b713bfa9d08efaf97a14a299a54f5019"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_5517296ded1df725.webp-2d1e5f0154c7b9db6c110273766b4f2c.ctex",
+   "size": 1227600,
+   "sha256": "0ccd6eda962e3503af70752144c40fbc72cddae3f25da1b28568728c7ad8859d"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_5517296ded1df725.webp-2d1e5f0154c7b9db6c110273766b4f2c.md5",
+   "size": 91,
+   "sha256": "908478f72c182d9fe8cc94ad0364f8a6bd18040c0f9bf18c3f20d79dd2d5bc8b"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_5ded60916344648c_n.webp-eb028ac5ddae7907802a94563d23e402.ctex",
+   "size": 605444,
+   "sha256": "7b8aa6cf01750901091736db1651cbe84fc60c1821658be02948263b52b01ce4"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_5ded60916344648c_n.webp-eb028ac5ddae7907802a94563d23e402.md5",
+   "size": 91,
+   "sha256": "be0765fcfe0ae46708b1505deda6128d960fe33c3368da4008940bb30d5b2ec3"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_71824251127d62ee_n.webp-e945e8607c119796cc4035d67c537a8e.ctex",
+   "size": 487122,
+   "sha256": "58a7cca438035e26b331052ac85c344874e5127fbe76beb71d1fa8586de64aef"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_71824251127d62ee_n.webp-e945e8607c119796cc4035d67c537a8e.md5",
+   "size": 91,
+   "sha256": "aaa00e3943b572b4b0a12f4fe58c6a40f8a434a9e8ef7df8fe125b7743983a24"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_7dc0a09342eedc37.webp-c94a3a3233802158608f9514c04e7400.ctex",
+   "size": 1740764,
+   "sha256": "f0d4a007348db81db823af381fc76ef69b32019551d6de898d27f918a550f313"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_7dc0a09342eedc37.webp-c94a3a3233802158608f9514c04e7400.md5",
+   "size": 91,
+   "sha256": "9ea700f59c7a36c429f144bb02a246831f69d6fbc3f7a8b292e2e62b80bf2977"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_8bbdfd7c3810083_n.webp-74ae75860de2ec83bed578c8a7d1c01f.ctex",
+   "size": 583128,
+   "sha256": "919d525ae6d5d8951be8c7840f477092d3516f5b49fdeca24ed13ee803dee8b0"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_8bbdfd7c3810083_n.webp-74ae75860de2ec83bed578c8a7d1c01f.md5",
+   "size": 91,
+   "sha256": "a5117a99b731824af2e82842d85a1a4b97cd31a02233f970065235a9e088a3fb"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_9480d6cc4a80990.webp-5930dacf31d7dd49a93ab576fbe6fabb.ctex",
+   "size": 184004,
+   "sha256": "00bc7eeb4161e4990fd7e2f95060e4fb3031017ecca27acb2b5644f0fe5106df"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_9480d6cc4a80990.webp-5930dacf31d7dd49a93ab576fbe6fabb.md5",
+   "size": 91,
+   "sha256": "89b4651dd2ed5c6a42913813e05da66524562078e0fdc3c6c3cfc6872693505e"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_9480d6cc4a80990_90.webp-047fbe87266650152cbf39aa69daf434.ctex",
+   "size": 157464,
+   "sha256": "834a80ae748ad43e9f4d86de1591fd4583d697045231ea374e5a56663d0470e6"
+  },
+  {
+   "path": ".godot/imported/lara_ximage_9480d6cc4a80990_90.webp-047fbe87266650152cbf39aa69daf434.md5",
+   "size": 91,
+   "sha256": "61c9151c91d0617fb28196a90dea8a2452fca4becfa4c9b249785529c703d4e0"
+  }
+ ]
+}

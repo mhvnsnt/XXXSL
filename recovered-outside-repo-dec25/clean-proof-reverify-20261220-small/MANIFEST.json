@@ -1,0 +1,605 @@
+{
+ "batch": "clean_proof_reverify_small_20261220 (root, frames, bout_stills)",
+ "source": "clean_proof_reverify_20261220 (root+frames+bout_stills)",
+ "dest": "recovered-outside-repo-dec25/clean-proof-reverify-20261220-small",
+ "file_count": 117,
+ "original_bytes": 18941921,
+ "zip_name": "clean_proof_reverify_small_20261220.zip",
+ "zip_size": 18964047,
+ "zip_sha256": "6bb2b7a3a65b12323d62e6ae3d62b41ea007713823c963c93ff910a5506abf4c",
+ "reassemble": "cat clean_proof_reverify_small_20261220.zip.part* > clean_proof_reverify_small_20261220.zip (pieces in numeric order); verify zip_sha256, then unzip",
+ "parts": [
+  {
+   "name": "clean_proof_reverify_small_20261220.zip.part001",
+   "size": 18964047,
+   "sha256": "6bb2b7a3a65b12323d62e6ae3d62b41ea007713823c963c93ff910a5506abf4c"
+  }
+ ],
+ "files": [
+  {
+   "path": "clean_proof_reverify_20261220/bayonetta_reverify.log",
+   "size": 20335,
+   "sha256": "34a179e188cf2365ed7dcbbb1a20c326df53c8533377741b04d8427a350c0fc8"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/bout_cammy_vs_tifa.png",
+   "size": 1454798,
+   "sha256": "7a2741d2711f0837800a7bcc48612ad49dae8b582f14b56311b80edb17d50d79"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/bout_laura_vs_karlach.png",
+   "size": 1483205,
+   "sha256": "bcb11cd69047e99d9a044ddb0d809dbea29e84026acb89c3c4adc0fda1ad3ba1"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/bout_stills/cammy_vs_tifa/cammy_vs_tifa_tick0001.png",
+   "size": 604440,
+   "sha256": "e51ae1bcbdc7245c8321910ad7bd27edebf3f36517b8a9098115ab17bcf591d9"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/bout_stills/cammy_vs_tifa/cammy_vs_tifa_tick0030.png",
+   "size": 621240,
+   "sha256": "8f0a3ad08f8a4aeb3d34d6f139fa4b97959f2c55e4fecd3056ac8b78404a0e8a"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/bout_stills/cammy_vs_tifa/cammy_vs_tifa_tick0090.png",
+   "size": 613896,
+   "sha256": "2544c556d3e9e1a08ba4613cb8832ce2c4b10b535c0c9466d1f0a847c1a8c923"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/bout_stills/cammy_vs_tifa/cammy_vs_tifa_tick0180.png",
+   "size": 641112,
+   "sha256": "d4cb7a1b120e5167b81672e05e95a4a82eaecb150b2c9187ba7441c26df27c0b"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/bout_stills/cammy_vs_tifa/cammy_vs_tifa_tick0300.png",
+   "size": 633605,
+   "sha256": "1f165cbf8d0be8636b8ee3bbac6ca432b9854efd8b62a1d19c67e81dd2488f92"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/bout_stills/cammy_vs_tifa/cammy_vs_tifa_tick0480.png",
+   "size": 643777,
+   "sha256": "85be6b1b54a77b4e230b5b5741c92649928bcf13b985f2011f390f9c196c24ac"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/bout_stills/cammy_vs_tifa/cammy_vs_tifa_tick0720.png",
+   "size": 626283,
+   "sha256": "27645456d29a226129f26d1690213e1b2fbb0e957bf6f91a8bdba44e8140d07f"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/bout_stills/cammy_vs_tifa.log",
+   "size": 115961,
+   "sha256": "e4f4518d6a2feb7f13e8558bdab05c5fa615e83f8c866f37ce3c1cd588723349"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/bout_stills/laura_vs_karlach/laura_vs_karlach_tick0001.png",
+   "size": 609136,
+   "sha256": "d39663d676cf824272b6d68ffd82e1bf58f997ab9c2a8899938ea10fed2eac48"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/bout_stills/laura_vs_karlach/laura_vs_karlach_tick0030.png",
+   "size": 626457,
+   "sha256": "f8742ba249b6a5808a26ec934af0e864f30c3d6b9441f99e91d86cd7f7e1c897"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/bout_stills/laura_vs_karlach/laura_vs_karlach_tick0090.png",
+   "size": 620322,
+   "sha256": "187a1966d99accaf4f00b4688ad3cda0364b2f189ff9f797ce4ac812a329d3c8"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/bout_stills/laura_vs_karlach/laura_vs_karlach_tick0180.png",
+   "size": 658924,
+   "sha256": "90f7752b7cb51da5e8a3ab021a681b4ada26a50c4f13e830c23947c0137e6980"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/bout_stills/laura_vs_karlach/laura_vs_karlach_tick0300.png",
+   "size": 660349,
+   "sha256": "6869151b3f7330ae043a506e340e1b3e91d9bb99ef65bc1c5a56ceaa993b238d"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/bout_stills/laura_vs_karlach/laura_vs_karlach_tick0480.png",
+   "size": 637710,
+   "sha256": "885b9dbd70cb944debeaa5959c101e3437f8dc837b4978f7fbecff85e10ac9e7"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/bout_stills/laura_vs_karlach/laura_vs_karlach_tick0720.png",
+   "size": 704692,
+   "sha256": "9170625479fe11b76716b673e4deafedd8e593dd6eab0bac8456cc13549b564f"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/bout_stills/laura_vs_karlach.log",
+   "size": 40571,
+   "sha256": "0a0ecec930604077f7f012e910603f0d0a5ff5bf2335af31bd7162e7319c6bd3"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/cammy_reverify.log",
+   "size": 15747,
+   "sha256": "bbc88bc8521e3d049dc187431a4f14b9526d445f4b23f1148a5023d97d944a01"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/contact_1.png",
+   "size": 146937,
+   "sha256": "7adc3113a15e1c913801463c88f6404815e3496e0c7d0ed2f86b5c512e0f462a"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/contact_2.png",
+   "size": 156865,
+   "sha256": "634f250bdffca4231212cdd382e9fd4d96b79ec8875ac39240fed96899713546"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/contact_3.png",
+   "size": 127741,
+   "sha256": "5c34179c00e61f375690d5a9ff12d88d05d5d91ef000c746c3f8e1815293448b"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/dimitrescu_reverify.log",
+   "size": 3394,
+   "sha256": "409a8b50a418e1b454b45e84351373230d1a63883e8a1a6064cfde7418146f13"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/esau_reverify.log",
+   "size": 3314,
+   "sha256": "3a39f22751d972b3629c15ca90aea448150eb5f3e88be78ed7b13b1176830c32"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/bayonetta.json",
+   "size": 1040,
+   "sha256": "d5478d6b29cb6f445338e73a233bec88b4057d8dc13667ddca8b315c2bbb68c7"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/bayonetta_face.png",
+   "size": 129212,
+   "sha256": "089822ea2d936a4118d5e8fadccab3ac064ec3d1a1327ccef38b742ed13b07e0"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/bayonetta_solo_guard.png",
+   "size": 52012,
+   "sha256": "d04cad6e290e149a748e9f79a915f31be0cc951aeb7ae7e3b45ed571f478ac29"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/cammy.json",
+   "size": 1294,
+   "sha256": "fa438858b093b846c4e958a4eca430f89c9fce02bf04a88c1f94c8d166ee3935"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/cammy_face.png",
+   "size": 128463,
+   "sha256": "9590c248e8755b09a7f137dae88d39dc2ff59f2df18f437f32df5178965dc9c2"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/cammy_solo_guard.png",
+   "size": 51113,
+   "sha256": "ab3612cda7d11985e913676dbfc0dbadf9df65a1640503a3a4bf9d3e896cafe6"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/dimitrescu.json",
+   "size": 1190,
+   "sha256": "cce9053111f2810f18379a4f0241c83ae34c5d9a356d3978c0f6b97f0bd7c37e"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/dimitrescu_face.png",
+   "size": 87627,
+   "sha256": "7af21d0292659c60f405db7db7a24433e2eeaf389abdad559a3a579e6200d41d"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/dimitrescu_solo_guard.png",
+   "size": 30603,
+   "sha256": "44aca358b9277dc532bee52a0f8cb7389899f36c0f651a63856c389bf6ec6032"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/esau.json",
+   "size": 1115,
+   "sha256": "495f2257165f52de83e90aec73cde7576f8ee9a604b2e7aff7fbd0f250790773"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/esau_face.png",
+   "size": 101822,
+   "sha256": "5ff871ed8fa43d3e2bc0ce6f6abe42c411aaed6b084b3bbe30f1ecad047fc4e1"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/esau_solo_guard.png",
+   "size": 35650,
+   "sha256": "5ca11114f5ef15f0f29a2aecc2363db39fa550764d47fa4511f4dcd5717c6764"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/hsien_ko.json",
+   "size": 1285,
+   "sha256": "e87381fd06523c2111e1a5850b50e8233eb325d5945d2006a615552038880826"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/hsien_ko_face.png",
+   "size": 99506,
+   "sha256": "99d6bfe573fe2579fa400b184520263015e37dd9777d5965ec71fa9cd05aab9c"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/hsien_ko_solo_guard.png",
+   "size": 51683,
+   "sha256": "cec4fe2ccade9a4fbc77cfc1f207169522751885b1e38506584efa4dfcad031b"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/karlach.json",
+   "size": 962,
+   "sha256": "34ba56bd7f7afc3d4268ed0dbadd8d6345243cf81c23a44710616ad96025ea97"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/karlach_face.png",
+   "size": 144662,
+   "sha256": "d274915e6e33983390cf1b114c20f895e4e7857b8588c085b1db0434d8a0fd3a"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/karlach_solo_guard.png",
+   "size": 66598,
+   "sha256": "a65016a15dca3c20923c8fca8928ed17828e4f9c03dcddb2c624cf647a4899bc"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/lara.json",
+   "size": 1728,
+   "sha256": "d0d1f49a7ce5f9a8442d7b57f60fcc247a2cde03bc4d8658abd810abcce3610e"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/lara_face.png",
+   "size": 106462,
+   "sha256": "80d2b728573f7b3e62d14b4b765b501cf71788b7ba32d8a675d23a454af3d969"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/lara_solo_guard.png",
+   "size": 62202,
+   "sha256": "db2c801c27720f293d8afd7b4781f977017e2718da3541f529849753cfedff56"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/laura.json",
+   "size": 1069,
+   "sha256": "a67eb349fd1ac2188248e1c5277ddd021c59d431829f0b7c6e5349f830059200"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/laura_face.png",
+   "size": 88545,
+   "sha256": "43ae7185781b694397c3382a70cfda8f91f0b372b0d4162dfaaabdcf4b160ce3"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/laura_solo_guard.png",
+   "size": 45293,
+   "sha256": "084d9b4cb239ce659f5a21b3ffd50e6d3785896162973acd6b48587cd970b291"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/lilith.json",
+   "size": 979,
+   "sha256": "04fb4e3cfc00f0404daf13509309f87fa33811c7042a892c0271816e136b81d1"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/lilith_face.png",
+   "size": 162512,
+   "sha256": "5c69bc673deaaad9761e7c3abc1eacfc5d4762198921630322ec75e7ec70d13e"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/lilith_solo_guard.png",
+   "size": 74755,
+   "sha256": "365ff28fce0eb8aa4780ab13ab2356c1fa9c8ed108a4720246f4957d81da2d39"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/malevola.json",
+   "size": 963,
+   "sha256": "4ea29938656e8fdb02e4ce6037db338c9daccbd08a3f518ef7869d6f75ae032b"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/malevola_face.png",
+   "size": 97963,
+   "sha256": "8fb72fd8c0593525fcae6d6bb053b2ae3807546f130218c8166abc092ace50f1"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/malevola_solo_guard.png",
+   "size": 44974,
+   "sha256": "3a59e8429ea0a68c08881af0c23d626bb05d4e43d4e9023adf5ade73e99c7287"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/marisa.json",
+   "size": 1092,
+   "sha256": "3fa06e5f479ca3406489e15ec6ced453474428c4fbbafae75e3b1ae70ee6394e"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/marisa_face.png",
+   "size": 128619,
+   "sha256": "25cb3ca42f9616da7104391004c45cb0ad99b5a59e9ee8a94b28b0d7f0fa9199"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/marisa_solo_guard.png",
+   "size": 65422,
+   "sha256": "6fb7b2ff75631ee3972ae9648248174a788b2b3bd46c1bf0039e1a6399ec52bc"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/master_raven.json",
+   "size": 1328,
+   "sha256": "4dbd109e424648112e161a3f93631c5ed1bb2631c5a905716963726326c216da"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/master_raven_face.png",
+   "size": 156101,
+   "sha256": "44c13b54e861e9718803d4ba4dd7949dcf9ea458724dc3c6d106078276d18131"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/master_raven_solo_guard.png",
+   "size": 56973,
+   "sha256": "2517e51ba303b14f3c5cfd1aa0afcf8266178da96895b1f33610db91cd1f627a"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/menat.json",
+   "size": 960,
+   "sha256": "bb5534e68533af34d9fb92339bafe72dc8a6623d2b70607f444045e0bfdab4eb"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/menat_face.png",
+   "size": 130079,
+   "sha256": "9b995e3a603df6f97ea433aab1c3e5724aceeae3e44e60749d183f1ee947177b"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/menat_solo_guard.png",
+   "size": 50464,
+   "sha256": "cfe6afa81db76001f8e729c191c760c48df48c13fe0ccda0b3e299dd6073ae37"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/mercy.json",
+   "size": 1202,
+   "sha256": "095e3d4070b8f0bc8e930237ac9b26434f043cc9f2b7b80953684fefa6f5d8b1"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/mercy_face.png",
+   "size": 54808,
+   "sha256": "0f8312742e5e2c9e4b8ded8fbae746c364aac3a79b7fcedd5e388178c544dbd0"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/mercy_solo_guard.png",
+   "size": 45374,
+   "sha256": "e4a8776ee340031afffe052a3b6b1de95e708366f1489bc61bd0738a74e8c6da"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/mileena.json",
+   "size": 1198,
+   "sha256": "6a4d81d2ce53de352d741c9b5edfaf8ec225477b8396aed8c2624970f4b6e1aa"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/mileena_face.png",
+   "size": 76558,
+   "sha256": "399a5f44035f1b7aa888f355afdf48e7e7f54e845e2d60dbd582cb333c4234f2"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/mileena_solo_guard.png",
+   "size": 58467,
+   "sha256": "36745d9fc533de206010d8e9f5d75ec1e697f2e89ac42eb44ce9e9f2e6bcfbdb"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/millie.json",
+   "size": 1053,
+   "sha256": "ce03b65d6e2186e380d85f3176b105a0b8275303607c9352a47266c34f6a1398"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/millie_face.png",
+   "size": 82379,
+   "sha256": "f124b0dc4fc710546ae9786ed4b34f0954b6e1fd7f94e6d6416e0f1f35574627"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/millie_solo_guard.png",
+   "size": 42047,
+   "sha256": "7695312f2d54e48df9f06c8e8421543cdf2b5e0ddb36df071b963bcd478c6c96"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/selene.json",
+   "size": 964,
+   "sha256": "598ee4a9f80790256313f2221d9603459cb44d6520bc944875ba26c6f7e89e62"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/selene_face.png",
+   "size": 83849,
+   "sha256": "b71c096c96686d21050a50ee921a260bea8a6e37ab77f245f12c3e0e8f522f89"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/selene_solo_guard.png",
+   "size": 39689,
+   "sha256": "e8b93b22f1fefa58fc76d6b58868c63156a346750ef0b75fd6e0033bb7115b3d"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/shadowheart.json",
+   "size": 1058,
+   "sha256": "e0d347ea567f46902287424f6bf3244027810a921789e95c06da3eb7cc7abe04"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/shadowheart_face.png",
+   "size": 87917,
+   "sha256": "021b4262e0fae7eb603e235d5fcb28f4b1b9e8702bc14ee5df4daaf154ac5516"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/shadowheart_solo_guard.png",
+   "size": 48458,
+   "sha256": "e92bce86e762a29e5e3be305735a5580ec717a79b33eea64b34ec286516e31d8"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/sojourn.json",
+   "size": 1306,
+   "sha256": "3cd274379a8a169d76377824851f895e71692a7d6cbf72934297547dd28cc636"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/sojourn_face.png",
+   "size": 2687,
+   "sha256": "4c9ea4694755d10edf701bdb4ec178fc80d922d975a08401009f5b802f1013fd"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/sojourn_solo_guard.png",
+   "size": 39966,
+   "sha256": "f1a3a9c0661c176bf673c7d4ebba52ff6d0c167010cf43f88f09dabb5f36950a"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/thrud.json",
+   "size": 1040,
+   "sha256": "3877be375ae39a7f3a8b3e538fa6d63ef3b25cbe9c73b6813d49cd115c598ba8"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/thrud_face.png",
+   "size": 101416,
+   "sha256": "a41087078988bd3e59f367abfbfc5c6dceedcf85babb5444d180a84fbca01754"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/thrud_solo_guard.png",
+   "size": 47947,
+   "sha256": "8f547c03bf73b65b647da22779e5b88cc74e982c7d70820333e26ab7cb3b9106"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/tifa.json",
+   "size": 1590,
+   "sha256": "737ad5ca5c03214c0679faebf16b083947d31bd21b57dcb9d9324b3e7a7bf63d"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/tifa_face.png",
+   "size": 98932,
+   "sha256": "5eb838eb05faa7d26ae9ae78b812f1f3fb67ed0b3765fb4504087971c45561da"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/tifa_solo_guard.png",
+   "size": 46062,
+   "sha256": "86435dd1719cfc4393867bc2aefbf0984843b316cf53199a17d0cb44cc17a3d9"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/widowmaker.json",
+   "size": 1140,
+   "sha256": "73f0023da4865f42f88abd215eeae314b4ce6af8a502de2ac343ce15f1616d4e"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/widowmaker_face.png",
+   "size": 35291,
+   "sha256": "ab28cca533904bd813a01ad439e5ccddaab31396572c51e9d2692df0dbff9bd4"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/widowmaker_solo_guard.png",
+   "size": 43835,
+   "sha256": "1b9665c2c1cf9556953d5f3b762daa6923bad5f43fb7e6d79c102057e2dacb67"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/zarya.json",
+   "size": 1098,
+   "sha256": "be70df0c8719e8cc9d3ef277d0113f4f2505d73de4c74b2d0ecd0dd543368228"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/zarya_face.png",
+   "size": 62922,
+   "sha256": "6e50c9b3a107af0a548f675b5bc88805a724a7aa87dadbb896350306ff478a60"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/frames/zarya_solo_guard.png",
+   "size": 32081,
+   "sha256": "4b1207e88ba7a47a863ae7327755f64b867c1cbfe564706bd1c0a64817cef768"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/hsien_ko_reverify.log",
+   "size": 3490,
+   "sha256": "24ba2d08a8518cef6abd76edbf13107a73f80a6cded99a054b8583c23ab31697"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/karlach_reverify.log",
+   "size": 11848,
+   "sha256": "e5fd3893a8b8dbd348a2cee304907d2264abe30310d06bbf9f29a1a3eec85895"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/lara_reverify.log",
+   "size": 4442,
+   "sha256": "3e235241df78314c537c27aa24e21841cc66908520d1da3325b2b9fd63d48eec"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/laura_reverify.log",
+   "size": 3278,
+   "sha256": "69cdd5110a9fbf44c1e29f9aaae04227830a1c6434f994b661cef065f9a7fda4"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/lilith_reverify.log",
+   "size": 3181,
+   "sha256": "2f131f6fe576541e4b24d38392f21bedf363e84bdcd75be4fc6bc6827c9ad42c"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/malevola_reverify.log",
+   "size": 14244,
+   "sha256": "b7d55814bf3fd21aec45784fd7a192cbdc2b6362d9b3a4ea588660f39506ff06"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/marisa_reverify.log",
+   "size": 4048,
+   "sha256": "379771b15f260c83d4c3ded68cc4879d4d450f550e779b32cbe72333c2981487"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/master_raven_reverify.log",
+   "size": 40589,
+   "sha256": "2a56e4f0f183178b0fb80733efc50f9601044adc2c7d5e7a69a91765090adb60"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/menat_reverify.log",
+   "size": 15905,
+   "sha256": "08f29884023310c6ceea6eb12664e873034d2a27a2f4e55a569ca096a2ca823e"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/mercy_reverify.log",
+   "size": 3401,
+   "sha256": "2b7477f79bf38697578ea3fb2e4a111ca25ceecc53b4ae35df2f565edef5928c"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/mileena_reverify.log",
+   "size": 3982,
+   "sha256": "3d5aed0218a6ff280eaa00978d45e9b95dfde659530e1bafc11fe9898078d70f"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/millie_reverify.log",
+   "size": 3254,
+   "sha256": "28866e5a82e9605c6aeb54b7a14bbe55146fd20d0951d36b1855f2fcf8d67f83"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/selene_reverify.log",
+   "size": 4475,
+   "sha256": "bd22ed5a4cf4d46134780dfefb502149d89b2ce606550c4e2c2d0a78d683f9ac"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/shadowheart_reverify.log",
+   "size": 3266,
+   "sha256": "00e135f5b5156e6c63869bc07b67c5d1aefbade368cd9878c00aedb9ef40283d"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/sojourn_reverify.log",
+   "size": 3509,
+   "sha256": "84effaf986c41fe26c73c03b32c7a23d805aecd0d3e3e58a7b19efdb1c593581"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/thrud_reverify.log",
+   "size": 3358,
+   "sha256": "558eece86efbd73753f43271efc36d5742a53d1699fd7b06861c4b59abb066c7"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/tifa_reverify.log",
+   "size": 66363,
+   "sha256": "84ac0c534bb59ff05beb8d95978623817152e8ef3d4b5259fbd2256fb5457b65"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/vcap_cammy_vs_tifa.log",
+   "size": 124447,
+   "sha256": "40d4f54e1328085a3dc0273934921f70cdb2b020b3d50105b803de7c8dceea64"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/vcap_laura_vs_karlach.log",
+   "size": 49812,
+   "sha256": "70a8a7853bd61121421e665785930d32f26685efa974629ab1f724500a6c0054"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/video_sample_cammy_vs_tifa.png",
+   "size": 1327233,
+   "sha256": "9031f08d3eebd374317339fad8a66178c7f653956bbfff048b3a70a2c4ba0c0e"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/video_sample_laura_vs_karlach.png",
+   "size": 1363035,
+   "sha256": "b01644c8bea79cf86f404ea705434a9ae97a0e9afdc8a7293f722e183fb473be"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/widowmaker_reverify.log",
+   "size": 3343,
+   "sha256": "adac15fdf514eb9708ffbd442256fb4948a5e7d5cf22340027fda1ba77b23dff"
+  },
+  {
+   "path": "clean_proof_reverify_20261220/zarya_reverify.log",
+   "size": 3953,
+   "sha256": "51223ddc7e3ebb0dc28daf42f4d72d0e6bd7322745768caeb494b6aa25ec1e9b"
+  }
+ ]
+}

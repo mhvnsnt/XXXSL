@@ -1,0 +1,33 @@
+{
+ "batch": "girlwork_extracts_mileena_fix",
+ "source": ".girlwork/extracts/mileena_fix (1 files)",
+ "repo": "mhvnsnt/XXXSL",
+ "dest": "recovered-outside-repo-dec25/girlwork-extracts-mileena-fix",
+ "file_count": 1,
+ "original_bytes": 170644732,
+ "zip_bytes": 27659378,
+ "zip_sha256": "f6c246cdcd1d45b4231065978e045ddbc07b96aa2dad8f467b35e93beb100169",
+ "zip_compression": "deflate",
+ "reassemble": "cat part* > archive.zip; unzip archive.zip (paths are .girlwork/extracts/mileena_fix/...)",
+ "parts": [
+  {
+   "name": "part000",
+   "size": 20000000,
+   "sha256": "6d6c1bc0134280766ac67e4acb1852c331cc0ed20038d05886dd9f93599da9e1",
+   "blob_sha": "3de53ced1fad8dd86917f5e515eb7f6caa3acc34"
+  },
+  {
+   "name": "part001",
+   "size": 7659378,
+   "sha256": "469d4911442ac0af8a772d41a2fc816e8b095b54c33445e9a7646cd0160482f9",
+   "blob_sha": "e12b097f5ee353c4e9500c6dd1c13ed45d9289fc"
+  }
+ ],
+ "files": [
+  {
+   "path": ".girlwork/extracts/mileena_fix/MileenaMKX_v2.2.blend",
+   "size": 170644732,
+   "sha256": "9cdf5fd49464620fdcf562bf4e3db081528fc18429131317a6e3370400200432"
+  }
+ ]
+}

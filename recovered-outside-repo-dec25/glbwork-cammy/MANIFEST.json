@@ -1,0 +1,108 @@
+{
+ "batch": "glbwork_cammy",
+ "source": ".glbwork (cammy files)",
+ "repo": "mhvnsnt/XXXSL",
+ "dest": "recovered-outside-repo-dec25/glbwork-cammy",
+ "file_count": 4,
+ "original_bytes": 351363379,
+ "zip_bytes": 227702678,
+ "zip_sha256": "08dc329667f22ad3cd8328a4dee5f614f9e7249f078b864f4e5e2e92dfff452f",
+ "zip_compression": "deflate",
+ "parts": [
+  {
+   "name": "part000",
+   "size": 20000000,
+   "sha256": "7227de937d0303d9a2f42577cfdcc1278337eff2c94d60f6928c6af0558702bd",
+   "blob_sha": "576fc7db0e5edea69ae07f6f0ff43d1fcfddecf8"
+  },
+  {
+   "name": "part001",
+   "size": 20000000,
+   "sha256": "e1d0fc5a4beef4095ce507e28a2d21707f06c22852aa58f6fa5721a4a96c6024",
+   "blob_sha": "4b049ad18baa2d10ded4f30c4dd20db7490e1b70"
+  },
+  {
+   "name": "part002",
+   "size": 20000000,
+   "sha256": "2f5c6475a0ba3b9c7c3c6581a04745a4fff8e77cbd62e586450ae6f00b732a60",
+   "blob_sha": "5a2cae791a1934c0c3dfbc7873b83921e46a266f"
+  },
+  {
+   "name": "part003",
+   "size": 20000000,
+   "sha256": "5b9c779429381d390fc8430792713ef86a8ff01310e5b63751d0e9df3379d6a5",
+   "blob_sha": "e52dfe0cf1847cf2004b221617f88ec665928011"
+  },
+  {
+   "name": "part004",
+   "size": 20000000,
+   "sha256": "44aae8b5640a9786a5e8e2a9ad0c76b8d0e43f38aa103d9197fc90e3911ada1d",
+   "blob_sha": "55931a5770ee1a9b3fd4555884989c7f64c5f553"
+  },
+  {
+   "name": "part005",
+   "size": 20000000,
+   "sha256": "ed8a676353b232b4f785fb15221f4f9be3d761aef9b6a2e21c1dc5a5d3d8ccac",
+   "blob_sha": "7a39a3a327628a93544fad137fdf577f27d0fae8"
+  },
+  {
+   "name": "part006",
+   "size": 20000000,
+   "sha256": "ee70b0d9d16d594bc860aac76e58d07d66b1911a067a53fba60df30715123a8d",
+   "blob_sha": "c7b97c7ab6f5520b053514f2ff6a0d57f8bf1512"
+  },
+  {
+   "name": "part007",
+   "size": 20000000,
+   "sha256": "8f5248ecbbe9df3553d2f2ece9829ae53bac01966bd5187ca6af5d45cc3a47fe",
+   "blob_sha": "46eda220064fc72385081f63d405021a74c40091"
+  },
+  {
+   "name": "part008",
+   "size": 20000000,
+   "sha256": "0255bd5b5e1808de1656c7a9dd928854fc22e5b12ac02cdc3645614c99523c98",
+   "blob_sha": "366421b67cf9a5171aa84672fe8eba5bf7df7326"
+  },
+  {
+   "name": "part009",
+   "size": 20000000,
+   "sha256": "4337229f16e8495500a942ba2931bcee030edf0cb671517aefc41e3646fc8a03",
+   "blob_sha": "f0ebe8f127ea0d9bb25fe610600cdec61b143883"
+  },
+  {
+   "name": "part010",
+   "size": 20000000,
+   "sha256": "ac0f08c0240143a57d48f6edc1a633b23e97133314eb78e2d41635aa226c6221",
+   "blob_sha": "b9013a36ef02d40802b92f166a061b8896037068"
+  },
+  {
+   "name": "part011",
+   "size": 7702678,
+   "sha256": "282832d27bb54821ef7c116ec95d24cc2f26b4641c7a5fcbf4cd2500d7cd0cbf",
+   "blob_sha": "2ded3d6a08dd86a82c26bab59460cf4f7c977b3e"
+  }
+ ],
+ "files": [
+  {
+   "path": ".glbwork/cammy.blend",
+   "size": 47238239,
+   "sha256": "f9686d519d12ea94bdb2ed8915aa22f981a5d95b53ec8033446f5f8d5229d9ea"
+  },
+  {
+   "path": ".glbwork/cammy.glb",
+   "size": 59432108,
+   "sha256": "ef8d12d3fbf8175f3a6b22d3714db3ee1e49d7e0f552993b85d36ef3a14fb17e"
+  },
+  {
+   "path": ".glbwork/cammy_plain.blend",
+   "size": 244550680,
+   "sha256": "93ccdfe9ac07f8325cd539bb59dfb8d03d36661866d3892f286ec1a1a8918032"
+  },
+  {
+   "path": ".glbwork/cammy_export.log",
+   "size": 142352,
+   "sha256": "2e3e12f05fe82eb75eb858ca3b0c0c48b8b4bddbaf27b001362a8f45ed9c0ac2"
+  }
+ ],
+ "reassemble": "cat part000 part001 ... > archive.zip; verify zip_sha256; unzip"
+}

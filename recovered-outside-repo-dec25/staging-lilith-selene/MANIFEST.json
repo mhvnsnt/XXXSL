@@ -1,0 +1,586 @@
+{
+ "batch": "staging_lilith_selene",
+ "source": "hidden_files/staging_lilith_selene",
+ "dest": "recovered-outside-repo-dec25/staging-lilith-selene",
+ "file_count": 87,
+ "original_bytes": 243369545,
+ "zip_name": "staging_lilith_selene.zip",
+ "zip_size": 146225706,
+ "zip_sha256": "4453f8f143b5b4cb3ef427db052a3e922d0ae61b390af4feafac851e6acc1a86",
+ "reassemble": "cat staging_lilith_selene.zip.part* > staging_lilith_selene.zip (pieces in numeric order); verify zip_sha256, then unzip",
+ "excluded_duplicate_parts": "selene_parts/part000-001 duplicate Selenne-V3-Underworld_Free3D.rar and lilith_parts/part000-003 duplicate lilith_textured.glb (sha256 verified equal to their MANIFEST.json, kept in zip); part binaries not re-zipped",
+ "parts": [
+  {
+   "name": "staging_lilith_selene.zip.part001",
+   "size": 19922944,
+   "sha256": "63f8f61970a03e9257e64f98a3ffa4fd1ca5429bfa38cd491e164a462a086c23",
+   "blob_sha": "381316210b241a06039241c5b337819915165b76"
+  },
+  {
+   "name": "staging_lilith_selene.zip.part002",
+   "size": 19922944,
+   "sha256": "d32551ee0fec27690abca4f93cb9dc89b4de355158e8e84c1f30afded7baa7d4",
+   "blob_sha": "6b050bf6f3f30227493b3ef1fde2b3fc212c938e"
+  },
+  {
+   "name": "staging_lilith_selene.zip.part003",
+   "size": 19922944,
+   "sha256": "8785a6d7c3f9b6ea05449b5eced03f93c203b26e819265b0c0d12293a2828f64",
+   "blob_sha": "8361c2515146203ea50bf3e571a5b3953c2acb0c"
+  },
+  {
+   "name": "staging_lilith_selene.zip.part004",
+   "size": 19922944,
+   "sha256": "3dc2330a893ac8073b033a60d165970a835ab1066049c77b35c238f4afbc3f2d",
+   "blob_sha": "2ddef7e149b159def603b119cce2773193248b6e"
+  },
+  {
+   "name": "staging_lilith_selene.zip.part005",
+   "size": 19922944,
+   "sha256": "4ff906eaf8d520fbb8119f057cea54e7cae1ebf43e57e299a1558717f1b2ec4d",
+   "blob_sha": "9d163eca5842118c3df9cc9a3a9b6961aadfdcfe"
+  },
+  {
+   "name": "staging_lilith_selene.zip.part006",
+   "size": 19922944,
+   "sha256": "44d6b40873a667afe828ce63a564a75391b581d3983ca0e3d41fa3a4293627d2",
+   "blob_sha": "85e2229e0d6f5abf551f478e69a23b0a5e7dd2aa"
+  },
+  {
+   "name": "staging_lilith_selene.zip.part007",
+   "size": 19922944,
+   "sha256": "53b647e7fd72926febf0dcc8310b2f065021c3ff08cd40a47f3bf94e450c9505",
+   "blob_sha": "c62d3111128974e33517de936793698dec4d8af2"
+  },
+  {
+   "name": "staging_lilith_selene.zip.part008",
+   "size": 6765098,
+   "sha256": "8e34898410eb49bfaff39e4bfa481c96f5ceade31614b76463c9ccd9fa4556d0",
+   "blob_sha": "6417191d3aa90ed165d915eb6e201d62dab15147"
+  }
+ ],
+ "files": [
+  {
+   "path": "Selenne-V3-Underworld_Free3D.rar",
+   "size": 39022625,
+   "sha256": "4a8cc953859982f09aa75a10ee584060084683ecc6c3ab116e942b9f5f350052",
+   "blob_sha": "1ca668150cff659ebc335ed5873fe85de5dea8e1"
+  },
+  {
+   "path": "finish_lilith_swap.py",
+   "size": 2286,
+   "sha256": "e8db844c80f57419f76b0298e685d6d7faea3fa798267ffd7829ebe655c3d1b6",
+   "blob_sha": "3ea854ee0814b97b55609d191c90ef1749b88f9c"
+  },
+  {
+   "path": "lilith_textured.glb",
+   "size": 69260464,
+   "sha256": "e7096113adb5c2972ecb575fad1d4885b03b345ffbafbbe721fa73391ae25711",
+   "blob_sha": "5386b26a2750ab95f0c2a98b6daf6b04c1a33316"
+  },
+  {
+   "path": "selene_wired_test.glb",
+   "size": 28762572,
+   "sha256": "18fc660935ed4cee32e8d77f6c2d8a26e0a0945cf3d0e03b445b01b89a26b835",
+   "blob_sha": "0b025cc32d8c0c2d353aa2c14bfbe4a49ad2c199"
+  },
+  {
+   "path": "wire_selene.py",
+   "size": 4537,
+   "sha256": "8b388f7ed4e98ce1351dd89e228e2fd9181edd5bc5ae48509c9c8006189dc89b",
+   "blob_sha": "6fd75e88878c5e4f762870f8393269937c458d61"
+  },
+  {
+   "path": "__pycache__/finish_lilith_swap.cpython-312.pyc",
+   "size": 3835,
+   "sha256": "cb4cfb65b5b5258826a80fd93e8e0294d6b45b72561ee384900bcf4fdcfb2627",
+   "blob_sha": "3f784a8d47ceee3b3b0402e440029f8987fbafbf"
+  },
+  {
+   "path": "__pycache__/wire_selene.cpython-312.pyc",
+   "size": 7621,
+   "sha256": "8d5afa8b44f8fc20af50c07dc488e9966ba60d27809f268d52a336cfa6d573e1",
+   "blob_sha": "46a0e7b9fa6f88ca1fccce81cee31ee10840fe78"
+  },
+  {
+   "path": "lilith_parts/MANIFEST.json",
+   "size": 267,
+   "sha256": "ad6494bcb0d1cd5d79ed13d9468a2fe64a9411ff0acb0938d7c462d729ef00c2",
+   "blob_sha": "2194513e4a39282278b6f7fb9ab42ae82e1d01cf"
+  },
+  {
+   "path": "selene_parts/MANIFEST.json",
+   "size": 226,
+   "sha256": "64678fa30beb0974a70ef10696c431ce3bcc35e6e395fd274c97edb7660de1aa",
+   "blob_sha": "b561ed5dc2edbfea0d8e34366450294e44a73678"
+  },
+  {
+   "path": "selene_src/Runtime/Libraries/Character/!pc Characters/Underworld/Holsters.cr2",
+   "size": 465549,
+   "sha256": "d87c8349b31bd43832eea7b2581cfc16ff4e80d99192a7e515250adfba394750",
+   "blob_sha": "f5d4459b3636c7fcdfabf957cd05ae21cce5c62c"
+  },
+  {
+   "path": "selene_src/Runtime/Libraries/Character/!pc Characters/Underworld/Holsters.png",
+   "size": 167867,
+   "sha256": "aafee506156b7503096af446354f76308af5f81234c61a3a62ad8c432f3171cd",
+   "blob_sha": "9f536887fa695c6962ef6a9c2898363c774e7eca"
+  },
+  {
+   "path": "selene_src/Runtime/Libraries/Character/!pc Characters/Underworld/Holsters.xmp",
+   "size": 3038,
+   "sha256": "f33830226b3a96d1de1d4a3c0982e0ad6d9f2e0c98961e315307a1a3da189869",
+   "blob_sha": "39cdacfbbb2cecb954933f5378df86270e302ad1"
+  },
+  {
+   "path": "selene_src/Runtime/Libraries/Character/!pc Characters/Underworld/SelenneGloveL.obj",
+   "size": 701321,
+   "sha256": "fb59730d1e84aef1af24bffc2307e9ddfdb4178bb5804d127b990f998a03a27f",
+   "blob_sha": "db68cbda24b6a8482881223462bab2a1e28bab7c"
+  },
+  {
+   "path": "selene_src/Runtime/Libraries/Character/!pc Characters/Underworld/SelenneGloveR.obj",
+   "size": 701283,
+   "sha256": "020a9628e080ebb1fe392a137abec061d1fd15e4da31336bacc2027824181deb",
+   "blob_sha": "aa58f1d4558286ab104db2046edaf916114a7d5d"
+  },
+  {
+   "path": "selene_src/Runtime/Libraries/Character/!pc Characters/Underworld/complet.cr2",
+   "size": 25381548,
+   "sha256": "e85f7923a5e0191203323aff7de3d7fd97904fa16d4014ae5b24c377f8f14d68",
+   "blob_sha": "f20abf7a1c98cdc43d49553e05e31233429840c3"
+  },
+  {
+   "path": "selene_src/Runtime/Libraries/Character/!pc Characters/Underworld/complet.png",
+   "size": 264318,
+   "sha256": "bc6dcf77c319ea014a59e3aefe74312b8b0b0beebd711578e917d3be5bcdb10c",
+   "blob_sha": "48a0492540e0958042c5938b417b3c3d0740448d"
+  },
+  {
+   "path": "selene_src/Runtime/Libraries/Character/!pc Characters/Underworld/complet.xmp",
+   "size": 3613,
+   "sha256": "8943366118ff8adbd4c5d57e00f16e034e430f5299241198b790fbe79fbe931b",
+   "blob_sha": "4077acf1755b89316c780d14c0a4fb0e1bd33fa7"
+  },
+  {
+   "path": "selene_src/Runtime/Libraries/Character/!pc Characters/Underworld/glove L selenne.cr2",
+   "size": 216138,
+   "sha256": "a068a375fc81516499643bb85a2791d640daea2ec11baa48473baa6129ea3a51",
+   "blob_sha": "4c5ee3060698a692608653f6408d8d21601069d1"
+  },
+  {
+   "path": "selene_src/Runtime/Libraries/Character/!pc Characters/Underworld/glove L selenne.png",
+   "size": 245915,
+   "sha256": "28d45e5115037efda0d09f0ddf7e63ca515e8f1a84459aeabf35efdf0a585753",
+   "blob_sha": "968a5df11041d38669e1635c3e48caa1a624d548"
+  },
+  {
+   "path": "selene_src/Runtime/Libraries/Character/!pc Characters/Underworld/glove L selenne.xmp",
+   "size": 3620,
+   "sha256": "1d4e8209eb8ad9e533fa488c51ada6da3ecd352e36bb27e17d3891239f67d59d",
+   "blob_sha": "236fd2f1f53f1bbd51c369e57cf8d7ad7d8fd2d4"
+  },
+  {
+   "path": "selene_src/Runtime/Libraries/Character/!pc Characters/Underworld/glove R selenne.cr2",
+   "size": 216698,
+   "sha256": "b3d920a4acf0164603965a92ac4aabd9a745d8874bcb16f5d39e2bdc60833e7b",
+   "blob_sha": "80ea0dd8ed15350f6afc426356faa118b3ae5350"
+  },
+  {
+   "path": "selene_src/Runtime/Libraries/Character/!pc Characters/Underworld/glove R selenne.png",
+   "size": 245035,
+   "sha256": "0fdfe28c4af652025d3a6b098a695e9ad3ecd07cc1428026143fc0e4e6191eec",
+   "blob_sha": "ac52a69402fdaddb224a20f28ede37df08bf70ed"
+  },
+  {
+   "path": "selene_src/Runtime/Libraries/Character/!pc Characters/Underworld/glove R selenne.xmp",
+   "size": 3620,
+   "sha256": "6d245d8f863806b90e9a5868c30cbf34f35f8f6c6b5c2ed8328bc777d1d13e98",
+   "blob_sha": "0fa87550a3aed5cb58cec6c8a7680d43fd110c4c"
+  },
+  {
+   "path": "selene_src/Runtime/Libraries/Character/!pc Characters/Underworld/holsters.obj",
+   "size": 1169444,
+   "sha256": "c0213d17c643599a154469427251f268df7a366c02778538071be026749b9797",
+   "blob_sha": "7adbe01e3dd309f4d904b0e61b3904f8ed6c75c3"
+  },
+  {
+   "path": "selene_src/Runtime/Libraries/Character/!pc Characters/Underworld/selenne.cr2",
+   "size": 24483026,
+   "sha256": "07c39b22afc34b37236f96672c6617d99fc994022ad30e3bc4b11d8dae6f3695",
+   "blob_sha": "3ffeae93b063cfd741c06d9a470194d6eb961d86"
+  },
+  {
+   "path": "selene_src/Runtime/Libraries/Character/!pc Characters/Underworld/selenne.png",
+   "size": 259437,
+   "sha256": "21867e5c70f12c72a3d6bab21c049a5869774979891efc1385ccd0abc05ecffb",
+   "blob_sha": "f14824ec87f094055be2a3e05fbf8f64400e4f58"
+  },
+  {
+   "path": "selene_src/Runtime/Libraries/Character/!pc Characters/Underworld/selenne.xmp",
+   "size": 3613,
+   "sha256": "1aef5a94220854d8edcc5ba6e8ed191f70049c5dd974021871979cb9c6b6ae7e",
+   "blob_sha": "01c93b87c66d058b58ee200b707ea12e31825a05"
+  },
+  {
+   "path": "selene_src/Runtime/Libraries/Character/!pc Characters/Underworld/selenneV3.obj",
+   "size": 28373876,
+   "sha256": "63ec5412d03bfe905b528d3fcebac568ca2fb4fdede85de60c221629ae32830d",
+   "blob_sha": "568cba0060892432dbff42871ef18c6352890d40"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/boot/color leather.jpg",
+   "size": 75294,
+   "sha256": "d4a3ba899d4aa8944b2d4940e1ad9c016db1c9dfebe6dcb5a9ed1b3f9f07db89",
+   "blob_sha": "bccfa17222bfaef89ed250d022b94893ede9be41"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/boot/details AO.jpg",
+   "size": 87835,
+   "sha256": "8c0d84a837ef2b6ce703578c4a39e21065bcf24fda00abbace80ce9fa319287f",
+   "blob_sha": "0d3d853a193a91f516e0ec4515f79157e3691ba4"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/boot/details color.jpg",
+   "size": 209266,
+   "sha256": "bfa9b8879a2ca48aaa8eea19f6064a267983d7d2a0f383fffde883f03aaf5ac8",
+   "blob_sha": "e212b892b8e5de85df27fa1d4ce754554c25ed2c"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/boot/details curv.jpg",
+   "size": 427758,
+   "sha256": "fa96afbf77a15d874faea8b2c925f08508c27924b95ccc88ab216ea26018cb74",
+   "blob_sha": "f01ec37a691325c30d39eb55c91d094f74646d05"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/boot/details metalness.jpg",
+   "size": 166190,
+   "sha256": "648ef5158dad6efee519bff5b0d63a635c1e560b1678c1e39dbea5d17e0b0d1f",
+   "blob_sha": "86905fbe4c63705e7b4a6f0344e8f3ea19c27880"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/boot/details spec.jpg",
+   "size": 672419,
+   "sha256": "28185ae0419d34a03580f9166201da5327260fbe1b49beb9d0b91b194562acd0",
+   "blob_sha": "cf29c8d6c80fac85b62fbfa369483f2299ed3941"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/boot/gloss leather.jpg",
+   "size": 171175,
+   "sha256": "1de9c49f0fafa4866fa3f47793aff3b8dac6cf5b20a6232f3fa089e77559c3f4",
+   "blob_sha": "453ebca3e41c6aad8b7c1c1fdab8154947b4fef6"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/boot/leather AO.jpg",
+   "size": 174665,
+   "sha256": "53d5c989c7f6be520a933bf78ff31f73aa5865ed2420300d69fb190d86e3c5ec",
+   "blob_sha": "cb4d7c8079cdd4f0e47ef3b78b1dc006fc3c8853"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/boot/leather gloss.jpg",
+   "size": 468012,
+   "sha256": "523da197fb3a06932a4f6243d9f515e56feff8916dd1b5c9ad9f6dc5a86df694",
+   "blob_sha": "9cbbc4b8d900105c884c355d0ae4d84cd570a5d7"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/catsuit/catsuit color_1001_Diffuse.jpg",
+   "size": 219019,
+   "sha256": "e1acbf120b316c0b77fa1ec497d62f0a792d134f30c5a22aedabde7b2378247a",
+   "blob_sha": "821177bd3a15d221423099a6753c6910f186debc"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/catsuit/catsuit color_1001_Metallic.jpg",
+   "size": 233214,
+   "sha256": "428842165812ff20f01c662ec787933594e60d4835b1d30072ec70801aa424b4",
+   "blob_sha": "4561286e3258974ed04f7458544be6254d0eff77"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/catsuit/catsuit color_1001_Normal.jpg",
+   "size": 850800,
+   "sha256": "45750438a297df83f6a51f38edd4279bd1fef0fe27683c2e7cc6d0eb08d7b1bb",
+   "blob_sha": "8e5383ed9b1397b1c1b05bfba6b68ab4fc8ece08"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/catsuit/catsuit color_1001_Reflection.jpg",
+   "size": 288058,
+   "sha256": "1c891e06ee4a115abc1bdb00785230f7cf68b30e0ce9c6ab6a53b389e6cb600a",
+   "blob_sha": "01e825f50d8eefe77f83a64efaab9fddbc60c34f"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/catsuit/catsuit color_1001_Roughness.jpg",
+   "size": 910561,
+   "sha256": "d0af14d1a715b8e8f7f83acd4ed730348e6ebff478c75b286a61570ab8a0f601",
+   "blob_sha": "62f6f59fc54ac738bd1b544ef7ef9d69021bff96"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/corset/Unreal Engine 4_1001_Diffuse.jpg",
+   "size": 210850,
+   "sha256": "83273a165742e0da80001fd8ee24eff840998d700eeab3f9e7a211359b410147",
+   "blob_sha": "e44ddeda28013c9ba13db1484695c7373bc18ae4"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/corset/Unreal Engine 4_1001_Normal.jpg",
+   "size": 291958,
+   "sha256": "168eb880b3d59f8b7e1a071e207df7d6a00344a39e00d1561480dce38ba1ba0c",
+   "blob_sha": "d503c75d1dbcc0def3e5e4f488436f393d029251"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/corset/Unreal Engine 4_1001_Roughness.jpg",
+   "size": 411951,
+   "sha256": "7b873c1067978ef04b15924d22ce9e34fd99dc90ac5c41c06831ec5897d74059",
+   "blob_sha": "1020f37e4d9d2b51d696842391bed0a231d3429a"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/corset/corsert color.jpg",
+   "size": 84553,
+   "sha256": "1505415f403e861b724d158a5448f5a4b162ce4a95b9c1c9a3e1e89ff500021b",
+   "blob_sha": "8494a7ce36fc3f328ec616b834fc638beaa9c3ab"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/corset/corsert color2.jpg",
+   "size": 300616,
+   "sha256": "c1028acd0facb1de4a9b2a70df16b4092393541da0118fa96bed5693767e2f07",
+   "blob_sha": "729fd01f438573d58e9c630d074b88ff1707fa17"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/corset/corset curvature.jpg",
+   "size": 475814,
+   "sha256": "58cba617395fd6982e87a08efc4540823668513b4223047fac6ca3aa1d3b5494",
+   "blob_sha": "dacc53f2d0b71d96bbd7eab0532825798f7623d8"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/corset/corset emissive.jpg",
+   "size": 339001,
+   "sha256": "b796369b5b6539e2a41209a3056ba6050196edaefb0cde481a1c50a2a8524935",
+   "blob_sha": "dbff2c8cf9740ab76d37f4049b3cc1a81a0472e8"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/corset/corset spec.jpg",
+   "size": 524577,
+   "sha256": "7d12ce63f730c7e3cd26249c0832a7679e41aed1646cb3788e21e7bdd3b73d15",
+   "blob_sha": "3981e6345ec0c50cc49a6b42fb5fa42a10d4ed6e"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/corset/corset speculaire.jpg",
+   "size": 260481,
+   "sha256": "fd83bce4ad630ffd8576ce32b4531c366573c4ff6ee8f796feda8d69505f8f3b",
+   "blob_sha": "8b901ecf1934ecef93266cbb0d9cbc0c4aa2e229"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/corset/corset1.jpg",
+   "size": 198578,
+   "sha256": "004cab10405bbbdb780697b7a5e074cb5431ffe881dd150669f8c982ba32811c",
+   "blob_sha": "34071fc70cfd253e3aa465e5273aa3fb4a055dfd"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/glove selenne/bump glove.jpg",
+   "size": 603217,
+   "sha256": "69fdc6a7d99be578f6073366d14cbd6e5737531bcc8231e293e4ecf5f7edcb26",
+   "blob_sha": "f4943a41fd94a20b41f6c8861e43309f8ca949cf"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/glove selenne/color glove.jpg",
+   "size": 433491,
+   "sha256": "447ab0fb2d4c6fb6d11a690cf9333248228d11c4600eef816a336639a9708ddf",
+   "blob_sha": "0f5cf6345c70faeef04a7785a6fff20d138eecea"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/glove selenne/norm glove.jpg",
+   "size": 567584,
+   "sha256": "6756ca6f5e2d75ca326ec1d9bd4b71f6ea17c2fd337a6e55b4f06dd98b00fc04",
+   "blob_sha": "ec271ba325fb8cf1ceca2e5b60bef4cdb77e44b6"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/glove selenne/spec glove.jpg",
+   "size": 1627608,
+   "sha256": "9dedc0f15d13a5f6a375956069e5516ec9a702e4b732d3006e0eebc523d2444b",
+   "blob_sha": "94e996e36d88a70ceddcae3ab96c1295f738d798"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/glove selenne/spec glove2.jpg",
+   "size": 558964,
+   "sha256": "74a61ec085d5f6091cbdfd1665e57296dfe0ee4fe3e63cefb2c6065fb14e4002",
+   "blob_sha": "e3c4640dce15d31eae206c0f70f45bd7783e0c20"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/hair selenne/hair selenne alpha.jpg",
+   "size": 41349,
+   "sha256": "c61956b0dcc4089755a0293f6b1d09316e84085c4e6135bf5e2bb4443ca23bf7",
+   "blob_sha": "6609faaeb9011bbd8cc6459607f08448c58d8d66"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/hair selenne/hair selenne bump02.jpg",
+   "size": 49638,
+   "sha256": "d03ccc5d75b48c4019aeda4e0beb0b16fa7921c85ebea8ff02758eddc80c4cd6",
+   "blob_sha": "a613d18cd297a57ae4b7dfb4e3da6970b58813e8"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/hair selenne/hair selenne color.png",
+   "size": 65809,
+   "sha256": "0269a6b3969a35563cca5b0e81c10d0089b50ebb90f6791634141061dd6a1de1",
+   "blob_sha": "9382453321e4076e00356964e0d79e93fd5f9136"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/hair selenne/hair selenne difuse02.jpg",
+   "size": 28147,
+   "sha256": "3c36e29fd81c718fc44831da36e36b2d2d4dd3c7719fa85a0953b730c230c206",
+   "blob_sha": "a32467de74ed04789b243f8140b1e9f4a3e14097"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/hair selenne/hair selenne norm02.jpg",
+   "size": 80520,
+   "sha256": "92e01f11680313487a84f0d77a2dad9ebaeeedf287eb007ebf6d09f477acb2cb",
+   "blob_sha": "a389c003aafafc121ea24a23baee3fea94a57b09"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/hair selenne/hair selenne spec02.jpg",
+   "size": 50220,
+   "sha256": "bff744b6cf90da0020976310759950f487211d513fffdfb42fdcdc0874d13615",
+   "blob_sha": "410c303bbcf118b089e2c6a9afa5fb5a2f933209"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/holsters/holster NORM.jpg",
+   "size": 610662,
+   "sha256": "9e3bbfa15a0f05d4ad26cc2b57378a9f1d87e9c091534e402a75b4e2d80649a4",
+   "blob_sha": "08f20199cdfa2e1161fd511363b196ca294718a7"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/holsters/holster Spec.jpg",
+   "size": 316478,
+   "sha256": "3dd70e77698bae4deb882ff0137f3713c98753c9e21d754cce84dff489c0d3a3",
+   "blob_sha": "89b47a7fdd0a3a0fd490339860a3905b7da3c16f"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/holsters/holster bump.jpg",
+   "size": 292726,
+   "sha256": "04ed408fa76ff1769479bffac2433f240016354d955affb5660ecfe8c68da657",
+   "blob_sha": "fb096ce4ca8118296d5e42f7147cc8cc18d4ab46"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/holsters/holster color.jpg",
+   "size": 178291,
+   "sha256": "18ceb5295b6562dd0fc59ed3e936612debcb534825e6dfa87299596e3aee0064",
+   "blob_sha": "6985af3b97f4dfd078c090f9ff06a2daa3fd3bba"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/protokol/wpn_h1_pst_prokolot_base_col.jpg",
+   "size": 427918,
+   "sha256": "61a94f067bd5fd051ed479803f98543a032d1c0cb95b8fcd711bedcf3d344a53",
+   "blob_sha": "481c5b25384cac6553e6d702fad8e304703d11b8"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/protokol/wpn_h1_pst_prokolot_base_nml.jpg",
+   "size": 887831,
+   "sha256": "dee26cb566cd536a7cfaee82bb8a1837507495dd631f5cda5972fe9e2fbd2fe1",
+   "blob_sha": "33f5e312745c315de824d9d6399d5e380ac4c301"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/protokol/wpn_h1_pst_prokolot_slide_col.jpg",
+   "size": 191500,
+   "sha256": "7735febc9222dd1bb500c5fee5b1cc9629752480ebce43d5f70e91bbc9d05f3a",
+   "blob_sha": "2c98bf5edc0c23a415eb5c7ecb8182b1d72eb9a8"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/protokol/wpn_h1_pst_prokolot_slide_nml.jpg",
+   "size": 335744,
+   "sha256": "cbfa94d20690192a94208da389f568bfd0eb00e179656a362ecb8d2c13c9d47e",
+   "blob_sha": "c3c4a9a68eca80fc8850da4bce2d6eee752fbca3"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/protokol/~wpn_h1_pst_prokolot_base_gloss.jpg",
+   "size": 696449,
+   "sha256": "d0153d7941574b1f39ed57de915bf48f60c7f1cd382d1fd49481f444a0d73cea",
+   "blob_sha": "712e41e2e679c206e19b7ae940255dec31e1ee8f"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/protokol/~wpn_h1_pst_prokolot_base_occ-l.jpg",
+   "size": 510817,
+   "sha256": "496db9b34367319112070203a467b3bec29596ca7bf1271ce649095c62aff7ce",
+   "blob_sha": "c0b111eae3e32f7ef0c51e4d381f3c8ca459d254"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/protokol/~wpn_h1_pst_prokolot_base_spec.jpg",
+   "size": 263578,
+   "sha256": "67a572083e953212df47ffa0a8f8a09f0f7f0c9c7e6fe892f9e9801643b22182",
+   "blob_sha": "3bb4240d64493ece441ccbc208cdd253bed9b3c8"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/protokol/~wpn_h1_pst_prokolot_slide_gloss.jpg",
+   "size": 349768,
+   "sha256": "04611d8c3c2fbe5328be96931fe7bd025b8d560fe66469f3a6f32ea8a2fc2142",
+   "blob_sha": "62c5acfe16197067b7438495b3ac952b9e31a7fc"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/protokol/~wpn_h1_pst_prokolot_slide_occ-l.jpg",
+   "size": 237526,
+   "sha256": "050f85694cb348aa954ce72efad540a0f3809028b487d4d9c035554e59f0129f",
+   "blob_sha": "39d80d3616667b99d9c4dac28aadedf1683bb73d"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/protokol/~wpn_h1_pst_prokolot_slide_spec.jpg",
+   "size": 281782,
+   "sha256": "dd57589a0d3297084deda71e22915d9cf38c4d5533fd8c090360524dc56e7462",
+   "blob_sha": "416745ad34156be0d70b4bcb3133c0b1f76aee0b"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/skin selenne/selenne  teeth.jpg",
+   "size": 78078,
+   "sha256": "8156460fcb5c5d34cdac41c5f7c07bd2e87f7f6aa924f2aa7133437a5a2e772e",
+   "blob_sha": "00d03b806729c4fd663a579bc9b36d410198263b"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/skin selenne/selenne Body relief.jpg",
+   "size": 1585258,
+   "sha256": "62c7d8545c1fe0885f7c2523d7b49c9e654e921dcae4b93ff484ecb14a0233e2",
+   "blob_sha": "01957bce4d8ac4e7defbc5ede13afa32193eccda"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/skin selenne/selenne blue eyes light.jpg",
+   "size": 81899,
+   "sha256": "c1abfa021957050355126d14481ecf203824012ddce52ce5b391266094d354e3",
+   "blob_sha": "1351b4bb83b237848fc9d00c468e9060147f349a"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/skin selenne/selenne blue eyes.jpg",
+   "size": 107754,
+   "sha256": "f4602e38b9dd65bea42bae5c8d27c3845c40c14e34d979966bb3171d498777d0",
+   "blob_sha": "45bcf6512ef3427feaed9931efc3fa26e443a20d"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/skin selenne/selenne spec.jpg",
+   "size": 266562,
+   "sha256": "0e448d1101cc19b00fd2b26ae242ae3f24433497b6d87005ec787cc1dfcca6ab",
+   "blob_sha": "da2a2ff04297b5085f4169322e0253bc81238fec"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/skin selenne/selenne-Body spec.jpg",
+   "size": 765513,
+   "sha256": "3940e81619815d72b616dcfd72b5a972dcfcbf08c4d2dadb9ab109039033f3b0",
+   "blob_sha": "053153e4c25fe0ba430d4dce7c912ee8743b70a9"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/skin selenne/selenne-Body-1.jpg",
+   "size": 660672,
+   "sha256": "fadac8dcf459bbf26fc0bc2ca41da86f95810c6ae04648a11365e0ff70f3860c",
+   "blob_sha": "c26d5d9612f99cab0261e6e0ea67e119e18f9393"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/skin selenne/selenne-Head-1.jpg",
+   "size": 221472,
+   "sha256": "945370d32621741551f06558fe7ad66b35520e31ddc80e9f299aab695cb0305d",
+   "blob_sha": "b8c3fc095b4fc76d3228a16a85eee498972a62a6"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/skin selenne/selenne_TransLash.jpg",
+   "size": 211685,
+   "sha256": "ff080492280b14554d01c02177b12dd05b306294d11eb95d2b6155e0587b47cf",
+   "blob_sha": "d27dd102ade7281108182ca6e11f80be3827e60b"
+  },
+  {
+   "path": "selene_src/Runtime/Textures/!01PC game Character/underworld/skin selenne/selenne_relief face.jpg",
+   "size": 1676998,
+   "sha256": "ac9fb4e02a8d8a530d6ae0f0c5f23d6f2b6ccaf773f50129ec6d1668b1abec24",
+   "blob_sha": "b9a01bbcd06404708e71039a56564dc45eed7077"
+  }
+ ]
+}

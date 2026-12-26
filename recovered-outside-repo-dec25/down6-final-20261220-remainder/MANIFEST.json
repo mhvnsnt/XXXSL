@@ -1,0 +1,1717 @@
+{
+ "batch": "down6_final_remainder_20261220 (all23, before, trial1-4, root, bouts logs/samples)",
+ "source": "down6_final_20261220 (remainder)",
+ "dest": "recovered-outside-repo-dec25/down6-final-20261220-remainder",
+ "file_count": 339,
+ "original_bytes": 15731945,
+ "zip_name": "down6_final_remainder_20261220.zip",
+ "zip_size": 15793517,
+ "zip_sha256": "6b48bbe25d96a706b22bad73f3eeff44a9a3278fbf8d8b1c1e0c692ed93b3c29",
+ "reassemble": "cat down6_final_remainder_20261220.zip.part* > down6_final_remainder_20261220.zip (pieces in numeric order); verify zip_sha256, then unzip",
+ "parts": [
+  {
+   "name": "down6_final_remainder_20261220.zip.part001",
+   "path": "/home/hatch/workspace/goals/gta-women-s-sports-league-mod/hidden_files/sweep_stage_down6_final_remainder_20261226/down6_final_remainder_20261220.zip.part001",
+   "size": 15793517,
+   "sha256": "6b48bbe25d96a706b22bad73f3eeff44a9a3278fbf8d8b1c1e0c692ed93b3c29",
+   "blob_sha": "872b73a79725336b48b27bcdcb0c70c9b00d7e8a"
+  }
+ ],
+ "files": [
+  {
+   "path": "down6_final_20261220/all23_metrics.txt",
+   "size": 5841,
+   "sha256": "5e22f1831236efd68ef0b8df9926712fd781e6a40d9bc3da21fb4e59c54a0830"
+  },
+  {
+   "path": "down6_final_20261220/all23_run.log",
+   "size": 13905,
+   "sha256": "20a1766a77d6c257aa644921dc7d82418f848edd4f066772c4b2360f6821e90b"
+  },
+  {
+   "path": "down6_final_20261220/gate_hairlock.log",
+   "size": 2329,
+   "sha256": "5836964a51250c8c566537b7d50a0518a04423675ee9b212c24b4a59b3ad6b2e"
+  },
+  {
+   "path": "down6_final_20261220/gate_universal.log",
+   "size": 5082,
+   "sha256": "4dbcb1b377e8bc37a09618d164ff567139aae256f8c08f644ac0658a27a5e488"
+  },
+  {
+   "path": "down6_final_20261220/make_sheets.py",
+   "size": 2122,
+   "sha256": "93996fb5b2ac76de64eb9aa7e3b31d459d13b43ad927396c427d48b2a05e7d2e"
+  },
+  {
+   "path": "down6_final_20261220/mercy_down_crop.png",
+   "size": 68319,
+   "sha256": "b8d0de692b5e92f9728016509ededb3f9182bce8d0cd3f04854c87ebc7037615"
+  },
+  {
+   "path": "down6_final_20261220/mercy_downb_crop.png",
+   "size": 67704,
+   "sha256": "444f7c9b1fb6c4605926d55f78523284feb2567708e6f2c485d8fea7ce3ce702"
+  },
+  {
+   "path": "down6_final_20261220/selene_down_crop.png",
+   "size": 48365,
+   "sha256": "8da0049762c600b6c1c53fe3f9538cbfa9690a6d271e98add7c44553b7f2e91d"
+  },
+  {
+   "path": "down6_final_20261220/selene_downb_crop.png",
+   "size": 55720,
+   "sha256": "bd229e0ef1cf06c587b65d866ea199fa811b2cbcce6acc4528861008a9e30e3d"
+  },
+  {
+   "path": "down6_final_20261220/all23/sheet_1_laura_karlach_cammy_tifa.png",
+   "size": 492221,
+   "sha256": "4d8ecef1feba0e93c63edf34f8f4b3b3e187e92a2151749b1b0ee3a9e302a8d4"
+  },
+  {
+   "path": "down6_final_20261220/all23/sheet_2_malevola_marisa_menat_mileena.png",
+   "size": 484153,
+   "sha256": "9362b4dfaa3a8fc9ea11d2b3ed87f6bee0440b19846b8cd04a3e54445a1decbf"
+  },
+  {
+   "path": "down6_final_20261220/all23/sheet_3_millie_shadowheart_sojourn_thrud.png",
+   "size": 464154,
+   "sha256": "a0b761702688d1fe4f05e2994e0755322ce1d4807dcf13441d8f664ca0551db6"
+  },
+  {
+   "path": "down6_final_20261220/all23/sheet_4_bayonetta_dimitrescu_esau_hsien_ko.png",
+   "size": 453239,
+   "sha256": "c64df9fd773d9baea9d14a43488e71e866a92c8f6987f3d3be28612a8164226e"
+  },
+  {
+   "path": "down6_final_20261220/all23/sheet_5_lara_lilith_master_raven_mercy.png",
+   "size": 800111,
+   "sha256": "b3db2ee3bd634ace6617770e659d68247acb764da804ecd6ba93f870df8eca7b"
+  },
+  {
+   "path": "down6_final_20261220/all23/sheet_6_selene_widowmaker_zarya.png",
+   "size": 294667,
+   "sha256": "1f4dde711e9c677895f602564f7ed0adc5d179fd0c201b9649b411f4696107b2"
+  },
+  {
+   "path": "down6_final_20261220/all23/sheet_guard.png",
+   "size": 649831,
+   "sha256": "5b6d9845557033897665fdf778cb4c39573f20aa37503c4c24677d56ebd7fc15"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/bayonetta.json",
+   "size": 3678,
+   "sha256": "87322bf43086257ef67e0383b1a7e205e0c6120a0dcd92e1b3f0b215f97d10b5"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/bayonetta_down_030.png",
+   "size": 33921,
+   "sha256": "220c0094e429469d01561a8691684013be99ccc176e591bdf417c69ffec24301"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/bayonetta_down_060.png",
+   "size": 33918,
+   "sha256": "946ba51e7500c2ceac2cb3e1237e91d4da48fe1a13cfe396d9d84a999b1f211f"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/bayonetta_down_120.png",
+   "size": 34237,
+   "sha256": "1009c7d8a9483ac7d554bcfa90d4053651537987f82ac4989e0b5ea7d16d116b"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/bayonetta_down_180.png",
+   "size": 34107,
+   "sha256": "0ec147464b4e3ee9d7787465cfcaa961d91f2615db3889408da1bb523230ab1c"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/bayonetta_down_end_b.png",
+   "size": 38327,
+   "sha256": "9e80f9d44ac38ad058d187409aee585754c7a716fbccfd56f989056d79ef8162"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/bayonetta_getup_end.png",
+   "size": 41295,
+   "sha256": "63219ca8dc399a58f6c2615f93fbd327a1274b10dc4cabe9f905ae1a48cf7389"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/bayonetta_guard.png",
+   "size": 41660,
+   "sha256": "5ffc18aaf810bbae7c09aa72ccf45bb628b27bcaac578e8f552b6ae5bab8b745"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/bayonetta_kd_end.png",
+   "size": 32268,
+   "sha256": "42c3cf4c5a376701ee3efb81ad118b1aaae8e42f442e9d215d51e52fa9af8290"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/cammy.json",
+   "size": 2694,
+   "sha256": "ca4b930fd73c0a787263633f35b9f410e4d3c4e465707c5a04a5dad2578b37f5"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/cammy_down_030.png",
+   "size": 26485,
+   "sha256": "8d56029d79fa73048fff03401b225e105b0ae0648679f8b32047e066d2621508"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/cammy_down_060.png",
+   "size": 26248,
+   "sha256": "f9be47746b39d608c77f27f57d84cf4cdc8951b65c78fac8f4d4a1a75d5d7337"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/cammy_down_120.png",
+   "size": 26168,
+   "sha256": "1090f4e5d5c69683aebac70469a8e1e26541dc8d2fd8d6e506bba056cc59b009"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/cammy_down_180.png",
+   "size": 26229,
+   "sha256": "a5a074945cc7a4d95eccc6565d2e9c813aeeeb909b392ef6028c806c0a5311ad"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/cammy_down_end_b.png",
+   "size": 34608,
+   "sha256": "7674e6e501bebb4462dd61ddc302ab259e5159912f9d1a073d20663c0b600f92"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/cammy_getup_end.png",
+   "size": 40292,
+   "sha256": "cbd6859f1a9301a7fe34990d8746c0173c817560c2b7638384ed10df0e0a8849"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/cammy_guard.png",
+   "size": 39360,
+   "sha256": "89f208ea5b6c7dca3fa937a8966458100f8aa5d8daf6f08b342064aa9d267ae7"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/cammy_kd_end.png",
+   "size": 29643,
+   "sha256": "3bb043e4abbf0f41372aca9421f8e2fcc23383bedabbb4736974aeb9131d2b21"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/dimitrescu.json",
+   "size": 3667,
+   "sha256": "b2913139c3f18080e6cdf3f3b006f2094a76a64862c4bef83c606bca6b179591"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/dimitrescu_down_030.png",
+   "size": 36836,
+   "sha256": "63daea79cd21480177c5886d05178f4e17c1605221c94e6457fc32c49635efbc"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/dimitrescu_down_060.png",
+   "size": 37302,
+   "sha256": "696f90ee683a0f4e3873095a72bd491332743a64bf255822124689d6a82e487b"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/dimitrescu_down_120.png",
+   "size": 37010,
+   "sha256": "33d2b973a403c02a193adbb236d43ac2422aa6ca78ce193bd5356b2ffd5d8b1f"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/dimitrescu_down_180.png",
+   "size": 36859,
+   "sha256": "dff644dbfdf4fb1cf61450841377a9aab9f160796a1685b440128e7e2600b941"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/dimitrescu_down_end_b.png",
+   "size": 38529,
+   "sha256": "86c707f7351001c4d37e0a06c746dd5276d7257816508fb45ff7e90b4af99317"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/dimitrescu_getup_end.png",
+   "size": 37133,
+   "sha256": "b7c0c9772df1af1f6acafb80f3872319205a60524f259d70e996fcf8f4a489e6"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/dimitrescu_guard.png",
+   "size": 40345,
+   "sha256": "26d178c3a759d341ffced4f8d8d3db047e6efaed505181c903bc54a705bc84fd"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/dimitrescu_kd_end.png",
+   "size": 35189,
+   "sha256": "b6ced79dcc74f607645f33a3d8ded174e8e2ca014975c48797d1a798cc047267"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/esau.json",
+   "size": 2667,
+   "sha256": "c6574da8aca77bcda80780e38a98bb1c6817c7d60c76e9dc7c0ed9f54c8ee84f"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/esau_down_030.png",
+   "size": 21209,
+   "sha256": "9586ad27e0c84bddb6aa5fa0ad736cf36ee0d2b6ed02d7395b681ebe21875960"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/esau_down_060.png",
+   "size": 21110,
+   "sha256": "cad07d0501f453950db3f4f791ded0c9f2fe840659e68e4712c97ddcc1e3b6e1"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/esau_down_120.png",
+   "size": 21040,
+   "sha256": "843a1c0ec4091d7990d30fcdd2a1872b595abd1ae84e51e0236b174c38e3c5f6"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/esau_down_180.png",
+   "size": 21074,
+   "sha256": "2a5c26f072105547eebdd87a539f8ceacebba79fc9f4270a1015187f5f584781"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/esau_down_end_b.png",
+   "size": 28209,
+   "sha256": "2049e59a818ea23076dcf05e0c028cecb22d66296ad7013fba0a87cd12699432"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/esau_getup_end.png",
+   "size": 26536,
+   "sha256": "f1c9db614a88883aefee12ba58677bc87ce12ef96fbec9479e0bd368a0cd7a55"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/esau_guard.png",
+   "size": 27653,
+   "sha256": "016a222206e8acba4332c143b3e9f4950823da0d7bc3ab68cbc56a5e0e605106"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/esau_kd_end.png",
+   "size": 19894,
+   "sha256": "cb7350788e61f32fadd0542ec3ddea59c9d03b7ec5be1b0f0b13dc3721491dc0"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/hsien_ko.json",
+   "size": 2816,
+   "sha256": "26dec4eefb0f7c7e689377eb710411f2ee93b68f40de6a508a96cf85c785e12f"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/hsien_ko_down_030.png",
+   "size": 25382,
+   "sha256": "3a3fd76aeb38046d3200acf02d53260fbc68770f537ee25eb56984b806f767b5"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/hsien_ko_down_060.png",
+   "size": 24806,
+   "sha256": "938db0aaade119016f7969536312d92da61f1f704643ca2a417949236043bcef"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/hsien_ko_down_120.png",
+   "size": 25189,
+   "sha256": "a857aafd9d420ca5b6db26cb4f73758ca0a01a8eca29a12e534accc04bbf0515"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/hsien_ko_down_180.png",
+   "size": 24863,
+   "sha256": "4f2fdb988cb7702d65842dbc0d8e9917fcd04dd39fc60e8c4a4b2eb9d03b7db5"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/hsien_ko_down_end_b.png",
+   "size": 34924,
+   "sha256": "fd3b6ff890f56cca8f21bc7c6d8d3344ceccedb5d2c7690ff56b7f9c1720dbd6"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/hsien_ko_getup_end.png",
+   "size": 39371,
+   "sha256": "0418d4477cb9c2a6769c19ee1dbc6abca9e4d20001c5a603fd2ab9c684fc5101"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/hsien_ko_guard.png",
+   "size": 41685,
+   "sha256": "c805ebd3c3bf84b87092bc39687c0128628ab920fd85222bcf0665d75864ff0d"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/hsien_ko_kd_end.png",
+   "size": 24193,
+   "sha256": "936d4950d37da85f5c8b6026b165bf95d5af5c02e4db0d744e62167c8dcda49f"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/karlach.json",
+   "size": 3324,
+   "sha256": "50fc2e6d98bc7897a7db739ceb21166692b1ec0090a4d463ccf6484b42234821"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/karlach_down_030.png",
+   "size": 40132,
+   "sha256": "eb733f105aa7aa208d86e4a14362da8f837f58b2a12fc0e2e8bf3c6ba83bbd6c"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/karlach_down_060.png",
+   "size": 40203,
+   "sha256": "6a2065d6b7b1bf3482f62b56770f6ddbcdc41555803e6cda553b70579179d41a"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/karlach_down_120.png",
+   "size": 40575,
+   "sha256": "4b73583166ae0a9ea0269e4a90d6ac3b85ac8e42fd93271b5edc4b75399dbcd4"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/karlach_down_180.png",
+   "size": 39913,
+   "sha256": "c757463110efe40824e63e4181972a85ef8b2635aa4465d99d50034526fa6c0f"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/karlach_down_end_b.png",
+   "size": 46522,
+   "sha256": "6f5e71d5fcfd04257433ba70b926247d0dd03d6c06705ce5e62be0ba53e2f384"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/karlach_getup_end.png",
+   "size": 50997,
+   "sha256": "39b1b380a289944914f8fa00dad5c9844c2114c367c3c72cf37549801c6662f9"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/karlach_guard.png",
+   "size": 52229,
+   "sha256": "288c4d6bb5b5fafc179b8b2db19913d1fcd5cf34a5d5bea2c8d0c961fb1c1da6"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/karlach_kd_end.png",
+   "size": 37590,
+   "sha256": "edff7210b1135aa1c2372beb5fda8a74d519b264522100806a8b44090782a512"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/lara.json",
+   "size": 3719,
+   "sha256": "5618c3246bf1a17659a3fbadc11b59f4e9e120edf403e078f8c322b1cb961e90"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/lara_down_030.png",
+   "size": 35369,
+   "sha256": "eb344b736db5da225ca6370e450bc4bf80f12a7ba710bbd9db7b5f25a4f2a255"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/lara_down_060.png",
+   "size": 35471,
+   "sha256": "9e09e2b857441bc522c1f3c3d2e245262941a42ac0def5e80bbb4bbf70f37bc2"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/lara_down_120.png",
+   "size": 35284,
+   "sha256": "e111a2c87b1e9ac2862e2c05357fd92dc812bc1abdab4c8018c7d9f63b37f96c"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/lara_down_180.png",
+   "size": 35281,
+   "sha256": "00ecfbb4adb0ab3d4b0186ff94eefafc83639250952180b34057a2b1d9c3424f"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/lara_down_end_b.png",
+   "size": 38956,
+   "sha256": "16cf5c75d424414a78f35a0ddb2f5f7f5fee613d480c6226ef5950c5533bfaf8"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/lara_getup_end.png",
+   "size": 42860,
+   "sha256": "94ad0ade1f20851619be60e597d575857b8ce81d918dad08b3a04c4e5a725226"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/lara_guard.png",
+   "size": 42388,
+   "sha256": "a01ee3b950cdafd58f1795e8a87d46700627683d4ecaae2ab0cb2ab284acc17b"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/lara_kd_end.png",
+   "size": 33759,
+   "sha256": "b12c443d2f38bd1c6c198e97d3b8bda68744c6f24eaf071fdd470ce63c7afca4"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/laura.json",
+   "size": 2686,
+   "sha256": "3a09ff1e3e4dc971a0949612ed9dc5493901f6de22a5b3e5a03a653051951d23"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/laura_down_030.png",
+   "size": 22340,
+   "sha256": "9bdb2475c6c4f04f7d71dd3ad385ce3c5e452a1eb244fa3cc1d281f3433328af"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/laura_down_060.png",
+   "size": 22335,
+   "sha256": "4a50807df054507441acdd6df962099ac8746b5e4e4edd6d9c721f9af00f74e4"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/laura_down_120.png",
+   "size": 22486,
+   "sha256": "e3560b926b724be738615f66b63a4cf7d9f021c6b79683c81d39c06a96b47619"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/laura_down_180.png",
+   "size": 22471,
+   "sha256": "339f145b72d6ceb4eb123a1a3fce6eb48daf125ab1266f0711b79c8b9c9b0adb"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/laura_down_end_b.png",
+   "size": 27709,
+   "sha256": "7e0e334e23ed68e34590497c6e5e1ee02ecae1598cd38b2af0390b118de6b9fd"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/laura_getup_end.png",
+   "size": 33388,
+   "sha256": "94004fb1a5eb7fda07a38d1d034240b34af54d1916b1fac71949dbe992bd211c"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/laura_guard.png",
+   "size": 33115,
+   "sha256": "d54133bd69ba42991765c341f5a826d5d16638b5c560895f5da974e4b9f2f78e"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/laura_kd_end.png",
+   "size": 29142,
+   "sha256": "ab45d6de91e0567240ac0eef184d6f972d57b34aafe44f8713ae8fa2fca31002"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/lilith.json",
+   "size": 3757,
+   "sha256": "17364d6bbe322d24b79c00cc9fd6553033388c1a52ce901a51afea933b9b31c4"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/lilith_down_030.png",
+   "size": 176999,
+   "sha256": "417f7611a6732dd5a7fbd109b9075724f9e381fe22dcceb07eab2909c914eef8"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/lilith_down_060.png",
+   "size": 139879,
+   "sha256": "b10477f5453135c5ce9977feb1ebcbff355b4e744227aa7c3f1cde55b0eff577"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/lilith_down_120.png",
+   "size": 144941,
+   "sha256": "3f0670b3c0dcf924757d624aaa052154d7183ee4e5ddf7d5cbc75a3c0a5acefb"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/lilith_down_180.png",
+   "size": 128555,
+   "sha256": "9263de48a012803833ab086653f7b05eb8209a4550db1772e0d4caeee673b0ab"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/lilith_down_end_b.png",
+   "size": 237573,
+   "sha256": "bb1a4418960fa05b2569927db7c50b9a31a0bb2addf3959891e29130f8fb1c81"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/lilith_getup_end.png",
+   "size": 65803,
+   "sha256": "817f0c18a393f10901d570242439a2c390fe537b7ec251215f862953ccae7236"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/lilith_guard.png",
+   "size": 76176,
+   "sha256": "b7a74a1f4636f1c7fde75cb89d1f8c86612dd35132c3449668621623d057376d"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/lilith_kd_end.png",
+   "size": 44069,
+   "sha256": "82008ba3baef3d2f1021aa60d284de67f0cff395a27e5ecffed690e193af7698"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/malevola.json",
+   "size": 2700,
+   "sha256": "14cf20807e2fa54947a4114efc033b3ab0737783f620ec364307f2ed406d5790"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/malevola_down_030.png",
+   "size": 25882,
+   "sha256": "693411f3e3fa463cc883312f455cddce7bdcaa36b6bb3cfd3ead918d0644a819"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/malevola_down_060.png",
+   "size": 27672,
+   "sha256": "a4e2fcf8d2e462f440a2842c1ceabb6456df64624ca8cd415c15a27da2ef22c2"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/malevola_down_120.png",
+   "size": 27428,
+   "sha256": "e44b3aafb5972dd2562fa9f6c32c5fa7ca282d94f0ec783539bd97d1de12c430"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/malevola_down_180.png",
+   "size": 27403,
+   "sha256": "7890afa02e4faea182a0974595d236e599ccc47d43f476c8b116ba90fc572488"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/malevola_down_end_b.png",
+   "size": 34730,
+   "sha256": "eaf723b4098e50d0d6fd63c6a8f1f1d34857aabec93d5eba66d3380bd4e76b1d"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/malevola_getup_end.png",
+   "size": 31223,
+   "sha256": "8d33560ff858c53ebbecf9ee67b99a48a9a7587770bacaad33e51696e8b88f1a"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/malevola_guard.png",
+   "size": 31059,
+   "sha256": "a5c8a1b30b1ee097c00d02c398c36e5ba815891a320a90df29134d05614f33ac"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/malevola_kd_end.png",
+   "size": 25659,
+   "sha256": "8eabb27232a482cc47d55b6fd86b0376e3afe765a082a31aa7bf69543b3cf2e6"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/marisa.json",
+   "size": 3634,
+   "sha256": "9a5fdbc97b9bf0179d4e18da1c081bc078d557beca1fd28ca9d04a4a4a445aa4"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/marisa_down_030.png",
+   "size": 37321,
+   "sha256": "fcbf86f3c8888e451980e84c9eb7703af76bc8a21799f66767715123b372ac58"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/marisa_down_060.png",
+   "size": 37056,
+   "sha256": "e3504a7d834b0c65a3e34b400459a697b7bad2fbc284d2bcbb1e4d51556fec90"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/marisa_down_120.png",
+   "size": 37066,
+   "sha256": "f9ec9ea4afffbf31a43ba3716a8debc601d260625646d7b320ba5ee843565530"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/marisa_down_180.png",
+   "size": 36425,
+   "sha256": "b55b7f212192ace212cb515c32a4458ecd81af0574ba4e51330dd455b833fd1e"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/marisa_down_end_b.png",
+   "size": 42534,
+   "sha256": "6750b609556ed247d2df7a90b92e96ab01c306a6e31a359373755de8a51e749f"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/marisa_getup_end.png",
+   "size": 47584,
+   "sha256": "2fc8f616614f0283d7a0840db725c52a1fbde5c4b60775fa35ee7ae2a28b6d47"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/marisa_guard.png",
+   "size": 42830,
+   "sha256": "ac4aba0b6f4ba0fe17a91dfea61596e6e72b7589eddfff1fbaa13a170bd97859"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/marisa_kd_end.png",
+   "size": 35775,
+   "sha256": "8e687baf4fb3c1f59dc3868e6572a45584bfb5e8d971e921f666895b696dc2a9"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/master_raven.json",
+   "size": 2686,
+   "sha256": "22a825d195e8fcc7dad3767b10278b4294c67081a6f83312972a4990c4a33295"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/master_raven_down_030.png",
+   "size": 36108,
+   "sha256": "c373f38a3a10904542b34e677d300102c174b42b2c864ff158f4c1d1d543e515"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/master_raven_down_060.png",
+   "size": 35817,
+   "sha256": "64d47ecab842b0e8dc6b31b79394d3a4d89fe89d931db4f823e87a897eabf76d"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/master_raven_down_120.png",
+   "size": 36019,
+   "sha256": "53efbaa5e783b1ad888849140eaff03b4f6cb8208f579fd62c6c9359cbe576a2"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/master_raven_down_180.png",
+   "size": 35854,
+   "sha256": "c2b98ab84349d1b16c5db979ead982d0980b19a2368ddfb52e37e75a887d3a2f"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/master_raven_down_end_b.png",
+   "size": 38943,
+   "sha256": "0d70a0e7c055e78c3e4ddd4f3a43bed99c09add05e5a7d923b24677c2c335fb2"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/master_raven_getup_end.png",
+   "size": 44213,
+   "sha256": "323ac9a852f2ca793f075d998399d47857b60e9c74cf416882824ed35651121f"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/master_raven_guard.png",
+   "size": 44162,
+   "sha256": "0225abc44d818dbb4ce2fb1b3b6dee598a2e3775cbdb4a93778c03e0fa911e02"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/master_raven_kd_end.png",
+   "size": 30656,
+   "sha256": "e95cc6ec7562fd02d8c2374a95bf2e536be4c5959eb9a1e2bfd4dfa68fe21702"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/menat.json",
+   "size": 4271,
+   "sha256": "e2aac176c2da71b4adeda462fce3c59f43fdcc90d99afc51fde3337b5c63d00b"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/menat_down_030.png",
+   "size": 32066,
+   "sha256": "6545d0566f16a3d8240a43a34a9a1a7e111b9ec03af4199f8b7041a3a1394ee8"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/menat_down_060.png",
+   "size": 32810,
+   "sha256": "42e8a051cc40036542922a8f74e85b188fcc8106f524d6aebb672d36bc3c3903"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/menat_down_120.png",
+   "size": 33411,
+   "sha256": "bb2985117efd3968832674505698a4d7d25434b61253ab746833bd6e6b994c54"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/menat_down_180.png",
+   "size": 33679,
+   "sha256": "40af9c6a5b0e8087950712db992290898f5573311c3d60427debf056d3c506eb"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/menat_down_end_b.png",
+   "size": 36584,
+   "sha256": "dc2f7629c759247e7e9dc6869cf7b13698eaeaf3d44cb107429fce03ef7e2086"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/menat_getup_end.png",
+   "size": 42510,
+   "sha256": "cb95bc0e630a6094f2f221b51b28910cc737179ad2db10df08f44d51d3b6bd6b"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/menat_guard.png",
+   "size": 47497,
+   "sha256": "093f12035bd1c1520987d84d9044e5e4b38207b7bf74bd8c05d08e850ebfbe86"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/menat_kd_end.png",
+   "size": 30089,
+   "sha256": "e71c4b9ccd183ce9035d7bba1f145e2d5f50075cf41461e3aae9213822f0da35"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/mercy.json",
+   "size": 3565,
+   "sha256": "9af3b9a136b4bcd87545d018ab43fd4ff040ddc217eaaed3a53e3147b388337b"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/mercy_down_030.png",
+   "size": 25642,
+   "sha256": "2625dd79a4cf079996c9adb3ff4e7896ba9bb8124c8409757770ac70f0175303"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/mercy_down_060.png",
+   "size": 26209,
+   "sha256": "de52cbf010a09861c2592e530426987f07f217ab7d9c25ce19fcc936a9e6ac39"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/mercy_down_120.png",
+   "size": 25495,
+   "sha256": "1bcd227153bc9efc8fc9c2e681cfe9cd96bfd0fee1200573f1be1826e33a0413"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/mercy_down_180.png",
+   "size": 26058,
+   "sha256": "21c6cb7a190ac1524bd7b9bd6678d1e1ab3241e9bf2e11d8276bc127458d7404"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/mercy_down_end_b.png",
+   "size": 28508,
+   "sha256": "4e3c7d6b44bdc045511f0c9951974335b21f4fe0b6bad6fc5178743ddb440b70"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/mercy_getup_end.png",
+   "size": 30570,
+   "sha256": "6ab9ae408da991142487ff104de4c9e51dc337da87965694d0871b43b0ac73ff"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/mercy_guard.png",
+   "size": 33893,
+   "sha256": "c0fd857c21d4021943030634bcfaaebdab22914d680bb8b09f107183c6b51be4"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/mercy_kd_end.png",
+   "size": 27055,
+   "sha256": "8a4c5365642ce4f42790997cb81dac0a383d9ac87e7df0534ec0d106fa07702b"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/mileena.json",
+   "size": 4431,
+   "sha256": "2ba3c9eb0bb97f84d0284875188dd87dfd25ed2a3b49ac5205b38466650b8b84"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/mileena_down_030.png",
+   "size": 23411,
+   "sha256": "4c093c2ae9b04d47701e6a4ca265cbe9e3a824874ba10febf8e4a0525ace5cc3"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/mileena_down_060.png",
+   "size": 23091,
+   "sha256": "9995c53c9e35072b0f8f1651a2cd793bd6e85789233a018b862f90c51ee38265"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/mileena_down_120.png",
+   "size": 23079,
+   "sha256": "02a68ba0fb1e703aa333cfccd99dff4f9f9f424c27eea4590b4e26e5904ad364"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/mileena_down_180.png",
+   "size": 23104,
+   "sha256": "950ce558ceca29eecb213419b376fbaae0cd7cb78bc059226d24e26b49b91e39"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/mileena_down_end_b.png",
+   "size": 31378,
+   "sha256": "71b4699c611de8b7e8b2c2fb57d58b0dfba8a9c460b5171b38b81a430054be7a"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/mileena_getup_end.png",
+   "size": 34990,
+   "sha256": "8056fd08b7e7d01e08bafb584bef9359c16ea7801fdfc788263292ab008b9a36"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/mileena_guard.png",
+   "size": 36181,
+   "sha256": "99e0bc0fb6880f6ba8b8fab84f4b4a9a2e3260598d1f93b53bdfabb7540d8714"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/mileena_kd_end.png",
+   "size": 28579,
+   "sha256": "a7823b5cb264dab232f004e219e9df9d0ea0385811c8990e3e2e41fc4e33d07e"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/millie.json",
+   "size": 3943,
+   "sha256": "40315b0ebb69fc4833934e3421836f427f057095d444c87b69851bf6a457bd47"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/millie_down_030.png",
+   "size": 28808,
+   "sha256": "f391f3cf0f38b26b814d2bcd40a5fbf0d186b57f85cf9b5b7259193d7981287a"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/millie_down_060.png",
+   "size": 28104,
+   "sha256": "df2b209aa26cf7023ee3ee325d361acf43b887e7ea6f1712b917334b5855d93f"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/millie_down_120.png",
+   "size": 27774,
+   "sha256": "c6d0b2d06be23dea0b5ead368ecf8bb7be7ad68f45a0e102cee2db0335f64850"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/millie_down_180.png",
+   "size": 27415,
+   "sha256": "97dc8d576ca014b6f47938305b46ac6a52416c2d44fe8b3d47b3c6bd46729243"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/millie_down_end_b.png",
+   "size": 32794,
+   "sha256": "d7e8ad1269725762bdd67e4591c21ce8bad722a3260bc6f5868e3aa7bf14ccab"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/millie_getup_end.png",
+   "size": 34132,
+   "sha256": "b8a42891ccb5eacc67480b15482f8afdb179fc168c035dcddbada84989bceddf"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/millie_guard.png",
+   "size": 35551,
+   "sha256": "45d13054566c68a6dbb4f321a32d746a6494b8872f4e6b53270260c39a8f9c35"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/millie_kd_end.png",
+   "size": 26290,
+   "sha256": "3c51bb7be0a97dcaccba1c04c775745b0865d971b744e2f2a1022722d12b8e20"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/selene.json",
+   "size": 2501,
+   "sha256": "53abc4fc77a02346b6cc37255f7683a144d458b314febae59e02284c2c2961d4"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/selene_down_030.png",
+   "size": 24742,
+   "sha256": "79e1f8356497db46774d2c9da993a3c6bcc7994812e1849d852a3089d994daa2"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/selene_down_060.png",
+   "size": 25329,
+   "sha256": "5d084e1242150bba30edd94e4125520340eeaa9c561c7b73c7b597ed6cf5e2d3"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/selene_down_120.png",
+   "size": 25715,
+   "sha256": "f00ddf4eed8c1939e52cfa6350a9f8785b92ba7b9ea65962ca58584f9179eaf7"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/selene_down_180.png",
+   "size": 25630,
+   "sha256": "0cd978b01e21d6fb5c62d4b9e8417136cb19da3e3251f7c0b22bc45ee39160c0"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/selene_down_end_b.png",
+   "size": 29447,
+   "sha256": "0d1324f76400979561982e32dbf6cc54ac7ee7db16d5a27a02d4835acc9fa5d3"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/selene_getup_end.png",
+   "size": 31804,
+   "sha256": "71d36404aae4e34a51b3a6a92dc73b473c635b4f7ac861515454b2d66dc18a42"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/selene_guard.png",
+   "size": 33357,
+   "sha256": "27e1164d4a152cb78f2b399c3bd2bb0d57ebb06bac55a4b6b4d6647317ecf8b4"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/selene_kd_end.png",
+   "size": 20956,
+   "sha256": "6b082ca1e34ef87e7defa524730945f320ccfb5c5b45b3dcb425a9e63c7d6512"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/shadowheart.json",
+   "size": 3732,
+   "sha256": "1ab6a1a7c2855678f90dd0886f67040ceca528c8ac891d74362b91f91fc64cad"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/shadowheart_down_030.png",
+   "size": 31381,
+   "sha256": "8fca73987952e5e7d23665ed65c8fe5a6596529e8726e50d1c1a47c2f3780796"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/shadowheart_down_060.png",
+   "size": 31455,
+   "sha256": "a28638106cb44c5a2d4553d6788a9cd55d463d749bfc63505c56b009f23ca987"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/shadowheart_down_120.png",
+   "size": 30910,
+   "sha256": "cbe668cd2f51afe74b6590d9e795f8ac727e4978ecee7a54f636400939049529"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/shadowheart_down_180.png",
+   "size": 31578,
+   "sha256": "567807f5da82ac5847d68ed0948ee0e30ea514504a544d68b15c3decc296696a"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/shadowheart_down_end_b.png",
+   "size": 36611,
+   "sha256": "9723c1f8df8f1f04ea8cd4c6688c3ba967b6d7e63ce15d0b268e5d6a7b3b3543"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/shadowheart_getup_end.png",
+   "size": 40019,
+   "sha256": "fa8548bec16c312c5e6b25cd186803c6e5a117766687963b4e1a84f4cb5a00b2"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/shadowheart_guard.png",
+   "size": 40426,
+   "sha256": "8757563d82fa9b2ab3f03c25d35997a1730eb2ba32e74daab174ebce712f3e58"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/shadowheart_kd_end.png",
+   "size": 30272,
+   "sha256": "a9fd75d6607999db18519a01aeb459b0f94ca5cc344bc4edf2324e4be83113d0"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/sojourn.json",
+   "size": 4065,
+   "sha256": "81289db47f89d32e6c25b444acaf02faa769f29f011af236f9c9b48683ec027e"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/sojourn_down_030.png",
+   "size": 30828,
+   "sha256": "1d73bdd87858cff7466956d9147c6d9124aaef491a69ce25e9750faf565cd4e1"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/sojourn_down_060.png",
+   "size": 30866,
+   "sha256": "d7c44c962499062f78fd02945b8c697c6350e411160a4a0c18f8e0a0e166ac88"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/sojourn_down_120.png",
+   "size": 30817,
+   "sha256": "47e7b59da665b9f2b212770c00f09a970159f92592e751dc2657f8f1ada3f55d"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/sojourn_down_180.png",
+   "size": 30874,
+   "sha256": "21f1e31641e948c5f814791ef16799e8d6a8437e28afafc56e3a6b8eaf3dcb30"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/sojourn_down_end_b.png",
+   "size": 35476,
+   "sha256": "72a55cc6298f6f86a672a7f6b5aae8b0e1c516b76924df368f00d047cf9bb015"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/sojourn_getup_end.png",
+   "size": 28978,
+   "sha256": "c5a2acda2169377b5541a2138af23caa40bd123f353c1c4b9c965cc04d2ae67d"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/sojourn_guard.png",
+   "size": 29765,
+   "sha256": "73d335baea23decb8a7b09e688b1e20ac07c164ea1d4d037c15df695062f60d3"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/sojourn_kd_end.png",
+   "size": 27653,
+   "sha256": "5063c93f4b33bd0c1fca8b87ceb6eab56735a2818cb5e9e5fbbeb4beac5525a4"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/thrud.json",
+   "size": 3806,
+   "sha256": "4cf5dbca27a9849fc22672ed25119d58982886f8d80660ef97fd6ee68375ae67"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/thrud_down_030.png",
+   "size": 32994,
+   "sha256": "862cb0c3fe74d313110b5dc7cf2e466dda373edb59efec671def190d98e42010"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/thrud_down_060.png",
+   "size": 32318,
+   "sha256": "0d5630aff76b2f80f6e0873455a1d1570a7b1acc88b59b66260a81dd6fca5318"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/thrud_down_120.png",
+   "size": 32604,
+   "sha256": "751b84505cc1a3287fe235aaf8296804b41826bc10c3fc8150e8a0b04a1a2963"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/thrud_down_180.png",
+   "size": 32819,
+   "sha256": "5bcd8f94747f00722c99f1eae166cc2ca3481afab059ed79b2f03ab427968c54"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/thrud_down_end_b.png",
+   "size": 37535,
+   "sha256": "b0bd541391636975afa1e28f892e57158a9e986be7f08b632867fb5c9d2bc15b"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/thrud_getup_end.png",
+   "size": 40374,
+   "sha256": "a1130de98251a7ba50e19bf8f0a239dab6498def2a8408d532347af9a0f28cf4"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/thrud_guard.png",
+   "size": 42495,
+   "sha256": "e8c405e11b47f8c39243573671fa883b296b62d6441be6ae5b705e016bff8747"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/thrud_kd_end.png",
+   "size": 30760,
+   "sha256": "f623398e40e7cb09550c83fb796b6d1f99f3a1ef3fe2623e8fab7af0b90baf89"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/tifa.json",
+   "size": 3663,
+   "sha256": "464b69ecd4473a50b0efb5de735b8d32ea640f447dc5bdd23fdbaf8f82971d9a"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/tifa_down_030.png",
+   "size": 33195,
+   "sha256": "bd665d999abcaba5df25294b2de7f05baa9615276600daff4716b68f75af88c6"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/tifa_down_060.png",
+   "size": 33351,
+   "sha256": "a75457a4e9242faf2352490e14a10bbc6ea398b904ad466b3dc1062738bc001c"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/tifa_down_120.png",
+   "size": 33461,
+   "sha256": "743e5ea10662d33356b680b2189d935baed4aeceb97936d65bd67074b192407a"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/tifa_down_180.png",
+   "size": 33333,
+   "sha256": "1cad0d1ee578f94775222b557ff3d6707e3870c2849a62338978ae93ea1e6186"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/tifa_down_end_b.png",
+   "size": 35789,
+   "sha256": "88c940cba8cc0106bcd8e89579e7e73ac5a0f55ce518c8de11b6805e5e45c9ce"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/tifa_getup_end.png",
+   "size": 37034,
+   "sha256": "ee9ab16ee76012e816ed201ae47ae5d4a9f67188adb89d8862a8a92ba293cbd5"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/tifa_guard.png",
+   "size": 36091,
+   "sha256": "daf2ed8d1521818710d7213b2826b58bb87f74b0d70e28f7f75d492ede06f827"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/tifa_kd_end.png",
+   "size": 29232,
+   "sha256": "9969faf54c0b0e8350f1b386295bedb8e7a5c1b036f4d9236e34236a2bad75dd"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/widowmaker.json",
+   "size": 3560,
+   "sha256": "44af8ab7cc8bac9b452c83abf858e6d5b3c4b819e7a911742295664181182b44"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/widowmaker_down_030.png",
+   "size": 24814,
+   "sha256": "5bb1c6cc200ce3a73884f98b8b043186bcf227d79145bedc4bc461b948ccaeac"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/widowmaker_down_060.png",
+   "size": 25031,
+   "sha256": "3ba2c03f6fcc2b2b7129dea9fcc5fcf9c015438e4ec1074599d4f67a8c289a82"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/widowmaker_down_120.png",
+   "size": 24701,
+   "sha256": "e90631f227ba23c1a9e27a6889d7ec3c5b382919127cfa63c7614e0581ac2817"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/widowmaker_down_180.png",
+   "size": 24905,
+   "sha256": "3b3958cf8c6a5b7f4ed9d97b4f5fc939b6a84f2cc317cbb1ab428d4ce9d11a2c"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/widowmaker_down_end_b.png",
+   "size": 28325,
+   "sha256": "44588e75ee53b3f8344875448ff7d2a1233396b6ddbf23410854df8bfd3fe737"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/widowmaker_getup_end.png",
+   "size": 29643,
+   "sha256": "178ce77a57fb489bcc4ed03af9234944f03c0d22ccf270c4027fc3f42b211004"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/widowmaker_guard.png",
+   "size": 33057,
+   "sha256": "4c67d4465634221ad3522896baf5b73aaea54944131193e2c2c901be461f428c"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/widowmaker_kd_end.png",
+   "size": 26151,
+   "sha256": "e2e4421be58588150465dcb906ee8921797acc8ddbe7ccfad1cd1b8be7978703"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/zarya.json",
+   "size": 4068,
+   "sha256": "fbfe6c2f10e8f3bdad798f9513b1e29a38aa34a15963c3048fbb68c85bad245c"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/zarya_down_030.png",
+   "size": 28725,
+   "sha256": "026b952d1efdd43845ea6a1066e0ac82d811804d5271869ab19d067e456c29bf"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/zarya_down_060.png",
+   "size": 29785,
+   "sha256": "6bc0f1223ff78eaa08af721766e7892dbb5862e026eefceb756b39e9d723116f"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/zarya_down_120.png",
+   "size": 29501,
+   "sha256": "20874d9c4d5f8d376bfb84e67ed26d7fec489d633065553b6bee3620b8c4b1c4"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/zarya_down_180.png",
+   "size": 29039,
+   "sha256": "db42a49db54935f3bf0a84a24a7a866a95e71bb0713101087ce70767eebd503c"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/zarya_down_end_b.png",
+   "size": 33157,
+   "sha256": "62bafb94792f94f7693a852b6ab6b9c1f4b41b60540f0db138ec07d4a20b8b91"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/zarya_getup_end.png",
+   "size": 32850,
+   "sha256": "ed1c8c3c1cf3d7a851acf505a5053875218ee82cfbc7feb505bf4b0c3cb0e05b"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/zarya_guard.png",
+   "size": 36066,
+   "sha256": "688992005b7c77c90b496a29113268aa34b7597985b3f1f70719a7706a9837d4"
+  },
+  {
+   "path": "down6_final_20261220/all23/captures/zarya_kd_end.png",
+   "size": 30685,
+   "sha256": "89b061de31bfea837169fd1a9cf94956cf70ff724f55c07c910e53fcb219b4cc"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/bayonetta.log",
+   "size": 6954,
+   "sha256": "0d0d2877980cec2f68ab91d444faba4fe3e4b1a7828dd01abee5a163a0df4a35"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/cammy.log",
+   "size": 16550,
+   "sha256": "a2beef92210235dd17d9b20085a7823e1e2196d7166633fd253a08c95c6f3e1b"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/dimitrescu.log",
+   "size": 6966,
+   "sha256": "ac225d915f7554c7fa6b6fbddd6c09b17aea95abe32e58acd1e8699c8e62da7f"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/esau.log",
+   "size": 5798,
+   "sha256": "edc7404cb1cfb9fca6b7e5103b3fa08a79395b4416264c04520f1acc3c022afe"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/hsien_ko.log",
+   "size": 5982,
+   "sha256": "0dae861806d4e12232a9aa89d77c23d922bfee7d50ba3993f36fcdd429ea1259"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/karlach.log",
+   "size": 14057,
+   "sha256": "0aa2f408caa54302c1c90b563ee9118e022aab1ad681a0cd96a13ccbab5288a7"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/lara.log",
+   "size": 6960,
+   "sha256": "cc01b43853188b2a2ba8516f0b39fa74b6e0ec2fc92a00cf6e7258c5114ecee6"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/laura.log",
+   "size": 5831,
+   "sha256": "e5c515423465790b309a0dba69117ca3db29b862c46eabafac85ff3aa8d51c16"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/lilith.log",
+   "size": 7030,
+   "sha256": "9d8df038b9370a68a66e9132b8492c5ee769d44ef5cc52ef6edf4b1e57b24fe0"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/malevola.log",
+   "size": 15563,
+   "sha256": "79585c6d8a684c0f6abbd71656b171426fc5e037b8c6ff806a54324dcb38ae04"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/marisa.log",
+   "size": 6792,
+   "sha256": "cb455601741a9e16fe7f6745919a2824665b677b66c0cdc2ad317dd5eaf8271a"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/master_raven.log",
+   "size": 6462,
+   "sha256": "9ec191692287bd1cdd3a2af650ef6a7d8243b272f8736a1eb0562673bb5c9099"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/menat.log",
+   "size": 7418,
+   "sha256": "2bc8b93a481c07b22ce97eb3c4cc62e800ceb24506e41c0eb78623f7ce0382a6"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/mercy.log",
+   "size": 6827,
+   "sha256": "6ef3728900da31d940c7c2bd3230a705ed7ac11201f0afe85b50c3c190f99bc6"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/mileena.log",
+   "size": 7591,
+   "sha256": "e8c43d2111dae382308c14e85a1c0e2da361e1b2be9e6b989385326f4b4de626"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/millie.log",
+   "size": 7093,
+   "sha256": "dcf12c8149bcf0483db03a3bf89dcfe879cb6e31149af5e632908605e77ace97"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/selene.log",
+   "size": 5648,
+   "sha256": "5841612b93ae67600b9d2e35291ee2242a00a6ae0763a64faead9c6c0e3561f8"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/shadowheart.log",
+   "size": 6932,
+   "sha256": "e8ecb6246d425d50011b63fc14aa8e25bb953e655afff5df167b2f17b345e968"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/sojourn.log",
+   "size": 7228,
+   "sha256": "aa47c4e3889e78c50bf2f866b6c65c55e6e44d6c3d0665e0f1c648b9fa9f450b"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/thrud.log",
+   "size": 6959,
+   "sha256": "a12f82de8dbbd914c50cc70d0da7b56eb05ef8228167d11c05f06685be4b80de"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/tifa.log",
+   "size": 61468,
+   "sha256": "e108e133eef637840a532ad5aa8237f3a26171fd3bf64b914ccaf06a97423c74"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/widowmaker.log",
+   "size": 6865,
+   "sha256": "436270da58b9c50346e9557c4caf05130fe4640a41098417ec38857a409a21be"
+  },
+  {
+   "path": "down6_final_20261220/all23/logs/zarya.log",
+   "size": 7907,
+   "sha256": "42cbfe3f696dffaa8c17652c50cb3df0e5cbded9d1c7d490703cade3f60ea66a"
+  },
+  {
+   "path": "down6_final_20261220/before/lilith.json",
+   "size": 37922,
+   "sha256": "6033cbe06e160066de4fed8a69bc99e0ed7661f6aa95d8348bcef2930af9b25f"
+  },
+  {
+   "path": "down6_final_20261220/before/mercy.json",
+   "size": 21845,
+   "sha256": "916f48724aa19ad1565e3d2f2e1fd98d7ea7e860d0d4e8a9d910775d41d1db4c"
+  },
+  {
+   "path": "down6_final_20261220/before/ragdoll_blend.gd",
+   "size": 21199,
+   "sha256": "003b0e2965def41af82f34f4313127b4a8856c5392c49de8461efd75754ec892"
+  },
+  {
+   "path": "down6_final_20261220/before/secondary_physics.gd",
+   "size": 29606,
+   "sha256": "730dbbaa8a3c81c385fdb4cfef0b367ef850249c15c64eb266fb6b9093da6146"
+  },
+  {
+   "path": "down6_final_20261220/before/selene.json",
+   "size": 3701,
+   "sha256": "5bf0b3a54ce2921b79113c1a7aceffa5162dcf9366fb6c826c72d5e533345ee8"
+  },
+  {
+   "path": "down6_final_20261220/bouts/lilith_vs_zarya.log",
+   "size": 40495,
+   "sha256": "753048483642533af78b2dad3cdbb858531533d99ea3c941f577fab9ec28e88a"
+  },
+  {
+   "path": "down6_final_20261220/bouts/lilith_vs_zarya_sample.png",
+   "size": 868011,
+   "sha256": "5cf1ff3c26dc18d859ae7dae00e326b64d498aa3299e34f9c00d63b1cd0636b7"
+  },
+  {
+   "path": "down6_final_20261220/bouts/malevola_vs_tifa.log",
+   "size": 123014,
+   "sha256": "0930f104baa8d4b52ebac85345e7fec4d3743c160cf9eb9248ab2930c6830ac4"
+  },
+  {
+   "path": "down6_final_20261220/bouts/malevola_vs_tifa_sample.png",
+   "size": 808097,
+   "sha256": "71593a2a7ff5145ad924afe790bbe0b90f23ac23f54b5c29d17964d41b7f8b66"
+  },
+  {
+   "path": "down6_final_20261220/bouts/run.log",
+   "size": 80,
+   "sha256": "14711a20b54ad320583425e445d6af960a6496edfe323592b94b2ac95c70a3b4"
+  },
+  {
+   "path": "down6_final_20261220/trial1/mercy_down_180_crop.png",
+   "size": 67532,
+   "sha256": "5011ed6d5648b6c32398c96b780ecd91b0a0b1bd6a72e829aea8f69037503f7e"
+  },
+  {
+   "path": "down6_final_20261220/trial1/mercy_down_end_b_crop.png",
+   "size": 68077,
+   "sha256": "a41ea7120f1da2949c51af48019f6df4b6fc8c6e6fabe9f251bd8ef1eb3a5b57"
+  },
+  {
+   "path": "down6_final_20261220/trial1/mercy_kd_end_crop.png",
+   "size": 73534,
+   "sha256": "c0439219cbd802d5a482722a7fd7d4f7092108e88bbbd22e501ea1e37ffb50c1"
+  },
+  {
+   "path": "down6_final_20261220/trial1/selene_down_180_crop.png",
+   "size": 66896,
+   "sha256": "eac7a3b4a3095b0a86825c3f3cb93caa4423d9bad2701a0b75f58980237e458d"
+  },
+  {
+   "path": "down6_final_20261220/trial1/selene_down_end_b_crop.png",
+   "size": 72583,
+   "sha256": "88558f9f8be79ca0dc34fef534c9f799be04f02a798c56697c804e94cfbbd513"
+  },
+  {
+   "path": "down6_final_20261220/trial1/selene_kd_end_crop.png",
+   "size": 50059,
+   "sha256": "0c87d0e2f60a76b59f27e8bf089bf85ef91bcc75ef6e145562ca1f509c31a36c"
+  },
+  {
+   "path": "down6_final_20261220/trial1/captures/mercy.json",
+   "size": 3566,
+   "sha256": "f56eb9e916a247d7d7a89c767ee4c8907f24cad4d3b2509007128b5ec9a03d12"
+  },
+  {
+   "path": "down6_final_20261220/trial1/captures/mercy_down_030.png",
+   "size": 25994,
+   "sha256": "39a9e007987507ecb8ccbd4ac9b1a4c321cb388db8404bf891041180cbcba760"
+  },
+  {
+   "path": "down6_final_20261220/trial1/captures/mercy_down_060.png",
+   "size": 26005,
+   "sha256": "daa504d9efba9bbcfbdbac35b1c89c1a0bddb23b7ec6113b53664c4afd4768da"
+  },
+  {
+   "path": "down6_final_20261220/trial1/captures/mercy_down_120.png",
+   "size": 26157,
+   "sha256": "b0081b02e3862dc430ff54cca325debb19b7f492570fc89526866fcd5720668e"
+  },
+  {
+   "path": "down6_final_20261220/trial1/captures/mercy_down_180.png",
+   "size": 25907,
+   "sha256": "f91dfe9fd56b97f6403466d41d866a4cfa468f827fc3e0b4d032d4e76c5bb5ea"
+  },
+  {
+   "path": "down6_final_20261220/trial1/captures/mercy_down_end_b.png",
+   "size": 28912,
+   "sha256": "9d5c8ef651ed176cd04d0377a33db6e74176869adb51232b09fda2a51c0a5390"
+  },
+  {
+   "path": "down6_final_20261220/trial1/captures/mercy_getup_end.png",
+   "size": 30551,
+   "sha256": "cc6497a6dc79bb8c061234ac499037f54df13e994e7663e13150bdd90ba1bdbd"
+  },
+  {
+   "path": "down6_final_20261220/trial1/captures/mercy_guard.png",
+   "size": 33896,
+   "sha256": "40a5fc509330da78221451fe93e748b3915058b012b0ba81521cf706b9f768b6"
+  },
+  {
+   "path": "down6_final_20261220/trial1/captures/mercy_kd_end.png",
+   "size": 27924,
+   "sha256": "f279bbab342ae7fa895d5d8dc0f67cffa17c32d301ad6be1dec59f671ec75c27"
+  },
+  {
+   "path": "down6_final_20261220/trial1/captures/selene.json",
+   "size": 2500,
+   "sha256": "b52fe1314948681eb7d4a3c60305ed0a22d1639ea4cfae7d51feeb5d4e7f9629"
+  },
+  {
+   "path": "down6_final_20261220/trial1/captures/selene_down_030.png",
+   "size": 25823,
+   "sha256": "9a4f98e81aeb8f170d26cb64c7e8b8e596ce4842eb6bc09e7157eabc1139a865"
+  },
+  {
+   "path": "down6_final_20261220/trial1/captures/selene_down_060.png",
+   "size": 25825,
+   "sha256": "a593209e635459dfff2b0f7370d531d256dc93f24ff545346919fa7093288a77"
+  },
+  {
+   "path": "down6_final_20261220/trial1/captures/selene_down_120.png",
+   "size": 25946,
+   "sha256": "e293d803b5fc243f05cbd140660a11efce4d8bb36a7bf37cd4b9d1c046b95c85"
+  },
+  {
+   "path": "down6_final_20261220/trial1/captures/selene_down_180.png",
+   "size": 26176,
+   "sha256": "2a30e186a31a13a76f60dea8db7a9f72f22a143b3cca08532c03345c8d885bd1"
+  },
+  {
+   "path": "down6_final_20261220/trial1/captures/selene_down_end_b.png",
+   "size": 30223,
+   "sha256": "bac46c235b1c8dd1d14a91d74f4ca7ae59de2d5f5609637319296fd87ade7a2a"
+  },
+  {
+   "path": "down6_final_20261220/trial1/captures/selene_getup_end.png",
+   "size": 31803,
+   "sha256": "86287dca0c7d40a6db6eadc1f24b6687444fb7381a8319ddc6dd0c1faf872b1f"
+  },
+  {
+   "path": "down6_final_20261220/trial1/captures/selene_guard.png",
+   "size": 33317,
+   "sha256": "eafb595c77b337cffa3fe3eee4d5a8496479b200825e33c17c5f56986ff7673e"
+  },
+  {
+   "path": "down6_final_20261220/trial1/captures/selene_kd_end.png",
+   "size": 20966,
+   "sha256": "a58039863c4b47dc6e658f203428bc218d0cbdf08108c33083f13893be153acf"
+  },
+  {
+   "path": "down6_final_20261220/trial1/logs/mercy.log",
+   "size": 6714,
+   "sha256": "434c89a6bc9f0d848c92a5e7c579bb5f7ce657b50ec8a3bafe098402627612c4"
+  },
+  {
+   "path": "down6_final_20261220/trial1/logs/selene.log",
+   "size": 5646,
+   "sha256": "5364b3162dd89ff413b9e1330017e7162933364b253a52d9532cb78f9a7f8268"
+  },
+  {
+   "path": "down6_final_20261220/trial2/mercy_down_180_crop.png",
+   "size": 67043,
+   "sha256": "eec9334db501330068b6026ab4cf1e46be6e9b3b8d9cfb11838abbca5a399375"
+  },
+  {
+   "path": "down6_final_20261220/trial2/mercy_down_end_b_crop.png",
+   "size": 82361,
+   "sha256": "7557daa1b362899c5d277ff4396bcf08c051970d5e704485f29f2ab74dab2fd8"
+  },
+  {
+   "path": "down6_final_20261220/trial2/mercy_kd_end_crop.png",
+   "size": 76882,
+   "sha256": "14fefe6fb1a0d47931f7bf0f3a4f9c6dc499f2d16e1ae07e699b66d457802525"
+  },
+  {
+   "path": "down6_final_20261220/trial2/selene_down_180_crop.png",
+   "size": 64409,
+   "sha256": "db254680f15d6df339ed3a5bf7e1a4a2680004523c5ef9bdfd15ef88eee04ae6"
+  },
+  {
+   "path": "down6_final_20261220/trial2/selene_down_end_b_crop.png",
+   "size": 71299,
+   "sha256": "f564019e8bc1ca171ef1b923e2371fcb390f90b1a25bb413b8de3ba252ab18db"
+  },
+  {
+   "path": "down6_final_20261220/trial2/selene_kd_end_crop.png",
+   "size": 49811,
+   "sha256": "ba355bba8aeba2d6eff353b60c7baa9e542f4c2652d9fa59797ca68613241996"
+  },
+  {
+   "path": "down6_final_20261220/trial2/captures/mercy.json",
+   "size": 3568,
+   "sha256": "aeccdc920f1eacce4e9c440aa5ba88c89abc6a0c259e4c784619f835a6b06f67"
+  },
+  {
+   "path": "down6_final_20261220/trial2/captures/mercy_down_030.png",
+   "size": 25710,
+   "sha256": "a9fe0fd117bb49b76c0c7ae530467b785a3e878965670e6de5a747474074df65"
+  },
+  {
+   "path": "down6_final_20261220/trial2/captures/mercy_down_060.png",
+   "size": 25137,
+   "sha256": "b429246a6c287a082032693c66902f1051634a075dee62fa6ea245708cf23a20"
+  },
+  {
+   "path": "down6_final_20261220/trial2/captures/mercy_down_120.png",
+   "size": 25558,
+   "sha256": "486a62cea1ba568444f02f5ecab85f47ec329a4db9a7e4a9a9c9eea7d75f7988"
+  },
+  {
+   "path": "down6_final_20261220/trial2/captures/mercy_down_180.png",
+   "size": 24896,
+   "sha256": "892f060564e606b1b987d72ce873a15399ac6ee2bacd7973e699858f5ce2d06a"
+  },
+  {
+   "path": "down6_final_20261220/trial2/captures/mercy_down_end_b.png",
+   "size": 29689,
+   "sha256": "51afa77551ab2407d74c626667049e02e6ba7524e769eda7c05b33b2ac19fd14"
+  },
+  {
+   "path": "down6_final_20261220/trial2/captures/mercy_getup_end.png",
+   "size": 30562,
+   "sha256": "7d5860daeaf0f0a14362800e943be3f75ad1e8d8dfe9406e91a368de659e1d3d"
+  },
+  {
+   "path": "down6_final_20261220/trial2/captures/mercy_guard.png",
+   "size": 33887,
+   "sha256": "90c315a4eaf0deccb1e248f47b75c95dc56072c5eaf2e3a86c780e17532d0944"
+  },
+  {
+   "path": "down6_final_20261220/trial2/captures/mercy_kd_end.png",
+   "size": 27498,
+   "sha256": "c390081a5bd1edaa612e8f663becf2ed3cc316bbda6fd5e70f37971dd6ccb79e"
+  },
+  {
+   "path": "down6_final_20261220/trial2/captures/selene.json",
+   "size": 2497,
+   "sha256": "285c9c9d6c3300f0b2e92707476dcdab1055a4629b5d57390878b9f9d260871b"
+  },
+  {
+   "path": "down6_final_20261220/trial2/captures/selene_down_030.png",
+   "size": 25394,
+   "sha256": "20390964fab9b7815d9f546dd51f0019ec8b2a552b10d4e6767b860642fca13a"
+  },
+  {
+   "path": "down6_final_20261220/trial2/captures/selene_down_060.png",
+   "size": 25691,
+   "sha256": "762b6c675a92f7d37a30b7965fd188479e9db0bc3bcc08f4a77178c4c6d8a606"
+  },
+  {
+   "path": "down6_final_20261220/trial2/captures/selene_down_120.png",
+   "size": 25466,
+   "sha256": "2622de91cc3034a008bda445adaee874cd1eb081476ab6928c38fbc4d6087680"
+  },
+  {
+   "path": "down6_final_20261220/trial2/captures/selene_down_180.png",
+   "size": 25613,
+   "sha256": "dd89b316aa1e4432ac0fd62d892b5b8bc161817164a964a916f7c1561fe06630"
+  },
+  {
+   "path": "down6_final_20261220/trial2/captures/selene_down_end_b.png",
+   "size": 29784,
+   "sha256": "7e0ba9dd916e2813194a5f538e79eb34e48e87e9a4692626c9e0d810616b1979"
+  },
+  {
+   "path": "down6_final_20261220/trial2/captures/selene_getup_end.png",
+   "size": 31785,
+   "sha256": "0146f204845db69a0cdbe32c510b26402467cd2736063c3780be2ce6bb861c74"
+  },
+  {
+   "path": "down6_final_20261220/trial2/captures/selene_guard.png",
+   "size": 33346,
+   "sha256": "748233990e650cbe017645fc6190270c3a82592bae623e8cae5f2251dcebd90a"
+  },
+  {
+   "path": "down6_final_20261220/trial2/captures/selene_kd_end.png",
+   "size": 20933,
+   "sha256": "627cddf3a8613792d7182063c2a7be1462a0389fc3a1279b4689a9478b23be41"
+  },
+  {
+   "path": "down6_final_20261220/trial2/logs/mercy.log",
+   "size": 6716,
+   "sha256": "42b0d06a6e80c0acb5c1e84ca1c1f1ea3b62151572e8cdf5cb7b5fe9be22c7f1"
+  },
+  {
+   "path": "down6_final_20261220/trial2/logs/selene.log",
+   "size": 5642,
+   "sha256": "78f505a2ca8202fa18d613586a20853073998fe337ba65fc63001b74d571fb32"
+  },
+  {
+   "path": "down6_final_20261220/trial3/mercy_down_180_crop.png",
+   "size": 62578,
+   "sha256": "8adf54c689af6c81bed6bbaaf2cd60c6fb4c44b2a48b4b13e5aed60c52c0e838"
+  },
+  {
+   "path": "down6_final_20261220/trial3/mercy_down_end_b_crop.png",
+   "size": 64354,
+   "sha256": "63812dc27e4d4b0373e71c9d32285931c38b32354cfa962f69203d37ddf9b133"
+  },
+  {
+   "path": "down6_final_20261220/trial3/mercy_getup_end_crop.png",
+   "size": 52713,
+   "sha256": "d3cecab5c1f0edfe5a990be7f7c54d5a0613c3c63928b43863e52be3b956eefe"
+  },
+  {
+   "path": "down6_final_20261220/trial3/mercy_guard_crop.png",
+   "size": 66850,
+   "sha256": "66485c4397926c83ba1b303c8e9c30315f35d8ed9b6672d44d65135f7b0dbd1c"
+  },
+  {
+   "path": "down6_final_20261220/trial3/mercy_kd_end_crop.png",
+   "size": 65392,
+   "sha256": "4efa0f0b5b8fc3a8d93c8ee5ec72029265d750f52c8a45fec8e23caed870c22d"
+  },
+  {
+   "path": "down6_final_20261220/trial3/selene_down_180_crop.png",
+   "size": 64157,
+   "sha256": "f9cce6c6e7a09496db52a2733e9610e1ac049ecb8a17098227c988668f953d2e"
+  },
+  {
+   "path": "down6_final_20261220/trial3/selene_down_end_b_crop.png",
+   "size": 71450,
+   "sha256": "13e5b4dff12cd370bb1d867d3c1a4ba84fcceece426c9eef414baa6d58f8efe5"
+  },
+  {
+   "path": "down6_final_20261220/trial3/selene_getup_end_crop.png",
+   "size": 66177,
+   "sha256": "6df78afd2134c35ce0ed9da2aae76cdb1d414f83dcfd5934ae9bf03ac382abaa"
+  },
+  {
+   "path": "down6_final_20261220/trial3/selene_guard_crop.png",
+   "size": 73732,
+   "sha256": "c15d4344824d95b6007115a4353829ddf952221f099072f45e6a071a91b83a6b"
+  },
+  {
+   "path": "down6_final_20261220/trial3/selene_kd_end_crop.png",
+   "size": 50837,
+   "sha256": "95471d8b0354d51f42b4468e640d23a5cebaed5a12c3bf3d5892924e9534e624"
+  },
+  {
+   "path": "down6_final_20261220/trial3/captures/mercy.json",
+   "size": 3566,
+   "sha256": "081222017261624f4f9d5fdb313f7542ccc0c0bca42a33fa47e3bd733a8ef497"
+  },
+  {
+   "path": "down6_final_20261220/trial3/captures/mercy_down_030.png",
+   "size": 25836,
+   "sha256": "1d903476bc98a9b2301f225b2e254632b7fc30115ddbbc482826376242caaf1f"
+  },
+  {
+   "path": "down6_final_20261220/trial3/captures/mercy_down_060.png",
+   "size": 25770,
+   "sha256": "b9e4f49b2d58212b96ccbd44ca32590f0bb8e472e152d195484ecbd7d6aef91a"
+  },
+  {
+   "path": "down6_final_20261220/trial3/captures/mercy_down_120.png",
+   "size": 25925,
+   "sha256": "c5e13142f9a72c641f26f1e0ba0228c8d4bd1914c8c4320b4a388b199c8b0c56"
+  },
+  {
+   "path": "down6_final_20261220/trial3/captures/mercy_down_180.png",
+   "size": 25566,
+   "sha256": "f01480cf55ebb6bc076cdf6c4a5cec5ed5538d12cba585cfdb0f11bec4c99feb"
+  },
+  {
+   "path": "down6_final_20261220/trial3/captures/mercy_down_end_b.png",
+   "size": 28052,
+   "sha256": "2a9f75259de22548a51ead5a4fd852cc849cf19125d1abadc4faa6dbf6dc01bb"
+  },
+  {
+   "path": "down6_final_20261220/trial3/captures/mercy_getup_end.png",
+   "size": 30563,
+   "sha256": "bab5d69487ca02a49d2b19f882c7e612467f253348f37d2a35e120f7443abb61"
+  },
+  {
+   "path": "down6_final_20261220/trial3/captures/mercy_guard.png",
+   "size": 33893,
+   "sha256": "5a06b4cb4f53bc8f10cde3677d84f5de5236c7848507eeb0e20da45b107fbcaa"
+  },
+  {
+   "path": "down6_final_20261220/trial3/captures/mercy_kd_end.png",
+   "size": 26521,
+   "sha256": "d5ef93fb3625e5f3fdf27f237a42a8a92748269c20759548212b956164790e4b"
+  },
+  {
+   "path": "down6_final_20261220/trial3/captures/selene.json",
+   "size": 2498,
+   "sha256": "997bf0e0b7cf89a90451b0c7f06749731b980fbe40b937e876143feddac98629"
+  },
+  {
+   "path": "down6_final_20261220/trial3/captures/selene_down_030.png",
+   "size": 24686,
+   "sha256": "33404e37ab114293bc1c736fa3d7b5767d2bcbb7e673befed1134ee7ea9ac3a7"
+  },
+  {
+   "path": "down6_final_20261220/trial3/captures/selene_down_060.png",
+   "size": 25361,
+   "sha256": "3bc3fbb31ba3ea9534cefd415c897f25d6ed8781c032077384cdc69b1abc8558"
+  },
+  {
+   "path": "down6_final_20261220/trial3/captures/selene_down_120.png",
+   "size": 25385,
+   "sha256": "487ba232a90d53718005e89f7e0534f85306b815df8a79c7b6067313f6638e9d"
+  },
+  {
+   "path": "down6_final_20261220/trial3/captures/selene_down_180.png",
+   "size": 25423,
+   "sha256": "af4b46a516fd6eee97ef9312aa1c82153895446fd0c312da4b8f43eab96d3ed7"
+  },
+  {
+   "path": "down6_final_20261220/trial3/captures/selene_down_end_b.png",
+   "size": 29648,
+   "sha256": "085e7a230d39b3662794715cc60633da32b4f884a9082dedbae25ad3fafd62da"
+  },
+  {
+   "path": "down6_final_20261220/trial3/captures/selene_getup_end.png",
+   "size": 31779,
+   "sha256": "6ad8b24a75d0bd451a410aef79be75ec8fea86f7e7ec59b6b2211d1dfbdfc341"
+  },
+  {
+   "path": "down6_final_20261220/trial3/captures/selene_guard.png",
+   "size": 33316,
+   "sha256": "373d8adadad94f920c24e51e355f7a823580b34c2f12eb4f4ebe5d319a2320de"
+  },
+  {
+   "path": "down6_final_20261220/trial3/captures/selene_kd_end.png",
+   "size": 20911,
+   "sha256": "1ca356c49e92709acdd5393a5910fa46d08829ce096fec026af2a87330d6b8f5"
+  },
+  {
+   "path": "down6_final_20261220/trial3/logs/mercy.log",
+   "size": 6713,
+   "sha256": "0ab148c1be2e28ca881a69530785209ae3afe569be82ada33a0b88a687eae5d8"
+  },
+  {
+   "path": "down6_final_20261220/trial3/logs/selene.log",
+   "size": 5645,
+   "sha256": "0c4af24f867270232efdc0acbdb5a891fef8b56e7bfd8949df1b496fe1977ce1"
+  },
+  {
+   "path": "down6_final_20261220/trial4/logs/selene.log",
+   "size": 4190,
+   "sha256": "2e02a99c12021b9ba7052d280072ee3aa7f8f22a4fa27e12fadeac9385981cdf"
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "batch": "clean_proof_lane_c_rest_20261220",
+ "source": "clean_proof_lane_c_20261220 top-level files + solo/ (mini_* excluded, next units)",
+ "dest": "recovered-outside-repo-dec25/clean-proof-lane-c-20261220-rest",
+ "file_count": 40,
+ "original_bytes": 2212849,
+ "zip_name": "clean_proof_lane_c_rest_20261220.zip",
+ "zip_size": 130067,
+ "zip_sha256": "30747225e8558bb0c8f16fbda41b7b0fea95c30091b95b5ab4547f5f1777e2fb",
+ "reassemble": "cat clean_proof_lane_c_rest_20261220.zip.part* > clean_proof_lane_c_rest_20261220.zip (pieces in numeric order); verify zip_sha256, then unzip",
+ "parts": [
+  {
+   "name": "clean_proof_lane_c_rest_20261220.zip.part001",
+   "path": "/home/hatch/workspace/goals/gta-women-s-sports-league-mod/hidden_files/sweep_stage_clean_proof_lane_c_rest_20261220_20261226/clean_proof_lane_c_rest_20261220.zip.part001",
+   "size": 130067,
+   "sha256": "30747225e8558bb0c8f16fbda41b7b0fea95c30091b95b5ab4547f5f1777e2fb",
+   "blob_sha": "071153d1428fa3de3e5da78c091378b5e7b67688"
+  }
+ ],
+ "files": [
+  {
+   "path": "audit_lane_c.py",
+   "size": 1420,
+   "sha256": "b0367b8cd3d49247c01fa6354b88f3e4fbe2c798c973c529944efd1e008d9bee"
+  },
+  {
+   "path": "audit_resume_c1.jsonl",
+   "size": 38590,
+   "sha256": "bdbe4fdae54b7c17a32bb32490a7079b2a9f5527c19d43c7f673d064ba5cf770"
+  },
+  {
+   "path": "audit_resume_c1.log",
+   "size": 59676,
+   "sha256": "4dcd47ecf5b688ec5be5455c52f1221572ac9ab3c2a81b42779b42443b9b84c6"
+  },
+  {
+   "path": "audit_resume_c2.jsonl",
+   "size": 33980,
+   "sha256": "26aebb07e3af0f27fde363a97533161e4fc4656567b85b449291618325fcc387"
+  },
+  {
+   "path": "audit_resume_c2.log",
+   "size": 122794,
+   "sha256": "ab999e6d3cdaacaab7a71cab19e4700d82dce52aa42742b695a665977e8bd1c1"
+  },
+  {
+   "path": "audit_shadowheart_resume.jsonl",
+   "size": 11788,
+   "sha256": "03d326fd689dbc528add38c8fe2c723997612dd68ab6ce84e1e050f0f2da7fe3"
+  },
+  {
+   "path": "audit_shadowheart_resume.log",
+   "size": 41986,
+   "sha256": "16efcac8a941140dd8238c42a05cb903fbcf784b2b202ea0364b1fc50cfc059e"
+  },
+  {
+   "path": "build_game_glb.py",
+   "size": 3856,
+   "sha256": "8f4fe8df48633adc4aee4cf03ea6c58b0ff16990679d64554dc0d2a561f55163"
+  },
+  {
+   "path": "dimitrescu-meshopt-manifest.json",
+   "size": 12956,
+   "sha256": "5befbea7feeab24e9d0a86e8cc1fda34714e38df66bb3dd48f93aaf45ab690d5"
+  },
+  {
+   "path": "game_glb_build.json",
+   "size": 4324,
+   "sha256": "2ce814b74ee8f4dd20c133decd18c338d978dd701161930a2e078cb2d05f8a5a"
+  },
+  {
+   "path": "import8.sh",
+   "size": 1188,
+   "sha256": "c3832f4f16a8c263b8bbf7fe82e095fb83294d2ce8fc3d887eacf815eb32ac7e"
+  },
+  {
+   "path": "import_dimitrescu.log",
+   "size": 1917,
+   "sha256": "bbe6ad69925c511d4a7d0cd2d60568530fae1117e558cc307c771beaf2b32bd3"
+  },
+  {
+   "path": "import_fix_dimitrescu.log",
+   "size": 1917,
+   "sha256": "bbe6ad69925c511d4a7d0cd2d60568530fae1117e558cc307c771beaf2b32bd3"
+  },
+  {
+   "path": "import_fix_lara.log",
+   "size": 31840,
+   "sha256": "a822f9f3cc5ebc44ab484f80efe0a3fbe698fd17a9ef7c75b3019882a615cd14"
+  },
+  {
+   "path": "import_fix_mercy.log",
+   "size": 1912,
+   "sha256": "cf04b8bb21a06b49f7e4b9f9bc26ccd97f4a64728ddffc3cb5692edc47d033d5"
+  },
+  {
+   "path": "import_fix_millie.log",
+   "size": 1913,
+   "sha256": "055083b7b7bd52b444a06147eecbf8fd8ea2bbfd3173fa47a28b3fc316cfc289"
+  },
+  {
+   "path": "import_fix_resume.sh",
+   "size": 1704,
+   "sha256": "27c4defd7d3e615f0ad1cb1779e1e8f3eddbef0aed88c42d386d69a7974c5447"
+  },
+  {
+   "path": "import_fix_shadowheart.log",
+   "size": 6940,
+   "sha256": "2b0c566a8c8c3089528cdd760c1050b5e54c4f0f7db76ebccbf557c02687c031"
+  },
+  {
+   "path": "import_fix_sojourn.log",
+   "size": 1914,
+   "sha256": "a1a2cca8fc8212284d20968b72a97e5c027dcc18e418a21cf4039bfb0a0d73a5"
+  },
+  {
+   "path": "import_fix_widowmaker.log",
+   "size": 1917,
+   "sha256": "f99e33efee8deadd5afc6bc52f71e1ae6d92903671a5fceb053b7a4255a8d606"
+  },
+  {
+   "path": "import_fix_zarya.log",
+   "size": 1912,
+   "sha256": "ae4e5cc1375123e0bf64bc030ecd4a6e261ada965b43013f6b00298f54cee4d6"
+  },
+  {
+   "path": "import_mercy.log",
+   "size": 1912,
+   "sha256": "cf04b8bb21a06b49f7e4b9f9bc26ccd97f4a64728ddffc3cb5692edc47d033d5"
+  },
+  {
+   "path": "import_millie.log",
+   "size": 1913,
+   "sha256": "055083b7b7bd52b444a06147eecbf8fd8ea2bbfd3173fa47a28b3fc316cfc289"
+  },
+  {
+   "path": "import_shadowheart.log",
+   "size": 1146,
+   "sha256": "58e807f98a60fdda8b1a02958b231a333e877c74feb644b42d5d6c63c61040d8"
+  },
+  {
+   "path": "import_sojourn.log",
+   "size": 1914,
+   "sha256": "a1a2cca8fc8212284d20968b72a97e5c027dcc18e418a21cf4039bfb0a0d73a5"
+  },
+  {
+   "path": "import_widowmaker.log",
+   "size": 1917,
+   "sha256": "f99e33efee8deadd5afc6bc52f71e1ae6d92903671a5fceb053b7a4255a8d606"
+  },
+  {
+   "path": "import_zarya.log",
+   "size": 1912,
+   "sha256": "ae4e5cc1375123e0bf64bc030ecd4a6e261ada965b43013f6b00298f54cee4d6"
+  },
+  {
+   "path": "lara-meshopt-manifest.json",
+   "size": 564305,
+   "sha256": "c26ea3d6aaf5706257f065b73e80d0962a2bb3047e375557e5dfadbea58e3f32"
+  },
+  {
+   "path": "locker_fight_apply.gd.bak",
+   "size": 19703,
+   "sha256": "f23e5e5724b2901aab29924eb9eed984456e2a8caff269e936ce38a4cde0aa1f"
+  },
+  {
+   "path": "mercy-meshopt-manifest.json",
+   "size": 7002,
+   "sha256": "9ad769df80008774323554beda36302e66d1001d2c05a0dd37f9915724d530e4"
+  },
+  {
+   "path": "millie-meshopt-manifest.json",
+   "size": 31385,
+   "sha256": "1e030cc84240ceb97a9cd28ba0f8d0a7a30572da6073ca207fad131893abea9d"
+  },
+  {
+   "path": "phone_glb_audit.txt",
+   "size": 44279,
+   "sha256": "e2ecae6a31c8f4ab75cb0ef97d5bf113804367a2d94eaf47d2657da3465a210b"
+  },
+  {
+   "path": "profile_overrides.py",
+   "size": 3252,
+   "sha256": "a0071e1fd2515d6764a27baca1864be60b51bf7f42946931aeeacf69f1f9b36e"
+  },
+  {
+   "path": "shadowheart-meshopt-manifest.json",
+   "size": 643359,
+   "sha256": "c86e509329ae592f8242b8bce77a8f753f06b07f299e7662649c819cb333350c"
+  },
+  {
+   "path": "sojourn-meshopt-manifest.json",
+   "size": 89508,
+   "sha256": "08eb7263469c59516f8fdce5857a4a75792b3948d3b9292ac72c51c67a7d1d3d"
+  },
+  {
+   "path": "solo/zarya.log",
+   "size": 370197,
+   "sha256": "c05455c8b009679b542faa83591cf4288d4c6906af8bc6df17fae789bdbf96c2"
+  },
+  {
+   "path": "widowmaker-meshopt-manifest.json",
+   "size": 7201,
+   "sha256": "9a4516c848856c9213a3f2388f7341e1a9abb7d255c330724a46755445d9f5ab"
+  },
+  {
+   "path": "wire8.py",
+   "size": 5514,
+   "sha256": "b38c60aac97bdf56be124181ffc0dbbebe9eb50a90bdf952836240858c78ad06"
+  },
+  {
+   "path": "wire8_summary.json",
+   "size": 4088,
+   "sha256": "64aa598e2fce211b6417eb49b67d889c7ed401ed00ca529be92b324e026c87f6"
+  },
+  {
+   "path": "zarya-meshopt-manifest.json",
+   "size": 25898,
+   "sha256": "03cfc7e8dad044685768423e4c5a1b735721c5dc17c54ef7f71cbf2ddbdac89e"
+  }
+ ]
+}

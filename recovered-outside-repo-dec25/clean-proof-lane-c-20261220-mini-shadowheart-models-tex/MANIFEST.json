@@ -1,0 +1,551 @@
+{
+ "batch": "clean_proof_lane_c_mini_shadowheart_models_tex_20261220",
+ "source": "clean_proof_lane_c_20261220/mini_shadowheart/models (textures+.import, shadowheart.glb already landed separately) + project.godot",
+ "dest": "recovered-outside-repo-dec25/clean-proof-lane-c-20261220-mini-shadowheart-models-tex",
+ "file_count": 106,
+ "original_bytes": 2607653,
+ "zip_name": "clean_proof_lane_c_mini_shadowheart_models_tex_20261220.zip",
+ "zip_size": 2584372,
+ "zip_sha256": "3a257e6a9adec31315fc4a4f3f9be338d0301e9ac4b20b9c106fee8f7bc7b139",
+ "reassemble": "cat clean_proof_lane_c_mini_shadowheart_models_tex_20261220.zip.part* > clean_proof_lane_c_mini_shadowheart_models_tex_20261220.zip (pieces in numeric order); verify zip_sha256, then unzip",
+ "parts": [
+  {
+   "name": "clean_proof_lane_c_mini_shadowheart_models_tex_20261220.zip.part001",
+   "size": 2584372,
+   "sha256": "3a257e6a9adec31315fc4a4f3f9be338d0301e9ac4b20b9c106fee8f7bc7b139",
+   "blob_sha": "e142f20995cf281c4c4158a03a8b40e74117c51d"
+  }
+ ],
+ "files": [
+  {
+   "path": "models/shadowheart.glb.import",
+   "size": 1154,
+   "sha256": "c243b032107bdd75c0ff5eb2db00fb038801bfbe9d7bb9da71c8ea735db42628"
+  },
+  {
+   "path": "models/shadowheart_AccessoriesD-AccessoriesA.webp",
+   "size": 89328,
+   "sha256": "2ac7808395ba162fae886c1cb82666bf436ce938458c8d9c1ce527b2b91d5688"
+  },
+  {
+   "path": "models/shadowheart_AccessoriesD-AccessoriesA.webp.import",
+   "size": 1090,
+   "sha256": "cf9287d81739bfd75a9d55cc3d231b2fe5b89e1e85aa04231de1bd7638bfd671"
+  },
+  {
+   "path": "models/shadowheart_AcesssoriesN.webp",
+   "size": 47372,
+   "sha256": "e16980a648f97ba01ac94a2e226f9d8e223dc82f0c6c92240041b486476da8cf"
+  },
+  {
+   "path": "models/shadowheart_AcesssoriesN.webp.import",
+   "size": 1052,
+   "sha256": "a6527f6e86349e3197f70ded7410d44261f5d906e21fa52926442df203808858"
+  },
+  {
+   "path": "models/shadowheart_AlbedoVariation01_Light_Thin.webp",
+   "size": 22824,
+   "sha256": "d22e2e97bb68c57b508fb4aa283829d7c8576e70bff8e7e06f7753bb381f7c31"
+  },
+  {
+   "path": "models/shadowheart_AlbedoVariation01_Light_Thin.webp.import",
+   "size": 1100,
+   "sha256": "a1612e658797d78c1cfd734578958ab69cf94538132d954a885e14fc91a96669"
+  },
+  {
+   "path": "models/shadowheart_AlbedoVariation02_Medium_Thin.webp",
+   "size": 35626,
+   "sha256": "619b704f8bfffcc63c00cdb3d373bf56f0e4261dbd4190dd56c4b3a5b616eba7"
+  },
+  {
+   "path": "models/shadowheart_AlbedoVariation02_Medium_Thin.webp.import",
+   "size": 1103,
+   "sha256": "29d6931cf262e2b5b9bd1ced32e87c1ec46d6f9771a8a126679f111df54e2427"
+  },
+  {
+   "path": "models/shadowheart_ArmsD.webp",
+   "size": 30136,
+   "sha256": "17418a2b469fdd3ca0bae54605fb36df4b5b268730a2b0a35fca5b434faabb6d"
+  },
+  {
+   "path": "models/shadowheart_ArmsD.webp.import",
+   "size": 1031,
+   "sha256": "8264d20995720cfbb25b1c06ad4f6d402d96625c7096e756f7ea3bcbae5e84bc"
+  },
+  {
+   "path": "models/shadowheart_ArmsN.webp",
+   "size": 17298,
+   "sha256": "b6c1e5061215c1d757b64a95be3a3adfaa965eaccf133dac564d4b853bce072f"
+  },
+  {
+   "path": "models/shadowheart_ArmsN.webp.import",
+   "size": 1031,
+   "sha256": "c9f7eb27d1464a935550204c0f0b0100487c5e28a598061f1da9c1e42bc6f7bd"
+  },
+  {
+   "path": "models/shadowheart_ArmsR.webp",
+   "size": 3360,
+   "sha256": "653d07f622e167088f1dcd0fd8a505ceeb847908255697ab1addd9a7bdea024e"
+  },
+  {
+   "path": "models/shadowheart_ArmsR.webp.import",
+   "size": 1031,
+   "sha256": "63f8df43949c4562ec9f15cd8ab588df59ebd382d196a361db69e4c632fbae7c"
+  },
+  {
+   "path": "models/shadowheart_BodyD.webp",
+   "size": 23884,
+   "sha256": "029a94d6596cc0f08950e67cfe29528de98be7bd743bedbe3d24590a0fba8c25"
+  },
+  {
+   "path": "models/shadowheart_BodyD.webp.import",
+   "size": 1031,
+   "sha256": "719f1c1ed7a5d41f15067bfd071421b54d33594217cf6e3ffa8903de6c726ac2"
+  },
+  {
+   "path": "models/shadowheart_BodyN.webp",
+   "size": 12516,
+   "sha256": "7e4ef876f6921264e6838227262174cea7362f1d8cd4556683e30349dab2969e"
+  },
+  {
+   "path": "models/shadowheart_BodyN.webp.import",
+   "size": 1031,
+   "sha256": "ef31e727ad1efa34926f35a920e036b60e37d0b9a018afce958983f0d9c0abfa"
+  },
+  {
+   "path": "models/shadowheart_BodyR.webp",
+   "size": 1948,
+   "sha256": "1f45a4773079e6416297acef523a57812ff7ed5c676de2c752a67219612d1c5c"
+  },
+  {
+   "path": "models/shadowheart_BodyR.webp.import",
+   "size": 1031,
+   "sha256": "743ca36895595d433690e249b865b0e7d950d269a4fd45d476d86d2ad27559d4"
+  },
+  {
+   "path": "models/shadowheart_EyelashesD.webp",
+   "size": 1430,
+   "sha256": "502e541dd8e7a88904223b0b31d66079fd4f84026d40ae9fccf9ba90d5e1bda9"
+  },
+  {
+   "path": "models/shadowheart_EyelashesD.webp.import",
+   "size": 1046,
+   "sha256": "3a7f35ef8dcfb56d577d3e275ac87e725366f709e2fccf191e5fdc1c3c0445b4"
+  },
+  {
+   "path": "models/shadowheart_EyesD.webp",
+   "size": 28876,
+   "sha256": "d33dc62b14522b6f668eedf23c940045ed73a237684ca2a13fd0b6a407b05487"
+  },
+  {
+   "path": "models/shadowheart_EyesD.webp.import",
+   "size": 1031,
+   "sha256": "5824c2621f94c9a5bf3cc0cba313f5099f9a28fe610732d8bb50e73e02e83a9b"
+  },
+  {
+   "path": "models/shadowheart_EyesN.webp",
+   "size": 24404,
+   "sha256": "b9c1b1495305fd1911747400cf60642b7096e20a7feb29c26bd6d514d0016e84"
+  },
+  {
+   "path": "models/shadowheart_EyesN.webp.import",
+   "size": 1031,
+   "sha256": "1ffa9fcf405184dd213a2daba7c7985d1c89cc4d78e8776788d08b9e998b01c3"
+  },
+  {
+   "path": "models/shadowheart_Eyes_N.webp",
+   "size": 23550,
+   "sha256": "ce5485fae4027f8351ca91305d5710444984d9cf5c6c319dcac7b19f5afa99f5"
+  },
+  {
+   "path": "models/shadowheart_Eyes_N.webp.import",
+   "size": 1034,
+   "sha256": "baa527b6c790f071c1fe319f8b1622dfe2de367731995aa488d218af11abbc39"
+  },
+  {
+   "path": "models/shadowheart_Eyes_N_34.webp",
+   "size": 91556,
+   "sha256": "09181967886bb3d890773851cf0e402004f98840e94c44f7575f7e6f68182dc7"
+  },
+  {
+   "path": "models/shadowheart_Eyes_N_34.webp.import",
+   "size": 1042,
+   "sha256": "ea783d265b5f6f3f4ae688c8f42d39ef854b2cfcf62a6ea1e4cb266bfad3d9d3"
+  },
+  {
+   "path": "models/shadowheart_G9TearNormal.webp",
+   "size": 5532,
+   "sha256": "34569330bf81543f0aa878aed93b1e2c24a8dbfb93f059506068ed2216f81c43"
+  },
+  {
+   "path": "models/shadowheart_G9TearNormal.webp.import",
+   "size": 1052,
+   "sha256": "22457469a37fb509931383f11b30c345a1da0fdfdd380d9a7df4dad64b94e09b"
+  },
+  {
+   "path": "models/shadowheart_Genesis9_Mouth_D2_1001.webp",
+   "size": 83260,
+   "sha256": "c752c32dbb8dd8e3520d7e92e1b6033b1f226cdb059726636a32448ba0b45427"
+  },
+  {
+   "path": "models/shadowheart_Genesis9_Mouth_D2_1001.webp.import",
+   "size": 1081,
+   "sha256": "8af0018d15a06bad2e9cd14a14969b3fa5909b495f314c40c9d28ffae06ec554"
+  },
+  {
+   "path": "models/shadowheart_Genesis9_Mouth_NM_1001.webp",
+   "size": 22472,
+   "sha256": "d78b1dba17a19ff71902172bef589e51b8d9b3329d87b6bf72489522ab3ad942"
+  },
+  {
+   "path": "models/shadowheart_Genesis9_Mouth_NM_1001.webp.import",
+   "size": 1081,
+   "sha256": "c6ecdde3a5d24937e2cbc80e6ad1303078cfbb04b17b1f748dd1ec67b6d00038"
+  },
+  {
+   "path": "models/shadowheart_Genesis9_Mouth_R_1001.webp",
+   "size": 107750,
+   "sha256": "832b711ba404c5fcf118740bb3a24bf544fb36b8b47e4fa0c202e7c53a002ad4"
+  },
+  {
+   "path": "models/shadowheart_Genesis9_Mouth_R_1001.webp.import",
+   "size": 1079,
+   "sha256": "096332d5a9aca4d458321f0a7f2da235d03ef446e83c36a6eaedf6fe327298a5"
+  },
+  {
+   "path": "models/shadowheart_Genesis9_Mouth_R_1001_50.webp",
+   "size": 29044,
+   "sha256": "3d56d331c66992827a1d1448c83f2d5e75837c6ef5f6859d84fcaf537efced1d"
+  },
+  {
+   "path": "models/shadowheart_Genesis9_Mouth_R_1001_50.webp.import",
+   "size": 1087,
+   "sha256": "3427d23de56f0e188b32e442926ede0c52f7bd61e380d2b609520eacc1817d93"
+  },
+  {
+   "path": "models/shadowheart_GenitalsColor.webp",
+   "size": 3196,
+   "sha256": "e3fc07ba1d46ef91c26456ffd106ffd690049f24a28466c31b71d5c980bf7e51"
+  },
+  {
+   "path": "models/shadowheart_GenitalsColor.webp.import",
+   "size": 1055,
+   "sha256": "b1db13249e3d4b420615307abddb07efa378e53ee2c53c3b49cd1f5c2c2ce8fd"
+  },
+  {
+   "path": "models/shadowheart_HUM_F_ARM_Nightsong_A_Body_A_ALBEDO.webp",
+   "size": 212360,
+   "sha256": "2e09604f567bf9223f0e6ade5872c9efdcbe99ccedb984479135b94e037c4697"
+  },
+  {
+   "path": "models/shadowheart_HUM_F_ARM_Nightsong_A_Body_A_ALBEDO.webp.import",
+   "size": 1120,
+   "sha256": "c353fe04a7c8a0931f82774a577ebbc4d4719612b02d8737a9d1a1f31abd79cd"
+  },
+  {
+   "path": "models/shadowheart_HUM_F_ARM_Nightsong_A_Body_NORM.webp",
+   "size": 46018,
+   "sha256": "e5925f9de420e50c75848ed2c86e6d9746a27cc97c08518674fe62c18df8c78d"
+  },
+  {
+   "path": "models/shadowheart_HUM_F_ARM_Nightsong_A_Body_NORM.webp.import",
+   "size": 1108,
+   "sha256": "cf975320bee4fe7c3feaf769d7d99ac738028406c0e3bfd605ca251f0a536742"
+  },
+  {
+   "path": "models/shadowheart_HUM_F_CLT_Camp_Shar_Body_ALBEDO.webp",
+   "size": 77684,
+   "sha256": "527f5c1df90014fdd03b0f00e2ba89ee43aca229798c58e16b88837f99010754"
+  },
+  {
+   "path": "models/shadowheart_HUM_F_CLT_Camp_Shar_Body_ALBEDO.webp.import",
+   "size": 1109,
+   "sha256": "e924496d2295680447f3a589c545037808b1b3f696d9fc371b56b62d1467a76a"
+  },
+  {
+   "path": "models/shadowheart_HUM_F_CLT_Camp_Shar_Body_NORM.webp",
+   "size": 82428,
+   "sha256": "6cd7c5866e0e9219a6c89130df103baa96112b3baee1e0ae0e20845f78a8b7c2"
+  },
+  {
+   "path": "models/shadowheart_HUM_F_CLT_Camp_Shar_Body_NORM.webp.import",
+   "size": 1103,
+   "sha256": "1985860d832e33366aa11a368aa8e5194beb0acf072468e152c55d3abe6b0635"
+  },
+  {
+   "path": "models/shadowheart_HUM_F_CLT_Camp_Shar_Pants_ALBEDO.webp",
+   "size": 34448,
+   "sha256": "46a2a391d22bfeac6970568ea5c9bc1ee0d2b1e236c16062ccc0fa97f1b02647"
+  },
+  {
+   "path": "models/shadowheart_HUM_F_CLT_Camp_Shar_Pants_ALBEDO.webp.import",
+   "size": 1112,
+   "sha256": "674a87c686699fe73ebfb781a63171417f7737c2435e0fd1636c38de1d6132b5"
+  },
+  {
+   "path": "models/shadowheart_HUM_F_CLT_Camp_Shar_Pants_NORM.webp",
+   "size": 47530,
+   "sha256": "808ace1c5a1db1ba73be79501b6ef936b8146acd6cd6e034f42676d7a3087a09"
+  },
+  {
+   "path": "models/shadowheart_HUM_F_CLT_Camp_Shar_Pants_NORM.webp.import",
+   "size": 1105,
+   "sha256": "f88211fce6bb51ea33a982aa1418433058f3b236e871e1161a144ffb933ae0f7"
+  },
+  {
+   "path": "models/shadowheart_HUM_M_ARM_Camp_Footwear_Sandals_B_1_ALBEDO.webp",
+   "size": 51682,
+   "sha256": "4de97c0fb8da69a2058a507f38568083b890c65e486b8c06495728b618f6c160"
+  },
+  {
+   "path": "models/shadowheart_HUM_M_ARM_Camp_Footwear_Sandals_B_1_ALBEDO.webp.import",
+   "size": 1142,
+   "sha256": "2fe6677b3c872d0ca73d2c450c230940906e7242cc5595486474656129abbd88"
+  },
+  {
+   "path": "models/shadowheart_HUM_M_ARM_Camp_Footwear_Sandals_B_1_NORM.webp",
+   "size": 116426,
+   "sha256": "f2801aad52a36c86dd9bf7aa5ae5eb093cd2b75eb7db75dfa184034f1078fcb6"
+  },
+  {
+   "path": "models/shadowheart_HUM_M_ARM_Camp_Footwear_Sandals_B_1_NORM.webp.import",
+   "size": 1136,
+   "sha256": "75d23940550ebcc14616a142e71473fbfc17706e0be3234da8c53ed65bfe20a1"
+  },
+  {
+   "path": "models/shadowheart_HairD-HairA.webp",
+   "size": 495616,
+   "sha256": "f95f2b865bf289bd32c28c876e55d930da819290e72b986d48220e6c8e4d1c80"
+  },
+  {
+   "path": "models/shadowheart_HairD-HairA.webp.import",
+   "size": 1048,
+   "sha256": "6ae504142ab87d05d897ade9c404720e0aa3df05c75fb724744c8c1899760702"
+  },
+  {
+   "path": "models/shadowheart_HeadD.webp",
+   "size": 40384,
+   "sha256": "51c8e893601e60dbfdc864026b7f6de9a6034c5d3d31abfb66f4496e71b48c88"
+  },
+  {
+   "path": "models/shadowheart_HeadD.webp.import",
+   "size": 1030,
+   "sha256": "c655fd51d1f4d7850bf1966c18d85947fc35e2b138da3f4c1cc8b63e2e997090"
+  },
+  {
+   "path": "models/shadowheart_HeadN.webp",
+   "size": 18500,
+   "sha256": "5cc3754d738be034dd4f2f43c91736e59c485f78bb52432013b4807780324520"
+  },
+  {
+   "path": "models/shadowheart_HeadN.webp.import",
+   "size": 1030,
+   "sha256": "cb4e826f6a36762a1dd412b32c918ae62c1eafcd73f42279593e40fb66d0eda1"
+  },
+  {
+   "path": "models/shadowheart_HeadR.webp",
+   "size": 5802,
+   "sha256": "48ad37998736c5f5a214699aa54f42f7620787217c3565b22f1e252f2f666d93"
+  },
+  {
+   "path": "models/shadowheart_HeadR.webp.import",
+   "size": 1030,
+   "sha256": "67753c8de25d6a3f4c3e6f4d9584519ac7d3d1152a00a0928d68341ad632c938"
+  },
+  {
+   "path": "models/shadowheart_LegsD.webp",
+   "size": 19404,
+   "sha256": "5e211c7e6aec08cee77bde1a1445b6d281c145dac08b3f6463b252038aab8818"
+  },
+  {
+   "path": "models/shadowheart_LegsD.webp.import",
+   "size": 1031,
+   "sha256": "5fc8910854f911ba34f6afdd872723d671688ab9d3318eb8dedb3c9fd1b8ee08"
+  },
+  {
+   "path": "models/shadowheart_LegsN.webp",
+   "size": 12408,
+   "sha256": "86ccda58882bb832c401ae10a7a399b0df80fa9a5acd56183ad4606ac35f1bae"
+  },
+  {
+   "path": "models/shadowheart_LegsN.webp.import",
+   "size": 1031,
+   "sha256": "4323fc412e75384f4c943b843382b91342791c2ee99076d72908cfb69311149a"
+  },
+  {
+   "path": "models/shadowheart_LegsR.webp",
+   "size": 3016,
+   "sha256": "52b950078347af230f15ad2fa1cd1e822ec37b3944a24612ac9b1f46ad157c21"
+  },
+  {
+   "path": "models/shadowheart_LegsR.webp.import",
+   "size": 1031,
+   "sha256": "14ee482dae2998b646bafd73fad8d82a744b684c246306c279eea3e58ec5b12b"
+  },
+  {
+   "path": "models/shadowheart_NormalMap01_Thin.webp",
+   "size": 22152,
+   "sha256": "50687575d8851abbc5935f9dc589bec353a57aef9673432d4cf50118653f6bfb"
+  },
+  {
+   "path": "models/shadowheart_NormalMap01_Thin.webp.import",
+   "size": 1063,
+   "sha256": "78db0b5096eacde8b51b55d2e31c813f14f1061bde4793237ab5f5c505e2492f"
+  },
+  {
+   "path": "models/shadowheart_SU Lingerie Bra Metallicity.webp",
+   "size": 4302,
+   "sha256": "0ef0b2610addd19e5b4c64b0c8b82348e874d6678f3e0a33c5536a03729ada1a"
+  },
+  {
+   "path": "models/shadowheart_SU Lingerie Bra Metallicity.webp.import",
+   "size": 1097,
+   "sha256": "8b56ee8d023eead4f5bf0ff25990559d5ba1b2aaabf9dee63fb3ad8fdf5c8e0b"
+  },
+  {
+   "path": "models/shadowheart_SU Lingerie Bra Normal.webp",
+   "size": 32120,
+   "sha256": "bfc0db044e664a5d557864c2591aa39da4c49c766844696b510cb26fe7c87a59"
+  },
+  {
+   "path": "models/shadowheart_SU Lingerie Bra Normal.webp.import",
+   "size": 1082,
+   "sha256": "34e46145595220ab87b55deeb6128835e0a8518c0b4ba97ced17736dd1bbc671"
+  },
+  {
+   "path": "models/shadowheart_SU Lingerie Bra Opacity.webp",
+   "size": 139100,
+   "sha256": "7cbe3fdae6d359c8fc71ca08a1b0171cc38899ad2eae7a2437feb0185844a0cf"
+  },
+  {
+   "path": "models/shadowheart_SU Lingerie Bra Opacity.webp.import",
+   "size": 1085,
+   "sha256": "84888a82a0eca2ed2fc02c2bbfed7bd255d29ce2abfd105d8647af9aea8ce7fe"
+  },
+  {
+   "path": "models/shadowheart_SU Lingerie Panties Metallicity.webp",
+   "size": 4762,
+   "sha256": "30aa61be3b39670593968301f31cf023381980e5ffcf0045523653dc98523cca"
+  },
+  {
+   "path": "models/shadowheart_SU Lingerie Panties Metallicity.webp.import",
+   "size": 1109,
+   "sha256": "547c1cd722ae57f3716f57538473a6cef232d926f76831d3ce10036cf28b1f01"
+  },
+  {
+   "path": "models/shadowheart_SU Lingerie Panties Normal.webp",
+   "size": 29276,
+   "sha256": "1d3874b5f7eccf7d56db3415fb93c349884b77c5d6237a803c591ffe0bd828ad"
+  },
+  {
+   "path": "models/shadowheart_SU Lingerie Panties Normal.webp.import",
+   "size": 1094,
+   "sha256": "f4274abd6f1283e3cec3a5a458e8f022045cbec0e2d03f884fdf7fb8bbd4bbef"
+  },
+  {
+   "path": "models/shadowheart_SU Lingerie Panties Opacity.webp",
+   "size": 48044,
+   "sha256": "09c0d1a68d391a5b1a62c28da434cb1ef1864054c0af0554d17b56c20bff1a98"
+  },
+  {
+   "path": "models/shadowheart_SU Lingerie Panties Opacity.webp.import",
+   "size": 1097,
+   "sha256": "4c119d597e7f43712767542c49da8bfbc4c4af2b5b5771bd68db32a1e2491a01"
+  },
+  {
+   "path": "models/shadowheart_ScalpD.webp",
+   "size": 29706,
+   "sha256": "db14ee423721da686fafcd894be58cd0530a9b8fddc4f02b93f958aa0ecd7e39"
+  },
+  {
+   "path": "models/shadowheart_ScalpD.webp.import",
+   "size": 1034,
+   "sha256": "df727e2fd4de7013495171ba6eacc9a5fa17f7cbf253321fecabdccdc3f12528"
+  },
+  {
+   "path": "models/shadowheart_Stockings Essential_Garters_Base.webp",
+   "size": 26130,
+   "sha256": "bb3cc2ed21c067f3c4fd89b1c9e632262c3f0023898aefb513092fdb6f65ab75"
+  },
+  {
+   "path": "models/shadowheart_Stockings Essential_Garters_Base.webp.import",
+   "size": 1112,
+   "sha256": "bce7e2e5ed1848d1cb240c9e075b80ef5d3e1aaa1f20dd0fbe5a5b5ddb45fafb"
+  },
+  {
+   "path": "models/shadowheart_Stockings Essential_Garters_Normal.webp",
+   "size": 29960,
+   "sha256": "9ba83984ee5ce422e344a6fb8b0ff6b7c2fbb68523e562437cf5dcf49fea00c9"
+  },
+  {
+   "path": "models/shadowheart_Stockings Essential_Garters_Normal.webp.import",
+   "size": 1118,
+   "sha256": "e01b1b34588f5dc5257d1a90a4a947e3111e4c470c0034051e08d24372c65dd5"
+  },
+  {
+   "path": "models/shadowheart_Stockings_Essential_Garters_Metallic-Stockings_Essential_Garters_Roughness.webp",
+   "size": 33824,
+   "sha256": "1288b30c58127adc04f9b4ba847569aee3cf12bd55814af823ea368fdaadd0bc"
+  },
+  {
+   "path": "models/shadowheart_Stockings_Essential_Garters_Metallic-Stockings_Essential_Garters_Roughness.webp.import",
+   "size": 1238,
+   "sha256": "11c11780b7c9b756166707f534fb473f75b54ecb72856461f309d505b1b7abf0"
+  },
+  {
+   "path": "models/shadowheart_Stockings_Garters_Metallic-Stockings_Garters_Roughness.webp",
+   "size": 60322,
+   "sha256": "957ba8d298d05ddde2831fb303da81bfac731099ef676eec435c01c5e9a25fe2"
+  },
+  {
+   "path": "models/shadowheart_Stockings_Garters_Metallic-Stockings_Garters_Roughness.webp.import",
+   "size": 1178,
+   "sha256": "bd9cb052616e42e4a20cfe4720f9c4059b29cefc66a08d6133bd7992a169bbb8"
+  },
+  {
+   "path": "models/shadowheart_Stockings_Garters_Normal.webp",
+   "size": 55656,
+   "sha256": "9e9c1551e4caed3826afb9bef5b628dd06760bcaf9cd271bacce06c8c12756eb"
+  },
+  {
+   "path": "models/shadowheart_Stockings_Garters_Normal.webp.import",
+   "size": 1088,
+   "sha256": "af64d967ec9b8a3c2c0075b80d4a5d30a757419baa62e0540f5bacf4b878cb19"
+  },
+  {
+   "path": "models/shadowheart_Toenails_n.webp",
+   "size": 10648,
+   "sha256": "c11b3056cb071407487d21b94440118c21dbbc56866132913ec3496d2b6def2e"
+  },
+  {
+   "path": "models/shadowheart_Toenails_n.webp.import",
+   "size": 1046,
+   "sha256": "9a60893c76f827dbaf1116f9a5f0d95558d956a4eb3bcd716cc77ec04273d725"
+  },
+  {
+   "path": "models/shadowheart_Toenails_r.webp",
+   "size": 7618,
+   "sha256": "101ea9725725bffee10675c86ff97f758846c548c6f416c425ebf87430687fff"
+  },
+  {
+   "path": "models/shadowheart_Toenails_r.webp.import",
+   "size": 1046,
+   "sha256": "4f64c3c0d033c8cde98f2173d0d535002b71a4eb737924f5cb4ff51b88e5cb63"
+  },
+  {
+   "path": "models/shadowheart_nails_d.webp",
+   "size": 47798,
+   "sha256": "4ec56ecb9ff3ee0383d12d4d395c4e46387edb70af6f9e48beb3be25a9ca6f78"
+  },
+  {
+   "path": "models/shadowheart_nails_d.webp.import",
+   "size": 1036,
+   "sha256": "704ec8c564979ba085ccaec8d3e66245b5a759c7fc931593de52b4c8b138d09b"
+  },
+  {
+   "path": "project.godot",
+   "size": 174,
+   "sha256": "13d33e6dd0fa7ffef20785359061169b7b5c60f71ba3fbf3f8b297fda0ddf3f2"
+  }
+ ]
+}

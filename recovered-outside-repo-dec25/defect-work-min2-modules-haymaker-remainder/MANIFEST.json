@@ -1,0 +1,708 @@
+{
+ "batch": "defect_work_min2_modules_haymaker_remainder",
+ "source": ".defect_work/min2/modules/haymaker",
+ "repo": "mhvnsnt/XXXSL",
+ "dest": "recovered-outside-repo-dec25/defect-work-min2-modules-haymaker-remainder",
+ "file_count": 136,
+ "original_bytes": 54627383,
+ "zip_bytes": 39356727,
+ "zip_sha256": "9bbfd917531df2dc49a2e656de394dea8a852b6d25d60312463672e7161a995f",
+ "zip_compression": "deflate",
+ "parts": [
+  {
+   "name": "part000",
+   "size": 20000000,
+   "sha256": "84a6fd62025c07e1e1a2eafac5100f21ffeebf68a25e6265d27d2d618d91f456",
+   "blob_sha": "a3defbda52ba611d743508e0744abb6232b25bc0"
+  },
+  {
+   "name": "part001",
+   "size": 19356727,
+   "sha256": "9979169cda7208230ca3af0150a70f957941d14f4a5a128150782d80b490b00f",
+   "blob_sha": "8d7ef624b17a61dbf3cb3aaaaa06098b585d5f20"
+  }
+ ],
+ "files": [
+  {
+   "path": ".defect_work/min2/modules/haymaker/.gitignore",
+   "size": 87,
+   "sha256": "8865f3510638ac96aef0092f2e4dc46a74d100823668b1640602ae09b2f2b095"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/audio/boxing_crowd.mp3",
+   "size": 361197,
+   "sha256": "cfbac9196bdf11b26f1303ef3aa9629c1f4308788b69787418dc84a6a4600896"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/audio/boxing_crowd.mp3.import",
+   "size": 394,
+   "sha256": "f54923e4197e128b604f84992b6ed960f407006d6b21385165f2074ac6a4eebb"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/audio/punch_crowd.wav",
+   "size": 1152078,
+   "sha256": "ca173b536ad6096e2bd5c2c26ef749188afd991a15c5ba4b26b86b8010fb7288"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/audio/punch_crowd.wav.import",
+   "size": 520,
+   "sha256": "270ac545a8b57f7bea6710fa5b3f7c540ab043731729bf7089f4b399bc07bab3"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/audio/punch_land_heavy.wav",
+   "size": 40616,
+   "sha256": "3ef4bcf1a5be90a8318b7545d0f9e1e9e78667e8508826f7c246733439e3f534"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/audio/punch_land_heavy.wav.import",
+   "size": 535,
+   "sha256": "03b353d5dba58ea2affe84741eed536608305fbd0239a9bbc0551c30835af9d4"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/audio/punch_land_light.wav",
+   "size": 22976,
+   "sha256": "4ba67906617f330517b1e50cc166c02678a987011b08fce9f5df8b2e77948b79"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/audio/punch_land_light.wav.import",
+   "size": 536,
+   "sha256": "ccb5ceedaf34fa10cb0284bca626d80b258c0bb9d68f2ec5b1782548108bf3a3"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/audio/punch_swing_heavy.wav",
+   "size": 28268,
+   "sha256": "0a142c4875165010f5351e0372b98dcc1a01945b8871469d13d2e6ea295efab1"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/audio/punch_swing_heavy.wav.import",
+   "size": 538,
+   "sha256": "a258acab6ce1532e4e3975213a840a5b090d15025e249e6c4a4b8fb8cd67f6d4"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/audio/punch_swing_light.wav",
+   "size": 17684,
+   "sha256": "42d69b26072bd4ff25603f1415268d9262b2ae48a4c0b39cbc2707f37cf86aa9"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/audio/punch_swing_light.wav.import",
+   "size": 539,
+   "sha256": "86c4fe5f55bf4735a6aa0f892fd1dfcc3949bf7f93b44d8a29af29617d686d5d"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/audio/win_cheer.mp3",
+   "size": 241389,
+   "sha256": "a5be39fd111180253444c0c241895864b9c5100ecb96b65f06b161f1b8bc7006"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/audio/win_cheer.mp3.import",
+   "size": 385,
+   "sha256": "f45b1e3cfb4017aa91ca9e3d81f268506d27e2cbf661a02f3451a062e3cb4caa"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/audio/win_cheer.mp3.import-bSrv0i",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/atlas-basecolor.jpg",
+   "size": 1358319,
+   "sha256": "8021207f43f8f25faee566076b7259182ba904d7cbaf8d225f6620a498bce2a7"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/atlas-basecolor.jpg.import",
+   "size": 980,
+   "sha256": "3de35d6da7f09e19c26c35caa3be8d0377d14a2e0b76b4fc908499e0a9d6351f"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/atlas.fighter",
+   "size": 1757084,
+   "sha256": "0672fa6136463d27efbf7bb8bda9f31396ef38fb14f849449a7a0853355dbba6"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/atlas.fighteruv",
+   "size": 935652,
+   "sha256": "c36550d05278c2791c2406df5d4f834854c372b63d85b4f407730cbe0af6ccc4"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/bruiser-basecolor.jpg",
+   "size": 1374506,
+   "sha256": "298587a882702a9159b925d4b578115d7edffcdef63ca13aff696a83f5bfff7c"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/bruiser-basecolor.jpg.import",
+   "size": 985,
+   "sha256": "c0bf9823fe38c1f3547f41496458dee4021148b5b35a71a1f52375160b20abd4"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/bruiser.fighter",
+   "size": 915404,
+   "sha256": "5298b2f00f6e536a4aea62237ed744ac7037554bc0cfa90e43055fc0af404d46"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/bruiser.fighteruv",
+   "size": 1028220,
+   "sha256": "17988587d1ffd54282f60c8ed5b1fe96b63f98d87fe3fc52a6c1c4a1523b4c6e"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/business-woman.crowd",
+   "size": 645272,
+   "sha256": "1639313ae26b5a180969c17c3b2905f3d8f3a94c23c7c9a8d5a5c05511a50355"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/cassian-basecolor.jpg",
+   "size": 1328026,
+   "sha256": "fe09e8b1df83b80cca16effcc3bab13ca652331031b592d3c47243a96dcc444e"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/cassian-basecolor.jpg.import",
+   "size": 986,
+   "sha256": "c18e111b1a027a7c937f3586faf5f10f61ef9ffccc9aefd27da46294cff952ab"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/cassian.fighter",
+   "size": 1773284,
+   "sha256": "1e87f75f89fe73c5d536c57198c408fc32039e50d188821b701a333dad239ce9"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/cassian.fighteruv",
+   "size": 1556076,
+   "sha256": "7560085e6f355c2639c29552c8c0522beae08610de97809fc1d06c980756e4d1"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/casual-man.crowd",
+   "size": 630840,
+   "sha256": "e2c241f5a36402b3215361db77065fc761c165fec96155264a9e81a3ce773065"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/casual-woman.crowd",
+   "size": 634400,
+   "sha256": "b6369899c9a69735adf4173f866c35f917f715b5a5f6f1a4a580e124c219a02a"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/crowd-blazer-burgundy.jpg",
+   "size": 31928,
+   "sha256": "cc816e0cf6c0f60a469d363ac5526c81ae408c4dccbe2c6d5e76188e610eeb17"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/crowd-blazer-burgundy.jpg.import",
+   "size": 997,
+   "sha256": "96fe3e139f19a9de9daecae986289bf58588f67f494d0a2ac8f8fdd9137c73a7"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/crowd-blazer-navy.jpg",
+   "size": 37692,
+   "sha256": "d28e358d65bcb152577ad1dde9b2fdfb55c64973474ae1b3b9999f374ea9ac13"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/crowd-blazer-navy.jpg.import",
+   "size": 986,
+   "sha256": "83aa63b0e4a046bfab304f6f0535b5bb252b6ac73f7c04a46d7744f16131a160"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/crowd-polo-red.jpg",
+   "size": 30915,
+   "sha256": "d53bc2973167c670af2372808c539400bcb838c1dc5ff81f0acfa6c6b3aa9330"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/crowd-polo-red.jpg.import",
+   "size": 977,
+   "sha256": "b9848823afbbed10f7ce4c8d95e3bb9e013a689d7ec5a1fdd4d40707332f1c3d"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/crowd-suit-brown.jpg",
+   "size": 33905,
+   "sha256": "0b40f1efec73550b793e70321a685db01efc20763a8cf659fc05ff46c8a42703"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/crowd-suit-brown.jpg.import",
+   "size": 983,
+   "sha256": "4cdde07378a18504f5a5c09e5b4fa91156aa8e3fe8a0a5d0de57bb6d52bd6ea9"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/crowd-suit-charcoal.jpg",
+   "size": 33577,
+   "sha256": "844582e92be2ac6a9760efccefca73ee21d1400c9dfdd5b6c7b0bcb7a5d57b27"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/crowd-suit-charcoal.jpg.import",
+   "size": 992,
+   "sha256": "5adf30c8da3bce3a41f34df06df33af8db739b0096eb23de3e69a7d8db801b64"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/crowd-suit-navy.jpg",
+   "size": 32064,
+   "sha256": "6561f6181e1bdbf8494583c265e2ff86572bc183726a701ea65c7dac5093baa6"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/crowd-suit-navy.jpg.import",
+   "size": 979,
+   "sha256": "50d7efc4e3556d3f92122d811d22c598e390c6f4ab03c4f17bf40be56e159aee"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/crowd-tee-gray.jpg",
+   "size": 43247,
+   "sha256": "d61d5706b7d8dc3afbe27e43ee32ad2c58efd3405aec9e1db66a5f5f763e6a32"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/crowd-tee-gray.jpg.import",
+   "size": 977,
+   "sha256": "a4640682e2d496112f2d359f17226379e5a3a180b7dab5fa94a70df11d71b49d"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/crowd-tee-green.jpg",
+   "size": 31944,
+   "sha256": "da15d9fe0ec0ec72255264e64d78c10cf8a5424ba1617726e345a2d3296e1f9a"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/crowd-tee-green.jpg.import",
+   "size": 980,
+   "sha256": "cbf3dfc83b78f141cd099a0b89bc9e39cb854d24fc4c2e7f448ce7c36b06d5e4"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/crowd-tee-teal.jpg",
+   "size": 45926,
+   "sha256": "bf64c4131522d04a67d0fde8738ba243dfb2ae5edefb4d1d65ca10dd868d575e"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/crowd-tee-teal.jpg.import",
+   "size": 977,
+   "sha256": "5519f5b4f4c95c195999a173faa65a314b817d49589fae91ae7a3c61bcf24e4b"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/crowd-tee-yellow.jpg",
+   "size": 37309,
+   "sha256": "2bcd3316348e99f0cfd3166facea65b046be8017e2245501ffee2e54437fd506"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/crowd-tee-yellow.jpg.import",
+   "size": 983,
+   "sha256": "96a896d552d437174965589b0e8fd0847fa30db5f4913fc868b7386b2776fd7e"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/duke-basecolor.jpg",
+   "size": 1241084,
+   "sha256": "1c5d8e9f7f12dc01929903d498eb9e442e34858a5e0bade872b1c8c7c6176e77"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/duke-basecolor.jpg.import",
+   "size": 977,
+   "sha256": "093465ae9d25211b4fdaaa6706f07e4333d35a1441a0a6ed91f762023a67b155"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/duke.fighter",
+   "size": 1805900,
+   "sha256": "615613ccb51e8b5722c8905f6fb89c2cce968cecd15506e3ab3e63e3d1eeef98"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/duke.fighteruv",
+   "size": 946956,
+   "sha256": "e3ac6f1d8246c60d9d1643d0efeda999ef84b843e711e8c84d0b21d92f82720b"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/fighter.clips",
+   "size": 336644,
+   "sha256": "b519d2a13c4f9b6453128f56d461bba88182d9df3a1e9157f98c0b08e7777c18"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/goldie-basecolor.jpg",
+   "size": 1446329,
+   "sha256": "91b9b778d0d2c1a03cc358798f4e919b1c52c7438e3c48d1620fdc879816d7ed"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/goldie-basecolor.jpg.import",
+   "size": 983,
+   "sha256": "63a70e1fff676eb7e293855a3324d54930ac856469861f31d341585e42bc1af4"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/goldie.fighter",
+   "size": 874532,
+   "sha256": "b087914d9e8b9a8a45e1425e66982d370b1c9ddb045aa8ece7b32e1fd30c010e"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/goldie.fighteruv",
+   "size": 513816,
+   "sha256": "2de2f8b4c9e4a1addad20f73c4b31fe4682b04e89b3fb388874bd6bb400c94b0"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/hunter-basecolor.jpg",
+   "size": 1321682,
+   "sha256": "b7cbb09bdf96b6a238f9b308c0079ef319de2c2814ea371b3f934fd2db529b91"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/hunter-basecolor.jpg.import",
+   "size": 983,
+   "sha256": "747e6e42bb5a9d4b5b64d4614a5993915704e0cb624d39e4b45ed382ad403a74"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/hunter.fighter",
+   "size": 444812,
+   "sha256": "9983515e143ae5b130ec57a5bed1434b08c319ab061dec4ff1687949a1fbd3b2"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/hunter.fighteruv",
+   "size": 500892,
+   "sha256": "03b9c58e7441e315c0c571a088c90cc3c286044bc7a59f629711cdd013573cad"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/jaison-basecolor.jpg",
+   "size": 837707,
+   "sha256": "4188dc0c38eb3990be83c19a53882d18c04fc2409c253f4116f3b58c9931a311"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/jaison-basecolor.jpg.import",
+   "size": 982,
+   "sha256": "0cf62c64635fec504fe30286e882276f24ae5d79390c99eb2e55804567a79f01"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/jaison.fighter",
+   "size": 405800,
+   "sha256": "9fc240febc88fe3ebe4d9493de1dd073ff401390af0201363b0898b612caf82a"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/jaison.fighteruv",
+   "size": 462924,
+   "sha256": "41c493abfae6c9c2621a65526d0881e54586058cccbc97e25d24aa580a8b71fe"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/mack-basecolor.jpg",
+   "size": 1244425,
+   "sha256": "139856b353ec84d91f49749fa083427e250a67aff9492791bda88adbea485f02"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/mack-basecolor.jpg.import",
+   "size": 976,
+   "sha256": "d1fb6cab2c44c64ec1f476cadf458c149861543e2cc4e855eb2ac2c84ec6d38f"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/mack.fighter",
+   "size": 924884,
+   "sha256": "f84b9c59acdd565fa13bc0b342123d9dcc265634dd4f03ce1b1ff93ebdfde230"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/mack.fighteruv",
+   "size": 559476,
+   "sha256": "051ac50257a174652bff236f8bc5555e7b7d8c1aa7c074849241b3f7975d608d"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/nico-basecolor.jpg",
+   "size": 1534566,
+   "sha256": "0c2d04b104f5a20e18b2c7948cbfdce718b9a7ec37bf99549e830ffc9aa97639"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/nico-basecolor.jpg.import",
+   "size": 976,
+   "sha256": "4a5d27115eb1e1f81e901fbbbe8aec4db995e17464b1332caf7c6261183eda32"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/nico.fighter",
+   "size": 905612,
+   "sha256": "e6c2a60e833b3948a5756f1ae0725c16e8e6c69f7dd7b40a8bd7f00692d9329d"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/nico.fighteruv",
+   "size": 1012572,
+   "sha256": "6f66b060e86462b25e68b5b6ebafe465b29837840ddd4759322bcdab860967a8"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/suit-man.crowd",
+   "size": 635504,
+   "sha256": "57fa708405dae7394136df8ebc6c2f7e66c8158be33bdd0954d30005dc3dd082"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/sylvie-basecolor.jpg",
+   "size": 1455348,
+   "sha256": "74dee7a85a0fa894d3d5e1cfa7090437d95ae33ff2e72ec1a3768067a71f3443"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/sylvie-basecolor.jpg.import",
+   "size": 983,
+   "sha256": "37c0ab75756c139750bd94a199d3d0cb1bf1becab84c216c3b7b4f2ef8847588"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/sylvie.fighter",
+   "size": 1756148,
+   "sha256": "2953bdd42c43518e7b9a0f6d7d26427fcbd6575097d96ef0149b3f94fd017da5"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/sylvie.fighteruv",
+   "size": 1524996,
+   "sha256": "271e6d228b45dbf1d4f063c76d15a4ab1acb8653dd4bf614b593d1fc8e6cf3e3"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/tycoon-basecolor.jpg",
+   "size": 2705264,
+   "sha256": "9f799120c155e15ef0eeefc54daab851732aaeda5f0b0fa7a815dfb7d4b0146b"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/tycoon-basecolor.jpg.import",
+   "size": 983,
+   "sha256": "bf8b5ce59e65581293c71a0e83acbaefb73cf1ed74e1585c571bb180c1b8c27e"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/tycoon.fighter",
+   "size": 821540,
+   "sha256": "f2f62ef219e963d679b6d8e55e026ce0da82f5065b32ec3dd72bf044b3fa53dd"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/tycoon.fighteruv",
+   "size": 373668,
+   "sha256": "88ebea8704e976abdadd2d4fe01c4e7f4ff4c5bf95e20a2e411edc41465aa46c"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/vera-basecolor.jpg",
+   "size": 1410888,
+   "sha256": "5a7a260194828ebe47a566548eaca53df9cb6aa709d8a8deb8672cb9dffb7c19"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/vera-basecolor.jpg.import",
+   "size": 977,
+   "sha256": "d2ed64b50baf39e92e453e78c8057b7d642dd69b24ff0ab06b118afe68a0de08"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/vera.fighter",
+   "size": 1818344,
+   "sha256": "a368337947e4829d252e5857e5c2f74f8c1e9abd719a0b2c38047ee49dd8a6dd"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/models/vera.fighteruv",
+   "size": 1002960,
+   "sha256": "10800b8bf4d541105a90ba02690d05018caae2a18c52479b988672ba62200dc6"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/music/title_intro.mp3",
+   "size": 5777877,
+   "sha256": "e6e221acc3f80eeede592907e97e42f2993592441e69bc71b276f3f7448a4341"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/music/title_intro.mp3.import",
+   "size": 390,
+   "sha256": "b562deb78e0ea738330f14c411f317c882b85ecbda94e1a455a34737c0bee15a"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/ui/settings.svg",
+   "size": 857,
+   "sha256": "647dfa776fca49292ecceb636f6c98ce0f987d5e6bf6c00690736ed814a99272"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/assets/ui/settings.svg.import",
+   "size": 1051,
+   "sha256": "7dee4e8afd0e4d0ad4c4cea4a31bd86bfb39fe1b7dca39d8e4babe7285a6b8fb"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/icon.png",
+   "size": 1520643,
+   "sha256": "6defee98396e1c9257645e89793a58153b3982b2525e60ba0a30f481defdb9a9"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/icon.png.import",
+   "size": 933,
+   "sha256": "218e3a2a608827130b46883582ad1eb5e1f6134628022db404bcf18632bea874"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scenes/main.tscn",
+   "size": 179,
+   "sha256": "7f10f26d5f8b26ac5c7712ec58be98d8ec82f58be94e1cdfd83cb1ea3df1e2ca"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/arena/arena.gd",
+   "size": 24909,
+   "sha256": "3309b8f37fa8f71516bc141f194ec0bf3cd29bf7316fcae0e32bebd3847cd219"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/arena/arena.gd.uid",
+   "size": 19,
+   "sha256": "48b18ac8e8308748092332e0dc67efb5b269b9369898f839b63f60346eb32575"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/arena/boxer.gd",
+   "size": 3477,
+   "sha256": "40b7e005113a64ed2afed58888a03422ad24378e9fda0a3bff1022d948fa058d"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/arena/boxer.gd.uid",
+   "size": 20,
+   "sha256": "dcc3e275527c27f00b4a14d6719c82b9d9b76b7fc5fa6454f6e099e80517a224"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/arena/choreographer.gd",
+   "size": 11904,
+   "sha256": "99621c03504185159eeaf58226be281750b0020157f850b970a347d7724f6c77"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/arena/choreographer.gd.uid",
+   "size": 20,
+   "sha256": "901e5464701706a836fb536e4c5462c3c38984a41bea426a7fe828ffa2a2e539"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/arena/crowd.gd",
+   "size": 8047,
+   "sha256": "86d05908ab4cded92a1f0c37e7be08706ac58974112a63ce7b5117543feae33f"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/arena/crowd.gd.uid",
+   "size": 20,
+   "sha256": "d71f9fc155970ba5563d8d3cfce7ec799d7a1b7d86694c9820e8ae59d99698eb"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/arena/fighter_animator.gd",
+   "size": 12986,
+   "sha256": "2219b18e5b94365db580317a7f97201bc86e328aefc27132f61e0d7ea78719bb"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/arena/fighter_animator.gd.uid",
+   "size": 20,
+   "sha256": "35240791726ff3cddd906ac5430c15e24d00ff322d124bb32a56837d62c753ac"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/arena/fighter_assets.gd",
+   "size": 10937,
+   "sha256": "d3a9030043a6b504cf510268b7b7b1b5c6f2f3ea8a0718cce1505f090dc21bbb"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/arena/fighter_assets.gd.uid",
+   "size": 20,
+   "sha256": "69458cb77a0501a275849f8f3256e992e5fa0a2cb7bd87d7c7a057eddf82b19f"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/arena/fighter_director.gd",
+   "size": 22063,
+   "sha256": "7f08ce53302b03eace8c89d4796b12a78e19f33f9c9c410c570a3ff32bbe2f1b"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/arena/fighter_director.gd.uid",
+   "size": 20,
+   "sha256": "51a87706140ea86e8eae7ca9022b938811ba7b7d946875b9b3cbe6baf5ea5c48"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/arena/fighter_pose.gd",
+   "size": 2313,
+   "sha256": "b5776616e98ab972b4629330da35ba553d07d41b29817157038ce97c95d59def"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/arena/fighter_pose.gd.uid",
+   "size": 20,
+   "sha256": "d417e5009d168a3c0c8731a949509a2eb1d9c0bea7b52c588bcc46d2d3f4190b"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/engine/attributes.gd",
+   "size": 7245,
+   "sha256": "008ad3b8b272dc77ca9145136a5fb50063fa73f1bcd35f0052be809fe4f02fb6"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/engine/attributes.gd.uid",
+   "size": 19,
+   "sha256": "77d276c3a6923aec24eb0fff96736113bfb6ad40bcc42e09753732ecd056dd2e"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/engine/fight_engine.gd",
+   "size": 19926,
+   "sha256": "2ab0e091e1ecbe6843c48df424f750042767f3b05ae2dd7f6151c5f609a53464"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/engine/fight_engine.gd.uid",
+   "size": 19,
+   "sha256": "fd7d73b8b39dd4e2899652d67e67fbbfae2db6a589f2d8e1f9954e89248e5c2c"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/engine/hm.gd",
+   "size": 2759,
+   "sha256": "3e98496e3ec378206e34180ff77a9581ab00c0206b5ce9b9aefc104e7bff7178"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/engine/hm.gd.uid",
+   "size": 20,
+   "sha256": "9322cab5a92e8aebd1cca3dd2c2c035b076967fe9cff09ced6253be676300702"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/engine/opponent_book.gd",
+   "size": 11512,
+   "sha256": "c5d57c7dcc137a6b139c9b2dc4057609572d7ad8e69932413f0662a814ea41a6"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/engine/opponent_book.gd.uid",
+   "size": 20,
+   "sha256": "d434b43d475c8f27de40ab021f9a1ed237a94ea33a200de61e888ebaf5af9950"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/engine/scoring.gd",
+   "size": 2565,
+   "sha256": "66e905b8dc516ca34df8646bc3cf9a181468f107582eda9538057b18b48f56dc"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/engine/scoring.gd.uid",
+   "size": 19,
+   "sha256": "ba4893207a7b787bbf270f68fec9988dd1ddc02d51c4cb8017e248ca7fa51905"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/engine/seeded_rng.gd",
+   "size": 893,
+   "sha256": "0988dc7c5ac7e45065b04d5ad81fd7272cd3945ec0a92509399729db2c25a542"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/engine/seeded_rng.gd.uid",
+   "size": 20,
+   "sha256": "2f6d219d58ec74720769f524590f25c84c596c85ce93d2725654041263054bf3"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/game/game.gd",
+   "size": 10281,
+   "sha256": "18f9e0eaab7933f7ff8cce712d78822017110a320528b475948c6ed7b5786339"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/game/game.gd.uid",
+   "size": 19,
+   "sha256": "868bf9469053cb0b0586b46fbd2e7c933a171b53cfa31aabd043aeca8ce097c3"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/game/main.gd",
+   "size": 85626,
+   "sha256": "a998a9d9eeed486896cf51d916e50c40e3581775a2069fc86af767338108b80b"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/scripts/game/main.gd.uid",
+   "size": 20,
+   "sha256": "ef2a27bddc24c40f8851430c096ac668633dfb9f7ad0c468ba72ae7f55686419"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/tests/audio_test.gd",
+   "size": 10160,
+   "sha256": "26b59434f9a5825be5eb88445a218402f1add57f07497577a4f2addd5dd75167"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/tests/audio_test.gd.uid",
+   "size": 20,
+   "sha256": "e3c557c827db7c8990023d43f141ac654db44bc7a7c740c746cf93537cddef6c"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/tests/input_test.gd",
+   "size": 23226,
+   "sha256": "de4160cf8668d9d8795686e1630f11b931c8b86deff946de0c32b8411f3a3b2d"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/tests/input_test.gd.uid",
+   "size": 20,
+   "sha256": "8f00f8cd878681b30e8956417c98e5a2a025c34ef275f8b6ad2086a34ba64136"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/tests/layout_test.gd",
+   "size": 11715,
+   "sha256": "1e788798876c1a8b7df48ff1646b42a58006d5fddad0740296431c70563cb7b2"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/tests/layout_test.gd.uid",
+   "size": 20,
+   "sha256": "b6caf4784da91e49cefb95fe62bc5225861adb42fdbf733c22c149c7edb4f3d4"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/tests/run_tests.gd",
+   "size": 32307,
+   "sha256": "6cd4c9535386030d2e3632eed9d66a3ef1b7ed936ff6ee90091df8a9bb171849"
+  },
+  {
+   "path": ".defect_work/min2/modules/haymaker/tests/run_tests.gd.uid",
+   "size": 20,
+   "sha256": "a0b2d68db1d1395d50b9bd078ad4fd49b489689c0f97b5e4636de3a9d7fd2b84"
+  }
+ ],
+ "reassemble": "cat part000 part001 ... > archive.zip; verify zip_sha256; unzip"
+}

@@ -1,0 +1,51 @@
+{
+ "batch": "girlwork_extracts_nn_mei",
+ "source": ".girlwork/extracts/nn/mei",
+ "repo": "mhvnsnt/XXXSL",
+ "dest": "recovered-outside-repo-dec25/girlwork-extracts-nn-mei",
+ "file_count": 1,
+ "original_bytes": 443563044,
+ "zip_bytes": 90056350,
+ "zip_sha256": "944826bdc8d0a5512cec6075ad16bec737f8ead2f290efa859de94d430d3d49d",
+ "zip_compression": "deflate",
+ "parts": [
+  {
+   "name": "part000",
+   "size": 20000000,
+   "sha256": "e152e6826c904a22994f31f49de3f1b39a9de78f1afe6750e9dcf64eb0dce504",
+   "blob_sha": "674a60c9c9c52c6d36ed25ec5c9454a599667ce1"
+  },
+  {
+   "name": "part001",
+   "size": 20000000,
+   "sha256": "f0e7b9adc916a9068607632f4e405e4da650d494bdac47a608aee477ffc12653",
+   "blob_sha": "ee4bd129900ef4d37b0fdc868904b670d9dcaac0"
+  },
+  {
+   "name": "part002",
+   "size": 20000000,
+   "sha256": "c48b5622701bbfd654eb060c2344ceb7c03acbdf3299bd0c5632347633c04601",
+   "blob_sha": "35d4365720004252bcf6f5e7e78729f0ccbf2cfe"
+  },
+  {
+   "name": "part003",
+   "size": 20000000,
+   "sha256": "47e44c1bd072f434adbfbac453908256ee987d1c815a233b4b24fee753e688f1",
+   "blob_sha": "b29e021b674b3b13e3993a1a7e6875b75a45255b"
+  },
+  {
+   "name": "part004",
+   "size": 10056350,
+   "sha256": "5a223499dbbd2c2f57424e2e3af1f37077826c047b94f53940f451fd9dcc428b",
+   "blob_sha": "3cbc094e290cb70b163c39971b8f3bc2693a1a10"
+  }
+ ],
+ "files": [
+  {
+   "path": ".girlwork/extracts/nn/mei/Mei_definitive.blend",
+   "size": 443563044,
+   "sha256": "35acc41308287e5dfe4363abc9c1618e8e266959b3a025f280899911e8b14c35"
+  }
+ ],
+ "reassemble": "cat part000 part001 ... > archive.zip; verify zip_sha256; unzip"
+}

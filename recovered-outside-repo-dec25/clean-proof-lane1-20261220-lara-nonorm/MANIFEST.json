@@ -1,0 +1,44 @@
+{
+ "batch": "clean_proof_lane1_lara_nonorm_20261220",
+ "source": "clean_proof_lane1_20261220/lara_nonorm.glb",
+ "dest": "recovered-outside-repo-dec25/clean-proof-lane1-20261220-lara-nonorm",
+ "file_count": 1,
+ "original_bytes": 272498644,
+ "zip_name": "clean_proof_lane1_lara_nonorm_20261220.zip",
+ "zip_size": 76141816,
+ "zip_sha256": "c2723ce63ed27e92c237587d1e92982c9cee6f3694319b0b86a7334fa32f251b",
+ "reassemble": "cat clean_proof_lane1_lara_nonorm_20261220.zip.part* > clean_proof_lane1_lara_nonorm_20261220.zip (pieces in numeric order); verify zip_sha256, then unzip",
+ "parts": [
+  {
+   "name": "clean_proof_lane1_lara_nonorm_20261220.zip.part001",
+   "size": 19922944,
+   "sha256": "c6dcd28efa17001c72c67dc8c811e4a2d3f111e0ab374385f48aee884e652911",
+   "blob_sha": "4d5dedce649babeee734b1aa7691dee30c1f60ba"
+  },
+  {
+   "name": "clean_proof_lane1_lara_nonorm_20261220.zip.part002",
+   "size": 19922944,
+   "sha256": "e65cbb3c9e16de5e8cfb87e5f8f33b022e05b23d4861651c13b37a65a55147eb",
+   "blob_sha": "459bd7f581588f459b87bc6e96638429a6008e7b"
+  },
+  {
+   "name": "clean_proof_lane1_lara_nonorm_20261220.zip.part003",
+   "size": 19922944,
+   "sha256": "4b7d00801f79e7596a48181ef6b7d767e2931f24310331f21170cecd9903a408",
+   "blob_sha": "de6fba9a87866b0f1bc5912da29e9a2bb967b18c"
+  },
+  {
+   "name": "clean_proof_lane1_lara_nonorm_20261220.zip.part004",
+   "size": 16372984,
+   "sha256": "a338da05d5efea0b756c98db91dbbb94da160316475540588ad0e0f57ba551b4",
+   "blob_sha": "68275d0320ba2743f79d76a3e0a1a2b772e3d57b"
+  }
+ ],
+ "files": [
+  {
+   "path": "clean_proof_lane1_20261220/lara_nonorm.glb",
+   "size": 272498644,
+   "sha256": "411eed31c50507e83de300516a0e3166ac22e21905aff6999342499f254dcaa6"
+  }
+ ]
+}

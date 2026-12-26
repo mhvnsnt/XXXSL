@@ -1,0 +1,108 @@
+{
+ "batch": "glbwork_malevola",
+ "source": ".glbwork (malevola files + malevola_src; broken symlink malevola_src/textures -> gta6-sports-league-mod/renders/gallery_work/malevola/src/textures recorded, target absent; unpack_malevola empty)",
+ "repo": "mhvnsnt/XXXSL",
+ "dest": "recovered-outside-repo-dec25/glbwork-malevola",
+ "file_count": 4,
+ "original_bytes": 334952203,
+ "zip_bytes": 239820643,
+ "zip_sha256": "4a04c7f9f0b5f992d3c35bd2de0b977f27b1313394f81ad64eb866e3ecebdeaa",
+ "zip_compression": "deflate",
+ "parts": [
+  {
+   "name": "part000",
+   "size": 20000000,
+   "sha256": "516842264bdcfa916a4f108f6c36a79712bddaf2f0c4e7e17c4f58872b46f186",
+   "blob_sha": "79309831f2842f53ac3ae135c07af7d176144c22"
+  },
+  {
+   "name": "part001",
+   "size": 20000000,
+   "sha256": "93d183bd42a0a2541ae411a5a97b61a9b9354a540d15c5b4e122c02f3086d90b",
+   "blob_sha": "5896633e9647ca706d52d28a97ffd355ba2c349a"
+  },
+  {
+   "name": "part002",
+   "size": 20000000,
+   "sha256": "685e652ac669039e73574967b3681bbea75cc1b78182b8eb9a9d697ea8806188",
+   "blob_sha": "095955f70128e258aae4c5a0413cafdb9579c8de"
+  },
+  {
+   "name": "part003",
+   "size": 20000000,
+   "sha256": "274c3f06a6b113e1388217f4a28ccd22df006a777b103196deb3b32957c67eb2",
+   "blob_sha": "03148744a584c6e0a9998b9b13ea3303d00fdf98"
+  },
+  {
+   "name": "part004",
+   "size": 20000000,
+   "sha256": "75d98eeafa5b3f00761761a43d9bdd07dc684518777a6998620d0c5a7eb0af1e",
+   "blob_sha": "245190c891aa1ff663a006be70fedcdf9cd48422"
+  },
+  {
+   "name": "part005",
+   "size": 20000000,
+   "sha256": "273378664c64dcbf7f80c961593f13d03fa55de3ecce3b6c7247f3a7b1c73b79",
+   "blob_sha": "756e252279c82725e6071f781fdc76d47751158d"
+  },
+  {
+   "name": "part006",
+   "size": 20000000,
+   "sha256": "a1b5c61f1a5de52eb452f8c4a45bd37b7b064e4354151f40f4b518333250c2b3",
+   "blob_sha": "30f2f513b10e938f07b6dd1b540ee857f2b769e7"
+  },
+  {
+   "name": "part007",
+   "size": 20000000,
+   "sha256": "7946af31e7cf2e0111325c5906e541a7d29be791de5e6d4dd794b9b121e6488a",
+   "blob_sha": "67e3e69945771a454e247c0866417357fd42040c"
+  },
+  {
+   "name": "part008",
+   "size": 20000000,
+   "sha256": "b458b61a075de8d8c8f439cba64448492f9d794f91eff336d23ff37782580902",
+   "blob_sha": "123a11038a268654244f6397cefa7dd35531a803"
+  },
+  {
+   "name": "part009",
+   "size": 20000000,
+   "sha256": "414659fa97f44a1b66440d8772e1a723bdd461982253332f1b4015f3416f4184",
+   "blob_sha": "82633e1fe55fdb294f0f71f952f38d6edd73a1c5"
+  },
+  {
+   "name": "part010",
+   "size": 20000000,
+   "sha256": "51c18ef185ba63b1b8fc11025ec62f360b87f17dadab56801e5cb8d367a4dff7",
+   "blob_sha": "b9495797d9d20a91d9c1f7f649fa7dab755ba7e3"
+  },
+  {
+   "name": "part011",
+   "size": 19820643,
+   "sha256": "11aa9722185827870b085c161d069d348da7ff2802f536442f9f81c3cf035381",
+   "blob_sha": "a38cf835d95a62f254166193e5586fdca6538411"
+  }
+ ],
+ "files": [
+  {
+   "path": ".glbwork/malevola.blend",
+   "size": 30160427,
+   "sha256": "a9e27063227e13cbfb05526cdd4db803cd493fe26229b0b0d56e77f3784d0702"
+  },
+  {
+   "path": ".glbwork/malevola.glb",
+   "size": 125690552,
+   "sha256": "032779a8f14c71f64b78b892ae6c1f9aaf296a828af383bb054243a1a12e710d"
+  },
+  {
+   "path": ".glbwork/malevola_export.log",
+   "size": 42898,
+   "sha256": "52af438f988a0a11d529affd99f9ba6f4e7a330f12fff93449e149b889b6cf7e"
+  },
+  {
+   "path": ".glbwork/malevola_src/malevola_plain.blend",
+   "size": 179058326,
+   "sha256": "63bfc13b2fbf62bdca03eff6c82f9492ec36e057734df2ac83dc12cbb4fe5305"
+  }
+ ],
+ "reassemble": "cat part000 part001 ... > archive.zip; verify zip_sha256; unzip"
+}

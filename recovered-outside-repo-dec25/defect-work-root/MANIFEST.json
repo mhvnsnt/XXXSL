@@ -1,0 +1,675 @@
+{
+ "batch": "defect_work_root",
+ "source": ".defect_work excluding min2 (next slice)",
+ "repo": "mhvnsnt/XXXSL",
+ "dest": "recovered-outside-repo-dec25/defect-work-root",
+ "file_count": 131,
+ "original_bytes": 1667559,
+ "zip_bytes": 320182,
+ "zip_sha256": "8d6d6d91d0628d34e86642e7598310c6c3f0e713703c184e05e1033eed382bd7",
+ "parts": [
+  {
+   "name": "part000",
+   "size": 320182,
+   "sha256": "8d6d6d91d0628d34e86642e7598310c6c3f0e713703c184e05e1033eed382bd7",
+   "blob_sha": "2db24c3cb6673d54e86d69a235bf44ca31824a55"
+  }
+ ],
+ "files": [
+  {
+   "path": ".defect_work/__pycache__/clip_numbers.cpython-312.pyc",
+   "size": 8914,
+   "sha256": "d638a07ec2df66b544b4d099cb5d1222667320c2b8546e18b390bf9378576440"
+  },
+  {
+   "path": ".defect_work/analyze_postfix.py",
+   "size": 4162,
+   "sha256": "e289d55af6be29364b0ec1d3ec7687daa48ff54f79d5ccae2d0015ea4f8f21aa"
+  },
+  {
+   "path": ".defect_work/audit_probe.txt",
+   "size": 66521,
+   "sha256": "6ee090e9ff1cc5159ca90a0d322c4b4ab2bb4d44e2ccc5f5861d8c295a0e996c"
+  },
+  {
+   "path": ".defect_work/clip_numbers.py",
+   "size": 5166,
+   "sha256": "4e2a93e04a03d01701958f43df4b945e60d1fbd907a59921deae4c8d53d2cf2e"
+  },
+  {
+   "path": ".defect_work/clip_world.py",
+   "size": 2964,
+   "sha256": "7d71126d210c551542acff70300a7638ca2aa6018cc1aa49e27323734f916b4d"
+  },
+  {
+   "path": ".defect_work/g1/league/ANIMATION_MAPPING.md",
+   "size": 6297,
+   "sha256": "fcc2c5a83b5abd79137a330221134577fddfab7dfe7a0c542f6097625d8c3bcf"
+  },
+  {
+   "path": ".defect_work/g1/league/creation/build_packages.py",
+   "size": 13022,
+   "sha256": "df71f5c37297badcd7b694d6d841b8c42183e5eb1be06430073bc5ca40434394"
+  },
+  {
+   "path": ".defect_work/g1/league/creation/creation.gd",
+   "size": 22433,
+   "sha256": "58cfda0bd5a0df175a55aab7bacb987994fa39c4685e131ef5e40dfb66f4a3ee"
+  },
+  {
+   "path": ".defect_work/g1/league/creation/creation.tscn",
+   "size": 11440,
+   "sha256": "754dbdcb5683f10e3397497872ea955f68c2dd074bdc8efc4239906e3b739aee"
+  },
+  {
+   "path": ".defect_work/g1/league/creation/fork_select_scene.py",
+   "size": 7878,
+   "sha256": "cb52eeb6e9f68cb9d2c77b8eb34f8251e1595614cebf17a2530f63d00041531e"
+  },
+  {
+   "path": ".defect_work/g1/league/data/character_packages.json",
+   "size": 53718,
+   "sha256": "59944e94cc081ebdb7ff4ee969da569ffd9189a277cb775cf9fd9ecceb17351f"
+  },
+  {
+   "path": ".defect_work/g1/league/data/morph_inventory.json",
+   "size": 221070,
+   "sha256": "07d241198d8b437c939f09e66dad587aee3f927160f0877e900d6bb1ebbb28cb"
+  },
+  {
+   "path": ".defect_work/g1/league/data/morph_map.json",
+   "size": 148212,
+   "sha256": "280ebd1cf06a13659007bbed626152208c9f12dc1a799012977d9f8e9a48edde"
+  },
+  {
+   "path": ".defect_work/g1/league/hub/hub.gd",
+   "size": 4838,
+   "sha256": "af9c27f87724724bf721010d88d3190b8ff8d0e2d7e8dcb320b8674f24d99b22"
+  },
+  {
+   "path": ".defect_work/g1/league/league_data.gd",
+   "size": 5911,
+   "sha256": "6839381ed5207d2ee1508888d554ba215b5b3d9755666c34366b455d50bcc3a1"
+  },
+  {
+   "path": ".defect_work/g1/league/mascot_fight/mascot_brawl.gd",
+   "size": 4485,
+   "sha256": "163cd1856b7ffb0859c92cd4363b1de09534da1a911a48380b258e5e1fbda0b6"
+  },
+  {
+   "path": ".defect_work/g1/league/mascot_fight/mascot_brawl.gd.uid",
+   "size": 19,
+   "sha256": "c7fb33a3311e77d4ef9b6dd98b623e9f5889b5629ca608794a9a47de4f5deb98"
+  },
+  {
+   "path": ".defect_work/g1/league/mascot_fight/mascot_fight.gd",
+   "size": 24426,
+   "sha256": "ea9288b72829530bc4aeb82003442f59b33e7be63c89315201170e2ccde21019"
+  },
+  {
+   "path": ".defect_work/g1/league/mascot_fight/mascot_fight.gd.uid",
+   "size": 20,
+   "sha256": "ba7dd4d3a73bcccded4217ed6b6cb679a2478901094a43d8deca80ed8603721b"
+  },
+  {
+   "path": ".defect_work/g1/league/mascot_fight/mascot_fight.tscn",
+   "size": 192,
+   "sha256": "2bb5a267abc4aff6b18080aab10c07307fb7d12ac39f50ed4f32908ee5daea5f"
+  },
+  {
+   "path": ".defect_work/g1/league/movesets/laura.moveset.json",
+   "size": 22584,
+   "sha256": "cd04ba961f813f2c1c027caa297959c92f1c1de7449b63540adea1ae71fdae4a"
+  },
+  {
+   "path": ".defect_work/g1/league/team_battle/contest.gd",
+   "size": 4436,
+   "sha256": "275d23a1f9fe073b92faa1f511a46fce1e350888879b3d30a110a935aad5672b"
+  },
+  {
+   "path": ".defect_work/g1/league/team_battle/contest.gd.uid",
+   "size": 20,
+   "sha256": "dba2768ccb3fe1c73226571107c5e79f7c4831e073a1ed903a641f77e4e10c73"
+  },
+  {
+   "path": ".defect_work/g1/league/team_battle/match_001_lineups.json",
+   "size": 4956,
+   "sha256": "3f366c1a8a05789629aa18a7046d30b0fead7c21607228f4da918fa992d1eab4"
+  },
+  {
+   "path": ".defect_work/g1/league/team_battle/team_battle.gd",
+   "size": 23984,
+   "sha256": "5cc4d5f6cdc1f28bfcbe83cd386ec0f35aa74cc0d42d264f8387fffa30f2b1e5"
+  },
+  {
+   "path": ".defect_work/g1/league/team_battle/team_battle.gd.uid",
+   "size": 20,
+   "sha256": "fa16dc4fed8000c2315b522f38314ac43b4879ce15ae92d8a06257c9c65846a9"
+  },
+  {
+   "path": ".defect_work/g1/league/team_battle/team_battle.tscn",
+   "size": 189,
+   "sha256": "6d156e216790837016f7e9fff0388f85cd8a7990bcf7670f27a0d0c009ac219c"
+  },
+  {
+   "path": ".defect_work/g1/league/team_battle/team_match.gd",
+   "size": 9019,
+   "sha256": "c657eaef85ad514365341a0774807cd2e245efe7e47c000b017ef25675613d34"
+  },
+  {
+   "path": ".defect_work/g1/league/team_battle/team_match.gd.uid",
+   "size": 20,
+   "sha256": "bd98082c8106dcc7e67e22428c22e368b3e469a44e27f52206d4c19506e89da4"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/CODE_NOTES.md",
+   "size": 3142,
+   "sha256": "6842453a0fe50b3f7652296b66a6edcef7c7d1209cdb0aed3f74f0b9b011bf1f"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/RETARGET_BRIDGE.md",
+   "size": 5798,
+   "sha256": "5d9f29cd928150c6a737e6b788d9c313b60b05189e8182261d18eb02d2ce8711"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/SECOND_GIRL_PROOF.md",
+   "size": 4967,
+   "sha256": "fb836a78faef4218785c7e1dcc5e8ca1e692d8a34a0b5556806519271b4cf6e8"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/STOCK_FIGHTERS_REFERENCE.md",
+   "size": 11174,
+   "sha256": "07763cad4f52c02c3e86c14a899b2e7816b5b931473c3fc7da0beda8fa0892d6"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/characters/baker.tres",
+   "size": 3675,
+   "sha256": "70cd6bc7466e40490a864054586e56be2e2b733e518f59f721028c9a3ea18c94"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/characters/bayonetta.tres",
+   "size": 3664,
+   "sha256": "7b93e4fcff7a8e6a01a029085032997f1a07b8f46530cb5d4057e79c0e432ffb"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/characters/cammy.tres",
+   "size": 3657,
+   "sha256": "a3e61eac87fb8dc75bd0e70ee1c4ce18951f222421f875e09072e798fdb0a956"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/characters/esau.tres",
+   "size": 3682,
+   "sha256": "33d76a4247e5ab6407aad01e2c17c8c321ddbd476b04b23cb15dc3716682a190"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/characters/hsien_ko.tres",
+   "size": 3668,
+   "sha256": "78ea57abb1884596993d9bf88584f7e232320870cb5a5b1388c70b1573679a9c"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/characters/karlach.tres",
+   "size": 3650,
+   "sha256": "5c4cbf394724a19c5a3e26e853af396c2ba444f1f6fb8f5d8f739af2bf39c4ad"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/characters/laura.tres",
+   "size": 4876,
+   "sha256": "ba4d3d11ce663d3898b4405444b6137b75bfd3bb103f8735db4a5e034844c9b8"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/characters/lilith.tres",
+   "size": 3681,
+   "sha256": "800c80299ddc32bdfe7315c36bfd6a7d2139f3d723910b6d45f492d7d29b3f2d"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/characters/malevola.tres",
+   "size": 3657,
+   "sha256": "5e256508143221dd0790f52acf7a6322fafc1c63969aad36732ca86aa18a47bc"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/characters/marisa.tres",
+   "size": 3654,
+   "sha256": "888ce6862f32170c5a333924a54f2a76227994acf908b15d2ad4cea62788d3c5"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/characters/master_raven.tres",
+   "size": 3682,
+   "sha256": "17340551c331233ccaa2d2c28e6896fc132465518f263158f35dc0d72789d3e7"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/characters/menat.tres",
+   "size": 3645,
+   "sha256": "4687512d7b606756de1f3c11fb227b3e4784f9dc5e24590a187ffa454441818f"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/characters/mileena.tres",
+   "size": 3651,
+   "sha256": "5cff9598cb7d8867afb906f9046705124ce9a7b7447bd56e266cbe90d1ad2218"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/characters/selene.tres",
+   "size": 3555,
+   "sha256": "ff31fd84fd77ca2c606e0801f9c0d09d01d7c0f07105aa35892e4d32d1368e0b"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/characters/thrud.tres",
+   "size": 3649,
+   "sha256": "e82c51ea140b66ead312de267bfad30c115714443f80b885800b016a598624f4"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/characters/tifa.tres",
+   "size": 3658,
+   "sha256": "fd9049e82b50e4c15c6ca69ebd2a7e8bc19304cf4343f612acd2e2c9859460e4"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/mascot_roster.json",
+   "size": 2659,
+   "sha256": "e8c0b12c450d84e045e0e3b9881a69a72d8f4afa7a144032e02c80df9d503a11"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/moves/laura/diving_strike.tres",
+   "size": 544,
+   "sha256": "196576ead52a77cafcc5b85f5c3de4b4b980dce839e7972e9cdf7bb76572adbf"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/moves/laura/double_leg.tres",
+   "size": 562,
+   "sha256": "d9a589bd3ff384e1706c45bf62b21c627973080ec7155b7786054545a3d2c5ac"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/moves/laura/lift_slam.tres",
+   "size": 540,
+   "sha256": "ec7c080dd549352860b396d1948551beb2119c4cf8dc94a7cd8541d8cff29cc2"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/moves/laura/rebound_lariat.tres",
+   "size": 617,
+   "sha256": "4201568ad5fc3bb895cbe9f3c345ad2d632bd9616c56da084bbd4536177de6bb"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/moves/laura/suplex.tres",
+   "size": 535,
+   "sha256": "81c1f7eff8bf5a0a0897764c97b1b4cc8512b69635faaa0c19c958b602c77e4f"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/moves/laura/tie_up.tres",
+   "size": 532,
+   "sha256": "d1fb68a74bb63b1726facfa5d0a482a6a311a3e3b0212367c805f62d6f6ce97a"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/reference_roster.json",
+   "size": 2128,
+   "sha256": "c520ac1fc9d0e2528a9e5e36ef1db21df49e01220429a236026664c81a5820b8"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/aelia.json",
+   "size": 3236,
+   "sha256": "bac295d2755e0c0ce14290966fe32ac0ed9a39548794701c76037bfd9e362174"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/baker.json",
+   "size": 2280,
+   "sha256": "645316bbc17726fee51e38492668363ecb72fa09567d56b100293191f32f7b7f"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/bayonetta.json",
+   "size": 10334,
+   "sha256": "cb5cb23c76a33ae2ffb0e95c34bc4ef1c17680d8109693103bfeffe96f9cf857"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/brutus.json",
+   "size": 3295,
+   "sha256": "cb212b9ac202b77a53f48b711990b1ac1ebb2ce3fea1c46e88607db511954bed"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/cammy.json",
+   "size": 22280,
+   "sha256": "b45184898b69c637b0c76b12c847a63d76009871fd8872c9b18778c3090faab3"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/esau.json",
+   "size": 7329,
+   "sha256": "88fa94d9287abdb4ecc339468059753a3266e870c9307d96d18023773d9d42cb"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/hsien_ko.json",
+   "size": 15502,
+   "sha256": "d7a1be2dd8c9fec37557c09b80fd9d232e142fffabe8579550b8c3ca1cc93a79"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/jin.json",
+   "size": 3292,
+   "sha256": "d4746743ed831699e4d55d21d189d16dcddd093191ec417c8ac36fb5508aa96f"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/karlach.json",
+   "size": 8468,
+   "sha256": "f2acb49f1eec515cac7d75674cf56b5fe427fbc01adabb017c29f9b43608cd7e"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/kenji.json",
+   "size": 3294,
+   "sha256": "46dc9cc82425457cfe47520950f1a2a7cfb6abdadbc40c79186f538518a4b9e4"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/laura.json",
+   "size": 9310,
+   "sha256": "705206b0ddc88809e8c1e6359205d040b9f2322b3b7e2dce188da4f2f92eac99"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/lian.json",
+   "size": 3295,
+   "sha256": "c5d480a5f1c68e87a1f6f47e6d44902f5455ad4967c8f66565d8c0f580279033"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/lilith.json",
+   "size": 13359,
+   "sha256": "616d6e35a968fb0c395ea495604b63dc7d3075213193ccb2ed8b91cf0d28db76"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/malevola.json",
+   "size": 9294,
+   "sha256": "75d3cee55634b7529eb808e146a3539df5285c9ca87ce9ef1243f9894bc868d9"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/marisa.json",
+   "size": 31940,
+   "sha256": "8563adcb64014ae119314ebd539e079528ebe028659bbb9ce5161f2981a80730"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/master_raven.json",
+   "size": 16322,
+   "sha256": "c389684476ec5af1c65e660ccdae72163c3b76eab49bfd216cbea502c4bf3228"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/menat.json",
+   "size": 10045,
+   "sha256": "ad0e1a370befe65997c9489319631f16d7ff71e36ab74e8e8c35503f5f73e021"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/mileena.json",
+   "size": 11470,
+   "sha256": "07aa4753d4e4c47f881131746d188a5fe1bcebc5bfa1117a7de3f00e199328f8"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/mira.json",
+   "size": 3295,
+   "sha256": "6204dcf1f43f30cd1b33fa1f168d05a14399ea1f10cddcbd14d72cab788b8e3f"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/rhea.json",
+   "size": 3295,
+   "sha256": "6dcc1cfc08bc71c00d683a127af0caa92ea08a8a0605f0e6f017eabfc17bf127"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/selene.json",
+   "size": 2697,
+   "sha256": "7476ffbe0d23798562109bfa8c1168b7fec5eff5b483e535f638f1bb785193e4"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/thrud.json",
+   "size": 9147,
+   "sha256": "59bf869e2c5d4f9c18da904031f23316e0fad0d2acde3b31e3ab4618cd7d6153"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/tifa.json",
+   "size": 20031,
+   "sha256": "28eed1f8703d09c0a8d1e3cca683113f2d2d5dd3ad292a510b687f9186d5321a"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/profiles/valka.json",
+   "size": 3296,
+   "sha256": "f6824172928c8ecb9422e1ef853379306555bec4bd867044e063e83dc6b16972"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/data/retarget/ual_profile.json",
+   "size": 3127,
+   "sha256": "383e53343a2f073c8550e6ee20a9cb06f03b30d8fedbf52a54c0fc59c97d74d9"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/scripts/fighter/fighter_model.gd",
+   "size": 43264,
+   "sha256": "c8cbd3358d62fe0213f40fca8a23e5dcc104dbb427a610739cb128404d8ac02b"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/scripts/fighter/retarget_bridge.gd",
+   "size": 13097,
+   "sha256": "58d80e1cd2d6bd0eaacf734ea794ce7ae729249f4f0fab814532e2affbb42ece"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/scripts/stages/crowd.gd",
+   "size": 5822,
+   "sha256": "3911aaa7ecda826fb5c510a1915598aa87beeee2c8a72739ebee6a99f7a83cf7"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/standalone/README.md",
+   "size": 1372,
+   "sha256": "d0bd8003832ddee6e6ce331eaa2d97950a68cbe0e187f1952cc01b797dc2b200"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/standalone/export_presets.cfg",
+   "size": 3015,
+   "sha256": "b4b624bed28db5093cbc302363680b55e12e47bb9c3202e884aedf427b712ce1"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/standalone/project.godot",
+   "size": 7332,
+   "sha256": "c804b96eee9bd687ad4be26e216e3ee59250ef06c7fb59e003484e05a913104d"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/tests/sim_test.gd",
+   "size": 243677,
+   "sha256": "7f4e708153b1b8296298c935badbebb5d62c8e9275f5a0ff86d16fbc79cc17d0"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/tools/gen_retarget_profiles.py",
+   "size": 16657,
+   "sha256": "00dd4dd871316675df7989238dc885e4204a07d52439467e6ccd03bdebbdaef0"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/tools/laura_karlach_bout.gd",
+   "size": 3886,
+   "sha256": "6bf64942375c2013bdf68f0c90c7926d230e8e67faad5f4a4f9381636fd42828"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/tools/laura_karlach_bout.gd.uid",
+   "size": 20,
+   "sha256": "8a071a53a43515457dc7dd8b06c3f5f973e5a2b454353bf980fd4057fd491564"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/tools/tour_capture.gd",
+   "size": 3583,
+   "sha256": "ece3690df4752398087401898f82a442ee276f0b8fd591cc9ff2edea395d3736"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/tools/tour_capture.gd.uid",
+   "size": 19,
+   "sha256": "bb25642298ebfde515271f4359369b94c0464063be4c730c67298ccabd34640b"
+  },
+  {
+   "path": ".defect_work/g1/modules/fighter3d/tools/tour_capture.tscn",
+   "size": 188,
+   "sha256": "2d31a2ef70d7fb745b2c8a271aa457043c2cda4a8a4d78b9e14041de6e03ff86"
+  },
+  {
+   "path": ".defect_work/g1/project.godot",
+   "size": 7654,
+   "sha256": "5e393ad0fadf278fa56aec815b6a122317a209b2d55290f9cccfc9ae1609c016"
+  },
+  {
+   "path": ".defect_work/g1/tests/bridge_audit_capture.gd",
+   "size": 2630,
+   "sha256": "7b76bf0a229ce5e7cb32ea25316ad53674fe634f11914b7a8cdb52889c29621d"
+  },
+  {
+   "path": ".defect_work/g1/tests/bridge_audit_capture.tscn",
+   "size": 185,
+   "sha256": "04ad2a8abc8714264c04173585f36f837b6abe70b6ce569a26f9d0f220479c48"
+  },
+  {
+   "path": ".defect_work/g1/tests/bridge_video_capture.gd",
+   "size": 2734,
+   "sha256": "e1969d3573fe0efd781797a2f5a9d6d7157425c11fe9281b31d09a7ad64c9495"
+  },
+  {
+   "path": ".defect_work/g1/tests/bridge_video_capture.tscn",
+   "size": 185,
+   "sha256": "7afd2c3823c86349806a566f9ece2e4e5d8f656945b4089fd27d9994da5ee23d"
+  },
+  {
+   "path": ".defect_work/g1/tests/creation_capture.gd",
+   "size": 2968,
+   "sha256": "77ca41246b1ff17df1fab626f9b9977787b66b26a90eceaf5acf3bf20e25140f"
+  },
+  {
+   "path": ".defect_work/g1/tests/creation_capture.tscn",
+   "size": 184,
+   "sha256": "6b47cec4ff53d3f9bf6e7cc5cacde1e43b2256244732c0ca8765c62240bf9075"
+  },
+  {
+   "path": ".defect_work/g1/tests/laura_karlach_capture.gd",
+   "size": 2580,
+   "sha256": "2122f9497c059f169294ac526218e5bbe934578e26ce58d872b24b3d693eef17"
+  },
+  {
+   "path": ".defect_work/g1/tests/laura_karlach_capture.gd.uid",
+   "size": 19,
+   "sha256": "3d4826f095a7b3a44774bede1c3901030713bd3b3aea60e6c9fc031d2b35dc5f"
+  },
+  {
+   "path": ".defect_work/g1/tests/laura_karlach_capture.tscn",
+   "size": 187,
+   "sha256": "853114e36a9c3b9c80da6611a6afc17298cec996f1f4f11c032d03fa979863d8"
+  },
+  {
+   "path": ".defect_work/g1/tests/lib_probe.gd",
+   "size": 791,
+   "sha256": "04984463db52b61efbee2d113bf1edf49e906dc196fcf6418d5477d7c3d3b42a"
+  },
+  {
+   "path": ".defect_work/g1/tests/load_test.gd",
+   "size": 6674,
+   "sha256": "a9a6f48b6c5c83ed1624ec1c7d75b29c657a91b833408fe14f2f5745bd23d282"
+  },
+  {
+   "path": ".defect_work/g1/tests/mascot_fight_capture.gd",
+   "size": 2820,
+   "sha256": "e143a49c6bcbc068f4b2a9e3a3fdad60005d6d31f76313c00fe19fd8a1c5736a"
+  },
+  {
+   "path": ".defect_work/g1/tests/mascot_fight_capture.gd.uid",
+   "size": 20,
+   "sha256": "2353a5af2c9421cf0abed02e849cfb61c8cd856d8360c981cbe7688e68006930"
+  },
+  {
+   "path": ".defect_work/g1/tests/mascot_fight_capture.tscn",
+   "size": 193,
+   "sha256": "8a4cf3faed30b763db6c6cc54b79f49bee8e72f69fd279050b679497d5e469ab"
+  },
+  {
+   "path": ".defect_work/g1/tests/mascot_fight_test.gd",
+   "size": 5337,
+   "sha256": "f922f46d32ebde602084820a066d92a00382f6101e92ab89c93e198bcec7a2e4"
+  },
+  {
+   "path": ".defect_work/g1/tests/mascot_fight_test.gd.uid",
+   "size": 20,
+   "sha256": "dcecfa0989c9ab49c66a090186b70eb62b414ec8875fb9957e33334edd7c3b80"
+  },
+  {
+   "path": ".defect_work/g1/tests/mascot_fight_test.tscn",
+   "size": 187,
+   "sha256": "3a8e20fc1fa722aa991b106dc3ae3002678907ee5771686364286b22387b86a2"
+  },
+  {
+   "path": ".defect_work/g1/tests/model_probe.gd",
+   "size": 1525,
+   "sha256": "91d4095f3564e60bc76934d728a77f418ab8cd53a8ad8b61c1eb897fd2525437"
+  },
+  {
+   "path": ".defect_work/g1/tests/moveset_test.gd",
+   "size": 6149,
+   "sha256": "37eb6eeadc18c8c8007b280b521da3886b98b0b2e8e1826c05ba962091c6be1f"
+  },
+  {
+   "path": ".defect_work/g1/tests/showcase_capture.gd",
+   "size": 5327,
+   "sha256": "a2f64a621ae878324b77fb257edd68b4a3d3c878bd027a5222fff49723f1e2d3"
+  },
+  {
+   "path": ".defect_work/g1/tests/showcase_capture.gd.uid",
+   "size": 20,
+   "sha256": "63cf64b3e2bf64a26d9866de5efaae9496cd0fd3009ed2113321d62284f65352"
+  },
+  {
+   "path": ".defect_work/g1/tests/showcase_capture.tscn",
+   "size": 178,
+   "sha256": "79299dbb455b8bc5a50ed90124c691d808f27307241f168e245449a371f2ef40"
+  },
+  {
+   "path": ".defect_work/g1/tests/team_battle_capture.gd",
+   "size": 2326,
+   "sha256": "1124f1591e6218a24fb22ccce9220b3c5b1ed111914771a69569ca486f8e6f29"
+  },
+  {
+   "path": ".defect_work/g1/tests/team_battle_capture.gd.uid",
+   "size": 20,
+   "sha256": "9d748b908310935dc5b8144b26e1ea51e0527570ccad4c6af7225ddd4808681e"
+  },
+  {
+   "path": ".defect_work/g1/tests/team_battle_capture.tscn",
+   "size": 191,
+   "sha256": "93d1200dc788995091318ef4b6e12d93553abe69e88d11475d11638c67711f7a"
+  },
+  {
+   "path": ".defect_work/g1/tests/team_battle_test.gd",
+   "size": 5751,
+   "sha256": "f4dad2c88e93d7ac1dd85c8998b8c33c02123f4b8d4f02ef5c6f4845708a0d4e"
+  },
+  {
+   "path": ".defect_work/g1/tests/team_battle_test.gd.uid",
+   "size": 20,
+   "sha256": "64c2d87a2970dc2148f410d3219dea08118b7c5103069a59a873081fa56b3a11"
+  },
+  {
+   "path": ".defect_work/g1/tests/team_battle_test.tscn",
+   "size": 185,
+   "sha256": "eca631634781e781352d30dd69450f0926225bd68b6a8845adad83c8cb5a6ed1"
+  },
+  {
+   "path": ".defect_work/g1/tests/verify_ual_bones.py",
+   "size": 2260,
+   "sha256": "3d341fc7d7af11d72d2684ec48bac73747133e0fd5982417d8fc56040ebbad0f"
+  },
+  {
+   "path": ".defect_work/import.txt",
+   "size": 117650,
+   "sha256": "d8da98ff840502a4c9d3ce2181d210ac99aaf495b41e5511b362095bbe9ccfa5"
+  },
+  {
+   "path": ".defect_work/import_min2.txt",
+   "size": 2132,
+   "sha256": "a6d659a7a1f9ae199f9632bbf0ada9e05cd4042fd31914c5a4fb079746ea2830"
+  },
+  {
+   "path": ".defect_work/run.txt",
+   "size": 64344,
+   "sha256": "e05c110793d3395a21c58419850824844df4874e3024833f806bd93fa8bafdf3"
+  },
+  {
+   "path": ".defect_work/run2.txt",
+   "size": 4354,
+   "sha256": "ebcdc7774413a3db0397daf6ceb8e1c0494bf6d9a8a7c8522ce77d4cfb3d773c"
+  },
+  {
+   "path": ".defect_work/run3.txt",
+   "size": 20716,
+   "sha256": "a618bcae794f63f656cc36c17503441febec10ea1a936a4d1d7e29ae6f8457a7"
+  },
+  {
+   "path": ".defect_work/run4.txt",
+   "size": 58060,
+   "sha256": "eb7407a6a7cb1eddffcb4a199483fe2418d7858db01c720388dcfeca74c80f5e"
+  }
+ ]
+}

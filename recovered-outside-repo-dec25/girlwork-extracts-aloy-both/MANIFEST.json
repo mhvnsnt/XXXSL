@@ -1,0 +1,107 @@
+{
+ "batch": "girlwork_extracts_aloy_both",
+ "source": ".girlwork/extracts/nn/aloy + .girlwork/extracts/aloy (byte-identical duplicate)",
+ "repo": "mhvnsnt/XXXSL",
+ "dest": "recovered-outside-repo-dec25/girlwork-extracts-aloy-both",
+ "file_count": 2,
+ "original_bytes": 694815400,
+ "zip_bytes": 247831826,
+ "zip_sha256": "ccdacaca48f4f735846485752dfc496f2f1d8174ed3e50a52fd83123d35a8040",
+ "zip_compression": "deflate",
+ "reassemble": "cat part* > archive.zip; unzip archive.zip (gives .girlwork/extracts/nn/aloy/Aloy_v1.blend); copy that file to .girlwork/extracts/aloy/Aloy_v1.blend - both originals byte-identical, sha256 below",
+ "parts": [
+  {
+   "name": "part000",
+   "size": 20000000,
+   "sha256": "dae17b466fad868e045aa3dde939e7b4fc4dfa9061c13a6e3a09c19970d7b442",
+   "blob_sha": "ab5bc655ee1471b9ba0cd740512ec86e055b12a8"
+  },
+  {
+   "name": "part001",
+   "size": 20000000,
+   "sha256": "5f6b13085fd62b87e16602de2f8298a824f4413866aef537068a9dcb0e5a357e",
+   "blob_sha": "591d058c7e283ba268a3419f64104ab96968ae0f"
+  },
+  {
+   "name": "part002",
+   "size": 20000000,
+   "sha256": "c02235ca4ed475da115dab3b55aa2e1497ca797057cb73a7f53e3da17426a3dc",
+   "blob_sha": "f494fa3562efefe43055333232cad3cb0be9c204"
+  },
+  {
+   "name": "part003",
+   "size": 20000000,
+   "sha256": "eaea926e214b865b47687fa8e3118dbcd57495011ddf7fc9cebe3f3f2a69c969",
+   "blob_sha": "47fd2f04420eca27e27aec4a5fa93ac578d38ab6"
+  },
+  {
+   "name": "part004",
+   "size": 20000000,
+   "sha256": "8fb48d8754d8a5a917d2086728e91960a21886a964c52210163073cf79677995",
+   "blob_sha": "2f2e957ecb39dd2f0b245fd2c114a684590c4ffb"
+  },
+  {
+   "name": "part005",
+   "size": 20000000,
+   "sha256": "05d82c95c0c6013a69a095c8eb22974c3e848e368255f4154e205d02417283fe",
+   "blob_sha": "4e49cad48302aefa2ff1acf2140da65d18672d39"
+  },
+  {
+   "name": "part006",
+   "size": 20000000,
+   "sha256": "05fa018ea696eaf8ce71b36d219e6609933ce559454eec4d62fe402f31922ca9",
+   "blob_sha": "c9d4fcf4a1c86377d825db17d1c405b8c745f53e"
+  },
+  {
+   "name": "part007",
+   "size": 20000000,
+   "sha256": "dc26093bf6cab2bf39549e87f9a646a4db1862f8346afd50baa7b7829585639e",
+   "blob_sha": "edaf9dccef07d684cac98de371e83cbf65201aca"
+  },
+  {
+   "name": "part008",
+   "size": 20000000,
+   "sha256": "5814e19dfcdefa4d27dc96d5da60c03bb74b52714ee88d96ba963410d9f408d4",
+   "blob_sha": "fa897b795fc48310ad872d2df4cc91f98fb61169"
+  },
+  {
+   "name": "part009",
+   "size": 20000000,
+   "sha256": "aca14008a735a41abaeb1370d90a1330923043b503225530d803d10ac8667f8f",
+   "blob_sha": "2a782d01e20ec96ba57a14aefa83281bfd002518"
+  },
+  {
+   "name": "part010",
+   "size": 20000000,
+   "sha256": "b51d1eb943889ea2c8b096a1c98eea69a20a7ec7e20fe9e6cc44a5d6d5a0d773",
+   "blob_sha": "97f7b3bcbe4e3a6b7c6596e0710b28abdd1f0635"
+  },
+  {
+   "name": "part011",
+   "size": 20000000,
+   "sha256": "a5c03adc336247d06bbd95fa645b5494890e659e4392de3396b433c7de64831c",
+   "blob_sha": "bce7a7c65d8466929f18ac8cda3cdf12c7d0f6c1"
+  },
+  {
+   "name": "part012",
+   "size": 7831826,
+   "sha256": "c27c304a9027476877271bedcffaa9b3d4465574f74749d112c2fd68fffe0d7c",
+   "blob_sha": "272fc0125527ece9afa9e9d465975e57a0a81684"
+  }
+ ],
+ "files": [
+  {
+   "path": ".girlwork/extracts/nn/aloy/Aloy_v1.blend",
+   "size": 347407700,
+   "sha256": "179f5e71062b36848f3b8eae1b304d60b003ac0c8205fe6bd6904d73e5a24fec",
+   "stored_in_archive": true
+  },
+  {
+   "path": ".girlwork/extracts/aloy/Aloy_v1.blend",
+   "size": 347407700,
+   "sha256": "179f5e71062b36848f3b8eae1b304d60b003ac0c8205fe6bd6904d73e5a24fec",
+   "stored_in_archive": false,
+   "duplicate_of": ".girlwork/extracts/nn/aloy/Aloy_v1.blend"
+  }
+ ]
+}

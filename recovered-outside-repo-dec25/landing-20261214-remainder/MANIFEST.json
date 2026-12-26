@@ -1,0 +1,206 @@
+{
+ "batch": "landing_20261214_remainder",
+ "source": "hidden_files/landing_20261214",
+ "dest": "recovered-outside-repo-dec25/landing-20261214-remainder",
+ "file_count": 32,
+ "original_bytes": 795933,
+ "zip_name": "landing_20261214_remainder.zip",
+ "zip_size": 160760,
+ "zip_sha256": "710e6e62275a6a05a1cedc96a84e66b539f86ee0ae68afb1b99fc5fa729f08a2",
+ "zip_blob_sha": "6fe55e0edef50a17d806de406c1cdfcaa92c95e8",
+ "reassemble": "unzip landing_20261214_remainder.zip; verify zip_sha256 first",
+ "files": [
+  {
+   "path": "AGENT_COMMS_POST_20261214.md",
+   "size": 3973,
+   "sha256": "6421a58d477c30bd35d25ba8499f980153e5e4fe4cadfd4d71474df3a7b46809",
+   "blob_sha": "febb9b486800766d97c0e46c59d40392d4fd422c"
+  },
+  {
+   "path": "INDEX.md",
+   "size": 2833,
+   "sha256": "60ef2dbf7cbe7defb17e38fcb0a5e8f7299df46f2e8193d32445bacee0735aa0",
+   "blob_sha": "6c33e93f247e742f21591304507681358d559c1b"
+  },
+  {
+   "path": "LANDING_MANIFEST_20261214.md",
+   "size": 13675,
+   "sha256": "868df3b4911181a9e2954a30b104df420557b56be2bd39cd4035fbcf0a27313a",
+   "blob_sha": "07cee763f23dcca4682154d41e75b1257651c80e"
+  },
+  {
+   "path": "REASSEMBLE.py",
+   "size": 7993,
+   "sha256": "fa0571e753737d688cb767acc7df40faa37a630d9d5c4b7a76d8089b1e735c1a",
+   "blob_sha": "fe6bf9513000438e1145852bce0d9ee07f4c0a17"
+  },
+  {
+   "path": "REASSEMBLE.py.bak-20261214",
+   "size": 2073,
+   "sha256": "dbf76088810198d60ebe41a65894e3899addf518f6471757fae894300a96dbc1",
+   "blob_sha": "3536e1e45677416cb129c5ec6cb94647f6d0f524"
+  },
+  {
+   "path": "REASSEMBLE_proof_20261214.log",
+   "size": 2896,
+   "sha256": "1bceb393f202b24f5347522f662d3001ad4ea9c593a444cb42fce4a00aaed2c1",
+   "blob_sha": "1801cdb05e8c5a2bdcfc7989319d5d0f50b9f8e2"
+  },
+  {
+   "path": "addendum_baker_removal/ADDENDUM_MANIFEST.md",
+   "size": 3361,
+   "sha256": "dc27ab256f395766de24de2d0c94e649387452d1da09ea31a84bb711c2fb09ae",
+   "blob_sha": "0c9169c10357b66798a10fc8cbbca1a77859e5fd"
+  },
+  {
+   "path": "addendum_baker_removal/MASTER_REGISTRY.md",
+   "size": 41316,
+   "sha256": "1407b992ece08545645ad7fadfced955188b99103e2e3fa23c91c3d98f9de5e1",
+   "blob_sha": "396e838edde8cd3873f9240f2eda6e26ab096aa7"
+  },
+  {
+   "path": "addendum_baker_removal/builds/siren_league_game/league/creation/build_packages.py",
+   "size": 13653,
+   "sha256": "f8c0a8e05c3ee1d3c040e3f0932b5ebdb2ad5102c58a7d7d2c6ce61255d12fc0",
+   "blob_sha": "fa9d536c0b7db30f48d8ee997e2d7e975223b89c"
+  },
+  {
+   "path": "addendum_baker_removal/builds/siren_league_game/league/data/attire_map.json",
+   "size": 82584,
+   "sha256": "35f5936134d069227bbcc3f5d37f2046ccc7f0032053619a34e1bb00a3d3a42f",
+   "blob_sha": "fa81ab77e1ad82c6961c6b8a1eaf89e9a14a9e93"
+  },
+  {
+   "path": "addendum_baker_removal/builds/siren_league_game/league/data/character_packages.json",
+   "size": 93491,
+   "sha256": "a97a16391175d0fdde8642209e2110aca4602081aa18a6d210bacd31190b75e7",
+   "blob_sha": "4c5d177a24352f009337cfb8ed9f07dbb9f7d5b5"
+  },
+  {
+   "path": "addendum_baker_removal/builds/siren_league_game/league/data/roster.json",
+   "size": 46285,
+   "sha256": "5d79e83d3642ca55fc06d2440d3a85ed8df11e74832146eecd3f2f28134cda59",
+   "blob_sha": "cee8563ca5dfae6c52ebe20fd2fc6f59a4e30aa3"
+  },
+  {
+   "path": "addendum_baker_removal/builds/siren_league_game/league/locker/build_attire_map.py",
+   "size": 27429,
+   "sha256": "4231f7ad90c44027774144862a3535ac4ad5d4a7fa0d85c71995c93febb987ec",
+   "blob_sha": "4cf2f79318e40ec3d44cf35e472b0a2cb6a743f1"
+  },
+  {
+   "path": "addendum_baker_removal/builds/siren_league_game/league/swim/swim_race.gd",
+   "size": 21941,
+   "sha256": "3ae0398b89a48a14563d525a8a6df0bcf4707b8d7ca3f9df0b7a4ce497ccd3db",
+   "blob_sha": "f3e21f1f1cd6465c23957c7ff76638591cb2b04a"
+  },
+  {
+   "path": "addendum_baker_removal/builds/siren_league_game/league/tools/export_shadowheart_prep.py",
+   "size": 3397,
+   "sha256": "a8c3399eb610a68b1aedba3eb46ddf5b1613ed3909c1fdfbf1c60a3ae44f06f7",
+   "blob_sha": "13b80f2f7b55892644cd6e6b6046c2af9dc98c16"
+  },
+  {
+   "path": "addendum_baker_removal/builds/siren_league_game/modules/fighter3d/data/characters_removed/README.md",
+   "size": 287,
+   "sha256": "3651a11170bc63d7bc73907852ae728595350093bdf2d5430dede06bd508c637",
+   "blob_sha": "9091551cf834dc072c1c9e3b6ec68957841e5a57"
+  },
+  {
+   "path": "addendum_baker_removal/builds/siren_league_game/tests/defect_gate_check.py",
+   "size": 7388,
+   "sha256": "487a432a6ace37a7ff6c0e078c44d220be721af8790369feb13c9631b0dc2997",
+   "blob_sha": "dbb37a693d39cf2d5f525b5ba457048b55b5e888"
+  },
+  {
+   "path": "addendum_baker_removal/registry/INDEX.md",
+   "size": 3000,
+   "sha256": "03d254a4c8cd96451ff602519d8a772ca4e6e30364e09a29c98cf36860a41694",
+   "blob_sha": "97f1891ca0e0a300c124fc29ddc7b58339e099e8"
+  },
+  {
+   "path": "addendum_baker_removal/registry/ROSTER_MASTER.md",
+   "size": 84163,
+   "sha256": "8d077ee7efa00d2b6e965067a9a67b9d12dedb380fbeb44781f2033e804abf7d",
+   "blob_sha": "b079ba271f20b6bf9d16a5034e4ade0275345ead"
+  },
+  {
+   "path": "addendum_baker_removal/registry/shadowheart.md",
+   "size": 1951,
+   "sha256": "31880e17e3634d461657f1f73192450c8260bc7c1f29dd0824119cd2309b70b5",
+   "blob_sha": "eac44a7a54eca979a7ad25f68c4b64aba81e4b69"
+  },
+  {
+   "path": "addendum_count236/ADDENDUM_MANIFEST.md",
+   "size": 1685,
+   "sha256": "d3b44ae66d3acb5e153b8660ee97ba65658c083077ab4d7e28abcb870c71a657",
+   "blob_sha": "f922c01ee9fb11c63f26c294d6c1f3bb2ed37a02"
+  },
+  {
+   "path": "addendum_count236/AGENT_COMMS_POST_20261214.md",
+   "size": 5816,
+   "sha256": "356d76533e28d9afad02309bced889eb4feb1bb270904af9b6082b0bb6229dbe",
+   "blob_sha": "296a5c696ed5e1c0e1ffce85dc2b79da2b4bcf7e"
+  },
+  {
+   "path": "addendum_count236/GAME_STATUS_AND_PHASES.md",
+   "size": 22919,
+   "sha256": "d4e5f811eaeba6a71386c48151e96929a6453816e40b6308b40cf56b2268cdb6",
+   "blob_sha": "6ecd211329315464f220b91b7b210cf602059014"
+  },
+  {
+   "path": "addendum_count236/docs/ACQUISITION_PLAN_20261214.md",
+   "size": 4742,
+   "sha256": "f619647d3e45c12e52b82fd620b4a53b563197ae5de50cfa1e656b0ad8fe275d",
+   "blob_sha": "14209cfd5ffc44c05396b48829c27dbda3f46d57"
+  },
+  {
+   "path": "addendum_count236/docs/COUNT_RECONCILIATION_20261214.md",
+   "size": 5906,
+   "sha256": "4342c2c86195ab0650d209c8a76c0330fc73fb96d090fafa67f750792485f4de",
+   "blob_sha": "e20d2e5874ed1610b209fe813ecf3ec5d6904d3f"
+  },
+  {
+   "path": "addendum_count236/docs/ROSTER_DECISION_LEDGER_20261214.md",
+   "size": 14029,
+   "sha256": "13536d385fc4cc0298efb0f17713cebb9bc47911f3bbd0a2a4bd224fa1793175",
+   "blob_sha": "eaa87c0a4abc13097336ed00d49526b341832fa8"
+  },
+  {
+   "path": "addendum_count236/registry/ROSTER_MASTER.md",
+   "size": 84546,
+   "sha256": "86013cb11bcaf33d61a812d9837165c915a74d8a4725f6f0312be2f3d16bc9b9",
+   "blob_sha": "79530fff6a2add9dceb358423be279de3cb161e6"
+  },
+  {
+   "path": "inventory.json",
+   "size": 25408,
+   "sha256": "8577f86fcdb174c6b326f395468d81b217ea59766b3f744559de48fa87bf0f32",
+   "blob_sha": "eb4ffee63ed42df1305fe0b13f66129e755cac6e"
+  },
+  {
+   "path": "karlach.md",
+   "size": 140176,
+   "sha256": "41119fdfdc6536c3fcc5fcf35ffadc61ef7ce7893dc4258af5e4f65b9e4edea0",
+   "blob_sha": "4373fd6f7d2c1576aff75746a7c7a248e19c253c"
+  },
+  {
+   "path": "marisa.md",
+   "size": 18567,
+   "sha256": "b01266864ab3d285ad06fcd629adf6604a02564e15a3d337d434f06d8212175a",
+   "blob_sha": "0cd7c1101b31eb56fcc322f762f09f1af15f0f2e"
+  },
+  {
+   "path": "remote_new_check.json",
+   "size": 2426,
+   "sha256": "f666b5809982ec719c9b0b7ec02016b03edb7220f38fa6e7f498c9f0d95a9e47",
+   "blob_sha": "c1137b97d9ef8e1fd8edd51f728f229d0b1d3892"
+  },
+  {
+   "path": "stage.py",
+   "size": 6024,
+   "sha256": "9d37f256971a4ce0265ecf55270fb8583aa2fef8d5647dafb785f6a08756fad7",
+   "blob_sha": "5e6997c56599b2b52374ed38a02d5eb5f7a95206"
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "batch": "play_hidden_20261220",
+ "source": "hidden_files/play",
+ "dest": "recovered-outside-repo-dec25/play-hidden-20261220",
+ "file_count": 30,
+ "original_bytes": 261510699,
+ "zip_name": "play_hidden_20261220.zip",
+ "zip_size": 148210265,
+ "zip_sha256": "103e878ee85d7ffc64e42e0336a977a113e216834013d243e74e20efc51f3352",
+ "reassemble": "cat play_hidden_20261220.zip.part* > play_hidden_20261220.zip (pieces in numeric order); verify zip_sha256, then unzip",
+ "parts": [
+  {
+   "name": "play_hidden_20261220.zip.part001",
+   "size": 19922944,
+   "sha256": "d97346050ccc3b8323a152454b04e8b26944e09b913a49c5f2fab2eb7d4e0126",
+   "blob_sha": "3c6970d0161a52ddb49caecf3f557b06e8c5f178"
+  },
+  {
+   "name": "play_hidden_20261220.zip.part002",
+   "size": 19922944,
+   "sha256": "8ba0ab8069fea1a328f27b9bb4d2831afbf724dc65f42e104f8d6785bdc920cc",
+   "blob_sha": "ed0a887227c48d9d93d3451474789faf0e9b9633"
+  },
+  {
+   "name": "play_hidden_20261220.zip.part003",
+   "size": 19922944,
+   "sha256": "54c4428979a074a0f52e1eb05512640594e25bf03010ab5b7c71cd16e8486e65",
+   "blob_sha": "23d32f6ef91550e75ed1c46a94a013cdc48f56c7"
+  },
+  {
+   "name": "play_hidden_20261220.zip.part004",
+   "size": 19922944,
+   "sha256": "c6ef5366ca21ed4701c2d20dca4c344659ad2859c0f1e9814ff1c0176786e064",
+   "blob_sha": "6f9f64dd672634e6f210a96d9e12fe48ff69daad"
+  },
+  {
+   "name": "play_hidden_20261220.zip.part005",
+   "size": 19922944,
+   "sha256": "3b0381eef061daca167a2943c3a0c3d8448781ea6c2b58648233c0105fae5863",
+   "blob_sha": "83bd97e901caf183d877b5d5efeb299b854aea0b"
+  },
+  {
+   "name": "play_hidden_20261220.zip.part006",
+   "size": 19922944,
+   "sha256": "203510a720351a1f110da1c4f2237ac921d33da52dfd436d1fe0eead1f4ffe1c",
+   "blob_sha": "647e2d2d3107fbdb2437015ea3574a34bd257e75"
+  },
+  {
+   "name": "play_hidden_20261220.zip.part007",
+   "size": 19922944,
+   "sha256": "119041778fa43da74ed667a31edce69581a20d99bad07ddf274beebb20daf62a",
+   "blob_sha": "42653ebd659fb1c60760b0f020aab7d243906505"
+  },
+  {
+   "name": "play_hidden_20261220.zip.part008",
+   "size": 8749657,
+   "sha256": "0e6ccb7c7e972fb9b2a85ca2e074e27bd9e2794738482637ee0106f20545b7d3",
+   "blob_sha": "0816e7ac3901171a88edec39bc142ec01e7023e0"
+  }
+ ],
+ "files": [
+  {
+   "path": ".tmp/dimitrescu-inter.glb",
+   "size": 21611164,
+   "sha256": "57d50e4b1dbfe312568f79bcd8aa50dfa49508bc05c9d17538301cac331fe3a5"
+  },
+  {
+   "path": ".tmp/dimitrescu-manifest.json",
+   "size": 14990,
+   "sha256": "535da2fdf6ac44a1608242b324b58bf2ca23c0473373efbf9981ec81ab077443"
+  },
+  {
+   "path": ".tmp/dimitrescu.bin",
+   "size": 21255092,
+   "sha256": "6b794036462f060dcd45b80fb280f0561656d65c85605eed760b8b6cb84ca72d"
+  },
+  {
+   "path": ".tmp/lara-manifest.json",
+   "size": 638934,
+   "sha256": "2f222ba05ef38363b2a7373b986a0fb83dad582b54429fd39c3c9e5605dd16a1"
+  },
+  {
+   "path": ".tmp/mercy-inter.glb",
+   "size": 8061588,
+   "sha256": "c6efc7b8de75b96e29683702c7741573e7af9f531d8f9dfb388c01dfeb878a33"
+  },
+  {
+   "path": ".tmp/mercy-manifest.json",
+   "size": 8032,
+   "sha256": "2c7c2668b8f2f4d225e2a7aea59ce1b0b33d836feeab9c4b22196a2c360a6b1d"
+  },
+  {
+   "path": ".tmp/mercy.bin",
+   "size": 7906044,
+   "sha256": "fc14f8d949000b1c606e966c365a41f3aba24be34c77e4bcdfc9173aa18a44f2"
+  },
+  {
+   "path": ".tmp/millie-inter.glb",
+   "size": 64507652,
+   "sha256": "41ebf721d7dd0748ea0b9beeb6514119a36fecc5deb392940963d1e708c6b2d5"
+  },
+  {
+   "path": ".tmp/millie-manifest.json",
+   "size": 35712,
+   "sha256": "d6b2117730e740bbdcf3ad724d2653e71bc047eb2db31d32ddc85d61191839b4"
+  },
+  {
+   "path": ".tmp/millie.bin",
+   "size": 64018484,
+   "sha256": "6e401890b62d7203eda1337410bc387ac539f7798ec73b07bda4bd708c37886f"
+  },
+  {
+   "path": ".tmp/shadowheart-manifest.json",
+   "size": 730647,
+   "sha256": "604e1612f2f6d56f7258c27d9c77ed526f66770b6db3b518e6d657d5d07fcda8"
+  },
+  {
+   "path": ".tmp/sojourn-inter.glb",
+   "size": 25757832,
+   "sha256": "d4ce13a8535923ed5299a961bfe8be037b3153864b440cda8586aeb473d012f4"
+  },
+  {
+   "path": ".tmp/sojourn-manifest.json",
+   "size": 102344,
+   "sha256": "292f0d5eecf594756fffa2dae3cd88a614a8cda937ee5dc68697ffa907d8458d"
+  },
+  {
+   "path": ".tmp/sojourn.bin",
+   "size": 24497148,
+   "sha256": "7ee0801ecaa6aa940833420bd22976c03988e8af36ef0e42b028859e7a3b7adf"
+  },
+  {
+   "path": ".tmp/widowmaker-inter.glb",
+   "size": 6980968,
+   "sha256": "a0351465e5c21bb23a878ef3c21fd964d8d77454caba0d7083c22e9cde84ad4a"
+  },
+  {
+   "path": ".tmp/widowmaker-manifest.json",
+   "size": 8218,
+   "sha256": "4c2a22a0b3c7817fdc78b5144dee0e6d25d426d7ab2b1ab7a32c0c3d85dba9d4"
+  },
+  {
+   "path": ".tmp/widowmaker.bin",
+   "size": 6840764,
+   "sha256": "2e1fc2afbd388fb4d415604ff6424941519a1d589587935d85b95bf1ef67878e"
+  },
+  {
+   "path": ".tmp/zarya-inter.glb",
+   "size": 4693832,
+   "sha256": "f3be8dd1df082db89e1c7607040e925318d7cfc37f4e4cb2335836d7808e1a11"
+  },
+  {
+   "path": ".tmp/zarya-manifest.json",
+   "size": 29554,
+   "sha256": "90b374d302634c1130d5eda0055b3112a6014decc19284774c4cdd16a265c702"
+  },
+  {
+   "path": ".tmp/zarya.bin",
+   "size": 3743200,
+   "sha256": "afa0c18aeedbc2ef4c723e734f3113e99ae8052547096f3ee402e243070d7235"
+  },
+  {
+   "path": "PAUSED.md",
+   "size": 346,
+   "sha256": "0d8bc39662d9fdb42327dd8cb3d530fa0c9fd1b41d9f652f3524f2ff27644cd4"
+  },
+  {
+   "path": "index.html",
+   "size": 4706,
+   "sha256": "b21c8feaceb431aa7d770ea3960dc61747172126fbbc2140dbe8cfa8e3488016"
+  },
+  {
+   "path": "index.html.bak20261219",
+   "size": 3260,
+   "sha256": "fdcc9f1899d168e3a0b29cb1055df6388ffb803e24e61fafbabbcd24d6bce6e6"
+  },
+  {
+   "path": "phone_build.json",
+   "size": 31501,
+   "sha256": "1e8cc74e34d5264cb508056ac6a442d104ee99244eb7dd5c765d0873e541f8af"
+  },
+  {
+   "path": "phone_build_final.log",
+   "size": 709,
+   "sha256": "ca55dee221aa1535c7c797cede717d75ece19549bf3e5b449a64150ecf116295"
+  },
+  {
+   "path": "phone_build_rest.log",
+   "size": 73,
+   "sha256": "60e0a7da14acb39c9cea2340c5c2e857b431a00a9ebd469aeee0a37d5e2dd4be"
+  },
+  {
+   "path": "phone_build_rest2.log",
+   "size": 850,
+   "sha256": "a006667ba726db124f46cfb8e49c87c3cd4181e7e16ca92e5c4cac1ccb5578b8"
+  },
+  {
+   "path": "phone_gate.json",
+   "size": 24969,
+   "sha256": "568aff08eec7760f83e1d312989867b1bb0478ea1b0f8b89ad918bf16c2221fa"
+  },
+  {
+   "path": "sync-models.yml",
+   "size": 591,
+   "sha256": "38ac51f75c4996030596186a4029ae903464357db2a63dc07009cdf1298a6528"
+  },
+  {
+   "path": "three_validate.log",
+   "size": 1495,
+   "sha256": "76b66f6ba1f9918fdc444416a5131f8e50e1456cb44d74a352e54e1715a0287c"
+  }
+ ]
+}

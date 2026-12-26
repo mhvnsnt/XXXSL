@@ -1,0 +1,224 @@
+{
+ "batch": "reexport_prep_20261214",
+ "source": "hidden_files/reexport_prep_20261214",
+ "dest": "recovered-outside-repo-dec25/reexport-prep-20261214",
+ "file_count": 37,
+ "original_bytes": 698289776,
+ "zip_name": "reexport_prep_20261214.zip",
+ "zip_size": 68242580,
+ "zip_sha256": "d6a7e22794d73297ddc040de0cc3d2ce51723a52d4cf294a4591503b67048851",
+ "reassemble": "cat reexport_prep_20261214.zip.part* > reexport_prep_20261214.zip (pieces in numeric order); verify zip_sha256, then unzip",
+ "parts": [
+  {
+   "name": "reexport_prep_20261214.zip.part001",
+   "size": 19922944,
+   "sha256": "f05bc5cf1bacdffe3f236db9d365858cb70fde89e5c8ee54af157b9f97599b86",
+   "blob_sha": "4bccff31c3ab9679c13242f8c46903a42b334517"
+  },
+  {
+   "name": "reexport_prep_20261214.zip.part002",
+   "size": 19922944,
+   "sha256": "dff7e0fbe5f655cc2a25fbc630ee2ce0bfb10817ae7ea8f38ab7dd610ff1898d",
+   "blob_sha": "85b1582ad629c663cbd0ad769c350e5552ae5e84"
+  },
+  {
+   "name": "reexport_prep_20261214.zip.part003",
+   "size": 19922944,
+   "sha256": "93f69575632bfe0204c522aa68e0ba6d887c4ce015eeb33aa4fd83e7c6406d31",
+   "blob_sha": "9e24335dd43407804752c8238708c277280cd105"
+  },
+  {
+   "name": "reexport_prep_20261214.zip.part004",
+   "size": 8473748,
+   "sha256": "f56de1503ef0340c6fc645fe8a555829446e0077bfef36ecf489ff14b869ba6c",
+   "blob_sha": "fb7599edf93e31b875a6bdeabb17c347e0af4683"
+  }
+ ],
+ "files": [
+  {
+   "path": "README.md",
+   "size": 3951,
+   "sha256": "ea2b2f1a6937588072833f40d6bd2efad1add38dfc8e94b332c730ef601084cc"
+  },
+  {
+   "path": "blend_scan.py",
+   "size": 22854,
+   "sha256": "41fcde0928fbb0e6a5fc6ab573099e14664432cd8a571501fb7afc89172ada0b"
+  },
+  {
+   "path": "esau_reexport.py",
+   "size": 8044,
+   "sha256": "2406d2e964f2f9537196874ca6d98c11c13acbc177fb3b3a132a2640d3eae386"
+  },
+  {
+   "path": "gate_dark_sample.py",
+   "size": 5395,
+   "sha256": "6936323bcd12bff5750b6a7642749b352a667ba3df3afd623671c26390a1086f"
+  },
+  {
+   "path": "marisa_reexport.py",
+   "size": 10025,
+   "sha256": "95c1911c1459e473bc45c23fe189e36bdeb746397a0e51fbe1e638ecb90ab281"
+  },
+  {
+   "path": "selene_hair_attach.py",
+   "size": 7631,
+   "sha256": "aa9a5473157709efdfda6fd8aff221a485a2faed3ac17035f22d8de7d89628af"
+  },
+  {
+   "path": "selene_hair_extract.py",
+   "size": 2790,
+   "sha256": "16a477c6f8e53d0f75c73b3cbd9487e93cb463e3c11c5c1c79ecc5a6ffaed722"
+  },
+  {
+   "path": "selene_hair_prop.obj",
+   "size": 142688,
+   "sha256": "2f156a1d86fa183a3f5191054814ba793e8150b823c7120e69b4426309d26985"
+  },
+  {
+   "path": "__pycache__/esau_reexport.cpython-312.pyc",
+   "size": 13719,
+   "sha256": "4e439b5fdd0aa7d2b3e6293d215ef62208ca006c673e5bc34af148b14dddaf32"
+  },
+  {
+   "path": "__pycache__/gate_dark_sample.cpython-312.pyc",
+   "size": 8422,
+   "sha256": "435e138c389c50e5928d58db6143eab3417741bd5b34e3bd1fe8c867e71075a6"
+  },
+  {
+   "path": "__pycache__/marisa_reexport.cpython-312.pyc",
+   "size": 16812,
+   "sha256": "6ea6e8d64efb6d6fd056fe294d831a118eff77f85cedcd8a97d60e0698cbd252"
+  },
+  {
+   "path": "evidence/EVIDENCE.md",
+   "size": 4747,
+   "sha256": "3b4d8d32f170be72a73ae37c5a423e8cc5135b50254e3b7161805bc5ef345fc9"
+  },
+  {
+   "path": "evidence/esau_shipped_dark_gate.txt",
+   "size": 1231,
+   "sha256": "1ed1912d027f3732cde8725fb2fab2aecb20632922778fa260019041d0e38968"
+  },
+  {
+   "path": "evidence/esau_shipped_dark_gate_CORRECTED.txt",
+   "size": 1379,
+   "sha256": "cc204d8f84b70d11053582108ce53d0f57f864177c40aa0136b0210949cfab8e"
+  },
+  {
+   "path": "evidence/esau_wired_scan.json",
+   "size": 15328,
+   "sha256": "355d2b6e20f12a5cc128f0591e8baa956e301f3dcd551bd3ac912edec4ab6321"
+  },
+  {
+   "path": "evidence/marisa_model_scan.json",
+   "size": 295820,
+   "sha256": "7e74887ec99a1506425b54fb9833e1abd0bc362390935e14951b26d92883137f"
+  },
+  {
+   "path": "evidence/marisa_shipped_dark_gate.txt",
+   "size": 5043,
+   "sha256": "20e4353c5b6735a6a7ace0dc5e339cd72389b239857a15844c4b4c085c2a3c5b"
+  },
+  {
+   "path": "evidence/marisa_shipped_dark_gate_CORRECTED.txt",
+   "size": 5209,
+   "sha256": "50b8e178b4dc95791543569a6714f232caff8efd303eafe24c704e945d209bbc"
+  },
+  {
+   "path": "recovered/RECOVERY_LOG.md",
+   "size": 5128,
+   "sha256": "3fe5064539e81b0fb983ab58af7f6003f0e81ff3c57d4122ae3371e678c38478"
+  },
+  {
+   "path": "recovered/esau/Body.png",
+   "size": 5879887,
+   "sha256": "cb854f632199a79caedcf705adca4b92bc662afcf57d7e876536c00308aa9d48"
+  },
+  {
+   "path": "recovered/esau/Body.vmt",
+   "size": 593,
+   "sha256": "affebd99fd5c912fb053dda50ad6bfe6f47302bef6a6cca25444e757b0afd24a"
+  },
+  {
+   "path": "recovered/esau/Body.vtf",
+   "size": 16777440,
+   "sha256": "e3f0aff48caa10eedce695d9f6e83dd6e10125e5738d516ad18577559e4bdfc8"
+  },
+  {
+   "path": "recovered/esau/Eye.vmt",
+   "size": 608,
+   "sha256": "ca45694ceec6a16e786d76c37100af96c8fc5a07ca4161264c2642417f715223"
+  },
+  {
+   "path": "recovered/esau/Female_Dark_Esau_VoidWillow.7z",
+   "size": 3963299,
+   "sha256": "8bbd76efeda644e65ea56b213744e52163dae9f9fd6c7b7dba9ac392a43b8fd1"
+  },
+  {
+   "path": "recovered/esau/Hair.vmt",
+   "size": 593,
+   "sha256": "76442433d158eadd865a58a995653d23d4ae405e963723b5dd3f87f695b45722"
+  },
+  {
+   "path": "recovered/esau/MANIFEST.json",
+   "size": 210,
+   "sha256": "44159c879fad48c745bd861d494406d11d3f401d127e04fa24463b1cdc60b968"
+  },
+  {
+   "path": "recovered/marisa/textures_sha256.json",
+   "size": 2110,
+   "sha256": "31dfab313edb7284495534d8f0314ef6c6d903570f61d023646deaac4fe0dca6"
+  },
+  {
+   "path": "recovered/marisa/textures/esf017_001_01_clotha_1_cmask.texout.tga",
+   "size": 67108882,
+   "sha256": "bcb3bdc6048cec25d3105ecb51d0f398f9a7b17f8e31e17556812e81c2eb8513"
+  },
+  {
+   "path": "recovered/marisa/textures/esf017_001_01_clotha_2_cmask.texout.tga",
+   "size": 67108882,
+   "sha256": "c2d6099f4f98c506d0d5fbc8fa0ee8f8be3f07629ef48e29f1e58840727bf8fb"
+  },
+  {
+   "path": "recovered/marisa/textures/esf017_001_01_clotha_albd.texout.tga",
+   "size": 67108882,
+   "sha256": "cb238c0703818d0e3e35c31c5aed35fe7baedd908ef922dc15cd12baf059f2fc"
+  },
+  {
+   "path": "recovered/marisa/textures/esf017_001_01_clothb_1_cmask.texout.tga",
+   "size": 67108882,
+   "sha256": "6e4fc370fe55a49680002ba344ab22cfd45094a48bd9e3f5930959f80d1db8f0"
+  },
+  {
+   "path": "recovered/marisa/textures/esf017_001_01_clothb_albd.texout.tga",
+   "size": 67108882,
+   "sha256": "a3bc3fda564572dff891a871dec0dda8df48d5279a7a6eabcbc61585cd0ec07a"
+  },
+  {
+   "path": "recovered/marisa/textures/esf017_002_01_clotha_1_cmask.texout.tga",
+   "size": 67108882,
+   "sha256": "d298a910937afc2ff25152fdd849a834e67d2ac01d5e4ae04a7deae054d5ca4e"
+  },
+  {
+   "path": "recovered/marisa/textures/esf017_002_01_clotha_albd.texout.tga",
+   "size": 67108882,
+   "sha256": "38b5efa0e34be6988e9b3917f51a6e5be2bbd70e7e3303baf72880f87675994a"
+  },
+  {
+   "path": "recovered/marisa/textures/esf017_002_01_clothb_1_cmask.texout.tga",
+   "size": 67108882,
+   "sha256": "908d3379b54e241a4c54ba30b9842f6f48036409421aa4139f634adb7a33747f"
+  },
+  {
+   "path": "recovered/marisa/textures/esf017_002_01_clothb_2_cmask.texout.tga",
+   "size": 67108882,
+   "sha256": "24c904f57dc2a519194c89ea6b163528ad7102ad13ca7350d990d7d690e48eaf"
+  },
+  {
+   "path": "recovered/marisa/textures/esf017_002_01_clothb_albd.texout.tga",
+   "size": 67108882,
+   "sha256": "2f5d76881d9ee230e2ae181f3ad0d7da18a296d7319175f68d0bbcadc1202bf5"
+  }
+ ]
+}

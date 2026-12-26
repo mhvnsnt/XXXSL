@@ -1,0 +1,20 @@
+# Sources read 2026-12-02 (America/Chicago)
+- FIELDLEVEL itch https://3-2-1-interactive.itch.io/fieldlevel - index + open, updated 2 Dec 2026, UE5 dynamic physics, no canned animations; devlog 0.3.2 smoother ragdolls
+- Football Simulator Steam https://store.steampowered.com/app/1488560/Football_Simulator/ - VERIFIED LIVE in research browser: $19.99, 8 Jun 2022, Refactor Games, Mostly Positive 916, Early Access, note last dev update >15 months ago; GamesBeat quote real-time ragdolls https://gamesbeat.com/survios-cofounder-creates-refactor-games-to-build-football-simulator/
+- Backbreaker Wikipedia/GameSpot/Destructoid - Euphoria, no canned tackles
+- NFL Street Reborn FAQ https://nflstreetreborn.com/faq - open: free fan mod, needs own US GameCube NFL Street 2, unofficial
+- 4th & Fury https://www.nearbycoder.com/games/4th-and-fury - open: UE5.9 C++ original, Three.js browser port, 7v7, 30yd first downs, no penalties, late hits, Fury meter, source on GitHub per page, license NOT stated on page
+- Pixel Push https://bthacker.itch.io/pixel-push-football - Godot, scripts open at github.com/BThacker/pixel_push_football_godot, paper football not tackle football
+- Roblox Ragdoll Football - only low-quality wiki sites ragdollfootballwiki.wiki / ragdollfootball.org claiming BloxyBricks, NO primary Roblox listing found = unverified
+- Maximum Football Gematsu/Xbox - UE5 physics tackling, free-to-play, EA 7 Nov 2024, 1.0 17 Jun 2025; older Doug Flutie Maximum Football 2019 Canuck Play physics tackling
+- Axis Football Steam 2017/2024 - physics collisions in 2017, moddable teams/rosters, 2024 blocking overhaul
+- Legend Bowl Steam - King Javo, pixel hybrid arcade/sim, momentum/weight, NOT ragdoll, community NFL mod mentioned on GameBrain
+- Mutant Football League 2 - Digital Dreams, 8v8, Dirty Tricks, launched 10 Dec 2025 per press release
+- Blood Bowl Wikipedia - turn-based dice, Games Workshop, grid
+- NFL Blitz Wikipedia / Blitz The League Operation Sports - 7v7, late hits, pass interference legal, Clash/Unleashed, injuries
+- NFL Street retrohandhelds - 7v7 street clothes, style points, Gamebreaker, Wall Moves in Street 2
+- Madden 25 BOOM Tech Steam/PlayStation - physics-informed animation branching, NOT full ragdoll, weight/speed/momentum
+- Varsity SteamDB/Steam Community app 2361950 - Pyramid Lake/Spear, TBA/unreleased, mocap focus, no physics claim verified
+- Euphoria licensing ended 2017 PocketGamer/Wikipedia - proprietary, cannot license now
+- Physics engines: PhysX BSD-3 GPU source 2025 Godot forum; Jolt MIT; Bullet zlib; Godot MIT, Jolt default in Godot 4.6 per github doc (secondary); Unity PhysX, UE Chaos/Physical Animation
+- Active ragdoll tools: ashleve/ActiveRagdoll MIT PID Unity; sergioabreu-g/active-ragdolls Apache-2.0; Atthree/ActiveRagdoll MIT Unity6; PuppetMaster RootMotion paid $90/$45 sale, advanced active ragdoll; UE5 forum active ragdoll blueprint using Physical Animation Component + Control Rig + Pose Snapshot

@@ -1,0 +1,2341 @@
+{
+ "batch": "menat_hand_rest1_20261220 (before_after.png, bout_after.log, bout_after_down_crops.png, bout_after_samples.png, cammy_lilith_down_before.png, encode_menat_vs_laura.log, foot_region.py, frame_verify_after, glb_inv.py, glb_inventory_before.txt, hand_region.py, hand_region_before.txt, morphs.py, morphs_before.txt, prim4_components.py, probe_f205_before.log, rest_far.py, rest_far_before.txt, seq_before.png, solo_after2_sheet.png, solo_body_before, solo_body_before.log, solo_cammy_after, solo_cammy_after.log, solo_cammy_after2, solo_cammy_after2.log, solo_cammy_before, solo_cammy_before.log, solo_color_before, solo_color_before.log, solo_down_after1, solo_down_after1.log, solo_down_after2, solo_down_after2.log, solo_down_before, solo_down_before.log, solo_foot_before, solo_foot_before.log, solo_guardoff_before, solo_guardoff_before.log, solo_hide_before, solo_hide_before.log)",
+ "source": "menat_hand_20261220 rest batch1",
+ "dest": "recovered-outside-repo-dec25/menat-hand-20261220-rest1",
+ "file_count": 455,
+ "original_bytes": 17393159,
+ "zip_name": "menat_hand_rest1_20261220.zip",
+ "zip_size": 17482901,
+ "zip_sha256": "4c3e4c4eac96e11fcda0968c1e413dc779693804db6e929c77d5d9aa242bd83a",
+ "reassemble": "cat menat_hand_rest1_20261220.zip.part* > menat_hand_rest1_20261220.zip (pieces in numeric order); verify zip_sha256, then unzip",
+ "parts": [
+  {
+   "name": "menat_hand_rest1_20261220.zip.part001",
+   "size": 17482901,
+   "sha256": "4c3e4c4eac96e11fcda0968c1e413dc779693804db6e929c77d5d9aa242bd83a",
+   "blob_sha": "1111323c0135d1ed63312e35ca5553f725708c31",
+   "path": "/home/hatch/workspace/goals/gta-women-s-sports-league-mod/hidden_files/sweep_stage_menat_hand_rest1_20261220_20261226/menat_hand_rest1_20261220.zip.part001"
+  }
+ ],
+ "files": [
+  {
+   "path": "menat_hand_20261220/before_after.png",
+   "size": 541182,
+   "sha256": "172474a95f304eb7bd45adf0d90733caa91ff5b6db6943dac491830b53d9290e"
+  },
+  {
+   "path": "menat_hand_20261220/bout_after.log",
+   "size": 39683,
+   "sha256": "19774e4ebe280713474fc8afac1cb28727dbd2571f17984eba1af652c9eb227a"
+  },
+  {
+   "path": "menat_hand_20261220/bout_after_down_crops.png",
+   "size": 1071956,
+   "sha256": "b756e87471e80a00f6323a04a361d0e08790ccb258387e28f975e2767671a998"
+  },
+  {
+   "path": "menat_hand_20261220/bout_after_samples.png",
+   "size": 2941588,
+   "sha256": "172697afbf3c53f5b7b46576ad464d488868a3325be229e0ca01426ad029a410"
+  },
+  {
+   "path": "menat_hand_20261220/cammy_lilith_down_before.png",
+   "size": 185896,
+   "sha256": "5823a9ba368db5008b0c286fb409a437756c78c89467eea78e16a498bcd5bd53"
+  },
+  {
+   "path": "menat_hand_20261220/encode_menat_vs_laura.log",
+   "size": 10553,
+   "sha256": "a872b04db6ab6d27bc78aabdccaada466850f9855876e1a4aafd5a08a279d78c"
+  },
+  {
+   "path": "menat_hand_20261220/foot_region.py",
+   "size": 1232,
+   "sha256": "12f503b88f1da5b180ec2cb3b935b89f2551d0920a32d9d91cf9145cb6707241"
+  },
+  {
+   "path": "menat_hand_20261220/frame_verify_after/cammy.json",
+   "size": 1343,
+   "sha256": "e7969169bb6efec9c47df3a3c47b28658ffbd4f3eb6c015cb6b10e3fd33125ce"
+  },
+  {
+   "path": "menat_hand_20261220/frame_verify_after/cammy.log",
+   "size": 15796,
+   "sha256": "6529d8b0167ccac2d0994b7fa1f99dbdc94c369e4191b8f519f58b74944a12ae"
+  },
+  {
+   "path": "menat_hand_20261220/frame_verify_after/cammy_face.png",
+   "size": 131549,
+   "sha256": "dc50494d577f23795a403ed0243961a21b17a5d62eaffd097c2688c1ab19a5b8"
+  },
+  {
+   "path": "menat_hand_20261220/frame_verify_after/cammy_knockdown24.png",
+   "size": 43256,
+   "sha256": "fd81793e609c8bdf40398f824e63f1967aeb80e2000411bce85e47bc92289bd2"
+  },
+  {
+   "path": "menat_hand_20261220/frame_verify_after/cammy_knockdown44.png",
+   "size": 34967,
+   "sha256": "fd7b701e782edb0dc0d91149502595f2c227f6ff44842df47487c48a84574e8d"
+  },
+  {
+   "path": "menat_hand_20261220/frame_verify_after/cammy_solo_guard.png",
+   "size": 54223,
+   "sha256": "d2d4613d5afdbf27afa9e20e6af5ea38d5cee4cb72184aa43a056150a4b40ef3"
+  },
+  {
+   "path": "menat_hand_20261220/frame_verify_after/lilith.json",
+   "size": 1025,
+   "sha256": "c39c1c5162d1714a954919ded65d7a752ab28f0178c5cb0b191f3e597784b4cb"
+  },
+  {
+   "path": "menat_hand_20261220/frame_verify_after/lilith.log",
+   "size": 3228,
+   "sha256": "ab46f2ea57e09db3894b900461bb60868f2ec131a5fc707d54314e65925a5265"
+  },
+  {
+   "path": "menat_hand_20261220/frame_verify_after/lilith_face.png",
+   "size": 166211,
+   "sha256": "158a23db171329310a6ce9cf3796e669e40c5ced3a1a993e6284b5a468189ff9"
+  },
+  {
+   "path": "menat_hand_20261220/frame_verify_after/lilith_knockdown24.png",
+   "size": 89089,
+   "sha256": "dccbdcf10b48206803add49690938f3eb95738525bb6dca5cf961cdc2029b66d"
+  },
+  {
+   "path": "menat_hand_20261220/frame_verify_after/lilith_knockdown44.png",
+   "size": 58785,
+   "sha256": "3bbfe93dba8b3215017d7fc13c7c2d96e5ea3f0bc55e3c5bca0ffd4ada450f95"
+  },
+  {
+   "path": "menat_hand_20261220/frame_verify_after/lilith_solo_guard.png",
+   "size": 92820,
+   "sha256": "0ae886a4934a3121bf0cfb070f41fbecf5b70266d6938940f015000e46e6ee13"
+  },
+  {
+   "path": "menat_hand_20261220/frame_verify_after/menat.json",
+   "size": 1007,
+   "sha256": "366ae615723a0d160272b6c7329563fbb287b8b1e147b3c73e6e00eacce1ada3"
+  },
+  {
+   "path": "menat_hand_20261220/frame_verify_after/menat.log",
+   "size": 3210,
+   "sha256": "88de63e2f70fedb3b43c3bf3f2fbd7789d6d362037d7ea7018edd77eaf1e26a4"
+  },
+  {
+   "path": "menat_hand_20261220/frame_verify_after/menat_face.png",
+   "size": 131750,
+   "sha256": "555f708ae2ef4b6a26d7a70cfecfaf0141b13d1a6ca3f5332f16bf8071462379"
+  },
+  {
+   "path": "menat_hand_20261220/frame_verify_after/menat_knockdown24.png",
+   "size": 41302,
+   "sha256": "90d9ad19ae552d523b15a86423c73892ab04aa28c1777eb4ff7f19d6ef8a89ee"
+  },
+  {
+   "path": "menat_hand_20261220/frame_verify_after/menat_knockdown44.png",
+   "size": 34477,
+   "sha256": "b9c276c55b22fdd670796440020c8d9bae6e28adde80ceb8e2565c607012977f"
+  },
+  {
+   "path": "menat_hand_20261220/frame_verify_after/menat_solo_guard.png",
+   "size": 50480,
+   "sha256": "caa6ea6a270518717c8ac1a5bc88027d042f521a973f9f22e25cb0720463e1ea"
+  },
+  {
+   "path": "menat_hand_20261220/frame_verify_after/sheet.png",
+   "size": 164602,
+   "sha256": "9e8fa632fd7b7e8cec80bdfff8379b9cbcb4d568ce3dc00f1ea2adc35700aa96"
+  },
+  {
+   "path": "menat_hand_20261220/glb_inv.py",
+   "size": 3501,
+   "sha256": "125e9fcd7be67eb5f400248539031f0ad2db99cbdc3199f6129c9c68b207110a"
+  },
+  {
+   "path": "menat_hand_20261220/glb_inventory_before.txt",
+   "size": 14391,
+   "sha256": "dc25ea08562935bb98527da49d01f2be2652e540306b1dbd1b6d7645f4c1f668"
+  },
+  {
+   "path": "menat_hand_20261220/hand_region.py",
+   "size": 2811,
+   "sha256": "a8ea9cd131a81a2fc4d28588810304cc0db64a7ad821eb13d9e7a77cceadaf35"
+  },
+  {
+   "path": "menat_hand_20261220/hand_region_before.txt",
+   "size": 34853,
+   "sha256": "fb8ee386504ad93c0aaf7ada210191eba06abe0526b517baa02fe1e66c003885"
+  },
+  {
+   "path": "menat_hand_20261220/morphs.py",
+   "size": 1780,
+   "sha256": "614c654f8a1c1764a574beea6f80628c89b15a5d9bfde0dad3ba56f06edc212e"
+  },
+  {
+   "path": "menat_hand_20261220/morphs_before.txt",
+   "size": 1004,
+   "sha256": "5cfd145d285c879f157f05fdfec8b9dee4441e160558ce86511b5d8d8e37963f"
+  },
+  {
+   "path": "menat_hand_20261220/prim4_components.py",
+   "size": 1430,
+   "sha256": "0ea7df647bf13a845187a3d6eb9fd9cf8a12ccd7a2b3f456936b1055c2444200"
+  },
+  {
+   "path": "menat_hand_20261220/probe_f205_before.log",
+   "size": 16354,
+   "sha256": "76ae405ad175c6d696d97f1a8fb3771dd6534cb2e098f8dfaa2800ef0499973d"
+  },
+  {
+   "path": "menat_hand_20261220/rest_far.py",
+   "size": 2888,
+   "sha256": "f3c8419413ce1294ddc7e8cf390f42eab73cc7de1d56e50242d90c01042cedb0"
+  },
+  {
+   "path": "menat_hand_20261220/rest_far_before.txt",
+   "size": 2462,
+   "sha256": "145c2e0a0a13a425ed68ca54ddf1a97e6cdd289711113c625a426876583b578d"
+  },
+  {
+   "path": "menat_hand_20261220/seq_before.png",
+   "size": 2176894,
+   "sha256": "e6d0766ab8aed155a2275b22704e73ee72a078a7c0d68a55b8232725c361b026"
+  },
+  {
+   "path": "menat_hand_20261220/solo_after2_sheet.png",
+   "size": 287932,
+   "sha256": "5b71c1e621f69b10cf1cc1414dbab4bce8bf19f4f0f64f0c23aded7b06ce0f23"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/body_surfcolor.png",
+   "size": 8850,
+   "sha256": "67b0e919aefc83d407f8da01aa53a05905dca8fcd729ad7025e84d4f653f5a95"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/down_060.png",
+   "size": 30579,
+   "sha256": "fe01494a3862cf8074b483445c7648f8a718be171b18a219dd5499d67be40c5c"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/down_120.png",
+   "size": 30489,
+   "sha256": "7ad0344e05b5b9e855aefa235aeca50aa8de6b2c0cd5162e6426bcc913227f1a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/down_end.png",
+   "size": 30489,
+   "sha256": "7ad0344e05b5b9e855aefa235aeca50aa8de6b2c0cd5162e6426bcc913227f1a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/getup_end.png",
+   "size": 9313,
+   "sha256": "7c4bedd2429fb94f320d75f936db2a9ce54a4b9a32f33939eefa0f73f90a1aef"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/hide_CP_Menat_Cloth_01.png",
+   "size": 28933,
+   "sha256": "9e5178cf6915f5de23b9ff87f8424652676e14d3d12cf1d2a7daf8cfc66f3e23"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/hide_CP_Menat_Cloth_02.png",
+   "size": 28364,
+   "sha256": "648923828e23785cf0a753d552011c2b5ffddd7a9da83f4a7dd0bf838d1d2372"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/hide_CP_Menat_Crown.png",
+   "size": 30268,
+   "sha256": "231f0b7bc73c84c6ce7b1b356cb90df1857106e23624eca7ad778d518aac549f"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/hide_CP_Menat_Eyelashes.png",
+   "size": 30505,
+   "sha256": "1e6f52ebacd24dd652f68200537f26e90df88ca44905551963ea5c40fd5e3df7"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/hide_CP_Menat_Hair.png",
+   "size": 30266,
+   "sha256": "375e50d77fc4084a62d481c307e8d2232cc59d282b1d8ca2832e92a74a3bfc87"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/hide_CP_Menat_Mesh.png",
+   "size": 29976,
+   "sha256": "a80e8c4e57d2f306bc9524dff9faebf49abb11e34317a4d8e28607c459f30e21"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/hide_CP_Menat_Mesh_001.png",
+   "size": 30493,
+   "sha256": "a33ec4b487745931c119e4a3c3cb0a47b4d73768ef392d61a84366425c25b5f6"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/hide_Genesis_8_Female_Eyelashes.png",
+   "size": 30524,
+   "sha256": "8312354cd08b9e264143e89fb3977dd8fabd16ccbca7db2864ab3f76b9bb7d33"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/hide_Menat_Arm_Shaw.png",
+   "size": 29694,
+   "sha256": "ed7ddf71c7eaae669ae8c99d91660d3866f4cb99c8f16103b62a8314db053770"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/hide_Menat_Belt.png",
+   "size": 30316,
+   "sha256": "133a31c6dc991da4979244b0b941af8ed931cfcb8581c8b9ffafd059b0129a72"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/hide_Menat_Collar.png",
+   "size": 30371,
+   "sha256": "d1c58d72a68f2b166494fd3cf11a066a467eda54494f3b4ad08654d57a5fa219"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/hide_Menat_Glove.png",
+   "size": 30537,
+   "sha256": "4fc4920ae5dbc0a0db7e8254c65fa4e1e585fb9eb9b0ba3f60e2a71dc7764fe8"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/hide_Menat_Legging.png",
+   "size": 30460,
+   "sha256": "d1877cca6896144ab367762ef76f239a6197d30cd48b3f73b91363b302a02757"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/hide_Menat_Suit.png",
+   "size": 30546,
+   "sha256": "c0b5291b2f4f3843856f75886de4fe4c1875c6bbacbf123809f2d32cadcc9ea8"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/hide_Menat_Suit_Bottom1.png",
+   "size": 30521,
+   "sha256": "55224aa2051162ed99fc64e68dbba202013f634a03dc446a0ae7560c7ebf2020"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/hide_Menat_Suit_Top.png",
+   "size": 30495,
+   "sha256": "903d76d6c15ccf68ad83bfbfe765b077d2c7eab135e0d4189609f79fbfc14ee2"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/kd_end.png",
+   "size": 26187,
+   "sha256": "812e99e8cebde537f55e181bc4a37913de57c31a0fa54ac1944a5c0b6b034c3d"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/only_CP_Menat_Cloth_01.png",
+   "size": 15711,
+   "sha256": "ebeefa35e9187303c9c8b60447b229ae9570c768529c1d2797e7c4da08036a34"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/only_CP_Menat_Cloth_02.png",
+   "size": 20396,
+   "sha256": "fba1dc6b5c1045d3129e07cb6d6d0a2908f1c45833401479fdf3dfbf65df3b5b"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/only_CP_Menat_Crown.png",
+   "size": 8999,
+   "sha256": "a0446c99f1637453e06abf5629311979fc24475ce9440d0d2b10dacf843d15ad"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/only_CP_Menat_Eyelashes.png",
+   "size": 7524,
+   "sha256": "c757d7119a88e92b60ecde07c5a484e9e23bcb67429849fff957e7fbe89581ff"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/only_CP_Menat_Hair.png",
+   "size": 11491,
+   "sha256": "5d4238892e4c32bfb5185eae221009c12536142deb93dc30da8a70d1989f979b"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/only_CP_Menat_Mesh.png",
+   "size": 22384,
+   "sha256": "dd3189a3343106561cda2be79c69764d32292deec9c827e78f9fa61cd091dcf7"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/only_CP_Menat_Mesh_001.png",
+   "size": 9831,
+   "sha256": "4779c45fdaa98c8e330e97cb075ab57747b1d6940eac158e2a463c2e548a1dae"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/only_Genesis_8_Female_Eyelashes.png",
+   "size": 7610,
+   "sha256": "e778dbef6277860b7887f0fe1955befe8efb6b341e18c527b72cbae08f73a1b7"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/only_Menat_Arm_Shaw.png",
+   "size": 11784,
+   "sha256": "3291886a74bd8382403627280cfd968a04f5cc5e074ac1a260a610c56e77037a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/only_Menat_Belt.png",
+   "size": 11093,
+   "sha256": "bed4ed60b5774c6a29fbbaf663dae23733ce2265d81b46f8424d43a1a17fdeee"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/only_Menat_Collar.png",
+   "size": 10554,
+   "sha256": "468505c7b2fc41e4fad8056c9d93c2729f496abf16952870ea05b8618d3ceba4"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/only_Menat_Glove.png",
+   "size": 10592,
+   "sha256": "835fa87096ddc8cd95762015dc36dcd58f76c9aa5491fa265e496888840bbdaa"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/only_Menat_Legging.png",
+   "size": 10931,
+   "sha256": "7e2ce6554c27d7071e3f8706aa1922b5c1bbb22cb09c385a452436f82e21c660"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/only_Menat_Suit.png",
+   "size": 14182,
+   "sha256": "a55bd2d1d9c259e162a4636b8d2d37097d78ae5dab7ed6ce21968997adfb76bd"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/only_Menat_Suit_Bottom1.png",
+   "size": 9296,
+   "sha256": "b4b48699921ce7dc97ac1b35ce36555e97a42470116facf2e7a5d9b1b3b091b0"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before/only_Menat_Suit_Top.png",
+   "size": 11344,
+   "sha256": "bb4e6e8ec13e459aa46d2ba822d51f7abbd20f1a8a716bfec8d4766ec02c5c9c"
+  },
+  {
+   "path": "menat_hand_20261220/solo_body_before.log",
+   "size": 35057,
+   "sha256": "7cc956cdcf2c209559ba783c9383eb7bd19c6ab172697db5943bd0dc5bcfa160"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/body_surfcolor.png",
+   "size": 7524,
+   "sha256": "c757d7119a88e92b60ecde07c5a484e9e23bcb67429849fff957e7fbe89581ff"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/down_060.png",
+   "size": 21497,
+   "sha256": "52796381ee01f3aedd5fab2711543707235059fdaa741caab6366bf5c4d616df"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/down_120.png",
+   "size": 21833,
+   "sha256": "4972f629ba694a66e9c4cf02d8746168d7be031bc418d088f7ca5753534be47e"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/down_end.png",
+   "size": 21833,
+   "sha256": "4972f629ba694a66e9c4cf02d8746168d7be031bc418d088f7ca5753534be47e"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/getup_end.png",
+   "size": 7524,
+   "sha256": "c757d7119a88e92b60ecde07c5a484e9e23bcb67429849fff957e7fbe89581ff"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/hide_Cammy_Body_Mesh.png",
+   "size": 20540,
+   "sha256": "4ef6dc49dfac8b62afd4c46c981b77c0f0a91f03c378931c986d0e3836cdd39f"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/hide_Choker.png",
+   "size": 22040,
+   "sha256": "8097ef604285e375cf1df4ee5d8e42d440a530050115e4dca330e07916faeeb9"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/hide_Default_Boots.png",
+   "size": 22225,
+   "sha256": "b294b0f19778c0f96f6490992c15f4a41840992468c0ddfd8ceff64f458c066a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/hide_Default_Boots_(Ankle_Guards).png",
+   "size": 22014,
+   "sha256": "386bb5799b28c7db4c20b3cef3e1cfe13eb5fd348705ba3d8779f89dc85e5c5f"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/hide_Default_Front_Bangs_L.png",
+   "size": 21385,
+   "sha256": "f539fdda4cbfeb1c4553a146e9885bb159e466ad03845f4778769d775b86cf46"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/hide_Default_Front_Bangs_R.png",
+   "size": 21673,
+   "sha256": "43fd6708c3f2f5d9fbab16097d21165ddbc6bc092e04e7d01006ecab229b1b2b"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/hide_Default_Gauntlets.png",
+   "size": 21782,
+   "sha256": "17964d5c8035fbacd7f75637b4b3985d81f9513f5481de1925549e14262963f3"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/hide_Default_Gloves.png",
+   "size": 21846,
+   "sha256": "44c8c5007d1126be7c7fb51b3deb41bb2271aa60390e90f244883025a616c8e1"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/hide_Eyebrows.png",
+   "size": 22183,
+   "sha256": "ce59b92f6aac35c573825d9002b49472ebe2c5c19e1e23963fdd42ca4798d870"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/hide_Genesis_8_1_Female_Tear.png",
+   "size": 22061,
+   "sha256": "9e4beaa177effa64d07aa3d999d04b7530cab7737016a5c274ef735bfb4998c5"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/hide_Genesis_8_Female_Eyelashes.png",
+   "size": 22223,
+   "sha256": "949ae1fe5fc80b7530c63512a83eefdcf5766223c4cab1d2ef1e6a346c1a7251"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/hide_Jacket.png",
+   "size": 21382,
+   "sha256": "d5ae67e9014b42b0c5ccb63d67fd8efa8a5ffd5151c374a6e24cacbc41027d1b"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/hide_Jacket_Pin.png",
+   "size": 21797,
+   "sha256": "df6dc4002a3a1682157bc169f26782447ae3a5c9c5d856001b722ed179d305a4"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/hide_Tights.png",
+   "size": 21129,
+   "sha256": "2cde77bf1e18e5a4e180e1bc692457450ead7d990ee0b54a033618cebb9098c4"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/hide_Top.png",
+   "size": 22096,
+   "sha256": "95e16469ec61518b68fdb8000e1d284e32f99c52ad63af12b8ea64288d3d6482"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/hide_esf00900102_1_Group_0_Sub_1__esf_Hair_BobCover.png",
+   "size": 21927,
+   "sha256": "a6c38eb701fbd91c39910fd229c93d8d8fe011d5990259fb3950b9548d2d79ab"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/hide_esf00900102_1_Group_0_Sub_2__esf_Hair_Layer00.png",
+   "size": 21934,
+   "sha256": "c6c00acc3312a7cc131eb3dfdd7bb2faf9286800dda0547c1b6c1e7c13eca78b"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/hide_esf00900102_1_Group_0_Sub_3__esf_Hair_Layer01.png",
+   "size": 21894,
+   "sha256": "7cd5e34056bdb536243b44010da6f983b58de7ed65e46bf81c84a00a35cc929d"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/hide_esf00900102_1_Group_0_Sub_4__esf_Hair_Bob.png",
+   "size": 21993,
+   "sha256": "57fd801d81006bcb210b022cfca4aeb25d529222c7a8a3a7e20de855c46ab0cd"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/hide_esf00900102_1_Group_0_Sub_5__esf_Hair_Long00.png",
+   "size": 21897,
+   "sha256": "eb8d00ed88c791555a2fb1f11a57feaeb96649dd0131cbb3650d327b267e887e"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/hide_esf00900102_1_Group_0_Sub_6__esf_Hair_Flaway01.png",
+   "size": 21964,
+   "sha256": "5f8fec20220dee727fb63cf8475109d8f676545db68429a4238445e334c2f626"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/hide_esf00900102_1_Group_0_Sub_7__esf_Hair_Layer02.png",
+   "size": 22091,
+   "sha256": "0d371b397c8d0e75615b81bc48955a9de2336c17a9b0f7204c3cbb2c21782c5c"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/kd_end.png",
+   "size": 25830,
+   "sha256": "e39d01de86c93497e8aa0df5cc3b597293cc0f87a072e6fad9dc8104f95bd481"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/only_Cammy_Body_Mesh.png",
+   "size": 19440,
+   "sha256": "9a55017f71783c92f0d070cbe36cdbd3afe3fbc85b8c608d9c3819ab833dbf6e"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/only_Choker.png",
+   "size": 7713,
+   "sha256": "893818a72ee6a9a1f24cc9ec3f5980a2042d04e4864e2898f1626f9ea8bc5bbc"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/only_Default_Boots.png",
+   "size": 9228,
+   "sha256": "892908547a34050745ad6d271cd72f09d4014328ce921b2d55961c7abe0b529e"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/only_Default_Boots_(Ankle_Guards).png",
+   "size": 9064,
+   "sha256": "74f7509ad8981d198487ac9748afe0045103e165ecc888495fd7ed8e5503c61d"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/only_Default_Front_Bangs_L.png",
+   "size": 8111,
+   "sha256": "bb6543c5e0af8869f15d8ace78e6513c01399add0232e59a4a1b547df4a8f99d"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/only_Default_Front_Bangs_R.png",
+   "size": 8050,
+   "sha256": "162dedb1ddf1dceae74c7545b2875ac5b0f6a14e54636c6736b2b2042da83b0d"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/only_Default_Gauntlets.png",
+   "size": 9890,
+   "sha256": "ff2eca656c27ed92c1b5fd09adb5dcd1be70531d9cd1f5c5edac2cfef47f323f"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/only_Default_Gloves.png",
+   "size": 9000,
+   "sha256": "89d6c865ee366a2d9e8e9058155ecfa8ac4f24d0110db2b1f249159abfebdda4"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/only_Eyebrows.png",
+   "size": 7524,
+   "sha256": "c757d7119a88e92b60ecde07c5a484e9e23bcb67429849fff957e7fbe89581ff"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/only_Genesis_8_1_Female_Tear.png",
+   "size": 7553,
+   "sha256": "b90e0594cd2428ea2a9628e074d87b5fe47b2500c473235d10087e69f0abd7d4"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/only_Genesis_8_Female_Eyelashes.png",
+   "size": 7653,
+   "sha256": "071f4828c69f6bfb39dfdba58fed5a3bbdedf0d73bdd680f35717888a8063d55"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/only_Jacket.png",
+   "size": 12215,
+   "sha256": "f89cd2f17f9960705bdbd711b701b5a63922ff839456d70971abbd49f2fff3b2"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/only_Jacket_Pin.png",
+   "size": 7552,
+   "sha256": "fb8e851ab66c71db0d550af530a62a076db323ab43171fbb4b69743d0604e3e0"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/only_Tights.png",
+   "size": 15133,
+   "sha256": "f7b55e7182c37ded471dfd03913763c3e812b63f804122c159bc73fed0bde64d"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/only_Top.png",
+   "size": 10585,
+   "sha256": "c9063219e72078baa3739f0d908c141d1f93fc16f23695a4fa0bedc7923510c6"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/only_esf00900102_1_Group_0_Sub_1__esf_Hair_BobCover.png",
+   "size": 7698,
+   "sha256": "ac4a058ebacb39eb15412ed82af571a1a136700b892d9be1110de0ac7658923a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/only_esf00900102_1_Group_0_Sub_2__esf_Hair_Layer00.png",
+   "size": 7929,
+   "sha256": "ab76804d2a2c3df041d8630a5b6f9c85346a25dcb23677d95b3988640f47a525"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/only_esf00900102_1_Group_0_Sub_3__esf_Hair_Layer01.png",
+   "size": 7939,
+   "sha256": "a255ba57338af6d6ff513f1440839baa654e5e1b1b5c346c62c59c0ee985af86"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/only_esf00900102_1_Group_0_Sub_4__esf_Hair_Bob.png",
+   "size": 7819,
+   "sha256": "a95aec0235421a9e58741832be072c54b679cb4b2550908495e1e7587c12d150"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/only_esf00900102_1_Group_0_Sub_5__esf_Hair_Long00.png",
+   "size": 8279,
+   "sha256": "309c53290ca611060e347c55a3bbf0e3c7a96df8c5bbaa25e12db5278df0b2ee"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/only_esf00900102_1_Group_0_Sub_6__esf_Hair_Flaway01.png",
+   "size": 7721,
+   "sha256": "38de0e02222203e6269449b5c6cef3202ea39493e95d466c760d0e504233d9e8"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after/only_esf00900102_1_Group_0_Sub_7__esf_Hair_Layer02.png",
+   "size": 8015,
+   "sha256": "8810431e1eaf405eb3ea33bc301a155d3bc772d9f3e1f775163e99d19942fcdb"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after.log",
+   "size": 71438,
+   "sha256": "2b7e05b11649ea0c628d5c5dfa5902e54b8e6e54762ccb34b031790122d1680f"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/body_surfcolor.png",
+   "size": 7524,
+   "sha256": "c757d7119a88e92b60ecde07c5a484e9e23bcb67429849fff957e7fbe89581ff"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/down_060.png",
+   "size": 21503,
+   "sha256": "c82fded1c2815b93a31080f3f7522616ffe1ecb96b80733de4ea93effc17568d"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/down_120.png",
+   "size": 21828,
+   "sha256": "d86dfc34f1fbb51b9624254f3c2056485ddab4c18dcb5e5cc36c9a909057af4b"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/down_end.png",
+   "size": 21828,
+   "sha256": "d86dfc34f1fbb51b9624254f3c2056485ddab4c18dcb5e5cc36c9a909057af4b"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/getup_end.png",
+   "size": 7524,
+   "sha256": "c757d7119a88e92b60ecde07c5a484e9e23bcb67429849fff957e7fbe89581ff"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/hide_Cammy_Body_Mesh.png",
+   "size": 20541,
+   "sha256": "c2dbeaca8cebb79cbb9e82b17b6bf89632895e4a486a166b169b2b8b73bdc2ff"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/hide_Choker.png",
+   "size": 22041,
+   "sha256": "4ddafbd80bad612d41af8272f69120c97582bccc014cae2ed46c4d37931d3dd4"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/hide_Default_Boots.png",
+   "size": 22226,
+   "sha256": "f060aac94afa5a451790314896e5ff79b2fa0f69dc8c8d00e1be7f23fe2f2f8e"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/hide_Default_Boots_(Ankle_Guards).png",
+   "size": 22071,
+   "sha256": "3ca8bec3f13eb0d7ed71b1f77b36b2f87c79be61eb6ffab4fd39e65cbd2c3ea9"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/hide_Default_Front_Bangs_L.png",
+   "size": 21376,
+   "sha256": "77c6636d30ff22b34293e12645d4ea600b2ea0fd8513835ffbd83b2634cd9312"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/hide_Default_Front_Bangs_R.png",
+   "size": 21673,
+   "sha256": "ee43295c6ebb1df2b3eaf404c8321467fc61075f8055f4b17458745cee534670"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/hide_Default_Gauntlets.png",
+   "size": 21701,
+   "sha256": "1c38a1d85f74767d3eb2959dffe318afa5435df2ced7db901d4b3546821b0d23"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/hide_Default_Gloves.png",
+   "size": 21872,
+   "sha256": "23feca822a9eca75c9eae1ba5328f3b93c30e0c093106302a561dcb04c3fc572"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/hide_Eyebrows.png",
+   "size": 22186,
+   "sha256": "35752409b45b5884cb8e0a2b22ec8434d0675e6e1db6926ecd58300fe6c6d988"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/hide_Genesis_8_1_Female_Tear.png",
+   "size": 22065,
+   "sha256": "384d348e978a3b4a02f161bc54b1a6bd2e9fd3bb58410fc3330487d05a6a05fb"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/hide_Genesis_8_Female_Eyelashes.png",
+   "size": 22223,
+   "sha256": "949ae1fe5fc80b7530c63512a83eefdcf5766223c4cab1d2ef1e6a346c1a7251"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/hide_Jacket.png",
+   "size": 21421,
+   "sha256": "5c0f5408e9fe46e4734b7bcd8aef0fd17858130c9bf235c8daac98a63aaefd47"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/hide_Jacket_Pin.png",
+   "size": 21766,
+   "sha256": "8d93e7e8f1794ae07df33dfa122a35e1770eae61832b1f70e05e887c0ab04d75"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/hide_Tights.png",
+   "size": 21129,
+   "sha256": "5ad1f5287ce11e4f71f3c2c8fef4292d7bd922a79a08c103696b6c0926e12fee"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/hide_Top.png",
+   "size": 22097,
+   "sha256": "27b8231d920b5762d301a1a2e82e593c9c50b8b4b81b236092688fb2b786352c"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/hide_esf00900102_1_Group_0_Sub_1__esf_Hair_BobCover.png",
+   "size": 21925,
+   "sha256": "7724bc66a48e9c1829d9272591d22c4c1b0a539b96b21c7e66ae5f670e3aed4e"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/hide_esf00900102_1_Group_0_Sub_2__esf_Hair_Layer00.png",
+   "size": 21932,
+   "sha256": "dbaa21dc06573a9e113ac2c1abce0171ed60d64838c6fa42470497bbef288280"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/hide_esf00900102_1_Group_0_Sub_3__esf_Hair_Layer01.png",
+   "size": 21894,
+   "sha256": "7cd5e34056bdb536243b44010da6f983b58de7ed65e46bf81c84a00a35cc929d"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/hide_esf00900102_1_Group_0_Sub_4__esf_Hair_Bob.png",
+   "size": 21993,
+   "sha256": "41c470dc8686e1be3019f56bb054febf38e09a199cd3bff15d6036307bfa5b99"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/hide_esf00900102_1_Group_0_Sub_5__esf_Hair_Long00.png",
+   "size": 21890,
+   "sha256": "8d6b898682ea02f167c2cf70dbab932556556ee4d1258b401b4e53e5ebd34ec4"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/hide_esf00900102_1_Group_0_Sub_6__esf_Hair_Flaway01.png",
+   "size": 21964,
+   "sha256": "098b51751165e343c25405862a56591d6ed4de8387c60ed34b040bbdc6fd06cf"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/hide_esf00900102_1_Group_0_Sub_7__esf_Hair_Layer02.png",
+   "size": 22091,
+   "sha256": "976dc7f83956ea380bb7825d2aa03975e8c96b740add4b8459da77b12aff73a2"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/kd_end.png",
+   "size": 25831,
+   "sha256": "eea1146f5a967c8a973d77c842bbbac04a061b7853084fe730d4ea049b2b44bd"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/only_Cammy_Body_Mesh.png",
+   "size": 19443,
+   "sha256": "347970958e9adc5fbb8c3cd02705eaefdc4696806fd7fbe36007af3905e48b7a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/only_Choker.png",
+   "size": 7713,
+   "sha256": "893818a72ee6a9a1f24cc9ec3f5980a2042d04e4864e2898f1626f9ea8bc5bbc"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/only_Default_Boots.png",
+   "size": 9216,
+   "sha256": "843a14a3cf6b397df65fe67b20d44cf7f654f27147c87cd5e11dd8fbeed1663e"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/only_Default_Boots_(Ankle_Guards).png",
+   "size": 9066,
+   "sha256": "7d59be1e4ca28d48d221e5e604a83cb2a4080986b9b323d6e61896d01a52a300"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/only_Default_Front_Bangs_L.png",
+   "size": 8111,
+   "sha256": "bb6543c5e0af8869f15d8ace78e6513c01399add0232e59a4a1b547df4a8f99d"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/only_Default_Front_Bangs_R.png",
+   "size": 8050,
+   "sha256": "162dedb1ddf1dceae74c7545b2875ac5b0f6a14e54636c6736b2b2042da83b0d"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/only_Default_Gauntlets.png",
+   "size": 9891,
+   "sha256": "e74fa6a9f6aa07300bbe25c461b5ea7199881b05ed230dc904d646cc3a7dc278"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/only_Default_Gloves.png",
+   "size": 9001,
+   "sha256": "2506b4ed68488b6e33b3ca20bb07fb4a1d9e8b67652c3c0c8646c29793e49b38"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/only_Eyebrows.png",
+   "size": 7524,
+   "sha256": "c757d7119a88e92b60ecde07c5a484e9e23bcb67429849fff957e7fbe89581ff"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/only_Genesis_8_1_Female_Tear.png",
+   "size": 7553,
+   "sha256": "b90e0594cd2428ea2a9628e074d87b5fe47b2500c473235d10087e69f0abd7d4"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/only_Genesis_8_Female_Eyelashes.png",
+   "size": 7653,
+   "sha256": "071f4828c69f6bfb39dfdba58fed5a3bbdedf0d73bdd680f35717888a8063d55"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/only_Jacket.png",
+   "size": 12207,
+   "sha256": "9237e535b7bf8854b90e0d97e15267b881262dbf0be64fc935adbd826739fe73"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/only_Jacket_Pin.png",
+   "size": 7552,
+   "sha256": "fb8e851ab66c71db0d550af530a62a076db323ab43171fbb4b69743d0604e3e0"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/only_Tights.png",
+   "size": 15138,
+   "sha256": "35e7a2ec2630f8de06736f5b5c8d1070d4593c2a3932cd8f8de4516edeafac92"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/only_Top.png",
+   "size": 10590,
+   "sha256": "88540dead8e6f5149bf222b4b55cf2702f3ec03767a6a80dea0accafb219b678"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/only_esf00900102_1_Group_0_Sub_1__esf_Hair_BobCover.png",
+   "size": 7698,
+   "sha256": "ac4a058ebacb39eb15412ed82af571a1a136700b892d9be1110de0ac7658923a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/only_esf00900102_1_Group_0_Sub_2__esf_Hair_Layer00.png",
+   "size": 7929,
+   "sha256": "ab76804d2a2c3df041d8630a5b6f9c85346a25dcb23677d95b3988640f47a525"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/only_esf00900102_1_Group_0_Sub_3__esf_Hair_Layer01.png",
+   "size": 7939,
+   "sha256": "a255ba57338af6d6ff513f1440839baa654e5e1b1b5c346c62c59c0ee985af86"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/only_esf00900102_1_Group_0_Sub_4__esf_Hair_Bob.png",
+   "size": 7820,
+   "sha256": "697b8ba830419687b7b5733c1f3b19ae1924ecec68c22a1e0f37a03e69b3b46b"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/only_esf00900102_1_Group_0_Sub_5__esf_Hair_Long00.png",
+   "size": 8275,
+   "sha256": "7ff675e40e9edf5e846164eb64084ff5d7f2ec8e481a10f29e77ab8228f8273b"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/only_esf00900102_1_Group_0_Sub_6__esf_Hair_Flaway01.png",
+   "size": 7716,
+   "sha256": "ec54f881f506caee323334ea1b8ac58f4f90d642306ffa26f9ddb33492126340"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2/only_esf00900102_1_Group_0_Sub_7__esf_Hair_Layer02.png",
+   "size": 8015,
+   "sha256": "8810431e1eaf405eb3ea33bc301a155d3bc772d9f3e1f775163e99d19942fcdb"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_after2.log",
+   "size": 71438,
+   "sha256": "2b7e05b11649ea0c628d5c5dfa5902e54b8e6e54762ccb34b031790122d1680f"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/body_surfcolor.png",
+   "size": 7524,
+   "sha256": "c757d7119a88e92b60ecde07c5a484e9e23bcb67429849fff957e7fbe89581ff"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/down_060.png",
+   "size": 29903,
+   "sha256": "756705a2129af2b8a5767eadc7012368800a071bd587db21d7e0626e9b1e9e76"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/down_120.png",
+   "size": 29944,
+   "sha256": "9278fe7c6bb1006b7f75195f494a83a27a9df983f1532eb7535b49e2ff939d14"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/down_end.png",
+   "size": 29944,
+   "sha256": "9278fe7c6bb1006b7f75195f494a83a27a9df983f1532eb7535b49e2ff939d14"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/getup_end.png",
+   "size": 7524,
+   "sha256": "c757d7119a88e92b60ecde07c5a484e9e23bcb67429849fff957e7fbe89581ff"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/hide_Cammy_Body_Mesh.png",
+   "size": 28115,
+   "sha256": "b219cbd44f76089a1c9170e891a959304d02445b098b9b580ac1878f1a0b674e"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/hide_Choker.png",
+   "size": 29951,
+   "sha256": "c89aa40265e29205d4170d0149e62c3b7abaa3bb03cafe93e322f9d5ea2ee4ef"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/hide_Default_Boots.png",
+   "size": 29287,
+   "sha256": "bc6a59c6ed4137993f318102cd9cf8140bd3f09a5f77dd2b7ab41acb0f93e09a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/hide_Default_Boots_(Ankle_Guards).png",
+   "size": 29431,
+   "sha256": "d4d79700a91b020c3a7a0cd4cffee9633fe4fdaee7e1be12de133bc9af2368f4"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/hide_Default_Front_Bangs_L.png",
+   "size": 29241,
+   "sha256": "b455e602a69fbdb44cc5c730457c63447125a4019e007c70cd216e1121c29fc3"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/hide_Default_Front_Bangs_R.png",
+   "size": 29828,
+   "sha256": "5dfdc13e3ce6e133748e44bd097e542b0787e8c45cc2c9f7d8dbfaea24c8bd81"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/hide_Default_Gauntlets.png",
+   "size": 29575,
+   "sha256": "42a927d7262e6c2b8ebcaaf40996efbadfcb8e479495f056c778315e0bbcfbc5"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/hide_Default_Gloves.png",
+   "size": 29627,
+   "sha256": "639313fc41fe045fa036d04df33cd25270a627a5c9d24668521afc7adb42a022"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/hide_Eyebrows.png",
+   "size": 30029,
+   "sha256": "949102487726ad1774da1a81780f197030740df83526cda18b3e4856eade68df"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/hide_Genesis_8_1_Female_Tear.png",
+   "size": 29973,
+   "sha256": "9ce891a4bd9423774b93b905674a273a5fa0ad050bc6b9440c85f647cf617eac"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/hide_Genesis_8_Female_Eyelashes.png",
+   "size": 29907,
+   "sha256": "4eefaacb9a02027f97702c342004daf48eba4b75bc6378d0e3dbdf91f1f22e27"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/hide_Jacket.png",
+   "size": 29115,
+   "sha256": "b7257d9fdabd23437f7621852761130e57a2c9931b1e7e0a84bab94b851dfa04"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/hide_Jacket_Pin.png",
+   "size": 29530,
+   "sha256": "ecf271bf8c0263c999de69aa5f0a247a30a0bcb210e2ca8c40e08a535cc25e6a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/hide_Tights.png",
+   "size": 28545,
+   "sha256": "c73e969af739728eb3420ca391dd1dff56cb2d4fdd35c8af55f41654d455a786"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/hide_Top.png",
+   "size": 29957,
+   "sha256": "5494f70798f7021910b0bc146b9e2de648f40eb8822b872e36a796c9c1825bed"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/hide_esf00900102_1_Group_0_Sub_1__esf_Hair_BobCover.png",
+   "size": 29903,
+   "sha256": "eb174a84133626fd36bf249378374caa5dcdd0ee824753c208b08fa0aa70c7a2"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/hide_esf00900102_1_Group_0_Sub_2__esf_Hair_Layer00.png",
+   "size": 29775,
+   "sha256": "79cd568a91754df124448ca20b590ced97644cd58b7512713a4ed4d397b5bd02"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/hide_esf00900102_1_Group_0_Sub_3__esf_Hair_Layer01.png",
+   "size": 29844,
+   "sha256": "e2e4a91d47e8af48a0cf48965e297373480dd6cf9329dac3cb36b6b22c089584"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/hide_esf00900102_1_Group_0_Sub_4__esf_Hair_Bob.png",
+   "size": 29936,
+   "sha256": "b9269d3272340c4b317c8a6373075287794e892b3d1917c76164b643c48e59a4"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/hide_esf00900102_1_Group_0_Sub_5__esf_Hair_Long00.png",
+   "size": 29839,
+   "sha256": "618cb420c3cecccc78fede2ac3d105db0fd9aae7889bfc72e8f672755b75abbb"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/hide_esf00900102_1_Group_0_Sub_6__esf_Hair_Flaway01.png",
+   "size": 29863,
+   "sha256": "aa930b038e9d13d942541ac7986b1d610fe200d7c9e48e08a75d9f228cec8d91"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/hide_esf00900102_1_Group_0_Sub_7__esf_Hair_Layer02.png",
+   "size": 30048,
+   "sha256": "27779b39dd81765e8ce5592f713d27577a2155bf085110c4258e7fc5ecb9932c"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/kd_end.png",
+   "size": 25825,
+   "sha256": "d339ed09c9a4492d2b39c3318c9fb6cd4d1233b0a9ae454275b7e1d183277f68"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/only_Cammy_Body_Mesh.png",
+   "size": 25544,
+   "sha256": "043f234b3bdfba095376d6748e5b8dd7f4d674bf23d8fd2ec50b851f91887693"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/only_Choker.png",
+   "size": 7713,
+   "sha256": "893818a72ee6a9a1f24cc9ec3f5980a2042d04e4864e2898f1626f9ea8bc5bbc"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/only_Default_Boots.png",
+   "size": 12636,
+   "sha256": "1ebeaa2d4da40491bbb98f1c8b427c3dfd4b0824ec1d057cae82788a31904056"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/only_Default_Boots_(Ankle_Guards).png",
+   "size": 9566,
+   "sha256": "5b86dff86c9e7e9a8a8506f07bac6e341fed760e997e0a1c1411fb71c91df8e4"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/only_Default_Front_Bangs_L.png",
+   "size": 8074,
+   "sha256": "b870f12cdd2a6fe189f75c08a266b916900441e8af4ae31160ab3ffc8a11ae0d"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/only_Default_Front_Bangs_R.png",
+   "size": 8050,
+   "sha256": "162dedb1ddf1dceae74c7545b2875ac5b0f6a14e54636c6736b2b2042da83b0d"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/only_Default_Gauntlets.png",
+   "size": 9913,
+   "sha256": "d7018f4bb3ed61778120f7c0a7d716713f7d24744f1562a09554bd36bb25d9d2"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/only_Default_Gloves.png",
+   "size": 9072,
+   "sha256": "7922b61236be57ac3b925bbeb9260fc16577c579e5f9a973e7920418bf4dd2a0"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/only_Eyebrows.png",
+   "size": 7524,
+   "sha256": "c757d7119a88e92b60ecde07c5a484e9e23bcb67429849fff957e7fbe89581ff"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/only_Genesis_8_1_Female_Tear.png",
+   "size": 7542,
+   "sha256": "d032a1657bb8d8bb4140aadbee349f39347b61712192de45c17e9f153f8f0997"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/only_Genesis_8_Female_Eyelashes.png",
+   "size": 7693,
+   "sha256": "13ec4263674dd6502ec54d5a65af71cf73318cfd76c676e622eab382f9499027"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/only_Jacket.png",
+   "size": 12431,
+   "sha256": "8d274be792a7176160ccebf6acc7f4dcae9d8b25495571f458450200fa9d22c6"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/only_Jacket_Pin.png",
+   "size": 7552,
+   "sha256": "fb8e851ab66c71db0d550af530a62a076db323ab43171fbb4b69743d0604e3e0"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/only_Tights.png",
+   "size": 17491,
+   "sha256": "993d73cd133564431df200ec2039d0d668ab4c598b7eb8911af6d7780e63fc6a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/only_Top.png",
+   "size": 10526,
+   "sha256": "3c24ba9c5604b751014653f7353c5e9394a7de136f72671bae2879ac20633de9"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/only_esf00900102_1_Group_0_Sub_1__esf_Hair_BobCover.png",
+   "size": 7698,
+   "sha256": "87872b237ab1655d64c579cd793e221707eed61d3e8127cbef4a9147d7311a2d"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/only_esf00900102_1_Group_0_Sub_2__esf_Hair_Layer00.png",
+   "size": 7929,
+   "sha256": "ab76804d2a2c3df041d8630a5b6f9c85346a25dcb23677d95b3988640f47a525"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/only_esf00900102_1_Group_0_Sub_3__esf_Hair_Layer01.png",
+   "size": 7939,
+   "sha256": "a255ba57338af6d6ff513f1440839baa654e5e1b1b5c346c62c59c0ee985af86"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/only_esf00900102_1_Group_0_Sub_4__esf_Hair_Bob.png",
+   "size": 7817,
+   "sha256": "3ce9b9a2ae2f618f01b0298a6223622ad645fce8ba77049ac1e57760bdd79890"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/only_esf00900102_1_Group_0_Sub_5__esf_Hair_Long00.png",
+   "size": 8279,
+   "sha256": "c211a00df793087902e48abb148d81ee5abc756e239698f5925bff0421dbeeeb"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/only_esf00900102_1_Group_0_Sub_6__esf_Hair_Flaway01.png",
+   "size": 7721,
+   "sha256": "2b444198f972844425afc26afdce25ae23d6e5d82644f37108cbe4f8ab276424"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before/only_esf00900102_1_Group_0_Sub_7__esf_Hair_Layer02.png",
+   "size": 8015,
+   "sha256": "8810431e1eaf405eb3ea33bc301a155d3bc772d9f3e1f775163e99d19942fcdb"
+  },
+  {
+   "path": "menat_hand_20261220/solo_cammy_before.log",
+   "size": 71013,
+   "sha256": "f4c72a4d838b3feb022cc51fc8a1fb7637135c0bedac89e8045f4e76a93fcff4"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/body_surfcolor.png",
+   "size": 8869,
+   "sha256": "914d77df9c256550459e274f2070255b9f8b558aa242ee0b9159eb3df8495df8"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/body_surfcolor_crop.png",
+   "size": 7744,
+   "sha256": "33e1e4b63a2087a5177b17f30d18e5383010bed4cc55614dbc7b859dc38f3ac9"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/down_060.png",
+   "size": 30579,
+   "sha256": "564ffa4de0132cadd95c48eaf88195ba5581394ced2d080541d5aab6c9375107"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/down_120.png",
+   "size": 30487,
+   "sha256": "18c6e67c29209dd5cf6772dc918f9a21e4aa568fb2398311864dd6fd63b6828c"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/down_end.png",
+   "size": 30487,
+   "sha256": "18c6e67c29209dd5cf6772dc918f9a21e4aa568fb2398311864dd6fd63b6828c"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/getup_end.png",
+   "size": 9313,
+   "sha256": "7c4bedd2429fb94f320d75f936db2a9ce54a4b9a32f33939eefa0f73f90a1aef"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/hide_CP_Menat_Cloth_01.png",
+   "size": 28937,
+   "sha256": "94179763087cfef4d33a6ecb15bedc5f298428206ac743d98d86c15cf807fb0e"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/hide_CP_Menat_Cloth_02.png",
+   "size": 28370,
+   "sha256": "9e5838c9bbca50b6e8b63d605b54ea3982dbedee69b7569cfbaa4a6bf176f542"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/hide_CP_Menat_Crown.png",
+   "size": 30266,
+   "sha256": "9a2e87fd41d604979277109c3c665f14eb9e044f59cb1f1c7e56802bedc0d132"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/hide_CP_Menat_Eyelashes.png",
+   "size": 30511,
+   "sha256": "5cb929ede58e5e81d3758419e2277768ccf577e17432fdc4fc3897145bc40d59"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/hide_CP_Menat_Hair.png",
+   "size": 30268,
+   "sha256": "d61ad8422b9ff41cd367645a75fc720cba934549c7dd37f3def2df1d358c22ce"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/hide_CP_Menat_Mesh.png",
+   "size": 29977,
+   "sha256": "ee979a41396adfa6907fe531352f37153c8b906112fb03f1ed5af51ae18dee28"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/hide_CP_Menat_Mesh_001.png",
+   "size": 30491,
+   "sha256": "b479c9a496fb4d9b4b60a65e4d1272b1b24cc94df9ecfd71810d654a7e6ec504"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/hide_Genesis_8_Female_Eyelashes.png",
+   "size": 30512,
+   "sha256": "d7c3118deb1b7a00a905232149f559663ee65854fb29a499d51f1036d29e4905"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/hide_Menat_Arm_Shaw.png",
+   "size": 29691,
+   "sha256": "3feb14c2814e1793be365c58cafe3666190cb7573adcf263d0e3f9c4d3642bc5"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/hide_Menat_Belt.png",
+   "size": 30314,
+   "sha256": "9cc7926def564902d58e2968d03e4bc1d3a58437272286ca5d7bc7c806c64e49"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/hide_Menat_Collar.png",
+   "size": 30381,
+   "sha256": "9a25bab06eb0c908a80eb68d14c275357189b15b564d5b9480b6b81aeb3e6556"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/hide_Menat_Glove.png",
+   "size": 30549,
+   "sha256": "9bf7c73d92580ce3bd918fc8ae59b670e465b8a23c08fc5697ab571ca297e24f"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/hide_Menat_Legging.png",
+   "size": 30461,
+   "sha256": "41bea9aacca49bd775e7986cd50fcd97792f594b62cc24759ae1d7e806481047"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/hide_Menat_Suit.png",
+   "size": 30546,
+   "sha256": "90ad6ae0e1fcee835ccb966307c89e152e2f7260bac7dca37c8fc80154e806b3"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/hide_Menat_Suit_Bottom1.png",
+   "size": 30511,
+   "sha256": "d494716180a7917bde8732afc2e72703b430a0d2b8889f9385cbbe3972451b56"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/hide_Menat_Suit_Top.png",
+   "size": 30503,
+   "sha256": "b13d8893cf7e537acb7565c71b0be7ff29b9970702fca161300b8215815a2165"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/kd_end.png",
+   "size": 26185,
+   "sha256": "924e1d3ce89631caa005b5fefb40653548cec8072da46194c03af5881c763dc8"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/only_CP_Menat_Cloth_01.png",
+   "size": 15709,
+   "sha256": "54cbb303ee33af7e30e1472237d05cb53e8701a6336d00dccf4167fb15d41625"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/only_CP_Menat_Cloth_02.png",
+   "size": 20394,
+   "sha256": "b3c4ceddc372f6e9622043dc152a3b08f33527cd74ece446da1d2a90983dba0f"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/only_CP_Menat_Crown.png",
+   "size": 8999,
+   "sha256": "a0446c99f1637453e06abf5629311979fc24475ce9440d0d2b10dacf843d15ad"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/only_CP_Menat_Eyelashes.png",
+   "size": 7524,
+   "sha256": "c757d7119a88e92b60ecde07c5a484e9e23bcb67429849fff957e7fbe89581ff"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/only_CP_Menat_Hair.png",
+   "size": 11491,
+   "sha256": "5d4238892e4c32bfb5185eae221009c12536142deb93dc30da8a70d1989f979b"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/only_CP_Menat_Mesh.png",
+   "size": 22389,
+   "sha256": "f1e2362088f1e07f067fc4acc561928d7649d82556baee9ab01d21ec61492372"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/only_CP_Menat_Mesh_001.png",
+   "size": 9828,
+   "sha256": "26c8342196fb2a95e7ca5d8cb97f87d45fa7cbe54bad935fd5eb0d4c76ab9e71"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/only_Genesis_8_Female_Eyelashes.png",
+   "size": 7610,
+   "sha256": "e778dbef6277860b7887f0fe1955befe8efb6b341e18c527b72cbae08f73a1b7"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/only_Menat_Arm_Shaw.png",
+   "size": 11788,
+   "sha256": "3c7a5e3ba4a637d47ca1bd55dac5082c78baf565df88b444df4d7bfde65213ab"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/only_Menat_Belt.png",
+   "size": 11093,
+   "sha256": "ffc3ade9960655d5cc69773e81f04b1ff5995bedadcb0b9af0790fc38228585c"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/only_Menat_Collar.png",
+   "size": 10559,
+   "sha256": "b05439e9d7c78c43b885cdf88d6fc3fe8b7dde4327908c353eb1d807e6179388"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/only_Menat_Glove.png",
+   "size": 10592,
+   "sha256": "5639ac01a708a23f5222b93646d2dc19fd9117937d5d39638703edb46d0d7e50"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/only_Menat_Legging.png",
+   "size": 10937,
+   "sha256": "a69a631cb478c6ba7e16e222ebdc72112182c50fa971bb491caaaf2dbb0f31eb"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/only_Menat_Suit.png",
+   "size": 14180,
+   "sha256": "e7d8f661ac70235525e36f001f4ad33e8354c08d94233d867d940df4eeaa267a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/only_Menat_Suit_Bottom1.png",
+   "size": 9288,
+   "sha256": "5b600e8f95c7794fd760ce61484175f826638f63d354e3d4c85e95310d9e3f99"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before/only_Menat_Suit_Top.png",
+   "size": 11333,
+   "sha256": "992ca967c4e6c99f2fe9d5a7fe57ed8cb86010b4ca7d664391e3feef5e605969"
+  },
+  {
+   "path": "menat_hand_20261220/solo_color_before.log",
+   "size": 25695,
+   "sha256": "d5d651957e16a8b717b2b579872364089835688d7bd810576736e1658b6ffe99"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/body_surfcolor.png",
+   "size": 8158,
+   "sha256": "e6f684d8192e285966d55e971ccdb4738ae0f197cf6d39e1d38d883085b7ce10"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/down_060.png",
+   "size": 78381,
+   "sha256": "8fec75a807105242fe28de33b62999e7b75a09d0ddf448733d256fa2a50c3609"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/down_060_crop.png",
+   "size": 40769,
+   "sha256": "ccba969e65f111c01d74fd094cb760bb7b189b07bd10ed2bba271ab16abc955c"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/down_120.png",
+   "size": 16623,
+   "sha256": "0fca9dc7b5eaba5bf3adcf28fad459f7a8698f3979da58fbca91357558bd7c98"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/down_end.png",
+   "size": 16623,
+   "sha256": "0fca9dc7b5eaba5bf3adcf28fad459f7a8698f3979da58fbca91357558bd7c98"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/down_end_crop.png",
+   "size": 17362,
+   "sha256": "dfe11958ecd9c6bec84394a90e33be1d06bb80f7b4ca9f8b8d27d07c767d99df"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/getup_end.png",
+   "size": 9313,
+   "sha256": "7c4bedd2429fb94f320d75f936db2a9ce54a4b9a32f33939eefa0f73f90a1aef"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/getup_end_crop.png",
+   "size": 7666,
+   "sha256": "6c11d69eb8d56fbef716633343e307dce9c0c5f5da2b591754aaec6a15df904e"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/hide_CP_Menat_Cloth_01.png",
+   "size": 15526,
+   "sha256": "db4273c6591bdad82391a67a474d1b98a5d1ad987860017576b7af2821530613"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/hide_CP_Menat_Cloth_02.png",
+   "size": 16411,
+   "sha256": "dcccae5062435ab26ad4fb7a7d805d6dfa139dccc471bca596eaccc991b28e4a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/hide_CP_Menat_Crown.png",
+   "size": 16693,
+   "sha256": "5395e6f5fc463f33b5c154da532c65da56decdc32f6426a8ad32a07586da9e36"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/hide_CP_Menat_Eyelashes.png",
+   "size": 16484,
+   "sha256": "75666a3d2114eafd7fd7fd5ae6bd321981f1a1d6fdd3f4d96e7c63223b4d5a33"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/hide_CP_Menat_Hair.png",
+   "size": 16690,
+   "sha256": "0ff9fdf9d67d8f382749027ea6a28738f904b81223308ef2f23568f6bc2717e1"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/hide_CP_Menat_Mesh.png",
+   "size": 16022,
+   "sha256": "aef9461595f25e607cd9c1e2e23bd8d882c89608fac2ea521519ee13a687f0c3"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/hide_CP_Menat_Mesh_001.png",
+   "size": 16455,
+   "sha256": "c2283c3c127a9ba021a1af36ccf9c83784309e9196214a4cec2a26d4efc2cc3c"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/hide_Genesis_8_Female_Eyelashes.png",
+   "size": 16219,
+   "sha256": "1f0c77e0dfcc69e72233d98054aad7940f00b4860a894ee74842ff36179a1acf"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/hide_Menat_Arm_Shaw.png",
+   "size": 16190,
+   "sha256": "5d07a3acd7a64bf45bd4bcbfac8d26fb5eb22f11c03c7f86247a4abc4f9e51be"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/hide_Menat_Belt.png",
+   "size": 14244,
+   "sha256": "b9b9df4359f4f728e0501aefa2778513bc3b3bbfcd18aa07a536ebac854abc92"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/hide_Menat_Collar.png",
+   "size": 16299,
+   "sha256": "fef48f828bd310ca54f6387ec1a50f36c3d42e925f3016f398865bbe48b3e60c"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/hide_Menat_Glove.png",
+   "size": 16710,
+   "sha256": "4f63d1cf679d22c2b9078ff13f5ac8ca001ad85b0d5795d21f0914506c2036f7"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/hide_Menat_Legging.png",
+   "size": 16180,
+   "sha256": "237481e01e1b1bd4393c7e545bb794c0210c2e8509422ef4d4fc7917758a5c92"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/hide_Menat_Suit.png",
+   "size": 16392,
+   "sha256": "193483a689b2d495c094da6df59f087a467de0aa00f74420c06f2ca0b0d63781"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/hide_Menat_Suit_Bottom1.png",
+   "size": 16386,
+   "sha256": "64ea4df76e03be2dac896757c7f0f53c8d9f624889f302465a7427db53be4368"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/hide_Menat_Suit_Top.png",
+   "size": 16434,
+   "sha256": "5be682525a0e3854eb1550bc31e477e660a975780160505dd43ac7aec1675b07"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/kd_end.png",
+   "size": 26182,
+   "sha256": "1cbcb8cfc9d82caf09b5d2d48cc2a5da71280ce989be4e4ac66ae98aea4560b1"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/kd_end_crop.png",
+   "size": 29296,
+   "sha256": "eacfaa5bd570448c2db79c2c655da3006373b85a582b1d600e31c6c5b170a0a2"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/only_CP_Menat_Cloth_01.png",
+   "size": 12751,
+   "sha256": "edab85adff7c8681d3e7ac47ac80871971d4f868f91882a8c9d77b1152fa8d67"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/only_CP_Menat_Cloth_02.png",
+   "size": 7524,
+   "sha256": "c757d7119a88e92b60ecde07c5a484e9e23bcb67429849fff957e7fbe89581ff"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/only_CP_Menat_Crown.png",
+   "size": 7524,
+   "sha256": "c757d7119a88e92b60ecde07c5a484e9e23bcb67429849fff957e7fbe89581ff"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/only_CP_Menat_Eyelashes.png",
+   "size": 7524,
+   "sha256": "c757d7119a88e92b60ecde07c5a484e9e23bcb67429849fff957e7fbe89581ff"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/only_CP_Menat_Hair.png",
+   "size": 7524,
+   "sha256": "c757d7119a88e92b60ecde07c5a484e9e23bcb67429849fff957e7fbe89581ff"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/only_CP_Menat_Mesh.png",
+   "size": 12586,
+   "sha256": "171b5fd791a04753e126bf81e8aef96103a0e1125bdbb0446391c5a99005f33a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/only_CP_Menat_Mesh_001.png",
+   "size": 11180,
+   "sha256": "91ba5aa12ae1dd2bbe03ae88b6a3dd32045d52ee7a7bb909ac5b2657e776a9d0"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/only_Genesis_8_Female_Eyelashes.png",
+   "size": 7524,
+   "sha256": "c757d7119a88e92b60ecde07c5a484e9e23bcb67429849fff957e7fbe89581ff"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/only_Menat_Arm_Shaw.png",
+   "size": 13601,
+   "sha256": "0b73b9c62302140fb2a7010d9677a01c97abc8d33f0dbd7ab1224838e1fb7e33"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/only_Menat_Belt.png",
+   "size": 14920,
+   "sha256": "87d8c59a00b0fcfcff4ae72972cd3be0da2586e3ab1919ea61a9e711da6730cf"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/only_Menat_Collar.png",
+   "size": 18473,
+   "sha256": "efc357126cb92349ec54a5bed8ed5f81b8a4ed9c86c2cbd2ae9206424bf4fc1a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/only_Menat_Glove.png",
+   "size": 7524,
+   "sha256": "c757d7119a88e92b60ecde07c5a484e9e23bcb67429849fff957e7fbe89581ff"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/only_Menat_Legging.png",
+   "size": 9017,
+   "sha256": "6cadee067a883dbab4f5bef86e90a21855cdee2deb07189a73e8cf85074a709f"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/only_Menat_Suit.png",
+   "size": 14655,
+   "sha256": "bee6d2e09208ba9824f98b8649e5a2fba681c3d6ef9df97baee767e77d296009"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/only_Menat_Suit_Bottom1.png",
+   "size": 7923,
+   "sha256": "ca458a5b15de0e6ab6d53c31f3bf01ca265a6ce7b1c066728e769ec3016a73e0"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1/only_Menat_Suit_Top.png",
+   "size": 11077,
+   "sha256": "456cf5110f0feea1c1c68ddf69059290220fb25cf796896d9b304ed8a70f8290"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after1.log",
+   "size": 36190,
+   "sha256": "254029ef8f4d8484d4ce491cb2c1476866d96e22a555f49920934b1c6f2e2db3"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/body_surfcolor.png",
+   "size": 8631,
+   "sha256": "3f5bb7a02ff894e567c7df62ef09511e907495dcb84c0decb762eef5c27bcb1f"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/down_060.png",
+   "size": 27654,
+   "sha256": "b48c65b06f5dc38ba5967efefdb9fd9d39fdb1bda001a1dc3b33774797abb0a2"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/down_060_crop.png",
+   "size": 31313,
+   "sha256": "cf5551b8b873fcf6b1350641c026b5f757848c799016b63148444e49e5110991"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/down_120.png",
+   "size": 27625,
+   "sha256": "eccf55ee428285d85d1812933c61d64e850ae3ae507d33508cf7d47907f0f7b1"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/down_end.png",
+   "size": 27625,
+   "sha256": "eccf55ee428285d85d1812933c61d64e850ae3ae507d33508cf7d47907f0f7b1"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/down_end_crop.png",
+   "size": 31184,
+   "sha256": "6d3da7f9145dbe899f87ef8d961971aa008dac8085e783c4cdfe86df2d1bd77d"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/getup_end.png",
+   "size": 9321,
+   "sha256": "ebfcad6fe770770d4328968f55d9770766cb5596ab002709143f0eb389778a97"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/getup_end_crop.png",
+   "size": 7666,
+   "sha256": "8a3e9705b57c05838d8e8ba6a06be2e05aa8f97967318cafe5b4d3b6e15e9bdd"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/hide_CP_Menat_Cloth_01.png",
+   "size": 26963,
+   "sha256": "e9645f2aabdee8a0d3a076602b70510680bee575414572533eec583815dfad42"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/hide_CP_Menat_Cloth_02.png",
+   "size": 24493,
+   "sha256": "799a9807fa38c69899b99ed89e490aecb0f6333cebe06645424a6d770ecd92a3"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/hide_CP_Menat_Crown.png",
+   "size": 27496,
+   "sha256": "a6d4247d3a9cbbb0005221731efbaf0b394189936f5472592851682ff98c98a4"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/hide_CP_Menat_Eyelashes.png",
+   "size": 27600,
+   "sha256": "153001d2535c51bef16577f033d9c91730dbb9cd27a0cc88c4a61631cb7cff4a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/hide_CP_Menat_Hair.png",
+   "size": 27303,
+   "sha256": "11c6370889dcee141d96548e15da7e6e47708dfe6f784ca4ce251dad88bdc31d"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/hide_CP_Menat_Mesh.png",
+   "size": 27544,
+   "sha256": "7487e8baa5523a927b3b245c6ed1bca5375d4310c88db08fe35677287115c839"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/hide_CP_Menat_Mesh_001.png",
+   "size": 27610,
+   "sha256": "85fcb3a00acc2f9768cd2ad5ba2233b0865922b9ab5f31c8cae75bd543efea8e"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/hide_Genesis_8_Female_Eyelashes.png",
+   "size": 27638,
+   "sha256": "cb6d832dd4d15363f92763799ce331d71d4a3036f1b249b953ee03ffd5b6799f"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/hide_Menat_Arm_Shaw.png",
+   "size": 26433,
+   "sha256": "a50ce0a018d36245721a358ec9d4a279feccc53d48bcee9f6b8f79e4ad1ea490"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/hide_Menat_Belt.png",
+   "size": 27255,
+   "sha256": "c496a607a8714d3c040f2eddb8f74eb16186048f1ad3f2228d315248c218befe"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/hide_Menat_Collar.png",
+   "size": 27463,
+   "sha256": "a8bde07ec5ac0ebd176e3419ca1ba830c774fc2272e05f77b8c0b987bccdf192"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/hide_Menat_Glove.png",
+   "size": 27518,
+   "sha256": "2ab7d75e15338344255a8a339cefc2857c947363f109d4034ba2ea725ea9e4bb"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/hide_Menat_Legging.png",
+   "size": 27577,
+   "sha256": "7e829459b6031797d310796cd95e0729660d42839bbafbbe967878f933e0e67b"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/hide_Menat_Suit.png",
+   "size": 27686,
+   "sha256": "1479a3239872447910dad46a766b537cc9e683402dfc9ef095ab40ee7aee3c22"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/hide_Menat_Suit_Bottom1.png",
+   "size": 27566,
+   "sha256": "6d1f30be5a3a6c3a811e7948b4a23cd9cf387d52bd95dd906b00baa2d712b8df"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/hide_Menat_Suit_Top.png",
+   "size": 27533,
+   "sha256": "fc86b0072d3730243553ec1f523654827233e8ebae457b1578a5df55546830e5"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/kd_end.png",
+   "size": 26176,
+   "sha256": "acec0f74390ab28ef135f019921d6d951d644c3dcfa64b03cb3be04b01acbeae"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/kd_end_crop.png",
+   "size": 29299,
+   "sha256": "cbbafe63329f442e903e27b05116a3fc97689f60551e4eea234d860e383647d2"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/only_CP_Menat_Cloth_01.png",
+   "size": 14326,
+   "sha256": "b0c0dc67c41d3c30f5da97d1214d1d11636d141cdb7edfadc55fc63cb20395f3"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/only_CP_Menat_Cloth_02.png",
+   "size": 20825,
+   "sha256": "474b5cfff53e8a6da51827e0e18ad54a67a0339b73f139b667ab9eccc63600e3"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/only_CP_Menat_Crown.png",
+   "size": 9004,
+   "sha256": "efaaa0785bca81c33238799a49aebcd3e197f25fc6078d6bd2612c02c091efa3"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/only_CP_Menat_Eyelashes.png",
+   "size": 7524,
+   "sha256": "c757d7119a88e92b60ecde07c5a484e9e23bcb67429849fff957e7fbe89581ff"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/only_CP_Menat_Hair.png",
+   "size": 11578,
+   "sha256": "251a1ba18b8ad0c3c670189ae951cfb1f66770885dafe65072d749bf2546f35d"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/only_CP_Menat_Mesh.png",
+   "size": 19475,
+   "sha256": "1dca3e22cb72bbdbe7cdde9e966d47ef7f97f802047eeca70278ac1a2eeaa6fa"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/only_CP_Menat_Mesh_001.png",
+   "size": 9859,
+   "sha256": "ba5c2fa7ab679ec8f599fca638f983bdb4f2030c7c0fda9b1bfa1c595619964b"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/only_Genesis_8_Female_Eyelashes.png",
+   "size": 7603,
+   "sha256": "28e4458c4a1b0eb072d14e7d614c37c497b2f4c25f73f449fa11ecf379966f7b"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/only_Menat_Arm_Shaw.png",
+   "size": 11422,
+   "sha256": "dacd96defa3d6db76904e7772d28f5c3ba871da4547e731a5fd731d11968a43a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/only_Menat_Belt.png",
+   "size": 11863,
+   "sha256": "df750db67cdca61411327e6da40898214bf311c453d482f2af857ad542745a4c"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/only_Menat_Collar.png",
+   "size": 10609,
+   "sha256": "45c2ecb3f627c56e8f4c6a28bc4fc503736d5a19446b525b3d4b7b7e9a16d29c"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/only_Menat_Glove.png",
+   "size": 10425,
+   "sha256": "f6c0ad812ec1c71402ec730bfe7a4b4b6d0c93d9e2dc01805edbb42c898c6dc2"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/only_Menat_Legging.png",
+   "size": 10167,
+   "sha256": "a4e552f61b761aff0fdb1f1003eeff5abe5e3721ebe2b6d07747c32dbe48ec5b"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/only_Menat_Suit.png",
+   "size": 13755,
+   "sha256": "584aa0556413ef0d664fd73596bdb94f430d916dc715afc478ac2d141f9f8e5f"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/only_Menat_Suit_Bottom1.png",
+   "size": 9366,
+   "sha256": "601b94fbd4b45fe6ccf9f1207c94c836819bb79906e630018e9dca825e4ac334"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2/only_Menat_Suit_Top.png",
+   "size": 11436,
+   "sha256": "d9d07f4a7ff48be0428e908a0e2965ffa6a0360bf0577dbacdc8f6068f2b799a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_after2.log",
+   "size": 35471,
+   "sha256": "5c14de90f5f351286a74c6c42745b1e7c3c96756edc09f803f992ed804b9fb1c"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_before/down_060.png",
+   "size": 30575,
+   "sha256": "2d3c8c9c5155781d3456779d6f0b524b6e89290cc47622751c1990fe88d76cbd"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_before/down_060_crop.png",
+   "size": 35137,
+   "sha256": "afc5cd75bb2ef4354046ad8ca3e228c61b18e6e1899fb1685421e74b7545db58"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_before/down_120.png",
+   "size": 30485,
+   "sha256": "2c98f5ec7562e93a60c6c422be73fbaddf14fd9ecb683e3a9bfbadf1a1e88959"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_before/down_180.png",
+   "size": 30537,
+   "sha256": "c94e18c6c75d97694583527155b2bdf95de90d82167ded45e145652c8e81475f"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_before/down_240.png",
+   "size": 30542,
+   "sha256": "2f669c53324316cc518fc40c6c926395a23bd65462ab9e6d689ca14e53596518"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_before/down_end.png",
+   "size": 30542,
+   "sha256": "2f669c53324316cc518fc40c6c926395a23bd65462ab9e6d689ca14e53596518"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_before/down_end_crop.png",
+   "size": 35103,
+   "sha256": "8d9694572990bbfa565efeed4363442c75fb811f936b08ab8aea041fbf716f72"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_before/getup_end.png",
+   "size": 36144,
+   "sha256": "f6dd17ba3903cfd56d8bced41c39d03104e82929cfeddb92ffb45795a6cf9d6c"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_before/getup_end_crop.png",
+   "size": 34995,
+   "sha256": "a62baa931658572648c155517548ef375b9a91f13c5933a0fde89af4f850fd1c"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_before/kd_end.png",
+   "size": 26179,
+   "sha256": "c9c30c012e3482766dc759d3c2b3b32c40978a450fd6787396d18d3345f9289f"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_before/kd_end_crop.png",
+   "size": 29298,
+   "sha256": "26c48b04468259e3c70c06a4cab0ef296a501c6b9f482859ed7263ca4027cb0e"
+  },
+  {
+   "path": "menat_hand_20261220/solo_down_before.log",
+   "size": 15394,
+   "sha256": "453fb84db1e3ac4c51ebb0b5074a9ed0455fa370cce3671f56bd0d766c2fb2ea"
+  },
+  {
+   "path": "menat_hand_20261220/solo_foot_before/down_060.png",
+   "size": 30575,
+   "sha256": "19129ab6e49e6603ab596a632fe47b3609f9ed72b0399557bd290f45143a2c99"
+  },
+  {
+   "path": "menat_hand_20261220/solo_foot_before/down_120.png",
+   "size": 30486,
+   "sha256": "af8099545a365651d729305c8f27a80b16d2606083848641e4775aea00883374"
+  },
+  {
+   "path": "menat_hand_20261220/solo_foot_before/down_end.png",
+   "size": 30486,
+   "sha256": "af8099545a365651d729305c8f27a80b16d2606083848641e4775aea00883374"
+  },
+  {
+   "path": "menat_hand_20261220/solo_foot_before/getup_end.png",
+   "size": 36158,
+   "sha256": "65de0d937ae16edc0aa6037b2846d061621567b08856ee561fbce922aedee5b6"
+  },
+  {
+   "path": "menat_hand_20261220/solo_foot_before/hide_CP_Menat_Cloth_01.png",
+   "size": 28940,
+   "sha256": "11bf5e4227221863945d505d5dc69519eff22943fdd6930c150ae91df2e2a89a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_foot_before/hide_CP_Menat_Cloth_02.png",
+   "size": 28360,
+   "sha256": "556de3195396990eb3848c7b4235c7aa8ca8808305e8a015b201fec2abf2e63c"
+  },
+  {
+   "path": "menat_hand_20261220/solo_foot_before/hide_CP_Menat_Crown.png",
+   "size": 30270,
+   "sha256": "7a0e56a51db4a261df35a793cfd97e8e5479fa7e2d88663c3738a2233a7711ec"
+  },
+  {
+   "path": "menat_hand_20261220/solo_foot_before/hide_CP_Menat_Eyelashes.png",
+   "size": 30505,
+   "sha256": "18c7a1c32b0eaeedc2b64e4df271902d3d7021151df68e7644bee381c2812f56"
+  },
+  {
+   "path": "menat_hand_20261220/solo_foot_before/hide_CP_Menat_Hair.png",
+   "size": 30267,
+   "sha256": "c55096662d264df49ec70302fa036c98611d478a1570a77cfdc9dd43c9659715"
+  },
+  {
+   "path": "menat_hand_20261220/solo_foot_before/hide_CP_Menat_Mesh.png",
+   "size": 29984,
+   "sha256": "8f6d19e6e7ec064328e8be201453d250c92dc7cf2f20aa1dfc120ac792c7d0b8"
+  },
+  {
+   "path": "menat_hand_20261220/solo_foot_before/hide_CP_Menat_Mesh_001.png",
+   "size": 30489,
+   "sha256": "339b625b09322f799ab6e4331dbc57563e70d3309a60fee2cf9fb4cbb258f9b9"
+  },
+  {
+   "path": "menat_hand_20261220/solo_foot_before/hide_Genesis_8_Female_Eyelashes.png",
+   "size": 30513,
+   "sha256": "3c11fc64089fd4b29981e8f88a669b9c72c65b7c970bb260bb425e82d468f3fb"
+  },
+  {
+   "path": "menat_hand_20261220/solo_foot_before/hide_Menat_Arm_Shaw.png",
+   "size": 29687,
+   "sha256": "2ad554d6e2194f3903e5822a254e2dc9971919135601f45753cc7e4abdedd311"
+  },
+  {
+   "path": "menat_hand_20261220/solo_foot_before/hide_Menat_Belt.png",
+   "size": 30319,
+   "sha256": "f8703729bf62829bc262f8ad96db173821909475ee624eb6e81fb1ecc078fa40"
+  },
+  {
+   "path": "menat_hand_20261220/solo_foot_before/hide_Menat_Collar.png",
+   "size": 30379,
+   "sha256": "5d3159203e77e15929741bb4db2f2f5e33bab229fcf4ccdfc9692342b6606999"
+  },
+  {
+   "path": "menat_hand_20261220/solo_foot_before/hide_Menat_Glove.png",
+   "size": 30541,
+   "sha256": "f8a26c56509aa6dbdfee63ff19c3959c1b2f98158337f6e29c84626981d0b119"
+  },
+  {
+   "path": "menat_hand_20261220/solo_foot_before/hide_Menat_Legging.png",
+   "size": 30460,
+   "sha256": "4ca13ffb3707a17add52a658a137bea5e2f59f5806aa19f1fc7fe7f564e45a05"
+  },
+  {
+   "path": "menat_hand_20261220/solo_foot_before/hide_Menat_Suit.png",
+   "size": 30549,
+   "sha256": "4ca97515b0871cb9ce31c2d0c5eb5fba6401c83704797756c253dfbb1d0e9efa"
+  },
+  {
+   "path": "menat_hand_20261220/solo_foot_before/hide_Menat_Suit_Bottom1.png",
+   "size": 30516,
+   "sha256": "1851a09f663b3b31ea770c988019a87efc7cd9d2dbad14e155de7cb5415ce65f"
+  },
+  {
+   "path": "menat_hand_20261220/solo_foot_before/hide_Menat_Suit_Top.png",
+   "size": 30504,
+   "sha256": "39a80bd81c9738e4de73c1892cd4717040384d00cfa91eaa66e6bfd2ce42697a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_foot_before/kd_end.png",
+   "size": 26187,
+   "sha256": "c2189592f279b6407bf942f8b591bb0c4fcf51fcb331d879c10e4402ba8a24ec"
+  },
+  {
+   "path": "menat_hand_20261220/solo_foot_before.log",
+   "size": 30072,
+   "sha256": "e5e50981b69ae737648b62bf0a026235907a834a0607de54c22a2f117ee6bd9d"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/body_surfcolor.png",
+   "size": 8843,
+   "sha256": "dd041449986e3f4a671dc4b35767b8e463ce0c20c57d1c2dcac7b65995163030"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/down_060.png",
+   "size": 30217,
+   "sha256": "8330eb6394750c42bd8ade0df6b3f92f5b8661a09c7590432b4eb99734b4e558"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/down_060_crop.png",
+   "size": 34721,
+   "sha256": "3ddd1b8f89c21c099c0eaae0f9c70d56495c092adc84c9420b766d9b3cfbf849"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/down_120.png",
+   "size": 30201,
+   "sha256": "338034ed65dffd1b9d11e4ca4722e3184e234f4b85b33c3d3d126daec5b15e2b"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/down_end.png",
+   "size": 30201,
+   "sha256": "338034ed65dffd1b9d11e4ca4722e3184e234f4b85b33c3d3d126daec5b15e2b"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/down_end_crop.png",
+   "size": 34678,
+   "sha256": "b9cb0ecefbe11739fd7c2db57e75733e6064b499da0b43c6d1898a4b8c770910"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/getup_end.png",
+   "size": 9313,
+   "sha256": "7c4bedd2429fb94f320d75f936db2a9ce54a4b9a32f33939eefa0f73f90a1aef"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/hide_CP_Menat_Cloth_01.png",
+   "size": 28627,
+   "sha256": "5e878486bbebf9e142dd5cd1a531af99246d1a974843f5b9ce41a8ba5d56c324"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/hide_CP_Menat_Cloth_02.png",
+   "size": 27851,
+   "sha256": "0f1d50c20bc44a16b55f52be109ce6e95b1e7b942d27aa1c6743f3cb5fd1909d"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/hide_CP_Menat_Crown.png",
+   "size": 29927,
+   "sha256": "183df509d66745826326e7f41e740251d7d967f9b1d0dd3b233f2a6915ed4671"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/hide_CP_Menat_Eyelashes.png",
+   "size": 30181,
+   "sha256": "85a3f4e0c5ec50c9e3b999d871321232616dbfd24a1b8c5fe1a273a610a5af68"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/hide_CP_Menat_Hair.png",
+   "size": 29883,
+   "sha256": "95b96310b2d22bdc3c6b587038025707f59b7d93c17a9611194fbabef311c318"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/hide_CP_Menat_Mesh.png",
+   "size": 29710,
+   "sha256": "e274ccac0cc662eaf7975badd2ea7940b80fa01218403f6ab847d9b7e84a0aa2"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/hide_CP_Menat_Mesh_001.png",
+   "size": 30168,
+   "sha256": "28e209406a76bfd9d58cab6b9e3c8149a28bad222739cb172f1a0893348073d8"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/hide_Genesis_8_Female_Eyelashes.png",
+   "size": 30178,
+   "sha256": "3414e948e0553a87ba8f8f6d56b99fe68b13fecbdbebd9231136aa858b061cb1"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/hide_Menat_Arm_Shaw.png",
+   "size": 29253,
+   "sha256": "a99d93b331ce56f15eafa8547588b65caafe87ddb1a39f90b817e7f86fe1492b"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/hide_Menat_Belt.png",
+   "size": 29940,
+   "sha256": "5567ce86cabb400bde4abee51b1bebe24f7087978c4f02a3ad32e17e6491ec4f"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/hide_Menat_Collar.png",
+   "size": 30090,
+   "sha256": "5ae20570d2a6db001835c15f8d17091a0c044be57603cb39011a3f8b9ae8abdc"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/hide_Menat_Glove.png",
+   "size": 30130,
+   "sha256": "d09a7a1d3fc9d8a72eae7e4b9b354a69625ea33acc59709d24683d26dd608408"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/hide_Menat_Legging.png",
+   "size": 30049,
+   "sha256": "84b5d6ca94c736ab47feb1707a295fe3ccce7bc83ec8c9ca3e23688b4be71f25"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/hide_Menat_Suit.png",
+   "size": 30138,
+   "sha256": "02406b02b7dd108255599db9046b4d99b1f2b3340689b9feeb6e51dd5cdf174c"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/hide_Menat_Suit_Bottom1.png",
+   "size": 30153,
+   "sha256": "07ae2cdb99895eabe6a2d77a2669e8fb31dd77d2b153a39b821540d12f758a40"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/hide_Menat_Suit_Top.png",
+   "size": 30101,
+   "sha256": "947b1765038b8aab090429d84a9f87b2bc2d5d755304a542106e9ab0f0b7d4c2"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/kd_end.png",
+   "size": 26188,
+   "sha256": "0fa58c92532e7eb07a51108b85ccdd1d42647b622da272be33f2b7d9f895e63a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/only_CP_Menat_Cloth_01.png",
+   "size": 15735,
+   "sha256": "b2bcd9d5265330df7196eab3234288c8961870c9657e1875c779df6572372a38"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/only_CP_Menat_Cloth_02.png",
+   "size": 19978,
+   "sha256": "a216f6afb7338777d3a6b0579d1118318f6be27431a25a181980d96806d25def"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/only_CP_Menat_Crown.png",
+   "size": 8978,
+   "sha256": "42075ba59ef07c457976dc8152c04342f7feec886a2bed4677bb0eefdedd2b08"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/only_CP_Menat_Eyelashes.png",
+   "size": 7540,
+   "sha256": "a4061c2630a009b75cad1f4f8c716ae8ca8aff4cfd22744d061ff53d0350ef12"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/only_CP_Menat_Hair.png",
+   "size": 11528,
+   "sha256": "869f04bfc748afca6540c304a7a53376de00636cff52d1e0bc8fc5896fd910d5"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/only_CP_Menat_Mesh.png",
+   "size": 22079,
+   "sha256": "364c7e31459c7b626287ac6dd03558aaea28d73c74a6993054cc750cce44fd22"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/only_CP_Menat_Mesh_001.png",
+   "size": 9777,
+   "sha256": "fbe5e45f94f8e83869ebce6c21efd4a1fe2dd07cba9dffa72eb65ebb76563879"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/only_Genesis_8_Female_Eyelashes.png",
+   "size": 7608,
+   "sha256": "cc9e68620f6ad96cd6252f086ca9c03e4ab05b172f7d6c0471fc7249ae70158c"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/only_Menat_Arm_Shaw.png",
+   "size": 11758,
+   "sha256": "b9f0ad86fd3a5c61a8e5851b7433f7da423dda95bada8b9b9442043d10dfc94b"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/only_Menat_Belt.png",
+   "size": 11098,
+   "sha256": "7a9a5a3408deacd9deda42b0ad973ec9576f6efc0978f05d434731951cf898fa"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/only_Menat_Collar.png",
+   "size": 10525,
+   "sha256": "30babb9ce840fd48a05768b4b412ebfe92de709c1bb73ca62126b014d05a218a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/only_Menat_Glove.png",
+   "size": 10590,
+   "sha256": "eb7865b2b94ad9b6ed52490741ed5eb28a7b152f4250eb4f2d6acf251572386f"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/only_Menat_Legging.png",
+   "size": 10941,
+   "sha256": "87758dac702cb4c430358cf6d99e1a14b6724ed8b541b8776141d96fe6036f05"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/only_Menat_Suit.png",
+   "size": 13865,
+   "sha256": "fefbcd4ad3341e9491ccb6c8cf351b0b8d6ca141e8b8266c3f92ae10f4bea39f"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/only_Menat_Suit_Bottom1.png",
+   "size": 9288,
+   "sha256": "3d69f207cf5b38db46efcc7192874a0905ba54fe277c5d69261836c7be0bced0"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before/only_Menat_Suit_Top.png",
+   "size": 11255,
+   "sha256": "7041d4f08a87d3733de0ff4e7127b35e78bfe760afc48b1ca3224ab89556b12a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_guardoff_before.log",
+   "size": 33688,
+   "sha256": "08a3117f9e3b66b9de5712b658f5caebb8126e1996b837ceb961f359c0891984"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/down_060.png",
+   "size": 30573,
+   "sha256": "024ca404ea2ccae5d67d7a06ab0c94ea961648bfa9ae7478fd9b7f78aaf86817"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/down_120.png",
+   "size": 30484,
+   "sha256": "597d886f0af0d8e12cf2f9159b20fb562d68e7d37a56f9b15c91e9443f687d87"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/down_end.png",
+   "size": 30484,
+   "sha256": "597d886f0af0d8e12cf2f9159b20fb562d68e7d37a56f9b15c91e9443f687d87"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/getup_end.png",
+   "size": 36163,
+   "sha256": "5d10bc6a19455280a037821655df0288fb6680c7f044f56feeaffecd516375d6"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/hide_CP_Menat_Cloth_01.png",
+   "size": 28937,
+   "sha256": "4938ac84da82efa24a1201cbdce1607e8834e41e7021cf2d0740fc4e3a809920"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/hide_CP_Menat_Cloth_02.png",
+   "size": 28354,
+   "sha256": "4776bab39ee3006f5e4f0ea62ac60fae2eefd6d9b5e922ad8e54164e2f77bb45"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/hide_CP_Menat_Crown.png",
+   "size": 30272,
+   "sha256": "26aadab9b177031e31d753131727783161ce5e4a6bb87f7ae86c5f92b80c668d"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/hide_CP_Menat_Eyelashes.png",
+   "size": 30512,
+   "sha256": "e7839613939629f5282352ba05f2693d7810f12d8890c0ac031b4d99c023b4bc"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/hide_CP_Menat_Hair.png",
+   "size": 30258,
+   "sha256": "b8c90d114c3ef7a39941221945ced501b73901d5c647ee37ccd8d2ef61b7883f"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/hide_CP_Menat_Mesh.png",
+   "size": 29977,
+   "sha256": "43980e7d4461409faf7abd5b08fc66da9ae8f085929ec2ee0493e1811b0b893f"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/hide_CP_Menat_Mesh_001.png",
+   "size": 30505,
+   "sha256": "2f43a2308df013573c620cc7a5ba1e9aa59f32be23a514c5c18fa070f2188e59"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/hide_Genesis_8_Female_Eyelashes.png",
+   "size": 30517,
+   "sha256": "f0d74086e74957eb52ac59b6c08b57eb329da9f57c1b05e6985bc889848130fa"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/hide_Menat_Arm_Shaw.png",
+   "size": 29696,
+   "sha256": "c7c4e2a3b95f5c8925a7880f3b874fddd04e3ec5675000d279b101a042afa3c7"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/hide_Menat_Belt.png",
+   "size": 30310,
+   "sha256": "daa54b50fdd8ef9c0a01762a4b34d65fb839de3d552afa0b2bb9a280acbf8b47"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/hide_Menat_Collar.png",
+   "size": 30373,
+   "sha256": "1f9e414d80aeaf7583986e2cd251d34fa602f38479c57400515ef0e1952a32ff"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/hide_Menat_Glove.png",
+   "size": 30543,
+   "sha256": "35329001f4304c28d450e22f31fe67ee9cef30ed41452c71bbe12c990d40ba77"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/hide_Menat_Legging.png",
+   "size": 30462,
+   "sha256": "57c44e87e7be0e965b17964a3f581f74fce5ba3e5850332b2541984d60f1ba5b"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/hide_Menat_Suit.png",
+   "size": 30542,
+   "sha256": "cc75fca1b191ce56b7ae0695156c08c80b95abeda8802b34c7260913c706c9cc"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/hide_Menat_Suit_Bottom1.png",
+   "size": 30516,
+   "sha256": "98535db1cc970ebba30ebc7712cb7def42792011c83a9214d1d0ca831d83b519"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/hide_Menat_Suit_Top.png",
+   "size": 30497,
+   "sha256": "f8ecef3ee5e5dcb10bbadcf079566b8a68f0f12f97d9f6fc42af9c73eceb044a"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/hide_sheet.png",
+   "size": 132174,
+   "sha256": "f5b7a39cb0d91267c85d80f35ee2ce6e0e554c373704436ba672306d72faf33e"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/hide_zoom.png",
+   "size": 124115,
+   "sha256": "330f9bee26522344082d346825635388eeba353a3885c6d80b80294712ce8ade"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before/kd_end.png",
+   "size": 26186,
+   "sha256": "3b0fea491e5ba7aab06ad51c38d7e626d0f563650559b97e64d196ab404a4a00"
+  },
+  {
+   "path": "menat_hand_20261220/solo_hide_before.log",
+   "size": 15588,
+   "sha256": "eae72546489f49eb888312184cdac854606c6afd5f43d63ebdfdacb8a7a0b2f8"
+  }
+ ],
+ "chosen_entries": [
+  "before_after.png",
+  "bout_after.log",
+  "bout_after_down_crops.png",
+  "bout_after_samples.png",
+  "cammy_lilith_down_before.png",
+  "encode_menat_vs_laura.log",
+  "foot_region.py",
+  "frame_verify_after",
+  "glb_inv.py",
+  "glb_inventory_before.txt",
+  "hand_region.py",
+  "hand_region_before.txt",
+  "morphs.py",
+  "morphs_before.txt",
+  "prim4_components.py",
+  "probe_f205_before.log",
+  "rest_far.py",
+  "rest_far_before.txt",
+  "seq_before.png",
+  "solo_after2_sheet.png",
+  "solo_body_before",
+  "solo_body_before.log",
+  "solo_cammy_after",
+  "solo_cammy_after.log",
+  "solo_cammy_after2",
+  "solo_cammy_after2.log",
+  "solo_cammy_before",
+  "solo_cammy_before.log",
+  "solo_color_before",
+  "solo_color_before.log",
+  "solo_down_after1",
+  "solo_down_after1.log",
+  "solo_down_after2",
+  "solo_down_after2.log",
+  "solo_down_before",
+  "solo_down_before.log",
+  "solo_foot_before",
+  "solo_foot_before.log",
+  "solo_guardoff_before",
+  "solo_guardoff_before.log",
+  "solo_hide_before",
+  "solo_hide_before.log"
+ ]
+}

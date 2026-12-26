@@ -1,0 +1,177 @@
+{
+ "batch": "clean_proof_lane1_rest_20261220 (all of clean_proof_lane1_20261220 except lara_nonorm.glb, which follows as its own chunked set)",
+ "source": "clean_proof_lane1_20261220 rest",
+ "dest": "recovered-outside-repo-dec25/clean-proof-lane1-20261220-rest",
+ "file_count": 31,
+ "original_bytes": 1328297,
+ "zip_name": "clean_proof_lane1_rest_20261220.zip",
+ "zip_size": 742056,
+ "zip_sha256": "9014be3df81ff8fdf2c8daeaa426a665657a19d0c8b61d4e9fcbe064f8ef77fc",
+ "reassemble": "cat clean_proof_lane1_rest_20261220.zip.part* > clean_proof_lane1_rest_20261220.zip (pieces in numeric order); verify zip_sha256, then unzip",
+ "parts": [
+  {
+   "name": "clean_proof_lane1_rest_20261220.zip.part001",
+   "size": 742056,
+   "sha256": "9014be3df81ff8fdf2c8daeaa426a665657a19d0c8b61d4e9fcbe064f8ef77fc",
+   "blob_sha": "0aa3ee25e03aa0924ee70e1e6314a20600b9e0e1",
+   "path": "/home/hatch/workspace/goals/gta-women-s-sports-league-mod/hidden_files/sweep_stage_clean_proof_lane1_rest_20261220_20261226/clean_proof_lane1_rest_20261220.zip.part001"
+  }
+ ],
+ "files": [
+  {
+   "path": "clean_proof_lane1_20261220/LANE1_REPORT_20261220.md",
+   "size": 6282,
+   "sha256": "f20102b171d151eb00e90f1135b2f6d0fd65714f0d1efb3146c6affd6398c1dc"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/backup/attire_map.json",
+   "size": 236956,
+   "sha256": "8de17bab07b1e37e8e6efb802bfbbb0cef17a24c16203b7ec2419940211c034f"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/backup/bayonetta.tres",
+   "size": 3492,
+   "sha256": "f07f18957740e1cf1881f34bd9b67e94334bcd43928f5135cfb111f8accc85f2"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/backup/build_attire_map.py",
+   "size": 27392,
+   "sha256": "04a85250339a1a39d27624dc3e7b4fb378b0df5d8e3b973c2eda6ddea626e133"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/backup/locker_fight_apply.gd",
+   "size": 19831,
+   "sha256": "d0de1b30c0feecf4237c17abecbe81e5c8994810ab13fe7e5bf8d409d874f5ce"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/backup/master_raven.json",
+   "size": 178,
+   "sha256": "3f201c1e8c684002509ceab84641ee69e1a4e838ce78487849793961ed6c1717"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/backup/master_raven.tres",
+   "size": 3510,
+   "sha256": "97a6c12b2a85de72251003e47652dcb93fb6359722bad498edd7225aa8f446cc"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/bayonetta_verify.log",
+   "size": 20334,
+   "sha256": "fe5b785942a9eefd970df1a084fb89198be0206641a36702233458e3c026a67e"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/esau_verify.log",
+   "size": 3313,
+   "sha256": "f6a4440165d97a92e2646baae3f2ac2ee505d2c357e170105937edb67ffaf42a"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/frames/bayonetta.json",
+   "size": 1039,
+   "sha256": "2e34c51414dbaa628115c47a34965afaa5af60969fb558f8c133b096e9af283b"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/frames/bayonetta_face.png",
+   "size": 128268,
+   "sha256": "c097ceedd0dabc6c22b4943da6384e049d31abf6a99502f369e67fbac653a7db"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/frames/bayonetta_solo_guard.png",
+   "size": 51661,
+   "sha256": "6818b3abba136ba835f59d6d3d925aec7be76ada9c9fbc185f577af9d02a4228"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/frames/esau.json",
+   "size": 1114,
+   "sha256": "02364e586975eaedec0e36b9b4645f7c2976b995217f7dfca7299971bd847732"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/frames/esau_face.png",
+   "size": 102402,
+   "sha256": "ef6e4fce176973f7902999745807a99af191c1cc92e2d055d5669d30ccd153cb"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/frames/esau_solo_guard.png",
+   "size": 34803,
+   "sha256": "43e2c65d57fdaa85b3f8372913d0ff9a62ee98e8cc1e12a1439f26d8549f4685"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/frames/lara.json",
+   "size": 1728,
+   "sha256": "d0d1f49a7ce5f9a8442d7b57f60fcc247a2cde03bc4d8658abd810abcce3610e"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/frames/lara_face.png",
+   "size": 106462,
+   "sha256": "80d2b728573f7b3e62d14b4b765b501cf71788b7ba32d8a675d23a454af3d969"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/frames/lara_solo_guard.png",
+   "size": 62202,
+   "sha256": "db2c801c27720f293d8afd7b4781f977017e2718da3541f529849753cfedff56"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/frames/master_raven.json",
+   "size": 1329,
+   "sha256": "57157ee8f12b0ad15b8043c4e225f39d6ccd9a2819179c31d16144fd8bd67cee"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/frames/master_raven_face.png",
+   "size": 147099,
+   "sha256": "6292ebebd799dbe4df06cde442335da8f7f50bf8ddf97a5429b6466f94b3176e"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/frames/master_raven_solo_guard.png",
+   "size": 56099,
+   "sha256": "74e7183dc0c4ed07dd1e3c35f44da32103b9316d1bddb2ca3a61ff14a5ff9e70"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/glb_derivative.py",
+   "size": 4080,
+   "sha256": "35f75f90a469d0325f8bbc108bca283733b5bd17390a61b4ad641493871c0edb"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/import_lara_nonorm.log",
+   "size": 2284,
+   "sha256": "bb2d507dafe71d79423977dde1cf7836f891146109bae5334d0ceb8fcc2eba84"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/lara_nonorm_counts.json",
+   "size": 279,
+   "sha256": "10b7051f1969a172234635c1382441379e56238e8a5e4534359c4861a7d72dfb"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/lara_source_sha256.txt",
+   "size": 152,
+   "sha256": "9b9d14ee5a84f9cbf6fc1f3962c164431d413b468e0c34b61a124b6914cc701e"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/lara_verify.log",
+   "size": 183789,
+   "sha256": "dddd7cfd9e84b210592bc4fdf95a8d987ce478cf726d62ea9a9d87df0958dd40"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/master_raven_verify.log",
+   "size": 40590,
+   "sha256": "9622c49dd92e071a18ee32ceb1cef4336d7a91289f2d18ac2b365fb4d59df894"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/master_raven_verify2.log",
+   "size": 40590,
+   "sha256": "386169f0cc5d0c16401a5616adafe3692b614757b07e4aa1593f3951ee5eebc6"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/master_raven_verify3.log",
+   "size": 40590,
+   "sha256": "09023cb43ed0f50f74d19817f1504254bcd5cf929c7cdd5f294ceb6a7cf78779"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/mini_lara_nonorm/project.godot",
+   "size": 174,
+   "sha256": "13d33e6dd0fa7ffef20785359061169b7b5c60f71ba3fbf3f8b297fda0ddf3f2"
+  },
+  {
+   "path": "clean_proof_lane1_20261220/run_timed.py",
+   "size": 275,
+   "sha256": "fccabbb490e64a8c3ba598887e6d58a6b712134c152df8ed649c31dcfe42096c"
+  }
+ ]
+}

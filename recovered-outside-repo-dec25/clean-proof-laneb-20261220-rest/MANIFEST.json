@@ -1,0 +1,212 @@
+{
+ "batch": "clean_proof_laneB_rest_20261220 (all of clean_proof_laneB_20261220 except mini_thrud/models and mini_thrud/.godot/imported, which follow as their own chunked sets)",
+ "source": "clean_proof_laneB_20261220 rest",
+ "dest": "recovered-outside-repo-dec25/clean-proof-laneb-20261220-rest",
+ "file_count": 38,
+ "original_bytes": 553584,
+ "zip_name": "clean_proof_laneB_rest_20261220.zip",
+ "zip_size": 124056,
+ "zip_sha256": "fffbeeebe34a18a21802887fd7634d59682840c94c530bb0ebf3cb3f55084f5b",
+ "reassemble": "cat clean_proof_laneB_rest_20261220.zip.part* > clean_proof_laneB_rest_20261220.zip (pieces in numeric order); verify zip_sha256, then unzip",
+ "parts": [
+  {
+   "name": "clean_proof_laneB_rest_20261220.zip.part001",
+   "size": 124056,
+   "sha256": "fffbeeebe34a18a21802887fd7634d59682840c94c530bb0ebf3cb3f55084f5b",
+   "blob_sha": "7db67fe2b4ced9a514bc1d1c54d1cfbec219f385"
+  }
+ ],
+ "files": [
+  {
+   "path": "clean_proof_laneB_20261220/RESUME_NOTES.md",
+   "size": 1057,
+   "sha256": "658c5aa91fa6bea9abd2ce87a656912a02f6ed7df24b72ba97cbc2e28e302030"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/__pycache__/glb_lib.cpython-312.pyc",
+   "size": 4025,
+   "sha256": "bbbdecf548ad01730f912b43f51254a65d5a0e6bd7b137dc885204f6b06f1be1"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/__pycache__/weights.cpython-312.pyc",
+   "size": 4398,
+   "sha256": "00eb0c95da3807d49e971b692f81d44606ffe5266131840db7860fc71a0195c5"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/audit_marisa2.jsonl",
+   "size": 13908,
+   "sha256": "2142f8522eb00b3336822f69d0781f7a603a5abb485154531da56a400d71ddf9"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/audit_marisa2.log",
+   "size": 21474,
+   "sha256": "6c042e85e609b22f9f181bec1e01b24cf2f10f69c7f295ae07ef4f79d1947011"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/audit_marisa_mileena.jsonl",
+   "size": 24931,
+   "sha256": "222a2ab1b2d3eae130c2280116b9b36dcebb2df8968024819015e137b3fce52f"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/audit_marisa_mileena.log",
+   "size": 33791,
+   "sha256": "9411d0b148fd89527c931c9c2bda888f4091828b9be071624ec54bb73aeabb14"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/audit_resume_b.jsonl",
+   "size": 34025,
+   "sha256": "86acb73cb08c629850edd9a6dac7469a07a3e1b0c8e624a689cb02dcbd85992c"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/audit_resume_b.log",
+   "size": 49452,
+   "sha256": "0c8ff503e6878f5647302e2a8c4771edcaf80b234fab9ac00629ab1119d9a812"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/audit_selene.jsonl",
+   "size": 11353,
+   "sha256": "8965c952374bbea39df169f819913b2bd3b4766a4b5ab0fdf9cf32d91457dd02"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/audit_selene.log",
+   "size": 17575,
+   "sha256": "5c7b172e4d104f9c5867648a890f82c385609623f41eabc4e4b612eb0bdb2f97"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/audit_selene2.jsonl",
+   "size": 11265,
+   "sha256": "82cee970c81b9b136c20e8f4c4d33b8a274a0ae02b89a87454a3c92d2c024174"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/audit_selene2.log",
+   "size": 17487,
+   "sha256": "baf2ec1b08e80cba24dd4d0b1e288a4bba3b786c97b9d11d4c82fd3beeecf5c3"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/audit_thrud_resume.jsonl",
+   "size": 11781,
+   "sha256": "549cdb8d1dae72c1f40d19ece9b58c1dfae83b572bdd5f0b77bac2bba009b953"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/audit_thrud_resume.log",
+   "size": 24674,
+   "sha256": "7fe383c3bb314874ea1f67ec6bf2b99d7a44275160d8b2ef5ee8c592423c7fbb"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/backup/gen_retarget_profiles.py",
+   "size": 21849,
+   "sha256": "f21a0dd0212a5abbb73c5ee32c72bc8788ab0e375dbebe2ff49b99fe398cad97"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/backup/natural_motion.gd",
+   "size": 94831,
+   "sha256": "d8490fd3afc093c663535c32b1ff6a2f0a6311f4ed39c96fc3b7680c6444073f"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/backup/retarget_bridge.gd",
+   "size": 50390,
+   "sha256": "8467407a74a5fd39403f3661f05869a105d5df9cebf4b162c7b75467f75c2351"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/core_candidates.txt",
+   "size": 33678,
+   "sha256": "6909329aaa18b530dc4d22b2bda9090e35495ee1e1ff38d8b1b0dcbfea7906aa"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/gate_universal_laneB.log",
+   "size": 3102,
+   "sha256": "02477051d753c162ba0ee619565e7d092bc5d2c63cf4750738d09a33afd05fb2"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/gen_profiles_3.log",
+   "size": 1115,
+   "sha256": "e8a23163251bad58c3ba3a1ef3089c4b24dd715ed8a5e42034e2ddc748012a90"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/glb_lib.py",
+   "size": 1173,
+   "sha256": "66a66901242562fd0895f53fc28262cc434fb339bcd218d705317a2a4c203f33"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/mini_thrud/.godot/.gdignore",
+   "size": 1,
+   "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/mini_thrud/.godot/editor/filesystem_cache10",
+   "size": 7331,
+   "sha256": "aac933991b4427ff61eda008db901738b3875d135f858063fad6d0f5910d4062"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/mini_thrud/.godot/editor/project_metadata.cfg",
+   "size": 130,
+   "sha256": "3f6700a445688bd0b128cfff225b23d423ae5dd778d24b95070f1e30d434249d"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/mini_thrud/.godot/editor/thrud.glb-16a7f31ce83ce314ea508ef724aa0a59.scn-folding-4656ed2b062cc7d40b55a3cd5f8c73b2.cfg",
+   "size": 49,
+   "sha256": "fa44dfbae9b3b64980c44d9922acdad9b34ea46c85cce8a917708577229c27f6"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/mini_thrud/.godot/global_script_class_cache.cfg",
+   "size": 8,
+   "sha256": "f61aa7ad3097022d6a9d110ca3f73fa7bb348ec2cf9a6e7c9523574dc75f5a16"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/mini_thrud/.godot/uid_cache.bin",
+   "size": 1229,
+   "sha256": "d84e62a4c5287e78a4c570418e516e989d0f0ecf3f0af720455180a39c69d847"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/mini_thrud/project.godot",
+   "size": 176,
+   "sha256": "7d34224d1e646c954f52164c598fa2af6a49e2acb976f3f3c58f44c67cdbed2d"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/new_profiles_check.txt",
+   "size": 3293,
+   "sha256": "18b1ff860947554aa660479cabfdbe89ba3d9341ac60fe02ec501be3e6401d70"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/probe_marisa_resume.log",
+   "size": 7547,
+   "sha256": "59c358c6622ee8f4c82973646736471f023140b0c9b5ba36082a0005457ff1a8"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/profile_vs_glb.txt",
+   "size": 13905,
+   "sha256": "9bb4bf134ce2158c6951cf56730b7770426c04b48c2b554783ecaacce13b5ebc"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/segment_lengths.txt",
+   "size": 2026,
+   "sha256": "d791757af1a602c628c5805a56244221ea5e21c95a33193dde6aae67e1475494"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/selene_rest.txt",
+   "size": 12214,
+   "sha256": "75b5b5d652f06912ce7ad12f9f03a147cb30579f2617ec0a8961a7c4bab6df48"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/thrud_import.log",
+   "size": 1140,
+   "sha256": "44e81d973220c45a37cda012cd58bcce9a7427bdb2416b9523ae8b3fb850f0ca"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/thrud_import_resume.log",
+   "size": 3799,
+   "sha256": "56695a6f111e1826459202e289b1e663f9c6f370e76cf0eaacfe2216cce8a6e8"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/weight_mass.txt",
+   "size": 11630,
+   "sha256": "8c87c47edd3823bb79108623666c591c2c07e20045c5dfc13dcd1caf3eeebf4a"
+  },
+  {
+   "path": "clean_proof_laneB_20261220/weights.py",
+   "size": 1772,
+   "sha256": "c2b32e53402cde7413d2aa974622a41031be3b35314c525ee4afe4d1009a855d"
+  }
+ ],
+ "secret_pattern_hits": []
+}

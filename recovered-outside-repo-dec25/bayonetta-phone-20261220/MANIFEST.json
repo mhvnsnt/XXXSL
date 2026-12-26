@@ -1,0 +1,89 @@
+{
+ "source": "/home/hatch/workspace/goals/gta-women-s-sports-league-mod/hidden_files/bayonetta_phone_20261220",
+ "dest": "recovered-outside-repo-dec25/bayonetta-phone-20261220",
+ "file_count": 12,
+ "original_bytes": 49094037,
+ "zip_name": "bayonetta_phone_20261220.zip",
+ "zip_size": 30712317,
+ "zip_sha256": "cb729e4c1a681e95b60c8c52dc349a13efe686f1624b08beffe8590faca5f645",
+ "zip_blob_sha": "e5a0a7cca3f6b116842dc207be21349a9180b835",
+ "reassemble": "cat bayonetta_phone_20261220.zip.part* > bayonetta_phone_20261220.zip (pieces in numeric order); verify zip_sha256, then unzip",
+ "parts": [
+  {
+   "name": "bayonetta_phone_20261220.zip.part001",
+   "path": "/home/hatch/workspace/goals/gta-women-s-sports-league-mod/hidden_files/sweep_stage_bayonetta_phone_20261226/bayonetta_phone_20261220.zip.part001",
+   "size": 19922944,
+   "sha256": "a4e8f0a47a4f70ca4481c64de4a63b6106e4acb5e6293888229a6938f00d3aac",
+   "blob_sha": "fed487d428758da84c64ab798c36f5deac16ac2c"
+  },
+  {
+   "name": "bayonetta_phone_20261220.zip.part002",
+   "path": "/home/hatch/workspace/goals/gta-women-s-sports-league-mod/hidden_files/sweep_stage_bayonetta_phone_20261226/bayonetta_phone_20261220.zip.part002",
+   "size": 10789373,
+   "sha256": "cd8c861749cf041bada3702bf7e7b6b8e1b2a6a59c089bbcb8833dd644c8244a",
+   "blob_sha": "7ff9f878cd7f07780768399be4654fc5d110b75b"
+  }
+ ],
+ "files": [
+  {
+   "path": "bayonetta-web.glb.before",
+   "size": 48609254,
+   "sha256": "a0790e0adb507cb71c5be0cc19e881a04870bc7c35281bdbf224957d1a5d836b"
+  },
+  {
+   "path": "build.log",
+   "size": 641,
+   "sha256": "61df5f5331a6342b333d0565771f2758753f112cecb3098197d136c84cd4b752"
+  },
+  {
+   "path": "build_bayonetta_staged.py",
+   "size": 927,
+   "sha256": "0c03515b6d9d81afbe3e68aae1bab2c66cd041b811627a1db56cb4f12c6c739f"
+  },
+  {
+   "path": "build_result.json",
+   "size": 3118,
+   "sha256": "11f849511cf9adc7da257ac9834fc070608f53f360e81df2c2eff2c34d07e059"
+  },
+  {
+   "path": "models_after.txt",
+   "size": 3298,
+   "sha256": "61e145041119210a4948281baca6d34d87984664e1d92dd279f243fb3184cd50"
+  },
+  {
+   "path": "models_before.txt",
+   "size": 3298,
+   "sha256": "d905e09f5c0b14a5727e8f5c48467ecb68cbd6a5f6e16f62a4eb4253b3ecdc73"
+  },
+  {
+   "path": "stage/.tmp/bayonetta-manifest.json",
+   "size": 441721,
+   "sha256": "09dd41ac1571ef761a5f2ced14513a95891cb291d1b0e8ffa5bb17e0cc5ee141"
+  },
+  {
+   "path": "three_validate.log",
+   "size": 2880,
+   "sha256": "3b7a59f82feb60e59d30f38daf23d5742e376aeb34fc6045e1812458ca3f19cf"
+  },
+  {
+   "path": "verify.log",
+   "size": 7333,
+   "sha256": "7c1a9bc418932391127e1bea248c0c11c9687600e075766e375652205bdc4f34"
+  },
+  {
+   "path": "verify_bayonetta_phone.py",
+   "size": 6964,
+   "sha256": "762476237fd66aed7b1b4517c9522866d7853743f6341643eb164eb5413e30cb"
+  },
+  {
+   "path": "verify_final.log",
+   "size": 7307,
+   "sha256": "aec6c22293084a429cfc440b434e2b49bcf2eb7c86d74ed145baafa5d6a2039d"
+  },
+  {
+   "path": "verify_result.json",
+   "size": 7296,
+   "sha256": "600995aaf0759c761e86e1298289b46bd444072becdbf3dacb9c4ec8b026b204"
+  }
+ ]
+}

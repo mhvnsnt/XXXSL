@@ -1,0 +1,658 @@
+{
+ "batch": "clean_proof_lane_c_mini_dimitrescu_20261220",
+ "source": "clean_proof_lane_c_20261220/mini_dimitrescu",
+ "dest": "recovered-outside-repo-dec25/clean-proof-lane-c-20261220-mini-dimitrescu",
+ "file_count": 123,
+ "original_bytes": 75058291,
+ "zip_name": "clean_proof_lane_c_mini_dimitrescu_20261220.zip",
+ "zip_size": 63106075,
+ "zip_sha256": "0e58390a39be139e0fb879eba08c9335085f2c47a658aad8a3034e4664bf6deb",
+ "reassemble": "cat clean_proof_lane_c_mini_dimitrescu_20261220.zip.part* > clean_proof_lane_c_mini_dimitrescu_20261220.zip (pieces in numeric order); verify zip_sha256, then unzip",
+ "parts": [
+  {
+   "name": "clean_proof_lane_c_mini_dimitrescu_20261220.zip.part001",
+   "path": "/home/hatch/workspace/goals/gta-women-s-sports-league-mod/hidden_files/sweep_stage_clean_proof_lane_c_mini_dimitrescu_20261226/clean_proof_lane_c_mini_dimitrescu_20261220.zip.part001",
+   "size": 20000000,
+   "sha256": "1fbd83a3660f2f3b81600a380043bf3df1c8b8f9a082e1d1f9dfaa49578a1b0c",
+   "blob_sha": "2a4c57c81eada90cf35950196698fe2eba372b06"
+  },
+  {
+   "name": "clean_proof_lane_c_mini_dimitrescu_20261220.zip.part002",
+   "path": "/home/hatch/workspace/goals/gta-women-s-sports-league-mod/hidden_files/sweep_stage_clean_proof_lane_c_mini_dimitrescu_20261226/clean_proof_lane_c_mini_dimitrescu_20261220.zip.part002",
+   "size": 20000000,
+   "sha256": "dd5c76db07991732d21fc732922f9cd9cc38cb2726778601149d56945ec6b6c8",
+   "blob_sha": "f16faa749aae433f2f6193d1660b9f1a650918bf"
+  },
+  {
+   "name": "clean_proof_lane_c_mini_dimitrescu_20261220.zip.part003",
+   "path": "/home/hatch/workspace/goals/gta-women-s-sports-league-mod/hidden_files/sweep_stage_clean_proof_lane_c_mini_dimitrescu_20261226/clean_proof_lane_c_mini_dimitrescu_20261220.zip.part003",
+   "size": 20000000,
+   "sha256": "3e10267cab5892acc4b5c4a9a8ac17bf7c7df654ae2f70569a23a5f48119e0af",
+   "blob_sha": "0178e5a9c6a3c2aba8e18c48ba291c54b5cbef7a"
+  },
+  {
+   "name": "clean_proof_lane_c_mini_dimitrescu_20261220.zip.part004",
+   "path": "/home/hatch/workspace/goals/gta-women-s-sports-league-mod/hidden_files/sweep_stage_clean_proof_lane_c_mini_dimitrescu_20261226/clean_proof_lane_c_mini_dimitrescu_20261220.zip.part004",
+   "size": 3106075,
+   "sha256": "2a269e4e7413f1faae8711772d5e6556c514623872f69c96590497c7025a1744",
+   "blob_sha": "808177cd5bac194c52898857385050ab5b1309b8"
+  }
+ ],
+ "files": [
+  {
+   "path": ".godot/.gdignore",
+   "size": 1,
+   "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  },
+  {
+   "path": ".godot/editor/dimitrescu.glb-eb841c3f4dc41a9f08cebe79af4dab40.scn-folding-3421aab320879857e0f2463052f3efce.cfg",
+   "size": 49,
+   "sha256": "fa44dfbae9b3b64980c44d9922acdad9b34ea46c85cce8a917708577229c27f6"
+  },
+  {
+   "path": ".godot/editor/filesystem_cache10",
+   "size": 9639,
+   "sha256": "b298759a6ef490a842570ea4bc87ecf9a13009653788fb693d423bdc6b9ba1ee"
+  },
+  {
+   "path": ".godot/editor/project_metadata.cfg",
+   "size": 130,
+   "sha256": "3f6700a445688bd0b128cfff225b23d423ae5dd778d24b95070f1e30d434249d"
+  },
+  {
+   "path": ".godot/global_script_class_cache.cfg",
+   "size": 8,
+   "sha256": "f61aa7ad3097022d6a9d110ca3f73fa7bb348ec2cf9a6e7c9523574dc75f5a16"
+  },
+  {
+   "path": ".godot/imported/dimitrescu.glb-eb841c3f4dc41a9f08cebe79af4dab40.md5",
+   "size": 91,
+   "sha256": "d410d068dfd0e9447c95b344be796e640af1a6d2f54f433a5b2c246970f8b014"
+  },
+  {
+   "path": ".godot/imported/dimitrescu.glb-eb841c3f4dc41a9f08cebe79af4dab40.scn",
+   "size": 19269471,
+   "sha256": "3b8c8123d01d53e8fec68957a41b4cb961103c1dcf9f8de7ed04ab844fb995c1"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_Accessories.webp-e8570cf4f1dc98baae7d453d82315e4e.ctex",
+   "size": 1466932,
+   "sha256": "b0391535130b66a561444eb99140dce87c8c55d3c62fce6dcec42c86a563ecf6"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_Accessories.webp-e8570cf4f1dc98baae7d453d82315e4e.md5",
+   "size": 91,
+   "sha256": "d3134d38323f9d5a6857aa29d810b20efa7aa4ebc60bfbe590093ace5253d27b"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_Body_D.webp-812e180a462a2c0bf55f4c8cdd30c81b.ctex",
+   "size": 1939794,
+   "sha256": "ef2b3915e8283f72e0cdab66252d60ca81223d510de61d1983c2c8811391a0ed"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_Body_D.webp-812e180a462a2c0bf55f4c8cdd30c81b.md5",
+   "size": 91,
+   "sha256": "593ef6dd07432f5c402cfc6a1c81189c2108459022fbd4d74b011d198a64ad8f"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_Eyeglow.webp-e44b0ca9590701de82719b378204afd1.ctex",
+   "size": 213724,
+   "sha256": "8758fdf5bb23ad7d9c765e42fafca905781549eb054352f480bb36b736685921"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_Eyeglow.webp-e44b0ca9590701de82719b378204afd1.md5",
+   "size": 91,
+   "sha256": "67c328ace02f857c544bf501671eec1d7659e9a4b196780f02f1bd715e49b309"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_FUTA LADY_D.webp-6251d4d03bb198b1d9e8a3e48ae532d0.ctex",
+   "size": 2331284,
+   "sha256": "3377035faea0e4f331f8b8d91ea082a808fbcc2a9f4f4fc85f9e3939a191be50"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_FUTA LADY_D.webp-6251d4d03bb198b1d9e8a3e48ae532d0.md5",
+   "size": 91,
+   "sha256": "f7a2dd394b9354a4608103974ccee4279369cc3f0a38e35f0de71408e224bc06"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_FUTA LADY_N.webp-62ff1e6c7ed12c787921377c7b00e638.ctex",
+   "size": 355686,
+   "sha256": "fa42f29dd3bfce86fb89f930e93366ad99a5424c2fc07c3b7af9eaa5aad66f8a"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_FUTA LADY_N.webp-62ff1e6c7ed12c787921377c7b00e638.md5",
+   "size": 91,
+   "sha256": "f73c9260b7b5c71b19081f01c17aa23ae0de7100b73bcf5cded128522f0048af"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_HairText.webp-725d096afc486851f52a430fc19f1f5d.ctex",
+   "size": 705688,
+   "sha256": "111c14513dfd34e1e3871613d359efb22f9308a6849570f12033ee4f38117d31"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_HairText.webp-725d096afc486851f52a430fc19f1f5d.md5",
+   "size": 91,
+   "sha256": "edb42660971ff0124b2df655d4160b42fc044035c544d6672bb133ad0c11b9b4"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_MoleMom.webp-77112a6fd10c6d77f41ffb9f4d21b682.ctex",
+   "size": 1682,
+   "sha256": "744cdae69a72817fcdc4214d86d82048347293f35196e114c4fa2df93777e42d"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_MoleMom.webp-77112a6fd10c6d77f41ffb9f4d21b682.md5",
+   "size": 91,
+   "sha256": "c35bac6e47a0a05f4704ba3bdb1ad110d2090575305e30e61c50604351efd26e"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_Tex_Hera_Hair_Basecolor_Laneguard.webp-21bc1a37de03e4e0c866e26001f4d518.ctex",
+   "size": 2034796,
+   "sha256": "a22fc985a63395b18bff30bfa1f6deb49037714d46376a5651f12ef80b1d3fb7"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_Tex_Hera_Hair_Basecolor_Laneguard.webp-21bc1a37de03e4e0c866e26001f4d518.md5",
+   "size": 91,
+   "sha256": "200f9e464cfb45a0678b1c7317ee8ff0bdd7c225f0827137ddddeea2c142bae3"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_broken-window-png-439-download.webp-6d7884acc0886144f682a179d8dfd0a9.ctex",
+   "size": 213066,
+   "sha256": "130810aabb27eed81908ea14b8ad93e2217f00e8c8bbc8d6c48de58914cf0880"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_broken-window-png-439-download.webp-6d7884acc0886144f682a179d8dfd0a9.md5",
+   "size": 91,
+   "sha256": "347e101417544b1eee2165d1fb89decdd02a90d6828e86326a1546b381a1bd43"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_broken-window-png-439.webp-7c93018289005fe7351e15b4d6bbd8cd.ctex",
+   "size": 342204,
+   "sha256": "f8c4f12039be026d9f38c1d06a7d4e046f1b86377ae8b87e4f742e4341b34109"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_broken-window-png-439.webp-7c93018289005fe7351e15b4d6bbd8cd.md5",
+   "size": 91,
+   "sha256": "f4ff859a9ca3c8bab418995a64f80700f0370b59819c75e2f002c57f1bd10125"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1000_dmit_accessories_albd.texout-ch02_1000_dmit_accessories_atoc.webp-808c9d09bb054bacb8069bbbd92ab32e.ctex",
+   "size": 1246460,
+   "sha256": "7d2fa8954d0161fdc5f5b3839aee69ffacc7fdbcd6d1f853be6dd6ca9fbc238e"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1000_dmit_accessories_albd.texout-ch02_1000_dmit_accessories_atoc.webp-808c9d09bb054bacb8069bbbd92ab32e.md5",
+   "size": 91,
+   "sha256": "ed6297a94e4cccd4cc87d54ca76cd92bcdc52b9222483a3cc4b20fd74cc4863f"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1000_dmit_accessories_albd.webp-4e4e157c4717db4df5645e8ba9374888.ctex",
+   "size": 1466932,
+   "sha256": "b0391535130b66a561444eb99140dce87c8c55d3c62fce6dcec42c86a563ecf6"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1000_dmit_accessories_albd.webp-4e4e157c4717db4df5645e8ba9374888.md5",
+   "size": 91,
+   "sha256": "d3134d38323f9d5a6857aa29d810b20efa7aa4ebc60bfbe590093ace5253d27b"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1000_dmit_accessories_atoc.webp-b80fc90fcbe7d8e1f7b173845ae89309.ctex",
+   "size": 648120,
+   "sha256": "40b7a6157a62e75ef48cfcf1171f5d1ad975e3e4ec92e08e601676af87c209b5"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1000_dmit_accessories_atoc.webp-b80fc90fcbe7d8e1f7b173845ae89309.md5",
+   "size": 91,
+   "sha256": "d6f3eed37cb774d3ae51a182addfcc3da7458bfd885cf1a37a275ca70f8f71f1"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1000_dmit_accessories_nrmr.texout.webp-808242538158029d261bfea8dc373413.ctex",
+   "size": 2671576,
+   "sha256": "b837ebb788218fd25b960f09b418b6949304f1cd75adc8a395e54ad4aa7333db"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1000_dmit_accessories_nrmr.texout.webp-808242538158029d261bfea8dc373413.md5",
+   "size": 91,
+   "sha256": "d829971a6af1481273aab85394ce08e93369339af29681d5e2db6ec82fabf0c3"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1000_dmit_accessories_nrmr.webp-a84ed85bcd4cc13c716e915f6cad1e3e.ctex",
+   "size": 185852,
+   "sha256": "435d9c6bcb540b509e710c1852edb3287ccbee11871bdd7597dc1f8fd145a3f9"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1000_dmit_accessories_nrmr.webp-a84ed85bcd4cc13c716e915f6cad1e3e.md5",
+   "size": 91,
+   "sha256": "4d1753a5c3b09294b726de12d27cc8b17e853a6ccbc66a0bf49ac9318bee14d3"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1000_hat_albd.texout.webp-97f1203f58333b9cda12eaeb96020158.ctex",
+   "size": 2975486,
+   "sha256": "938b61f6de74f5519f0127d1ca2a03bcc0522e2d827be15192a4427a5a624fef"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1000_hat_albd.texout.webp-97f1203f58333b9cda12eaeb96020158.md5",
+   "size": 91,
+   "sha256": "0edae6e75ef281a8b5009921b5b77167daa5bedd85eef70755d2582291b78415"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1000_hat_mskm.webp-8b8798d09bed34afad8dcb003a4b41a1.ctex",
+   "size": 1395736,
+   "sha256": "a442a5b47d3a460af83c2e722a096703c669aec1786397d5ef05d979bd76f32b"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1000_hat_mskm.webp-8b8798d09bed34afad8dcb003a4b41a1.md5",
+   "size": 91,
+   "sha256": "c9e3da556e50be46284ca0219661599dcea470dfaf2581a2159dea3c291af1b1"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1000_hat_nrmr.webp-8c88bd5e416f94033c5032c983045bc0.ctex",
+   "size": 1329614,
+   "sha256": "a4779e04555d67c6f6eb3ca2d0e921f6cdf185fe8c7bfe8fb747fd2e15b41f49"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1000_hat_nrmr.webp-8c88bd5e416f94033c5032c983045bc0.md5",
+   "size": 91,
+   "sha256": "9a3c7d64893c804e8837f338d67b5923ffd30dc153f510f76b39ad4dbe62e12c"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1020_face_eyeao_atoc.webp-258853a7e22844cf75a4ffb0084d0fa9.ctex",
+   "size": 77196,
+   "sha256": "c1a524a7c9ed902e0612a87a96ce4e8648eaf7dcc7bcbb52f5e043fbaf7188ec"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1020_face_eyeao_atoc.webp-258853a7e22844cf75a4ffb0084d0fa9.md5",
+   "size": 91,
+   "sha256": "46a37e3b0842b73aeef36350ff5a248ee04fcbd21805ea4402b12b59ed8afbdf"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1020_face_eyes_albd.webp-d7922de05c0cf6fccffa54612528a085.ctex",
+   "size": 79678,
+   "sha256": "dbe9b30fb161f7aaf56157bb87627d20eef419d1346cc603b6d2cbe641a14a65"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1020_face_eyes_albd.webp-d7922de05c0cf6fccffa54612528a085.md5",
+   "size": 91,
+   "sha256": "f1cc79d3f6223d077e767d22527c388a7308c164f473b18d87300cefaa8a9994"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1020_face_eyes_nrmr.webp-92c3d37de43ccdb200e310c764f780b7.ctex",
+   "size": 531676,
+   "sha256": "1ab308d0cefc60dfc1a25e925f582bee67dfdf38e9b96f97998a6c2ea7dfe0e1"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1020_face_eyes_nrmr.webp-92c3d37de43ccdb200e310c764f780b7.md5",
+   "size": 91,
+   "sha256": "ca281acf10d5828156c00a7bc1e9243ab56305bb4c6583e13323cf43ac01a008"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1020_face_teeth_albd.webp-5a55cdfb1adb1a2d8e89e5350c62409b.ctex",
+   "size": 83046,
+   "sha256": "1941acdaced7976dbc5b5c150dc4ca56f19750a25fc295ce3a4751b645cd39db"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1020_face_teeth_albd.webp-5a55cdfb1adb1a2d8e89e5350c62409b.md5",
+   "size": 91,
+   "sha256": "be90d918035c4ddd0e0789d57b87f912fd55ede3a384b7ece9b51b221e39f4e6"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1020_face_teeth_nrmr.webp-b4f6a2c68b7331e1ff8d216f552e66c5.ctex",
+   "size": 1850832,
+   "sha256": "6999edf6c8c170f0c708ba51f01911f7b7e710dec754c5ff9499ccac59f09be2"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1020_face_teeth_nrmr.webp-b4f6a2c68b7331e1ff8d216f552e66c5.md5",
+   "size": 91,
+   "sha256": "6998a2666b45bbe89c39f96e4e89ce61ef5f4ddfb3b364ed2a7e996898a89bc7"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1040_hair_albs.webp-cf445386d2a05b707d745b131a068686.ctex",
+   "size": 1314760,
+   "sha256": "debea1c682199b9cfa1b1ac4e1bf055aa93340670da6a8317acff96736000595"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1040_hair_albs.webp-cf445386d2a05b707d745b131a068686.md5",
+   "size": 91,
+   "sha256": "90e1e869f596641127739016ed566894b2bd2e729f6c19b4e4d1bc2445fbdf83"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1040_hair_albs_22.webp-fa1a84f3e116b27750c99d8c6dde5881.ctex",
+   "size": 104188,
+   "sha256": "faffa44bf00c47039c2119129366e742707bb10db0d2069efdbd22339cefffec"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_ch02_1040_hair_albs_22.webp-fa1a84f3e116b27750c99d8c6dde5881.md5",
+   "size": 91,
+   "sha256": "4303eafbd90d35db78d0ffbaa74cc8462d444497314008f80b36e63fc560cb35"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_fwhoneyarmsnails00_1004.webp-b19905acd8ff6196261c0e937c547a6a.ctex",
+   "size": 308764,
+   "sha256": "28b0f4cf908f4d52c57197f9fdd1bff2a6dcd792d729f62881143b656dea5c28"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_fwhoneyarmsnails00_1004.webp-b19905acd8ff6196261c0e937c547a6a.md5",
+   "size": 91,
+   "sha256": "ccaa461bd9055b2096f4685a475f5b88c7036d9845216a0683551a6ead121349"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_hair-a_base-HairText.webp-63b3e393ab16e1c70a572ece4d3672ab.ctex",
+   "size": 1786594,
+   "sha256": "46ca3a44f0442456945aa1516f4a2185b3a2662785758d9f644a35ea9efd7110"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_hair-a_base-HairText.webp-63b3e393ab16e1c70a572ece4d3672ab.md5",
+   "size": 91,
+   "sha256": "349d903218b53a4e310183655bacc8989c5146c35fa901e9099608d1c6d13464"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_umwWE7B4.webp-a4d528a07e05917ddc027fc271e952a7.ctex",
+   "size": 141174,
+   "sha256": "86783bae48b7069a6a65f985c2e1183f9ee5c40f1acb425537c713c236356bdb"
+  },
+  {
+   "path": ".godot/imported/dimitrescu_umwWE7B4.webp-a4d528a07e05917ddc027fc271e952a7.md5",
+   "size": 91,
+   "sha256": "81a28f1d1d0bc1d65790882c3518e059d11ed00f41e0ee6f5a259e3f998ee761"
+  },
+  {
+   "path": ".godot/uid_cache.bin",
+   "size": 1813,
+   "sha256": "033a49ba7f815ff4eb59d9d5aecbeea39c3e6eacf6f7d60ec50f3bbc56b12b63"
+  },
+  {
+   "path": "models/dimitrescu.glb",
+   "size": 21640964,
+   "sha256": "114f0eeac7f1990dd2c41c22bc2b14362a90bd90811e54a4b79db4839db4d121"
+  },
+  {
+   "path": "models/dimitrescu.glb.import",
+   "size": 1152,
+   "sha256": "e0397fe13ec08b20717d70c9a7f336343e71aecb90ff1ae60f4fcf6bf5413ace"
+  },
+  {
+   "path": "models/dimitrescu_Accessories.webp",
+   "size": 355668,
+   "sha256": "c538893ba1168ce4b9720177c6d1140446dfcaa75a6597f392dcf0fdba1f9c80"
+  },
+  {
+   "path": "models/dimitrescu_Accessories.webp.import",
+   "size": 1045,
+   "sha256": "be0fb48c099ef91c27fb6dd1ae2358175e768ac12eeba0f27184e75671e5eb04"
+  },
+  {
+   "path": "models/dimitrescu_Body_D.webp",
+   "size": 224104,
+   "sha256": "acded07b7b86abb63ea9e02834207c85144fd25e081aa50c989a8a4545bf891d"
+  },
+  {
+   "path": "models/dimitrescu_Body_D.webp.import",
+   "size": 1031,
+   "sha256": "9816b7034ebde6206c48667c02e4b7691dc2636ac2f8ac617df22a78912bd000"
+  },
+  {
+   "path": "models/dimitrescu_Eyeglow.webp",
+   "size": 37754,
+   "sha256": "7f18d25f064954a135287da333ae40a8b038c966477de0c6e7cfad18ff93f611"
+  },
+  {
+   "path": "models/dimitrescu_Eyeglow.webp.import",
+   "size": 1034,
+   "sha256": "106cec953b382f402033c894d3d5e175a21ebddd8d54f1b18bb2a1d166a406db"
+  },
+  {
+   "path": "models/dimitrescu_FUTA LADY_D.webp",
+   "size": 304332,
+   "sha256": "a4b2ac3eff19f6360d920fa6c5263e44a09bf3ff48b1385048737f1fdab6a4b7"
+  },
+  {
+   "path": "models/dimitrescu_FUTA LADY_D.webp.import",
+   "size": 1046,
+   "sha256": "0f46db13b719b2b421e82651317e30a1d8df5d37828b5cb33ad272c927a4c283"
+  },
+  {
+   "path": "models/dimitrescu_FUTA LADY_N.webp",
+   "size": 35040,
+   "sha256": "a82f83fac6a59982cd0fe7a1b7c7cda5038d7c115584f9309e31549c60d6ad60"
+  },
+  {
+   "path": "models/dimitrescu_FUTA LADY_N.webp.import",
+   "size": 1046,
+   "sha256": "969c41c9aff46e49c165e43d8248500a91c9991c18429aadad8b55f0ea340ef9"
+  },
+  {
+   "path": "models/dimitrescu_HairText.webp",
+   "size": 276496,
+   "sha256": "798072f593ca8cc8b7a0ca864c8f8b03d7a75362da194f7cc07b6c1a86ff56d8"
+  },
+  {
+   "path": "models/dimitrescu_HairText.webp.import",
+   "size": 1037,
+   "sha256": "a471e796db445abafeff19854e02dafb25c4005804aab89ee39fec8fb448d46f"
+  },
+  {
+   "path": "models/dimitrescu_MoleMom.webp",
+   "size": 2368,
+   "sha256": "3f02e28a6a8cdf515c241b3e7156988167b389b2315cc011588ae03af94d1fce"
+  },
+  {
+   "path": "models/dimitrescu_MoleMom.webp.import",
+   "size": 1034,
+   "sha256": "fbe640c7ec63f95eeb19d2a54e4df6177462dbac5a839f96bb3f3455a8d59af4"
+  },
+  {
+   "path": "models/dimitrescu_Tex_Hera_Hair_Basecolor_Laneguard.webp",
+   "size": 691870,
+   "sha256": "1b019d6e059a2f285beb28dd37827103cf8c98749cda8a39f8516a66425edcb6"
+  },
+  {
+   "path": "models/dimitrescu_Tex_Hera_Hair_Basecolor_Laneguard.webp.import",
+   "size": 1112,
+   "sha256": "51c15e0e6e1aa1b78254715618b9fe44b56529f57a9964420f1e3294385cfe3d"
+  },
+  {
+   "path": "models/dimitrescu_broken-window-png-439-download.webp",
+   "size": 58902,
+   "sha256": "427a72491c3a5ce6f8ff9046bbd9443d0f573e8e82cf8bb5f3ae15165b655051"
+  },
+  {
+   "path": "models/dimitrescu_broken-window-png-439-download.webp.import",
+   "size": 1102,
+   "sha256": "3e3a8affd51ed0de228ffe4fe7a7f01df943874a2323dbc0671518a270a7dddc"
+  },
+  {
+   "path": "models/dimitrescu_broken-window-png-439.webp",
+   "size": 157998,
+   "sha256": "3378302b3fa67bacc626eb6d52541fd4179c02f58d960060276653ca52dda743"
+  },
+  {
+   "path": "models/dimitrescu_broken-window-png-439.webp.import",
+   "size": 1076,
+   "sha256": "8af0cdbb09e78d459dd5500583d02b995886c61a8e944fbb39f99d638966cadd"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1000_dmit_accessories_albd.texout-ch02_1000_dmit_accessories_atoc.webp",
+   "size": 222474,
+   "sha256": "b48f46b906f7877c1da072191ef743dccafb377a5bf79f7edeef00962238f880"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1000_dmit_accessories_albd.texout-ch02_1000_dmit_accessories_atoc.webp.import",
+   "size": 1223,
+   "sha256": "1983acc99acb73ab8880a0543a4c320a6ad0d7aaea70d5054a0edccc9d33874d"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1000_dmit_accessories_albd.webp",
+   "size": 355668,
+   "sha256": "c538893ba1168ce4b9720177c6d1140446dfcaa75a6597f392dcf0fdba1f9c80"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1000_dmit_accessories_albd.webp.import",
+   "size": 1106,
+   "sha256": "2a12ff665e26974eb53be736af6a231f2338abaab61b0156829fdf708eed6bae"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1000_dmit_accessories_atoc.webp",
+   "size": 61840,
+   "sha256": "c2c9ca4486c4297b0538edbb635dc43ecb91861f6c3e428b0f3bf894a2186783"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1000_dmit_accessories_atoc.webp.import",
+   "size": 1106,
+   "sha256": "a8273d2e9678fe977cc52c418950f91d9758f203ae46b67d100ec8d3df0276c1"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1000_dmit_accessories_nrmr.texout.webp",
+   "size": 753148,
+   "sha256": "93782216aeac5bd7397b253cf2763ea42380d306ed7c05a867477a2c7f61902f"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1000_dmit_accessories_nrmr.texout.webp.import",
+   "size": 1127,
+   "sha256": "53066e691b065a24c9914ab0d10c9137b89e0fb1ee60e8b12685fcbb366216f7"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1000_dmit_accessories_nrmr.webp",
+   "size": 54780,
+   "sha256": "74e2cc095cf2a1fda90a31d4c9828b7da467154a63b14cbf1b3643251045614b"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1000_dmit_accessories_nrmr.webp.import",
+   "size": 1105,
+   "sha256": "5f8b5af4c2cac0cbf63b9654b13d017212797ebaee18b0f089099a6eb34f31ce"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1000_hat_albd.texout.webp",
+   "size": 301800,
+   "sha256": "d2b85ad3806801a902a3d2bd74101eafbc3b9704fd78b47fb5da06c05abeafea"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1000_hat_albd.texout.webp.import",
+   "size": 1088,
+   "sha256": "1fa2a25860cb17981d8556c6b6af37b580f55a0168c530b869a3fcef5f730d95"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1000_hat_mskm.webp",
+   "size": 185244,
+   "sha256": "1b77d4d751aa0df68d787cfa85f5938d0e8b07fd21962f534dd3d3e8b9867223"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1000_hat_mskm.webp.import",
+   "size": 1067,
+   "sha256": "eb5837846d34dd16775b51d082b958cd124fb191fef1fc66b530101ceafb8e68"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1000_hat_nrmr.webp",
+   "size": 498130,
+   "sha256": "7f503dc7c844f330752fa0436650f983b8fbc289798b0e4ab92b98f665d1b266"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1000_hat_nrmr.webp.import",
+   "size": 1066,
+   "sha256": "7ceb076ac57e80a209f5b78fe04201ba7a585bfed5427c6913722205652b1584"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1020_face_eyeao_atoc.webp",
+   "size": 5882,
+   "sha256": "078f083a25cf201ab178610288d982371daaeaba7ed6bcbb31affe2daafe3dea"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1020_face_eyeao_atoc.webp.import",
+   "size": 1087,
+   "sha256": "4fb5a800dd889f594b313c2b2effa56de0873d4544975f7132e82966151d5bc3"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1020_face_eyes_albd.webp",
+   "size": 10702,
+   "sha256": "fc6d846fd07f65d94af4b1d2a015b371c84e06b9b3eb18ef342ef9a3c8fc4724"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1020_face_eyes_albd.webp.import",
+   "size": 1085,
+   "sha256": "c410bd5d32955a40456047342f3153006c01751fe6792777c52618175008035c"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1020_face_eyes_nrmr.webp",
+   "size": 158528,
+   "sha256": "10864e19d63eeb92dcd6f553f3a18c51e170cca54bb8b78cbb01a0f047a9455e"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1020_face_eyes_nrmr.webp.import",
+   "size": 1085,
+   "sha256": "8b10b77aca79a4853efced0d0b01e9eed39c425613626ded48f846fd85bbe40d"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1020_face_teeth_albd.webp",
+   "size": 14348,
+   "sha256": "a2f19a9f7c235a359e271b229d014945e35d7e7e6466e0cb317741a38cb96d67"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1020_face_teeth_albd.webp.import",
+   "size": 1087,
+   "sha256": "21555aa567b5a4ea69c82e61af6fad46cae2b8aa9c25fa1782f6daee376e97f5"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1020_face_teeth_nrmr.webp",
+   "size": 522066,
+   "sha256": "1d9e177cfec08945231f3b9905564831340ff929d17d29b2b05311733e5afc06"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1020_face_teeth_nrmr.webp.import",
+   "size": 1088,
+   "sha256": "c67756946468d2df51bcec3294409e140b6c9cf2fce75835799528bfdeea0e1c"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1040_hair_albs.webp",
+   "size": 354034,
+   "sha256": "393f570bd95b5e3f9d941524a8792a06c3db2d9a74f58053b35181c9a4e6b281"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1040_hair_albs.webp.import",
+   "size": 1070,
+   "sha256": "2b7d3095a5ee24b3c15754f4fb294da00b88f8afb4e51e9cc86bf4b5a06c96e3"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1040_hair_albs_22.webp",
+   "size": 11734,
+   "sha256": "81af1732745ab169319af2581af0a9b0301d74fda8fa47ad98aa4ff8e5a7a980"
+  },
+  {
+   "path": "models/dimitrescu_ch02_1040_hair_albs_22.webp.import",
+   "size": 1077,
+   "sha256": "94174096254b53e6cfdcf3dabc48e795d5a44669a2e3d9da9701e39394717d09"
+  },
+  {
+   "path": "models/dimitrescu_fwhoneyarmsnails00_1004.webp",
+   "size": 40716,
+   "sha256": "83a0dcc56f6cfd0f2c674735693cbe063857a7d7114872209cff40b0d06805ed"
+  },
+  {
+   "path": "models/dimitrescu_fwhoneyarmsnails00_1004.webp.import",
+   "size": 1082,
+   "sha256": "c4a528f425d5ac882f5a3a809958bda64d70fbceb099964ca41e3f6d1248f67e"
+  },
+  {
+   "path": "models/dimitrescu_hair-a_base-HairText.webp",
+   "size": 512006,
+   "sha256": "9c99b421d83b25ddc1080cd18f35b266f5ca385c1971b5a8464d2fc8f5eb6967"
+  },
+  {
+   "path": "models/dimitrescu_hair-a_base-HairText.webp.import",
+   "size": 1072,
+   "sha256": "369287bd33ba22d62f8be39e54fb5db3bc63c5dc89a00dbe730f418b2e72aaf8"
+  },
+  {
+   "path": "models/dimitrescu_umwWE7B4.webp",
+   "size": 91858,
+   "sha256": "349d7510f031181e650db4019d7046fc3912ceec66eb0fe854f557ea47ceca28"
+  },
+  {
+   "path": "models/dimitrescu_umwWE7B4.webp.import",
+   "size": 1037,
+   "sha256": "0a808bcd021a70f7fe9f103d0d073026c3ac261fce71609e9b3c20cb4edad38b"
+  },
+  {
+   "path": "project.godot",
+   "size": 174,
+   "sha256": "13d33e6dd0fa7ffef20785359061169b7b5c60f71ba3fbf3f8b297fda0ddf3f2"
+  }
+ ]
+}

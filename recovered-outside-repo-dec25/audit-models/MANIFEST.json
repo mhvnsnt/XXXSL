@@ -1,0 +1,58 @@
+{
+ "batch": "audit_models",
+ "source": ".audit_models",
+ "repo": "mhvnsnt/XXXSL",
+ "dest": "recovered-outside-repo-dec25/audit-models",
+ "file_count": 7,
+ "original_bytes": 704599,
+ "zip_bytes": 124092,
+ "zip_sha256": "6f05ac0b726479832691f8ea1bc4f555fc110117c6fdb632dedc968efd62dc6d",
+ "zip_compression": "deflate",
+ "parts": [
+  {
+   "name": "part000",
+   "size": 124092,
+   "sha256": "6f05ac0b726479832691f8ea1bc4f555fc110117c6fdb632dedc968efd62dc6d",
+   "blob_sha": "2c9065e6273f0f3326898abb1b1bc68cbde75d96"
+  }
+ ],
+ "files": [
+  {
+   "path": ".audit_models/aggregate.py",
+   "size": 5043,
+   "sha256": "7adf5e3dfd2a5669b60a294ab25b976f7b73f62ca65a87f465a18054c803f2c4"
+  },
+  {
+   "path": ".audit_models/audit_models.py",
+   "size": 3074,
+   "sha256": "b757ec041830a69150167cb7fe962f6df7b1ef8ccaf92572cc10eed7a851f5b8"
+  },
+  {
+   "path": ".audit_models/audit_slice_models.json",
+   "size": 93770,
+   "sha256": "1561269d78b7dbd364c9b1f7771de1e6135449d540268dbee783528645ceab13"
+  },
+  {
+   "path": ".audit_models/cache.json",
+   "size": 513617,
+   "sha256": "1fa792c2ceea9ed2afb5d63e9b7cba654a060ca4157d0aac69142d6e3d0c0c24"
+  },
+  {
+   "path": ".audit_models/report.txt",
+   "size": 9568,
+   "sha256": "3cd9d7f4711a7c4515f2edc30f06d36873fba19ac313c19885d74dac7651d30b"
+  },
+  {
+   "path": ".audit_models/run.log",
+   "size": 33193,
+   "sha256": "74241ffe37793bd84a03583da969213c1db69002bce90f9df60c59fb26a4b5a7"
+  },
+  {
+   "path": ".audit_models/run2.log",
+   "size": 46334,
+   "sha256": "a5ea1346aea53fd6e65414cb57ffbd41b3616658f587aac270f393286aae53b3"
+  }
+ ],
+ "empty_dirs": [],
+ "reassemble": "cat part000 part001 ... > archive.zip; verify zip_sha256, then unzip"
+}

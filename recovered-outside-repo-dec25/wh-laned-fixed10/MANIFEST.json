@@ -1,0 +1,25 @@
+{
+  "batch": "wh_laned_fixed10",
+  "repo": "mhvnsnt/XXXSL",
+  "repo_path": "recovered-outside-repo-dec25/wh-laned-fixed10",
+  "count": 1,
+  "original_bytes": 81420928,
+  "zip_bytes": 27384855,
+  "zip_sha256": "c7cbee2316be59da352e350b6277acc18b12d2a80067741f3880cb3cf8651827",
+  "entries": [
+    {
+      "path": "wh-laneD/work/fixed/burger-clean.glb",
+      "size": 81420928,
+      "sha256": "1394371d9ebf9d36a71f8ea382a3cf7f3c178819b004c7ee49be502efc92fcf9"
+    }
+  ],
+  "parts": [
+    "wh-laned-fixed10.zip.part000",
+    "wh-laned-fixed10.zip.part001"
+  ],
+  "part_sizes": [
+    16777216,
+    10607639
+  ],
+  "reassemble": "cat wh-laned-fixed10.zip.part* > wh-laned-fixed10.zip ; unzip"
+}

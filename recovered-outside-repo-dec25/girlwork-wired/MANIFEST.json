@@ -1,0 +1,43 @@
+{
+ "batch": "girlwork_wired",
+ "source": ".girlwork/wired",
+ "repo": "mhvnsnt/XXXSL",
+ "dest": "recovered-outside-repo-dec25/girlwork-wired",
+ "file_count": 3,
+ "original_bytes": 31015556,
+ "zip_bytes": 30706034,
+ "zip_sha256": "64c6d951e30491b1962eb542d91967a96a85c876455e899a41d537770a516f9b",
+ "zip_compression": "deflate",
+ "parts": [
+  {
+   "name": "part000",
+   "size": 20000000,
+   "sha256": "a86c6aa299d7388e7573cb7d30ac610702636a6bc992da82ce4f20a94b9c82e5",
+   "blob_sha": "32a8a8649db58a05ebb4aeb1f41fa9ed408c139e"
+  },
+  {
+   "name": "part001",
+   "size": 10706034,
+   "sha256": "a687d8f011147e7924fcf89237177843a2233a25743f0d5aeda4d8fd3b8fccee",
+   "blob_sha": "9e3e7fa45306a9b5081a85d5593d89c7dbed33a9"
+  }
+ ],
+ "files": [
+  {
+   "path": ".girlwork/wired/esau_wired.blend",
+   "size": 15515984,
+   "sha256": "b63adb9c1f3d2fc85eb536159be26ee4d41534d1f4174f19d93f9b7d65e2405d"
+  },
+  {
+   "path": ".girlwork/wired/hsienko_wired.blend",
+   "size": 9269876,
+   "sha256": "7c59b259164aec4a3bf55d9f9689deccb24b1dd7b6c2fba281bbf5cdb61bcb95"
+  },
+  {
+   "path": ".girlwork/wired/selene_rigged.blend",
+   "size": 6229696,
+   "sha256": "ee7c84ef8ab9ea7b7f4afd0136473fede687d4d932d48d924e44d379df8ef78c"
+  }
+ ],
+ "reassemble": "cat part000 part001 ... > archive.zip; verify zip_sha256, then unzip"
+}

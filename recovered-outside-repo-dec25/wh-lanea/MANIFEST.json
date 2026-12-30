@@ -1,0 +1,28 @@
+{
+ "batch": "wh_lanea",
+ "source": "wh-laneA",
+ "repo": "mhvnsnt/XXXSL",
+ "dest": "recovered-outside-repo-dec25/wh-lanea",
+ "file_count": 1,
+ "original_bytes": 3459,
+ "zip_bytes": 1846,
+ "zip_sha256": "18bb5a529fada9ab8dd25022a2d40f183415d43bd80943d99e88b118827b274d",
+ "zip_compression": "deflate",
+ "parts": [
+  {
+   "name": "part000",
+   "size": 1846,
+   "sha256": "18bb5a529fada9ab8dd25022a2d40f183415d43bd80943d99e88b118827b274d",
+   "blob_sha": "c31f063405f7c74a9f23d4c258a8bd42df15b1d6"
+  }
+ ],
+ "files": [
+  {
+   "path": "wh-laneA/PR-BODY.md",
+   "size": 3459,
+   "sha256": "e5ea8321da4af805302721d114a6738e866a2b1084d73a6470222ff21aad0840"
+  }
+ ],
+ "empty_dirs": [],
+ "reassemble": "cat part000 part001 ... > archive.zip; verify zip_sha256, then unzip"
+}

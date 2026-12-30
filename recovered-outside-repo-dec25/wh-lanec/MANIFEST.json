@@ -1,0 +1,67 @@
+{
+ "batch": "wh_lanec",
+ "source": "wh-laneC",
+ "repo": "mhvnsnt/XXXSL",
+ "dest": "recovered-outside-repo-dec25/wh-lanec",
+ "file_count": 9,
+ "original_bytes": 127039,
+ "zip_bytes": 43889,
+ "zip_sha256": "1b38fb1d81ec7df6eab45f249e9bde48251be178ebe285bfdaac4ce66b292dc8",
+ "zip_compression": "deflate",
+ "parts": [
+  {
+   "name": "part000",
+   "size": 43889,
+   "sha256": "1b38fb1d81ec7df6eab45f249e9bde48251be178ebe285bfdaac4ce66b292dc8"
+  }
+ ],
+ "files": [
+  {
+   "path": "wh-laneC/PR-BODY.md",
+   "size": 1567,
+   "sha256": "4eb77cafa267c24ccc996ac6f811bd0f8c12c1401a418a809fe2d3b2a8bda222"
+  },
+  {
+   "path": "wh-laneC/held/coop__DevilWithin.md",
+   "size": 49341,
+   "sha256": "bdc15ebaaf1d7b62ce40d3b49d90652326596dc9140a433d2448d241affd4dda"
+  },
+  {
+   "path": "wh-laneC/held/coop__coop.md",
+   "size": 12329,
+   "sha256": "ac8bd7e362749f70779f883279045b96c060b69a05239781c6660783ccfdd181"
+  },
+  {
+   "path": "wh-laneC/held/docs__modes__HEART-AND-MIND-INSIDE.md",
+   "size": 5317,
+   "sha256": "59cfadc33c9d66f3c4701224d5762682400e15e923a932313b16fabbca691d01"
+  },
+  {
+   "path": "wh-laneC/held/game__data__heartmind-dw-teardown.json",
+   "size": 5946,
+   "sha256": "e4d25e834b2c2c6d12a9e5c21b2bf30a8d237d56c4ecd64562d9ffd023372bc8"
+  },
+  {
+   "path": "wh-laneC/held/teardown__tekken5__DEVIL-WITHIN-DATA.md",
+   "size": 7241,
+   "sha256": "3cac7e3a55431383e5d3c6cf88776693a260d91ad2e205cef3f85c2908f8b160"
+  },
+  {
+   "path": "wh-laneC/held/teardown__tekken5__STAGES.md",
+   "size": 887,
+   "sha256": "75351a4459c6ea71a617a2f04f394a36cc360af086446b65d85df0592003c1dc"
+  },
+  {
+   "path": "wh-laneC/held/teardown__tekken5__dw-audio-inventory.json",
+   "size": 10169,
+   "sha256": "eca6e35a0e451d889a7e549da021245f8a64a1b47ec915768dc5439a4c1e8e3a"
+  },
+  {
+   "path": "wh-laneC/held/teardown__tekken5__moj-stage-inventory.json",
+   "size": 34242,
+   "sha256": "feaab42b2d8b830ade0efc028b20d9c322cf9c7b572c0e5b14468a0ef7e5c980"
+  }
+ ],
+ "empty_dirs": [],
+ "reassemble": "cat part000 part001 ... > archive.zip; verify zip_sha256, then unzip"
+}

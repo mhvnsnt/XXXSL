@@ -1,0 +1,103 @@
+{
+ "batch": "wh_lanej",
+ "source": "wh-laneJ",
+ "repo": "mhvnsnt/XXXSL",
+ "dest": "recovered-outside-repo-dec25/wh-lanej",
+ "file_count": 16,
+ "original_bytes": 350025,
+ "zip_bytes": 114890,
+ "zip_sha256": "f92e5fc128bb20ab35283d7c8b99940f3eeb37f4d3d8ad6843499c3e7f38cf12",
+ "zip_compression": "deflate",
+ "parts": [
+  {
+   "name": "part000",
+   "size": 114890,
+   "sha256": "f92e5fc128bb20ab35283d7c8b99940f3eeb37f4d3d8ad6843499c3e7f38cf12",
+   "blob_sha": "cd1ebc531a1df10a391a1768ecf9882b06780348"
+  }
+ ],
+ "files": [
+  {
+   "path": "wh-laneJ/PR-BODY.md",
+   "size": 1835,
+   "sha256": "893d7637a8a4b88bd18cf942849746f01ff0ead2b0be53afe1abaebf48cd232e"
+  },
+  {
+   "path": "wh-laneJ/work/PROGRESS-BOARD-2026-12-21.md",
+   "size": 7692,
+   "sha256": "1da600c9f1cda7fd4fbbe8cac88de37957aaccd5ff5a752cdce0450fc6ebca60"
+  },
+  {
+   "path": "wh-laneJ/work/announcer.js",
+   "size": 6206,
+   "sha256": "76c26a73599ec005341cfbf1f84e7516a5dcddf02333b9ebbd9585eae5d51af4"
+  },
+  {
+   "path": "wh-laneJ/work/select-screen.js",
+   "size": 59173,
+   "sha256": "cfdf03c6445f45abfaf50f8c3d02e62d76824dcbcdea04e5f45bcba1e4eeb44f"
+  },
+  {
+   "path": "wh-laneJ/work/shoot.mjs",
+   "size": 1773,
+   "sha256": "8b7ceea47fec3aedfa54290bc2904329bcfbbbe8dfbeeac1ed066f3275051b6a"
+  },
+  {
+   "path": "wh-laneJ/work/overlay/game/index.html",
+   "size": 40056,
+   "sha256": "1b0cb54de610409601ef31867f1b3202eaa8bc349093a3ea4a2b8e9b3a1ba350"
+  },
+  {
+   "path": "wh-laneJ/work/overlay/game/menu-gate-j.html",
+   "size": 4052,
+   "sha256": "6fdd592dc20ebf7cf9c30545343e089560c40ddf2d3ff5c257c570d55c7cde8c"
+  },
+  {
+   "path": "wh-laneJ/work/overlay/game/js/announcer.js",
+   "size": 6206,
+   "sha256": "76c26a73599ec005341cfbf1f84e7516a5dcddf02333b9ebbd9585eae5d51af4"
+  },
+  {
+   "path": "wh-laneJ/work/overlay/game/js/audio.js",
+   "size": 83,
+   "sha256": "08dcc38b88081fd57294b24dbf9e96de180b5ed43c572f6525fa472ff2ad0b61"
+  },
+  {
+   "path": "wh-laneJ/work/overlay/game/js/mainmenu.js",
+   "size": 16558,
+   "sha256": "6c593050cd51718c39ecb14de1d4c13a6fea1725e2f844baa26a325f90c9ca14"
+  },
+  {
+   "path": "wh-laneJ/work/overlay/game/js/menu-gate-j.js",
+   "size": 4687,
+   "sha256": "bfc0e6a4c4bea7c733bda55480eaeebdef917c547340169f05d3f6aa518936cb"
+  },
+  {
+   "path": "wh-laneJ/work/overlay/game/js/modes.js",
+   "size": 75719,
+   "sha256": "7caf0244662777b1470d1046c6ec26feb5d7df57a2c6aa9c57230a92d6a68406"
+  },
+  {
+   "path": "wh-laneJ/work/overlay/game/js/roster-full.js",
+   "size": 49783,
+   "sha256": "0e5e520aeed0b3aaaa401f57ba6f3b37f8897d7c18cf49236a7a480dd7e084d8"
+  },
+  {
+   "path": "wh-laneJ/work/overlay/game/js/select-screen.js",
+   "size": 59173,
+   "sha256": "cfdf03c6445f45abfaf50f8c3d02e62d76824dcbcdea04e5f45bcba1e4eeb44f"
+  },
+  {
+   "path": "wh-laneJ/work/overlay/game/js/voice.js",
+   "size": 13549,
+   "sha256": "a8ecf7c6de952798d86e4f164c44b57124b10804b4e580020f04917ee8587d05"
+  },
+  {
+   "path": "wh-laneJ/work/overlay/test/menu-gate-j.test.mjs",
+   "size": 3480,
+   "sha256": "6e48df92940084e4d2a776fdcf6f25947db44967fa36a59deed57b1e3a1b95dd"
+  }
+ ],
+ "empty_dirs": [],
+ "reassemble": "cat part000 part001 ... > archive.zip; verify zip_sha256, then unzip"
+}

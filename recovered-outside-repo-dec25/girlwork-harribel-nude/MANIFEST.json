@@ -1,0 +1,96 @@
+{
+ "batch": "girlwork_harribel_nude",
+ "source": ".girlwork/harribel_nude",
+ "repo": "mhvnsnt/XXXSL",
+ "dest": "recovered-outside-repo-dec25/girlwork-harribel-nude",
+ "file_count": 4,
+ "original_bytes": 183779401,
+ "zip_bytes": 183058520,
+ "zip_sha256": "1656360b69a7745749e1a2ee556c462e86e18b35292a130906412dbd44508353",
+ "zip_compression": "deflate",
+ "parts": [
+  {
+   "name": "part000",
+   "size": 20000000,
+   "sha256": "bbf1d73915740a20255e79bf282dcb0a3902e5c36aa81a949db96dd0faca971c",
+   "blob_sha": "c2dd9d70e88cdf20d49e3b481f095b9a701476c4"
+  },
+  {
+   "name": "part001",
+   "size": 20000000,
+   "sha256": "5c71f8e16f9a11af4406b9406ce97934b1698acd33785cc66832895765783478",
+   "blob_sha": "f28c21e004c746e5973faf2947a75217daa18fc3"
+  },
+  {
+   "name": "part002",
+   "size": 20000000,
+   "sha256": "5163fecc2c7ef861c7ad4f16696b8388c8329a76445973099280d0210464a2a5",
+   "blob_sha": "4b4f29b8615fd4f4c24db37e3c753a0e105e5ed8"
+  },
+  {
+   "name": "part003",
+   "size": 20000000,
+   "sha256": "148317350eb43cb0ad6bc30aca066bdf38c4681b2459f1b3b7d7b06f31e539de",
+   "blob_sha": "d72e7ef41d8965bfa3581d65a19eba4fa2ff7d4d"
+  },
+  {
+   "name": "part004",
+   "size": 20000000,
+   "sha256": "d9aaafccde06c1454378fdafd8af7cf377bbe225cf84ff0c5508faeb32a7b82b",
+   "blob_sha": "702ab1526ad0db3a02773755e9e7bf9194227b05"
+  },
+  {
+   "name": "part005",
+   "size": 20000000,
+   "sha256": "3d255c3f9a834a22804fe7c7ed4190972f9cbb7880e90d633ac1e765d1086dbc",
+   "blob_sha": "42934dd1f667761c7dec040972c5625f817767f3"
+  },
+  {
+   "name": "part006",
+   "size": 20000000,
+   "sha256": "037ecda60ef5c50cb30f75c47f174b411fba71962416cdcabca30c45bc8b777f",
+   "blob_sha": "61d4501294fbe589332bf222a4c0c6fddbe5479e"
+  },
+  {
+   "name": "part007",
+   "size": 20000000,
+   "sha256": "8508ed4822698fbb4a4b70e0927a1f7a1b16c4afb03ed92feda58a059ec95a9d",
+   "blob_sha": "5c6cf94e3a0b962d358d9667dd2fac9b9388fafb"
+  },
+  {
+   "name": "part008",
+   "size": 20000000,
+   "sha256": "31aa898398d6f391efe0ce9f5c1adf18ed4cdef3553423f92509ed71dfab7e6c",
+   "blob_sha": "d2e59e0a3df3e078b1b2877f8320834636c1702c"
+  },
+  {
+   "name": "part009",
+   "size": 3058520,
+   "sha256": "dfc369dca55574ef86cf697f77cc25d2f1fc11d4333f71e1429436462e5987c3",
+   "blob_sha": "cbd487834db97fb3c825d53f28444d28db6198ed"
+  }
+ ],
+ "files": [
+  {
+   "path": ".girlwork/harribel_nude/harribel_src.blend",
+   "size": 183776171,
+   "sha256": "b53ccffde35047e6941d6a1e0b79f0157be118f1dcc065648e82fd27cf1f7f08"
+  },
+  {
+   "path": ".girlwork/harribel_nude/render.log",
+   "size": 281,
+   "sha256": "84eaa6d9e8406619d544a4ea61c88616fdc5e267a027e27a66bf443dc05e3e87"
+  },
+  {
+   "path": ".girlwork/harribel_nude/render_eevee.log",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": ".girlwork/harribel_nude/render_nude.py",
+   "size": 2949,
+   "sha256": "3dab98a0d6b725bf1bf205a291aaf30fad398a42c10c650c915944ec518f1c1f"
+  }
+ ],
+ "reassemble": "cat part000 part001 ... > archive.zip; verify zip_sha256; unzip"
+}

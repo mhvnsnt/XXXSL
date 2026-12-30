@@ -1,0 +1,760 @@
+{
+ "batch": "wh_laneg",
+ "source": "wh-laneG",
+ "repo": "mhvnsnt/XXXSL",
+ "dest": "recovered-outside-repo-dec25/wh-laneg",
+ "file_count": 145,
+ "original_bytes": 72273801,
+ "zip_bytes": 50711389,
+ "zip_sha256": "de6f7dfb3078b6b1583671935e1f8e2369c6bf32d21e6a8dc7c8c7047301dafb",
+ "zip_compression": "deflate",
+ "parts": [
+  {
+   "name": "part000",
+   "size": 20971520,
+   "sha256": "2925d35330a44271743f33d9f1d85b40a807ebca3ebe6768fbacec7c362f0a42",
+   "blob_sha": "741f72255eca63dccc076beebe45025a9bfc578f"
+  },
+  {
+   "name": "part001",
+   "size": 20971520,
+   "sha256": "55fd74e910a65954690e8b729d09afc6f60c42256c5134a3663e8c89ed523d26",
+   "blob_sha": "bdc4888e0e646c5a65537560d3f48cb6afdd7159"
+  },
+  {
+   "name": "part002",
+   "size": 8768349,
+   "sha256": "2223515dde43402cf948b9e8621801d41426cbe254fbb93d2c00323696025a60",
+   "blob_sha": "9cc457695d73676a69dd89ec34b91510067aef32"
+  }
+ ],
+ "files": [
+  {
+   "path": "wh-laneG/PR-BODY.md",
+   "size": 2697,
+   "sha256": "c609dd86029717c3a076774b728fb52919a8c45f313dc7580b45bf358fc3a2f5"
+  },
+  {
+   "path": "wh-laneG/work/audit-raw.json",
+   "size": 55114,
+   "sha256": "6c4b865c671338002e016b1373d6e3e9ad06130b800e2680155b880260b55826"
+  },
+  {
+   "path": "wh-laneG/work/audit.json",
+   "size": 48730,
+   "sha256": "372c3bd339218847be474a810063f0a5e6cb692dd2b92977f104befbb5e75b26"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-about-to-explode-01.wav",
+   "size": 846720,
+   "sha256": "957969c560062e8c5086bdd5c4c1bb1bcc36a26e63ae491d3a35abcbd99bb5d8"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-aggressive-laugh-01.wav",
+   "size": 677376,
+   "sha256": "c103afcd85989eb1c86df17970c706f6d96a434a963309a04432ba82354f5297"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-amazing-01.wav",
+   "size": 451584,
+   "sha256": "2f5da14d2fb8f06f54d1ea11a39d2ed2ab104ecb510869a65c9c488a343b0ac8"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-annihilated-01.wav",
+   "size": 508032,
+   "sha256": "33b3f1adef286464b5990d345b63d70618ae8bbe5d9c5def7a58ab500ff19440"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-art-of-war-01.wav",
+   "size": 790272,
+   "sha256": "bde601bbf868e88b387cfefb4060ea6ff2e089877453dd382746d0104cecd51e"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-aw-shit-01.wav",
+   "size": 564480,
+   "sha256": "b62e34ed5c7e5c836f8f50d7f0c63f9df29882e0aaad20388339a27554e2d561"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-banger-01.wav",
+   "size": 338688,
+   "sha256": "1ee5f8a4e723b73133bad11cf253fd7884363da1896fc5a79f075a1a2abd461e"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-beautiful-combo-01.wav",
+   "size": 677376,
+   "sha256": "e14604b2dcc1bc742fc308af3106ade40e9b03ad3c53afd9e4fb50fd37dd77f5"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-best-fight-ever-seen-01.wav",
+   "size": 677376,
+   "sha256": "9c9c3fa873f43ccfcb3a4e78b5dd54be74aa74e7f7e0d4474fbf1c41f916d269"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-bury-them-01.wav",
+   "size": 395136,
+   "sha256": "f944e46fde3f590f9494628eadb1262258038e3a37bb6d179dafbabbbfc8463c"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-calm-before-the-storm-01.wav",
+   "size": 620928,
+   "sha256": "c18afc347815be3314d071a482e259d91f563eed0d004a4fc52f366f192e6f66"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-calm-before-the-thunder-01.wav",
+   "size": 959616,
+   "sha256": "4a63725dd8f2e18e6606777094c6490695ebd91fb8ba9463902fee6f352991fa"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-conclude-this-01.wav",
+   "size": 564480,
+   "sha256": "3fce6536fb2d3c16ee60ca7c1c7c90073c4daafb86647decefd8da404138f035"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-continue-01.wav",
+   "size": 395136,
+   "sha256": "1fc35b5affdd77e389e7ad3361404297caa12fda21cfd044038e5754ead3d185"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-continue-count-01.wav",
+   "size": 3612672,
+   "sha256": "19c2086fca7f59e25e0735892cc9d44e035ffdf80cba479e8d1a4b290d3e86d4"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-critical-01.wav",
+   "size": 508032,
+   "sha256": "757847a3115e9509bf2e6d297e678d5255908d6a24055969aed86b74577fbc64"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-destroy-them-01.wav",
+   "size": 677376,
+   "sha256": "5f05c352a06544f56814bcab36ec73d6dbef693acde6a7712326b6c7967799cc"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-devastating-01.wav",
+   "size": 508032,
+   "sha256": "10b3673830a326210e226be5f38d6b6cfd053bb056c58af2e7c87ed302dea462"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-didnt-see-that-coming-01.wav",
+   "size": 620928,
+   "sha256": "9d4d45f0542ee78c2cb21f0c4ef4f042ec6202d3d151faf219334938a030e5e3"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-die-alone-01.wav",
+   "size": 508032,
+   "sha256": "ccf9aab31c6d562b3ae89b3dfff4875ff47b4be7d998654b372a2b588c4161da"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-die-with-me-01.wav",
+   "size": 564480,
+   "sha256": "1766fe6d12b3f7d51a476489e1d9229c50be65dbf971a0ccac0f923c9c98e41b"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-do-it-01.wav",
+   "size": 451584,
+   "sha256": "23709d2b71dd1d3b9aa7c873589a3a136f1267acd1283a10173dce7c5853b7a1"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-dont-stop-now-01.wav",
+   "size": 564480,
+   "sha256": "8508deeeb12e6c1c48e4a0333cbd394945db8b32926a3bea8075b0bdd1757d60"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-double-kill-01.wav",
+   "size": 451584,
+   "sha256": "bffb663d95242afa19ff14f52ac666823aed0b66bfb13e94b014ea1ce8e3e0e3"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-end-them-01.wav",
+   "size": 564480,
+   "sha256": "c24f09a5165c9a9278ae96f57fadb2d9b0ca231e96dbe9caa51fbb9f3266a5a9"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-end-this-01.wav",
+   "size": 451584,
+   "sha256": "093cf402c1d47715644945dcc5b2648b74a8a3e23bd3e1018100937b36d74377"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-fight-01.wav",
+   "size": 395136,
+   "sha256": "f79706391817602c967a6f374885334cabee9dcb306f131857f76c4d84ae9c85"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-fight-of-the-century-01.wav",
+   "size": 620928,
+   "sha256": "7f2bd4b107c4efe615da6919a1a813f5d809b082b5bf1d0261c41700ea7bf8e3"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-fight-of-the-millennia-01.wav",
+   "size": 677376,
+   "sha256": "df2eec9259f0c0459c67eaa341118cb7b942867c25b98e6534418727f5abd0f4"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-flawless-01.wav",
+   "size": 564480,
+   "sha256": "739f2a8d3503b330fd54fd0ae0c82ac09868375c183326722a7872543d5ae249"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-get-them-01.wav",
+   "size": 395136,
+   "sha256": "c88631f0cfcd32692c7d6149c60b6e384a3dbffd508c210709de0fe9a5287f0a"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-get-them-02.wav",
+   "size": 564480,
+   "sha256": "74260bef19115f8bc7346f15c85fdd094111e3910884b916bd5cb5664dd237a0"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-gettin-groovy-01.wav",
+   "size": 677376,
+   "sha256": "c77d081de9957c8ba9024f634979b56db5b44f3b61c0f9126e0c62602c0719e7"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-go-for-broke-01.wav",
+   "size": 677376,
+   "sha256": "f5b53b5dc68a00cffad5e95a4be5a8773f25479f835a5dbe197a7fd9004c3391"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-growl-01.wav",
+   "size": 564480,
+   "sha256": "453561e9203d418ca6995635f23b9911cccc6811f8c3f66e54e1932e39fc4ce7"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-growl-02.wav",
+   "size": 508032,
+   "sha256": "2181b71c1a8d04ebc781d2c23cc802dce88d3a8a515974e5d5c71ba49d8f88c6"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-growl-03.wav",
+   "size": 620928,
+   "sha256": "d2144311b4799f7da9fcf58b0ef48efb82d26d1e53f068420825a72a89e23c9f"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-have-what-it-takes-01.wav",
+   "size": 903168,
+   "sha256": "ab3665ff823df065ea8b6bec6a03882aa7edc4a15f8a1941963af6d68e8d1a0a"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-have-what-it-takes-02.wav",
+   "size": 733824,
+   "sha256": "868f8e56be0b02b0c1d4bf34f230145f4c2367a973699245342932ad404f9e39"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-have-what-it-takes-03.wav",
+   "size": 564480,
+   "sha256": "2c6edb241945e3cd4b622edfeaf86a2897bf9f1c80bbeea7cd52b0bbacd82a6d"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-heart-beating-01.wav",
+   "size": 846720,
+   "sha256": "28af4aac1de24a0e4d967d2e9ca45042bd701849e1e1a3f4e90e06dd22f5d426"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-here-they-come-01.wav",
+   "size": 508032,
+   "sha256": "aa042fb68275f153e7d829a50a82e1539e957eb259925b79a173e39cf5c15cb6"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-hes-gonna-give-up-01.wav",
+   "size": 790272,
+   "sha256": "a6869c4cf95f6024cd44580ed3d028af0bc8d6e60ae77c60de5143baf474588a"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-holy-fuck-01.wav",
+   "size": 508032,
+   "sha256": "65c4cc4d0ec036f1dadeb7a046caf4f4dd3c6fa50b3d8c1d575d37f4025ca4eb"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-holy-shit-01.wav",
+   "size": 564480,
+   "sha256": "a25589867477705ad49069a603bf55a8bc41a9d035a26560ebd54d2c960f16c1"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-holy-shit-02.wav",
+   "size": 564480,
+   "sha256": "0b06c2f687ef9980b9f8ed92ca60516a953886363e770f9a465a8123ab099941"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-hurry-01.wav",
+   "size": 508032,
+   "sha256": "cf90c0ff59b74d1b9123892004cbfe58a5b8e7469b0d1043a1a2b06394728327"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-its-over-01.wav",
+   "size": 451584,
+   "sha256": "fedea188a9fc6f9aaceda67043b21375e019a9129e84fe9885f91065db40ab70"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-its-over-02.wav",
+   "size": 564480,
+   "sha256": "50e1764162647f76230d6b7d89493ede811594b73524cef25f7390f1d8330d0a"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-its-over-03.wav",
+   "size": 508032,
+   "sha256": "a9246c9a5bdb7d347c63dfe58ef9de06afddb1b3da1e80c29ddb644d5f3ecdf8"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-keep-fighting-01.wav",
+   "size": 733824,
+   "sha256": "0908a09bc7650b76508c27761d6d09870ac9e7518e9a3a7e4c877ebe28387292"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-keep-swinging-01.wav",
+   "size": 564480,
+   "sha256": "05c1592c21e4281e3071ac2f8624156e82a07671f3a3230ec9878f947ebb0453"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-kill-him-01.wav",
+   "size": 564480,
+   "sha256": "d8558dd69c95091f80bac2c2397ae29f36f0269d40ab20190c10f0508b29731c"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-kill-them-01.wav",
+   "size": 508032,
+   "sha256": "5999a4fe8dd09bbc7d8bb21b4a9818e4758d1cd36582abbaada1f0479e1f15d5"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-kill-them-both-01.wav",
+   "size": 564480,
+   "sha256": "c7cc6b749c2168f04e905c549b69731b0368be7450cd204ff117f29a585b079d"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-killer-01.wav",
+   "size": 338688,
+   "sha256": "8e7c0d24b00ae0a71c32995a34d4b607bb20fb1537d16b4197dfa0416225e406"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-killshot-01.wav",
+   "size": 451584,
+   "sha256": "c1a2e748b73e557e029239423192c23a4a637873e17e4a4b836096857692ee28"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-ko-01.wav",
+   "size": 564480,
+   "sha256": "6edba18b4129fb714b607431f1e5872ee2b5c85644145d31383adba54f3f0240"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-live-and-let-die-01.wav",
+   "size": 564480,
+   "sha256": "79663a460ca208e23c9d8dac72fab90d5ec5b75a76852a8e881222d62af1e596"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-live-and-let-die-fight-01.wav",
+   "size": 846720,
+   "sha256": "732f1a4db3ef0e3c9b605b422ece308c769503760144f51f133c8effa5dfb685"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-look-at-their-faces-01.wav",
+   "size": 733824,
+   "sha256": "d3ecf0f284a25c06baba7a84f0ad537711e584bbe52ffdfe7cc5967bd6271da7"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-making-a-comeback-01.wav",
+   "size": 620928,
+   "sha256": "7e4116d632b2471162944478aa9eec0d340edc4840c41e8fb88b3e79e7e5d264"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-match-to-remember-01.wav",
+   "size": 1185408,
+   "sha256": "2feefdc550e389b97c93a2e3ce74152dc90bd20b26c6278bd860d38b9d0df647"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-moneys-right-01.wav",
+   "size": 790272,
+   "sha256": "2074e9a9f73869756f1e223966362e0bd1b53cf7b341e15af2a97439f8db1035"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-oh-damn-01.wav",
+   "size": 395136,
+   "sha256": "cc7271bb3024c20d3d32126d17c565c831aceaaaa04ce857dcf98acefc9c982e"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-oh-damn-02.wav",
+   "size": 620928,
+   "sha256": "abba0c54ae9f1589ea0d9226c4355459082ca9ec42035a8c068cb8314f89b240"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-oh-my-god-01.wav",
+   "size": 620928,
+   "sha256": "7579bf7f6ca08a388e975145d48a966e72896390347c41ae0b5566f6c1b6b1c2"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-pay-the-price-01.wav",
+   "size": 620928,
+   "sha256": "67c969683db884b66ff9e5968cc34939bcf101d3e0450a532ed79740b7df9560"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-perfect-01.wav",
+   "size": 451584,
+   "sha256": "b4e4a7e5211c6b1c8d6fdfe664d916a8e65a4ce36e043287a43ba3af28c4acd0"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-perfect-02.wav",
+   "size": 620928,
+   "sha256": "fa890081ce405e878905e23442ff588c8a57668821d6fd2ab993d6bb2edf73e4"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-phenomenal-01.wav",
+   "size": 564480,
+   "sha256": "8270c0a77de19a297864d12f5010ea4690fcc8269610149eab409e43a047e92d"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-quick-strike-question-01.wav",
+   "size": 395136,
+   "sha256": "0d9c4311619b67b20691157d50445428953ff19ed20fca812bf55ebc059153d4"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-quick-strike-question-02.wav",
+   "size": 451584,
+   "sha256": "31d36e2a50cb81fa32f74cc7e0aa742ce4acc17cd7eaaf923db3ecc3bbf958eb"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-quick-strike-question-03.wav",
+   "size": 395136,
+   "sha256": "02a8c2e1234de0c496bb20249b21403fc33867f5be19aa6eb169cad3b93411a8"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-round-1-01.wav",
+   "size": 451584,
+   "sha256": "e50060b7e7d703b033290f3d1ef13449af103184c18899ebe6a2d54595c9efd3"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-round-2-01.wav",
+   "size": 508032,
+   "sha256": "ffd85bb11f9c3f7a262b694fa09a237b9fd6accb35d16cd16c44bd1584724a85"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-round-3-01.wav",
+   "size": 508032,
+   "sha256": "4a16a9807f517ec95bd4e4d5d5d6d9f28a720f6a48fa45cae5221c7ffcbdeee7"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-round-4-01.wav",
+   "size": 677376,
+   "sha256": "b1fb3754b2fa7413695361cd6c2ea3491723fab079885770d5ee241fbcc439d1"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-round-5-01.wav",
+   "size": 508032,
+   "sha256": "742e646104289d2c1b6957c28a89d3bf7053451053e2c80905e7d1bd7658f8e5"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-round-laugh-01.wav",
+   "size": 677376,
+   "sha256": "d92690768a9f73f8635c1d3dd6d6c5f34dcd5c68ac25cdeaf48b4cf70f58e068"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-secret-maneuver-01.wav",
+   "size": 1016064,
+   "sha256": "ddf7d059cd31b18facb1ec291b31b29b1a2389b43d8d2e41a7a629eb09cba855"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-six-feet-under-01.wav",
+   "size": 564480,
+   "sha256": "3c47779e8922e6b2e91d9801f176eb01fe94958142ff6c0e52e3130e588eb787"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-sneaky-surprise-01.wav",
+   "size": 620928,
+   "sha256": "1567d516ca10b7196e358a9b05a3d2c473d91b26d000731e1e327f9aea7f56ef"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-stop-him-01.wav",
+   "size": 451584,
+   "sha256": "bd8e2449b7196eb2d650240523aa1085a63001bd4ca571374cdf98c36b062411"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-sudden-death-01.wav",
+   "size": 564480,
+   "sha256": "bb9487dadc14e9ef9716202ebed8c2f25b7f220b3d4b497e10f4a49e6c72214c"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-take-him-to-the-grave-01.wav",
+   "size": 508032,
+   "sha256": "576620c016242b0d140586e5cfdc3bb72b59a7545316862756b515d09fda9209"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-theyre-dead-01.wav",
+   "size": 508032,
+   "sha256": "c9c77c595665ba3958a8af6a2694ec327bfefdacbbe29dbfa77f1e953ad6a5cf"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-times-running-out-whisper-01.wav",
+   "size": 846720,
+   "sha256": "53ba26cc5f1c846cc5b44031a380282342f2e9b7f4aa0203a46ebd11888da84d"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-times-up-01.wav",
+   "size": 508032,
+   "sha256": "c547db3d1c73b3a597eca5f89111eaa698d2ed1b357e93ac8c81108729594d34"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-to-be-alive-01.wav",
+   "size": 846720,
+   "sha256": "5497ac7b5502ef1edb6ca93c8f16a74b94e0ae12566b144c712eb5721e33715e"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-unstoppable-01.wav",
+   "size": 564480,
+   "sha256": "8edf3d233d2b66d0202895fa2e08836ccfb2158cdb9842ead965aff49dff1ba0"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-violent-laughter-01.wav",
+   "size": 790272,
+   "sha256": "d5b580f1dd316e63782152c6bdf3be1e631f82498f321db95feb786beac25ce1"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-western-heart-title-01.wav",
+   "size": 733824,
+   "sha256": "42503548596b9fd63b137f5e1b940ab28934440da80f4b9b53a4c6f6e85bb9a9"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-winner-01.wav",
+   "size": 451584,
+   "sha256": "2cd78c5628ae953b39c8a00b7e413f1c61ac8fac012963464735bdf978ebc3ec"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-wonderful-01.wav",
+   "size": 733824,
+   "sha256": "9abc42742c5d95a9bb26034e9530cbb49ce31a12598cdc07f134feef340b4e18"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-yesss-01.wav",
+   "size": 508032,
+   "sha256": "3769fd10b968cf4b19f4ececb6c9ad68ad9a6efd4df84f22967c12519649a9de"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-you-lose-01.wav",
+   "size": 508032,
+   "sha256": "65132484d633ea94c690b7863cbb87b13217fdfcb339a14dfe1e8e83eeb9f4e1"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-you-lose-02.wav",
+   "size": 620928,
+   "sha256": "39e4a88e8643f6d0b9eca85fd8ba368b62d8e989cda7dc0806ab9f3ff3ced959"
+  },
+  {
+   "path": "wh-laneG/work/clips/announcer-you-win-01.wav",
+   "size": 564480,
+   "sha256": "f8df8bdbf2629d84a2bb2c4af0b39b74ff3875c93ce79c56c2c88f0f30b0efde"
+  },
+  {
+   "path": "wh-laneG/work/commits.json",
+   "size": 16268,
+   "sha256": "35ce4253415166d51a303cb9a809265316f86011b4406c977812e7ec933ce2a8"
+  },
+  {
+   "path": "wh-laneG/work/concat-index.json",
+   "size": 9775,
+   "sha256": "e6d9385fe6d3cc7b4d831bef9a50c55672a1e73cd49b3189e3750fa79378bab4"
+  },
+  {
+   "path": "wh-laneG/work/concat-words.json",
+   "size": 20205,
+   "sha256": "bc447909c4416cb2e3e40c63a0c96ec5da0c36581ee445e197ee6a86c182d250"
+  },
+  {
+   "path": "wh-laneG/work/concat_transcribe.py",
+   "size": 1647,
+   "sha256": "8d32d267634bf7e7f7e9eac9554986d8617867122a5de898d9dd13b5579f9bda"
+  },
+  {
+   "path": "wh-laneG/work/download.log",
+   "size": 3394,
+   "sha256": "eeeb53af3713e6579cbe8a9f7151e44f8192df7e6d553b9ac32e24ae5adccdd8"
+  },
+  {
+   "path": "wh-laneG/work/download.py",
+   "size": 1116,
+   "sha256": "74a1ea61fd29cd8ee452e92f6f8585dde0f0e1ed94909a886694faafbf6706ec"
+  },
+  {
+   "path": "wh-laneG/work/ghwalk.py",
+   "size": 720,
+   "sha256": "62752b152f882d06767e13139ad40bf8f325fc1b669ee128a9395a1aa42a8262"
+  },
+  {
+   "path": "wh-laneG/work/level1.txt",
+   "size": 1272,
+   "sha256": "a5c5901cb19ebb39d984f105239cfad45954a666cc1ebf9770ae7e0942411e7a"
+  },
+  {
+   "path": "wh-laneG/work/level1b.txt",
+   "size": 11386,
+   "sha256": "c9b5313ba935f1f9ed66fa544360816c5b636498ed86b8dedad8e335a74f77a3"
+  },
+  {
+   "path": "wh-laneG/work/level2.txt",
+   "size": 9238,
+   "sha256": "144991ac05955c57ab512f30efb663e2cb72b28f747d90782981f1b4c8aa0873"
+  },
+  {
+   "path": "wh-laneG/work/prs.json",
+   "size": 225501,
+   "sha256": "a270263e5a4c06d8e798f1f9452e20c772c2436e1719c8227720b87b6da40d79"
+  },
+  {
+   "path": "wh-laneG/work/repo-announcer.txt",
+   "size": 3096,
+   "sha256": "a20b3ff7fbbc969f35d38f8d846a9823af8b47feb4b8237925da031759089845"
+  },
+  {
+   "path": "wh-laneG/work/root.txt",
+   "size": 1216,
+   "sha256": "ad32e851a667988d4ef1b09ffbc02f5748225c5cbac51bfe20018a90879f4f6e"
+  },
+  {
+   "path": "wh-laneG/work/stage_manifest.py",
+   "size": 3504,
+   "sha256": "fa37aa3fb821df18354a0dcc1bc764f42ed0140e50fba91372108bcde0bf3a6f"
+  },
+  {
+   "path": "wh-laneG/work/suspect/announcer-banger-01.wav",
+   "size": 338688,
+   "sha256": "1ee5f8a4e723b73133bad11cf253fd7884363da1896fc5a79f075a1a2abd461e"
+  },
+  {
+   "path": "wh-laneG/work/suspect/announcer-beautiful-combo-01.wav",
+   "size": 677376,
+   "sha256": "e14604b2dcc1bc742fc308af3106ade40e9b03ad3c53afd9e4fb50fd37dd77f5"
+  },
+  {
+   "path": "wh-laneG/work/suspect/announcer-flawless-01.wav",
+   "size": 564480,
+   "sha256": "739f2a8d3503b330fd54fd0ae0c82ac09868375c183326722a7872543d5ae249"
+  },
+  {
+   "path": "wh-laneG/work/suspect/announcer-gettin-groovy-01.wav",
+   "size": 677376,
+   "sha256": "c77d081de9957c8ba9024f634979b56db5b44f3b61c0f9126e0c62602c0719e7"
+  },
+  {
+   "path": "wh-laneG/work/suspect/announcer-hurry-01.wav",
+   "size": 508032,
+   "sha256": "cf90c0ff59b74d1b9123892004cbfe58a5b8e7469b0d1043a1a2b06394728327"
+  },
+  {
+   "path": "wh-laneG/work/suspect/announcer-killshot-01.wav",
+   "size": 451584,
+   "sha256": "c1a2e748b73e557e029239423192c23a4a637873e17e4a4b836096857692ee28"
+  },
+  {
+   "path": "wh-laneG/work/suspect/announcer-ko-01.wav",
+   "size": 564480,
+   "sha256": "6edba18b4129fb714b607431f1e5872ee2b5c85644145d31383adba54f3f0240"
+  },
+  {
+   "path": "wh-laneG/work/suspect/announcer-pay-the-price-01.wav",
+   "size": 620928,
+   "sha256": "67c969683db884b66ff9e5968cc34939bcf101d3e0450a532ed79740b7df9560"
+  },
+  {
+   "path": "wh-laneG/work/suspect/announcer-phenomenal-01.wav",
+   "size": 564480,
+   "sha256": "8270c0a77de19a297864d12f5010ea4690fcc8269610149eab409e43a047e92d"
+  },
+  {
+   "path": "wh-laneG/work/suspect/announcer-secret-maneuver-01.wav",
+   "size": 1016064,
+   "sha256": "ddf7d059cd31b18facb1ec291b31b29b1a2389b43d8d2e41a7a629eb09cba855"
+  },
+  {
+   "path": "wh-laneG/work/suspect/announcer-stop-him-01.wav",
+   "size": 451584,
+   "sha256": "bd8e2449b7196eb2d650240523aa1085a63001bd4ca571374cdf98c36b062411"
+  },
+  {
+   "path": "wh-laneG/work/suspect/announcer-sudden-death-01.wav",
+   "size": 564480,
+   "sha256": "bb9487dadc14e9ef9716202ebed8c2f25b7f220b3d4b497e10f4a49e6c72214c"
+  },
+  {
+   "path": "wh-laneG/work/suspect/announcer-unstoppable-01.wav",
+   "size": 564480,
+   "sha256": "8edf3d233d2b66d0202895fa2e08836ccfb2158cdb9842ead965aff49dff1ba0"
+  },
+  {
+   "path": "wh-laneG/work/suspect/announcer-western-heart-title-01.wav",
+   "size": 733824,
+   "sha256": "42503548596b9fd63b137f5e1b940ab28934440da80f4b9b53a4c6f6e85bb9a9"
+  },
+  {
+   "path": "wh-laneG/work/suspect/announcer-winner-01.wav",
+   "size": 451584,
+   "sha256": "2cd78c5628ae953b39c8a00b7e413f1c61ac8fac012963464735bdf978ebc3ec"
+  },
+  {
+   "path": "wh-laneG/work/suspect/announcer-you-win-01.wav",
+   "size": 564480,
+   "sha256": "f8df8bdbf2629d84a2bb2c4af0b39b74ff3875c93ce79c56c2c88f0f30b0efde"
+  },
+  {
+   "path": "wh-laneG/work/suspect-index.json",
+   "size": 1519,
+   "sha256": "776a22bf94f0cd05443c90b971d50e33bca719273b1fe289bca1e21b640a3fbc"
+  },
+  {
+   "path": "wh-laneG/work/suspect-words.json",
+   "size": 2498,
+   "sha256": "7b0cbfe4346d51723cd4f62147aeac891ff464f21197cce9655893317724f921"
+  },
+  {
+   "path": "wh-laneG/work/suspect_transcribe.py",
+   "size": 1650,
+   "sha256": "69c87c795a6a9f5287db10e548617a2d3d0c9a79b5acca005100f14ae3af1759"
+  },
+  {
+   "path": "wh-laneG/work/test-wav.json",
+   "size": 828292,
+   "sha256": "324496541aa6e8f5f5cbe5d365598a2437d4c89c9a600eb96207544616be7921"
+  },
+  {
+   "path": "wh-laneG/work/tracklist-raw.json",
+   "size": 19880,
+   "sha256": "33d1991e2f88a90be02899bab35b16b515e6af5bd3ece8874a32ed0d2bcce546"
+  },
+  {
+   "path": "wh-laneG/work/tracklist.md",
+   "size": 19324,
+   "sha256": "49d566da1b5b52824ff2df962bc10d12fd1e2ca081536a7d9d4fe3ddccd500fc"
+  },
+  {
+   "path": "wh-laneG/work/transcribe.py",
+   "size": 1026,
+   "sha256": "0e567219bbb7b9edd691cd6e1928c82fb79e411798a8ca2b69bb1b2ae15572f4"
+  },
+  {
+   "path": "wh-laneG/work/transcripts-99.txt",
+   "size": 926,
+   "sha256": "4c1377cfd7cf62960996c52b8f0bbcef50761ec9d50bec7384d22debc042ff48"
+  },
+  {
+   "path": "wh-laneG/work/transcripts-concat.json",
+   "size": 5252,
+   "sha256": "0e53fbd744c8350f1cc185c9b7fdaa2bdd011d1e890610888efa4a8b33b85049"
+  },
+  {
+   "path": "wh-laneG/work/transcripts-concat.txt",
+   "size": 4780,
+   "sha256": "2f237b41db1734210591ad3197e050d536865aa1d4e1c34e8d2d7af591b4ac8d"
+  },
+  {
+   "path": "wh-laneG/work/transcripts-local10.json",
+   "size": 4525,
+   "sha256": "61510fbf487501027fe7a887eed5690c44b9276cf67163865a3202d0dcba9c33"
+  },
+  {
+   "path": "wh-laneG/work/transcripts-suspect.json",
+   "size": 778,
+   "sha256": "b676603e7358992359fecdfe60f50128f05016abbb9e1c83da3b51b1118d46d1"
+  },
+  {
+   "path": "wh-laneG/work/voices.txt",
+   "size": 13336,
+   "sha256": "7d59bc2018095c2b363f2854fb86722663876f09fefe5da7b4b7b94130b2aa0f"
+  }
+ ],
+ "empty_dirs": [],
+ "reassemble": "cat part000 part001 ... > archive.zip; verify zip_sha256, then unzip"
+}

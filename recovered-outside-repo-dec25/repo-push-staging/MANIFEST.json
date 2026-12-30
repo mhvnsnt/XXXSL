@@ -1,0 +1,73 @@
+{
+  "batch": "repo_push_staging",
+  "repo": "mhvnsnt/XXXSL",
+  "repo_path": "recovered-outside-repo-dec25/repo-push-staging",
+  "count": 11,
+  "original_bytes": 22357572,
+  "zip_bytes": 2011334,
+  "zip_sha256": "2240d25964bcd8302afc9b328b53cf4cb77264e869590b39c092f8f749f08e07",
+  "entries": [
+    {
+      "path": "repo-push-staging-20261220-evening/BATCHES-XXXSL.csv",
+      "size": 9717492,
+      "sha256": "4ee8fd5063bec2927bcaffde6c9d46844e4715152fb262d0e56a8ef0dc42435b"
+    },
+    {
+      "path": "repo-push-staging-20261220-evening/BATCHES-bannon.csv",
+      "size": 152029,
+      "sha256": "02db19bb139ba36db212f543d3b382cf659ef00fbe817480155cdc4224dba93c"
+    },
+    {
+      "path": "repo-push-staging-20261220-evening/BATCHES-breakbones.csv",
+      "size": 13085,
+      "sha256": "aaa30d251c2123a81cd4248e63740de87e789d4b448651e974663c4ac7ada084"
+    },
+    {
+      "path": "repo-push-staging-20261220-evening/BATCHES-cape-jones.csv",
+      "size": 3156665,
+      "sha256": "4aab23be8bc0be101acabfcce77f6a292242591234275f36305b38d61bd6ad7e"
+    },
+    {
+      "path": "repo-push-staging-20261220-evening/BATCHES-combat-rpg.csv",
+      "size": 96385,
+      "sha256": "21dcb4d4e2216804d0841d5adf22f8e9113cdf29323043eaa2ba210aacf7ed5d"
+    },
+    {
+      "path": "repo-push-staging-20261220-evening/BATCHES-m-endorphin.csv",
+      "size": 249544,
+      "sha256": "0cd097c82a29aece1c14847aea6b4e3141411da2387ec4026f2b3656c28b336e"
+    },
+    {
+      "path": "repo-push-staging-20261220-evening/BATCHES-tools-agents-proactivity.csv",
+      "size": 8845087,
+      "sha256": "e2b25c98168c8f77f2b97fb66d0c0e9f420f1c290dd3d5cabfe54dbe0575fd5f"
+    },
+    {
+      "path": "repo-push-staging-20261220-evening/BATCHES-western-dream.csv",
+      "size": 122793,
+      "sha256": "5fc8d404b936fc5c748ed52de50b660b0a397a90a9f7b8a6cbcf9a443124fdce"
+    },
+    {
+      "path": "repo-push-staging-20261220-evening/HOME-DOCS-private-only.csv",
+      "size": 584,
+      "sha256": "d601ee8e145ca1b7cd7cba9fb767e86a6590f6ec743fa2760cbc1736d2419117"
+    },
+    {
+      "path": "repo-push-staging-20261220-evening/README-HANDOFF-evening.md",
+      "size": 2455,
+      "sha256": "638e4299629385d7093ea8da526178588acacd5c486d83783b9b491034160ac1"
+    },
+    {
+      "path": "repo-push-staging-20261220-evening/summary.json",
+      "size": 1453,
+      "sha256": "a641657aaca7f1f11fa856e9c5faa383a0e679a042b96f179963fe037e30423e"
+    }
+  ],
+  "parts": [
+    "repo-push-staging.zip.part000"
+  ],
+  "part_sizes": [
+    2011334
+  ],
+  "reassemble": "cat repo-push-staging.zip.part* > repo-push-staging.zip ; unzip"
+}

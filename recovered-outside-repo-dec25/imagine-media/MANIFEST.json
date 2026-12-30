@@ -1,0 +1,98 @@
+{
+ "batch": "imagine_media",
+ "source": "imagine_media",
+ "repo": "mhvnsnt/XXXSL",
+ "dest": "recovered-outside-repo-dec25/imagine-media",
+ "file_count": 15,
+ "original_bytes": 1155213,
+ "zip_bytes": 825058,
+ "zip_sha256": "8c984a45b3f4732121cbbb8212492d1e7a9797960c6938fa4543a617d4388a62",
+ "zip_compression": "deflate",
+ "parts": [
+  {
+   "name": "part000",
+   "size": 825058,
+   "sha256": "8c984a45b3f4732121cbbb8212492d1e7a9797960c6938fa4543a617d4388a62",
+   "blob_sha": "7625f1f8081c4c07677f4d7e8dc86675b5fd0e78"
+  }
+ ],
+ "files": [
+  {
+   "path": "imagine_media/media-generation-last-upload-handles.json",
+   "size": 47,
+   "sha256": "19978e2f5c11f07b299b4e25c5e90e1709a4e523eea3108b8d560bdf6135b738"
+  },
+  {
+   "path": "imagine_media/media-generation-make-the-little-yellow-round-s-0-ca731617-f7db-4e67-a0d8-fd7569b769b0.webp",
+   "size": 200462,
+   "sha256": "b2916df81da6e1afa8f8fc975150ebb1b26f35e612a8d71ea3c7d19ba3eb9a36"
+  },
+  {
+   "path": "imagine_media/media-generation-make-the-little-yellow-round-studs-on-th-1796482252.json",
+   "size": 631,
+   "sha256": "71a6e004bc41274d6dbfccfb99d6abee2610fb7c6233c6497719453fbdddeb22"
+  },
+  {
+   "path": "imagine_media/media-generation-make-the-whit-part-of-her-shir-0-a8fc0d54-a501-482d-aad7-0901388a1e73.webp",
+   "size": 114370,
+   "sha256": "32f261d7c1a44f09bfdc6f879a7dbb2df6c28f1cfe4bf4496abb6701ab51d227"
+  },
+  {
+   "path": "imagine_media/media-generation-make-the-whit-part-of-her-shirt-and-jack-1796481632.json",
+   "size": 631,
+   "sha256": "dacef210ae6b1958a0c5f925c8fac9eacb3cc4035a4ac4b701b5aac1b48dfaf7"
+  },
+  {
+   "path": "imagine_media/media-generation-make-the-white-parts-of-her-ou-0-0042d8c5-7eba-423e-bb0a-27f2ba2391fa.webp",
+   "size": 142296,
+   "sha256": "edcc51e91e70e8ba84aa452bfb600bc559838298629c5ea02f12182f663f973c"
+  },
+  {
+   "path": "imagine_media/media-generation-make-the-white-parts-of-her-outfit-and-b-1796481943.json",
+   "size": 632,
+   "sha256": "d20cfe62413dbae1cb1195458bf88ed576a11d541eae8b6bb6e1bdafd0f4e483"
+  },
+  {
+   "path": "imagine_media/media-generation-now-make-her-eyelashes-black-0-f4c024e3-49d6-4d65-a729-c69ab85703ba.webp",
+   "size": 170080,
+   "sha256": "96ad267ccd5b0ccb27e6445b62631834df2e677083e4b945473c76b89a3221b4"
+  },
+  {
+   "path": "imagine_media/media-generation-now-make-her-eyelashes-black-1796481856.json",
+   "size": 632,
+   "sha256": "0166d424086640e43f9b0c4e53413a0ff888eadaf864a38a46560eaf7dac5531"
+  },
+  {
+   "path": "imagine_media/media-generation-now-make-the-yellow-pars-white-0-45702a7e-b45a-44ca-9521-44d66e890b5c.webp",
+   "size": 141270,
+   "sha256": "0a407e0c28f25dd56515ae7aa85f9013a03496b26a5102f98d771f008be666e5"
+  },
+  {
+   "path": "imagine_media/media-generation-now-make-the-yellow-pars-white-of-her-ey-1796481762.json",
+   "size": 631,
+   "sha256": "c2fe4fd65354caba8033f53c13ac456560c163a96903221e3c728191cfde09ed"
+  },
+  {
+   "path": "imagine_media/media-generation-recolor-only-the-yellow-color-0-62c38ccf-4e22-4ee4-b705-73a7f453a4f1.webp",
+   "size": 199576,
+   "sha256": "36e9197a0359075c7e4b9a0fe5d792fe537d135a5c9add457a4fb01216e0df94"
+  },
+  {
+   "path": "imagine_media/media-generation-recolor-only-the-yellow-color-of-the-two-1796482342.json",
+   "size": 631,
+   "sha256": "30d4106d05ae51f21b04a1fd46fd0dd1840537fe45753bc211f3769fedd06cff"
+  },
+  {
+   "path": "imagine_media/media-generation-the-big-blade-can-be-metallic-0-5c8ea470-af43-4c75-a7f7-96b2067b54ba.webp",
+   "size": 182694,
+   "sha256": "1e881ec446797620dc9d0f80cfe0e4ad29198725b282d90a98ad6160cdcc9def"
+  },
+  {
+   "path": "imagine_media/media-generation-the-big-blade-can-be-metallic-irradeacen-1796482072.json",
+   "size": 630,
+   "sha256": "7f2e0b6ea9bce509c65d967a37c6d75deffd8667a72fee1439e9f634c8fc5b22"
+  }
+ ],
+ "empty_dirs": [],
+ "reassemble": "cat part000 part001 ... > archive.zip; verify zip_sha256, then unzip"
+}

@@ -1,0 +1,93 @@
+{
+ "batch": "wh_lanee",
+ "source": "wh-laneE",
+ "repo": "mhvnsnt/XXXSL",
+ "dest": "recovered-outside-repo-dec25/wh-lanee",
+ "file_count": 14,
+ "original_bytes": 120685,
+ "zip_bytes": 40786,
+ "zip_sha256": "f87a595c2a98950bdff01061f83b1278dcfd1bc42667d7bb481314b429544f45",
+ "zip_compression": "deflate",
+ "parts": [
+  {
+   "name": "part000",
+   "size": 40786,
+   "sha256": "f87a595c2a98950bdff01061f83b1278dcfd1bc42667d7bb481314b429544f45",
+   "blob_sha": "036d482dacce7377d9e446e7effcae21d79ecc80"
+  }
+ ],
+ "files": [
+  {
+   "path": "wh-laneE/PR-BODY.md",
+   "size": 3186,
+   "sha256": "f45777f8f433a235bce360bb29ba8c1218aac9249479953dbee607ba991ae9f9"
+  },
+  {
+   "path": "wh-laneE/work/census.py",
+   "size": 1394,
+   "sha256": "d08392a825a245374e7a460e767305b5468ac612939d8c49f9f1082364857186"
+  },
+  {
+   "path": "wh-laneE/work/chrono-grapple.js",
+   "size": 36880,
+   "sha256": "ee5ee82bfa21eca62c2406ccbf05264f9b2cf0edb85be26ae3f59d809e1a7d65"
+  },
+  {
+   "path": "wh-laneE/work/make_census.py",
+   "size": 1833,
+   "sha256": "ab01b8bad9f7a9cc82ee2cbfe8ea01c5dd47576b1b95e118d748de038f6a9416"
+  },
+  {
+   "path": "wh-laneE/work/patch_stages.py",
+   "size": 4404,
+   "sha256": "e9825ff6fec370601300411eefbc13322aab3efff4170958e9876f2f3f943bc3"
+  },
+  {
+   "path": "wh-laneE/work/patch_wrestling.py",
+   "size": 4536,
+   "sha256": "6809ffa7d8f627b741c6a35e58e17415cdf99158e54acc062b1f7eff8cafce5d"
+  },
+  {
+   "path": "wh-laneE/work/stages-raw.json",
+   "size": 5381,
+   "sha256": "57203cad081462c78cd74e7a100421907258411a3488f23466eb408be5c84bd5"
+  },
+  {
+   "path": "wh-laneE/work/teardown_urban-reign_PPK-FORMAT.md",
+   "size": 81,
+   "sha256": "a2ec310117bf242af01cec885e15c2f5510d86c53fb2f1b5761c536bccef8c0a"
+  },
+  {
+   "path": "wh-laneE/work/teardown_urban-reign_PPK-GEOMETRY.md",
+   "size": 81,
+   "sha256": "1fb9142aec4c170c58c0c6b22da60ba389d19b1581518583db9db89ac9b055c5"
+  },
+  {
+   "path": "wh-laneE/work/teardown_urban-reign_ppks_stages",
+   "size": 5153,
+   "sha256": "976fb3b2077d8ac9b674a6e438e3d1f9c826229658b35d450629c3391ee5cd2c"
+  },
+  {
+   "path": "wh-laneE/work/testrun/game/js/chrono-grapple.js",
+   "size": 36880,
+   "sha256": "ee5ee82bfa21eca62c2406ccbf05264f9b2cf0edb85be26ae3f59d809e1a7d65"
+  },
+  {
+   "path": "wh-laneE/work/testrun/game/js/match-rules.js",
+   "size": 4382,
+   "sha256": "eff00f3c697bae76fd8ebbd18076ab31bb672e232285c25e1140c7aab0686a72"
+  },
+  {
+   "path": "wh-laneE/work/testrun/game/js/wrestling-systems.js",
+   "size": 13876,
+   "sha256": "a5b17f61de5a6f693e375e2db9d61b337a621f2cbf8daa7c5362b700acc53ce2"
+  },
+  {
+   "path": "wh-laneE/work/testrun/test/laneE-count-out.test.mjs",
+   "size": 2618,
+   "sha256": "1f7324d91c74d91779976ed3c69d9abfaa973a96585e7c842a50b2d7a5005ec4"
+  }
+ ],
+ "empty_dirs": [],
+ "reassemble": "cat part000 part001 ... > archive.zip; verify zip_sha256, then unzip"
+}

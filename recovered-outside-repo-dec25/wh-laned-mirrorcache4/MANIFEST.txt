@@ -1,0 +1,15 @@
+batch: wh_laned_mirrorcache4
+repo: mhvnsnt/XXXSL
+repo_path: recovered-outside-repo-dec25/wh-laned-mirrorcache4
+count: 5
+original_bytes: 100031692
+zip_bytes: 85567242
+zip_sha256: 4b63176e7847692a3a6a1a2a8da5ab842207dd18b4cf60fa5e5db20aac621658
+parts: wh-laned-mirrorcache4.zip.part000 wh-laned-mirrorcache4.zip.part001 wh-laned-mirrorcache4.zip.part002 wh-laned-mirrorcache4.zip.part003 wh-laned-mirrorcache4.zip.part004
+reassemble: cat wh-laned-mirrorcache4.zip.part000 wh-laned-mirrorcache4.zip.part001 ... > archive.zip; verify zip_sha256; unzip
+files:
+0428ecac83b805d1629b08fae286937ae16b3b53ebacfd7b959400aef4a971de  14014968  wh-laneD/work/mirror-cache/pages/roster/cyborg-x/attires/attire1/model-rigged-refit.glb
+1f4da5b0de5627235873e04e444d7f08f6eb0fa911a2811807be6bdea3bd7e80  16333308  wh-laneD/work/mirror-cache/pages/roster/deathfang/attires/attire1/model.glb
+b95e71252ba11b4308b9c96f575217e3e292707579de65b2867558dce307804d  28793068  wh-laneD/work/mirror-cache/pages/roster/demonio/attires/attire1/model.glb
+3ca1a699564825ff2dcb4c0b2a78f57c7e4db71c0d6f0af08ec4b8774cd1612b  22100148  wh-laneD/work/mirror-cache/pages/roster/diablo/attires/attire1/model-rigged.glb
+1bd04c8925a102278cae4df3354a978b9c461cdde506ac4e014c34494065af84  18790200  wh-laneD/work/mirror-cache/pages/roster/dio/attires/attire1/source/dio-a1-jade-god-rigged-refit.glb

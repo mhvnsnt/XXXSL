@@ -1,0 +1,52 @@
+{
+ "batch": "girlwork_nina_decomp",
+ "source": ".girlwork/nina_decomp.blend",
+ "repo": "mhvnsnt/XXXSL",
+ "dest": "recovered-outside-repo-dec25/girlwork-nina-decomp",
+ "file_count": 1,
+ "original_bytes": 276844544,
+ "zip_bytes": 86357504,
+ "zip_sha256": "c08f58178bd1bcf8356a7bcb083d6131f808cb106424c4db7c62702941569c48",
+ "zip_compression": "deflate",
+ "parts": [
+  {
+   "name": "part000",
+   "size": 20000000,
+   "sha256": "da2e6af5036984ca332f97c279fa7d93915b37bacfe9594074f61621ec8de86d",
+   "blob_sha": "c6cffdef027a51a183351123f2355e50b7fc9180"
+  },
+  {
+   "name": "part001",
+   "size": 20000000,
+   "sha256": "264f59be7acf027f48612baf6adc01e443166b617d414e1f086d56f9b953a285",
+   "blob_sha": "d6d90952a8bf7da5db3ea9210f15e1facc0e1cb8"
+  },
+  {
+   "name": "part002",
+   "size": 20000000,
+   "sha256": "988ee7076b26a62e570ef74be68925a22aac821ef4b80622c856006d2c4b00d0",
+   "blob_sha": "be56568b604197e67c59cd6be73558f726906b98"
+  },
+  {
+   "name": "part003",
+   "size": 20000000,
+   "sha256": "30be9c452655416fec8d112ec08e2fa85782b9a288d0c066b56e92697ca7f6a4",
+   "blob_sha": "e7187325a3ea9340f1507435adfa0e8012f74ded"
+  },
+  {
+   "name": "part004",
+   "size": 6357504,
+   "sha256": "deb0ccd013530c5e3bb8dc8b30447c2637a7da6430459940021106b5d8bfa5fa",
+   "blob_sha": "91f3fdcd805bdac0d6412b2ee6f6520af6f4502e"
+  }
+ ],
+ "files": [
+  {
+   "path": ".girlwork/nina_decomp.blend",
+   "size": 276844544,
+   "sha256": "5a852f556bd289275136f0bd7124e590e8040e195a2fe6de0f17aa2ad79ad698"
+  }
+ ],
+ "symlinks": [],
+ "reassemble": "cat part000 part001 ... > archive.zip; verify zip_sha256; unzip"
+}

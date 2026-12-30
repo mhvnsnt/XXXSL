@@ -1,0 +1,19 @@
+batch: wh_laned_mirrorcache12
+repo: mhvnsnt/XXXSL
+repo_path: recovered-outside-repo-dec25/wh-laned-mirrorcache12
+files: 4
+original_bytes: 94489688
+zip_bytes: 75788579
+zip_sha256: 037f459cfc69df954fe4b343af0ba2026b057e42bab7029c059904a39931e770
+reassembly: cat wh-laned-mirrorcache12.zip.part* > wh-laned-mirrorcache12.zip, verify zip_sha256, then unzip; paths inside are workspace-relative originals.
+parts:
+  wh-laned-mirrorcache12.zip.part000 18000000
+  wh-laned-mirrorcache12.zip.part001 18000000
+  wh-laned-mirrorcache12.zip.part002 18000000
+  wh-laned-mirrorcache12.zip.part003 18000000
+  wh-laned-mirrorcache12.zip.part004 3788579
+entries (sha256 size path):
+  1bc57725c31cda365fc60aa4d3f528f26e606232ad34804902fc7d90b295184c 30366268 wh-laneD/work/mirror-cache/pages/roster/vainabel/attires/attire1/model-rigged.glb
+  fd037c8c839c72c91f79d69c59b42e5b047922331217608a8a99df1381abb3d2 13659760 wh-laneD/work/mirror-cache/pages/roster/vixen/attires/attire1/model-rigged-noplane-cdn.glb
+  49ea8f16868d7596f53ca50a7103267f57e883fb2b00b22afd66384ebae5164c 17289568 wh-laneD/work/mirror-cache/pages/roster/waterfall/attires/attire1/model-rigged.glb
+  92d39a1befb8229dfab114b6d4e9d2a0284e483ac167a0fa58121c851cb8785c 33174092 wh-laneD/work/mirror-cache/pages/roster/yukihyo/attires/attire1/source/yukihyo-a1-rigged.glb

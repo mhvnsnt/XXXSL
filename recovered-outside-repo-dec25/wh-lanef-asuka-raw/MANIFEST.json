@@ -1,0 +1,28 @@
+{
+ "batch": "wh_lanef_asuka_raw",
+ "source": "wh-laneF-asuka-raw.json",
+ "repo": "mhvnsnt/XXXSL",
+ "dest": "recovered-outside-repo-dec25/wh-lanef-asuka-raw",
+ "file_count": 1,
+ "original_bytes": 38202,
+ "zip_bytes": 3433,
+ "zip_sha256": "24a62b0a24cddadc397c6eac505ea2c580502385c179f51a8dea89eb48e53de3",
+ "zip_compression": "deflate",
+ "parts": [
+  {
+   "name": "part000",
+   "size": 3433,
+   "sha256": "24a62b0a24cddadc397c6eac505ea2c580502385c179f51a8dea89eb48e53de3",
+   "blob_sha": "16a2c5e4b7f9de05b9ca1ee644ac1a1566c3a687"
+  }
+ ],
+ "files": [
+  {
+   "path": "wh-laneF-asuka-raw.json",
+   "size": 38202,
+   "sha256": "095af6e565a3fe024b7a4c60e44934c72ec09d87a472f06bbeb0559ddc3166b0"
+  }
+ ],
+ "empty_dirs": [],
+ "reassemble": "cat part000 part001 ... > archive.zip; verify zip_sha256, then unzip"
+}

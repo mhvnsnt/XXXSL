@@ -1,0 +1,23 @@
+{
+  "batch": "wh_lane1_bigglb3",
+  "repo": "mhvnsnt/XXXSL",
+  "repo_path": "recovered-outside-repo-dec25/wh-lane1-bigglb3",
+  "count": 1,
+  "original_bytes": 18991284,
+  "zip_bytes": 16688169,
+  "zip_sha256": "87b0970111966e0f2f90c8cfcbb48221ebde6557ae69c42ca06b4575522d842f",
+  "entries": [
+    {
+      "path": "wh-lane1/mirror/roster/demonio/attires/winged-devil/model-rigged.glb",
+      "size": 18991284,
+      "sha256": "db19f4bdde67fb74ef25b69ff4555573dd993d391144d8233b7f026bf7100025"
+    }
+  ],
+  "parts": [
+    "wh-lane1-bigglb3.zip.part000"
+  ],
+  "part_sizes": [
+    16688169
+  ],
+  "reassemble": "cat wh-lane1-bigglb3.zip.part* > wh-lane1-bigglb3.zip ; unzip"
+}

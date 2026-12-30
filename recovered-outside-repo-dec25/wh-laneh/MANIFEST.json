@@ -1,0 +1,83 @@
+{
+ "batch": "wh_laneh",
+ "source": "wh-laneH",
+ "repo": "mhvnsnt/XXXSL",
+ "dest": "recovered-outside-repo-dec25/wh-laneh",
+ "file_count": 12,
+ "original_bytes": 56909,
+ "zip_bytes": 19708,
+ "zip_sha256": "47516d68754e4646ed1f04c9c7a8e860ce73e33febe53cd8b1e285189fac26e5",
+ "zip_compression": "deflate",
+ "parts": [
+  {
+   "name": "part000",
+   "size": 19708,
+   "sha256": "47516d68754e4646ed1f04c9c7a8e860ce73e33febe53cd8b1e285189fac26e5",
+   "blob_sha": "29a97edd7aa2f2566d9e5d2e7c417599071d2802"
+  }
+ ],
+ "files": [
+  {
+   "path": "wh-laneH/MANIFEST-laneH.txt",
+   "size": 5263,
+   "sha256": "8a082fc23cc60d5a6f2b4a2b08cda98319effe839ee43ecdebdbc6144008243c"
+  },
+  {
+   "path": "wh-laneH/PR-BODY.md",
+   "size": 3111,
+   "sha256": "f95ef36cb55632d0acba2516bf7f43d38ef85dab8ad643655d35d4f98df4b876"
+  },
+  {
+   "path": "wh-laneH/work/census.json",
+   "size": 1162,
+   "sha256": "bea1a82ece2c707f41ec4032342a4b8aa14fc24ae8df3ad0604af486dc10f4de"
+  },
+  {
+   "path": "wh-laneH/work/render-report.json",
+   "size": 18829,
+   "sha256": "7364fcac30992b3e81a7dbf80602253e01e5580dd5fc18323d1498596dc24d90"
+  },
+  {
+   "path": "wh-laneH/work/render.py",
+   "size": 5548,
+   "sha256": "35dcfadc5e7f2471d2184c58f97dff65ff57c8aa091242af18235602b712f76d"
+  },
+  {
+   "path": "wh-laneH/work/render_c.log",
+   "size": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "path": "wh-laneH/work/render_c.py",
+   "size": 5609,
+   "sha256": "ac698efba54b6e4fb466eb93c18a98d44717dab2ebdf6d0c59efe28f4938799d"
+  },
+  {
+   "path": "wh-laneH/work/render_c2.log",
+   "size": 383,
+   "sha256": "d9ab79421d6ad11f639b93b37039c6c8af1056a407dc275dca94d5e061b7500c"
+  },
+  {
+   "path": "wh-laneH/work/render_c2.py",
+   "size": 5610,
+   "sha256": "cabe47b9d4060b9bc3529bbae66b377d48309079383c04059ba64399c9ea4f77"
+  },
+  {
+   "path": "wh-laneH/work/render_c3.log",
+   "size": 253,
+   "sha256": "e3dbbc3b3a22e3b1ef571420b0e4695042821bf90d479944feca2e826fa1d16d"
+  },
+  {
+   "path": "wh-laneH/work/render_c3.py",
+   "size": 5611,
+   "sha256": "57bfe4bcbd63d84f8cb94defadc5fbf8d5fc56169042dfb2b08c4129e7cde06e"
+  },
+  {
+   "path": "wh-laneH/work/render_resume.py",
+   "size": 5530,
+   "sha256": "4b2dfb15fb0b28389ec6ee1b60abed66bd8d4269c60e19145e44bdb3b6c6fd4a"
+  }
+ ],
+ "empty_dirs": [],
+ "reassemble": "cat part000 part001 ... > archive.zip; verify zip_sha256, then unzip"
+}

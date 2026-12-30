@@ -1,0 +1,43 @@
+{
+ "batch": "verdict_work",
+ "source": ".verdict_work",
+ "repo": "mhvnsnt/XXXSL",
+ "dest": "recovered-outside-repo-dec25/verdict-work",
+ "file_count": 4,
+ "original_bytes": 31228,
+ "zip_bytes": 7864,
+ "zip_sha256": "328d8d8c6cb8e7800bee210a664d86b4082d0ec90b450f7ac3601be7c9a6c5cd",
+ "zip_compression": "deflate",
+ "parts": [
+  {
+   "name": "part000",
+   "size": 7864,
+   "sha256": "328d8d8c6cb8e7800bee210a664d86b4082d0ec90b450f7ac3601be7c9a6c5cd",
+   "blob_sha": "de9cbcbc762bc2dd98996427740c20c3601d1d44"
+  }
+ ],
+ "files": [
+  {
+   "path": ".verdict_work/.t",
+   "size": 5,
+   "sha256": "f2ca1bb6c7e907d06dafe4687e579fce76b37e4e93b7605022da52e6ccc26fd2"
+  },
+  {
+   "path": ".verdict_work/blend_ids.py",
+   "size": 3491,
+   "sha256": "38d62fd0fcfb60d7220676a49011b6fe8307d828eab2ac7833de07824b82dc66"
+  },
+  {
+   "path": ".verdict_work/chunk_one.sh",
+   "size": 3173,
+   "sha256": "51b65ac92e9b14bb868804353953092ed6d5bcdf499e9d27c0c67b39615e4258"
+  },
+  {
+   "path": ".verdict_work/julia_ids.json",
+   "size": 24559,
+   "sha256": "cf1c78a58c2c68c367f87bde89517aaa434130f58dd3eceaa546b09c4c105c4a"
+  }
+ ],
+ "empty_dirs": [],
+ "reassemble": "cat part000 part001 ... > archive.zip; verify zip_sha256, then unzip"
+}

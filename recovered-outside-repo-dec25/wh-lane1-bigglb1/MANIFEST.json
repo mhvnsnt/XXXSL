@@ -1,0 +1,25 @@
+{
+  "batch": "wh_lane1_bigglb1",
+  "repo": "mhvnsnt/XXXSL",
+  "repo_path": "recovered-outside-repo-dec25/wh-lane1-bigglb1",
+  "count": 1,
+  "original_bytes": 28793068,
+  "zip_bytes": 23782791,
+  "zip_sha256": "0d7b19230281199bc6c9585602601330ffb7f56df848aa5a56c275fea8e83ee2",
+  "entries": [
+    {
+      "path": "wh-lane1/mirror/ext-workers/roster/demonio/attires/attire1/model.glb",
+      "size": 28793068,
+      "sha256": "b95e71252ba11b4308b9c96f575217e3e292707579de65b2867558dce307804d"
+    }
+  ],
+  "parts": [
+    "wh-lane1-bigglb1.zip.part000",
+    "wh-lane1-bigglb1.zip.part001"
+  ],
+  "part_sizes": [
+    16777216,
+    7005575
+  ],
+  "reassemble": "cat wh-lane1-bigglb1.zip.part* > wh-lane1-bigglb1.zip ; unzip"
+}

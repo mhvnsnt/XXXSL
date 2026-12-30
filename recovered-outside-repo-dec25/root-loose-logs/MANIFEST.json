@@ -1,0 +1,83 @@
+{
+ "batch": "root_loose_logs",
+ "source": "workspace root loose files",
+ "repo": "mhvnsnt/XXXSL",
+ "dest": "recovered-outside-repo-dec25/root-loose-logs",
+ "file_count": 12,
+ "original_bytes": 791501,
+ "zip_bytes": 56557,
+ "zip_sha256": "a1538e3077904b6641e80ca1c8bc134139f48bfe62155875ab8d03b8f2825cb9",
+ "zip_compression": "deflate",
+ "parts": [
+  {
+   "name": "part000",
+   "size": 56557,
+   "sha256": "a1538e3077904b6641e80ca1c8bc134139f48bfe62155875ab8d03b8f2825cb9",
+   "blob_sha": "2d9e996a8a5eaad72f0e508756d135176f469d02"
+  }
+ ],
+ "files": [
+  {
+   "path": ".analyze_defects.py",
+   "size": 13379,
+   "sha256": "7cfea8c94bc88cb0126599fe94c0678d0b3bcd944a018e0957d309ff67f9e7db"
+  },
+  {
+   "path": ".anat_batch.log",
+   "size": 1069,
+   "sha256": "d9e815bdb7e24362588dd9d755337e60202e2f08388dda7143bed55eb2385a20"
+  },
+  {
+   "path": ".stock_capture.log",
+   "size": 108532,
+   "sha256": "0457f8b4ff66ed978ad117d07affa8cf0506f7d0eda140f36d0716c06ea74c52"
+  },
+  {
+   "path": ".stock_import.log",
+   "size": 199002,
+   "sha256": "3a70aadb77a1fed084012f635710bd7763fd1fbd698759082e4442390701b177"
+  },
+  {
+   "path": ".stock_import2.log",
+   "size": 173166,
+   "sha256": "245c2d4a63dc8adf2eed97a273199ff2cdd6e83c5cbb8ded358b6650f90d4e31"
+  },
+  {
+   "path": ".stock_import3.log",
+   "size": 76,
+   "sha256": "a857bd6feb62034f405cb60d7c7e1ef9bdaa01ffa30ca97bdc2b88a0836ad57e"
+  },
+  {
+   "path": "godot_import_fullstack.log",
+   "size": 288172,
+   "sha256": "ca7c5bb124b80facbed709b279192f1846ce0972805a223ed543629f8b4235b1"
+  },
+  {
+   "path": "fullstack_v3.log",
+   "size": 108,
+   "sha256": "c2e68b9657c939d95617afdb2bf6e51eee626d7f8fe56e311c80771e633c70c6"
+  },
+  {
+   "path": "fullstack_v4.log",
+   "size": 223,
+   "sha256": "e9e7d259c47968cd425eb2554e009c52a42d4db66a591c60b181595abab9030b"
+  },
+  {
+   "path": "fullstack_v4.done",
+   "size": 16,
+   "sha256": "e32bbb176842579af47df694cc83bc048a3529c10df95ac0f52ab59128840223"
+  },
+  {
+   "path": "assemble_video.py",
+   "size": 1234,
+   "sha256": "75515a35b238a581448f97dde44e22d855e5c21e3eadcf7092c52310def386db"
+  },
+  {
+   "path": "DISK_CLEANUP_LOG.md",
+   "size": 6524,
+   "sha256": "a2f96f3a5b250edfb08a55aa6a9828ad384983d09f835238880cea93c94fcd78"
+  }
+ ],
+ "empty_dirs": [],
+ "reassemble": "cat part000 part001 ... > archive.zip; verify zip_sha256, then unzip"
+}

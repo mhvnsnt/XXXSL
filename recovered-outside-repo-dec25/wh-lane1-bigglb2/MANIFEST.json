@@ -1,0 +1,25 @@
+{
+  "batch": "wh_lane1_bigglb2",
+  "repo": "mhvnsnt/XXXSL",
+  "repo_path": "recovered-outside-repo-dec25/wh-lane1-bigglb2",
+  "count": 1,
+  "original_bytes": 28737644,
+  "zip_bytes": 23650994,
+  "zip_sha256": "15dbfb06fc42292d06bcadef4e61fd35470ccf3fc5d6c670d99a08b3354c3a5d",
+  "entries": [
+    {
+      "path": "wh-lane1/mirror/ext-workers/roster/demonio/attires/human/model-rerig.glb",
+      "size": 28737644,
+      "sha256": "e436cd6d0515cca1e4941d6fc4ba1e0819495fce9f62af693dee2fb346de7778"
+    }
+  ],
+  "parts": [
+    "wh-lane1-bigglb2.zip.part000",
+    "wh-lane1-bigglb2.zip.part001"
+  ],
+  "part_sizes": [
+    16777216,
+    6873778
+  ],
+  "reassemble": "cat wh-lane1-bigglb2.zip.part* > wh-lane1-bigglb2.zip ; unzip"
+}

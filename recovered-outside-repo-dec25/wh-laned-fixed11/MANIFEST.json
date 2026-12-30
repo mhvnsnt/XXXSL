@@ -1,0 +1,25 @@
+{
+  "batch": "wh_laned_fixed11",
+  "repo": "mhvnsnt/XXXSL",
+  "repo_path": "recovered-outside-repo-dec25/wh-laned-fixed11",
+  "count": 1,
+  "original_bytes": 81412152,
+  "zip_bytes": 27286929,
+  "zip_sha256": "5eea781844607b38fa68106b0ddc336ced901452ff3c025e3a8dd796e6fe7578",
+  "entries": [
+    {
+      "path": "wh-laneD/work/fixed/burger-decoded.glb",
+      "size": 81412152,
+      "sha256": "0d8811d02ba4204f55468cf6c87eae7623f2d4eace2cfdf7f070326c62a8071f"
+    }
+  ],
+  "parts": [
+    "wh-laned-fixed11.zip.part000",
+    "wh-laned-fixed11.zip.part001"
+  ],
+  "part_sizes": [
+    16777216,
+    10509713
+  ],
+  "reassemble": "cat wh-laned-fixed11.zip.part* > wh-laned-fixed11.zip ; unzip"
+}

@@ -1,0 +1,98 @@
+{
+  "batch": "combat_rpg_3d_zips",
+  "repo": "mhvnsnt/XXXSL",
+  "repo_path": "recovered-outside-repo-dec25/combat-rpg-3d-zips",
+  "count": 14,
+  "original_bytes": 101854260,
+  "zip_bytes": 101856498,
+  "zip_sha256": "73e83abc712561c51c3a72fb13e8661023a5f9b11fedb1bd91eaf4c24d0dc7e1",
+  "entries": [
+    {
+      "path": "combat-rpg-3d/combat-rpg-175-collision.zip",
+      "size": 9792089,
+      "sha256": "0cb19e1885f2ef1cfcafa136aaf4d8c20555ce365f59fb4494192e7e9cf59e07"
+    },
+    {
+      "path": "combat-rpg-3d/combat-rpg-animit-clips.zip",
+      "size": 9834354,
+      "sha256": "0d2ecaa571e3c4a2a38f57f75fad6c06deec1709d81a1bbf564fa163d40353d0"
+    },
+    {
+      "path": "combat-rpg-3d/combat-rpg-catalog-clips.zip",
+      "size": 10133121,
+      "sha256": "e01dad60199035421be4075f92fb4b543295e8955d559fd3233a33c4d42f4c22"
+    },
+    {
+      "path": "combat-rpg-3d/combat-rpg-contact-depth.zip",
+      "size": 9878803,
+      "sha256": "d80df1d18d70d7c3b71bb752601ef49513c4ac8b76e04b993599952a0a5c943a"
+    },
+    {
+      "path": "combat-rpg-3d/combat-rpg-context-f5.zip",
+      "size": 10160668,
+      "sha256": "99895d195e7d7ac607fef36d33f1b74cc44c58dc026d48c4859edfd34424e5c5"
+    },
+    {
+      "path": "combat-rpg-3d/combat-rpg-empire-city.zip",
+      "size": 591722,
+      "sha256": "f8ea8b936b48e140ca545d9417bc667ab5c4ca1e464509ef6cee740337df49eb"
+    },
+    {
+      "path": "combat-rpg-3d/combat-rpg-fighter-lab.zip",
+      "size": 751152,
+      "sha256": "72b288c86e47e36964ff7d4761fbb3b8439ac17734f40be0a92b07d104d7f57b"
+    },
+    {
+      "path": "combat-rpg-3d/combat-rpg-ground-templates.zip",
+      "size": 773728,
+      "sha256": "a5668d4729f94658ab5e62d60d6660f0c32d9f196e40eddce5a0bc23875dc017"
+    },
+    {
+      "path": "combat-rpg-3d/combat-rpg-jab-animit.zip",
+      "size": 9871072,
+      "sha256": "1812cacf3c79b64f904eaae1bbf69d9002ca5cad849d6b23a1634b242ccaf395"
+    },
+    {
+      "path": "combat-rpg-3d/combat-rpg-paired-moves.zip",
+      "size": 9862957,
+      "sha256": "d0db34e5915b8541445f3d4e584e8d358d4ebecb0301c9cea58cf3017f99687e"
+    },
+    {
+      "path": "combat-rpg-3d/combat-rpg-quality.zip",
+      "size": 9869208,
+      "sha256": "383894707288ce44fc6a742640746303ec8f72826ffd1fa5180b057509729582"
+    },
+    {
+      "path": "combat-rpg-3d/combat-rpg-real-templates.zip",
+      "size": 9782723,
+      "sha256": "daf62e7eaaed1009937a6027b49892b2e9f93c482c0bb3a0d3ebcbe43c296a48"
+    },
+    {
+      "path": "combat-rpg-3d/combat-rpg-skin-camera-ai.zip",
+      "size": 9786984,
+      "sha256": "df534586699dc77b4c95d17d5893978fcf8ea124364e3ecf0520b08861577149"
+    },
+    {
+      "path": "combat-rpg-3d/combat-rpg-ufc6-expansion.zip",
+      "size": 765679,
+      "sha256": "fc73f0fdda50f2b019811baa9581a869de866106ceabaec47bb8583180389e5e"
+    }
+  ],
+  "parts": [
+    "combat-rpg-3d-zips.zip.part000",
+    "combat-rpg-3d-zips.zip.part001",
+    "combat-rpg-3d-zips.zip.part002",
+    "combat-rpg-3d-zips.zip.part003",
+    "combat-rpg-3d-zips.zip.part004",
+    "combat-rpg-3d-zips.zip.part005"
+  ],
+  "part_sizes": [
+    20000000,
+    20000000,
+    20000000,
+    20000000,
+    20000000,
+    1856498
+  ],
+  "reassemble": "cat combat-rpg-3d-zips.zip.part* > combat-rpg-3d-zips.zip ; unzip"
+}

@@ -1,0 +1,16 @@
+batch: wh_laned_mirrorcache7
+repo_path: recovered-outside-repo-dec25/wh-laned-mirrorcache7
+files: 5
+original_bytes: 82812868
+zip_bytes: 68277761
+zip_sha256: dfffcedcd6d5a74f40a8d1c3629f88a8876d415c76e5aef71ecd0483e796163c
+parts: wh-laned-mirrorcache7.zip.part000, wh-laned-mirrorcache7.zip.part001, wh-laned-mirrorcache7.zip.part002, wh-laned-mirrorcache7.zip.part003
+
+entries (path size sha256):
+wh-laneD/work/mirror-cache/pages/roster/michiko/attires/attire1/model-rigged.glb 29567824 2518bf765f3558b24b31711e0d31c533ba668a9d7cd07d345f0dc0315a776a0e
+wh-laneD/work/mirror-cache/pages/roster/mina-ashido/attires/attire1/model-rerig.glb 3267036 59a32dd8e0d8d2a3ec83d338fe2ea4dfe44e653af2a8891fb58e9f880b24dda7
+wh-laneD/work/mirror-cache/pages/roster/miruko/attires/attire1/model-rerig-textured.glb 2495616 38131652001a4735592a7b341a2ac7b56c9d5bed5ac12d6b6542621a1b8c298c
+wh-laneD/work/mirror-cache/pages/roster/negativo/attires/attire1/source/negativo-a1-refit.glb 18737324 3a29b5175d5178fd54e43a83bb22a9d880acbcb79cd63e5c9df5e74a1ce285dd
+wh-laneD/work/mirror-cache/pages/roster/nightwolf/attires/attire1/model-rigged.glb 28745068 96453e9b6380df225166cba5e42b59ac47237dc53d67897eb80c884fe6435fb9
+
+Reassemble: cat parts in order > wh-laned-mirrorcache7.zip ; sha256 must match zip_sha256.

@@ -1,0 +1,15 @@
+batch: wh_laned_mirrorcache10
+repo: mhvnsnt/XXXSL
+repo_path: recovered-outside-repo-dec25/wh-laned-mirrorcache10
+count: 3
+original_bytes: 89828548
+zip_bytes: 75025845
+zip_sha256: efbe30d364d1e0a49e448cc61f14d1a4828bf21cb2380601db711c1d6582c579
+parts: wh-laned-mirrorcache10.zip.part000, wh-laned-mirrorcache10.zip.part001, wh-laned-mirrorcache10.zip.part002, wh-laned-mirrorcache10.zip.part003, wh-laned-mirrorcache10.zip.part004
+
+entries (path size sha256):
+wh-laneD/work/mirror-cache/pages/roster/scimitar/attires/attire1/source/scimitar-a1-rigged.glb 23206904 9a14cba83a95f28d78c5a814930113da6637ab77fdfdc86b08cd52c990513c6d
+wh-laneD/work/mirror-cache/pages/roster/silvertongue/attires/attire1/model-rigged.glb 33223348 f607541da109daebe8c48fd1888b87b8ba1d25443f78be3086dfa3d914f2956f
+wh-laneD/work/mirror-cache/pages/roster/skull/attires/attire1/model-rerig.glb 33398296 059454b9d92033238dcc66612e33a91ee33a61d38f0929fac23f3125fa1ee2ef
+
+Reassemble: cat wh-laned-mirrorcache10.zip.part* > wh-laned-mirrorcache10.zip, verify zip_sha256, unzip.

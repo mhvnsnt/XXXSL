@@ -1,0 +1,16 @@
+batch: wh_laned_mirrorcache22
+repo: mhvnsnt/XXXSL
+repo_path: recovered-outside-repo-dec25/wh-laned-mirrorcache22
+count: 4
+original_bytes: 73116908
+zip_bytes: 60003167
+zip_sha256: 8466829a75c89b74ff884e5b1b87d1c98b7fdb4b2e4f4a6b5cb5a1ce4cd0c17f
+parts: wh-laned-mirrorcache22.zip.part000, wh-laned-mirrorcache22.zip.part001, wh-laned-mirrorcache22.zip.part002, wh-laned-mirrorcache22.zip.part003
+
+entries (path size sha256):
+wh-laneD/work/mirror-cache/remote/roster/pantera/attires/leomon/model.glb 4414284 5c4e1669e040e48e8cbc12cc8865328377a0f2fd96873de6839bef304aefcc3c
+wh-laneD/work/mirror-cache/remote/roster/parvati/attires/attire1/model-rigged-cdn.glb 17528996 8fdeeb5b971db2452eec1f166b1da3d31c5bd9b6e490da6079d594bdca1edd72
+wh-laneD/work/mirror-cache/remote/roster/phantom/attires/attire1/model-rerig.glb 29340456 1563f3e6705e390f50c7a91e735e7f4df150f99692f9019c5360db9c391ddd4f
+wh-laneD/work/mirror-cache/remote/roster/purplerain/attires/attire1/model-rerig.glb 21833172 a046c9943be7dc24de8f6740c71e7b8ff5c837ae6f88431c94d502d69c1b2d46
+
+reassemble: cat wh-laned-mirrorcache22.zip.part* > wh-laned-mirrorcache22.zip ; unzip
